@@ -1,0 +1,21 @@
+{
+  "doi": "10.1039/c9ra06139h",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich",
+      "route_reason": "citrate added to boiling HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 7, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "7 mL of 1% trisodium citrate"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 200, "concentration_mM": null, "concentration_pct_wv": 0.01, "amount_mmol": null, "mass_mg": null, "evidence": "boiling solution of HAuCl4 (200 mL, 0.01%)"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "added into a boiling solution of HAuCl4 (200 mL, 0.01%)"},
+      "time_min": {"value": 20, "evidence": "stop heating and continue stirring for 20 minutes"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": {"value": 13, "sd": 2, "evidence": "the average particle size is estimated to be 13 ± 2 nm based on the statistics of 100 nanoparticles"}, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": {"value": 520, "evidence": "intense absorption with a peak centered at 520 nm"}},
+      "post_synthesis_modification": "Y-motif DNA functionalization"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Titled 13 nm gold nanospheres in the heading; particle shape not described in the text body, so shape null."
+}

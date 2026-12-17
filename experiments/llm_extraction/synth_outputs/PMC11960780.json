@@ -1,0 +1,60 @@
+{
+  "doi": "10.1039/d5na00082c",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "dextran as reductant and stabilizer in NaOH at room temperature",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "dextran", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 400,
+         "evidence": "dextran (400 mg) was dissolved in 20 mL of alkaline water (1 M NaOH, 300 μL)"},
+        {"role": "pH", "name": "NaOH", "volume_mL": 0.3, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "dextran (400 mg) was dissolved in 20 mL of alkaline water (1 M NaOH, 300 μL)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.0138, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "followed by the addition of HAuCl4 (1 mM, 13.8 μL)"}
+      ],
+      "temperature_C": {"value": 20, "evidence": "remained at room temp (20 °C) under stirring for 10 min"},
+      "time_min": {"value": 10, "evidence": "remained at room temp (20 °C) under stirring for 10 min"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 5, "sd": null, "evidence": "uniform distribution of spherical Au particles with a size of 5 nm"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 276, "evidence": "the hydrodynamic size was measured to be 276 nm"},
+        "zeta_mV": {"value": -11.18, "evidence": "The zeta potential of the Au species in solution was −11.18 mV"},
+        "spr_nm": {"value": 520, "evidence": "The resonance absorption band of the dAuNP solution appeared at 520 nm"}
+      },
+      "post_synthesis_modification": "dextran matrix (2% dextran, drop-cast into direct tablet)"
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "dextran reduction under reflux in NaOH (indirect tablet route)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.01722, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "HAuCl4 (1 mM, 17.22 μL in 25 mL water), dextran solution (5%, 50 μL), and NaOH solution (1 M, 50 μL)"},
+        {"role": "reducer", "name": "dextran", "volume_mL": 0.05, "concentration_mM": null, "concentration_pct_wv": 5, "amount_mmol": null, "mass_mg": null,
+         "evidence": "HAuCl4 (1 mM, 17.22 μL in 25 mL water), dextran solution (5%, 50 μL), and NaOH solution (1 M, 50 μL)"},
+        {"role": "pH", "name": "NaOH", "volume_mL": 0.05, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "HAuCl4 (1 mM, 17.22 μL in 25 mL water), dextran solution (5%, 50 μL), and NaOH solution (1 M, 50 μL)"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "the dAuNP solution was synthesized under reflux conditions using HAuCl4"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 79.95, "evidence": "has a zeta potential of −41.83 mV and a hydrodynamic diameter of 79.95 nm"},
+        "zeta_mV": {"value": -41.83, "evidence": "has a zeta potential of −41.83 mV and a hydrodynamic diameter of 79.95 nm"},
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "additional dextran (497 mg, to 2% total) added after synthesis for tablet casting"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S1 gold volumes are in microlitres and converted to mL. Zeta/DLS for S2 are for the as-synthesized solution with 0.01% dextran. Reflux time for S2 not stated."
+}

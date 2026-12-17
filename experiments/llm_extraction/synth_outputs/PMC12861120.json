@@ -1,0 +1,24 @@
+{"doi":"10.1002/jbio.202500417","syntheses":[
+{"id":"S1","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB/NaBH4 seed solution for nanorod growth","uses_seed_from":null,
+"reagents":[
+{"role":"gold","name":"HAuCl4","volume_mL":0.25,"concentration_mM":10,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"250 μL of HAuCl4 (0.01 M) in 9.75 mL of CTAB (0.1 M)"},
+{"role":"surfactant","name":"CTAB","volume_mL":9.75,"concentration_mM":100,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"250 μL of HAuCl4 (0.01 M) in 9.75 mL of CTAB (0.1 M)"},
+{"role":"reducer","name":"NaBH4","volume_mL":0.6,"concentration_mM":1,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"600 μL ice‐cold NaBH4 (0.001 M)"}],
+"temperature_C":null,
+"time_min":{"value":60,"evidence":"the solution was left at room temperature for 1 h"},
+"pH":null,
+"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":null},
+{"id":"S2","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB growth solution with AgNO3 and ascorbic acid, seeded","uses_seed_from":"S1",
+"reagents":[
+{"role":"seed","name":"seed solution","volume_mL":0.048,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"48 μL of the fresh seed solution was mixed with a premade solution"},
+{"role":"shape_director","name":"AgNO3","volume_mL":0.08,"concentration_mM":10,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"80 μL AgNO3 (0.01 M), 38 mL CTAB, 2 mL HAgCl4, and 220 mL of ascorbic acid (0.1 M)"},
+{"role":"surfactant","name":"CTAB","volume_mL":38,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"80 μL AgNO3 (0.01 M), 38 mL CTAB, 2 mL HAgCl4, and 220 mL of ascorbic acid (0.1 M)"},
+{"role":"gold","name":"HAuCl4 (written HAgCl4)","volume_mL":2,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"80 μL AgNO3 (0.01 M), 38 mL CTAB, 2 mL HAgCl4, and 220 mL of ascorbic acid (0.1 M)"},
+{"role":"reducer","name":"ascorbic acid","volume_mL":220,"concentration_mM":100,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"80 μL AgNO3 (0.01 M), 38 mL CTAB, 2 mL HAgCl4, and 220 mL of ascorbic acid (0.1 M)"}],
+"temperature_C":{"value":35,"evidence":"The solution was left for 2 h at 35°C with constant stirring."},
+"time_min":{"value":120,"evidence":"The solution was left for 2 h at 35°C with constant stirring."},
+"pH":null,
+"product":{"shape":"rod","tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":"PEG (CT-PEG and CT/MT-PEG) coating, then antibody"}],
+"drug_loading":[],"notes":"Volumes as printed (220 mL ascorbic acid, 'HAgCl4', CTAB concentration omitted) look like typos; recorded as written. No AuNR dimensions in excerpt."}

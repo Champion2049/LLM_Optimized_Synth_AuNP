@@ -1,0 +1,41 @@
+{
+  "doi": "10.1080/10717544.2021.1960923",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB-capped NaBH4 seed solution for rod growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.60, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "NaBH4 solution (0.60 mL, 0.01 M)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.10, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4 (0.10 mL, 0.01 M)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 7.50, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "CTAB (7.50 mL, 0.10 M)"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 120, "evidence": "This seed solution reacted for 2 h"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "growth solution with CTAB, AgNO3, ascorbic acid",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.64, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "ascorbic acid (0.64 mL, 0.10 M)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1.65, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4 (1.65 mL, 0.01 M)"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.10, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "AgNO3 (0.10 mL, 0.01 M)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 95.00, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "CTAB (95.00 mL,0.10 M)"},
+        {"role": "seed", "name": "seed solution (S1)", "volume_mL": 0.40, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.40 mL of seed solution was added into all the growth solution"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 300, "evidence": "the reaction mixture was allowed to react for 5 h"},
+      "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null, "rod_length_nm": {"value": 37.11, "sd": 2.57, "evidence": "compared with the AuNRs (37.11 ± 2.57 nm)"}, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": {"value": 48.20, "evidence": "AuNRs showed a positive surface charge (48.20 ± 5.50 mV)"}, "spr_nm": {"value": 660, "evidence": "we adjusted the optimal UV–vis absorption wavelength of AuNRs to 660 nm"}},
+      "post_synthesis_modification": "HS-PEG-NH2, then hypocrellin-type photosensitizer HB and cRGD"
+    }
+  ],
+  "drug_loading": [
+    {"drug": "HB (chlorin e6-C-15-ethyl ester photosensitizer)", "carrier_synthesis_id": "S2", "metric": "loading_efficiency_pct", "definition_given": null, "value": 22.6, "particle_size_nm": null, "surface_chemistry": "HS-PEG-NH2 amine functionalization, HB and cRGD grafted", "evidence": "the HB loading efficiency arrived at about 22.6%"}
+  ],
+  "notes": "37.11 nm for AuNRs is not labelled length/width in text; assigned to rod_length_nm as ambiguous (TEM, Figure 3A). Loading efficiency 22.6% was at mHB/mAuNRs = 70%."
+}

@@ -1,0 +1,27 @@
+{
+  "doi": "10.3762/bjnano.6.209",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate added to boiling HAuCl4 (Slot and Geuze procedure)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 20, "concentration_mM": 0.25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4 (0.25·10−3 mol/L) in deionized water"},
+        {"role": "reducer", "name": "sodium citrate dihydrate", "volume_mL": 1, "concentration_mM": 17, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "sodium citrate dehydrate (17·10−3 mol/L) in deionized water"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "20 mL of solution (1) was heated until boiling on a hot plate"},
+      "time_min": {"value": 20, "evidence": "The mixture was then boiled for 20 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 540, "evidence": "a red colloid with a UV absorbance maximum at λ = 540 nm was obtained"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Volumes 20 mL (HAuCl4) and 1 mL (citrate) come from the sentence '20 mL of solution (1)... 1 mL of solution (2)'. The 30-40 nm size refers to AuNPs in the Ppy/AuNP films, not clearly to the colloid, so it is omitted."
+}

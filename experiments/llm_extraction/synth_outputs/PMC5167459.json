@@ -1,0 +1,30 @@
+{
+  "doi": "10.2147/ijn.s113692",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "green synthesis, reduction of HAuCl4 by black ginseng root extract",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "black P. ginseng root extract (5 mL of 100 mL stock)", "volume_mL": 5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Five milliliters from the 100 mL BG stock filtrate was mixed with 25 mL of sterile distilled water"},
+        {"role": "solvent", "name": "sterile distilled water", "volume_mL": 25, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Five milliliters from the 100 mL BG stock filtrate was mixed with 25 mL of sterile distilled water"},
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": null, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "added into their respective mixtures to reach a final concentration of 1 mM"}
+      ],
+      "temperature_C": {"value": 90, "evidence": "the optimal temperature for the synthesis of nanoparticles was 90°C"},
+      "time_min": {"value": 25, "evidence": "was completed in 25 minutes (Figure 1C)"},
+      "pH": null,
+      "product": {
+        "shape": "other",
+        "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 273.4, "evidence": "The Z-average size of BG-AuNps was 273.40 nm with a PDI value of 0.13"},
+        "zeta_mV": null,
+        "spr_nm": {"value": 548, "evidence": "major absorption peaks at 548 and 412 nm of BG-AuNps"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Shape is icosahedral per FE-TEM (recorded as other). Crystallite size of 5 nm is from the Debye-Scherrer equation, not TEM, so tem_diameter_nm is left null. Silver nanoparticle synthesis in the same paper is ignored. Reaction also occurs slowly at room temperature (23 C); 90 C taken as the optimal condition. The 25 min figure is the completion time at 90 C."
+}

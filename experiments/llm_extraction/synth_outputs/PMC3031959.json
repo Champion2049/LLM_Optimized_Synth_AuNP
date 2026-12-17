@@ -1,0 +1,28 @@
+{
+  "doi": "10.1007/s00216-010-4419-8",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Brust-Schiffrin",
+      "route_reason": "thiol-protected gold clusters made by NaBH4 reduction in the presence of tiopronin (single-phase MeOH/acetic acid)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "dissolving tiopronin and HAuCl4·3H2O (3:1) into a MeOH/acetic acid solution (6:1)"},
+        {"role": "stabilizer", "name": "tiopronin", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "dissolving tiopronin and HAuCl4·3H2O (3:1) into a MeOH/acetic acid solution (6:1)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "NaBH4 was then added in 10× molar excess of gold"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 60, "evidence": "Reaction product was stirred for 1 h"},
+      "pH": {"value": 1, "evidence": "the pH was lowered to 1 with concentrated HCl"},
+      "product": {
+        "shape": "cluster",
+        "tem_diameter_nm": {"value": 2.6, "sd": 0.6, "evidence": "MPCs used in the following experiments had an average diameter of 2.6 ± 0.6 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": "peptide (HA/FLAG epitope-PEG-Cys) attachment to gold surface"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Tiopronin:Au 3:1 molar ratio and NaBH4 10x molar excess given only as ratios; no absolute amounts. pH of 1 was set after reaction (for dialysis), not during synthesis. Reaction stirred 30 min then cooled in ice bath before NaBH4 addition. Composition Au544Tiop204."
+}

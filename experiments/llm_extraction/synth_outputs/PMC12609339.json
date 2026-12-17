@@ -1,0 +1,53 @@
+{
+  "doi": "10.3390/ijms262110772",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "green synthesis with Medicago sativa callus extract (genotype Kometa)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 0.6, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "200 mg/L HAuCl4 (≈0.6 mM) was chosen based on earlier studies"},
+        {"role": "reducer", "name": "callus extract", "volume_mL": 100, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "10 mL of each stock solution was added to 100 mL of callus extract"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": {"value": 7.0, "evidence": "The pH of all mixtures was adjusted to 7.0 prior to incubation"},
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null,
+        "zeta_mV": {"value": -16, "evidence": "(HAuCl4: −16 mV, AgNO3: −15 mV)"},
+        "spr_nm": {"value": 534, "evidence": "there was a distinct SPR peak at 534 nm after exposure for 24 and 48 h"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "green synthesis with Medicago sativa callus extract (genotype La Bella Campagnola)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 0.6, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "200 mg/L HAuCl4 (≈0.6 mM) was chosen based on earlier studies"},
+        {"role": "reducer", "name": "callus extract", "volume_mL": 100, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "10 mL of each stock solution was added to 100 mL of callus extract"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": {"value": 7.0, "evidence": "The pH of all mixtures was adjusted to 7.0 prior to incubation"},
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null,
+        "zeta_mV": {"value": -17, "evidence": "(HAuCl4: −17 mV, AgNO3: −16 mV)"},
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Same recipe for both genotypes (10 mL of 200 mg/L HAuCl4 stock into 100 mL extract, mixed 10 min, dark incubation 30 min, then 24 or 48 h exposure). TEM/SEM sizes given only as ranges (10-60 and 10-70 nm); DLS z-average ~1074 nm reflects polydisperse/agglomerated sample and is not recorded. Silver syntheses ignored."
+}

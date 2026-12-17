@@ -1,0 +1,13 @@
+{"doi":"10.1016/j.jpha.2024.100965","syntheses":[
+{"id":"S1","source":"described","route":"Other","route_reason":"ester prodrug THQG used as reducer and capper of HAuCl4 under reflux","uses_seed_from":null,
+"reagents":[
+{"role":"gold","name":"HAuCl4","volume_mL":1.25,"concentration_mM":10,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"1.25 mL of 10 mM HAuCl4 solution was added to 100 mL DI water and refluxed"},
+{"role":"solvent","name":"DI water","volume_mL":100,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"1.25 mL of 10 mM HAuCl4 solution was added to 100 mL DI water and refluxed"},
+{"role":"reducer","name":"THQG ester","volume_mL":0.85,"concentration_mM":null,"concentration_pct_wv":1,"amount_mmol":null,"mass_mg":null,"evidence":"0.85 mL ester solution in DI water (1% solution) was then added and refluxed for another 30 min"}],
+"temperature_C":{"value":null,"boiling_or_reflux":true,"evidence":"1.25 mL of 10 mM HAuCl4 solution was added to 100 mL DI water and refluxed"},
+"time_min":{"value":30,"evidence":"0.85 mL ester solution in DI water (1% solution) was then added and refluxed for another 30 min"},
+"pH":null,
+"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":{"value":533,"evidence":"nanodrug is ≈ 533 nm"}},
+"post_synthesis_modification":null}],
+"drug_loading":[{"drug":"THQG (thymoquinone-gallic acid ester prodrug)","carrier_synthesis_id":"S1","metric":"other","definition_given":null,"value":96.8,"particle_size_nm":null,"surface_chemistry":"prodrug used as reducing and capping agent","evidence":"the calculated drug loading is 96.8%"}],
+"notes":"Sizes in excerpt (XRD 5.634 nm, 148.4 nm labelled under zeta graph, 253.6 nm histogram) have unclear method so omitted from TEM field."}

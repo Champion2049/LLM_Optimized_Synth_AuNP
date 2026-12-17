@@ -1,0 +1,21 @@
+{
+  "doi": "10.3390/s21041420",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich",
+      "route_reason": "citrate reduction of HAuCl4 at boiling",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 20, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of 20 mM HAuCl4·3H2O stock solution"},
+        {"role": "reducer", "name": "sodium citrate trihydrate", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of sodium citrate trihydrate solution (1% w/v in DI-water)"},
+        {"role": "solvent", "name": "DI-water", "volume_mL": 90, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "The 90 mL DI-water"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "heated on a heating plate until it began to boil"},
+      "time_min": null, "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": {"value": 40, "evidence": "The average particle size measured using DLS was 40 nm"}, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Heating 10 to 15 min (range) after citrate addition, so time null. Fibre-coating and MOF steps ignored."
+}

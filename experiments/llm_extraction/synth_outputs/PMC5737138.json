@@ -1,0 +1,27 @@
+{
+  "doi": "10.1038/boneres.2017.51",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "THPC/NaOH reduction of HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "THPC", "volume_mL": 0.012, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "adding 12 μL of 80% THPC solution in 1 mL of water and stirred for 5 min"},
+        {"role": "pH", "name": "NaOH", "volume_mL": 0.05, "concentration_mM": 10000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "50 μL of 10 mol·L−1 NaOH were added to 54 mL of an aqueous solution"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 2, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "and 2 mL of 1 wt% HAuCl4 was added"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 30, "evidence": "The final solution was stirred for another 30 min and stored at 4 °C at least for 24 h."},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "attached to polystyrene template to build magnetic-gold nanoshuttles (MGNS) with DOX loading"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "No AuNP size given in excerpt. DOX loading efficiency mentioned qualitatively only. Stored at 4 C at least 24 h after reaction."
+}

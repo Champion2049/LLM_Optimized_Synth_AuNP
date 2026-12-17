@@ -1,0 +1,45 @@
+{
+  "doi": "10.1021/acsomega.8b00837",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "HAuCl4 on graphene oxide quantum dots reduced with sodium citrate under sonication",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "stabilizer", "name": "GOQD solution", "volume_mL": 0.1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "The GOQD and rGOQD solutions (0.1 mL) were mixed with 0.1 mL of HAuCl4"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.1, "concentration_mM": 0.3, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.1 mL of HAuCl4 of different concentrations: 0.3, 0.6, 0.9, 1.2, and 1.5 mM"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 0.1, "concentration_mM": 0.1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a 0.1 mL sodium citrate solution (0.1 mM) was added as the reducing agent"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 540, "evidence": "a broad and intense band was observed at approximately 540 nm"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "cited",
+      "route": "Turkevich",
+      "route_reason": "traditional sodium citrate procedure, recipe not given",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 13, "sd": null, "evidence": "13 nm AuNPs were synthetized following the traditional sodium citrate procedure"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S1 is the GOQD-Au recipe with HAuCl4 varied 0.3 to 1.5 mM (also done on rGOQD); recorded at 0.3 mM, the concentration used for the characterised GOQD-Au sample. The 540 nm band applies to both substrates and several concentrations. GOQD-Au particles were bimodal, mainly 9 nm and 35 nm (text: 'in an average of 9 and 35 nm'), so no single TEM diameter is recorded. Agitation 15 min then 5 min sonication after citrate; stages not summed."
+}

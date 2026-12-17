@@ -1,0 +1,262 @@
+{
+ "doi": "10.2147/ijn.s224805",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "NaBH4 reduction of HAuCl4 in presence of Gd salt and PEG diacid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "other",
+     "name": "Gd solution",
+     "volume_mL": 10,
+     "concentration_mM": 0.86,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of Gd solution (0.86mM) was mixed with 20 mL of 0.0001M aqueous HAuCl4 solution"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 20,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 mL of 0.0001M aqueous HAuCl4 solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "polyethylene glycol 600 diacid",
+     "volume_mL": 0.25,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "250 µL of polyethylene glycol 600 diacid (PEG) was added under stirring for 5 mins"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 1.2,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.2 mL of NaBH4 (0.01 M) was added dropwise followed by rapid stirring and kept without agitation for 2 hrs"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 120,
+    "evidence": "kept without agitation for 2 hrs"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": 1,
+     "evidence": "a metal core of diameter around 20 ± 1 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 100,
+     "evidence": "hydrodynamic diameter of 100, 45 and 64 nm, for, respectively, NP1, NP2 and NP3"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 560,
+     "evidence": "NP1 (red line Figure 3A) shows a plasmon peak at 560 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "NaBH4 reduction as NP1 with added collagen",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "other",
+     "name": "Gd solution",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of Gd solution was mixed with 20 mL of 0.0001M aqueous HAuCl4 solution for 10 mins"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 20,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 mL of 0.0001M aqueous HAuCl4 solution for 10 mins"
+    },
+    {
+     "role": "stabilizer",
+     "name": "polyethylene glycol 600 diacid",
+     "volume_mL": 0.25,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "250 µL of polyethylene glycol 600 diacid (PEG) was added under stirring for 5 mins"
+    },
+    {
+     "role": "stabilizer",
+     "name": "collagen type I",
+     "volume_mL": 0.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "500 µL of collagen (COL)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 1.2,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.2 mL of NaBH4 (0.01M) was added dropwise followed by rapid stirring and kept without agitation for 2 hrs"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 120,
+    "evidence": "kept without agitation for 2 hrs"
+   },
+   "pH": null,
+   "product": {
+    "shape": "other",
+    "tem_diameter_nm": {
+     "value": 40,
+     "sd": 2,
+     "evidence": "diameter around 40 ± 2 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 45,
+     "evidence": "hydrodynamic diameter of 100, 45 and 64 nm, for, respectively, NP1, NP2 and NP3"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 534,
+     "evidence": "A shift and a strong decrease of the plasmon peak to 534 nm for NP2 and 555 nm for NP3"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "NaBH4 reduction as NP2 with added chitosan",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "other",
+     "name": "Gd solution",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of Gd solution was mixed with 20 mL of 0.0001M aqueous HAuCl4 solution for 10 mins"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 20,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 mL of 0.0001M aqueous HAuCl4 solution for 10 mins"
+    },
+    {
+     "role": "stabilizer",
+     "name": "polyethylene glycol 600 diacid",
+     "volume_mL": 0.25,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "250 µL of polyethylene glycol 600 diacid (PEG) was added under stirring for 5 mins"
+    },
+    {
+     "role": "stabilizer",
+     "name": "collagen type I",
+     "volume_mL": 0.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "500 µL of collagen and 1 mL of CHIT solutions"
+    },
+    {
+     "role": "stabilizer",
+     "name": "chitosan",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "500 µL of collagen and 1 mL of CHIT solutions"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3 mL (and/or 1.2 mL) of NaBH4 (0.01 M) was added dropwise"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 120,
+    "evidence": "kept without agitation for 2 hrs"
+   },
+   "pH": null,
+   "product": {
+    "shape": "other",
+    "tem_diameter_nm": {
+     "value": 60,
+     "sd": 2,
+     "evidence": "diameter around 60 ± 2 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 64,
+     "evidence": "hydrodynamic diameter of 100, 45 and 64 nm, for, respectively, NP1, NP2 and NP3"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 555,
+     "evidence": "A shift and a strong decrease of the plasmon peak to 534 nm for NP2 and 555 nm for NP3"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Au-Gd particles (Gd@AuNPs) with PEG/collagen/chitosan shells. Later text also gives core sizes 19, 40, 60 nm; the TEM values 20 +/- 1, 40 +/- 2, 60 +/- 2 nm are used. NP2 text has an incomplete '1 mL' addition; NaBH4 for NP3 is '3 mL (and/or 1.2 mL)' so volume left null; NP2/NP3 Gd concentration not restated. NP2 described polyhedral-like, NP3 snowflake-like (shape other); NP1 shape not named. Hydrodynamic values 100, 45, 64 nm are from one sentence listing NP1, NP2, NP3 respectively."
+}

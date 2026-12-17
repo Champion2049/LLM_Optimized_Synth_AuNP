@@ -1,0 +1,37 @@
+{
+  "doi": "10.5599/admet.2079",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "pulsed laser ablation of gold plate in water",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 44.77, "sd": 0.264, "evidence": "monodisperse AuNPs were observed with an average diameter of 44.77 ± 0.264 nm"},
+        "zeta_mV": {"value": -38.5, "sd": 12.1, "evidence": "average surface of -38.5 ± 12.1 mV"},
+        "spr_nm": {"value": 520, "evidence": "with a prominent absorbance peak at 520 nm"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "commercial",
+      "route": "Other",
+      "route_reason": "commercial AuNPs used for comparison",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Laser ablation, 30.000 shots (1064 nm, 60 mJ); no chemical reagents. TEM sizes only as ranges (5-15 nm, some >25 nm)."
+}

@@ -1,0 +1,77 @@
+{
+  "doi": "10.1021/acsomega.0c01192",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "cited",
+      "route": "Other",
+      "route_reason": "COOH-terminated PEG-coated AuNPs prepared as previously described",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 13, "sd": 2, "evidence": "displays a spherical pegylated gold nanoparticle (i.e., control) with a diameter of 13 ± 2 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 523, "evidence": "PEG-AuNPs showed a surface plasmon band at 523 nm"}
+      },
+      "post_synthesis_modification": "PEG diacid coating"
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "aptamer/HAuCl4/PEG diacid chelation (Method IN); reducer not stated",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "other", "name": "SOD 4 aptamer", "volume_mL": 0.05, "concentration_mM": 0.01, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "the SOD 4 aptamer (50 μL of APT 10 μM; PBS pH 9) (APT)"},
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 5, "concentration_mM": 0.26, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "gold salt (HAuCl4·3H2O) (5 mL, 2.6 × 10–4 M)"},
+        {"role": "stabilizer", "name": "PEG diacid", "volume_mL": 0.05, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "and 50 μL of PEG diacid (PEG) (1 mM)"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "other",
+        "tem_diameter_nm": {"value": 27, "sd": 2, "evidence": "show a popcorn shape, stuck in a shell of PEG, with a diameter of 27 ± 2 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 525, "evidence": "525 nm (for APT IN PEG-AuNPs)"}
+      },
+      "post_synthesis_modification": "aptamer chelated in (APT IN PEG-AuNPs)"
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "aptamer conjugated onto PEG-AuNPs by EDC/NHS (Method ON)",
+      "uses_seed_from": "S1",
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "other",
+        "tem_diameter_nm": {"value": 17, "sd": 3, "evidence": "formed as spherical agglomerates of nanoparticles of 17 ± 3 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 535, "evidence": "the plasmon band is red-shifted to 535 nm"}
+      },
+      "post_synthesis_modification": "aptamer on PEG-AuNPs via EDC/NHS (APT ON PEG-AuNPs)"
+    }
+  ],
+  "drug_loading": [
+    {"drug": "SOD 4 aptamer",
+     "carrier_synthesis_id": null,
+     "metric": "loading_efficiency_pct",
+     "definition_given": null,
+     "value": 86,
+     "particle_size_nm": null,
+     "surface_chemistry": "aptamer on PEG diacid AuNPs",
+     "evidence": "The loading efficiency was calculated to be 86% with 8.4 μg present in 2.4 × 10–8 mol of NPs."}
+  ],
+  "notes": "Aptamer is a sensing ligand, not a drug; included only because a loading efficiency is stated (carrier ON vs IN not specified). S1 PEG-AuNP recipe only cited. Reducer for Method IN not stated."
+}

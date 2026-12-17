@@ -1,0 +1,63 @@
+{
+  "doi": "10.1038/s41467-018-03473-9",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "boiling HAuCl4 with sodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 300, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 1.5, "mass_mg": null,
+         "evidence": "Fresh stock of 1.5 mmol of HAuCl4 was dissolved in 300 ml deionized (DI) water and boiled to reflux for 30 min."},
+        {"role": "reducer", "name": "sodium citrate tribasic dihydrate", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 4.5, "mass_mg": null,
+         "evidence": "Then, 4.5 mmol of sodium citrate tribasic dehydrate was quickly added with vigorous stirring."}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "Fresh stock of 1.5 mmol of HAuCl4 was dissolved in 300 ml deionized (DI) water and boiled to reflux for 30 min."},
+      "time_min": {"value": 10, "evidence": "The mixture was boiled for 10 min and then cooled for 30 min at room temperature."},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 16.1, "sd": 2.2, "evidence": "a spherical morphology with 16.1±2.2 nm diameter"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 520, "evidence": "Seed GNPs exhibited their peak absorbance at 520 nm"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "surfactant-free seed-mediated growth of nano-spikes with AgNO3 and ascorbic acid",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "seed", "name": "citrate-stabilized seed GNPs", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "10 ml of citrate-stabilized seed GNPs were diluted in 300 ml DI water"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.06, "mass_mg": null,
+         "evidence": "60 μmol of HAuCl4, 300 μl of 1 M HCl, 9 μmol of AgNO3, 120 μmol of L-ascorbic acid, and 3 μmol of poly(ethylene glycol) methyl ether thiol"},
+        {"role": "pH", "name": "HCl", "volume_mL": 0.3, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "60 μmol of HAuCl4, 300 μl of 1 M HCl, 9 μmol of AgNO3, 120 μmol of L-ascorbic acid, and 3 μmol of poly(ethylene glycol) methyl ether thiol"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.009, "mass_mg": null,
+         "evidence": "60 μmol of HAuCl4, 300 μl of 1 M HCl, 9 μmol of AgNO3, 120 μmol of L-ascorbic acid, and 3 μmol of poly(ethylene glycol) methyl ether thiol"},
+        {"role": "reducer", "name": "L-ascorbic acid", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.12, "mass_mg": null,
+         "evidence": "60 μmol of HAuCl4, 300 μl of 1 M HCl, 9 μmol of AgNO3, 120 μmol of L-ascorbic acid, and 3 μmol of poly(ethylene glycol) methyl ether thiol"},
+        {"role": "stabilizer", "name": "poly(ethylene glycol) methyl ether thiol", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.003, "mass_mg": null,
+         "evidence": "60 μmol of HAuCl4, 300 μl of 1 M HCl, 9 μmol of AgNO3, 120 μmol of L-ascorbic acid, and 3 μmol of poly(ethylene glycol) methyl ether thiol"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 120, "evidence": "were added in a similar manner and allowed to react for another 2 h"},
+      "pH": null,
+      "product": {
+        "shape": "star",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 55, "evidence": "from 55 ± 18 nm for bare SGNPs"},
+        "zeta_mV": null,
+        "spr_nm": {"value": 775, "evidence": "with the peak absorbance at ~775 nm"}
+      },
+      "post_synthesis_modification": "PEG-thiol passivation; later coated with polydopamine (PDA)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "SGNPs are nano-spiky particles (shape 'star'). Small-scale SGNP series (50-5000 uL seed, 4 umol HAuCl4) not recorded separately; S2 is the large-scale PDA-study recipe. Reaction at room temperature."
+}

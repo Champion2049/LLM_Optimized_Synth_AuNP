@@ -1,0 +1,45 @@
+{
+  "doi": "10.3389/fbioe.2022.1074083",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "UV photoreduction of AuCl4- adsorbed on TiO2 nanotubes",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "immersed in the HAuCl4 solution (10 mg/ml) with pH of 9–10 for 16 h"
+        }
+      ],
+      "temperature_C": null,
+      "time_min": {
+        "value": 30,
+        "evidence": "8 cm for 30 min was the fixed distance between the lamps and samples"
+      },
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {
+          "value": 20,
+          "evidence": "AuNPs with good morphology were observed on the tube surface with a shape of 20 nm"
+        },
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "AuNPs formed on TiO2 nanotube surface; time is the UV exposure per cycle (cycle repeated 1-3 times), pH given as range 9-10 so null. Size by SEM, stated loosely as 'a shape of 20 nm'."
+}

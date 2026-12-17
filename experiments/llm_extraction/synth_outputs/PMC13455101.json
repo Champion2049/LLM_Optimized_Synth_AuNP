@@ -1,0 +1,32 @@
+{"doi":"10.1021/acs.jpca.6c01457","syntheses":[
+{"id":"S1","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB/NaBH4 seed solution","uses_seed_from":null,
+"reagents":[
+{"role":"surfactant","name":"CTAB","volume_mL":5,"concentration_mM":200,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":346.6,"evidence":"dissolving 346.6 mg CTAB (0.2 M) in 5 mL of warm Milli-Q water"},
+{"role":"gold","name":"HAuCl4","volume_mL":5,"concentration_mM":0.5,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"mixed with 5 mL of 0.5 mM HAuCl4"},
+{"role":"reducer","name":"NaBH4","volume_mL":0.6,"concentration_mM":10,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"600 μL of fresh-prepared NaBH4 (10 mM) was rapidly injected"}],
+"temperature_C":{"value":30,"evidence":"After cooling to 30 °C, the solution was mixed with 5 mL of 0.5 mM HAuCl4"},
+"time_min":null,"pH":null,
+"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":null},
+{"id":"S2","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB/sodium salicylate growth solution with AgNO3 and ascorbic acid, seeded","uses_seed_from":"S1",
+"reagents":[
+{"role":"surfactant","name":"CTAB","volume_mL":25,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":900,"evidence":"dissolving 0.9 g CTAB and 80 mg sodium salicylate in 25 mL warm Milli-Q water"},
+{"role":"shape_director","name":"sodium salicylate","volume_mL":null,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":80,"evidence":"dissolving 0.9 g CTAB and 80 mg sodium salicylate in 25 mL warm Milli-Q water"},
+{"role":"shape_director","name":"AgNO3","volume_mL":0.6,"concentration_mM":4,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"600 μL of fresh 4 mM AgNO3 aqueous solution was added"},
+{"role":"gold","name":"HAuCl4","volume_mL":25,"concentration_mM":1,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"25 mL of 1 mM HAuCl4 aqueous solution was introduced"},
+{"role":"reducer","name":"ascorbic acid","volume_mL":0.1,"concentration_mM":64,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"100 μL of 0.064 M ascorbic acid (AA) was added under vigorous stirring"},
+{"role":"seed","name":"seed solution","volume_mL":0.08,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"80 μL of the seed solution was injected"}],
+"temperature_C":{"value":30,"evidence":"the solution was left undisturbed at 30 °C overnight to facilitate the formation of Au NRs"},
+"time_min":null,"pH":null,
+"product":{"shape":"rod","tem_diameter_nm":null,"rod_length_nm":{"value":39.4,"sd":2.4,"evidence":"a length of l c(Au NRs) = 39.4 ± 2.4 nm"},"rod_width_nm":{"value":20.2,"sd":1.5,"evidence":"average diameter of d c(Au NRs) = 20.2 ± 1.5 nm"},"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":{"value":605,"evidence":"longitudinal (LSPRL) peaks at 520 and 605 nm, respectively"}},
+"post_synthesis_modification":"SiO2 shell (Au NR@SiO2, thickness 1.9 ± 0.3 nm)"},
+{"id":"S3","source":"described","route":"Other","route_reason":"glutathione-capped gold nanoclusters by HAuCl4 reduction with GSH under reflux","uses_seed_from":null,
+"reagents":[
+{"role":"gold","name":"HAuCl4","volume_mL":8,"concentration_mM":25,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"8 mL of 25 mM HAuCl4 aqueous solution, 89 mL Milli-Q water, and 3 mL of 100 mM GSH aqueous solution were combined"},
+{"role":"stabilizer","name":"glutathione (GSH)","volume_mL":3,"concentration_mM":100,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"8 mL of 25 mM HAuCl4 aqueous solution, 89 mL Milli-Q water, and 3 mL of 100 mM GSH aqueous solution were combined"}],
+"temperature_C":{"value":null,"boiling_or_reflux":true,"evidence":"stirred at 700 rpm (70–75 °C) under reflux for 24 h"},
+"time_min":{"value":1440,"evidence":"stirred at 700 rpm (70–75 °C) under reflux for 24 h"},
+"pH":null,
+"product":{"shape":"cluster","tem_diameter_nm":{"value":1.9,"sd":0.1,"evidence":"the Au NCs exhibit a core diameter of d c(Au NCs) = 1.9 ± 0.1 nm"},"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":null}],
+"drug_loading":[],"notes":"Reflux temperature given as range 70-75 C so value left null. Au NC core size from TEM (Figure S3) per text."}

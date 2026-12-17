@@ -1,0 +1,32 @@
+{
+  "doi": "10.3389/fcimb.2026.1994583",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "modified Turkevich, boiling HAuCl4 with trisodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.25, "concentration_mM": null, "concentration_pct_wv": 4, "amount_mmol": null, "mass_mg": null,
+         "evidence": "250 µL of 4% HAuCl4 was added to 100 mL of deionized water and heated to reflux"},
+        {"role": "solvent", "name": "deionized water", "volume_mL": 100, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "250 µL of 4% HAuCl4 was added to 100 mL of deionized water and heated to reflux"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 1.5, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "1.5 mL of 1% trisodium citrate solution was rapidly injected"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "250 µL of 4% HAuCl4 was added to 100 mL of deionized water and heated to reflux"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 21, "sd": null, "evidence": "uniformly distributed nanoparticles with an average core diameter of approximately 21 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 522, "evidence": "SPR absorption maximum at 522 nm"}
+      },
+      "post_synthesis_modification": "streptavidin coating, then biotinylated antibody probes"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Other sections report SPR of 517 nm for a different batch; the 522 nm value is from the synthesis characterization section. No heating time stated."
+}

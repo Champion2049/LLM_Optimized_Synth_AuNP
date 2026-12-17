@@ -1,0 +1,32 @@
+{
+  "doi": "10.1016/j.heliyon.2023.e21698",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "green synthesis with Teak leaf extract as reductant",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4.H2O", "volume_mL": null, "concentration_mM": 0.29, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Therefore, the concentration of Au3+ was 2.9 × 10−4 M"},
+        {"role": "reducer", "name": "Teak leaf extract", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": 4, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Teak extracts at a concentration of 4 % (w/v) were added at room temperature"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 59, "evidence": "The AuNPs provided an overall z-average size of 59 nm"},
+        "zeta_mV": null,
+        "spr_nm": {"value": 546, "evidence": "detected at an absorbance of 546 and 420 nm, respectively"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Au3+ concentration is the final diluted concentration (10 mL). TEM size only given as ranges (10-22 nm, 10-60 nm), so no single TEM value. Silver synthesis ignored. Reaction at room temperature."
+}

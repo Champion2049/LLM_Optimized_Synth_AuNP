@@ -1,0 +1,82 @@
+{
+  "doi": "10.3390/jfb13030087",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "silk fibroin reduces and stabilizes Au3+ at alkaline pH with Gd3+",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 5,
+          "concentration_mM": 2,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "HAuCl4·4H2O solution (2 mM, 5 mL) was added into the SF aqueous solution (3.125 mg/mL, 2 mL)"
+        },
+        {
+          "role": "reducer",
+          "name": "silk fibroin",
+          "volume_mL": 2,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "HAuCl4·4H2O solution (2 mM, 5 mL) was added into the SF aqueous solution (3.125 mg/mL, 2 mL)"
+        },
+        {
+          "role": "pH",
+          "name": "NaOH",
+          "volume_mL": null,
+          "concentration_mM": 1000,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "NaOH solution (1 M) was used to adjust the pH to 9–10"
+        },
+        {
+          "role": "other",
+          "name": "GdCl3",
+          "volume_mL": 0.08,
+          "concentration_mM": 29.9,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "GdCl3·6H2O solution (29.9 mM, 80 μL) was slowly added to the mixed solution"
+        }
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {
+          "value": 53.88,
+          "sd": 1.81,
+          "evidence": "a regular sphere with an average diameter of 53.88 ± 1.81 nm"
+        },
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {
+          "value": 162.0,
+          "evidence": "Its hydrodynamic diameter detected by dynamic light scattering (DLS) was 162.0 ± 42.69 nm"
+        },
+        "zeta_mV": {
+          "value": -26.6,
+          "evidence": "The Zeta potential on the surface of Gd:AuNPs@SF was −26.6 ± 1.33 mV"
+        },
+        "spr_nm": {
+          "value": 535,
+          "evidence": "Gd:AuNPs@SF had a characteristic absorption of AuNPs at 535 nm"
+        }
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "pH given as range 9-10 and time as 6-8 h at room temperature, so pH, temperature and time left null. Particle is Gd-doped, SF-coated."
+}

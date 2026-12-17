@@ -1,6 +1,11 @@
 import os
 import sys
 
+# PIL is imported eagerly, before Streamlit may route through a page that loads TensorFlow.
+# Once TensorFlow is in the process, PIL's own lazy imports can fail with
+# "module 'collections' has no attribute 'abc'", which took down st.image below.
+from PIL import Image  # noqa: F401
+
 import streamlit as st
 
 sys.path.append(os.path.dirname(os.path.abspath(__file__)))
@@ -29,11 +34,20 @@ if os.path.exists("gold_nanoparticle.jpg"):
 theme.section_title("Overview")
 st.markdown(
     "A trained regression model predicts the key properties of a gold-nanoparticle "
-    "synthesis from its reaction parameters. Each predicted property is then scored against "
-    "validated suitability ranges, and every property that falls outside its range is mapped "
-    "to a **pre-validated optimization recommendation**, indexed by *(synthesis method, "
-    "property, direction of deviation)* and accompanied by a one-line mechanistic "
-    "justification that can be checked against the literature."
+    "synthesis from the five parameters a chemist sets before the reaction: reducer, "
+    "stabilizer, temperature, time and pH. Every prediction carries a calibrated interval. "
+    "Each predicted property is then scored against suitability ranges fitted to the data, "
+    "and every property that falls outside its range is mapped to a **pre-validated "
+    "optimization recommendation**, indexed by *(synthesis method, property, direction of "
+    "deviation)* and accompanied by a one-line mechanistic justification that can be checked "
+    "against the literature."
+)
+st.info(
+    "This is a research prototype. Its models are trained on a simulated dataset, and tests "
+    "on published syntheses show the predictions do not transfer to real ones; the rule table "
+    "has not been signed off by a chemist. Use it to explore the workflow, not to plan a "
+    "synthesis.",
+    icon=":material/science:",
 )
 
 # --- What it covers -----------------------------------------------------------

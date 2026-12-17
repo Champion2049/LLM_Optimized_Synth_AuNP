@@ -1,0 +1,47 @@
+{
+  "doi": "10.3390/polym18111375",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "in situ NaBH4 reduction of Au(III) sorbed in a polymethacrylate plate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4 (immobilised into PMM plates)", "volume_mL": 15, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "60 PMM plates were stirred with 15 mL of the solution on a rotator for 5 min"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "A 1% NaBH4 solution (reduction time 1 min)"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 1, "evidence": "A 1% NaBH4 solution (reduction time 1 min)"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 530, "evidence": "with an absorption maximum at 530 nm"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "in situ ascorbic acid reduction of Au(III) sorbed in a polymethacrylate plate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4 (immobilised into PMM plates)", "volume_mL": 15, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "60 PMM plates were stirred with 15 mL of the solution on a rotator for 5 min"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": 5, "amount_mmol": null, "mass_mg": null, "evidence": "a 5% ascorbic acid solution (reduction time 5 min)"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 5, "evidence": "a 5% ascorbic acid solution (reduction time 5 min)"},
+      "pH": null,
+      "product": {
+        "shape": "other",
+        "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 580, "evidence": "bathochromic shift in the plasmon resonance to 580 nm"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Au nanoparticles formed inside a PMM polymer plate; HAuCl4 given as 2.5-25.0 mg/L (mass concentration, not recorded). Reduction occurs at room temperature (no number). S2 particles described as anisotropic branched structures (shape other). No measured core diameters; the 10-20 nm statement is a general literature remark."
+}

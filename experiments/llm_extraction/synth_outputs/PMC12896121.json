@@ -1,0 +1,19 @@
+{"doi":"10.1039/d5nr05035a","syntheses":[
+{"id":"S1","source":"described","route":"Turkevich","route_reason":"citrate reduction in boiling solution, ~15 nm seeds","uses_seed_from":null,
+"reagents":[
+{"role":"gold","name":"HAuCl4·3H2O","volume_mL":null,"concentration_mM":0.5,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"by boiling a 0.5 mM solution of gold salt"},
+{"role":"reducer","name":"sodium citrate","volume_mL":null,"concentration_mM":1.5,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"in a 1.5 mM sodium citrate solution"}],
+"temperature_C":{"value":null,"boiling_or_reflux":true,"evidence":"by boiling a 0.5 mM solution of gold salt"},
+"time_min":null,"pH":null,
+"product":{"shape":null,"tem_diameter_nm":{"value":15,"sd":null,"evidence":"15 nm AuNPs, which served as seeds, were synthesized by boiling"},"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":null},
+{"id":"S2","source":"described","route":"Seed-Mediated (spheres)","route_reason":"citrate seeds grown with hydroxylamine (Brown et al. method)","uses_seed_from":"S1",
+"reagents":[
+{"role":"gold","name":"HAuCl4","volume_mL":null,"concentration_mM":0.25,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"a reaction mixture consisting of 0.25 mM gold salt, 15 nm gold seed particles (0.0125 mM), and 0.5 mM sodium citrate"},
+{"role":"seed","name":"15 nm gold seeds","volume_mL":null,"concentration_mM":0.0125,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"a reaction mixture consisting of 0.25 mM gold salt, 15 nm gold seed particles (0.0125 mM), and 0.5 mM sodium citrate"},
+{"role":"stabilizer","name":"sodium citrate","volume_mL":null,"concentration_mM":0.5,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"a reaction mixture consisting of 0.25 mM gold salt, 15 nm gold seed particles (0.0125 mM), and 0.5 mM sodium citrate"},
+{"role":"reducer","name":"hydroxylamine hydrochloride","volume_mL":1.34,"concentration_mM":220,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"1.34 mL of 0.22 M hydroxylamine hydrochloride"}],
+"temperature_C":null,"time_min":null,"pH":null,
+"product":{"shape":"sphere","tem_diameter_nm":{"value":41,"sd":4,"evidence":"revealed well-dispersed spherical particles with a uniform size distribution, resulting in a core diameter of 41 ± 4 nm"},"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":{"value":115,"evidence":"with a hydrodynamic diameter of 115 ± 7 nm"},"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":null}],
+"drug_loading":[],"notes":"Hydrodynamic size measured in supplemented cell culture media. Silica and PET nanoparticles ignored."}

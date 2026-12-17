@@ -1,0 +1,56 @@
+{
+  "doi": "10.3390/nano11092296",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other",
+      "route_reason": "HAuCl4 reduced by formaldehyde with dodecylamine, capped with dodecanethiol in cyclohexane",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 mL of an aqueous solution of HAuCl4 (1 g of HAuCl4 in 250 mL H2O)"},
+        {"role": "stabilizer", "name": "dodecanethiol", "volume_mL": 0.5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.5 mL of the dodecanethiol was added"},
+        {"role": "surfactant", "name": "dodecylamine", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 750, "evidence": "A 0.75 g amount of dodecylamine was dispersed in 25 mL of cyclohexane"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 40, "evidence": "was added under vigorous stirring and left for 40 min"},
+      "pH": null,
+      "product": {"shape": "sphere", "tem_diameter_nm": {"value": 4, "sd": null, "evidence": "Au NSs (∅ = 4 nm, Figure 1b)"}, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "dodecanethiol and ligand L mixed monolayer"
+    },
+    {
+      "id": "S2", "source": "described", "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/decanol seeds reduced with NaBH4 and ascorbic acid",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.2, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "200 μL of 50 mM HAuCl4"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.1, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "100 μL of 100 mM ascorbic acid"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 20, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "20 mL of 50 mM CTAB and 13.5 mM decanol solution"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.8, "concentration_mM": 20, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "800 μL of freshly prepared 20 mM NaBH4"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 60, "evidence": "The seeds solution was left for 60 min"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3", "source": "described", "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/decanol seeded growth with AgNO3, HCl and ascorbic acid",
+      "uses_seed_from": "S2",
+      "reagents": [
+        {"role": "seed", "name": "seed solution (S2)", "volume_mL": 18, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "18 mL of seeds solution was added under vigorous stirring"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 300, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "300 mL of 50 mM CTAB and 13.5 mM decanol solution"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 2.4, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "2.4 mL of 10 mM AgNO3"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 3, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "3 mL of 50 mM HAuCl4"},
+        {"role": "pH", "name": "HCl", "volume_mL": 21, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "21 mL of 1 M HCl"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 3.9, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "3.9 mL of 100 mM ascorbic acid"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null, "rod_length_nm": {"value": 21.7, "sd": null, "evidence": "Au NRs (8.7 × 21.7 nm, Figure 1a)"}, "rod_width_nm": {"value": 8.7, "sd": null, "evidence": "Au NRs (8.7 × 21.7 nm, Figure 1a)"}, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "ligand L and dodecanethiol mixed monolayer"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Left undisturbed for at least 4 h, so time null. 8.7 x 21.7 nm assumed width x length. Size of NR/NS after ligand modification as reported."
+}

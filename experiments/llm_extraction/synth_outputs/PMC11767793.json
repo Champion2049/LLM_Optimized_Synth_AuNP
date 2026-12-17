@@ -1,0 +1,59 @@
+{
+  "doi": "10.3390/nano15020079",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "HAuCl4 reduced by branched PEI at 80 C",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 100, "concentration_mM": 2.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "10 mL of aqueous bPEI25 kDa (10% mass fraction) was added to 100 mL of aqueous HAuCl4 (2.5 mmol/L)"},
+        {"role": "reducer", "name": "branched PEI 25 kDa", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": 10, "amount_mmol": null, "mass_mg": null,
+         "evidence": "10 mL of aqueous bPEI25 kDa (10% mass fraction) was added to 100 mL of aqueous HAuCl4 (2.5 mmol/L)"}
+      ],
+      "temperature_C": {"value": 80, "evidence": "heated up to 80 °C using an oil bath with stirring"},
+      "time_min": {"value": 180, "evidence": "After reaching 80 °C, the reaction mixture was then stirred for an additional 3 h"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 11.5, "sd": 1.8, "evidence": "the TEM revealed the core sizes (DTEM) of the Au-PEI@NIST and Au-PEG-COOH@NIST as 11.5 ± 1.8 nm (Figure 1b) and 14.3 ± 0.9 nm (Figure 1e), respectively"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 25.7, "sd": 0.4, "evidence": "were 25.7 ± 0.4 nm (Figure 1a) and 35.4 ± 0.3 nm (Figure 1d), respectively"},
+        "zeta_mV": null,
+        "spr_nm": {"value": 521, "evidence": "was centered at 521 nm (Figure 1c,f)"}
+      },
+      "post_synthesis_modification": "PEI-capped (purified by ultrafiltration)"
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "refluxing HAuCl4 reduced by sodium citrate, then PEG-thiol",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 100, "concentration_mM": 0.25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "100 mL of aqueous HAuCl4 (0.25 mmol/L) was heated to a reflux."},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 1, "concentration_mM": 120, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "1 mL of aqueous sodium citrate (120 mmol/L) was added and stirred for 30 min"},
+        {"role": "stabilizer", "name": "SH-PEG-COOH 5 kDa", "volume_mL": 1, "concentration_mM": 5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "1 mL of aqueous SH-PEG-COOH (5 mmol/L, molar mass 5 kDa) was added and stirred for an additional 3 h at r.t."}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "100 mL of aqueous HAuCl4 (0.25 mmol/L) was heated to a reflux."},
+      "time_min": {"value": 30, "evidence": "1 mL of aqueous sodium citrate (120 mmol/L) was added and stirred for 30 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 14.3, "sd": 0.9, "evidence": "the TEM revealed the core sizes (DTEM) of the Au-PEI@NIST and Au-PEG-COOH@NIST as 11.5 ± 1.8 nm (Figure 1b) and 14.3 ± 0.9 nm (Figure 1e), respectively"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 35.4, "sd": 0.3, "evidence": "were 25.7 ± 0.4 nm (Figure 1a) and 35.4 ± 0.3 nm (Figure 1d), respectively"},
+        "zeta_mV": null,
+        "spr_nm": {"value": 521, "evidence": "was centered at 521 nm (Figure 1c,f)"}
+      },
+      "post_synthesis_modification": "PEG-COOH coating (SH-PEG-COOH added after citrate step)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "PEI concentration is a 10% mass fraction, stored as pct_wv 10. Commercial Au-PEI and Au-PEG-COOH (C1, C2) are mentioned without recipes or sizes and not recorded. Zeta values are not given numerically in the excerpt."
+}

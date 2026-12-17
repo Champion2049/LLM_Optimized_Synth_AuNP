@@ -1,0 +1,35 @@
+{
+  "doi": "10.1155/tbed/1996713",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "boiling water, chloroauric acid reduced with trisodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "solvent", "name": "pure water", "volume_mL": 200, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "200 mL of pure water was boiled and 2 mL of 1% chloroauric acid was added"},
+        {"role": "gold", "name": "chloroauric acid", "volume_mL": 2, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "200 mL of pure water was boiled and 2 mL of 1% chloroauric acid was added"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 6, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "6 mL of 1% trisodium citrate was added with continuous stirring"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "200 mL of pure water was boiled and 2 mL of 1% chloroauric acid was added"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 20, "sd": null, "evidence": "their average particle size is about 20 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 521, "evidence": "is 521 nm, and the absorbance value is 0.78"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Heating stopped when solution turned burgundy (no time given). Gold-labeled antibody conjugate (20-30 nm, 523 nm) not recorded as separate synthesis."
+}

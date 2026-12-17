@@ -1,0 +1,30 @@
+{
+  "doi": "10.3390/foods15224086",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate added to boiling HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 100, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "First, 100 mL of 1 mM HAuCl4 was heated to boiling while stirring"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 10, "concentration_mM": 38.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Then, 10 mL of 38.8 mM trisodium citrate was added"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "100 mL of 1 mM HAuCl4 was heated to boiling while stirring"},
+      "time_min": {"value": 10, "evidence": "the mixture was vigorously stirred and heated for 10 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 13.6, "sd": null, "evidence": "The average size of the AuNPs was calculated to be 13.6 nm based on TEM images"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 18.7, "evidence": "The hydrodynamic size measured by a Zetasizer was 18.7 nm"},
+        "zeta_mV": null,
+        "spr_nm": {"value": 520, "evidence": "the AuNPs had a characteristic absorption peak at 520 nm"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Method attributed to a reference; recipe described in text. After heating, stirred a further 15 min off heat, not counted in time_min."
+}

@@ -1,0 +1,29 @@
+{
+  "doi": "10.3109/09553002.2016.1145360",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "reflux HAuCl4 with trisodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 200, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 80,
+         "evidence": "80 mg HAuCl4 was dissolved in 200 ml of water and heated to reflux"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 20, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 228,
+         "evidence": "Then 228 mg trisodium citrate (Sigma-Aldrich, Dorset, UK) dissolved in 20 ml of water was added"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "80 mg HAuCl4 was dissolved in 200 ml of water and heated to reflux"},
+      "time_min": {"value": 20, "evidence": "the resulting solution was continuously refluxed for 20 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 14, "sd": 2, "evidence": "Au NP (14 ± 2 nm) were synthesized by citrate reduction"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": "DTPA-EGF attached via Au-S bond"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Size method not stated explicitly in the synthesis paragraph (14 +/- 2 nm). EGF attachment numbers (up to 78 per Au NP) concern a targeting ligand, not a drug, so not recorded as drug loading. Volume of HAuCl4 solution is 200 mL of water."
+}

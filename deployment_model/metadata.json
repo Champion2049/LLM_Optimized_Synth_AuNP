@@ -1,0 +1,107 @@
+{
+  "dataset": "aunp_synthesis_realistic_v2.csv",
+  "input_features": [
+    "Reducer",
+    "Stabilizer",
+    "Temperature_C",
+    "Time_min",
+    "pH"
+  ],
+  "numeric_features": [
+    "Temperature_C",
+    "Time_min",
+    "pH"
+  ],
+  "categorical_features": [
+    "Reducer",
+    "Stabilizer"
+  ],
+  "regression_targets": [
+    "Particle_Size_nm",
+    "Particle_Width_nm",
+    "Drug_Loading_Efficiency",
+    "Targeting_Efficiency",
+    "Cytotoxicity"
+  ],
+  "class_target": "Successful_Treatment",
+  "n_fit": 13600,
+  "n_cal": 2400,
+  "n_test": 4000,
+  "alpha": 0.1,
+  "mc_passes": 100,
+  "conformal_q": {
+    "Particle_Size_nm": 1.6635,
+    "Particle_Width_nm": 1.6356,
+    "Drug_Loading_Efficiency": 6.1341,
+    "Targeting_Efficiency": 6.7531,
+    "Cytotoxicity": 1.626
+  },
+  "calibrated_coverage_test": {
+    "Particle_Size_nm": 0.893,
+    "Particle_Width_nm": 0.894,
+    "Drug_Loading_Efficiency": 0.897,
+    "Targeting_Efficiency": 0.908,
+    "Cytotoxicity": 0.905
+  },
+  "test_r2": {
+    "Particle_Size_nm": 0.972,
+    "Particle_Width_nm": 0.929,
+    "Drug_Loading_Efficiency": 0.712,
+    "Targeting_Efficiency": 0.658,
+    "Cytotoxicity": 0.975
+  },
+  "test_f1": 0.833,
+  "suitability_windows_train_split": {
+    "Particle_Size_nm": [
+      2.0,
+      30.6
+    ],
+    "Particle_Width_nm": [
+      2.0,
+      30.4
+    ],
+    "Drug_Loading_Efficiency": [
+      42.3,
+      53.5
+    ],
+    "Targeting_Efficiency": [
+      38.9,
+      59.0
+    ],
+    "Cytotoxicity": [
+      7.1,
+      19.3
+    ]
+  },
+  "categorical_options": {
+    "Reducer": [
+      "NaBH4",
+      "ascorbic_acid",
+      "citrate",
+      "ethylene_glycol"
+    ],
+    "Stabilizer": [
+      "CTAB",
+      "PVP",
+      "TOAB",
+      "citrate"
+    ]
+  },
+  "numeric_ranges": {
+    "Temperature_C": [
+      0.0033760513754477,
+      199.9707853784916,
+      39.95916900347056
+    ],
+    "Time_min": [
+      9.00100683011198,
+      192.69598833649263,
+      32.8697786975759
+    ],
+    "pH": [
+      2.0000384790331576,
+      10.999821583519568,
+      6.972042199712128
+    ]
+  }
+}

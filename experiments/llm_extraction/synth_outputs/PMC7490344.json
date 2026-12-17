@@ -1,0 +1,20 @@
+{
+  "doi": "10.1038/s41467-020-18322-x",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other",
+      "route_reason": "hydrothermal encapsulation of Au in mesoporous carbon, then carbonization",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1.5, "concentration_mM": 24.3, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1.5 mL HAuCl4 (gold concentration in water: 24.3 mmol L"}
+      ],
+      "temperature_C": {"value": 130, "evidence": "heated at 130 °C for 24 h"},
+      "time_min": {"value": 1440, "evidence": "heated at 130 °C for 24 h"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "carbonization at 700 C in N2 within carbon support"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Au particles supported in carbon; sizes 1.6 to 9.0 nm across catalysts made by varying HAuCl4:MPTMS ratio and carbonization temperature (values not given in excerpt), so no single size recorded. Commercial Au/TiO2 etc. are supported catalysts, not recorded."
+}

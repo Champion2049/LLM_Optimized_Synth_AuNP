@@ -1,0 +1,144 @@
+{
+  "doi": "10.1038/s41467-022-30124-x",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Citrate-NaBH4",
+      "route_reason": "citrate plus ice-cold NaBH4 seed",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 20,
+          "concentration_mM": 0.25,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "a 20 mL aqueous solution containing 0.25 mM HAuCl4 and 0.25 mM trisodium citrate was prepared"
+        },
+        {
+          "role": "stabilizer",
+          "name": "trisodium citrate",
+          "volume_mL": 20,
+          "concentration_mM": 0.25,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "a 20 mL aqueous solution containing 0.25 mM HAuCl4 and 0.25 mM trisodium citrate was prepared"
+        },
+        {
+          "role": "reducer",
+          "name": "NaBH4",
+          "volume_mL": 0.6,
+          "concentration_mM": 100,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "freshly prepared ice-cold NaBH4 (0.1 M, 0.6 mL) was added under vigorous stirring"
+        }
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {
+          "value": 4.1,
+          "evidence": "spherical seed AuNPs with an average size of 4.1 nm"
+        },
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {
+          "value": 513,
+          "evidence": "characteristic surface plasmon peak at 513 nm"
+        }
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "enzymatic H2O2 reduction of AuCl4- on seeds",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "AuCl4-",
+          "volume_mL": null,
+          "concentration_mM": 0.6,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "seed AuNP (8 nM), GOx (35 U/mL), glucose (50 mM), and AuCl4- (0.6 mM)"
+        },
+        {
+          "role": "other",
+          "name": "glucose",
+          "volume_mL": null,
+          "concentration_mM": 50,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "seed AuNP (8 nM), GOx (35 U/mL), glucose (50 mM), and AuCl4- (0.6 mM)"
+        },
+        {
+          "role": "seed",
+          "name": "seed AuNP",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "seed AuNP (8 nM), GOx (35 U/mL), glucose (50 mM), and AuCl4- (0.6 mM)"
+        }
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {
+          "value": 11,
+          "evidence": "indicating the formation of larger AuNPs (average size ~ 11 nm)"
+        },
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "cited",
+      "route": "Other",
+      "route_reason": "13 nm citrate AuNPs from literature, recipe not given",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {
+          "value": 13,
+          "evidence": "We first synthesized 13 nm AuNPs capped with citric acid"
+        },
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "ligand exchange with thioctic acid (TA-AuNP)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S2 size (~11 nm) is approximate and not explicitly said to be TEM. S2 solution volume 5.0 mL not assigned to a reagent. Time (4 h seed ageing, 10 min colour change) not a clear total, so null."
+}

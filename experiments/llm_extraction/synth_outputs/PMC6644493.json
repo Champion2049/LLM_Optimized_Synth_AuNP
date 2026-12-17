@@ -1,0 +1,29 @@
+{
+  "doi": "10.1021/acsomega.8b01072",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "porous Pd@Au bimetallic dendritic particles reduced by ascorbic acid with HDPC",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "other", "name": "Na2PdCl4", "volume_mL": 2, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "2 mL of Na2PdCl4 solution (10 mM), 0.5 mL of HAuCl4 aqueous solution (10 mM), and HDPC (0.1 g) were diluted in distilled water (25 mL)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.5, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "2 mL of Na2PdCl4 solution (10 mM), 0.5 mL of HAuCl4 aqueous solution (10 mM), and HDPC (0.1 g) were diluted in distilled water (25 mL)"},
+        {"role": "surfactant", "name": "HDPC", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 100,
+         "evidence": "2 mL of Na2PdCl4 solution (10 mM), 0.5 mL of HAuCl4 aqueous solution (10 mM), and HDPC (0.1 g) were diluted in distilled water (25 mL)"},
+        {"role": "reducer", "name": "ascorbic acid (AA)", "volume_mL": 1.5, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "AA solution (1.5 mL, 0.1 M) was added into the mixture rapidly"}
+      ],
+      "temperature_C": {"value": 35, "evidence": "the above solution was maintained at 35 °C for 3 h"},
+      "time_min": {"value": 180, "evidence": "the above solution was maintained at 35 °C for 3 h"},
+      "pH": null,
+      "product": {"shape": "other", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "conjugated with Concanavalin A (Pd@Au-Con A)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Bimetallic porous Pd@Au dendritic particles (not pure gold); no gold particle size given. Fe3O4@SiO2 synthesis ignored."
+}

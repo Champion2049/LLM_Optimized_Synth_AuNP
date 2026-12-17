@@ -1,0 +1,25 @@
+{
+  "doi": "10.38212/2224-6614.3450",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "HAuCl4 boiled with sodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 15, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Tetrachloroauric acid solution (15 mL, 1 mM) and sodium citrate solution (2 mL, 38.8 mM) were heated and stirred until boiling"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 2, "concentration_mM": 38.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Tetrachloroauric acid solution (15 mL, 1 mM) and sodium citrate solution (2 mL, 38.8 mM) were heated and stirred until boiling"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "were heated and stirred until boiling in a double-necked flask"},
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "thiomalic acid (TMA) capping"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Reported sizes (TEM 25.9 nm, DLS 33.7 nm) are for TMA-Au/AgNP mixtures with silver particles, so not attached to the gold synthesis. Silver synthesis ignored."
+}

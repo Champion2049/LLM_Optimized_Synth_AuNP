@@ -1,0 +1,22 @@
+{
+  "doi": "10.3390/polym14183808",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich",
+      "route_reason": "modified Turkevich with sodium citrate as reducer and stabilizer",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 25, "concentration_mM": null, "concentration_pct_wv": 2, "amount_mmol": null, "mass_mg": null, "evidence": "to create a 2% sodium citrate solution. Then, 25 mL of this solution was added to 100 mL of pure water"},
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 0.034, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "34 μL of hydrogen tetrachloroaurate (III) trihydrate"},
+        {"role": "solvent", "name": "pure water", "volume_mL": 100, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "25 mL of this solution was added to 100 mL of pure water"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "The solution was then heated to the boiling point of water under continuous stirring"},
+      "time_min": {"value": 10, "evidence": "maintained for another 10 min to stabilize the nanoparticles"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "mixed with chitosan (AuNP#11) for films/droplets"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "AuNP#10 (AuNP/citrate). AuNP#11 is the same colloid mixed with chitosan, folded into S1. HAuCl4 stock is 30 wt% in dilute HCl. Tea tree oil release reported as concentration/mass loss, not loading metrics."
+}

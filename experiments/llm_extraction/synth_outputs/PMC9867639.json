@@ -1,0 +1,58 @@
+{
+  "doi": "10.18502/ijm.v14i4.10245",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of hot chloroauric acid",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "chloroauric acid",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": 0.01,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "adding 1% disodium citrate solution (w/v) added to 0.01% aqueous chloroauric acid solution (w/v) at 100°C for 5 min"
+        },
+        {
+          "role": "reducer",
+          "name": "disodium citrate",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": 1,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "adding 1% disodium citrate solution (w/v) added to 0.01% aqueous chloroauric acid solution (w/v) at 100°C for 5 min"
+        }
+      ],
+      "temperature_C": {
+        "value": 100,
+        "evidence": "adding 1% disodium citrate solution (w/v) added to 0.01% aqueous chloroauric acid solution (w/v) at 100°C for 5 min"
+      },
+      "time_min": {
+        "value": 5,
+        "evidence": "adding 1% disodium citrate solution (w/v) added to 0.01% aqueous chloroauric acid solution (w/v) at 100°C for 5 min"
+      },
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {
+          "value": 530,
+          "evidence": "Absorption spectra of Au-NPs exhibited a well-defined SPR band centered on 530 nm."
+        }
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Size reported only as a range (5 to 30 nm). Methods text also mentions a separate 0.1 mM HAuCl4 citrate reaction with 1-2 h incubation, which is unclear and not recorded separately."
+}

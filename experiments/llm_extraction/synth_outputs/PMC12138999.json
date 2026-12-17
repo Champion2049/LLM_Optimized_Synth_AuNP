@@ -1,0 +1,31 @@
+{
+  "doi": "10.1039/d5ra00798d",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "green synthesis with SA root extract as reductant and gelatine as capping agent",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 10, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "slowly adding the 2.5 mL of 5% gelatine solution into 10 mL of 0.5 mM HAuCl4 solution"},
+        {"role": "stabilizer", "name": "gelatine", "volume_mL": 2.5, "concentration_mM": null, "concentration_pct_wv": 5, "amount_mmol": null, "mass_mg": null,
+         "evidence": "slowly adding the 2.5 mL of 5% gelatine solution into 10 mL of 0.5 mM HAuCl4 solution"},
+        {"role": "reducer", "name": "SA root extract", "volume_mL": 5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "heated to 70 °C and supplemented with 5 mL of SA extract"}
+      ],
+      "temperature_C": {"value": 70, "evidence": "This mixture was then heated to 70 °C and supplemented with 5 mL of SA extract"},
+      "time_min": {"value": 50, "evidence": "The reaction was maintained for approximately 50 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 530, "evidence": "a pronounced resonance peak at 530 nm, a characteristic plasmon resonance band for AuNPs"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Base recipe only; the paper optimizes ratio (Au3+:SA:gelatine 2:1:0.5) and Au3+ concentration (1.5 mM optimum) and the excerpt gives no TEM size for these. 'Around 200 nm' size at gelatine below 2.5% is a particle size distribution (technique not stated), not recorded."
+}

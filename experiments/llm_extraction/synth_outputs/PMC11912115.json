@@ -1,0 +1,57 @@
+{
+  "doi": "10.1002/adhm.202404548",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB-capped NaBH4 seed solution for nanorod growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.1, "concentration_mM": 17, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "adding NaBH4 (17 mm, 100 µL) into a mixture of CTAB (0.2 m, 2 mL), ultrapure water (1.9 mL) and HAuCl4·3H2O (10 mm, 100 µL)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 2, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "adding NaBH4 (17 mm, 100 µL) into a mixture of CTAB (0.2 m, 2 mL), ultrapure water (1.9 mL) and HAuCl4·3H2O (10 mm, 100 µL)"},
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 0.1, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "adding NaBH4 (17 mm, 100 µL) into a mixture of CTAB (0.2 m, 2 mL), ultrapure water (1.9 mL) and HAuCl4·3H2O (10 mm, 100 µL)"}
+      ],
+      "temperature_C": {"value": 27, "evidence": "followed by being kept at 27 °C for 2 h to exhaust excess NaBH4"},
+      "time_min": {"value": 120, "evidence": "followed by being kept at 27 °C for 2 h to exhaust excess NaBH4"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB, AgNO3 and ascorbic acid growth solution seeded with CTAB-capped seeds",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 75, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "CTAB (0.2 m, 75 mL), ultrapure water (67.5 mL), HAuCl4·3H2O (10 mm, 7.5 mL), AgNO3 (4 mm, 3.375 mL) and ascorbic acid (AA, 0.1 mm, 600 µL)"},
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 7.5, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "CTAB (0.2 m, 75 mL), ultrapure water (67.5 mL), HAuCl4·3H2O (10 mm, 7.5 mL), AgNO3 (4 mm, 3.375 mL) and ascorbic acid (AA, 0.1 mm, 600 µL)"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 3.375, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "CTAB (0.2 m, 75 mL), ultrapure water (67.5 mL), HAuCl4·3H2O (10 mm, 7.5 mL), AgNO3 (4 mm, 3.375 mL) and ascorbic acid (AA, 0.1 mm, 600 µL)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.6, "concentration_mM": 0.1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "CTAB (0.2 m, 75 mL), ultrapure water (67.5 mL), HAuCl4·3H2O (10 mm, 7.5 mL), AgNO3 (4 mm, 3.375 mL) and ascorbic acid (AA, 0.1 mm, 600 µL)"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 1.5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "and seed solution (1.5 mL) was added to the growth solution"}
+      ],
+      "temperature_C": {"value": 27, "evidence": "stirring at 27 °C for 0.5 h (600 rpm)"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 53.28, "evidence": "the average hydrodynamic diameters of CTAB@Au and eP@Au increased to ≈53.28 and ≈88.90 nm, respectively"},
+        "zeta_mV": {"value": 32.79, "evidence": "The corresponding zeta potential was ≈32.79 and ≈−26.04 mV, respectively"},
+        "spr_nm": {"value": 808, "evidence": "peaks of these nanorods at ≈808 nm (longitudinal) and ≈510 nm (lateral)"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Stages 0.5 h stirring then 2 h dark at 27 C, so time_min null. Hydrodynamic size and zeta are for CTAB@Au (S2); eP@Au (protein-coated, 88.90 nm, -26.04 mV) and PEG@Au are post-modifications and not separate syntheses. SPR value is the longitudinal peak. AFM sizes (50.81 nm) and length-to-diameter ratio 5:1 not recorded as TEM dimensions."
+}

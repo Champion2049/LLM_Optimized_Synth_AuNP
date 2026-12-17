@@ -1,0 +1,30 @@
+{
+  "doi": "10.1038/srep26506",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "collagen acts as reducer and stabilizer for HAuCl4 at 65 C",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.01, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "An amount of 10 μL of HAuCl4 (0.01 M) solution was added to the above collagen solution."},
+        {"role": "stabilizer", "name": "collagen", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "The collagen powder was dissolved in 0.2 M acetic acid (AA) with the help of magnetic stirring and ultrasound to prepare the 2 mg mL−1 collagen solution."}
+      ],
+      "temperature_C": {"value": 65, "evidence": "The mixed solution was incubated for 4 h at a temperature of 65 °C with stirring for the formation of AuNPs."},
+      "time_min": {"value": 240, "evidence": "The mixed solution was incubated for 4 h at a temperature of 65 °C with stirring"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 540, "evidence": "shows an absorption band at 540 nm"}
+      },
+      "post_synthesis_modification": "collagen-conjugated; layer-by-layer film with TPPAc-PLL"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Collagen solution pH adjusted to 6-6.5 (range, not recorded). TEM size given only as a 20-100 nm range. Collagen at 2 mg/mL in 0.2 M acetic acid; volume not given."
+}

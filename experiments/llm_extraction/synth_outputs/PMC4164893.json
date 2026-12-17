@@ -1,0 +1,31 @@
+{
+  "doi": null,
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Citrate-NaBH4",
+      "route_reason": "HAuCl4 with sodium citrate then ice-cold NaBH4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 12, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "12 ml of aqueous 0.5 mM hydrogen tetrachloroaurate(III) trihydrate stirred continuously"},
+        {"role": "stabilizer", "name": "sodium citrate", "volume_mL": 0.5, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.5 ml of sodium citrate (Na3C6H5O7, 2H2O) 0.01 M for 15 min"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.5, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.5 ml of ice-cold 0.1 M NaBH4 as a reducing agent"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 4, "sd": null, "evidence": "whether 4 nm GNPs, not only as a carrier"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Methods say TEM confirmed 4-5 nm GNPs; discussion says 4 nm. Reaction at room temperature (no number). 15 min is the HAuCl4/citrate premix stir, not total reaction time. DOI given as nan in input."
+}

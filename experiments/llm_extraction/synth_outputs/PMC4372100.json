@@ -1,0 +1,80 @@
+{
+  "doi": "10.1021/ac502249f",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "HAuCl4 reduced by K2CO3 to Au(I) then NaBH4 to give seeds",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 4, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "4.00 mL of 1% HAuCl4 solution was added to 100.00 mL of H2O in an ice bath"},
+        {"role": "solvent", "name": "H2O", "volume_mL": 100, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "4.00 mL of 1% HAuCl4 solution was added to 100.00 mL of H2O in an ice bath"},
+        {"role": "other", "name": "K2CO3", "volume_mL": 0.5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "followed by the addition of 0.50 mL of 0.20 M K2CO3 to reduce Au(III) to Au(I)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Then, 1.00 mL of freshly prepared NaBH4 (0.50 mg/mL) was slowly added."}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 9.7, "sd": 1.6, "evidence": "the gold seeds with a diameter of 9.7 ± 1.6 nm are monodispersed on the SiNR surface"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 514, "evidence": "absorption peak at around 514 nm of gold-seed solution"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "seed-decorated silica nanorods grown with HAuCl4/K2CO3/hydroxylamine/PVP",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 4, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "4.00 mL of 1% HAuCl4 solution and 0.025 g of K2CO3 were added to 90.00 mL of water"},
+        {"role": "other", "name": "K2CO3", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 25,
+         "evidence": "4.00 mL of 1% HAuCl4 solution and 0.025 g of K2CO3 were added to 90.00 mL of water"},
+        {"role": "solvent", "name": "water", "volume_mL": 90, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "4.00 mL of 1% HAuCl4 solution and 0.025 g of K2CO3 were added to 90.00 mL of water"},
+        {"role": "seed", "name": "gold-seed-decorated SiNR", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Then, 10.00 mL of a gold-seed-decorated SiNR solution, 1.00 mL of 0.5 M hydroxylamine hydrochloride, and 1.00 g of PVP were sequentially added"},
+        {"role": "reducer", "name": "hydroxylamine hydrochloride", "volume_mL": 1, "concentration_mM": 500, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Then, 10.00 mL of a gold-seed-decorated SiNR solution, 1.00 mL of 0.5 M hydroxylamine hydrochloride, and 1.00 g of PVP were sequentially added"},
+        {"role": "stabilizer", "name": "PVP", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 1000,
+         "evidence": "Then, 10.00 mL of a gold-seed-decorated SiNR solution, 1.00 mL of 0.5 M hydroxylamine hydrochloride, and 1.00 g of PVP were sequentially added"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": "shell", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "GNP layer on silica nanorods (GNP-SiNRs), used with 4 mL 1% HAuCl4"
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "same growth with 2 mL of 1% HAuCl4",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 2, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "By adding 2 mL of 1% HAuCl4, gold seeds grew to bigger GNPs"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 16.7, "sd": 2.4, "evidence": "gold seeds grew to bigger GNPs with a size of 16.7 ± 2.4 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": "GNPs on silica nanorods"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Silica nanorod synthesis ignored. S3 is the 2 mL HAuCl4 variant of the growth step (other reagents as S2); 0, 4 and 6 mL variants also tested but sizes for 4 and 6 mL not stated. Sizes by SEM. NaBH4 given as 0.50 mg/mL. Growth reaction overnight."
+}

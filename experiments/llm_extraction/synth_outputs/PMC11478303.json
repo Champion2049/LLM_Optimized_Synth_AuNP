@@ -1,0 +1,31 @@
+{
+  "doi": "10.3390/nano14191611",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "green synthesis with grape marc extract as reductant and stabilizer",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": null, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Fifty milliliters of HAuCl4·3H2O (1 mM) aqueous solution was heated at 80 °C"},
+        {"role": "reducer", "name": "grape marc extract", "volume_mL": 5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Then, 5 mL of GM extract was added to the solution"}
+      ],
+      "temperature_C": {"value": 80, "evidence": "Fifty milliliters of HAuCl4·3H2O (1 mM) aqueous solution was heated at 80 °C"},
+      "time_min": {"value": 60, "evidence": "the mixture was vigorously stirred for 1 h [25]"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 30, "sd": null, "evidence": "30 nm in diameter irregularly spherical twinned NPs"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null,
+        "zeta_mV": {"value": -32.6, "sd": 5.5, "evidence": "zeta-potential equal to −32.6 ± 5.5 mV"},
+        "spr_nm": {"value": 535, "evidence": "shifting to 535 nm after 1 h"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Product is a mixture: triangular platelets 75-80 nm and 30 nm irregularly spherical twinned NPs; shape left null; 30 nm sphere diameter recorded. Gold volume written as 'Fifty milliliters' (no digits), so volume left null. Extract made from 5 g grape marc in 100 mL water at 65 C for 1 h."
+}

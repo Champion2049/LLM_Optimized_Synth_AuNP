@@ -1,0 +1,33 @@
+{
+  "doi": "10.3390/nano10071251",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other",
+      "route_reason": "photolysis of Au(I) complex within PNIPAm microgels",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "Au(Me2S)Cl", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 5.0, "evidence": "Au(Me2S)Cl (5.0 mg"},
+        {"role": "stabilizer", "name": "PNIPAm-co-allylamine microgel", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": 0.2, "amount_mmol": null, "mass_mg": null, "evidence": "diluted to 0.2% w/v with ultrapure water"}
+      ],
+      "temperature_C": {"value": 22, "evidence": "The temperature of the photochemistry chamber is maintained at 22"},
+      "time_min": null, "pH": null,
+      "product": {"shape": "sphere", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Other",
+      "route_reason": "photolysis or thermolysis of Au(I) complex in microgels giving anisotropic particles",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "Au(Me2S)Cl", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Au(Me2S)Cl (3.0–9.0 mg"},
+        {"role": "stabilizer", "name": "PNIPAm-co-allylamine microgel", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": 0.5, "amount_mmol": null, "mass_mg": null, "evidence": "diluted to 0.5% w/v with ultrapure water"}
+      ],
+      "temperature_C": null, "time_min": null,
+      "pH": {"value": 4.0, "evidence": "The pH of the diluted microgel solution was adjusted to 4.0"},
+      "product": {"shape": "other", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S2 amount range 3.0-9.0 mg left null; reaction held at 0-5 C, time 45-90 min (ranges). No sizes in excerpt. Au(Me2S)Cl precursor synthesis is not a gold particle synthesis."
+}

@@ -1,0 +1,61 @@
+{
+  "doi": "10.1038/srep08146",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/NaBH4 seed for nanorod growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "adding 0.6 mL of freshly made, ice/water-cooled NaBH4 (10 mM) to a 10 mL aqueous solution containing 0.1 M CTAB and 0.25 mM HAuCl4"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 10, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "to a 10 mL aqueous solution containing 0.1 M CTAB and 0.25 mM HAuCl4"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 10, "concentration_mM": 0.25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "to a 10 mL aqueous solution containing 0.1 M CTAB and 0.25 mM HAuCl4"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": "sphere", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB, AgNO3, ascorbic acid growth solution with seed",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 7.5, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "7.5 mL of 10 mM HAuCl4 and 0.45 mL AgNO3 with a fixed concentration were mixed with 150 mL of 0.1 M CTAB"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.45, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "7.5 mL of 10 mM HAuCl4 and 0.45 mL AgNO3 with a fixed concentration were mixed with 150 mL of 0.1 M CTAB"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 150, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "7.5 mL of 10 mM HAuCl4 and 0.45 mL AgNO3 with a fixed concentration were mixed with 150 mL of 0.1 M CTAB"},
+        {"role": "pH", "name": "HCl", "volume_mL": 3, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "the solution was acidified with 3 mL of 1 M HCl"},
+        {"role": "reducer", "name": "L-ascorbic acid", "volume_mL": 1.2, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Au(III) was then reduced to Au(0) by the addition of 1.2 mL of 0.1 M L-ascorbic acid"},
+        {"role": "seed", "name": "gold seed solution", "volume_mL": 0.36, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.36 mL of the gold-seed solution was added to the growth solution"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "The temperature of the growth reaction was maintained at 30° C for about 3 h."},
+      "time_min": {"value": 180, "evidence": "maintained at 30° C for about 3 h."},
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 800, "evidence": "Optical absorption spectroscopy revealed a strong resonance at about 800 nm."}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Sizes reported only as ranges (10-20 nm diameter, 45-60 nm length), so not recorded as single values. AgNO3 concentration not given. After 5 min aging seed added."
+}

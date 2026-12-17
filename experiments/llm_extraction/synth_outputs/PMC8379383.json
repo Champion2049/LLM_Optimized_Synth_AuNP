@@ -1,0 +1,23 @@
+{
+  "doi": "10.1016/j.bioactmat.2021.05.050",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Citrate-NaBH4",
+      "route_reason": "HAuCl4 with citrate reduced by NaBH4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.6, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Tetrachloroauric acid aqueous solution (0.6 mL, 10 mg/mL)"},
+        {"role": "stabilizer", "name": "sodium citrate", "volume_mL": 0.6, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "sodium citrate aqueous solution (0.6 mL, 10 mg/mL)"},
+        {"role": "reducer", "name": "sodium borohydride", "volume_mL": 3, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 11.4, "evidence": "11.4 mg sodium borohydride dissolved in 3 mL cold D.I. water"},
+        {"role": "solvent", "name": "D.I. water", "volume_mL": 60, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "were added in 60 mL D.I. water"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 60, "evidence": "quickly added into the mixed solution and reacted for 1 h"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": {"value": 6, "sd": null, "evidence": "Then the 6-nm Au NPs were prepared and measured by transmission electron microscope"}, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "LA-PEG-RTX and tertiary amine ligands to form pH-responsive Au-NNP(RTX) nanoassembly"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Stock concentrations given as 10 mg/mL (not converted). Raltitrexed is conjugated covalently to PEG; no loading metric given in the excerpt."
+}

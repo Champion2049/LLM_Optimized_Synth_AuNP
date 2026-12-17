@@ -1,0 +1,31 @@
+{
+  "doi": "10.3390/nano14181475",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "boiling HAuCl4 reduced by trisodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": 0.01, "amount_mmol": null, "mass_mg": null,
+         "evidence": "stirred to dissolve 0.01% tetrachloricouric acid"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 0.3, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "A 1% trisodium chloride solution was adjusted to 0.3 mL to synthesise 68 nm AuNPs"},
+        {"role": "stabilizer", "name": "mercaptosuccinic acid (MSA) and NaOH", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "The capping agents mercaptosuccinic acid (MSA, Sigma-Aldrich, St. Louis, MO, USA)"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "The NPs were boiled and stirred to dissolve 0.01% tetrachloricouric acid"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 68, "sd": 5, "evidence": "Averaged at 68 nm ± 5 nm in diameter"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": "mercaptosuccinic acid capping; immobilised on plasma-polymerised MePPOx film"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Text says '1% trisodium chloride' (likely trisodium citrate); evidence copied as written. Measurement technique for the 68 nm size is not stated (study uses AFM), so it may not be TEM."
+}

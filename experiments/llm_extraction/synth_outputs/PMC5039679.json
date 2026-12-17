@@ -1,0 +1,51 @@
+{
+  "doi": "10.7150/thno.17098",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/NaBH4 seed",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "adding ice-cold NaBH4 (0.6 mL, 0.01 M NaBH4) to a mixture of CTAB solution (5 mL, 0.20 M) and HAuCl4 (5 mL, 0.0005 M)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "adding ice-cold NaBH4 (0.6 mL, 0.01 M NaBH4) to a mixture of CTAB solution (5 mL, 0.20 M) and HAuCl4 (5 mL, 0.0005 M)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "adding ice-cold NaBH4 (0.6 mL, 0.01 M NaBH4) to a mixture of CTAB solution (5 mL, 0.20 M) and HAuCl4 (5 mL, 0.0005 M)"}
+      ],
+      "temperature_C": {"value": 25, "evidence": "the solution was kept at 25 ºC for 2 h"},
+      "time_min": {"value": 120, "evidence": "the solution was kept at 25 ºC for 2 h"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB, AgNO3, ascorbic acid growth",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "CTAB (5 mL, 0.2 M) was first mixed with AgNO3 solution (4 mM)"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": null, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "CTAB (5 mL, 0.2 M) was first mixed with AgNO3 solution (4 mM)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Then HAuCl4 (5 mL, 1 mM), ascorbic acid (70 µL, 0.0788 M), and 12 µL of gold seed solution were added sequentially."},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.07, "concentration_mM": 78.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Then HAuCl4 (5 mL, 1 mM), ascorbic acid (70 µL, 0.0788 M), and 12 µL of gold seed solution were added sequentially."},
+        {"role": "seed", "name": "gold seed solution", "volume_mL": 0.012, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Then HAuCl4 (5 mL, 1 mM), ascorbic acid (70 µL, 0.0788 M), and 12 µL of gold seed solution were added sequentially."}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 60, "evidence": "The reaction was performed at 27-30 °C for at least 1 h."},
+      "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "HS-PEG-NH2 and 64Cu labeling"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Temperature given as range 27-30 C (not recorded). Time is 'at least 1 h'. AgNO3 volume varied 0.05 to 0.25 mL for five aspect ratios (P1-P5); BDAC co-surfactant used. No numeric rod dimensions in excerpt."
+}

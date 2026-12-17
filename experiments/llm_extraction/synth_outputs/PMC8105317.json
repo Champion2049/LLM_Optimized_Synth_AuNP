@@ -1,0 +1,34 @@
+{
+  "doi": "10.1038/s41598-021-88068-z",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich",
+      "route_reason": "conventional citrate reduction of boiling HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 10, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 ml of 1 mM HAuCl4"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "1 ml of 1% trisodium citrate"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "heated on a magnetic stirrer until it reached a rolling boil"},
+      "time_min": null, "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": {"value": 24.67, "sd": null, "evidence": "A mean particle size of 24.67 nm was obtained in the conventional approach"}, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Turkevich",
+      "route_reason": "citrate reduction in droplet microfluidic device with graphene heater",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mM HAuCl4 and 1% trisodium citrate solutions were passed into the microfluidic channel"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "1 mM HAuCl4 and 1% trisodium citrate solutions were passed into the microfluidic channel"}
+      ],
+      "temperature_C": {"value": 90, "evidence": "The temperature of the LIG was maintained closer to 90 °C"},
+      "time_min": {"value": 30, "evidence": "The droplet moved in the microfluidic channel for a time of approximately 30 min"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": {"value": 24.34, "sd": null, "evidence": "whereas it was found to be 24.34 nm through LOC platform"}, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": {"value": 538, "evidence": "The surface plasmon resonance (SPR) wavelength in the microfluidic approach was found to be 538 nm"}},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Sizes are FESEM means. Flow rates/volumes of microfluidic inlets not given."
+}

@@ -1,0 +1,77 @@
+{
+  "doi": "10.3390/cancers14102413",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "NaBH4 reduction of HAuCl4 in presence of thiol glucose/peptide ligands",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 0.1,
+          "concentration_mM": 25,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "an aqueous solution of HAuCl4 (100 μL, 0.025 M, 1 equivalent)"
+        },
+        {
+          "role": "stabilizer",
+          "name": "GlcC5SH and LLO91–99 thiol ligands",
+          "volume_mL": null,
+          "concentration_mM": 11,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "The above-prepared solution of the ligands (0.011 M, 4 equivalents)"
+        },
+        {
+          "role": "reducer",
+          "name": "NaBH4",
+          "volume_mL": 0.0675,
+          "concentration_mM": 1000,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "an aqueous NaBH4 solution (67.5 μL, 1 M, 27 equivalents)"
+        }
+      ],
+      "temperature_C": null,
+      "time_min": {
+        "value": 120,
+        "evidence": "The dark dispersion was shaken for 2 h and then filtered"
+      },
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {
+          "value": 1.5,
+          "sd": 0.5,
+          "evidence": "Average gold diameter was 1.5 ± 0.5 nm, obtained by counting 600 particles in the TEM image"
+        },
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [
+    {
+      "drug": "LLO91–99 peptide",
+      "carrier_synthesis_id": "S1",
+      "metric": "other",
+      "definition_given": null,
+      "value": 8.9,
+      "particle_size_nm": 1.5,
+      "surface_chemistry": "90% glucose (GlcC5SH) and 10% LLO91–99 thiol ligands on gold core",
+      "evidence": "Peptide loading was GNP-LLO91–99: 8.9 µg (LLO91–99)/0.182 mg of GNPs."
+    }
+  ],
+  "notes": "Gold core also described as 'average of 2 nm' elsewhere; the 1.5 +/- 0.5 nm TEM count is used. Ligand ratio 90% glucose / 10% peptide."
+}

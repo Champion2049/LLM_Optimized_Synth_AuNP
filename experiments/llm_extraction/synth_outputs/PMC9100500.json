@@ -1,0 +1,165 @@
+{
+  "doi": "10.1021/acsami.2c02615",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of boiling HAuCl4 (seed)",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 95,
+          "concentration_mM": 0.5,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "adding 5 mL of 34 mM citrate solution to 95 mL of boiling 0.5 mM HAuCl4 solution"
+        },
+        {
+          "role": "reducer",
+          "name": "citrate",
+          "volume_mL": 5,
+          "concentration_mM": 34,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "adding 5 mL of 34 mM citrate solution to 95 mL of boiling 0.5 mM HAuCl4 solution"
+        }
+      ],
+      "temperature_C": {
+        "value": null,
+        "boiling_or_reflux": true,
+        "evidence": "adding 5 mL of 34 mM citrate solution to 95 mL of boiling 0.5 mM HAuCl4 solution"
+      },
+      "time_min": {
+        "value": 15,
+        "evidence": "After 15 min of boiling, the solution was cooled down"
+      },
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "seeded nanostar growth with AgNO3 and ascorbic acid",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {
+          "role": "seed",
+          "name": "citrate seed",
+          "volume_mL": 2.5,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "2.5 mL of the citrate-stabilized seed solution was added to 50 mL of 0.25 mM HAuCl4 solution"
+        },
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 50,
+          "concentration_mM": 0.25,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "2.5 mL of the citrate-stabilized seed solution was added to 50 mL of 0.25 mM HAuCl4 solution"
+        },
+        {
+          "role": "pH",
+          "name": "HCl",
+          "volume_mL": 0.05,
+          "concentration_mM": 1000,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "(with 50 μL of 1 M HCl)"
+        },
+        {
+          "role": "shape_director",
+          "name": "AgNO3",
+          "volume_mL": 0.5,
+          "concentration_mM": 2,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "500 μL of 2 mM AgNO3 and 250 μL of 100 mM ascorbic acid were added simultaneously"
+        },
+        {
+          "role": "reducer",
+          "name": "ascorbic acid",
+          "volume_mL": 0.25,
+          "concentration_mM": 100,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "500 μL of 2 mM AgNO3 and 250 μL of 100 mM ascorbic acid were added simultaneously"
+        },
+        {
+          "role": "stabilizer",
+          "name": "PEG-SH",
+          "volume_mL": 0.41,
+          "concentration_mM": 0.1,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "The resulting solution was mixed with 410 μL of 0.1 mM PEG-SH and stirred for 15 min"
+        }
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "star",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {
+          "value": 780,
+          "evidence": "For the synthesis of 70 nm AuNSs with LSPR maximum at 780 nm"
+        }
+      },
+      "post_synthesis_modification": "PEG-SH coating; later biphenyl-4-thiol (BPT) adsorption for SERS"
+    },
+    {
+      "id": "S3",
+      "source": "cited",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB seeded growth, cited protocol",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {
+          "value": 750,
+          "evidence": "AuNRs with LSPR maximum at 750 nm were prepared by a seeded-growth method"
+        }
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Recipe is for 70 nm AuNSs but AuNS-BPT is later said to be 50 nm by TEM; this conflict means no TEM diameter recorded. Reaction at room temperature (no number)."
+}

@@ -1,0 +1,45 @@
+{
+  "doi": "10.1039/c9ra08015e",
+  "syntheses": [
+    {
+      "id": "S1", "source": "commercial", "route": "Other",
+      "route_reason": "purchased 5 nm AuNP",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": {"value": 5, "sd": null, "evidence": "AuNP of 5 nm were purchased from Sigma-Aldrich"}, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "1-amino-6-hexanethiol functionalization"
+    },
+    {
+      "id": "S2", "source": "described", "route": "Turkevich",
+      "route_reason": "citrate reduction of boiling HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 50, "concentration_mM": 2.65, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "50 mL of a solution of chloroauric acid (HAuCl4) at 2.65 mM"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 25, "concentration_mM": 20, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "25 mL of trisodium citrate at 20 mM"},
+        {"role": "solvent", "name": "boiling water", "volume_mL": 200, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "is diluted to 200 mL of boiling water"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "is diluted to 200 mL of boiling water"},
+      "time_min": {"value": 20, "evidence": "The mixture was allowed to stir and boil during 20 min"},
+      "pH": null,
+      "product": {"shape": "sphere", "tem_diameter_nm": {"value": 20, "sd": null, "evidence": "spherical AuNP of 20 nm are obtained with absorption maximum at 520 nm"}, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": {"value": 520, "evidence": "spherical AuNP of 20 nm are obtained with absorption maximum at 520 nm"}},
+      "post_synthesis_modification": "1-amino-6-hexanethiol functionalization"
+    },
+    {
+      "id": "S3", "source": "described", "route": "Turkevich",
+      "route_reason": "citrate reduction of boiling HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 150, "concentration_mM": 1.11, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "150 mL of boiling solution HAuCl4 at 1.11 mM"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 15, "concentration_mM": 69.36, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "15 mL of trisodium citrate at 69.36 mM"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "150 mL of boiling solution HAuCl4 at 1.11 mM"},
+      "time_min": {"value": 15, "evidence": "let the mixture 15 min under stirring and boiling"},
+      "pH": null,
+      "product": {"shape": "sphere", "tem_diameter_nm": {"value": 10, "sd": null, "evidence": "Those of 10 nm were obtained by adding 15 mL of trisodium citrate"}, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "1-amino-6-hexanethiol functionalization"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Sizes are nominal ('of 10/20 nm'), confirmed by DLS and TEM. Hydrodynamic sizes (33, 50, 68 nm) and zeta -44.2 mV belong to AuNP-TYMV hybrids, not recorded."
+}

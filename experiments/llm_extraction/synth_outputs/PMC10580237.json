@@ -1,0 +1,75 @@
+{
+  "doi": "10.1021/acsanm.3c03053",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "seedless methyl orange templated citrate reduction giving gold nanotapes",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "AuNTs were prepared by mixing 4 mL of 0.21 mM MO with 1 mL of 5 mM HAuCl4 followed by the addition of 0.5 mL of 100 mM sodium citrate"},
+        {"role": "shape_director", "name": "methyl orange", "volume_mL": 4, "concentration_mM": 0.21, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "AuNTs were prepared by mixing 4 mL of 0.21 mM MO with 1 mL of 5 mM HAuCl4 followed by the addition of 0.5 mL of 100 mM sodium citrate"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 0.5, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "AuNTs were prepared by mixing 4 mL of 0.21 mM MO with 1 mL of 5 mM HAuCl4 followed by the addition of 0.5 mL of 100 mM sodium citrate"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 1020, "evidence": "The mixture was left undisturbed for 17 h, then washed three times"},
+      "pH": null,
+      "product": {
+        "shape": "other",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 35.2, "sd": 16, "evidence": "Manual sizing of AuNTs gave an average tape length of 35.2 ± 16 nm (N = 430)"},
+        "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 533, "evidence": "show a broad plasmon peak centered at 533 nm"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "seedless methyl orange templated citrate reduction giving gold nanopinecones",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 10, "concentration_mM": 5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "AuNPCs were prepared by mixing 40 mL of 2.5 mM MO with 10 mL of 5 mM HAuCl4 followed by the addition of 5 mL of 150 mM sodium citrate"},
+        {"role": "shape_director", "name": "methyl orange", "volume_mL": 40, "concentration_mM": 2.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "AuNPCs were prepared by mixing 40 mL of 2.5 mM MO with 10 mL of 5 mM HAuCl4 followed by the addition of 5 mL of 150 mM sodium citrate"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 5, "concentration_mM": 150, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "AuNPCs were prepared by mixing 40 mL of 2.5 mM MO with 10 mL of 5 mM HAuCl4 followed by the addition of 5 mL of 150 mM sodium citrate"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 1020, "evidence": "The mixture was left undisturbed for 17 h at room temperature."},
+      "pH": null,
+      "product": {
+        "shape": "other",
+        "tem_diameter_nm": {"value": 89.6, "sd": 21, "evidence": "gives a mean diameter of 89.6 ± 21 nm (N = 303)"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 593, "evidence": "with a maximum at 593 nm"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "commercial",
+      "route": "Other",
+      "route_reason": "purchased 40 nm spherical AuNPs",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 40, "sd": null, "evidence": "40 nm diameter AuNPs (741981) were purchased from Sigma"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Nanotape size is a tape length (put in rod_length_nm). Commercial 40 nm size is a nominal vendor value. Reactions at room temperature (no number)."
+}

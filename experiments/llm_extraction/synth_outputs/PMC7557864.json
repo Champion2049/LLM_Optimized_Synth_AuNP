@@ -1,0 +1,146 @@
+{
+  "doi": "10.3390/nano10091830",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/NaBH4 seed for nanorod growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 0.5,
+          "concentration_mM": 10,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "a 500 μL portion of hydrogen tetrachloroaurate-(III) (HAuCl4·4H2O) aqueous solution (0.01 M)"
+        },
+        {
+          "role": "surfactant",
+          "name": "CTAB",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": 728.9,
+          "evidence": "0.7289 g cetyltrimethylammonium bromide (CTAB) in deionized (DI) water (20 mL)"
+        },
+        {
+          "role": "reducer",
+          "name": "NaBH4",
+          "volume_mL": 1.2,
+          "concentration_mM": 10,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "1.2 mL of fresh ice-cold NaBH4 (0.01 M) solution"
+        }
+      ],
+      "temperature_C": {
+        "value": 25,
+        "evidence": "The synthetic pale yellow-brown colored solution was kept at 25 °C at least 2 h before the next step"
+      },
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB, AgNO3, ascorbic acid growth solution with seed",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 2.0,
+          "concentration_mM": 10,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "A 2.0 mL volume of HAuCl4 (0.01 M)"
+        },
+        {
+          "role": "shape_director",
+          "name": "AgNO3",
+          "volume_mL": 0.27,
+          "concentration_mM": 10,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "0.27 mL of AgNO3 (0.01 M)"
+        },
+        {
+          "role": "surfactant",
+          "name": "CTAB",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": 1457.8,
+          "evidence": "1.4578 g of CTAB were mixed in 40 mL of DI water"
+        },
+        {
+          "role": "reducer",
+          "name": "L-ascorbic acid",
+          "volume_mL": 0.32,
+          "concentration_mM": 100,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "0.32 mL of freshly prepared L-Ascorbic acid solution (0.1 M)"
+        },
+        {
+          "role": "seed",
+          "name": "seed solution",
+          "volume_mL": 0.096,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "96 µL of seed solution was added to the growth solution"
+        }
+      ],
+      "temperature_C": {
+        "value": 25,
+        "evidence": "mixed in 40 mL of DI water by gentle stirring at 25 °C"
+      },
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {
+          "value": 40,
+          "evidence": "the average size of Au NRs is about 12 nm in diameter and 40 nm in length"
+        },
+        "rod_width_nm": {
+          "value": 12,
+          "evidence": "the average size of Au NRs is about 12 nm in diameter and 40 nm in length"
+        },
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {
+          "value": 665,
+          "evidence": "The Au nanorods show a transverse SPR band at 519 nm and a longitudinal SPR band at 665 nm"
+        }
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Seed held 'at least 2 h' and growth 'at least 6 h' (lower bounds), so time_min left null. spr_nm is the longitudinal band; transverse band 519 nm."
+}

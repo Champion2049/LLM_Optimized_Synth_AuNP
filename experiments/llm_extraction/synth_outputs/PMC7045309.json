@@ -1,0 +1,53 @@
+{
+  "doi": "10.1021/acsomega.9b03125",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "ice-cold ascorbic acid reduction of HAuCl4 giving nanoflowers",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "10 mM HAuCl4 was added to 70 mL of 19.8 mM ice-cold l-ascorbic acid"},
+        {"role": "reducer", "name": "L-ascorbic acid", "volume_mL": 70, "concentration_mM": 19.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "10 mM HAuCl4 was added to 70 mL of 19.8 mM ice-cold l-ascorbic acid"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "other",
+        "tem_diameter_nm": {"value": 38, "sd": 5, "evidence": "The average nanoflower size was estimated to be 38 ± 5 nm."},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 586, "evidence": "The first peak, observed near 586 nm"}
+      },
+      "post_synthesis_modification": "stabilized with PEDOT:PSS on electrode"
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "boiling sodium citrate with HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 50, "concentration_mM": 2.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "50 mL of a 2.5 mM aqueous solution of sodium citrate was heated to bring it to boiling temperature"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Once bubbles begin to form, 1 mL of HAuCl4 was added to the above reaction mixture"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "50 mL of a 2.5 mM aqueous solution of sodium citrate was heated to bring it to boiling temperature"},
+      "time_min": {"value": 10, "evidence": "left undisturbed to react for the next 10 min"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 20, "sd": 4, "evidence": "the average size was calculated to be 20 ± 4 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 530, "evidence": "only a single narrow intense peak at 530 nm is observed"}
+      },
+      "post_synthesis_modification": "stabilized with PEDOT:PSS on electrode"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S1 = gold nanoflower (GNF), S2 = spherical GNP. HAuCl4 volume/concentration for GNP not given; GNF HAuCl4 volume not given. The 20 +/- 4 nm size is attributed to the nanoparticles (spherical) by context."
+}

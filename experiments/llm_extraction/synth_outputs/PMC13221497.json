@@ -1,0 +1,30 @@
+{
+  "doi": "10.1186/s11671-026-04684-6",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "text states Turkevich method; citrate added to hot HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "gold chloride solution (9.96 g/L)", "volume_mL": 25, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "425 mL of ultrapure water and 25 mL of the gold chloride solution were added"},
+        {"role": "reducer", "name": "sodium citrate solution (0.0192 g/L)", "volume_mL": 50, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "50 mL of the sodium citrate solution was rapidly added to the reaction mixture"}
+      ],
+      "temperature_C": {"value": 95, "evidence": "The solution was heated to 95 °C under magnetic stirring at 1000 rpm"},
+      "time_min": {"value": 60, "evidence": "The reaction was allowed to proceed for 1 h under continuous stirring"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 22.36, "sd": null, "evidence": "shows an average diameter of 22.36 nm"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 20.45, "evidence": "presenting a Z-average of 20.45 nm and a polydispersity index"},
+        "zeta_mV": {"value": -39.5, "evidence": "revealed a zeta potential of − 39.5 mV"},
+        "spr_nm": {"value": 523, "evidence": "the absorption band centered at 523 nm confirms"}
+      },
+      "post_synthesis_modification": "Ce6 and cetuximab conjugation via linkers (nanoprobes)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Gold chloride stock 9.96 g/L and citrate stock 0.0192 g/L are mass concentrations (not converted); the citrate figure may be a typo in the source but is recorded as stated. Hydrodynamic 29.24 nm (NP-Ce6) and 37.84 nm (NP-BF) belong to conjugated particles and are omitted."
+}

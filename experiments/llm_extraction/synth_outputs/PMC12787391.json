@@ -1,0 +1,25 @@
+{
+  "doi": "10.3390/molecules31010183",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "cited",
+      "route": "Other",
+      "route_reason": "GNP synthesis not described in the excerpt",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 24, "sd": null, "evidence": "For GNPs with a diameter of 24 nm, used at a concentration corresponding to OD = 1.0 at 522 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 522, "evidence": "used at a concentration corresponding to OD = 1.0 at 522 nm"}
+      },
+      "post_synthesis_modification": "antibody conjugation, BSA or PEG-SH stabilization"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Only a nominal 24 nm diameter (technique not stated) is given; the 522 nm value is the wavelength used for OD normalisation, not clearly an SPR peak. No synthesis recipe in the excerpt; source marked cited as the closest option."
+}

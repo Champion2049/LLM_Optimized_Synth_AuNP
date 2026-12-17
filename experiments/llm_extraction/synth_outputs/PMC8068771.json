@@ -1,0 +1,109 @@
+{
+  "doi": "10.3906/biy-2010-64",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "intracellular biosynthesis by Chlorella sorokiniana cells",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 100,
+          "concentration_mM": 1,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "The collected cell mass (5 g) was resuspended in 100 mL of 1 mM HAuCl4 solution."
+        },
+        {
+          "role": "reducer",
+          "name": "C. sorokiniana cell mass",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": 5000,
+          "evidence": "The collected cell mass (5 g) was resuspended in 100 mL of 1 mM HAuCl4 solution."
+        }
+      ],
+      "temperature_C": {
+        "value": 26,
+        "evidence": "A shaking incubator was in use at 26 ± 2 °C (100 rpm) for 48 h."
+      },
+      "time_min": {
+        "value": 2880,
+        "evidence": "A shaking incubator was in use at 26 ± 2 °C (100 rpm) for 48 h."
+      },
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "extracellular green synthesis with algal extract",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "reducer",
+          "name": "C. sorokiniana extract",
+          "volume_mL": 1,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "1 mL of C. sorokiniana extract obtained was mixed using 2.5 mL of heated magnetic stirrer from 1 mM HAuCl4"
+        },
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 2.5,
+          "concentration_mM": 1,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "1 mL of C. sorokiniana extract obtained was mixed using 2.5 mL of heated magnetic stirrer from 1 mM HAuCl4"
+        }
+      ],
+      "temperature_C": {
+        "value": 80,
+        "evidence": "1 mL of C. sorokiniana extract and 2.5 mL of HAuCl4 (1 mM) solution were prepared at the optimum pH value and 80 °C"
+      },
+      "time_min": {
+        "value": 60,
+        "evidence": "1 mM HauCl4 concentration, pH value of 6 and time 60th minute gave the most ideal results"
+      },
+      "pH": {
+        "value": 6,
+        "evidence": "1 mM HauCl4 concentration, pH value of 6 and time 60th minute gave the most ideal results"
+      },
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {
+          "value": 533,
+          "evidence": "the density of the SPR band changed towards 533 nm, indicating that spherical nanoparticles were formed"
+        }
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Sizes are ranges only (intracellular 20-40 nm, extracellular 5-15 nm by TEM), so no single TEM diameter recorded. Optimum conditions come from an optimisation series (pH 4-9, 0.5-5 mM HAuCl4, time series)."
+}

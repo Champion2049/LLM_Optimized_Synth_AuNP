@@ -1,0 +1,32 @@
+{
+  "doi": "10.2147/ijn.s176013",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "green synthesis with pomegranate peel extract as reducer/stabilizer",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": 0.01, "amount_mmol": null, "mass_mg": null,
+         "evidence": "diluting 30% of tetrachloroaurate (HAuCl4) in double distilled water to form a stock solution (0.01%)"},
+        {"role": "reducer", "name": "pomegranate peel extract (PPE)", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "AuNP was prepared by adding this solution to PPE (10 mg/mL) drop by drop at 60°C while vigorously stirring."}
+      ],
+      "temperature_C": {"value": 60, "evidence": "drop by drop at 60°C while vigorously stirring"},
+      "time_min": null,
+      "pH": {"value": 7.4, "evidence": "reduced chloroauric acid at room temperature and pH 7.4"},
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 20, "sd": null, "evidence": "The obtained PPE-AuNP was mostly round in shape with a mean diameter of 20 nm."},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 20.4, "sd": 0.347, "evidence": "hydrodynamic diameter of 20.4±0.347 nm at synthesis (0 day)"},
+        "zeta_mV": null,
+        "spr_nm": {"value": 525, "evidence": "absorption maximum at 525 nm just after synthesis"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Methods say 60 C; results say reduction at room temperature and pH 7.4 (inconsistent). Color change within a few seconds / 15 min; no defined reaction time. Shape from 'mostly round' and 'spherical AuNP' statements; HAuCl4 volume and PPE amounts not given."
+}

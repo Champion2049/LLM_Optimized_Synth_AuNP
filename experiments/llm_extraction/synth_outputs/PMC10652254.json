@@ -1,0 +1,20 @@
+{"doi":"10.1021/acsomega.3c05444","syntheses":[
+{"id":"S1","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB/NaBH4 seed solution for nanorod growth","uses_seed_from":null,
+"reagents":[
+{"role":"gold","name":"HAuCl4","volume_mL":10,"concentration_mM":0.25,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"a 10 mL mixture containing 0.25 mM HAuCl4 and 0.1 M CTAB"},
+{"role":"surfactant","name":"CTAB","volume_mL":10,"concentration_mM":100,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"a 10 mL mixture containing 0.25 mM HAuCl4 and 0.1 M CTAB"},
+{"role":"reducer","name":"NaBH4","volume_mL":1,"concentration_mM":6,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"injecting 1 mL of an ice-cold freshly prepared 6 mM NaBH4 solution"}],
+"temperature_C":null,"time_min":null,"pH":null,
+"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":null},
+{"id":"S2","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB/sodium oleate growth solution, ascorbic acid, seed addition","uses_seed_from":"S1",
+"reagents":[
+{"role":"gold","name":"HAuCl4","volume_mL":250,"concentration_mM":1,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"250 mL of 1 mM HAuCl4 was added."},
+{"role":"surfactant","name":"CTAB","volume_mL":250,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":7000,"evidence":"adding 7 g of CTAB and 1.234 g of sodium oleate to 250 mL of MQ water"},
+{"role":"shape_director","name":"sodium oleate","volume_mL":null,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":1234,"evidence":"adding 7 g of CTAB and 1.234 g of sodium oleate to 250 mL of MQ water"},
+{"role":"reducer","name":"ascorbic acid","volume_mL":1.25,"concentration_mM":64,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"1.25 mL of 0.064 M ascorbic acid was introduced into the vortex (1000 rpm)"},
+{"role":"seed","name":"seed solution","volume_mL":0.4,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"400 μL seed solution was immediately added to the solution."}],
+"temperature_C":null,"time_min":null,"pH":null,
+"product":{"shape":"rod","tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":"mesoporous silica shell, then etching"}],
+"drug_loading":[],"notes":"Rods made by a previously established method with the stated details; AgNO3 amount not in excerpt. No AuNR dimensions given."}

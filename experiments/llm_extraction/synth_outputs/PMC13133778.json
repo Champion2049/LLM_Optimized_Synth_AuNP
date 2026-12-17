@@ -1,0 +1,48 @@
+{
+  "doi": "10.1021/acsami.6c02756",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of HAuCl4 at reflux",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 150, "concentration_mM": 2.2, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "150 mL of 2.2 mM sodium citrate solution was heated"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Then, 1 mL of 25 mM HAuCl4 was added"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "heated in a three-neck round-bottom flask under vigorous stirring until boiling"},
+      "time_min": {"value": 10, "evidence": "the solution was left at reflux for 10 min"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 17, "sd": null, "evidence": "This process results in gold spheres roughly 17 nm in diameter"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "citrate-stabilised seeds grown by repeated HAuCl4 additions at 90 C",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "seed", "name": "gold sphere seeds (~17 nm)", "volume_mL": 95, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "A 95 mL solution of previously synthesized gold sphere seeds"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 2, "concentration_mM": 60, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "mixed with 2 mL of a 60 mM sodium citrate solution"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Then, 1 mL of a 25 mM HAuCl4 solution was added"}
+      ],
+      "temperature_C": {"value": 90, "evidence": "The growth solution was then heated to 90 °C"},
+      "time_min": {"value": 30, "evidence": "the mixture was left to react for 30 min"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 46.7, "sd": 3.9, "evidence": "the diameter of the synthesized gold nanospheres was 46.7 ± 3.9 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Growth step is repeated 4, 7 or 9 times for ~30, 50, 70 nm spheres; one cycle recorded. The 46.7 nm size is attached to S2 (default ~50 nm sample, 7 repeats) by inference; text does not say which repeat count it belongs to. Gold-silica Janus/eccentric/tadpole and Ag/Pt structures are not gold syntheses."
+}

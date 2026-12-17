@@ -34,6 +34,7 @@ warnings.filterwarnings("ignore")
 SEED = 42
 DATA = "experiments/llm_extraction/syntheses_verified.csv"
 CORPUS = "experiments/real_aunp_dataset.csv"
+SYNTH_INDEX = "experiments/synthesis_index.csv"
 OUT = "exp_curated_model_results.json"
 RATIOS = ["citrate", "nabh4", "ascorbic", "ctab", "agno3", "tannic"]
 
@@ -42,7 +43,12 @@ def load():
     d = pd.read_csv(DATA)
     d = d[(d.source == "described") & d.tem_diameter_nm.notna() & (d["shape"].fillna("sphere") == "sphere")]
     d = d[d.route.ne("Seed-Mediated (CTAB rods)") & d.tem_diameter_nm.between(1, 300)].copy()
-    years = pd.read_csv(CORPUS)[["doi", "year"]].drop_duplicates("doi")
+    # Publication years come from whichever index the paper was drawn from: the text-mined
+    # corpus for the first curated set, the Europe PMC search index for the wider one.
+    frames = [pd.read_csv(CORPUS)[["doi", "year"]]]
+    if os.path.exists(SYNTH_INDEX):
+        frames.append(pd.read_csv(SYNTH_INDEX)[["doi", "year"]])
+    years = pd.concat(frames).dropna(subset=["doi"]).drop_duplicates("doi")
     d = d.merge(years, on="doi", how="left").reset_index(drop=True)
     d = d.rename(columns={"tem_diameter_nm": "size_nm"})
     return d
@@ -109,15 +115,19 @@ def grouped_cv(d, X, repeats=5):
     return out
 
 
-def time_split(d, X, cutoff=2015):
+def time_split(d, X, cutoff=None):
+    # The curated corpus skews recent, so a fixed 2015 cutoff leaves too little to train on.
+    # Split at the median year instead and report which year that was.
+    if cutoff is None:
+        cutoff = int(np.nanmedian(d.year))
     tr = np.where(d.year <= cutoff)[0]
     te = np.where(d.year > cutoff)[0]
     if len(te) < 20 or len(tr) < 50:
-        return {"skipped": f"too few records (train {len(tr)}, test {len(te)})"}
+        return {"skipped": f"too few records (train {len(tr)}, test {len(te)}) at cutoff {cutoff}"}
     names = ["global median", "route median", "Ridge", "Random forest", "XGBoost"]
     P = {n: np.zeros(len(d)) for n in names}
     predict_all(d, X, tr, te, P)
-    return {"train_n": int(len(tr)), "test_n": int(len(te)),
+    return {"cutoff_year": int(cutoff), "train_n": int(len(tr)), "test_n": int(len(te)),
             **{n: metrics(d.size_nm.values[te], P[n][te], d.route.values[te]) for n in names}}
 
 
@@ -142,7 +152,7 @@ def main():
         "route_counts": d.route.value_counts().to_dict(),
         "feature_coverage": X.notna().mean().round(2).to_dict(),
         "grouped_cv_5x5": grouped_cv(d, X),
-        "time_split_train_le_2015": time_split(d, X),
+        "time_split_median_year": time_split(d, X),
         "noise_floor_standard_turkevich": {"curated": noise_floor(std_curated.size_nm),
                                            "automatic": noise_floor(std_auto.size_nm.dropna())},
     }

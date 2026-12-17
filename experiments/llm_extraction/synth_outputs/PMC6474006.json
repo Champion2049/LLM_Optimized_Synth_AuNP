@@ -1,0 +1,36 @@
+{
+  "doi": "10.3390/nano9030412",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Brust-Schiffrin",
+      "route_reason": "thiol-capped (NIBC) AuNPs by NaBH4 reduction of HAuCl4 in methanol",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "stabilizer", "name": "L(D)-NIBC", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 3.2,
+         "evidence": "L(D)-NIBC (3.2 mg) was introduced to the mixture of HAuCl4"},
+        {"role": "gold", "name": "HAuCl4 in methanol", "volume_mL": 0.2, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "HAuCl4 (0.2 mL, 25 mmol"},
+        {"role": "other", "name": "acetic acid", "volume_mL": 0.05, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "and acetic acid (0.05 mL) under vigorous stirring in the ice bath"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.1, "concentration_mM": 0.1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.1 mL NaBH4 (0.1 mmol"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 60, "evidence": "was immediately added and stirred for 1 h with an ice bath"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 4.0, "sd": 1.0, "evidence": "average diameters of both L-NIBC-AuNPs and D-NIBC-AuNPs were 4.0 ± 1.0 nm"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 6, "sd": 2, "evidence": "ultra-pure water measured by the DLS were 6 ± 2 nm"},
+        "zeta_mV": {"value": -20, "evidence": "negatively charged in the ultrapure water with a zeta potential at about −20 mV"},
+        "spr_nm": {"value": 520, "evidence": "shoulder peaks around 520 nm"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "L- and D-enantiomer preparations use the same recipe; one record. Shape from 'nearly spherical'. NaBH4 concentration written as 0.1 mmol/L in the text. Reaction in ice bath (no numeric temperature)."
+}

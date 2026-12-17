@@ -9,6 +9,13 @@ experiments/fulltext_drug/
 # with experiments/llm_extraction/prepare_inputs.py and prepare_drug_inputs.py)
 experiments/llm_extraction/inputs/
 experiments/llm_extraction/drug_inputs/
+experiments/llm_extraction/synth_inputs/
 
 # third-party datasets: redistribute per their own terms, see experiments/external_data/SOURCES.md
 experiments/external_data/*.xlsx
+
+# downloaded synthesis full texts (publisher copyright; not redistributed)
+experiments/fulltext_synth/
+
+# trained artifacts for the Streamlit app (regenerate with train_deployment_model.py)
+deployment_model/model.keras

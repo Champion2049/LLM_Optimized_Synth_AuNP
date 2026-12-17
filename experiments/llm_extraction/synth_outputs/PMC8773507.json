@@ -1,0 +1,35 @@
+{
+  "doi": "10.3390/biom12010071",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other",
+      "route_reason": "mixed reductants (RA, ascorbic acid, AgNO3) with HAuCl4 at room temperature",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": null, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4·3H2O (1 mM)"},
+        {"role": "reducer", "name": "L-ascorbic acid", "volume_mL": null, "concentration_mM": 2, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "L-AA (2 mM)"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": null, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "AgNO3 (1 mM)"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 15, "evidence": "for 15 min. Afterwards, the AuNPs were stored"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Other",
+      "route_reason": "same recipe with the highest RA concentration (Ratio 4)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": null, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4·3H2O (1 mM)"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 15, "evidence": "for 15 min. Afterwards, the AuNPs were stored"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": {"value": 570, "evidence": "presenting an average size of 570 nm according to DLS analysis"}, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S1 is the general recipe covering Ratios 1-3 (DLS 110-175 nm, SPR 549-561 nm for low RA ratios; ranges not recorded). RA concentrations for each ratio are in Table 1, not in the excerpt. Mixture of spherical/quasi-spherical and planar particles. Ratio 4 AFM size 414 nm is not TEM. Temperature is room temperature (no number)."
+}

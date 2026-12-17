@@ -1,0 +1,28 @@
+{
+  "doi": "10.1098/rsos.180288",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate added to boiling HAuCl4 solution",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 2, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "2 ml of 1% HAuCl4 solution was added into 100 ml boiling water"},
+        {"role": "solvent", "name": "boiling water", "volume_mL": 100, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "2 ml of 1% HAuCl4 solution was added into 100 ml boiling water"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 2, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "2 ml of 1% sodium citrate solution was immediately added"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "2 ml of 1% HAuCl4 solution was added into 100 ml boiling water"},
+      "time_min": {"value": 15, "evidence": "When the solution turned red, it was boiled for another 15 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 20, "sd": null, "evidence": "The 20 nm AuNPs were prepared via a citrate reduction method"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": "6-MAM antibody conjugation (pH 9.0, then BSA block)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "20 nm is the nominal size stated for the particles; no measurement method is given. Time counted from the red colour change."
+}

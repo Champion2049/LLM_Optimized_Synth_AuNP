@@ -1,0 +1,31 @@
+{
+  "doi": "10.3390/bios16080415",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "one-pot hydroquinone reduction with PVP and AgCl sacrificial template",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "stabilizer", "name": "PVP", "volume_mL": 4.5, "concentration_mM": 90, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "4.5 mL of PVP solution (90 mmol/L) was placed in a 10 mL round-bottomed flask"},
+        {"role": "reducer", "name": "hydroquinone", "volume_mL": 0.16, "concentration_mM": 42, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "160 µL of hydroquinone solution (42 mmol/L)"},
+        {"role": "other", "name": "AgNO3", "volume_mL": 0.06, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "60 µL of AgNO3 solution (10 mmol/L)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.1, "concentration_mM": 40, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "100 µL of HAuCl4 solution (40 mmol/L) was added dropwise"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "other",
+        "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 206, "evidence": "increase in hydrodynamic diameter from 206 nm to 210 nm after aptamer conjugation"},
+        "zeta_mV": null,
+        "spr_nm": {"value": 638, "evidence": "the LSPR peak shifted from 638 nm to 644 nm after modification"}
+      },
+      "post_synthesis_modification": "thiolated aptamer conjugation (RPG@Apt)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Rough polyhedral Au-Ag-Cl nanoparticles (RPGs), irregular polyhedral with surface protrusions; synthesised at ambient temperature (no number). 206 nm is the hydrodynamic size of unmodified RPGs; 210 nm and 644 nm refer to aptamer-modified particles and are omitted."
+}

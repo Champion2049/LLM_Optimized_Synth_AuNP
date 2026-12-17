@@ -1,0 +1,29 @@
+{
+  "doi": "10.3390/molecules16108209",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "Au(III) deposited on hydrotalcite then reduced with KBH4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "other", "name": "hydrotalcite (HT) support", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 1000, "evidence": "HT (1.0 g) was added to 50 mL of an aqueous HAuCl4 solution (2 mM)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 50, "concentration_mM": 2, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HT (1.0 g) was added to 50 mL of an aqueous HAuCl4 solution (2 mM)"},
+        {"role": "pH", "name": "aqueous NH3 (10%)", "volume_mL": 0.09, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.09 mL of aqueous NH3 solution (10%) was added"},
+        {"role": "reducer", "name": "KBH4", "volume_mL": 50, "concentration_mM": 18, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "stirred in 50 mL of KBH4 solution (18 mM) under Ar atmosphere"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 60, "evidence": "under Ar atmosphere at room temperature for 1 h"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 2.7, "sd": 0.7, "evidence": "the mean diameter (d) of Au NPs on the surface of HT was 2.7 nm with a standard deviation (σ) of 0.7 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Two-stage: Au(III) loaded on HT with 12 h stirring at room temperature, then reduced with KBH4 for 1 h (time_min refers to reduction step). Gold supported on hydrotalcite, not free colloid. Size from AFM and TEM."
+}

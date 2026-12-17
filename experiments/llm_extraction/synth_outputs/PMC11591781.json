@@ -1,0 +1,32 @@
+{
+  "doi": "10.3390/bios14110523",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of HAuCl4 at 100 C in a microwave reactor",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 2.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "The method used a 15:1 ratio of 2.5 mM tetrachloroauric acid and 1% sodium citrate"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "The method used a 15:1 ratio of 2.5 mM tetrachloroauric acid and 1% sodium citrate"}
+      ],
+      "temperature_C": {"value": 100, "evidence": "which was cycled for 15 min at 100 °C and stirred at 400 rpm"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "other",
+        "tem_diameter_nm": {"value": 15.47, "sd": 3.03, "evidence": "the particle had a hexahedral shape, an average size of 15.47 ± 3.03 nm"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 21.94, "sd": 0.77, "evidence": "average hydrodynamic size of 21.94 ± 0.77 nm"},
+        "zeta_mV": {"value": -22.9, "evidence": "The ZP was −22.9 mV"},
+        "spr_nm": {"value": 520, "evidence": "characteristic plasmon resonance peak at 520 nm"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Two heating stages (1 min at 100 C for HAuCl4, then 15 min at 100 C after citrate), so time_min null. Shape described as hexahedral. 15:1 ratio is by volume presumably (not stated)."
+}

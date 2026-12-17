@@ -1,0 +1,25 @@
+{
+  "doi": "10.1016/j.apsb.2022.05.011",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "seedless CTAB/AgNO3 growth with hydroquinone and a small dose of NaBH4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.4, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.4 mL of HAuCl4 (10 mmol/L)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 10, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 mL of CTAB (0.1 mol/L)"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.0225, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "22.5 μL of AgNO3 (100 mmol/L)"},
+        {"role": "reducer", "name": "hydroquinone", "volume_mL": 0.525, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "525 μL of aqueous hydroquinone (0.1 mol/L)"},
+        {"role": "pH", "name": "HCl", "volume_mL": 0.01, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 μL of HCl (1 mol/L)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.008, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "8 μL of freshly prepared ice-cold NaBH4 solution (0.01 mol/L)"}
+      ],
+      "temperature_C": {"value": 35, "evidence": "aging for 16 h at 35 °C under darkness"},
+      "time_min": {"value": 960, "evidence": "aging for 16 h at 35 °C under darkness"},
+      "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null, "rod_length_nm": {"value": 50, "sd": null, "evidence": "average diameter of 50 nm × 6 nm (length × width)"}, "rod_width_nm": {"value": 6, "sd": null, "evidence": "average diameter of 50 nm × 6 nm (length × width)"}, "hydrodynamic_nm": null, "zeta_mV": {"value": 42.2, "evidence": "were 42.2, −20.8, 12.3 and 21.7 eV, respectively"}, "spr_nm": null},
+      "post_synthesis_modification": "JQ1 and ferric ammonium citrate loading, ZIF-8 shell"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Zeta potentials reported with unit 'eV' (typo for mV) in the order GNRs, JQ1, GNRs@JQ1/FAC, GNRs@JF/ZIF-8; GNRs value 42.2 used. Loading capacity/efficacy of JQ1 and FAC measured but numeric values not in excerpt. Gold added in two stages (reduction with HQ, then ice-cold NaBH4 after 15 min stirring)."
+}

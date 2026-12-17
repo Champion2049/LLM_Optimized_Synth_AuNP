@@ -1,0 +1,56 @@
+{
+  "doi": "10.1021/acsomega.2c06718",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of boiling HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": 0.01,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "One hundred milliliters of 0.01 wt % HAuCl4 was heated to a boil in a 250 mL round-bottomed flask"
+        },
+        {
+          "role": "reducer",
+          "name": "sodium citrate",
+          "volume_mL": 2,
+          "concentration_mM": null,
+          "concentration_pct_wv": 1,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "Then, 2 mL of 1 wt % sodium citrate was immediately added"
+        }
+      ],
+      "temperature_C": {
+        "value": null,
+        "boiling_or_reflux": true,
+        "evidence": "One hundred milliliters of 0.01 wt % HAuCl4 was heated to a boil in a 250 mL round-bottomed flask"
+      },
+      "time_min": {
+        "value": 10,
+        "evidence": "The resultant solution was cooled to room temperature (RT) after 10 min of stirring at the same temperature"
+      },
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "PEG coating by ligand exchange at RT for 2 h"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Gold volume written as 'One hundred milliliters', so volume_mL left null. No particle size in excerpt."
+}

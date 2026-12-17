@@ -1,0 +1,32 @@
+{
+  "doi": "10.2147/ijn.s115473",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "boiling HAuCl4 with trisodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 100, "concentration_mM": 0.25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "100 mL of an aqueous solution of 0.25 mM HAuCl4 was heated to boiling for at least 3 minutes"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 3, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "3 mL of an aqueous solution of 1% trisodium citrate was added at one spot"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "100 mL of an aqueous solution of 0.25 mM HAuCl4 was heated to boiling for at least 3 minutes"},
+      "time_min": {"value": 20, "evidence": "boiling was continued for 20 minutes"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 15.36, "sd": 2.48, "evidence": "average sizes of 15.36±2.48 nm and 15.26±3.92 nm"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 20.64, "sd": 0.03, "evidence": "hydrodynamic diameters of 20.64±0.03 nm and 26.75±0.05 nm"},
+        "zeta_mV": {"value": -35.30, "sd": 0.70, "evidence": "zeta potentials of −35.30±0.70 mV and −35.23±1.35 mV"},
+        "spr_nm": {"value": 515, "evidence": "absorption peaks at 515 nm for AuNPs and 392 nm for AgNPs"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "AgNP synthesis ignored. Shape 'predominantly spherical' applies to both AuNPs and AgNPs."
+}

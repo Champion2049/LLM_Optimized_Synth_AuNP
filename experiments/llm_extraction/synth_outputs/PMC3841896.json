@@ -1,0 +1,67 @@
+{
+  "doi": "10.3390/s7123299",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "glucose reduction of HAuCl4 with starch as capping agent",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 50, "concentration_mM": 0.1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "50 mL (final volume) aqueous solution of 0.1 mM HAuCl4"},
+        {"role": "stabilizer", "name": "starch", "volume_mL": 5, "concentration_mM": null, "concentration_pct_wv": 0.17, "amount_mmol": null, "mass_mg": null, "evidence": "added 5 mL of 0.17% starch (wt%)"},
+        {"role": "reducer", "name": "D-glucose", "volume_mL": 5, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Next, 5 mL and 1 mL of 1 mM D-glucose purged with argon"}
+      ],
+      "temperature_C": {"value": 40, "evidence": "each reaction solution kept stirring at 40 °C for 24 h"},
+      "time_min": {"value": 1440, "evidence": "each reaction solution kept stirring at 40 °C for 24 h"},
+      "pH": null,
+      "product": {
+        "shape": "other",
+        "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 550, "evidence": "The nanohexagon colloidal solution has an absorption band at about 550 nm"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "glucose reduction of HAuCl4 with starch as capping agent",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 50, "concentration_mM": 0.1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "50 mL (final volume) aqueous solution of 0.1 mM HAuCl4"},
+        {"role": "stabilizer", "name": "starch", "volume_mL": 5, "concentration_mM": null, "concentration_pct_wv": 0.17, "amount_mmol": null, "mass_mg": null, "evidence": "added 5 mL of 0.17% starch (wt%)"},
+        {"role": "reducer", "name": "D-glucose", "volume_mL": 1, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Next, 5 mL and 1 mL of 1 mM D-glucose purged with argon"}
+      ],
+      "temperature_C": {"value": 40, "evidence": "each reaction solution kept stirring at 40 °C for 24 h"},
+      "time_min": {"value": 1440, "evidence": "each reaction solution kept stirring at 40 °C for 24 h"},
+      "pH": null,
+      "product": {
+        "shape": "other",
+        "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 545, "evidence": "a rather broader peak at about 545 nm with FWHM of ca. 145 nm"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "cited",
+      "route": "Other",
+      "route_reason": "spheres made by the authors' earlier procedure with a little modification; no recipe given",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 22, "sd": null, "evidence": "The average diameter of the gold nanospheres was around 22 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 523, "evidence": "shows a narrow peak at approximately 523 nm"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S1 (5 mL glucose) is assigned to hexagons and S2 (1 mL glucose) to boots by the order of 'respectively' in the text; this mapping is an inference. Hexagon side length 12 +/- 2 nm and boot length 56 +/- 9 nm (width 23 +/- 5 to 16 +/- 3 nm) are not diameters and are not recorded in fields. Tadpoles (ca. 82 nm long) were also made by the cited method and are not recorded."
+}

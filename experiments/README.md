@@ -38,14 +38,24 @@ fetch scripts recreate them.
 | `biomedical_real_models.py` | Tumour-delivery and cytotoxicity models on the public datasets in `external_data/`, grouped by study versus random split (Section 6.5) |
 | `fetch_open_access.py`, `fetch_openalex_pdfs.py` | Open-access full texts of corpus papers from Europe PMC and OpenAlex |
 | `fetch_drug_loading_corpus.py` | Open-access gold drug-carrier papers from Europe PMC (Section 6.6) |
+| `fetch_synthesis_corpus.py` | Open-access gold-synthesis papers from Europe PMC, for the extended curated set (Section 6.4) |
 
 In `llm_extraction/`:
 
 | File | Role |
 |---|---|
 | `EXTRACTION_PROMPT.md`, `DRUG_LOADING_PROMPT.md`, `MASS_RATIO_PROMPT.md` | Fixed extraction instructions and schemas |
-| `prepare_inputs.py`, `prepare_drug_inputs.py` | Verbatim excerpts given to the extractor (`inputs/`, `drug_inputs/`) |
-| `outputs/`, `drug_outputs/`, `drug_outputs_mass/` | Extracted records, one JSON per paper |
+| `prepare_inputs.py`, `prepare_drug_inputs.py`, `prepare_synth_inputs.py` | Verbatim excerpts given to the extractor (`inputs/`, `drug_inputs/`, `synth_inputs/`) |
+| `outputs/`, `synth_outputs/`, `drug_outputs/`, `drug_outputs_mass/` | Extracted records, one JSON per paper |
 | `verify_extractions.py`, `verify_drug_loading.py` | Keep a value only if its quotation is verbatim in the source and contains the number; compute ratios; write the datasets and hand-validation samples |
 | `curated_models.py` | Size models on curated recipes, grouped by paper, and the label-noise comparison (Section 6.4) |
 | `drug_loading_analysis.py` | Drug-loading summaries per paper, attachment comparison and grouped-versus-random models (Section 6.6) |
+
+## Serving the model (paper Section 7.2)
+
+`train_deployment_model.py` at the repository root trains the configuration the paper
+recommends (the Keras hybrid on the five controllable inputs, over the v2 dataset) and writes
+`deployment_model/`: the network, its preprocessing, the suitability windows fitted on the
+training split, and the conformal constants that turn Monte Carlo dropout spread into
+calibrated intervals. The Streamlit page in `Pages/Model.py` serves exactly these artifacts, so
+retraining and restarting the app is enough to update what the interface shows.

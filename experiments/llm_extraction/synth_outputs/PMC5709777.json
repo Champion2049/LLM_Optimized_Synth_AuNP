@@ -1,0 +1,28 @@
+{
+  "doi": "10.1021/acsomega.7b01336",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "trisodium citrate added to boiling HAuCl4 under reflux",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 50, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "to 50 mL of boiling 1 mM HAuCl4 under reflux"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 5, "concentration_mM": 38.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Five milliliters of 38.8 mM trisodium citrate was rapidly added"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "to 50 mL of boiling 1 mM HAuCl4 under reflux"},
+      "time_min": {"value": 15, "evidence": "The solution was removed from heat 15 min after the initial color change"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 13, "sd": null, "evidence": "AuNPs (13 nm) were synthesized via citrate reduction"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 519, "evidence": "calculated using the absorbance at 519 nm"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "13 nm stated as nominal size; text says size was confirmed by TEM. Time is counted from the initial color change, not from citrate addition."
+}

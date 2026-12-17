@@ -27,6 +27,9 @@ import pandas as pd
 
 HERE = "experiments/llm_extraction"
 INPUTS, OUTPUTS = f"{HERE}/inputs", f"{HERE}/outputs"
+# (inputs, outputs) pairs to verify: the original corpus-derived set and the wider Europe PMC
+# synthesis set, which is keyed by PMCID instead of DOI.
+PAIRS = [(INPUTS, OUTPUTS), (f"{HERE}/synth_inputs", f"{HERE}/synth_outputs")]
 NUM = re.compile(r"\d+(?:[.,]\d+)?")
 SCI = re.compile(r"(\d+(?:\.\d+)?)\s*[×xX]\s*10\s*[−\-–^]?\s*(\d+)")
 SCALES = (1, 1e3, 1e-3, 60, 1 / 60, 1e6, 1e-6)  # unit-prefix and h/min/s conversions only
@@ -109,9 +112,11 @@ def field(obj, source, kind):
 
 def main():
     syn_rows, dl_rows = [], []
-    for out in sorted(glob.glob(f"{OUTPUTS}/*.json")):
+    outs = [(src_dir, o) for src_dir, out_dir in PAIRS
+            for o in sorted(glob.glob(f"{out_dir}/*.json"))]
+    for src_dir, out in outs:
         key = os.path.splitext(os.path.basename(out))[0]
-        src_path = f"{INPUTS}/{key}.txt"
+        src_path = f"{src_dir}/{key}.txt"
         if not os.path.exists(src_path):
             stats["output without input"] += 1
             continue

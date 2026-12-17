@@ -1,0 +1,71 @@
+{
+ "doi": "10.1038/s41598-019-55555-3",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "tryptone as reducer and stabilizer, heated at 100 C at pH 12",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Gold (III) chloride trihydrate (1 mM) was mixed with tryptone"
+    },
+    {
+     "role": "stabilizer",
+     "name": "tryptone (1 mg/mL)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "tryptone (1 mg/mL; pH 12)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated on a hot plate for 15 min at 100 °C with continuous stirring"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "heated on a hot plate for 15 min at 100 °C with continuous stirring"
+   },
+   "pH": {
+    "value": 12,
+    "evidence": "tryptone (1 mg/mL; pH 12)"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 25,
+     "sd": null,
+     "evidence": "their average size distribution (~25 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 269,
+     "evidence": "Z average), 269 ± 10.0 nm"
+    },
+    "zeta_mV": {
+     "value": -18.5,
+     "evidence": "a negative zeta potential of −18.5 ± 5 mV"
+    },
+    "spr_nm": {
+     "value": 540,
+     "evidence": "the absorbance peak at 540 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Tryptone concentration is a mass concentration (1 mg/mL), not recorded numerically. Volumes not given. Temperature 100 C is the plate setting. TEM size is approximate (~25 nm)."
+}

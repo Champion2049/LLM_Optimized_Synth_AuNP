@@ -1,0 +1,18 @@
+{"doi":"10.3390/ijms25105348","syntheses":[
+{"id":"S1","source":"described","route":"Turkevich","route_reason":"citrate reduction of refluxing HAuCl4, modified Turkevich","uses_seed_from":null,
+"reagents":[
+{"role":"gold","name":"HAuCl4","volume_mL":50,"concentration_mM":null,"concentration_pct_wv":0.02,"amount_mmol":null,"mass_mg":null,"evidence":"0.02% HAuCl4 solution (50 mL) was refluxed"},
+{"role":"reducer","name":"sodium citrate","volume_mL":5,"concentration_mM":null,"concentration_pct_wv":2,"amount_mmol":null,"mass_mg":null,"evidence":"a 2% sodium citrate solution (5 mL) was slowly added dropwise"}],
+"temperature_C":{"value":null,"boiling_or_reflux":true,"evidence":"0.02% HAuCl4 solution (50 mL) was refluxed"},
+"time_min":null,"pH":null,
+"product":{"shape":null,"tem_diameter_nm":{"value":26.11,"sd":9.02,"evidence":"average diameter of VD3-GNPs = 16.6 ± 2.41 nm and of GNPs = 26.11 ± 9.02 nm"},"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":{"value":26,"evidence":"while the GNP diameter was ~26 nm using DLS"},"zeta_mV":{"value":-17.5,"evidence":"for GNPs, Pavg = −17.5 mV ± 2.0"},"spr_nm":{"value":526,"evidence":"The maximum absorbance in GNPs and VD3-GNPs was observed at 526 and 530 nm, respectively."}},
+"post_synthesis_modification":null},
+{"id":"S2","source":"described","route":"Other","route_reason":"VD3-PEG conjugation onto S1 GNPs","uses_seed_from":"S1",
+"reagents":[
+{"role":"stabilizer","name":"VD3-PEG","volume_mL":null,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"VD3-GNPs were fabricated (1:1 volume ratio of GNPs (diluted 100 times) and VD3-PEG solution (50 µg/mL))"}],
+"temperature_C":null,
+"time_min":{"value":1440,"evidence":"while the mixture was vigorously stirred at room temperature for 24 h"},
+"pH":null,
+"product":{"shape":"sphere","tem_diameter_nm":{"value":16.6,"sd":2.41,"evidence":"average diameter of VD3-GNPs = 16.6 ± 2.41 nm and of GNPs = 26.11 ± 9.02 nm"},"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":{"value":34.6,"evidence":"VD3-GNPs in solution have a mean diameter of ~34.6 ± 0.6 nm"},"zeta_mV":{"value":24.4,"evidence":"Pavg = 24.4 ± 1.8 mV for VD3-GNPs"},"spr_nm":{"value":530,"evidence":"The maximum absorbance in GNPs and VD3-GNPs was observed at 526 and 530 nm, respectively."}},
+"post_synthesis_modification":"vitamin D3-PEG conjugation"}],
+"drug_loading":[],"notes":"S1 TEM shape described as both spherical and elliptical so shape left null. VD3 concentration 388 nM by HPLC not a loading percentage."}

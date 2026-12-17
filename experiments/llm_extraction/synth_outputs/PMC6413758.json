@@ -1,0 +1,377 @@
+{
+ "doi": "10.2147/ijn.s192520",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB-capped NaBH4 seed solution",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 0.5 mM HAuCl4 solution was mixed with 5 mL of 0.2 M CTAB solution"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 0.2 M CTAB solution"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "About 0.6 mL of 0.01 M NaBH4 freshly prepared in ice-cold water"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 2,
+    "evidence": "the reaction was stopped after 2 minutes"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB, AgNO3, ascorbic acid growth solution seeded with CTAB-capped NaBH4 seeds",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 75,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "75 mL of 0.2 M CTAB solution"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 3.75,
+     "concentration_mM": 4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3.75 mL of 4 mM AgNO3 solution"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 75,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "75 mL of 0.001 M HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 1.05,
+     "concentration_mM": 78.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.05 mL of 0.0788 M C6H8O6"
+    },
+    {
+     "role": "seed",
+     "name": "seed solution",
+     "volume_mL": 0.108,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.108 mL of the seed solution was added to the growth solution"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 1320,
+    "evidence": "kept undisturbed at 27°C–30°C for 22 hours"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 40,
+     "evidence": "compared to Au800-CTAB (40 mV)"
+    },
+    "spr_nm": {
+     "value": 800,
+     "evidence": "Synthesis of AuNRs with longitudinal wavelength of ~800 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB, AgNO3, ascorbic acid growth solution seeded with CTAB-capped NaBH4 seeds",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 75,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "75 mL of 0.2 M CTAB solution"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.485,
+     "concentration_mM": 12.36,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.485 mL of 12.36 mM AgNO3 solution"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 75,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "75 mL of 0.001 M HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 1.8,
+     "concentration_mM": 78.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.8 mL of 0.0788 M C6H8O6"
+    },
+    {
+     "role": "seed",
+     "name": "seed solution",
+     "volume_mL": 0.108,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.108 mL of the seed solution was added to the growth solution"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 1320,
+    "evidence": "kept undisturbed at 27°C–30°C for 22 hours"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 700,
+     "evidence": "Synthesis of gold nanorods (AuNRs) with longitudinal wavelength (~700 nm)"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB, AgNO3, ascorbic acid growth solution seeded with CTAB-capped NaBH4 seeds",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 75,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "75 mL of 0.2 M CTAB solution"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 2.184,
+     "concentration_mM": 12.36,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2.184 mL of 12.36 mM AgNO3 solution"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 75,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "75 mL of 0.001 M HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 1.8,
+     "concentration_mM": 78.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.8 mL of 0.0788 M C6H8O6"
+    },
+    {
+     "role": "seed",
+     "name": "seed solution",
+     "volume_mL": 0.108,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.108 mL of the seed solution was added to the growth solution"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 1320,
+    "evidence": "kept undisturbed at 27°C–30°C for 22 hours"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 725,
+     "evidence": "Synthesis of AuNRs with longitudinal wavelength (~725 nm)"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S5",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB, AgNO3, ascorbic acid growth solution seeded with CTAB-capped NaBH4 seeds",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 75,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "75 mL of 0.2 M CTAB solution"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 3,
+     "concentration_mM": 4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3 mL of 4 mM AgNO3 solution"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 75,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "75 mL of 0.001 M HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 1.05,
+     "concentration_mM": 78.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.05 mL of 0.0788 M C6H8O6"
+    },
+    {
+     "role": "seed",
+     "name": "seed solution",
+     "volume_mL": 0.108,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.108 mL of the seed solution was added to the growth solution"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 1320,
+    "evidence": "kept undisturbed at 27°C–30°C for 22 hours"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 765,
+     "evidence": "Synthesis of AuNRs with longitudinal wavelength (~765 nm)"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Growth temperature is stated as 27C-30C (a range), so left null. Time 22 h converted to 1320 min. Zeta 40 mV is for Au800-CTAB (S2). Epirubicin complexing is described only with mass ratios (MR=5); no loading percentage in the excerpt. Rod dimensions not given; longitudinal SPR wavelengths come from the synthesis headings (nominal ~)."
+}

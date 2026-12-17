@@ -1,0 +1,38 @@
+{
+  "doi": "10.3390/nano12040646",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Seed-Mediated (spheres)",
+      "route_reason": "CTAB-capped NaBH4 seed solution",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.01 M HAucl4 and 0.01 M cold NaBH4 in 0.1 M CTAB"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": null, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.01 M HAucl4 and 0.01 M cold NaBH4 in 0.1 M CTAB"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": null, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.01 M HAucl4 and 0.01 M cold NaBH4 in 0.1 M CTAB"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 120, "evidence": "standing reacted for 2 h at room temperature"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Seed-Mediated (spheres)",
+      "route_reason": "seeded growth in CTAB/ascorbic acid growth solution",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.01 M HAucl4 and 0.1 M AA in 0.02 M CTAB was prepared as a growth solution"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": null, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.01 M HAucl4 and 0.1 M AA in 0.02 M CTAB was prepared as a growth solution"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": null, "concentration_mM": 20, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.01 M HAucl4 and 0.1 M AA in 0.02 M CTAB was prepared as a growth solution"},
+        {"role": "seed", "name": "seed solution (S1)", "volume_mL": 0.02, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "20 μL of the seed solution was introduced into the 24 mL of the growth solution"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": {"value": 15, "sd": null, "evidence": "the diameter of AuS synthesized using the seed-mediated growth method is approximately 15 nm"}, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": {"value": 27.9, "evidence": "The hydrodynamic size and zeta potential of AuS and PEG-AuS are 27.9 nm, 27.4 mV and 61.8 nm, 1.37 mV, respectively"}, "zeta_mV": {"value": 27.4, "evidence": "The hydrodynamic size and zeta potential of AuS and PEG-AuS are 27.9 nm, 27.4 mV and 61.8 nm, 1.37 mV, respectively"}, "spr_nm": {"value": 524, "evidence": "the maximum surface plasmon absorption is at 524 nm"}},
+      "post_synthesis_modification": "SH-PEG-NHS coating (PEG-AuS; 21 nm, SPR 531 nm, hydrodynamic 61.8 nm, zeta 1.37 mV)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Text also says about 20 nm AuSs after 12-16 h growth (range, time null) but characterization section gives about 15 nm; 15 nm used. Seeds stated as less than 5 nm (not recorded)."
+}
