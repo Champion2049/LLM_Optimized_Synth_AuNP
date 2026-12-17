@@ -1,0 +1,157 @@
+{
+  "tumor_delivery": {
+    "n_formulations": 534,
+    "n_studies": 296,
+    "n_gold": 70,
+    "n_gold_studies": 31,
+    "median_de_max_pct_id": {
+      "all": 1.01,
+      "gold": 1.98
+    },
+    "grouped_cv_all": {
+      "global median": {
+        "n": 534,
+        "r2": -0.008,
+        "spearman": -0.119,
+        "mae": 0.556
+      },
+      "material median": {
+        "n": 534,
+        "r2": -0.055,
+        "spearman": 0.144,
+        "mae": 0.556
+      },
+      "random forest": {
+        "n": 534,
+        "r2": -0.006,
+        "spearman": 0.215,
+        "mae": 0.552
+      }
+    },
+    "grouped_cv_gold_only_rows": {
+      "global median": {
+        "n": 70,
+        "r2": -0.194,
+        "spearman": 0.241,
+        "mae": 0.526
+      },
+      "material median": {
+        "n": 70,
+        "r2": -0.049,
+        "spearman": -0.232,
+        "mae": 0.48
+      },
+      "random forest": {
+        "n": 70,
+        "r2": -0.259,
+        "spearman": -0.222,
+        "mae": 0.529
+      }
+    },
+    "feature_importance": {
+      "zeta_mv": 0.249,
+      "log_dose": 0.196,
+      "log_size": 0.188,
+      "log_hd": 0.169,
+      "active": 0.038,
+      "mat=Liposome": 0.033,
+      "mat=Polymeric": 0.023,
+      "mat=Gold": 0.02
+    },
+    "gold_size_vs_delivery_spearman": 0.12,
+    "leakage_check_rf": {
+      "random split": {
+        "n": 534,
+        "r2": 0.154,
+        "spearman": 0.43,
+        "mae": 0.489
+      },
+      "grouped by study": {
+        "n": 534,
+        "r2": -0.006,
+        "spearman": 0.215,
+        "mae": 0.552
+      }
+    }
+  },
+  "cytotoxicity": {
+    "n_measurements": 2896,
+    "n_studies": 89,
+    "n_gold": 176,
+    "n_gold_studies": 7,
+    "grouped_cv_viability_all": {
+      "global median": {
+        "n": 2896,
+        "r2": -0.124,
+        "spearman": -0.128,
+        "mae": 25.446
+      },
+      "material median": {
+        "n": 2896,
+        "r2": -0.131,
+        "spearman": 0.204,
+        "mae": 26.015
+      },
+      "random forest": {
+        "n": 2896,
+        "r2": 0.01,
+        "spearman": 0.169,
+        "mae": 26.084
+      }
+    },
+    "grouped_cv_viability_gold_rows": {
+      "global median": {
+        "n": 176,
+        "r2": -0.117,
+        "spearman": -0.507,
+        "mae": 13.569
+      },
+      "material median": {
+        "n": 176,
+        "r2": -0.219,
+        "spearman": -0.507,
+        "mae": 12.223
+      },
+      "random forest": {
+        "n": 176,
+        "r2": -1.396,
+        "spearman": -0.362,
+        "mae": 22.237
+      }
+    },
+    "grouped_cv_iso_cytotoxic_all": {
+      "n": 2896,
+      "toxic_rate": 0.334,
+      "auc": 0.589,
+      "f1_at_0.5": 0.362
+    },
+    "grouped_cv_iso_cytotoxic_gold": {
+      "n": 176,
+      "toxic_rate": 0.091,
+      "auc": 0.349,
+      "f1_at_0.5": 0.045
+    },
+    "leakage_check_rf_viability": {
+      "random split": {
+        "n": 2896,
+        "r2": 0.632,
+        "spearman": 0.803,
+        "mae": 13.037
+      },
+      "grouped by study": {
+        "n": 2896,
+        "r2": 0.004,
+        "spearman": 0.174,
+        "mae": 26.145
+      }
+    },
+    "leakage_check_rf_iso_class": {
+      "random split": {
+        "auc": 0.933
+      },
+      "grouped by study": {
+        "auc": 0.589
+      }
+    }
+  }
+}

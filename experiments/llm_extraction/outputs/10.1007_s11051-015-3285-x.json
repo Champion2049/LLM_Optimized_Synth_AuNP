@@ -1,0 +1,55 @@
+{
+  "doi": "10.1007/s11051-015-3285-x",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "borohydride reduction of gold salt with CTAB giving seeds for nanorods",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "gold(III) chloride trihydrate", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "reduction of a gold salt (gold(III) chloride trihydrate) by borohydride"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "hexadecyltrimethylammonium bromide (CTAB) used as a capping agent"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 3.5, "sd": null, "evidence": "a solution of the seed nanoparticles (3.5 nm) was prepared"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "ascorbic acid growth with CTAB and silver nitrate from seeds",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "gold salt is reduced by ascorbic acid in the presence of the CTAB micelles"},
+        {"role": "shape_director", "name": "silver nitrate", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Additionally, silver nitrate was added to the reaction mixture"}
+      ],
+      "temperature_C": {"value": 29, "evidence": "The reaction was performed at 29 \u0003C."},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 817, "evidence": "The maximum of l-SPR band of freshly synthesized NRs in water was placed at 817 nm"}
+      },
+      "post_synthesis_modification": "Na2S added one hour after seed injection to stop shortening; later PSS, PAH, PVP layers and transfer to IPA"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Recipe given only in brief; amounts are not stated. The 32.1 nm x 9.4 nm rod size is a simulation model, not a measurement, so it was omitted. SPR value is the longitudinal band."
+}

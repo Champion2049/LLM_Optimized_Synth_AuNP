@@ -1,0 +1,49 @@
+{
+ "doi": "10.3390/pharmaceutics15020458",
+ "pmcid": "PMC9960602",
+ "measurements": [
+  {
+   "drug": "dacarbazine",
+   "metric": "loading_efficiency_pct",
+   "value": 99,
+   "sd": null,
+   "evidence": "According to this, 99% of the initial mass of DB remains in the βCD@DB complex loaded to the nanosystem.",
+   "definition_given": null,
+   "core_material": "gold",
+   "shape": "sphere",
+   "core_size_nm": {
+    "value": 12,
+    "evidence": "HR-TEM images of the PEG-AuNPs-βCD@DB nanosystem show the spherical shape of the nanoparticles with an average diameter of 12 nm"
+   },
+   "hydrodynamic_nm": {
+    "value": 65,
+    "evidence": "an increase in hydrodynamic diameter from 45 to 65 nm and PDI from 0.3 to 0.4"
+   },
+   "zeta_mV": null,
+   "surface_coating": "PEG5000-SH, β-cyclodextrin complex",
+   "attachment": "thiol/Au bond",
+   "drug_to_carrier_feed_ratio": null,
+   "loading_pH": null,
+   "condition_label": "PEG-AuNPs-βCD@DB (loading onto AuNPs)"
+  },
+  {
+   "drug": "dacarbazine",
+   "metric": "loading_content_pct",
+   "value": 16,
+   "sd": null,
+   "evidence": "which represents a βCD loading capacity of 16% for DB",
+   "definition_given": null,
+   "core_material": "other",
+   "shape": null,
+   "core_size_nm": null,
+   "hydrodynamic_nm": null,
+   "zeta_mV": null,
+   "surface_coating": "β-cyclodextrin",
+   "attachment": "unclear",
+   "drug_to_carrier_feed_ratio": null,
+   "loading_pH": null,
+   "condition_label": "βCD@DB inclusion complex (no gold)"
+  }
+ ],
+ "notes": "99% is stated as retained mass from supernatant (efficiency, Eq 4 not shown). 16% is beta-cyclodextrin loading capacity from phase solubility, before gold attachment."
+}

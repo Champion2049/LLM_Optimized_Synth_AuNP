@@ -1,0 +1,61 @@
+{
+ "doi": "10.1021/nn401764r",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Turkevich",
+   "route_reason": "citrate-stabilized Au nanospheres synthesized as described elsewhere",
+   "uses_seed_from": null,
+   "reagents": [],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": null,
+     "evidence": "Au nanospheres (15 nm) were synthesized as described elsewhere"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "mPEG-SH (Mw 5000) functionalization"
+  },
+  {
+   "id": "S2",
+   "source": "cited",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB-coated Au nanorods following the protocol of Jana, then PEG-SH exchange",
+   "uses_seed_from": null,
+   "reagents": [],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": {
+     "value": 37,
+     "sd": 7,
+     "evidence": "long axis 37 ( 7 nm, small axis 11 ( 2 nm"
+    },
+    "rod_width_nm": {
+     "value": 11,
+     "sd": 2,
+     "evidence": "long axis 37 ( 7 nm, small axis 11 ( 2 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "CTAB replaced by 5 kg/mol PEG-SH"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Gold recipes are only cited or in the Supporting Information. Source text has garbled symbols (for example +/- appears as an open parenthesis); evidence copied as is. Other nanoparticles in the paper (Ag, SiO2, Ag@SiO2, raspberry-like) ignored. A 60 nm core Au@PEG is mentioned without recipe."
+}

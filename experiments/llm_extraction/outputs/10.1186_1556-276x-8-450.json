@@ -1,0 +1,319 @@
+{
+ "doi": "10.1186/1556-276x-8-450",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB/NaBH4 seed solution",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "combining (5 mL, 0.5 mM)"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "CTAB (5 mL, 0.2 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "freshly made NaBH4 (0.6 mL, 0.01 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "aged for 2 h at 25°C for further use"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "aged for 2 h at 25°C for further use"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "CTAB/AA growth from seed; spherical sample",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4‧3H2O (5 mL, 1 mM)"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "and CTAB (5 mL, 0.2 M)"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.2 mL AgNO3 (spherical and short and long rods are 0.01 and 0.04 M, respectively)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.07,
+     "concentration_mM": 78.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AA (70 μL, 0.0788 M)"
+    },
+    {
+     "role": "seed",
+     "name": "seed solution",
+     "volume_mL": 0.025,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "25 μL of the seed solution was added to the growth solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "The mixture was allowed to react at 30°C."
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 66,
+     "sd": null,
+     "evidence": "almost spherical and uniformly dispersed with a size of about 66 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 540,
+     "evidence": "The standard absorption wavelength is about 540 nm for the spherical gold nanoparticles."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB/AA/Ag growth; short rods (AR ~2.5)",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4‧3H2O (5 mL, 1 mM)"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "and CTAB (5 mL, 0.2 M)"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.2 mL AgNO3 (spherical and short and long rods are 0.01 and 0.04 M, respectively)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.07,
+     "concentration_mM": 78.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AA (70 μL, 0.0788 M)"
+    },
+    {
+     "role": "seed",
+     "name": "seed solution",
+     "volume_mL": 0.025,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "25 μL of the seed solution was added to the growth solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "The mixture was allowed to react at 30°C."
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": {
+     "value": 55,
+     "sd": null,
+     "evidence": "the length and width of the short gold nanorods are 55 and 22 nm, respectively"
+    },
+    "rod_width_nm": {
+     "value": 22,
+     "sd": null,
+     "evidence": "the length and width of the short gold nanorods are 55 and 22 nm, respectively"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 670,
+     "evidence": "The short gold nanorods show the transverse SPR band at 510 nm and the longitudinal SPR band at 670 nm."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB/AA/Ag growth; long rods (AR ~4)",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4‧3H2O (5 mL, 1 mM)"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "and CTAB (5 mL, 0.2 M)"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.2 mL AgNO3 (spherical and short and long rods are 0.01 and 0.04 M, respectively)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.07,
+     "concentration_mM": 78.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AA (70 μL, 0.0788 M)"
+    },
+    {
+     "role": "seed",
+     "name": "seed solution",
+     "volume_mL": 0.025,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "25 μL of the seed solution was added to the growth solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "The mixture was allowed to react at 30°C."
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": {
+     "value": 55,
+     "sd": null,
+     "evidence": "the length and width of the long gold nanorods are 55 and 14 nm, respectively"
+    },
+    "rod_width_nm": {
+     "value": 14,
+     "sd": null,
+     "evidence": "the length and width of the long gold nanorods are 55 and 14 nm, respectively"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 710,
+     "evidence": "The long gold nanorods show the transverse SPR band at 510 nm and the longitudinal SPR band at 710 nm."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Seed gold salt name missing in text ('combining (5 mL, 0.5 mM)'); assumed HAuCl4 by role only. AgNO3 concentration sentence ambiguous (0.01 and 0.04 M for 'spherical and short and long rods'), so concentration left null. Sphere diameter reported as both about 66 nm and 45 nm; 66 nm used. Evidence for S2-S4 reagents/temperature shared. Rod size listed 55x22 and 55x14."
+}

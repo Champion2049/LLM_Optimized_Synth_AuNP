@@ -1,0 +1,42 @@
+{
+  "doi": "10.1038/srep38541",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "sodium citrate reduction of HAuCl4 on hot plate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 20, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "20 ml of 1 mM gold chloride (HAuCl4"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 3, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "Three ml of 1% trisodium citrate was added"}
+      ],
+      "temperature_C": {"value": 80, "evidence": "was stirred on a hot plate (80 °C) at high speed"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 10, "sd": null, "evidence": "had a well-dispersed, high-density, spherical structure and had an average size of 10 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "HS-PEG-OMe coating, then doxorubicin conjugation via pH-sensitive hydrazone linker (NanoDox)"
+    }
+  ],
+  "drug_loading": [
+    {
+      "drug": "doxorubicin",
+      "carrier_synthesis_id": "S1",
+      "metric": "loading_efficiency_pct",
+      "definition_given": null,
+      "value": 71,
+      "particle_size_nm": 10,
+      "surface_chemistry": "HS-PEG-OMe via Au-S, then Dox via pH sensitive hydrazone linker",
+      "evidence": "determining the loading efficiency of Dox revealed 71%"
+    }
+  ],
+  "notes": "Heating end point is a color change to wine red, no time given. NanoDox zeta potential (+10.13 mV) belongs to the Dox-conjugated particle, not entered. 29% NanoDox loaded onto exosomes (Au by ICP-MS) is loading into a different carrier, not entered."
+}

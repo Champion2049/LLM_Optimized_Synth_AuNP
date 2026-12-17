@@ -1,0 +1,145 @@
+{
+  "doi": "10.1038/srep17203",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/NaBH4 seed for nanorod growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "surfactant",
+          "name": "CTAB",
+          "volume_mL": 7.5,
+          "concentration_mM": 100,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "7.5 mL 0.1 M of CTAB was mixed with 250 μ L 0.01 M HAuCl4"
+        },
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 0.25,
+          "concentration_mM": 10,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "7.5 mL 0.1 M of CTAB was mixed with 250 μ L 0.01 M HAuCl4"
+        },
+        {
+          "role": "reducer",
+          "name": "NaBH4",
+          "volume_mL": 0.6,
+          "concentration_mM": 10,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "followed by addition of 600 μ L 0.01 NaBH4"
+        }
+      ],
+      "temperature_C": null,
+      "time_min": {
+        "value": 2,
+        "evidence": "Seeds formed after 2 minutes of mixing."
+      },
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB, AgNO3, ascorbic acid growth solution seeded",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {
+          "role": "surfactant",
+          "name": "CTAB",
+          "volume_mL": 40,
+          "concentration_mM": 100,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "mixing 40 mL  www.nature.com/scientificreports/ 6 Scientific Reports | 5:17203 | DOI: 10.1038/srep17203 of 0.1 M CTAB"
+        },
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 1.7,
+          "concentration_mM": 10,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "1.7 mL 0.01 M HAuCl4, 250 μ L of 0.01 AgNO3"
+        },
+        {
+          "role": "shape_director",
+          "name": "AgNO3",
+          "volume_mL": 0.25,
+          "concentration_mM": 10,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "1.7 mL 0.01 M HAuCl4, 250 μ L of 0.01 AgNO3"
+        },
+        {
+          "role": "reducer",
+          "name": "L-ascorbic acid",
+          "volume_mL": 0.27,
+          "concentration_mM": 100,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "and 270 μ L of 0.1 M L-ascorbic acid, followed by 420 μ L of the seed solution"
+        },
+        {
+          "role": "seed",
+          "name": "seed solution",
+          "volume_mL": 0.42,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "and 270 μ L of 0.1 M L-ascorbic acid, followed by 420 μ L of the seed solution"
+        }
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {
+          "value": 41.4,
+          "sd": 3.5,
+          "evidence": "average length, width, and aspect ratio for the PEG-nanorods was determined to be 41.4 ± 3.5 nm, 10.7 ± 0.6 nm"
+        },
+        "rod_width_nm": {
+          "value": 10.7,
+          "sd": 0.6,
+          "evidence": "average length, width, and aspect ratio for the PEG-nanorods was determined to be 41.4 ± 3.5 nm, 10.7 ± 0.6 nm"
+        },
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {
+          "value": 800,
+          "evidence": "at its plasmon resonance (~800 nm)"
+        }
+      },
+      "post_synthesis_modification": "mPEG-SH (5 kDa) PEGylation"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Growth time stated only as 'several hours'. Source sentence for growth solution is split by a page header in the extracted text. Sizes are for PEG-nanorods."
+}

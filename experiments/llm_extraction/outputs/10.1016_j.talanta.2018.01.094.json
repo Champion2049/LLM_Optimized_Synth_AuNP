@@ -1,0 +1,59 @@
+{
+  "doi": "10.1016/j.talanta.2018.01.094",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "CTAB-capped gold seeds bound to silica-coated magnetite",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "warming 5 mL of 0.2 M CTAB in Millipore water to 30°C"},
+        {"role": "gold", "name": "HAuCl4∙xH2O", "volume_mL": 0.125, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "adding 0.125 mL of 0.01 M HAuCl4∙xH2O to the vial while magnetically stirring"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "warming 5 mL of 0.2 M CTAB in Millipore water to 30°C"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "seeds grown into spiky gold shells on silica-coated magnetite in CTAB growth bath",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "seed", "name": "seeded particles", "volume_mL": 0.4, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "400 μL seeded particles were added to 20 mL of growth solution"},
+        {"role": "other", "name": "growth solution", "volume_mL": 20, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "400 μL seeded particles were added to 20 mL of growth solution"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "shell",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Seeds are attached to silica-coated magnetite functionalized with MUA/APTES. Growth solution composition and reducer for seeds are not given in the excerpt (CTAB, HAuCl4, NaBH4, AgNO3, ascorbic acid only listed as materials). The text describes the product as anisotropic gold shells / spikes."
+}

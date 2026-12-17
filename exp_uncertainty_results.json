@@ -1,0 +1,99 @@
+{
+  "n_fit": 13600,
+  "n_cal": 2400,
+  "n_test": 4000,
+  "passes": 100,
+  "alpha": 0.1,
+  "targets": {
+    "Particle_Size_nm": {
+      "r2_deterministic": 0.972,
+      "r2_mc_mean": 0.976,
+      "raw_mc_coverage": 0.88,
+      "raw_mc_mean_width": 18.26,
+      "conformal_q": 1.66,
+      "calibrated_coverage": 0.893,
+      "calibrated_mean_width": 18.9,
+      "calibrated_coverage_min_route": 0.772,
+      "spearman_sd_vs_abs_error": 0.029,
+      "window": [
+        2.0,
+        30.6
+      ],
+      "share_uncertain": 0.374,
+      "decision_accuracy_confident": 0.987,
+      "decision_accuracy_uncertain": 0.896
+    },
+    "Particle_Width_nm": {
+      "r2_deterministic": 0.929,
+      "r2_mc_mean": 0.936,
+      "raw_mc_coverage": 0.889,
+      "raw_mc_mean_width": 20.05,
+      "conformal_q": 1.64,
+      "calibrated_coverage": 0.894,
+      "calibrated_mean_width": 20.41,
+      "calibrated_coverage_min_route": 0.833,
+      "spearman_sd_vs_abs_error": 0.218,
+      "window": [
+        2.0,
+        30.4
+      ],
+      "share_uncertain": 0.361,
+      "decision_accuracy_confident": 0.937,
+      "decision_accuracy_uncertain": 0.612
+    },
+    "Drug_Loading_Efficiency": {
+      "r2_deterministic": 0.712,
+      "r2_mc_mean": 0.713,
+      "raw_mc_coverage": 0.368,
+      "raw_mc_mean_width": 3.11,
+      "conformal_q": 6.13,
+      "calibrated_coverage": 0.897,
+      "calibrated_mean_width": 11.89,
+      "calibrated_coverage_min_route": 0.745,
+      "spearman_sd_vs_abs_error": -0.072,
+      "window": [
+        42.3,
+        53.5
+      ],
+      "share_uncertain": 0.74,
+      "decision_accuracy_confident": 0.988,
+      "decision_accuracy_uncertain": 0.817
+    },
+    "Targeting_Efficiency": {
+      "r2_deterministic": 0.658,
+      "r2_mc_mean": 0.658,
+      "raw_mc_coverage": 0.341,
+      "raw_mc_mean_width": 2.98,
+      "conformal_q": 6.75,
+      "calibrated_coverage": 0.908,
+      "calibrated_mean_width": 12.54,
+      "calibrated_coverage_min_route": 0.877,
+      "spearman_sd_vs_abs_error": 0.047,
+      "window": [
+        38.9,
+        59.0
+      ],
+      "share_uncertain": 0.755,
+      "decision_accuracy_confident": 0.952,
+      "decision_accuracy_uncertain": 0.875
+    },
+    "Cytotoxicity": {
+      "r2_deterministic": 0.975,
+      "r2_mc_mean": 0.98,
+      "raw_mc_coverage": 0.896,
+      "raw_mc_mean_width": 10.23,
+      "conformal_q": 1.63,
+      "calibrated_coverage": 0.905,
+      "calibrated_mean_width": 10.34,
+      "calibrated_coverage_min_route": 0.844,
+      "spearman_sd_vs_abs_error": 0.058,
+      "window": [
+        7.1,
+        19.3
+      ],
+      "share_uncertain": 0.365,
+      "decision_accuracy_confident": 0.991,
+      "decision_accuracy_uncertain": 0.701
+    }
+  }
+}

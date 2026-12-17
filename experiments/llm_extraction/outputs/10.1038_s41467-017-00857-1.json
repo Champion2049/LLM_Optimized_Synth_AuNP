@@ -1,0 +1,45 @@
+{
+  "doi": "10.1038/s41467-017-00857-1",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Citrate-NaBH4",
+      "route_reason": "HAuCl4, citrate and ice-cold NaBH4 mixed to make small seeds",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.25, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "aqueous solution of HAuCl4 (250 μl, 10 mM), sodium citrate (500 μl, 10 mM)"},
+        {"role": "stabilizer", "name": "sodium citrate", "volume_mL": 0.5, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "aqueous solution of HAuCl4 (250 μl, 10 mM), sodium citrate (500 μl, 10 mM)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.3, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "and ice-cold NaBH4 (300 μl, 10 mM) sequentially into 18.95 ml of water"},
+        {"role": "solvent", "name": "water", "volume_mL": 18.95, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "sequentially into 18.95 ml of water in a 50 ml Erlenmeyer flask"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 15, "evidence": "The seed solution was incubated at 40–45 °C for 15 min before used"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/NaI seeded growth with ascorbic acid and NaOH giving triangular prisms",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.25, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Aqueous solutions of HAuCl4 (250 μl, 10 mM), NaOH (50 μl, 100 mM), ascorbic acid (50 μl, 100 mM)"},
+        {"role": "pH", "name": "NaOH", "volume_mL": 0.05, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Aqueous solutions of HAuCl4 (250 μl, 10 mM), NaOH (50 μl, 100 mM), ascorbic acid (50 μl, 100 mM)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.05, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Aqueous solutions of HAuCl4 (250 μl, 10 mM), NaOH (50 μl, 100 mM), ascorbic acid (50 μl, 100 mM)"},
+        {"role": "seed", "name": "gold seeds", "volume_mL": 0.022, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "ascorbic acid (50 μl, 100 mM) and gold seeds (22 μl) were sequentially added"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 9, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "were sequentially added into 9 ml of 50 mM CTAB containing 50 μM of NaI"},
+        {"role": "shape_director", "name": "NaI", "volume_mL": null, "concentration_mM": 0.05, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "were sequentially added into 9 ml of 50 mM CTAB containing 50 μM of NaI"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 30, "evidence": "and the mixture was left undisturbed for 30 min"},
+      "pH": null,
+      "product": {"shape": "plate", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "purified with NaCl-induced stacking, then CTAB exchanged for carboxylate-terminated thiol ligand in phosphate buffer"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Product is gold triangular nanoprisms (recorded as plate); text gives 90.9 ± 9.7 nm side length and 7.5 nm thickness, which do not fit the schema size fields. Seed extinction band given as a range (500-505 nm), so not recorded. Seed incubation temperature given as a range (40-45 C), so null."
+}

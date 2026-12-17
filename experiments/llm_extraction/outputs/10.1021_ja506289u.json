@@ -1,0 +1,91 @@
+{
+  "doi": "10.1021/ja506289u",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "CTAB/NaBH4 seed for seed-mediated nanocube growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 2.75, "concentration_mM": 0.909, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "reduction of 2.75 mL HAuCl4·3H2O (0.909 mM)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 283,
+         "evidence": "0.283 g of CTAB dissolved in 5 mL deionized water"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "by 600 μL of an ice cold 0.01 M NaBH4 solution under stirring for 2 min"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 2, "evidence": "by 600 μL of an ice cold 0.01 M NaBH4 solution under stirring for 2 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "seed-mediated CTAB/ascorbic acid growth of gold nanocubes",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "seed", "name": "10-fold diluted seed solution", "volume_mL": 0.35, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.35 mL of 10-fold diluted seed solution was allowed to grow for 4 h"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 400, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 2916,
+         "evidence": "CTAB solution (2.916 g in 400 mL DI water)"},
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 143, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 39.4,
+         "evidence": "HAuCl4·3H2O solution (0.0394 g dissolved in 143 mL DI water)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 6, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "followed by the addition of 6 mL ascorbic acid (1 M)"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 240, "evidence": "0.35 mL of 10-fold diluted seed solution was allowed to grow for 4 h"},
+      "pH": null,
+      "product": {
+        "shape": "cube",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 532, "evidence": "The AuNCs showed an absorption maximum at ∼532 nm"}
+      },
+      "post_synthesis_modification": "PEG (mPEG-SH), then RGD and NLS peptides"
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of boiling HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 150, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "150 mL of 1% HAuCl4·3H2O aqueous solution was brought to boiling, and 3 mL of 0.32% trisodium citrate trihydrate was added"},
+        {"role": "reducer", "name": "trisodium citrate trihydrate", "volume_mL": 3, "concentration_mM": null, "concentration_pct_wv": 0.32, "amount_mmol": null, "mass_mg": null,
+         "evidence": "150 mL of 1% HAuCl4·3H2O aqueous solution was brought to boiling, and 3 mL of 0.32% trisodium citrate trihydrate was added"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "150 mL of 1% HAuCl4·3H2O aqueous solution was brought to boiling"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 42, "sd": null, "evidence": "These AuNSs showed an absorption maximum around 540 nm and were ∼42 nm in diameter."},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 540, "evidence": "These AuNSs showed an absorption maximum around 540 nm and were ∼42 nm in diameter."}
+      },
+      "post_synthesis_modification": "PEG (mPEG-SH), then RGD and NLS peptides"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Nanocube average edge length is about 46 nm by TEM (text: 'average edge length of ∼46 nm'); no schema field for edge length so not entered as a diameter. Some assorted shapes were seen along with cubes. Size of the nanospheres is stated without naming the method."
+}

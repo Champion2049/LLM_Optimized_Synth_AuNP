@@ -31,7 +31,7 @@ st.markdown(
     "A trained regression model predicts the key properties of a gold-nanoparticle "
     "synthesis from its reaction parameters. Each predicted property is then scored against "
     "validated suitability ranges, and every property that falls outside its range is mapped "
-    "to a **pre-validated optimization recommendation** — indexed by *(synthesis method, "
+    "to a **pre-validated optimization recommendation**, indexed by *(synthesis method, "
     "property, direction of deviation)* and accompanied by a one-line mechanistic "
     "justification that can be checked against the literature."
 )
@@ -50,16 +50,16 @@ with col_props:
 with col_models:
     st.markdown('<div class="field-label">Models evaluated</div>', unsafe_allow_html=True)
     st.markdown(
-        "- **Keras** — deep neural network for multi-output regression\n"
-        "- **XGBoost** — gradient-boosted trees\n"
-        "- **DCN** — deep & cross network for feature interactions\n"
-        "- **MLP** — multi-layer perceptron baseline"
+        "- **Keras**: deep neural network for multi-output regression\n"
+        "- **XGBoost**: gradient-boosted trees\n"
+        "- **DCN**: deep and cross network for feature interactions\n"
+        "- **MLP**: multi-layer perceptron baseline"
     )
 
 st.markdown("")
 st.markdown(
     "Enter a set of synthesis parameters and the tool returns the predicted outcome, the "
-    "properties that are out of range, and the specific adjustments to bring them back — "
+    "properties that are out of range, and the specific adjustments to bring them back, "
     "without a lab trial."
 )
 

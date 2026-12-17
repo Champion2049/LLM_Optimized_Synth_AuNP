@@ -1,0 +1,58 @@
+{
+  "doi": "10.1038/srep26466",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/NaBH4 seed solution for rod growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "mixing both 5 mL of 0.2 MolCTAB and 5 ml of 0.5 mMol HAuCl4 solutions"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "mixing both 5 mL of 0.2 MolCTAB and 5 ml of 0.5 mMol HAuCl4 solutions"},
+        {"role": "reducer", "name": "NaBH4 (ice-cold)", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.6 ml of ice-cold 0.01 Mol NaBH4 was added"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 5, "evidence": "under continuous stirring for 5 min which produces seed solution"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB growth solution with AgNO3 and ascorbic acid, seeded",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "mixing 5 ml of 0.2 Mol CTAB, 5 ml of 1 mMol HAuCl4"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "mixing 5 ml of 0.2 Mol CTAB, 5 ml of 1 mMol HAuCl4"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.15, "concentration_mM": 6.4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "150 μl of 0.0064 Mol AgNO3"},
+        {"role": "reducer", "name": "L-ascorbic acid", "volume_mL": 0.085, "concentration_mM": 78.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "85 μl of 0.0788 Mol L-ascorbic acid"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.036, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "36 μl of seed solution was mixed with the growth solution"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 60, "evidence": "mixed with the growth solution under continuous stirring for 1 hour"},
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 40, "sd": 3, "evidence": "length = 40 ± 3 nm"},
+        "rod_width_nm": {"value": 14, "sd": 3, "evidence": "diameter = 14 ± 3 nm"},
+        "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Reaction carried out 'at room temperature' (no numeric value). Sizes determined from SEM. Transverse resonance ~525 nm and longitudinal ~650 nm are scattering peaks from single rods, not recorded as spr_nm. Concentrations written as 'Mol' in the text were read as molar."
+}

@@ -1,0 +1,79 @@
+{
+  "doi": "10.1016/j.jcis.2018.07.124",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB seed (NaBH4) then growth solution with AgNO3 and ascorbic acid",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB (seed solution)", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "An aqueous solution (5 mL, 0.20 M) of CTAB (Sigma-Aldrich) was mixed with HAuCl4 (5 mL, 0.5 mM, Sigma-Aldrich) to prepare the seed solution."},
+        {"role": "gold", "name": "HAuCl4 (seed solution)", "volume_mL": 5, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "An aqueous solution (5 mL, 0.20 M) of CTAB (Sigma-Aldrich) was mixed with HAuCl4 (5 mL, 0.5 mM, Sigma-Aldrich) to prepare the seed solution."},
+        {"role": "reducer", "name": "NaBH4 (seed solution)", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "An ice-cold solution of NaBH4 (0.60 mL, 0.01 M, Sigma-Aldrich) was added to the seed solution"}
+      ],
+      "temperature_C": {"value": 25, "evidence": "the seed solution  6  was kept at 25 °C and used within 2 h"},
+      "time_min": {"value": 2, "evidence": "After 2 min of vigorous stirring"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "growth solution with CTAB, AgNO3, HAuCl4, ascorbic acid and seed addition",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "For the growth solution, CTAB (5 mL, 0.20 M) was mixed with AgNO3 (0.15 mL, 4 mM, Sigma-Aldrich)"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.15, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "For the growth solution, CTAB (5 mL, 0.20 M) was mixed with AgNO3 (0.15 mL, 4 mM, Sigma-Aldrich)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "and HAuCl4 (5 mL, 1mM), and a solution of ascorbic acid (60 µL, 0.1 M, Sigma-Aldrich) was then added"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.06, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "and HAuCl4 (5 mL, 1mM), and a solution of ascorbic acid (60 µL, 0.1 M, Sigma-Aldrich) was then added"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 50, "sd": null, "evidence": "TEM images in Figure 2a show that the rods are ~50 nm in length and ~20 nm in width."},
+        "rod_width_nm": {"value": 20, "sd": null, "evidence": "TEM images in Figure 2a show that the rods are ~50 nm in length and ~20 nm in width."},
+        "hydrodynamic_nm": null,
+        "zeta_mV": {"value": 50.1, "evidence": "Initially the CTAB-stabilized gold NRs were positively charged with a zeta potential of +50.1 ± 0.5 mV."},
+        "spr_nm": {"value": 625, "evidence": "UV-vis extinction spectra revealed characteristic peaks that correspond to ~625 nm and ~530 nm associated with the longitudinal and transverse plasmon resonances, respectively."}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "ligand exchange of S2 CTAB rods to citrate via PSS, not a new gold synthesis",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 50, "sd": null, "evidence": "TEM images in Figure 2a show that the rods are ~50 nm in length and ~20 nm in width."},
+        "rod_width_nm": {"value": 20, "sd": null, "evidence": "TEM images in Figure 2a show that the rods are ~50 nm in length and ~20 nm in width."},
+        "hydrodynamic_nm": null,
+        "zeta_mV": {"value": -51.0, "evidence": "The further replacement of PSS with citrate resulted in gold NRs with a slightly less negative surface charge (- 51.0 ± 3.7 mV)."},
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "ligand exchange from CTAB to PSS to citrate"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Seed (S1) and growth (S2) recorded separately; the volume of seed added to the growth solution is garbled in the text (20 L, presumably microlitres) so it is not recorded. S3 is the citrate-exchanged version of S2 rods (same size, zeta potential -51.0 mV). Seed particle size is not given. The 2 min applies to stirring after NaBH4 addition."
+}

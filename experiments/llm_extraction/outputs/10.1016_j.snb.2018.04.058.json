@@ -1,0 +1,33 @@
+{
+  "doi": "10.1016/j.snb.2018.04.058",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "modified Turkevich-Frens citrate reduction of HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 50, "concentration_mM": 1.1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "50 mL of aqueous solution (1.1 mM) of HAuCl4 (50% Au basis) was heated to 70°C under stirring"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 5, "concentration_mM": 3.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "then 5 mL of 5 preheated sodium citrate solution (3.8 mM) was added."}
+      ],
+      "temperature_C": {"value": 70, "evidence": "50 mL of aqueous solution (1.1 mM) of HAuCl4 (50% Au basis) was heated to 70°C under stirring"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 22, "sd": 9, "evidence": "The size distribution has an average size of 22 ± 9 nm (Figure 1C)."},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 30, "evidence": "The hydrodynamic size evaluated by Dynamic Light Scattering, 30 nm ± 5 nm (Figure S1)"},
+        "zeta_mV": null,
+        "spr_nm": {"value": 528, "evidence": "The UV spectrum of Au@citrate solution shows the intense absorption line at 528 nm"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Text says '5 mL of 5 preheated sodium citrate solution (3.8 mM)' (garbled). Reaction time not stated. Hydrodynamic SD (5 nm) not captured in the sd field since the schema example omits it for hydrodynamic_nm."
+}

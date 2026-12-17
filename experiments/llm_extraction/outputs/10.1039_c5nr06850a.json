@@ -1,0 +1,152 @@
+{
+ "doi": "10.1039/c5nr06850a",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "Turkevich at lowered temperature with citrate as reducer/stabilizer",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 2.9,
+     "evidence": "100 ml of a HAuCl4 solution containing 2.9 mg of Au was added to 50 ml of distilled water"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 1% sodium citrate solution was added while stirring vigorously"
+    }
+   ],
+   "temperature_C": {
+    "value": 70,
+    "evidence": "50 ml of distilled water and kept at 70 °C"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "After continuous stirring for 30 minutes, the dispersion was allowed to cool down"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "dodecanethiol phase-transfer ligand exchange on citrate Au NPs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "dodecanethiol",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The dodecanethiol (DT)-capped Au NPs were synthesized using the previously prepared citrate capped Au NPs"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "dodecanethiol capping"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "in situ citrate reduction of Au(III) inside PLGA double emulsion",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "Au(III) chloride hydrate",
+     "volume_mL": 0.05,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 5,
+     "evidence": "5 mg of Au(iii) chloride hydrate and 25 mg of sodium citrate tribasic dihydrate were dissolved in 50 μL of MilliQ water"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 25,
+     "evidence": "5 mg of Au(iii) chloride hydrate and 25 mg of sodium citrate tribasic dihydrate were dissolved in 50 μL of MilliQ water"
+    },
+    {
+     "role": "surfactant",
+     "name": "sodium cholate / taurocholate / polysorbate 80",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 ml of a 1% (w/v) surfactant aqueous solution (sodium cholate, taurocholate or polysorbate 80)"
+    }
+   ],
+   "temperature_C": {
+    "value": 45,
+    "evidence": "the temperature was increased to 45 °C for 20 minutes in a closed vessel"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "the temperature was increased to 45 °C for 20 minutes in a closed vessel"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 10,
+     "sd": 2,
+     "evidence": "a single Au NP of 10 ± 2 nm in diameter was encapsulated in each PLGA NP"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "peak associated with the surface plasmon resonance of Au NPs around 520 nm"
+    }
+   },
+   "post_synthesis_modification": "encapsulated in PLGA nanoparticles"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "No drug loading; pyrene used as polarity probe only. S3 size/SPR refer to the sodium taurocholate (STC) formulation (SC gives <5 nm). S1 gold quantity given as 2.9 mg Au in 100 ml HAuCl4 solution (as stated). Au colloid concentrations 4-50 mM used for encapsulation of S1/S2 not separately recorded. S3 size 10 nm stated as 'size > 10 nm' elsewhere."
+}

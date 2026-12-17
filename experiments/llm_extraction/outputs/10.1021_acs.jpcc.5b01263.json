@@ -1,0 +1,79 @@
+{
+  "doi": "10.1021/acs.jpcc.5b01263",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB-stabilised Au seeds by NaBH4 reduction (Nikoobakht and El-Sayed method)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "5 mL CTAB solution 0.2 M was mixed with 5 mL of HAuCl4 solution 0.0005 M"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "5 mL CTAB solution 0.2 M was mixed with 5 mL of HAuCl4 solution 0.0005 M"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.6 mL of freshly prepared NaBH4 0.01 M was added to the mixture"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 2, "evidence": "Stirring of the solution was continued for 2 min."},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB growth solution with ascorbic acid and Pt seeds (no Ag)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Growth solution was prepared by mixing 5 mL of CTAB 0.2 M and 5 mL of HAuCl4 0.001 M"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Growth solution was prepared by mixing 5 mL of CTAB 0.2 M and 5 mL of HAuCl4 0.001 M"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.05, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "50 µL of AA 0.1 M was added as a mild reducing agent"},
+        {"role": "seed", "name": "Pt seeds (CTAB-capped)", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "a volume between 5 and 30 µL of the pre-synthesized Pt seeds was added"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 20000, "sd": null, "evidence": "as 20 µm length and 36 nm in diameter"},
+        "rod_width_nm": {"value": 36, "sd": 11, "evidence": "a mean width of 36 ± 11 nm"},
+        "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB growth solution with ascorbic acid, Au seeds and added K2PtCl4",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "were added to 5 mL CTAB solution 0.2 M"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "5 mL of HAuCl4 0.001 M and 55 µL of AA 0.1 M were added simultaneously"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.055, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "5 mL of HAuCl4 0.001 M and 55 µL of AA 0.1 M were added simultaneously"},
+        {"role": "other", "name": "K2PtCl4", "volume_mL": null, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Three different volumes (0.015 mL, 0.15 mL and 1.5 mL) of K2PtCl4 solution 0.004 M were added"},
+        {"role": "seed", "name": "Au NP seed solution", "volume_mL": 0.012, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "the addition of 12 µL of the pre-synthesized Au NP seed solution"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Pt seed synthesis omitted (not gold). S2 growth ran 1 month at RT (no numeric temperature); Pt seed volume varied 5-30 uL, so seed volume left null. S2 sizes: 36 +/- 11 nm width after 1 month, 26 +/- 5 nm width after 1 day, length >10 um after 1 month; the 20 um length is from the Results summary. S3 is one recipe run with three K2PtCl4 volumes (0.015, 0.15, 1.5 mL of 0.004 M); the text gives no per-sample rod sizes (only polydisperse ~200 nm spheres at higher Pt), so the product is null."
+}

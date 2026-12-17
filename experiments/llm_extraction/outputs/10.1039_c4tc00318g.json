@@ -1,0 +1,156 @@
+{
+ "doi": "10.1039/c4tc00318g",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "NaBH4 reduction of Au in CTAB giving seed",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "NaAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "NaAuCl4 solution (5 ml, 0.5 mM)"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "solution (5 ml, 0.2 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.6 ml of fresh 0.01 M NaBH4"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "for 2 min at 30◦C"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "kept undisturbed at 30◦C for 30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB/sodium oleate, AgNO3, HCl, ascorbic acid growth",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 9000,
+     "evidence": "9 g of CTAB"
+    },
+    {
+     "role": "surfactant",
+     "name": "sodium oleate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1230,
+     "evidence": "1.23 g of sodium oleate"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 30,
+     "concentration_mM": 4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "30 ml of 4 mM of AgNO3"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 250,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "250 ml of 1 mM HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 1.25,
+     "concentration_mM": 64,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.25 ml of 64 mM ascorbic acid"
+    },
+    {
+     "role": "seed",
+     "name": "seed solution",
+     "volume_mL": 0.8,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.8 ml of seed solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "left at 30 ◦C for 12 h"
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "left at 30 ◦C for 12 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 1180,
+     "evidence": "λmax ≈1180nm"
+    }
+   },
+   "post_synthesis_modification": "CTAB exchanged for MUDOL"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "HCl (62 ml, 37 w.%) added to lower pH; no pH value. Suspension also contains spheres and cubes. Aspect ratio 7.6 not mapped. Goethite and lamellar phase are not gold syntheses."
+}

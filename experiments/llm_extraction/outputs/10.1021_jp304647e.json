@@ -1,0 +1,50 @@
+{
+  "doi": "10.1021/jp304647e",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB-capped NaBH4 seed solution for seeded cube growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.42, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "The seed solution is prepared by adding an ice-cold NaBH4 solution (0.42 mL, 10 mM) into an aqueous solution composed of a mixture of HAuCl4 (92 μL, 10 mM) and CTAB (7 mL, 100 mM)."},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.092, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "The seed solution is prepared by adding an ice-cold NaBH4 solution (0.42 mL, 10 mM) into an aqueous solution composed of a mixture of HAuCl4 (92 μL, 10 mM) and CTAB (7 mL, 100 mM)."},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 7, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "The seed solution is prepared by adding an ice-cold NaBH4 solution (0.42 mL, 10 mM) into an aqueous solution composed of a mixture of HAuCl4 (92 μL, 10 mM) and CTAB (7 mL, 100 mM)."}
+      ],
+      "temperature_C": {"value": 25, "evidence": "This seed solution is kept at 25 °C for 2 h to decompose excess borohydride before use."},
+      "time_min": {"value": 120, "evidence": "This seed solution is kept at 25 °C for 2 h to decompose excess borohydride before use."},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "seed-mediated growth of gold nanocubes in CTAB with ascorbic acid",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 9, "concentration_mM": 22, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "The growth solution is prepared by the successive addition of three aqueous solutions: CTAB (9 mL, 22 mM), HAuCl4 (0.250 mL, 10 mM), and ascorbic acid (3 mL, 38 mM)."},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.25, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "The growth solution is prepared by the successive addition of three aqueous solutions: CTAB (9 mL, 22 mM), HAuCl4 (0.250 mL, 10 mM), and ascorbic acid (3 mL, 38 mM)."},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 3, "concentration_mM": 38, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "The growth solution is prepared by the successive addition of three aqueous solutions: CTAB (9 mL, 22 mM), HAuCl4 (0.250 mL, 10 mM), and ascorbic acid (3 mL, 38 mM)."},
+        {"role": "seed", "name": "water-diluted seed solution (1:50)", "volume_mL": 0.02, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Next, 20 μL of a water-diluted seed solution (1:50) is injected into the growth solution."}
+      ],
+      "temperature_C": {"value": 25, "evidence": "The resultant solution is allowed to sit overnight at 25 °C."},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "cube",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 562, "evidence": "the theoretical maximum (570 nm) being just slightly to the red of the experimental one (562 nm)"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Nanocubes have edge length 60 ± 3 nm (text: 'NCs of edge length 60 ± 3 nm'); no schema field for edge length, so tem_diameter_nm left null. Growth time is overnight (no number). The 562 nm value is the experimental extinction maximum in water."
+}

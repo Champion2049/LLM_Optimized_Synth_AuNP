@@ -4,7 +4,7 @@ Shared visual styling for the AuNP synthesis tool (dark theme).
 Call ``apply_base_style()`` once per page (right after ``st.set_page_config``). The look is
 deliberately restrained and academic: IBM Plex typefaces on a deep slate background, a muted
 gold accent (fitting the gold-nanoparticle subject), soft cards, and instrument-style numeric
-readouts — no emojis, no animation, no marketing gloss.
+readouts, with no emojis, no animation and no marketing gloss.
 """
 
 import streamlit as st
@@ -29,7 +29,7 @@ h1, h2, h3, h4, h5 {
 }
 
 /* Keep the hamburger minimal via config; only drop the footer here. Crucially, do NOT hide
-   the toolbar/header region — that also hides the control that re-opens a collapsed sidebar. */
+   the toolbar/header region, which also hides the control that re-opens a collapsed sidebar. */
 footer { visibility: hidden; }
 [data-testid="stSidebarCollapsedControl"],
 [data-testid="collapsedControl"],

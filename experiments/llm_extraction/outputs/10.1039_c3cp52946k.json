@@ -1,0 +1,74 @@
+{
+  "doi": "10.1039/C3CP52946K",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "cited",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "nanorods prepared by modified Sau and Murphy / Nikoobakht and El-Sayed procedures, no recipe given",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 16, "sd": null, "evidence": "an average rod length of 16 nm and an aspect ratio of 2.0"},
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 618, "evidence": "transverse and longitudinal plasmon peaks at 516 nm and 618 nm respectively"}
+      },
+      "post_synthesis_modification": "dye (DTDCI/DTTCI) in CTAB bilayer, PSS wrapping"
+    },
+    {
+      "id": "S2",
+      "source": "cited",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "second nanorod stock by the same modified procedures, no recipe given",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 47, "sd": null, "evidence": "for which an average length of 47 nm and an aspect ratio of 4.3 were measured"},
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 770, "evidence": "transverse and longitudinal peaks at 511 nm and 770 nm respectively"}
+      },
+      "post_synthesis_modification": "dye (DTDCI/DTTCI) in CTAB bilayer, PSS wrapping"
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "variation of the Turkevich method, citrate added to boiling HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 100, "evidence": "100 mg of HAuCl4 was added to 490 ml water, heated to boiling and then reduced using 105.7 mg of sodium citrate tribasic dihydrate in 10 ml water"},
+        {"role": "solvent", "name": "water", "volume_mL": 490, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "100 mg of HAuCl4 was added to 490 ml water, heated to boiling and then reduced using 105.7 mg of sodium citrate tribasic dihydrate in 10 ml water"},
+        {"role": "reducer", "name": "sodium citrate tribasic dihydrate", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 105.7, "evidence": "100 mg of HAuCl4 was added to 490 ml water, heated to boiling and then reduced using 105.7 mg of sodium citrate tribasic dihydrate in 10 ml water"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "100 mg of HAuCl4 was added to 490 ml water, heated to boiling and then reduced using 105.7 mg of sodium citrate tribasic dihydrate in 10 ml water"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 38, "sd": null, "evidence": "colloidal gold with an average diameter of approximately 38 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Rod concentrations are about 1 nM; rod widths not given (length and aspect ratio only). Reporter dye is adsorbed at 0.5-50 uM bulk concentrations (symbol garbled in text); this is a Raman reporter, not drug loading, so drug_loading is empty. Heating time for the Turkevich spheres is not given."
+}

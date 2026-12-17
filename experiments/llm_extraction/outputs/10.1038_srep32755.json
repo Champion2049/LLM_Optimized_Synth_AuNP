@@ -1,0 +1,124 @@
+{
+ "doi": "10.1038/srep32755",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "HAuCl4 refluxed, then sodium citrate added",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of HAuCl4 aqueous solution (2.5 ×​ 10−4 M) was refluxed in the oil bath at 120 °C"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "adding 10 mL of sodium citrate (1%)"
+    }
+   ],
+   "temperature_C": {
+    "value": 120,
+    "evidence": "refluxed in the oil bath at 120 °C with vigorous stirring for 30 min"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "CTAB, ascorbic acid growth from citrate seed",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 218.62,
+     "evidence": "CTAB (0.21862 g) was dissolved in HAuCl4 (60 mL, 2.5 ×​ 10−4 M)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 60,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "CTAB (0.21862 g) was dissolved in HAuCl4 (60 mL, 2.5 ×​ 10−4 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 3,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Then 3 mL of 0.1 M freshly prepared ascorbic acid"
+    },
+    {
+     "role": "seed",
+     "name": "Au seed solution",
+     "volume_mL": 30,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Finally, 30 mL of Au seed solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "kept at 30 °C"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 45,
+     "sd": null,
+     "evidence": "the initial size of CATB-capped AuNPs is ~45 nm, and they are quasi-spherical"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 530,
+     "evidence": "absorption peak of CTAB-capped AuNPs was ~530 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "S1 has two heating stages (30 min reflux with HAuCl4, then 20 min after citrate), so time_min is null. S2 time is 'at least 6 h' so time_min is null. The 45 nm size is stated as both TEM-based and UV-vis calculated; 0.21862 g CTAB converted to 218.62 mg. HAuCl4 2.5e-4 M converted to 0.25 mM. Paper is an HRP/PSA colorimetric assay, not drug loading."
+}

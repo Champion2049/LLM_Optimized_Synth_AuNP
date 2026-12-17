@@ -1,0 +1,165 @@
+{
+ "doi": "10.1039/C6FD00037A",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "methanolic HAuCl4 with crown-ether thiol reduced by NaBH4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 3,
+     "concentration_mM": 9,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3 ml of a 9 mM solution of hydrogen tetrachloroaurate (III) hydrate"
+    },
+    {
+     "role": "stabilizer",
+     "name": "18-C-6-CH2-SH",
+     "volume_mL": 3,
+     "concentration_mM": 9,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3 ml of a 9 mM solution of 18-C-6-CH2-SH"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 3,
+     "concentration_mM": 56,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3 ml of a freshly prepared 0.056 M solution of NaBH4"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 15,
+    "evidence": "was left for 15 minutes to allow the reaction to proceed to completion"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 2,
+     "sd": null,
+     "evidence": "Small, 2 nm Au/18-C-6-CH2-SH NPs"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "thiol-capped (18-C-6-CH2-SH), purified by rotary evaporation and washing"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "modified Turkevich (Bastus) citrate reduction at reflux",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 75,
+     "concentration_mM": 2.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "trisodium citrate (2.2 mM, 75 ml)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.5,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "aqueous HAuCl4 (0.5 ml, 25 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "was refluxed for 15 minutes"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": null,
+     "evidence": "dispersion of 15 nm citrate particles"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "mPEG-SH then 18-C-6-CH2-SH ligand exchange"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "seeded growth by repeated citrate/HAuCl4 additions at 90 C",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 0.5,
+     "concentration_mM": 60,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 ml of a trisodium citrate solution (60 mM)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.5,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 ml of an HAuCl4 solution (25 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "the temperature was reduced to 90 °C"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 38,
+     "sd": null,
+     "evidence": "to a final size of 38 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "mPEG-SH then 18-C-6-CH2-SH ligand exchange"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "S2 heating: reflux of citrate 15 min, then HAuCl4 added, 10 min colour change plus 20 min stirring, so time_min is null. S3 additions repeated every 4 h, 4 times. Sizes 15 nm and 38 nm are of citrate particles before ligand exchange; vesicle experiments are not drug loading."
+}

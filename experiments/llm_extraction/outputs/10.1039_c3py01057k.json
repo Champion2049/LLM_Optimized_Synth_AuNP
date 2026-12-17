@@ -1,0 +1,52 @@
+{
+  "doi": "10.1039/C3PY01057K",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB-coated seeds by NaBH4 reduction of HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.25, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.25 mL of HAuCl4 solution (10 mM) was mixed with 7.5 mL of CTAB solution (100 mM)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 7.5, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.25 mL of HAuCl4 solution (10 mM) was mixed with 7.5 mL of CTAB solution (100 mM)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.6 mL of ice-cold NaBH4 solution (10 mM) was injected quickly under vigorous stirring"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB, AgNO3, H2SO4, ascorbic acid growth solution seeded",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 100, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a growth solution containing 100 mL of CTAB solution (100 mM), 5 mL of HAuCl4 solution (10 mM), 1 mL of AgNO3 solution (10 mM) and 1 mL of H2SO4 (1 M)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a growth solution containing 100 mL of CTAB solution (100 mM), 5 mL of HAuCl4 solution (10 mM), 1 mL of AgNO3 solution (10 mM) and 1 mL of H2SO4 (1 M)"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 1, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a growth solution containing 100 mL of CTAB solution (100 mM), 5 mL of HAuCl4 solution (10 mM), 1 mL of AgNO3 solution (10 mM) and 1 mL of H2SO4 (1 M)"},
+        {"role": "pH", "name": "H2SO4", "volume_mL": 1, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a growth solution containing 100 mL of CTAB solution (100 mM), 5 mL of HAuCl4 solution (10 mM), 1 mL of AgNO3 solution (10 mM) and 1 mL of H2SO4 (1 M)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.8, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "then 0.8 mL of ascorbic acid (100 35 mM) was injected quickly under vigorous stirring"},
+        {"role": "seed", "name": "gold seeds dispersion", "volume_mL": 0.25, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Then, 250 μL of gold seeds dispersion from the first step was added under vigorous stirring for 2 min and then left un-disturbed for 6 h."}
+      ],
+      "temperature_C": {"value": 30, "evidence": "equilibrated at 30 °C under stirring for 30 min"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 69, "sd": 8, "evidence": "ca. 18 ± 4 nm in width and 69 ± 8 nm in length from TEM observation"},
+        "rod_width_nm": {"value": 18, "sd": 4, "evidence": "ca. 18 ± 4 nm in width and 69 ± 8 nm in length from TEM observation"},
+        "hydrodynamic_nm": null,
+        "zeta_mV": {"value": 35.6, "evidence": "positivelycharged (ζ of +35.6 mV, pH of 7.4)"},
+        "spr_nm": {"value": 795, "evidence": "longitudinal surface plasma resonance (SPR) band at ca. 795 nm"}
+      },
+      "post_synthesis_modification": "CTAB replaced with PEG-b-PNVCL block copolymer (GNR@PEG-b-PNVCL)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Rhodamine B was loaded into GNR@PEG-b-PNVCL with DLC and DLE equations given, but the provided text gives no loading values. Growth: 30 min equilibration, then ascorbic acid, seed addition 2 min stirring then 6 h undisturbed (multi-stage, time_min null). Seed dispersion stored 6 h before use. Zeta of +35.6 mV is the CTAB-coated rod (the text sentence describes surface before coating)."
+}

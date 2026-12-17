@@ -1,0 +1,65 @@
+{
+  "doi": "10.1038/s41598-017-02510-9",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate added to boiling HAuCl4 solution",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 15, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "15 mL of 1% trisodium citrate solution was added to 100 mL of boiling 1 mM HAuCl4 solution"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 100, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "15 mL of 1% trisodium citrate solution was added to 100 mL of boiling 1 mM HAuCl4 solution"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "100 mL of boiling 1 mM HAuCl4 solution under vigorous stirring"},
+      "time_min": {"value": 15, "evidence": "After 15 min of boiling, the solution was cooled under mild stirring"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 13, "sd": null, "evidence": "0.5 mL of the above seed solution (~13 nm, A = 2.81)"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "surfactant-free seed-mediated nanostar growth with AgNO3 and ascorbic acid",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "seed", "name": "citrate gold seed solution", "volume_mL": 0.5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.5 mL of the above seed solution (~13 nm, A = 2.81) and 50 μL of 1 M HCl were added to 50 mL of 0.25 mM HAuCl4 solution"},
+        {"role": "pH", "name": "HCl", "volume_mL": 0.05, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.5 mL of the above seed solution (~13 nm, A = 2.81) and 50 μL of 1 M HCl were added to 50 mL of 0.25 mM HAuCl4 solution"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 50, "concentration_mM": 0.25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.5 mL of the above seed solution (~13 nm, A = 2.81) and 50 μL of 1 M HCl were added to 50 mL of 0.25 mM HAuCl4 solution"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "1 mL AgNO3 of different concentrations (0.125, 0.25, 0.5, 1, and 2 mM)"},
+        {"role": "reducer", "name": "ascorbic acid (AA)", "volume_mL": 0.25, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.25 mL of 0.1 M AA were added simultaneously"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 0.5, "evidence": "The solution was stirred for 30 s"},
+      "pH": null,
+      "product": {
+        "shape": "star",
+        "tem_diameter_nm": {"value": 60, "sd": null, "evidence": "Nuclear targeting gold nanostars (NT-AuNSs), with size ~60 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "PEG (mPEG-SH), then RGD and NLS peptides (NT-AuNSs)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Room temperature stated for S2 but no number. AgNO3 was varied across five concentrations (0.125, 0.25, 0.5, 1, 2 mM) with no per-sample sizes, so one synthesis is recorded and AgNO3 concentration is null. The ~60 nm size is for the PEG/RGD/NLS-functionalized nanostars (NT-AuNSs), attached to S2 since it is the only star recipe. Drugs (5-FU, cisplatin, camptothecin) were studied by SERS in cells; no loading values given."
+}

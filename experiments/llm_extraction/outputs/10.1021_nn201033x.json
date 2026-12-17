@@ -1,0 +1,112 @@
+{
+  "doi": "10.1021/nn201033x",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/borohydride seed for rod growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 0.25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "borohydride reduction of 5 mL of 0.25 mM HAuCl4 in an aqueous 0.1 M CTAB solution"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": null, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "in an aqueous 0.1 M CTAB solution"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "borohydride reduction of 5 mL"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "Ag+-assisted CTAB growth solution with ascorbic acid",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.024, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "24 μL of seed solution was added to 10 mL of a growth solution"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": null, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "growth solution containing 0.1 M CTAB, 0.5 mM HAuCL4"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.1 M CTAB, 0.5 mM HAuCL4, 0.75 mM ascorbic acid"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": null, "concentration_mM": 0.75, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.75 mM ascorbic acid, and 0.12 mM silver nitrate"},
+        {"role": "shape_director", "name": "silver nitrate", "volume_mL": null, "concentration_mM": 0.12, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "and 0.12 mM silver nitrate"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "NaBH4 reduction of HAuCl4 in PVP/DMF-water for decahedral seeds",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.022, "concentration_mM": 113.6, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "22 μL of an aqueous solution of 0.1136 M HAuCl4"},
+        {"role": "stabilizer", "name": "PVP (MW 10 000)", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 17, "evidence": "0.017 g of PVP"},
+        {"role": "solvent", "name": "H2O-DMF mixture", "volume_mL": 47.5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "47.5 mL of a solution in a H2ODMF mixture (1:18 v/v)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 2.5, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "2.5 mL of a freshly prepared 10 mM NaBH4 solution"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 120, "evidence": "The gold sol was stirred for 2 h at room temperature."},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": {"value": 23, "sd": null, "evidence": "the seed gold nanoparticles with 23 nm size"}, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S4",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "sonochemical seeded growth of decahedra in DMF with PVP (Au-deca-1)",
+      "uses_seed_from": "S3",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.825, "concentration_mM": 113.6, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.825 mL of 0.1136 M HAuCl4 aqueous solution"},
+        {"role": "stabilizer", "name": "PVP (MW 40 000)", "volume_mL": 15, "concentration_mM": 2.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "15 mL of a PVP (MW 40 000) 2.5 mM solution in DMF"},
+        {"role": "seed", "name": "preformed seed solution", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of the preformed seed solution"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": "other", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S5",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "Au-deca-2 grown from Au-deca-1 seeds",
+      "uses_seed_from": "S4",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.452, "concentration_mM": 103.7, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "(0.452 and 1.4 mL to obtain Au-deca-2 and Au-deca-3 particles, respectively) of 0.1037 M HAuCl4 aqueous solution"},
+        {"role": "stabilizer", "name": "PVP (MW 40 000)", "volume_mL": 15, "concentration_mM": 2.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "15 mL of a 2.5 mM PVP (MW 40 000) solution in DMF"},
+        {"role": "seed", "name": "Au-deca-1 seed solution", "volume_mL": 0.8, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Then, 0.8 mL of seed solution"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": "other", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S6",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "Au-deca-3 grown from Au-deca-1 seeds with more HAuCl4",
+      "uses_seed_from": "S4",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1.4, "concentration_mM": 103.7, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "(0.452 and 1.4 mL to obtain Au-deca-2 and Au-deca-3 particles, respectively) of 0.1037 M HAuCl4 aqueous solution"},
+        {"role": "stabilizer", "name": "PVP (MW 40 000)", "volume_mL": 15, "concentration_mM": 2.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "15 mL of a 2.5 mM PVP (MW 40 000) solution in DMF"},
+        {"role": "seed", "name": "Au-deca-1 seed solution", "volume_mL": 0.8, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Then, 0.8 mL of seed solution"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": "other", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Rods S2: one recipe with three HCl conditions (0.019 M HCl, 0.01 M HCl, no HCl) giving geometric aspect ratios 2.8, 3.4, 4.4; recorded as one synthesis. Decahedra shape recorded as 'other' (decahedral). Seed [Au] concentrations given but not entered. Sonication until complete reduction, no times given."
+}

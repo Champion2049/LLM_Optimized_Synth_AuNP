@@ -1,0 +1,498 @@
+{
+  "full": {
+    "Keras Hybrid": {
+      "regression": {
+        "Particle_Size_nm": {
+          "r2": 0.97,
+          "r2_within": 0.127,
+          "mae": 4.52,
+          "rmse": 6.18
+        },
+        "Particle_Width_nm": {
+          "r2": 0.97,
+          "r2_within": 0.576,
+          "mae": 4.08,
+          "rmse": 6.49
+        },
+        "Drug_Loading_Efficiency": {
+          "r2": 0.851,
+          "r2_within": 0.59,
+          "mae": 1.99,
+          "rmse": 2.5
+        },
+        "Targeting_Efficiency": {
+          "r2": 0.898,
+          "r2_within": 0.712,
+          "mae": 1.83,
+          "rmse": 2.32
+        },
+        "Cytotoxicity": {
+          "r2": 0.987,
+          "r2_within": 0.307,
+          "mae": 1.81,
+          "rmse": 2.31
+        }
+      },
+      "classification": {
+        "tau": 0.5,
+        "precision": 0.838,
+        "recall": 0.98,
+        "f1": 0.903,
+        "auc": 0.993
+      }
+    },
+    "DCN": {
+      "regression": {
+        "Particle_Size_nm": {
+          "r2": 0.975,
+          "r2_within": 0.273,
+          "mae": 4.45,
+          "rmse": 5.64
+        },
+        "Particle_Width_nm": {
+          "r2": 0.98,
+          "r2_within": 0.723,
+          "mae": 3.92,
+          "rmse": 5.26
+        },
+        "Drug_Loading_Efficiency": {
+          "r2": 0.836,
+          "r2_within": 0.55,
+          "mae": 2.1,
+          "rmse": 2.62
+        },
+        "Targeting_Efficiency": {
+          "r2": 0.883,
+          "r2_within": 0.671,
+          "mae": 1.95,
+          "rmse": 2.47
+        },
+        "Cytotoxicity": {
+          "r2": 0.986,
+          "r2_within": 0.229,
+          "mae": 1.94,
+          "rmse": 2.44
+        }
+      },
+      "classification": {
+        "tau": 0.5,
+        "precision": 0.815,
+        "recall": 0.983,
+        "f1": 0.891,
+        "auc": 0.993
+      }
+    },
+    "MLP": {
+      "regression": {
+        "Particle_Size_nm": {
+          "r2": 0.969,
+          "r2_within": 0.102,
+          "mae": 4.83,
+          "rmse": 6.28
+        },
+        "Particle_Width_nm": {
+          "r2": 0.972,
+          "r2_within": 0.607,
+          "mae": 4.72,
+          "rmse": 6.26
+        },
+        "Drug_Loading_Efficiency": {
+          "r2": 0.818,
+          "r2_within": 0.499,
+          "mae": 2.21,
+          "rmse": 2.76
+        },
+        "Targeting_Efficiency": {
+          "r2": 0.851,
+          "r2_within": 0.581,
+          "mae": 2.17,
+          "rmse": 2.79
+        },
+        "Cytotoxicity": {
+          "r2": 0.971,
+          "r2_within": -0.556,
+          "mae": 2.78,
+          "rmse": 3.47
+        }
+      },
+      "classification": {
+        "tau": 0.5,
+        "precision": 0.828,
+        "recall": 0.981,
+        "f1": 0.898,
+        "auc": 0.993
+      }
+    },
+    "XGBoost": {
+      "regression": {
+        "Particle_Size_nm": {
+          "r2": 0.98,
+          "r2_within": 0.424,
+          "mae": 3.77,
+          "rmse": 5.02
+        },
+        "Particle_Width_nm": {
+          "r2": 0.987,
+          "r2_within": 0.819,
+          "mae": 2.87,
+          "rmse": 4.25
+        },
+        "Drug_Loading_Efficiency": {
+          "r2": 0.859,
+          "r2_within": 0.612,
+          "mae": 1.94,
+          "rmse": 2.43
+        },
+        "Targeting_Efficiency": {
+          "r2": 0.907,
+          "r2_within": 0.737,
+          "mae": 1.75,
+          "rmse": 2.21
+        },
+        "Cytotoxicity": {
+          "r2": 0.99,
+          "r2_within": 0.429,
+          "mae": 1.66,
+          "rmse": 2.1
+        }
+      },
+      "classification": {
+        "tau": 0.5,
+        "precision": 0.851,
+        "recall": 0.966,
+        "f1": 0.905,
+        "auc": 0.992
+      }
+    },
+    "Linear": {
+      "regression": {
+        "Particle_Size_nm": {
+          "r2": 0.977,
+          "r2_within": 0.331,
+          "mae": 4.25,
+          "rmse": 5.41
+        },
+        "Particle_Width_nm": {
+          "r2": 0.958,
+          "r2_within": 0.413,
+          "mae": 5.32,
+          "rmse": 7.64
+        },
+        "Drug_Loading_Efficiency": {
+          "r2": 0.811,
+          "r2_within": 0.479,
+          "mae": 2.26,
+          "rmse": 2.82
+        },
+        "Targeting_Efficiency": {
+          "r2": 0.812,
+          "r2_within": 0.47,
+          "mae": 2.49,
+          "rmse": 3.14
+        },
+        "Cytotoxicity": {
+          "r2": 0.983,
+          "r2_within": 0.06,
+          "mae": 2.13,
+          "rmse": 2.7
+        }
+      },
+      "classification": {
+        "tau": 0.5,
+        "precision": 0.786,
+        "recall": 0.955,
+        "f1": 0.862,
+        "auc": 0.985
+      }
+    },
+    "Lookup (route + morphology)": {
+      "regression": {
+        "Particle_Size_nm": {
+          "r2": 0.965,
+          "r2_within": -0.001,
+          "mae": 4.89,
+          "rmse": 6.62
+        },
+        "Particle_Width_nm": {
+          "r2": 0.974,
+          "r2_within": 0.639,
+          "mae": 4.06,
+          "rmse": 6.0
+        },
+        "Drug_Loading_Efficiency": {
+          "r2": 0.776,
+          "r2_within": 0.385,
+          "mae": 2.47,
+          "rmse": 3.06
+        },
+        "Targeting_Efficiency": {
+          "r2": 0.796,
+          "r2_within": 0.424,
+          "mae": 2.61,
+          "rmse": 3.27
+        },
+        "Cytotoxicity": {
+          "r2": 0.982,
+          "r2_within": -0.003,
+          "mae": 2.21,
+          "rmse": 2.79
+        }
+      },
+      "classification": {
+        "tau": 0.5,
+        "precision": 0.774,
+        "recall": 0.926,
+        "f1": 0.844,
+        "auc": 0.953
+      }
+    }
+  },
+  "controllable": {
+    "Keras Hybrid": {
+      "regression": {
+        "Particle_Size_nm": {
+          "r2": 0.979,
+          "r2_within": 0.392,
+          "mae": 3.78,
+          "rmse": 5.16
+        },
+        "Particle_Width_nm": {
+          "r2": 0.939,
+          "r2_within": 0.145,
+          "mae": 5.01,
+          "rmse": 9.23
+        },
+        "Drug_Loading_Efficiency": {
+          "r2": 0.718,
+          "r2_within": 0.225,
+          "mae": 2.64,
+          "rmse": 3.44
+        },
+        "Targeting_Efficiency": {
+          "r2": 0.661,
+          "r2_within": 0.044,
+          "mae": 2.96,
+          "rmse": 4.22
+        },
+        "Cytotoxicity": {
+          "r2": 0.982,
+          "r2_within": 0.032,
+          "mae": 2.17,
+          "rmse": 2.74
+        }
+      },
+      "classification": {
+        "tau": 0.5,
+        "precision": 0.783,
+        "recall": 0.89,
+        "f1": 0.833,
+        "auc": 0.963
+      }
+    },
+    "DCN": {
+      "regression": {
+        "Particle_Size_nm": {
+          "r2": 0.979,
+          "r2_within": 0.401,
+          "mae": 3.98,
+          "rmse": 5.13
+        },
+        "Particle_Width_nm": {
+          "r2": 0.939,
+          "r2_within": 0.145,
+          "mae": 5.38,
+          "rmse": 9.23
+        },
+        "Drug_Loading_Efficiency": {
+          "r2": 0.71,
+          "r2_within": 0.202,
+          "mae": 2.73,
+          "rmse": 3.49
+        },
+        "Targeting_Efficiency": {
+          "r2": 0.658,
+          "r2_within": 0.035,
+          "mae": 2.99,
+          "rmse": 4.24
+        },
+        "Cytotoxicity": {
+          "r2": 0.982,
+          "r2_within": 0.01,
+          "mae": 2.2,
+          "rmse": 2.77
+        }
+      },
+      "classification": {
+        "tau": 0.5,
+        "precision": 0.783,
+        "recall": 0.89,
+        "f1": 0.833,
+        "auc": 0.963
+      }
+    },
+    "MLP": {
+      "regression": {
+        "Particle_Size_nm": {
+          "r2": 0.977,
+          "r2_within": 0.35,
+          "mae": 4.22,
+          "rmse": 5.34
+        },
+        "Particle_Width_nm": {
+          "r2": 0.935,
+          "r2_within": 0.097,
+          "mae": 6.28,
+          "rmse": 9.48
+        },
+        "Drug_Loading_Efficiency": {
+          "r2": 0.705,
+          "r2_within": 0.189,
+          "mae": 2.73,
+          "rmse": 3.52
+        },
+        "Targeting_Efficiency": {
+          "r2": 0.651,
+          "r2_within": 0.016,
+          "mae": 3.01,
+          "rmse": 4.28
+        },
+        "Cytotoxicity": {
+          "r2": 0.98,
+          "r2_within": -0.115,
+          "mae": 2.33,
+          "rmse": 2.94
+        }
+      },
+      "classification": {
+        "tau": 0.5,
+        "precision": 0.783,
+        "recall": 0.89,
+        "f1": 0.833,
+        "auc": 0.963
+      }
+    },
+    "XGBoost": {
+      "regression": {
+        "Particle_Size_nm": {
+          "r2": 0.98,
+          "r2_within": 0.425,
+          "mae": 3.77,
+          "rmse": 5.02
+        },
+        "Particle_Width_nm": {
+          "r2": 0.937,
+          "r2_within": 0.122,
+          "mae": 5.2,
+          "rmse": 9.35
+        },
+        "Drug_Loading_Efficiency": {
+          "r2": 0.709,
+          "r2_within": 0.2,
+          "mae": 2.67,
+          "rmse": 3.49
+        },
+        "Targeting_Efficiency": {
+          "r2": 0.651,
+          "r2_within": 0.016,
+          "mae": 3.02,
+          "rmse": 4.28
+        },
+        "Cytotoxicity": {
+          "r2": 0.983,
+          "r2_within": 0.047,
+          "mae": 2.17,
+          "rmse": 2.72
+        }
+      },
+      "classification": {
+        "tau": 0.5,
+        "precision": 0.76,
+        "recall": 0.892,
+        "f1": 0.821,
+        "auc": 0.958
+      }
+    },
+    "Linear": {
+      "regression": {
+        "Particle_Size_nm": {
+          "r2": 0.976,
+          "r2_within": 0.321,
+          "mae": 4.3,
+          "rmse": 5.45
+        },
+        "Particle_Width_nm": {
+          "r2": 0.936,
+          "r2_within": 0.105,
+          "mae": 5.67,
+          "rmse": 9.44
+        },
+        "Drug_Loading_Efficiency": {
+          "r2": 0.663,
+          "r2_within": 0.072,
+          "mae": 2.96,
+          "rmse": 3.76
+        },
+        "Targeting_Efficiency": {
+          "r2": 0.653,
+          "r2_within": 0.021,
+          "mae": 3.02,
+          "rmse": 4.27
+        },
+        "Cytotoxicity": {
+          "r2": 0.982,
+          "r2_within": 0.033,
+          "mae": 2.17,
+          "rmse": 2.73
+        }
+      },
+      "classification": {
+        "tau": 0.5,
+        "precision": 0.783,
+        "recall": 0.89,
+        "f1": 0.833,
+        "auc": 0.951
+      }
+    },
+    "Lookup (route)": {
+      "regression": {
+        "Particle_Size_nm": {
+          "r2": 0.965,
+          "r2_within": -0.0,
+          "mae": 4.89,
+          "rmse": 6.62
+        },
+        "Particle_Width_nm": {
+          "r2": 0.928,
+          "r2_within": -0.0,
+          "mae": 6.02,
+          "rmse": 9.98
+        },
+        "Drug_Loading_Efficiency": {
+          "r2": 0.636,
+          "r2_within": -0.003,
+          "mae": 3.03,
+          "rmse": 3.91
+        },
+        "Targeting_Efficiency": {
+          "r2": 0.645,
+          "r2_within": -0.0,
+          "mae": 3.08,
+          "rmse": 4.31
+        },
+        "Cytotoxicity": {
+          "r2": 0.982,
+          "r2_within": -0.001,
+          "mae": 2.21,
+          "rmse": 2.78
+        }
+      },
+      "classification": {
+        "tau": 0.5,
+        "precision": 0.783,
+        "recall": 0.89,
+        "f1": 0.833,
+        "auc": 0.944
+      }
+    }
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "doi": "10.1038/ncomms3689",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/NaBH4 seed for nanorod growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "surfactant",
+          "name": "CTAB",
+          "volume_mL": 2.5,
+          "concentration_mM": 200,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "dissolved in 2.5 ml, 0.2 M hexadecyltrimethylammonium bromide (CTAB) solution"
+        },
+        {
+          "role": "reducer",
+          "name": "NaBH4",
+          "volume_mL": 0.3,
+          "concentration_mM": 10,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "0.3 ml pre-cooled 300 ml, 0.01 M sodium borohydride (NaBH4)"
+        }
+      ],
+      "temperature_C": {
+        "value": 25,
+        "evidence": "left to reaction at 25 \u0002C for 2 h"
+      },
+      "time_min": {
+        "value": 120,
+        "evidence": "left to reaction at 25 \u0002C for 2 h"
+      },
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB, AgNO3, ascorbic acid growth solution with seeds",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {
+          "role": "shape_director",
+          "name": "AgNO3",
+          "volume_mL": 0.15,
+          "concentration_mM": 4,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "0.15 ml of 0.004 M AgNO3"
+        },
+        {
+          "role": "reducer",
+          "name": "ascorbic acid",
+          "volume_mL": 70,
+          "concentration_mM": 79,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "70 ml of 0.079 M (ascorbic acid, Vc)"
+        },
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 5,
+          "concentration_mM": 1,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "5 ml, 0.001 M, HAuCl4 was added to 5 ml, 0.2 M CTAB solution"
+        },
+        {
+          "role": "surfactant",
+          "name": "CTAB",
+          "volume_mL": 5,
+          "concentration_mM": 200,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "5 ml, 0.001 M, HAuCl4 was added to 5 ml, 0.2 M CTAB solution"
+        },
+        {
+          "role": "seed",
+          "name": "Au seeds",
+          "volume_mL": 12,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "12 ml of prepared Au seeds were added"
+        }
+      ],
+      "temperature_C": {
+        "value": 25,
+        "evidence": "strongly stirred for 20 s and left at 25 \u0002C"
+      },
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {
+          "value": 62,
+          "sd": null,
+          "evidence": "The gold NRs had lengths and diameters of 62 nm and 22 nm, respectively"
+        },
+        "rod_width_nm": {
+          "value": 22,
+          "sd": null,
+          "evidence": "The gold NRs had lengths and diameters of 62 nm and 22 nm, respectively"
+        },
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "DNA primer, DTT, PEG and 4-ATP modification for end-to-end or side-by-side assembly"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "The growth-solution sentence in the source is garbled (volumes written as ml where microlitres seem likely, e.g. 70 ml ascorbic acid, 12 ml seeds, 300 ml NaBH4); values are recorded as written. HAuCl4 mass for the seed step is not given. Seed step: 2 min mixing then 2 h reaction. Growth: left to reduce for 2 min before seeds added; total growth time not given. Hydrodynamic sizes (102 to 701 nm) refer to DNA-linked assemblies, not single particles, and are omitted."
+}

@@ -1,0 +1,33 @@
+{
+  "doi": "10.1016/j.jcis.2013.06.046",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "modified Turkevich (Frens) citrate reduction in hot HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 100, "concentration_mM": 0.25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "100 ml of a 0.25 mM HAuCl4 aqueous solution was stirred"},
+        {"role": "reducer", "name": "Na3Citrate", "volume_mL": 1, "concentration_mM": 35, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "1ml of ~ 35 mM Na3Citrate was introduced into the vortex"}
+      ],
+      "temperature_C": {"value": 100, "evidence": "immersed in an oil bath that was maintained at 100 °C"},
+      "time_min": {"value": 30, "evidence": "the reaction was allowed to proceed for 30 minutes at the elevated temperature"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 20, "sd": null, "evidence": "pDMAEMA129-SH at pH 3.8 is introduced to 20 nm citrate-stabilised AuNPs"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "pDMAEMA129-SH polymer (RAFT-made, thiol-terminated) adsorbed to form grafted-to core-shell particles"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "The 20 nm size is given for the citrate-stabilised AuNPs in the results text, not explicitly as a TEM value. SPR at 520 nm is only stated as expected, so it was not recorded."
+}

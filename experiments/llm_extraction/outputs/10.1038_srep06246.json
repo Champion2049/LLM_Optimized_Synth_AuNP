@@ -1,0 +1,97 @@
+{
+  "doi": "10.1038/srep06246",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "oleylamine reduction of HAuCl4 in refluxing toluene (modified Hiramatsu procedure)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 100,
+         "evidence": "0.1 g of HAuCl4 (Aladdin Reagent) was added to 40 mL of toluene"},
+        {"role": "solvent", "name": "toluene", "volume_mL": 40, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.1 g of HAuCl4 (Aladdin Reagent) was added to 40 mL of toluene"},
+        {"role": "reducer", "name": "oleylamine", "volume_mL": 4, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Then, 4 mL of oleylamine (Sigma Aldrich) was added."}
+      ],
+      "temperature_C": {"value": 120, "evidence": "refluxed at 120uC for ,1 h"},
+      "time_min": {"value": 60, "evidence": "refluxed at 120uC for ,1 h"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "oleylamine-capped"
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/NaBH4 seed solution for Nikoobakht-type nanorod growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "adding 0.6 mL of icecold 0.01 M NaBH4 (Aladdin Reagent) to the mixed CTAB solution (5 mL, 0.2 M, Sigma Aldrich) and 5 mL of 0.5 mM HAuCl4"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "adding 0.6 mL of icecold 0.01 M NaBH4 (Aladdin Reagent) to the mixed CTAB solution (5 mL, 0.2 M, Sigma Aldrich) and 5 mL of 0.5 mM HAuCl4"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "adding 0.6 mL of icecold 0.01 M NaBH4 (Aladdin Reagent) to the mixed CTAB solution (5 mL, 0.2 M, Sigma Aldrich) and 5 mL of 0.5 mM HAuCl4"}
+      ],
+      "temperature_C": {"value": 25, "evidence": "the solution was kept at 25uC for 2 h before use"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/AgNO3/ascorbic acid growth solution seeded with S2",
+      "uses_seed_from": "S2",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 50, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "CTAB (50 mL, 0.2 M) solution was added to 2.3 mL of 4 mM AgNO3 solution at 25uC"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 2.3, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "CTAB (50 mL, 0.2 M) solution was added to 2.3 mL of 4 mM AgNO3 solution at 25uC"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 50, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "To this solution, 50 mL of 1 mM HAuCl4 and 500 mL of 1 M HCl were sequentially added."},
+        {"role": "pH", "name": "HCl", "volume_mL": null, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "To this solution, 50 mL of 1 mM HAuCl4 and 500 mL of 1 M HCl were sequentially added."},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": null, "concentration_mM": 78.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "After gentle mixing, 700 mL of 0.0788 M ascorbic acid was added."},
+        {"role": "seed", "name": "seed solution", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Finally, 120 mL seed solution was injected into the growth solution."}
+      ],
+      "temperature_C": {"value": 30, "evidence": "left undisturbed overnight at 30uC for NR growth"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "dodecanethiol (DDT) capping and phase transfer to chloroform"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "PDF text is garbled: 'uC' stands for degrees C and 'mL' appears where microlitres are very likely meant for 500 mL HCl, 700 mL ascorbic acid, 120 mL seed; those volumes were left null rather than assumed. Sphere and rod sizes are not in the excerpt. S2 has 2 min stirring then 2 h at 25 C, S3 has 30 s stirring then overnight, so time_min is null for both. Gold content of the sphere dispersion given as ~1.45 mg/mL (not recorded as a reagent)."
+}

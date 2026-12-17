@@ -1,0 +1,271 @@
+{
+ "doi": "10.1039/C6FD00017G",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB/NaBH4 seed for short nanorods",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "reducer",
+     "name": "NaBH4 (in 0.01 M NaOH)",
+     "volume_mL": 0.46,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the fast addition of alkaline NaBH4 solution (0.01 M NaBH4 in 0.01 M NaOH, 460 µL) to HAuCl4-CTAB complex (10 mL mixture containing 0.5 mM gold salt and 0.1 M CTAB)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the fast addition of alkaline NaBH4 solution (0.01 M NaBH4 in 0.01 M NaOH, 460 µL) to HAuCl4-CTAB complex (10 mL mixture containing 0.5 mM gold salt and 0.1 M CTAB)"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 10,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the fast addition of alkaline NaBH4 solution (0.01 M NaBH4 in 0.01 M NaOH, 460 µL) to HAuCl4-CTAB complex (10 mL mixture containing 0.5 mM gold salt and 0.1 M CTAB)"
+    }
+   ],
+   "temperature_C": {
+    "value": 27,
+    "evidence": "this was aged for 30 minutes without any disturbance at 27°C."
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "this was aged for 30 minutes without any disturbance at 27°C."
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB, AgNO3, hydroquinone growth with seed (short AuNRs, AR ~7)",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.25,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "250 µL of HAuCl4 (0.1 M stock solution) was added to 49.75 mL of 0.1 M CTAB with stirring being continued for 15 minutes at 150 rpm."
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 49.75,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "250 µL of HAuCl4 (0.1 M stock solution) was added to 49.75 mL of 0.1 M CTAB with stirring being continued for 15 minutes at 150 rpm."
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.35,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Next, 350 µL of 0.1 M AgNO3 and 2500 µL of 0.1 M HQ were added and hand-shaken until the solution became clear."
+    },
+    {
+     "role": "reducer",
+     "name": "hydroquinone",
+     "volume_mL": 2.5,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Next, 350 µL of 0.1 M AgNO3 and 2500 µL of 0.1 M HQ were added and hand-shaken until the solution became clear."
+    },
+    {
+     "role": "seed",
+     "name": "seed solution",
+     "volume_mL": 0.8,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AuNRs formation was initiated by the addition of 800 µL of seed solution with vigorous stirring at 1200 rpm for 30 seconds and aged overnight with no stirring at 27°C."
+    }
+   ],
+   "temperature_C": {
+    "value": 27,
+    "evidence": "AuNRs formation was initiated by the addition of 800 µL of seed solution with vigorous stirring at 1200 rpm for 30 seconds and aged overnight with no stirring at 27°C."
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": {
+     "value": 130,
+     "sd": null,
+     "evidence": "ranging from ~ 130 nm for the Short Au NanoRods (SAuNRs), ~ 250 nm for the Long Au NanoRods (LAuNRs)"
+    },
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PVP10K coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB/NaBH4 seed for long nanorods",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.45,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "gold seeds were prepared by the one-shot injection of freshly prepared 0.2 M NaBH4 aqueous solution (450 µL) into a 10 mL mixture consisting 0.1 M CTAB and 0.25 mM HAuCl4 at 27°C."
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 10,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "gold seeds were prepared by the one-shot injection of freshly prepared 0.2 M NaBH4 aqueous solution (450 µL) into a 10 mL mixture consisting 0.1 M CTAB and 0.25 mM HAuCl4 at 27°C."
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "gold seeds were prepared by the one-shot injection of freshly prepared 0.2 M NaBH4 aqueous solution (450 µL) into a 10 mL mixture consisting 0.1 M CTAB and 0.25 mM HAuCl4 at 27°C."
+    }
+   ],
+   "temperature_C": {
+    "value": 27,
+    "evidence": "gold seeds were prepared by the one-shot injection of freshly prepared 0.2 M NaBH4 aqueous solution (450 µL) into a 10 mL mixture consisting 0.1 M CTAB and 0.25 mM HAuCl4 at 27°C."
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "three-step seeded growth in CTAB with ascorbic acid (long AuNRs, AR ~16)",
+   "uses_seed_from": "S3",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "gold solution",
+     "volume_mL": 25,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the so-called growth solution was prepared by introducing 25 mL of 0.25 mM gold solution into 973 mL of 0.1 M CTAB."
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 973,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the so-called growth solution was prepared by introducing 25 mL of 0.25 mM gold solution into 973 mL of 0.1 M CTAB."
+    },
+    {
+     "role": "pH",
+     "name": "HNO3",
+     "volume_mL": 2,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "followed by addition of 2 mL of 1mM HNO3 in order to modify the pH value."
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid (flask C)",
+     "volume_mL": 4.63,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Then, 463 µL, 463 µL and 4.63 mL of freshly prepared 0.1 M AA were added to flasks A, B and C respectively."
+    }
+   ],
+   "temperature_C": {
+    "value": 27,
+    "evidence": "Flask C was thermostated for 5 days at 27°C."
+   },
+   "time_min": {
+    "value": 7200,
+    "evidence": "Flask C was thermostated for 5 days at 27°C."
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": {
+     "value": 250,
+     "sd": null,
+     "evidence": "ranging from ~ 130 nm for the Short Au NanoRods (SAuNRs), ~ 250 nm for the Long Au NanoRods (LAuNRs)"
+    },
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PVP10K coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Silver nanowire polyol synthesis ignored. S4 is a three-flask serial seeded growth: 7.4 mL of S3 seed into flask A, 7.4 mL of A into B, 74 mL of B into flask C (83.33 mL growth solution in A and B, 833.33 mL in C, 0.1 M AA 463 uL, 463 uL, 4.63 mL); reagent volumes recorded for the whole 1 L growth solution and flask C ascorbic acid. 5 days converted to 7200 min. Rod lengths are the approximate values quoted in the results (~130 nm and ~250 nm). LSPR positions are not in the excerpt (only transverse 503 and 507 nm, not recorded). Seed S1 aging 30 min at 27 C reported as its time. Aspect ratios ~7 and ~16 appear only in headings."
+}

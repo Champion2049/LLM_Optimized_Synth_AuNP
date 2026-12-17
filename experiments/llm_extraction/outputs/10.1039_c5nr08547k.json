@@ -1,0 +1,39 @@
+{
+  "doi": "10.1039/C5NR08547K",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "NaAuCl4 added to boiling trisodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "NaAuCl4", "volume_mL": 1, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "adding 1 mL of 25 mM NaAuCl4 into 150 mL of 2.2 mM trisodium citrate"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 150, "concentration_mM": 2.2, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "adding 1 mL of 25 mM NaAuCl4 into 150 mL of 2.2 mM trisodium citrate"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "under boiling conditions"},
+      "time_min": {"value": 10, "evidence": "After the synthesis of the Au seeds for 10 min"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "repeated citrate/NaAuCl4 growth additions at 90 C onto seeds",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 1, "concentration_mM": 60, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of 60 mM trisodium citrate and 1 mL of 25 mM NaAuCl4"},
+        {"role": "gold", "name": "NaAuCl4", "volume_mL": 1, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of 60 mM trisodium citrate and 1 mL of 25 mM NaAuCl4"}
+      ],
+      "temperature_C": {"value": 90, "evidence": "After 30 min at 90 °C"},
+      "time_min": {"value": 30, "evidence": "After 30 min at 90 °C"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Growth cycle is repeated to obtain different sizes, but the number of repeats per sample is not given, so reported sizes are not attached to a specific synthesis: 26.6 +/- 1.5 nm (SEM), 47.1 +/- 3.3 nm (SEM), 63.2 +/- 11.9 nm (DLS). Growth step described as 1 mL additions about 2 min apart, one cycle recorded."
+}

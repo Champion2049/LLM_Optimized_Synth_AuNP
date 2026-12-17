@@ -1,0 +1,55 @@
+{
+  "doi": "10.1016/j.apsusc.2019.144663",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of HAuCl4 in hot water",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·xH2O", "volume_mL": 50, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 19, "evidence": "HAuCl4·xH2O (19 mg) was dissolved in MilliQ water (50 mL) at 70 ºC"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 5, "concentration_mM": 38, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "preheated sodium citrate (5 mL, 38 × 10-3 M) was added dropwise"}
+      ],
+      "temperature_C": {"value": 70, "evidence": "The final solution was kept at 70 ºC during 10 min"},
+      "time_min": {"value": 10, "evidence": "The final solution was kept at 70 ºC during 10 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 528, "evidence": "showing the intense absorption line at 528 nm"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "citrate AuNPs phase-transferred with 1-octadecanethiol (ligand exchange, after Brust et al.)",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "stabilizer", "name": "1-octadecanethiol", "volume_mL": 30, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 7000, "evidence": "15 mL of an aqueous solution of AuNPs were mixed with a solution of 1-octadecanethiol in hexane (7 g in 30 mL of hexane)"},
+        {"role": "solvent", "name": "hexane", "volume_mL": 30, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1-octadecanethiol in hexane (7 g in 30 mL of hexane)"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 22, "sd": 9, "evidence": "The average AuNP-C18 size of the gold core is 22 ± 9 nm as determined from statistical analysis of TEM images."},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 557, "evidence": "large (red) shifting of the LSPR to 557 nm"}
+      },
+      "post_synthesis_modification": "octadecanethiolate capping (replacement of citrate)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Citrate AuNPs described as prepared by a previously described method, with a brief recipe given. Total particle size of AuNP-C18 including shell is 27 nm. Temperature of ligand exchange is room temperature (no number)."
+}

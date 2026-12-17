@@ -1,0 +1,73 @@
+{
+ "doi": "10.1021/acsomega.7b01016",
+ "pmcid": "PMC6044672",
+ "measurements": [
+  {
+   "drug": "doxorubicin",
+   "metric": "loading_content_pct",
+   "value": 19,
+   "sd": null,
+   "evidence": "The doxorubicin loading observed was comparable for core–shell nanoparticles, with 19% (192 μg/mg of core–shells) loading for pNIPAm",
+   "definition_given": null,
+   "core_material": "gold-polymer hybrid",
+   "shape": "sphere",
+   "core_size_nm": {
+    "value": 20,
+    "evidence": "We therefore synthesized ∼20 nm AuNPs (via the well-reported Turkevich method)"
+   },
+   "hydrodynamic_nm": {
+    "value": 66,
+    "evidence": "The hydrodynamic diameter of AuNPs, pNIPAm, pNIPMAm50, and pNIPMAm75 was found to be 46 ± 2, 66 ± 1, 66.5 ± 5, and 62.5 ± 1 nm, respectively, at 25 °C"
+   },
+   "zeta_mV": null,
+   "surface_coating": "pNIPAm shell (pNIPAm-NH2 seed)",
+   "attachment": "encapsulated in polymer/silica shell",
+   "drug_to_carrier_feed_ratio": null,
+   "loading_pH": null,
+   "condition_label": "pNIPAm core-shell"
+  },
+  {
+   "drug": "doxorubicin",
+   "metric": "loading_content_pct",
+   "value": 14,
+   "sd": null,
+   "evidence": "and 14% (138 μg/mg of core–shells) for pNIPMAm50",
+   "definition_given": null,
+   "core_material": "gold-polymer hybrid",
+   "shape": "sphere",
+   "core_size_nm": {
+    "value": 20,
+    "evidence": "We therefore synthesized ∼20 nm AuNPs (via the well-reported Turkevich method)"
+   },
+   "hydrodynamic_nm": null,
+   "zeta_mV": null,
+   "surface_coating": "pNIPMAm50 shell (1:1 NIPAm/NIPMAm)",
+   "attachment": "encapsulated in polymer/silica shell",
+   "drug_to_carrier_feed_ratio": null,
+   "loading_pH": null,
+   "condition_label": "pNIPMAm50 core-shell"
+  },
+  {
+   "drug": "doxorubicin",
+   "metric": "loading_content_pct",
+   "value": 6,
+   "sd": null,
+   "evidence": "On the contrary, only ∼6% (65 μg/mg of AuNPs) loading was observed for AuNPs",
+   "definition_given": null,
+   "core_material": "gold",
+   "shape": "sphere",
+   "core_size_nm": {
+    "value": 20,
+    "evidence": "We therefore synthesized ∼20 nm AuNPs (via the well-reported Turkevich method)"
+   },
+   "hydrodynamic_nm": null,
+   "zeta_mV": null,
+   "surface_coating": "citrate",
+   "attachment": "adsorption",
+   "drug_to_carrier_feed_ratio": null,
+   "loading_pH": null,
+   "condition_label": "bare AuNPs"
+  }
+ ],
+ "notes": "Paper calls it loading efficiency but values are per mass of core-shells (ug/mg), so treated as loading content; formula truncated in input."
+}

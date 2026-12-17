@@ -1,0 +1,217 @@
+{
+  "rows_all": 404,
+  "papers_all": 166,
+  "cargo_counts": {
+    "small molecule": 376,
+    "radionuclide": 11,
+    "nucleic acid": 11,
+    "protein/peptide": 6
+  },
+  "core_material_counts": {
+    "gold": 227,
+    "gold-polymer hybrid": 81,
+    "other": 75,
+    "gold-silica": 21
+  },
+  "definition_given_share": 0.302,
+  "analysis_set": {
+    "rows": 306,
+    "papers": 122,
+    "metric_counts": {
+      "loading_efficiency_pct": 207,
+      "loading_content_pct": 85,
+      "unclear": 14
+    },
+    "attachment_counts": {
+      "adsorption/electrostatic": 142,
+      "encapsulated": 85,
+      "unclear": 62,
+      "covalent/thiol": 17
+    },
+    "top_drugs": {
+      "doxorubicin": 88,
+      "5-fluorouracil": 18,
+      "curcumin": 16,
+      "cabotegravir": 16,
+      "methotrexate": 12,
+      "egcg": 12,
+      "ciprofloxacin": 10,
+      "thiol b cage bc-eg-sh": 6
+    },
+    "rows_per_paper_max": 32
+  },
+  "per_paper_summary": {
+    "loading_efficiency_pct": {
+      "papers": 96,
+      "rows": 207,
+      "median_of_paper_medians": 71.8,
+      "iqr_of_paper_medians": [
+        40.3,
+        87.1
+      ]
+    },
+    "loading_content_pct": {
+      "papers": 49,
+      "rows": 85,
+      "median_of_paper_medians": 13.1,
+      "iqr_of_paper_medians": [
+        6.1,
+        23.2
+      ]
+    },
+    "unclear": {
+      "papers": 10,
+      "rows": 14,
+      "median_of_paper_medians": 52.0,
+      "iqr_of_paper_medians": [
+        13.9,
+        75.3
+      ]
+    }
+  },
+  "by_attachment_loading_content": {
+    "adsorption/electrostatic": {
+      "papers": 21,
+      "rows": 39,
+      "median_of_paper_medians": 18.0,
+      "iqr_of_paper_medians": [
+        11.2,
+        29.1
+      ]
+    },
+    "encapsulated": {
+      "papers": 22,
+      "rows": 35,
+      "median_of_paper_medians": 10.9,
+      "iqr_of_paper_medians": [
+        5.6,
+        15.2
+      ]
+    },
+    "unclear": {
+      "papers": 7,
+      "rows": 9,
+      "median_of_paper_medians": 5.3,
+      "iqr_of_paper_medians": [
+        1.9,
+        19.6
+      ]
+    }
+  },
+  "by_attachment_loading_efficiency": {
+    "adsorption/electrostatic": {
+      "papers": 37,
+      "rows": 93,
+      "median_of_paper_medians": 71.3,
+      "iqr_of_paper_medians": [
+        47.8,
+        86.2
+      ]
+    },
+    "covalent/thiol": {
+      "papers": 12,
+      "rows": 14,
+      "median_of_paper_medians": 71.9,
+      "iqr_of_paper_medians": [
+        35.2,
+        89.0
+      ]
+    },
+    "encapsulated": {
+      "papers": 25,
+      "rows": 48,
+      "median_of_paper_medians": 62.6,
+      "iqr_of_paper_medians": [
+        42.0,
+        83.5
+      ]
+    },
+    "unclear": {
+      "papers": 24,
+      "rows": 52,
+      "median_of_paper_medians": 74.6,
+      "iqr_of_paper_medians": [
+        48.6,
+        90.1
+      ]
+    }
+  },
+  "models": {
+    "loading_efficiency_pct": {
+      "rows": 207,
+      "papers": 96,
+      "grouped_by_paper": {
+        "global median": {
+          "r2": -0.13,
+          "mae_pct_points": 26.264,
+          "spearman": -0.236
+        },
+        "attachment median": {
+          "r2": -0.067,
+          "mae_pct_points": 25.074,
+          "spearman": 0.153
+        },
+        "Random forest": {
+          "r2": -0.256,
+          "mae_pct_points": 27.97,
+          "spearman": -0.153
+        }
+      },
+      "random_row_split": {
+        "global median": {
+          "r2": -0.085,
+          "mae_pct_points": 25.82,
+          "spearman": -0.104
+        },
+        "attachment median": {
+          "r2": -0.039,
+          "mae_pct_points": 24.68,
+          "spearman": 0.133
+        },
+        "Random forest": {
+          "r2": 0.299,
+          "mae_pct_points": 18.696,
+          "spearman": 0.509
+        }
+      }
+    },
+    "loading_content_pct": {
+      "rows": 85,
+      "papers": 49,
+      "grouped_by_paper": {
+        "global median": {
+          "r2": -0.123,
+          "mae_pct_points": 13.69,
+          "spearman": -0.21
+        },
+        "attachment median": {
+          "r2": -0.074,
+          "mae_pct_points": 13.784,
+          "spearman": 0.139
+        },
+        "Random forest": {
+          "r2": -0.16,
+          "mae_pct_points": 16.67,
+          "spearman": 0.052
+        }
+      },
+      "random_row_split": {
+        "global median": {
+          "r2": -0.112,
+          "mae_pct_points": 13.548,
+          "spearman": -0.154
+        },
+        "attachment median": {
+          "r2": -0.041,
+          "mae_pct_points": 13.274,
+          "spearman": 0.201
+        },
+        "Random forest": {
+          "r2": 0.002,
+          "mae_pct_points": 15.132,
+          "spearman": 0.15
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "doi": "10.1038/srep33895",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "sodium citrate reduction of HAuCl4 at 100 C",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 100, "concentration_mM": null, "concentration_pct_wv": 0.01, "amount_mmol": null, "mass_mg": null,
+         "evidence": "100 ml HAuCl4 solution (0.01%) was heated at 100 °C under continuous stirring"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 0.7, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Then, 0.7 ml 1% sodium citrate solution was added."}
+      ],
+      "temperature_C": {"value": 100, "evidence": "100 ml HAuCl4 solution (0.01%) was heated at 100 °C under continuous stirring"},
+      "time_min": {"value": 10, "evidence": "The entire solution was still stirred and heated at 100 °C for 10 min."},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 544, "evidence": "a single absorption peak appears at 544 nm in the spectrum that is attributed to formation of Au NSs"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/NaBH4 seed solution for nanorod growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "CTAB solution (5 ml, 0.2 M) was mixed with 5 ml 0.5 mM HAuCl4"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "CTAB solution (5 ml, 0.2 M) was mixed with 5 ml 0.5 mM HAuCl4"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "While stirring the solution for 2 min, 0.6 ml ice-cold of 0.01 M NaBH4 was added."}
+      ],
+      "temperature_C": {"value": 25, "evidence": "The resultant solution was stored at 25 °C."},
+      "time_min": {"value": 2, "evidence": "While stirring the solution for 2 min, 0.6 ml ice-cold of 0.01 M NaBH4 was added."},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/AgNO3/ascorbic acid growth solution seeded with S2",
+      "uses_seed_from": "S2",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "CTAB (5 ml, 0.2 M) was added to 0.27 ml 0.004 M AgNO3 solution at 25 °C."},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.27, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "CTAB (5 ml, 0.2 M) was added to 0.27 ml 0.004 M AgNO3 solution at 25 °C."},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Next, 5 ml 1 mM HAuCl4 was added to the resultant solution"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.07, "concentration_mM": 78.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "70 μ​l 0.0788 M ascorbic acid was added."},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.012, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "12 μ​l of the seed solution was added to the growth solution at 27–30 °C."}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "embedded in PEDOT:PSS films"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Growth temperature is a range (27-30 C) so temperature_C is null; growth time is only given as the colour changing after 10-20 min. The Au NS synthesis is cited to Bi et al. as the sodium citrate reduction method; the text does not name the shape explicitly in the excerpt (abbreviation NS), so shape is null. The 520 nm and longitudinal bands are mentioned generally for nanorods without values for a specific sample."
+}

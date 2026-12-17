@@ -1,0 +1,103 @@
+{
+  "doi": "10.1186/s11671-017-2285-4",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "trisodium citrate added to boiling HAuCl4 (named Turkevich method)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "hydrogen tetrachloroaurate(III) trihydrate", "volume_mL": 100, "concentration_mM": null, "concentration_pct_wv": 0.01, "amount_mmol": null, "mass_mg": null,
+         "evidence": "A 100 ml solution of 0.01 wt% hydrogen tetrachloroaurate (III) trihydrate in deionized water was heated until boiling on a hot plate."},
+        {"role": "reducer", "name": "trisodium citrate dihydrate", "volume_mL": 3.5, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Next, 3.5 ml of 1 wt% trisodium citrate dihydrate aqueous solution was added to the boiling solution under vigorous stirring."}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "was heated until boiling on a hot plate"},
+      "time_min": {"value": 60, "evidence": "The solution was kept boiling and stirring for 60 min."},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 20, "sd": null, "evidence": "With this method, GNPs of ~ 20 nm were obtained."},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "part of the ~20 nm GNPs coated with ~20 nm SiO2 by the Stöber method"
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "seeded citrate growth on ~20 nm GNPs in boiled HAuCl4",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "seed", "name": "~20 nm GNP solution", "volume_mL": 6, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "6 ml of the solution with GNPs of ~ 20 nm was added as seeds to a 100 ml solution of 0.01 wt% hydrogen tetrachloroaurate(III) trihydrate"},
+        {"role": "gold", "name": "hydrogen tetrachloroaurate(III) trihydrate", "volume_mL": 100, "concentration_mM": null, "concentration_pct_wv": 0.01, "amount_mmol": null, "mass_mg": null,
+         "evidence": "6 ml of the solution with GNPs of ~ 20 nm was added as seeds to a 100 ml solution of 0.01 wt% hydrogen tetrachloroaurate(III) trihydrate"},
+        {"role": "reducer", "name": "trisodium citrate dihydrate", "volume_mL": 0.5, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "followed by adding 0.5 ml of 1 wt% trisodium citrate dihydrate aqueous solution"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "in boiled deionized water, followed by adding 0.5 ml of 1 wt% trisodium citrate dihydrate aqueous solution"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 40, "sd": null, "evidence": "To obtain GNPs of ~ 40 nm, 6 ml of the solution with GNPs of ~ 20 nm was added as seeds"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "seeded growth of ~60 nm GNPs from ~40 nm seeds (recipe not detailed)",
+      "uses_seed_from": "S2",
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 60, "sd": null, "evidence": "Seed particles with sizes of ~ 40 and ~ 60 nm were used to obtain GNPs of ~ 60 and ~ 90 nm, respectively."},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S4",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "seeded growth of ~90 nm GNPs from ~60 nm seeds (recipe not detailed)",
+      "uses_seed_from": "S3",
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 90, "sd": null, "evidence": "Seed particles with sizes of ~ 40 and ~ 60 nm were used to obtain GNPs of ~ 60 and ~ 90 nm, respectively."},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "One synthesis per GNP size. Recipes for the ~60 and ~90 nm particles are not given, only that ~40 and ~60 nm seeds were used; the sizes are approximate (~). Shape sphere comes from the statement that GNPs are mono-dispersed with a spherical morphology. Sizes are measured by TEM per the Characterizations section but not named per sentence."
+}

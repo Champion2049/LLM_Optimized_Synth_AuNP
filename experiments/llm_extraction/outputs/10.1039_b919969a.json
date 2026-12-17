@@ -1,0 +1,62 @@
+{
+ "doi": "10.1039/B919969A",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of HAuCl4 at reflux",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4.3H2O (50 mL, 1 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 5,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "aqueous trisodium citrate (5 mL, 38.8 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated to reflux at 100 °C"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "the mixture was stirred for 15 min at 100 °C"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": null,
+     "evidence": "Au NPs with average diameter of 15 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The LSPR extinction peak was located at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "thiolated ODN (P1 or P2) conjugation in CaCl2"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Paper is a DNA/SERS sensor study; no drug loading. Particle size spread stated as odd text (standard deviation 15 <=15 %), not recorded."
+}

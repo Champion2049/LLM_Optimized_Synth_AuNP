@@ -1,0 +1,31 @@
+{
+  "doi": "10.1016/j.bios.2014.07.086",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "HAuCl4 reduced by trisodium citrate, stated as Turkevich method",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4.3H2O", "volume_mL": 0.5, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "a solution of 0.5 mL HAuCl4.3H2O (25 mM) in 50 mL Q-water was heated at 120 °C"},
+        {"role": "solvent", "name": "Q-water", "volume_mL": 50, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "a solution of 0.5 mL HAuCl4.3H2O (25 mM) in 50 mL Q-water was heated at 120 °C"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 1.25, "concentration_mM": null, "concentration_pct_wv": 1.1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "1.25 mL of 1.1% sodium citrate was added to this solution"}
+      ],
+      "temperature_C": {"value": 120, "evidence": "a solution of 0.5 mL HAuCl4.3H2O (25 mM) in 50 mL Q-water was heated at 120 °C"},
+      "time_min": {"value": 10, "evidence": "The solution was boiled during 10 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 20, "sd": null, "evidence": "AuNPs (20 nm in diameter) were synthesized"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": "antibody conjugation (adsorption of detection antibody, BSA blocking)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Sensor paper; the 20 nm size is a stated nominal diameter, method of measurement not given. Time given as boiling duration after citrate addition."
+}

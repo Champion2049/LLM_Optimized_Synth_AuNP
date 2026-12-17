@@ -1,0 +1,61 @@
+{
+ "doi": "10.3390/pharmaceutics13070973",
+ "pmcid": "PMC8309145",
+ "measurements": [
+  {
+   "drug": "doxorubicin",
+   "metric": "loading_efficiency_pct",
+   "value": 78.0,
+   "sd": 2.0,
+   "evidence": "AuNPs-L1-D | 78 ± 2 | 347 ± 6 | 0.22 ± 0.03 | 1.6 ± 0.6",
+   "definition_given": null,
+   "core_material": "other",
+   "shape": "sphere",
+   "core_size_nm": {
+    "value": 15,
+    "evidence": "Gold nanoparticles (AuNPs, 15 nm) solution"
+   },
+   "hydrodynamic_nm": {
+    "value": 347,
+    "evidence": "AuNPs-L1-D | 78 ± 2 | 347 ± 6 | 0.22 ± 0.03 | 1.6 ± 0.6"
+   },
+   "zeta_mV": {
+    "value": 1.6,
+    "evidence": "AuNPs-L1-D | 78 ± 2 | 347 ± 6 | 0.22 ± 0.03 | 1.6 ± 0.6"
+   },
+   "surface_coating": "liposome (DPPC/cholesterol) with 15 nm AuNPs anchored on surface",
+   "attachment": "encapsulated in polymer/silica shell",
+   "drug_to_carrier_feed_ratio": null,
+   "loading_pH": null,
+   "condition_label": "AuNPs-L1-D (low cholesterol)"
+  },
+  {
+   "drug": "doxorubicin",
+   "metric": "loading_efficiency_pct",
+   "value": 78.0,
+   "sd": 3.0,
+   "evidence": "AuNPs-L2-D | 78 ± 3 | 304 ± 5 | 0.22 ± 0.03 | –1.9 ± 0.9",
+   "definition_given": null,
+   "core_material": "other",
+   "shape": "sphere",
+   "core_size_nm": {
+    "value": 15,
+    "evidence": "Gold nanoparticles (AuNPs, 15 nm) solution"
+   },
+   "hydrodynamic_nm": {
+    "value": 304,
+    "evidence": "AuNPs-L2-D | 78 ± 3 | 304 ± 5 | 0.22 ± 0.03 | –1.9 ± 0.9"
+   },
+   "zeta_mV": {
+    "value": -1.9,
+    "evidence": "AuNPs-L2-D | 78 ± 3 | 304 ± 5 | 0.22 ± 0.03 | –1.9 ± 0.9"
+   },
+   "surface_coating": "liposome (DPPC/cholesterol) with 15 nm AuNPs anchored on surface",
+   "attachment": "encapsulated in polymer/silica shell",
+   "drug_to_carrier_feed_ratio": null,
+   "loading_pH": null,
+   "condition_label": "AuNPs-L2-D (40 mol% cholesterol)"
+  }
+ ],
+ "notes": "DOX is encapsulated in the liposome interior (remote loading), AuNPs are anchored on the liposome surface, so the carrier is a liposome-gold hybrid (core_material 'other'; attachment label approximate). EE% named but Equation (1) not in excerpt. Gold-free liposomes L1-D (84 ± 1) and L2-D (94 ± 2) skipped."
+}

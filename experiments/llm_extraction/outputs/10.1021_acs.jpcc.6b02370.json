@@ -1,0 +1,91 @@
+{
+  "doi": "10.1021/acs.jpcc.6b02370",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "cited",
+      "route": "Other",
+      "route_reason": "2.6 nm gold nanospheres prepared as described elsewhere",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 2.6, "sd": 0.64, "evidence": "A stable dispersion of 2.60 ± 0.64 nm AuNSs was attained."},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "cited",
+      "route": "Turkevich",
+      "route_reason": "14 nm AuNSs prepared by the classical Turkevich method",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 13.8, "sd": 1.47, "evidence": "obtaining nanoparticles with a diameter of 13.8 ± 1.47 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 520, "evidence": "AuNSs with a diameter of 14 nm present a single and narrow absorption band with a maximum centered at 520 nm"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "cited",
+      "route": "Other",
+      "route_reason": "gold nanostars synthesized as described elsewhere",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "star",
+        "tem_diameter_nm": {"value": 25, "sd": 5, "evidence": "stars with a core diameter of 25 ± 5 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S4",
+      "source": "cited",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "AuNRs synthesized as described elsewhere; dimensions from TEM",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 65, "sd": 4, "evidence": "The dimensions obtained from TEM were 65 ± 4 nm of length and 13 ± 1 nm of thickness."},
+        "rod_width_nm": {"value": 13, "sd": 1, "evidence": "The dimensions obtained from TEM were 65 ± 4 nm of length and 13 ± 1 nm of thickness."},
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "polyelectrolyte coating"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "No recipes are given; all gold particles are cited or described only by size. Other nanorods (62 nm x 20 nm and 105 x 16 nm) are mentioned without synthesis details and were not recorded. Nanostar spike length (6 to 15 nm) and plasmon bands (550 and 710 nm) not attached because the text does not tie them to a single sample. Longitudinal AuNR band (925 nm) not attached because the sample is not clearly identified."
+}

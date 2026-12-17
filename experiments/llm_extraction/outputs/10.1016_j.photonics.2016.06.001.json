@@ -1,0 +1,57 @@
+{
+  "doi": "10.1016/j.photonics.2016.06.001",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "chloroauric acid reduced by trisodium citrate at 100 C",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "chloroauric acid", "volume_mL": 25, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "25 mL chloroauric acid (1 mM"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 2.5, "concentration_mM": 38.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "2.50 mL trisodium citrate (38.8 mM"}
+      ],
+      "temperature_C": {"value": 100, "evidence": "heated under reﬂux to 100oC"},
+      "time_min": {"value": 60, "evidence": "the solution was stirred for 1 h and cooled to room temperature"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 11.7, "sd": 0.96, "evidence": "The diameter was determined to 11.7 ± 0.96 nm."},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "EYFP-cDNA decoration via DNA"
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "revised Turkevich method, boiling citrate plus HAuCl4, then seeded with 12 nm AuNP",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "stabilizer", "name": "sodium citrate", "volume_mL": null, "concentration_mM": 0.86, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Sodium citrate (0.86 mM) was dissolved in 100 mL of milliQ water"},
+        {"role": "solvent", "name": "milliQ water", "volume_mL": 100, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "was dissolved in 100 mL of milliQ water"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 0.04, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4 : 3 H2O (1 mL, 0.04 mM)"},
+        {"role": "seed", "name": "12 nm citrate-stabilised AuNP", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL citrate-stabilised 12 nm AuNP (30 nM"}
+      ],
+      "temperature_C": {"value": 100, "evidence": "heated up to 100oC without reﬂuxing system"},
+      "time_min": {"value": 5, "evidence": "the mixture was left boiling for 5 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Larger AuNPs are described as 50-120 nm (a range, no single value recorded). Seed addition (1 mL of 12 nm AuNP, incubated overnight at RT) follows the boil step in the text, so seed linkage to S2 is inferred from that sequence. The 5 min boil time and the overnight incubation are separate stages. EYFP is a fluorescent protein, not a drug; no drug loading."
+}

@@ -1,0 +1,54 @@
+{
+  "doi": "10.1038/srep09735",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "NaBH4 reduction of HAuCl4 in CTAB for rod seeds",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "NaBH4", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "adding 600 mL of ice-cooled NaBH4 solution into a 10 mL aqueous solution containing HAuCl4 and CTAB"},
+        {"role": "solvent", "name": "aqueous HAuCl4/CTAB solution", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "into a 10 mL aqueous solution containing HAuCl4 and CTAB"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "growth solution with HAuCl4, AgNO3, HCl, ascorbic acid plus seed",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1.2, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1.2 mL of aqueous HAuCl4 solution"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 8, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "8 mL of aqueous AgNO3 solution"},
+        {"role": "pH", "name": "HCl", "volume_mL": 7, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "7 mL of aqueous HCl solution"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.66, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.66 mL of aqueous ascorbic acid solution"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "Au nanorods reshaped to nanospheres by autoclave annealing",
+      "uses_seed_from": "S2",
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": "sphere", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Reagent concentrations are not given in the text. NaBH4 volume '600 mL' appears to have lost a micro symbol, so left null. Annealing conditions not given (S3 is nanorods reshaped to nanospheres in a stainless steel autoclave)."
+}

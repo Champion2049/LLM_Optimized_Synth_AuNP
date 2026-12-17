@@ -1,0 +1,33 @@
+{
+  "doi": "10.1039/c0jm03494k",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "trisodium citrate added to boiling HAuCl4 (Turkevich method)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 12, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "12 mL of 1% trisodium citrate aqueous solution was added to a 200 mL boiling solution of 0.5 mM HAuCl4"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 200, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "12 mL of 1% trisodium citrate aqueous solution was added to a 200 mL boiling solution of 0.5 mM HAuCl4"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "it was stirred at boiling point for an additional 15 min"},
+      "time_min": {"value": 15, "evidence": "it was stirred at boiling point for an additional 15 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 14.1, "sd": 0.9, "evidence": "gold colloids were synthesized with a mean diameter of 14.1 \u0005 0.9 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 525, "evidence": "a SPR peak at about 525 nm is shown for gold colloids in ethanol"}
+      },
+      "post_synthesis_modification": "PVP-capped (gPVP/molAu = 1000), redispersed in ethanol"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Source text has a missing plus-minus symbol in '14.1 0.9 nm' (a control character appears there). Time is 15 min additional boiling after the solution turned red. The mean diameter is stated for the gold colloids shown in a TEM image, not explicitly as measured by TEM. TiO2 synthesis ignored."
+}

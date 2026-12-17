@@ -1,0 +1,111 @@
+{
+  "doi": "10.1016/j.colsurfb.2016.07.006",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/NaBH4 seed solution for nanorod growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "gold (III) chloride", "volume_mL": 0.25, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "gold seeds were prepared by adding 250 μL of 0.01 M gold (III) chloride solution to 9.75 ml of 0.1 M CTAB solution"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 9.75, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "gold seeds were prepared by adding 250 μL of 0.01 M gold (III) chloride solution to 9.75 ml of 0.1 M CTAB solution"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "before addition of 600 μL of freshly prepared ice-cold 0.01 M NaBH4 solution"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "0.1 M CTAB solution (30 ℃, in the dark) and continually stirred (500 rpm)"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB, AgNO3, HCl, ascorbic acid growth solution with seed",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 4.75, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Gold nanorods were prepared by adding to 4.75 ml of 0.1 M CTAB solution (30 ℃, in the dark, continuous stirring at 500 rpm)"},
+        {"role": "gold", "name": "gold (III) chloride", "volume_mL": 0.25, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "250 μL of 0.01 M gold (III) chloride solution, 50 μL of 0.01 M silver nitrate solution, 5 μL of 1.0 M HCl, and 35 μL of 0.1 M ascorbic acid solution"},
+        {"role": "shape_director", "name": "silver nitrate", "volume_mL": 0.05, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "250 μL of 0.01 M gold (III) chloride solution, 50 μL of 0.01 M silver nitrate solution, 5 μL of 1.0 M HCl, and 35 μL of 0.1 M ascorbic acid solution"},
+        {"role": "pH", "name": "HCl", "volume_mL": 0.005, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "250 μL of 0.01 M gold (III) chloride solution, 50 μL of 0.01 M silver nitrate solution, 5 μL of 1.0 M HCl, and 35 μL of 0.1 M ascorbic acid solution"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.035, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "250 μL of 0.01 M gold (III) chloride solution, 50 μL of 0.01 M silver nitrate solution, 5 μL of 1.0 M HCl, and 35 μL of 0.1 M ascorbic acid solution"},
+        {"role": "seed", "name": "diluted gold seed solution", "volume_mL": 0.045, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "45μL of diluted gold seed solution was added and stirring continued for 30 secs before leaving to stand overnight."}
+      ],
+      "temperature_C": {"value": 30, "evidence": "Gold nanorods were prepared by adding to 4.75 ml of 0.1 M CTAB solution (30 ℃, in the dark, continuous stirring at 500 rpm)"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "commercial",
+      "route": "Other",
+      "route_reason": "purchased CTAB-coated gold nanorods (600 nm lambda max)",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 49, "sd": null, "evidence": "600 nm λmax wavelength (25 nm diameter, 49 nm length) and 808 nm λmax wavelength (23 nm diameter, 85 nm length) gold nanorods were purchased from Nanopartz Inc."},
+        "rod_width_nm": {"value": 25, "sd": null, "evidence": "600 nm λmax wavelength (25 nm diameter, 49 nm length) and 808 nm λmax wavelength (23 nm diameter, 85 nm length) gold nanorods were purchased from Nanopartz Inc."},
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 600, "evidence": "600 nm λmax wavelength (25 nm diameter, 49 nm length) and 808 nm λmax wavelength (23 nm diameter, 85 nm length) gold nanorods were purchased from Nanopartz Inc."}
+      },
+      "post_synthesis_modification": "ligand coating (peptide-EG, other peptides or HS-(CH2)11-EG6) replacing CTAB"
+    },
+    {
+      "id": "S4",
+      "source": "commercial",
+      "route": "Other",
+      "route_reason": "purchased CTAB-coated gold nanorods (808 nm lambda max)",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 85, "sd": null, "evidence": "600 nm λmax wavelength (25 nm diameter, 49 nm length) and 808 nm λmax wavelength (23 nm diameter, 85 nm length) gold nanorods were purchased from Nanopartz Inc."},
+        "rod_width_nm": {"value": 23, "sd": null, "evidence": "600 nm λmax wavelength (25 nm diameter, 49 nm length) and 808 nm λmax wavelength (23 nm diameter, 85 nm length) gold nanorods were purchased from Nanopartz Inc."},
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 808, "evidence": "600 nm λmax wavelength (25 nm diameter, 49 nm length) and 808 nm λmax wavelength (23 nm diameter, 85 nm length) gold nanorods were purchased from Nanopartz Inc."}
+      },
+      "post_synthesis_modification": "ligand coating (peptide-EG, other peptides or HS-(CH2)11-EG6) replacing CTAB"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Seed was diluted 1/50 with 0.1 M CTAB before use. Rod growth heating/standing is multi-stage (30 s stirring then overnight), so time_min is null. Sizes for commercial rods are vendor-stated in the text. TEM length 76.1 nm of peptide-EG NRs in the results is not tied to a specific batch (lab or commercial), so omitted."
+}

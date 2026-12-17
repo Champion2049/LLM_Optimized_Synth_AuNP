@@ -1,0 +1,54 @@
+{
+  "doi": "10.1016/j.nano.2015.12.384",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "cited",
+      "route": "Citrate-NaBH4",
+      "route_reason": "HAuCl4 reduced with NaBH4, adapted from cited work; no recipe in text",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "cited",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of HAuCl4 per Olmedo et al; no recipe in text",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 519, "evidence": "The UV/Vis spectrum depicts an absorbance maximum of 519 nm."}
+      },
+      "post_synthesis_modification": "ligand exchange with TPPMS or TPPTS"
+    },
+    {
+      "id": "S3",
+      "source": "cited",
+      "route": "Turkevich",
+      "route_reason": "Turkevich method for about 12 nm AuNP; no recipe in text",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 11.9, "sd": 0.9, "evidence": "The mean particle diameters were determined to be (11.9 ± 0.9) nm for citrate capped ones"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 519, "evidence": "exhibits an absorbance maximum of 519 nm"}
+      },
+      "post_synthesis_modification": "ligand exchange with TPPMS or TPPTS"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "All gold syntheses are cited or only named (details in the SI). Also cited but omitted: AuTPPCl (Reed et al) and Au1.4TPP (Schmid et al), phosphine-stabilized gold clusters with no recipe. S1 corresponds to the ~5 nm NaBH4 particles (sample named Au4.7 in figure caption) but no size value is tied to it in a verbatim sentence. S2 is the ~10 nm citrate particle set (samples Au9.8Citrate etc.), SPR 519 nm sentence appears in the paragraph on the ~10 nm particles."
+}

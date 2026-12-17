@@ -1,0 +1,95 @@
+{
+ "doi": "10.1038/s41598-018-24078-8",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Turkevich",
+   "route_reason": "15 nm gold seeds from citrate reduction, referenced but recipe not given",
+   "uses_seed_from": null,
+   "reagents": [],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": null,
+     "evidence": "by using 15 nm gold seeds7,29"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seeded growth derived from citrate reduction with HAuCl4, citrate and NaOH added in cycles",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 0.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Briefly, 0.5 mL of sodium citrate (1% wt), 0.5 mL HAuCl4 (25 mM) and 0.1 mL of NaOH (0.165 M) solution were added to the seeds solution"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.5,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Briefly, 0.5 mL of sodium citrate (1% wt), 0.5 mL HAuCl4 (25 mM) and 0.1 mL of NaOH (0.165 M) solution were added to the seeds solution"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": 0.1,
+     "concentration_mM": 165,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Briefly, 0.5 mL of sodium citrate (1% wt), 0.5 mL HAuCl4 (25 mM) and 0.1 mL of NaOH (0.165 M) solution were added to the seeds solution"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "previously diluted with the same volume of water, and allowed to reflux for 20 min"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 58,
+     "sd": 6,
+     "evidence": "Uniform colloidal AuNPs (58 ± 6 nm) were prepared by a seeded mediated growth method"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 543,
+     "evidence": "red-shifted from that of the bare AuNPs (543 nm, Table 2 and Fig. 2d)"
+    }
+   },
+   "post_synthesis_modification": "polymer shell (pMEO2MA, pNIPAM, pMMA, pSt) by heterogeneous polymerization after citrate removal"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Seed synthesis not described (only '15 nm gold seeds'). Growth cycle (20 min reflux) is repeated several times with doubled volumes, so total time not given and time_min is null. Au@polymer samples G1-G11 are shell variants and not recorded as separate gold syntheses; Table values (Z average, zeta, LSPR) belong to coated particles."
+}

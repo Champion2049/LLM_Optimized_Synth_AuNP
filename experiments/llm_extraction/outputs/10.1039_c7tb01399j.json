@@ -1,0 +1,65 @@
+{
+  "doi": "10.1039/C7TB01399J",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "CTAB/NaBH4 seed solution of a seed-mediated growth method",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "CTAB aqueous solution (5 mL, 0.2 M, A.R., Sinopharm Chemical, China)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "was mixed with HAuCl4 (5 mL, 0.5 mM, A.R. Sinopharm Chemical, China)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "ice-cold NaBH4 (0.6 mL, 0.01 M, 96 %, Sinopharm Chemical, China) under vigorous stirring for 2 min"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 2, "evidence": "ice-cold NaBH4 (0.6 mL, 0.01 M, 96 %, Sinopharm Chemical, China) under vigorous stirring for 2 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "CTAB/ascorbic acid growth solution seeded with S1",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 6, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "solutions of CTAB (0.2 M, 6 mL), HAuCl4 (0.5 mM, 6 mL), and ascorbic acid (0.1 M, 4.5 mL, 99.7 %"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 6, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "solutions of CTAB (0.2 M, 6 mL), HAuCl4 (0.5 mM, 6 mL), and ascorbic acid (0.1 M, 4.5 mL, 99.7 %"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 4.5, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "solutions of CTAB (0.2 M, 6 mL), HAuCl4 (0.5 mM, 6 mL), and ascorbic acid (0.1 M, 4.5 mL, 99.7 %"},
+        {"role": "seed", "name": "gold seed solution", "volume_mL": 0.3, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "The gold seed solution (0.3 mL) was then injected into the growth solution"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 16.3, "sd": 2.1, "evidence": "the synthesized AuNPs had an average diameter of 16.3±2.1 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": {"value": 20.8, "evidence": "The zeta potential of the pure AuNPs was +20.8 mV due to the CTAB layer"},
+        "spr_nm": {"value": 535, "evidence": "The absorption peak for the AuNPs was found to be located at ~535 nm"}
+      },
+      "post_synthesis_modification": "thiolated oligonucleotide Probe 2 conjugation"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Growth step: stirred 1 h then left undisturbed overnight, so time_min is null. The seed was aged at room temperature for 3 h (no numeric temperature). The 16.3 nm diameter is described with Figure 5a (TEM/HRTEM mentioned in characterization), not explicitly named as TEM in that sentence. CaF2:Yb,Ho nanoparticles and nanofibers are not gold and were ignored. No drug loading; miRNA probe conjugation only."
+}

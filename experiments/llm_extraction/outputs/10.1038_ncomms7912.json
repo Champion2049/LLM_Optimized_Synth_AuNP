@@ -1,0 +1,360 @@
+{
+ "doi": "10.1038/ncomms7912",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "3 nm CTAB-capped seeds by NaBH4 reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.60 ml of ice-cold, freshly prepared NaBH4 (10 mM)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.25,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4 (10 mM, 0.25 ml) and CTAB (0.1 M, 9.75 ml)"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 9.75,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4 (10 mM, 0.25 ml) and CTAB (0.1 M, 9.75 ml)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "then left undisturbed at 25 \u0002C for 3 h"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 3,
+     "sd": null,
+     "evidence": "First, 3-nm Au seeds were prepared by quickly injecting"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "CTAB/ascorbic acid growth on diluted 3 nm seeds giving octahedral seeds",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 4,
+     "concentration_mM": 0.3,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 ml of aqueous HAuCl4 solution (0.3 mM), 24 ml of aqueous CTAB solution (20 mM) and 1.8 ml of aqueous AA solution (100 mM)"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 24,
+     "concentration_mM": 20,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 ml of aqueous HAuCl4 solution (0.3 mM), 24 ml of aqueous CTAB solution (20 mM) and 1.8 ml of aqueous AA solution (100 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 1.8,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 ml of aqueous HAuCl4 solution (0.3 mM), 24 ml of aqueous CTAB solution (20 mM) and 1.8 ml of aqueous AA solution (100 mM)"
+    },
+    {
+     "role": "seed",
+     "name": "diluted seed solution (S1, diluted 100 times with 0.1 M CTAB)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "followed by adding 360 ml of the diluted seed solution under stirring"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The mixture solution was then left to age at 25 \u0002C for 12 h."
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "The mixture solution was then left to age at 25 \u0002C for 12 h."
+   },
+   "pH": null,
+   "product": {
+    "shape": "other",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "CTAB/ascorbic acid growth on octahedral seeds giving nanocubes",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 16,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "were added to 5 ml of 16 mM CTAB solution at 32 \u0002C consecutively"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 ml of 10 mM HAuCl4 solution, 400 ml of freshly prepared 100 mM AA and 500 ml of the condensed seed solution"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 ml of 10 mM HAuCl4 solution, 400 ml of freshly prepared 100 mM AA and 500 ml of the condensed seed solution"
+    },
+    {
+     "role": "seed",
+     "name": "condensed 12-h-aged seeds (S2) in 16 mM CTAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 ml of 10 mM HAuCl4 solution, 400 ml of freshly prepared 100 mM AA and 500 ml of the condensed seed solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 32,
+    "evidence": "were added to 5 ml of 16 mM CTAB solution at 32 \u0002C consecutively"
+   },
+   "time_min": {
+    "value": 360,
+    "evidence": "The reaction was then left undisturbed for 6 h and stopped by centrifugation"
+   },
+   "pH": null,
+   "product": {
+    "shape": "cube",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 546,
+     "evidence": "at 546 nm SPR peak is used for the nanocubes"
+    }
+   },
+   "post_synthesis_modification": "DNA functionalization (thiolated ssDNA)"
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "CPC/ascorbic acid growth on octahedral seeds giving octahedra",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "surfactant",
+     "name": "CPC",
+     "volume_mL": 5,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "were added to 5 ml of 0.1 M CPC solution at 25 \u0002C consecutively"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 ml of 10 mM HAuCl4 solution, 13 ml of freshly prepared 100 mM AA and 500 ml of the condensed seed solution"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 ml of 10 mM HAuCl4 solution, 13 ml of freshly prepared 100 mM AA and 500 ml of the condensed seed solution"
+    },
+    {
+     "role": "seed",
+     "name": "condensed 12-h-aged seeds (S2) in 0.1 M CPC",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 ml of 10 mM HAuCl4 solution, 13 ml of freshly prepared 100 mM AA and 500 ml of the condensed seed solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "were added to 5 ml of 0.1 M CPC solution at 25 \u0002C consecutively"
+   },
+   "time_min": {
+    "value": 360,
+    "evidence": "The reaction was then left undisturbed for 6 h and stopped by centrifugation"
+   },
+   "pH": null,
+   "product": {
+    "shape": "other",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 564,
+     "evidence": "at the 564 nm SPR peak is used for the nano-OCs"
+    }
+   },
+   "post_synthesis_modification": "DNA functionalization (thiolated ssDNA)"
+  },
+  {
+   "id": "S5",
+   "source": "commercial",
+   "route": "Other",
+   "route_reason": "spherical Au nanoparticles purchased from Nanopartz",
+   "uses_seed_from": null,
+   "reagents": [],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 46,
+     "sd": null,
+     "evidence": "for the nanospheres with the diameters of 46, 38 and 27 nm, respectively"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 532,
+     "evidence": "at the 532 nm peak"
+    }
+   },
+   "post_synthesis_modification": "DNA functionalization (thiolated ssDNA)"
+  },
+  {
+   "id": "S6",
+   "source": "commercial",
+   "route": "Other",
+   "route_reason": "spherical Au nanoparticles purchased from Nanopartz",
+   "uses_seed_from": null,
+   "reagents": [],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 38,
+     "sd": null,
+     "evidence": "for the nanospheres with the diameters of 46, 38 and 27 nm, respectively"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 529,
+     "evidence": "at 529 nm peak"
+    }
+   },
+   "post_synthesis_modification": "DNA functionalization (thiolated ssDNA)"
+  },
+  {
+   "id": "S7",
+   "source": "commercial",
+   "route": "Other",
+   "route_reason": "spherical Au nanoparticles purchased from Nanopartz",
+   "uses_seed_from": null,
+   "reagents": [],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 27,
+     "sd": null,
+     "evidence": "for the nanospheres with the diameters of 46, 38 and 27 nm, respectively"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 527,
+     "evidence": "at 527 nm are used"
+    }
+   },
+   "post_synthesis_modification": "DNA functionalization (thiolated ssDNA)"
+  }
+ ],
+ "notes": "Several volumes in the source text read 'ml' where microlitres are evidently meant (for example 360 ml of diluted seed solution, 500 ml of condensed seed solution, 100 ml of HAuCl4, 400 ml of AA, 13 ml of AA); these volumes were left null. Temperature degree symbols are missing in the text ('25 C'). S1 time: 2 min stirring then 3 h standing, so time_min null. S3 and S4 products have edge length about 46 nm (stated as B46 nm), no edge-length field in schema. S5-S7 are one commercial sphere product at three sizes, each assigned to the size order given in the text (46, 38, 27 nm with SPR 532, 529, 527). Octahedral shapes mapped to other.",
+ "drug_loading": []
+}

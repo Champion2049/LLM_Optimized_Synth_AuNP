@@ -1,0 +1,49 @@
+{
+  "doi": "10.1038/s41598-017-02678-0",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "sodium citrate added to boiling HAuCl4 (gold seeds)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 5, "concentration_mM": 38.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "an aqueous solution of sodium citrate (38.8 mM, 5 mL) was rapidly added into a boiling aqueous solution of HAuCl4 (1 mM, 50 mL) under vigorous magnetic stirring"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 50, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "an aqueous solution of sodium citrate (38.8 mM, 5 mL) was rapidly added into a boiling aqueous solution of HAuCl4 (1 mM, 50 mL) under vigorous magnetic stirring"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "rapidly added into a boiling aqueous solution of HAuCl4 (1 mM, 50 mL) under vigorous magnetic stirring"},
+      "time_min": {"value": 15, "evidence": "After boiling during 15 minutes, the solution was removed from the bath and cooled to room temperature."},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "seeded citrate growth in boiling HAuCl4",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 125, "concentration_mM": 0.296, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "A freshly prepared aqueous solution of HAuCl4 (0.296 mM, 125 mL) was heated to boiling."},
+        {"role": "seed", "name": "GNP seeds solution", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 1157, "evidence": "a previously sonicated solution of GNP seeds (1.157 g)"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": null, "concentration_mM": 38.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 4680, "evidence": "an aqueous solution of sodium citrate (38.8 mM, 4.68 g) were added sequentially under vigorous magnetic stirring"},
+        {"role": "reducer", "name": "sodium citrate (additional)", "volume_mL": null, "concentration_mM": 38.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 5000, "evidence": "an additional solution of sodium citrate (38.8 mM, 5.0 g) with a molar proportion of 5:1 citrate:Au"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "A freshly prepared aqueous solution of HAuCl4 (0.296 mM, 125 mL) was heated to boiling."},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 15, "sd": null, "evidence": "Monodisperse gold nanoparticles (GNPs), 15 nm in diameter, were synthesized in two steps"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 520, "evidence": "The LSPR of the GNPs in water is located at 520 nm (Fig. 2a)"}
+      },
+      "post_synthesis_modification": "mPEG-SH capping, then Stober silica shell of 13, 9 or 7 nm"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Heating stages: boil 30 min, then additional citrate and one more hour, so time_min left null. Masses of seed and citrate solutions are given in grams (converted to mg) and are solution masses. Silica-coated variants (GNPSi13, GNPSi9, GNPSi7) are recorded only as post-synthesis modification of S2. Hydrodynamic diameters by NTA are described as larger than TEM but no numbers in this excerpt."
+}

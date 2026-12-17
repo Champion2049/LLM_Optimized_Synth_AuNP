@@ -1,0 +1,61 @@
+{
+ "doi": "10.1038/s41598-024-54778-3",
+ "pmcid": "PMC10884026",
+ "measurements": [
+  {
+   "drug": "doxorubicin",
+   "metric": "loading_content_pct",
+   "value": 26.36,
+   "sd": null,
+   "evidence": "DOX was easily loaded in the AuNR@S-MCM-41 nanocomposite in the phosphate-buffered saline (PBS) solution due to the nanocomposite being mesoporous, and its loading and entrapment efficiency were 26.36 and 48.27 wt%",
+   "definition_given": "DLE%=(TotalamountofDOX)-(ResidualamountofDOX)(TotalamountofNanocomposite)×100",
+   "core_material": "gold-silica",
+   "shape": "rod",
+   "core_size_nm": {
+    "value": 11,
+    "evidence": "average width and length of AuNRs were 11 ± 0.5 nm and 34 ± 2 nm, respectively"
+   },
+   "hydrodynamic_nm": {
+    "value": 164.2,
+    "evidence": "AuNRs, AuNR@S-MCM-41, and AuNR@S-MCM-41-DOX had hydrodynamic sizes about 54, 122.4 and 164.2 nm, respectively"
+   },
+   "zeta_mV": {
+    "value": 25,
+    "evidence": "DOX loading onto the AuNR@S-MCM-41 nanocomposite further reduces the zeta potential to + 25 mV"
+   },
+   "surface_coating": "thiolated mesoporous silica MCM-41-SH",
+   "attachment": "electrostatic",
+   "drug_to_carrier_feed_ratio": null,
+   "loading_pH": null,
+   "condition_label": "DLE (loading)"
+  },
+  {
+   "drug": "doxorubicin",
+   "metric": "loading_efficiency_pct",
+   "value": 48.27,
+   "sd": null,
+   "evidence": "DOX was easily loaded in the AuNR@S-MCM-41 nanocomposite in the phosphate-buffered saline (PBS) solution due to the nanocomposite being mesoporous, and its loading and entrapment efficiency were 26.36 and 48.27 wt%",
+   "definition_given": "EE%=AbsoriginalDOX-AbsresidualDOXAbsoriginalDOX×100",
+   "core_material": "gold-silica",
+   "shape": "rod",
+   "core_size_nm": {
+    "value": 11,
+    "evidence": "average width and length of AuNRs were 11 ± 0.5 nm and 34 ± 2 nm, respectively"
+   },
+   "hydrodynamic_nm": {
+    "value": 164.2,
+    "evidence": "AuNRs, AuNR@S-MCM-41, and AuNR@S-MCM-41-DOX had hydrodynamic sizes about 54, 122.4 and 164.2 nm, respectively"
+   },
+   "zeta_mV": {
+    "value": 25,
+    "evidence": "DOX loading onto the AuNR@S-MCM-41 nanocomposite further reduces the zeta potential to + 25 mV"
+   },
+   "surface_coating": "thiolated mesoporous silica MCM-41-SH",
+   "attachment": "electrostatic",
+   "drug_to_carrier_feed_ratio": null,
+   "loading_pH": null,
+   "condition_label": "EE (entrapment)"
+  }
+ ],
+ "notes": "Core size given is AuNR width (11 nm); length 34 nm. Hydrodynamic size and zeta are of the DOX-loaded composite. 22.5% DOX loading for AuNR@SiO2-TAT is a literature comparison and was skipped."
+}

@@ -1,0 +1,42 @@
+{
+  "doi": "10.1021/acs.jpcc.6b09296",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAC-capped NaBH4 seeds, later diluted 1000 fold for seeded growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.3, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "an ice cold freshly prepared solution of 0.30 mL, 10 mM NaBH4 was quickly injected into a solution composed of 10.00 mL, 0.10 M CTAC, and 0.25 mL, 10 mM HAuCl4"},
+        {"role": "surfactant", "name": "CTAC", "volume_mL": 10, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "an ice cold freshly prepared solution of 0.30 mL, 10 mM NaBH4 was quickly injected into a solution composed of 10.00 mL, 0.10 M CTAC, and 0.25 mL, 10 mM HAuCl4"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.25, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "an ice cold freshly prepared solution of 0.30 mL, 10 mM NaBH4 was quickly injected into a solution composed of 10.00 mL, 0.10 M CTAC, and 0.25 mL, 10 mM HAuCl4"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAC/ascorbic acid growth solution seeded with diluted Au seeds, overnight growth",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.5, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "the growth solution was prepared by sequentially adding HAuCl4 (0.50 mL, 10 mM) and Lascorbic acid (1.0 mL, 0.10 M) into a CTAC (10.00 mL, 0.10 M) solution"},
+        {"role": "reducer", "name": "L-ascorbic acid", "volume_mL": 1.0, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "the growth solution was prepared by sequentially adding HAuCl4 (0.50 mL, 10 mM) and Lascorbic acid (1.0 mL, 0.10 M) into a CTAC (10.00 mL, 0.10 M) solution"},
+        {"role": "surfactant", "name": "CTAC", "volume_mL": 10, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "the growth solution was prepared by sequentially adding HAuCl4 (0.50 mL, 10 mM) and Lascorbic acid (1.0 mL, 0.10 M) into a CTAC (10.00 mL, 0.10 M) solution"},
+        {"role": "seed", "name": "diluted Au seed solution", "volume_mL": 0.01, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Finally, 0.01 mL of the diluted Au seed solution was added to the growth solution"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": "other", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Product is described as TOH (trisoctahedral) shaped Au particles, recorded as shape other. Growth time is overnight (no number). Seed solution diluted 1000 folds before use. The 125 nm edge length and 190 nm triangular base are modelling parameters for FDTD, not stated as measured sizes, so not recorded."
+}

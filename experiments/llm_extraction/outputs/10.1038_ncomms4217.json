@@ -1,0 +1,59 @@
+{
+ "doi": "10.1038/ncomms4217",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "sodium citrate injected into refluxing HAuCl4 solution",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 10,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 ml of 38.8 mM sodium citrate (NaH2C6H5O7) was injected into 100 ml of 1 mM HAuCl4 solution"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 ml of 38.8 mM sodium citrate (NaH2C6H5O7) was injected into 100 ml of 1 mM HAuCl4 solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 120,
+    "evidence": "The solution was reﬂuxed at 120 \u0002C for 10 min"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "The solution was reﬂuxed at 120 \u0002C for 10 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": 3,
+     "evidence": "particle size distribution is centred at 20 nm (s.d. s ¼ 3 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Paper is about Si nanowire anodes; Au colloids are a reference material. The method of measuring the 20 nm size is not stated. Au film evaporated as CVD catalyst is not a nanoparticle synthesis."
+}

@@ -1,0 +1,77 @@
+{
+  "doi": "10.1021/acs.jpcc.6b11186",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "cited",
+      "route": "Turkevich",
+      "route_reason": "text says standard citrate reduction, no recipe given",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 13.1, "sd": 2.2, "evidence": "The pure gold colloid has an average diameter of 13.1 ± 0.1 nm, with a standard deviation of 2.2 nm."},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "gold shell grown by citrate reduction of HAuCl4 onto Au@Ag colloid",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.625, "concentration_mM": 20, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4 (0.625 cm3, 20 mM)"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 3.38, "concentration_mM": 20, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "trisodium citrate (3.38 cm3, 20 mM)"},
+        {"role": "solvent", "name": "water", "volume_mL": 1.63, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "and water (1.63 cm3)"},
+        {"role": "seed", "name": "Au@Ag colloid", "volume_mL": 28.21, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "boiling solution of as-prepared Au@Ag colloid (28.21 cm3)"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "to a boiling solution of as-prepared Au@Ag colloid"},
+      "time_min": {"value": 60, "evidence": "stirring and reﬂuxing for 1 h"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 31.4, "sd": 7.2, "evidence": "mean diameter of 31.4 ± 0.4 nm (standard deviation: 7.2 nm)"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "Au@Ag@Au core-shell-shell (Au_More Au sample)"
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "same as S2 with less HAuCl4 in final addition",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.075, "concentration_mM": 20, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4 (0.075 cm3, 20 mM)"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 37.2, "sd": 9.0, "evidence": "37.2 ± 0.5 nm (standard deviation: 9.0 nm)"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "Au@Ag@Au core-shell-shell (Au_Less Au sample)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Gold colloid recipe not given (standard citrate reduction, cited). Au@Ag recipe not given; its diameter (26.8 nm) omitted as it is a silver-coated particle. S3 is stated to be prepared in the same fashion as S2 with a reduced HAuCl4 amount, so other reagents/time are not repeated. Text oddly states the 'More Au' particles as the slightly smaller system."
+}

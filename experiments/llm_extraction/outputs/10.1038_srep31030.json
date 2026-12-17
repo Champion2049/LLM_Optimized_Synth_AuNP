@@ -1,0 +1,316 @@
+{
+ "doi": "10.1038/srep31030",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed solution prepared as published, details in supporting information",
+   "uses_seed_from": null,
+   "reagents": [],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "ascorbic acid reduction in CTAB growth solution with seed (AuNS20)",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 7.2,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "growth solutions of AuNS20 (7.2 mL of 0.1 M CTAB and 0.225 mL of 0.01M HAuCl4·3H2O) and AuNS40 (6.4 mL of 0.1 M CTAB and 0.200 mL of 0.01 M HAuCl4·3H2O) were separately mixed with solution of fresh ascorbic acid (0.050 mL, 0.1 M)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 0.225,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "growth solutions of AuNS20 (7.2 mL of 0.1 M CTAB and 0.225 mL of 0.01M HAuCl4·3H2O) and AuNS40 (6.4 mL of 0.1 M CTAB and 0.200 mL of 0.01 M HAuCl4·3H2O) were separately mixed with solution of fresh ascorbic acid (0.050 mL, 0.1 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.05,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "growth solutions of AuNS20 (7.2 mL of 0.1 M CTAB and 0.225 mL of 0.01M HAuCl4·3H2O) and AuNS40 (6.4 mL of 0.1 M CTAB and 0.200 mL of 0.01 M HAuCl4·3H2O) were separately mixed with solution of fresh ascorbic acid (0.050 mL, 0.1 M)"
+    },
+    {
+     "role": "seed",
+     "name": "seed solution",
+     "volume_mL": 0.1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "After that, 0.1 mL and 0.026 mL of seed solution were transferred to the stirring mixtures, respectively."
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 19.2,
+     "sd": 2.9,
+     "evidence": "P-AuNS20 core 19.2 ±​ 2.9 —​ 24.31 ±​ 0.71 0.279 31.14"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "UV–Vis spectroscopy of nanospheres showed surface plasmon resonance (SPR) peaks at 520 nm and 533 nm for AuNS20 and AuNS40, respectively."
+    }
+   },
+   "post_synthesis_modification": "LA-peptide (alpha-lipoic acid peptide) ligand exchange after CTAB removal"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "ascorbic acid reduction in CTAB growth solution with seed (AuNS40)",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 6.4,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "growth solutions of AuNS20 (7.2 mL of 0.1 M CTAB and 0.225 mL of 0.01M HAuCl4·3H2O) and AuNS40 (6.4 mL of 0.1 M CTAB and 0.200 mL of 0.01 M HAuCl4·3H2O) were separately mixed with solution of fresh ascorbic acid (0.050 mL, 0.1 M)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 0.2,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "growth solutions of AuNS20 (7.2 mL of 0.1 M CTAB and 0.225 mL of 0.01M HAuCl4·3H2O) and AuNS40 (6.4 mL of 0.1 M CTAB and 0.200 mL of 0.01 M HAuCl4·3H2O) were separately mixed with solution of fresh ascorbic acid (0.050 mL, 0.1 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.05,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "growth solutions of AuNS20 (7.2 mL of 0.1 M CTAB and 0.225 mL of 0.01M HAuCl4·3H2O) and AuNS40 (6.4 mL of 0.1 M CTAB and 0.200 mL of 0.01 M HAuCl4·3H2O) were separately mixed with solution of fresh ascorbic acid (0.050 mL, 0.1 M)"
+    },
+    {
+     "role": "seed",
+     "name": "seed solution",
+     "volume_mL": 0.026,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "After that, 0.1 mL and 0.026 mL of seed solution were transferred to the stirring mixtures, respectively."
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 39.4,
+     "sd": 2.4,
+     "evidence": "P-AuNS40 core 39.4 ±​ 2.4 —​ 44.31 ±​ 2.6 0.234 22.63"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 533,
+     "evidence": "UV–Vis spectroscopy of nanospheres showed surface plasmon resonance (SPR) peaks at 520 nm and 533 nm for AuNS20 and AuNS40, respectively."
+    }
+   },
+   "post_synthesis_modification": "LA-peptide (alpha-lipoic acid peptide) ligand exchange after CTAB removal"
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB, AgNO3, ascorbic acid growth with seed (AuNR720)",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.015,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AgNO3 (0.01 M, 0.015 mL) was added to the mixture of growth solution (5 mL of 0.1 M CTAB and 0.125 mL of 0.01 M HAuCl4·3H2O) under stirring."
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AgNO3 (0.01 M, 0.015 mL) was added to the mixture of growth solution (5 mL of 0.1 M CTAB and 0.125 mL of 0.01 M HAuCl4·3H2O) under stirring."
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 0.125,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AgNO3 (0.01 M, 0.015 mL) was added to the mixture of growth solution (5 mL of 0.1 M CTAB and 0.125 mL of 0.01 M HAuCl4·3H2O) under stirring."
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.025,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "This was followed by addition of freshly prepared ascorbic acid (0.025 mL, 0.1 M)."
+    },
+    {
+     "role": "seed",
+     "name": "seed solution",
+     "volume_mL": 0.015,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Finally, seed solution (0.015 mL) was transferred to the mixed solution and after 10 sec of stirring, it was incubated overnight."
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 720,
+     "evidence": "For preparation of AuNRs with longitudinal peak (LP) located at about 720 nm (AuNR720)"
+    }
+   },
+   "post_synthesis_modification": "LA-peptide (alpha-lipoic acid peptide) ligand exchange after CTAB removal"
+  },
+  {
+   "id": "S5",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "same procedure as AuNR720 with different volumes (AuNR800)",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the nanorod solution was produced through mixture of CTAB (5 ml), HAuCl4·3H2O (0.250 mL), AgNO3 (0.050 mL), ascorbic acid (0.028 mL) and seed solutions (0.006 mL) with the same concentrations."
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 0.25,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the nanorod solution was produced through mixture of CTAB (5 ml), HAuCl4·3H2O (0.250 mL), AgNO3 (0.050 mL), ascorbic acid (0.028 mL) and seed solutions (0.006 mL) with the same concentrations."
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.05,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the nanorod solution was produced through mixture of CTAB (5 ml), HAuCl4·3H2O (0.250 mL), AgNO3 (0.050 mL), ascorbic acid (0.028 mL) and seed solutions (0.006 mL) with the same concentrations."
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.028,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the nanorod solution was produced through mixture of CTAB (5 ml), HAuCl4·3H2O (0.250 mL), AgNO3 (0.050 mL), ascorbic acid (0.028 mL) and seed solutions (0.006 mL) with the same concentrations."
+    },
+    {
+     "role": "seed",
+     "name": "seed solution",
+     "volume_mL": 0.006,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the nanorod solution was produced through mixture of CTAB (5 ml), HAuCl4·3H2O (0.250 mL), AgNO3 (0.050 mL), ascorbic acid (0.028 mL) and seed solutions (0.006 mL) with the same concentrations."
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 800,
+     "evidence": "AuNR with LP located at 800 nm (AuNR800)"
+    }
+   },
+   "post_synthesis_modification": "LA-peptide (alpha-lipoic acid peptide) ligand exchange after CTAB removal"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Seed recipe is in supporting information. Overnight incubation/standing is not given as a number, so time_min is null. Sphere diameters taken from Table 1 core rows of the peptide-functionalised particles (the gold core). Rod HRTEM lengths (58.0 and 66.7 nm) include a 1-2 nm peptide shell and are omitted. AuNR800 concentrations are stated only as 'the same concentrations' as AuNR720. The text uses zero-width characters inside the table row evidence. Peptide loading counts (peptides per particle) not given numerically in the excerpt."
+}

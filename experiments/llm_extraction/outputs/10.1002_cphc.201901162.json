@@ -1,0 +1,88 @@
+{
+ "doi": "10.1002/cphc.201901162",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Turkevich",
+   "route_reason": "17 nm seeds prepared through the Turkevich method, no recipe given",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "reduction of HAuCl4 (trihydrate salt, 99.99 %, Alfa Aesar)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "sodium citrate trihydrate salt, 99 %, Sigma‐Aldrich"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "cited",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seeds grown to 80-100 nm with NH2OH x HCl; no recipe given",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "reducer",
+     "name": "NH2OH x HCl",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "NH2OH × HCl (99.995 %, Sigma Aldrich) as a mild reducing agent"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 90,
+     "sd": null,
+     "evidence": "consisting of a 90 nm diameter Au core coated with a ∼2 nm SiO2 shell"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 551,
+     "evidence": "absorption band at ∼551 nm originating from the LSPR of the Au NPs"
+    }
+   },
+   "post_synthesis_modification": "~2 nm SiO2 shell (Au@SiO2 SHINs, 2 days at room temperature)"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "No quantities given for the Au syntheses. Au core 90 nm (TEM) vs 83 nm calculated from UV-Vis; used TEM. SPR belongs to uncoated Au NPs. Ni nanoparticle work ignored."
+}

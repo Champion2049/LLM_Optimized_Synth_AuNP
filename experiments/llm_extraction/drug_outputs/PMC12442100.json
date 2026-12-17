@@ -1,0 +1,31 @@
+{
+ "doi": "10.1021/acsabm.5c00908",
+ "pmcid": "PMC12442100",
+ "measurements": [
+  {
+   "drug": "ultrasmall gold nanoparticles (radiosensitizer cargo)",
+   "metric": "loading_efficiency_pct",
+   "value": 94.91,
+   "sd": 1.81,
+   "evidence": "This yielded a loading efficiency of 94.91 ± 1.81% (Figure D,E).",
+   "definition_given": "W AuNPs is the amount of AuNPs initially added to synthesize Au-Lipo.",
+   "core_material": "other",
+   "shape": "sphere",
+   "core_size_nm": null,
+   "hydrodynamic_nm": {
+    "value": 65.72,
+    "evidence": "The hydrodynamic sizes of ultrasmall AuNPs and Au-Lipo were 3.62 ± 0.74 and 65.72 ± 21.32 nm, respectively, while AuroVist exhibited a size of 1.65 ± 0.33 nm, which aligns with the specifications provided by the vendor."
+   },
+   "zeta_mV": {
+    "value": -27.47,
+    "evidence": "The zeta potentials of AuNPs, Au-Lipo, and bare liposomes were −31.80 ± 10.50, −27.47 ± 7.26, and −19.80 ± 6.93, respectively (Figure C)."
+   },
+   "surface_coating": "DSPE-PEG5000 liposome",
+   "attachment": "encapsulated in polymer/silica shell",
+   "drug_to_carrier_feed_ratio": null,
+   "loading_pH": null,
+   "condition_label": "Au-Lipo (1x PEG)"
+  }
+ ],
+ "notes": "Cargo is the gold nanoparticle itself (not a separate drug) loaded into PEGylated liposomes; loading efficiency = Au in liposome / Au initially added. Hydrodynamic and zeta given are for the Au-Lipo particle."
+}

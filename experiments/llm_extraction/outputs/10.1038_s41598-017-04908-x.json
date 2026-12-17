@@ -1,0 +1,25 @@
+{
+  "doi": "10.1038/s41598-017-04908-x",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate-stabilised AuNPs from HAuCl4 and citric acid at 100 C",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "citric acid", "volume_mL": 50, "concentration_mM": 2.2, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "50 mL of a citric acid (2.2 mM) solution was placed in a three-neck round bottom flask"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "1 mL of 25 mM HAuCl4 solution was added"}
+      ],
+      "temperature_C": {"value": 100, "evidence": "heated to 100 °C for 3.5 min before it was allowed to cool to room temperature"},
+      "time_min": {"value": 3.5, "evidence": "heated to 100 °C for 3.5 min before it was allowed to cool to room temperature"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "deposited into silica torpedo pores as a gold film/clusters"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "No AuNP size reported. The 850 nm absorption peak belongs to the AuNP-functionalised torpedoes, not the colloid, so spr_nm is null."
+}

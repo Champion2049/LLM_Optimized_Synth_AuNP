@@ -1,0 +1,74 @@
+{
+  "doi": "10.1016/j.cplett.2014.01.058",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Citrate-NaBH4",
+      "route_reason": "ice-cold NaBH4 reduction of HAuCl4 in CTAB to give seeds",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 0.25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 mL of 0.25 mM HAuCl4 and 0.1 M cetyltrimethylammonium bromide (CTAB)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": null, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.25 mM HAuCl4 and 0.1 M cetyltrimethylammonium bromide (CTAB)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.3, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "was mixed with 300 lL icecold 10 mM NaBH4"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 180, "evidence": "After 3 h, the gold particles were formed and used as seeds"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB, AgNO3, ascorbic acid growth from borohydride seeds",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 mL of 0.5 mM HAuCl4 and 0.1 M CTAB was mixed with 50 lL of 10 mM AgNO3"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.05, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.1 M CTAB was mixed with 50 lL of 10 mM AgNO3"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.032, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "ascorbic acid (AA) (32 lL, 0.1 M)"},
+        {"role": "seed", "name": "gold seed solution", "volume_mL": 0.01, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "and gold seed solution above (10 lL)"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 1020, "evidence": "After being stirred at room temperature for 17 h"},
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 782, "evidence": "The peak at 782 nm is assigned to the longitudinal SPR band of the original gold NRs"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "overgrowth of gold on nanorods with AA and HAuCl4 to give nanodumbbells",
+      "uses_seed_from": "S2",
+      "reagents": [
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.0311, "concentration_mM": 79, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "31.1 lL of 79 mM AA was added to the above 5 mL NR-containing solution"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.138, "concentration_mM": 25.4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4 (138 lL, 25.4 mM) was subsequently added after 10 min of the reaction"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 60, "evidence": "After 1 h, Au NDs were formed in the reaction mixture"},
+      "pH": null,
+      "product": {
+        "shape": "other",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 805, "evidence": "the intensity of the absorption band at 805 nm increase (the solid line)"}
+      },
+      "post_synthesis_modification": "Au NDs later used as seeds for silver shell (Au@Ag) growth with AgNO3, AA and NaOH"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Shape for S3 is nanodumbbell, recorded as other. Dumbbell diameters (about 14 nm middle, 20 nm tip) were not mapped to a schema field. S1 route label is approximate (borohydride seed with CTAB). Gold seed step temperature given as room temperature only; no number. Silver shell synthesis (Section 2.4) not recorded as a gold synthesis."
+}

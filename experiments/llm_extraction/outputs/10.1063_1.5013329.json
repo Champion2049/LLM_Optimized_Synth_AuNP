@@ -1,0 +1,104 @@
+{
+  "doi": "10.1063/1.5013329",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "cited",
+      "route": "Other",
+      "route_reason": "12 nm gold seeds made by cited method of Wang et al; no recipe",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {
+          "value": 12,
+          "sd": null,
+          "evidence": "Gold seeds of 12 nm are synthesized according to the method described by Wang et al.31"
+        },
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "CTAB, ascorbic acid seeded growth of 12 nm seeds to 50 nm",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {
+          "role": "surfactant",
+          "name": "CTAB",
+          "volume_mL": null,
+          "concentration_mM": 15,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "15 mM CTAB is dissolved in water and stirred at 35 \u0003C and 0.5 mM of HAuCl4\u00043H2O are added to the solution"
+        },
+        {
+          "role": "gold",
+          "name": "HAuCl4·3H2O",
+          "volume_mL": null,
+          "concentration_mM": 0.5,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "15 mM CTAB is dissolved in water and stirred at 35 \u0003C and 0.5 mM of HAuCl4\u00043H2O are added to the solution"
+        },
+        {
+          "role": "reducer",
+          "name": "ascorbic acid",
+          "volume_mL": null,
+          "concentration_mM": 1,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "followed by the addition of 1 mM of ascorbic acid and 2 ml of gold seeds"
+        },
+        {
+          "role": "seed",
+          "name": "gold seeds",
+          "volume_mL": 2,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "followed by the addition of 1 mM of ascorbic acid and 2 ml of gold seeds"
+        }
+      ],
+      "temperature_C": {
+        "value": 35,
+        "evidence": "15 mM CTAB is dissolved in water and stirred at 35 \u0003C and 0.5 mM of HAuCl4\u00043H2O are added to the solution"
+      },
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {
+          "value": 50,
+          "sd": null,
+          "evidence": "the average diameter of the Au core is about 50 nm"
+        },
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {
+          "value": 530,
+          "evidence": "presents a surface plasmon resonance peak around 530 nm"
+        }
+      },
+      "post_synthesis_modification": "PEG-SH modification then silica shell (5 or 10 nm) via TEOS"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Reaction took place in a 1 l round bottom flask. Gold concentrations are those stated for the reaction (volume not given). Shape not named for the 50 nm particles in the cited sentences apart from 'nanospheres' used as a label (NSs); left null."
+}

@@ -1,0 +1,58 @@
+{
+  "doi": "10.1021/acs.jpcc.6b02282",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate added to boiling HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "citrate", "volume_mL": 5, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "adding 5 mL of a 1 % citrate solution to 95 mL of boiling 0.5 mM HAuCl4 solution"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 95, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "adding 5 mL of a 1 % citrate solution to 95 mL of boiling 0.5 mM HAuCl4 solution"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "95 mL of boiling 0.5 mM HAuCl4 solution under vigorous stirring"},
+      "time_min": {"value": 15, "evidence": "After 15 min of boiling, the solution was cooled down to room temperature"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 519, "evidence": "seeds had an LSPR maximum at 519 nm"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "seed-mediated nanostar growth with AgNO3, AA and HCl",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "seed", "name": "citrate-stabilized seed solution", "volume_mL": 0.5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "500 µL of the citrate-stabilized seed solution was added to 10 mL of HAuCl4 (0.25 mM) solution"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 10, "concentration_mM": 0.25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 mL of HAuCl4 (0.25 mM) solution containing 10 µL of HCl (1.0 M)"},
+        {"role": "pH", "name": "HCl", "volume_mL": 0.01, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "containing 10 µL of HCl (1.0 M) in a 20 mL glass vial"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.1, "concentration_mM": 3, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "100 µL of AgNO3 (3 mM) and 50 µL of AA (100 mM) were added simultaneously"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.05, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "100 µL of AgNO3 (3 mM) and 50 µL of AA (100 mM) were added simultaneously"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "star",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "PEG-SH (final concentration 8·10-7 M) stirred 15 min, then assembled onto amine-functionalized polystyrene beads"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Reaction at room temperature (no number). Branch length 22 ± 8 nm and 35 nm core are modelling inputs based on TEM, not reported as measured diameters, so omitted."
+}

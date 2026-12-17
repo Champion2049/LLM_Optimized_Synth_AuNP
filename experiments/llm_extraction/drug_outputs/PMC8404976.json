@@ -1,0 +1,28 @@
+{
+ "doi": "10.1371/journal.pone.0241882",
+ "pmcid": "PMC8404976",
+ "measurements": [
+  {
+   "drug": "interleukin-2 (IL2)",
+   "metric": "loading_content_pct",
+   "value": 5,
+   "sd": null,
+   "evidence": "Uv-Vis allowed us to calculate that the IL2 loading efficiency was ~5% (S6 Fig).",
+   "definition_given": "Thus, for every 100 μg of AuNR, 5 μg of IL2 was loaded.",
+   "core_material": "gold",
+   "shape": "rod",
+   "core_size_nm": {
+    "value": 36,
+    "evidence": "diameter of 12 nm, and length of 36 nm"
+   },
+   "hydrodynamic_nm": null,
+   "zeta_mV": null,
+   "surface_coating": "thiol-PEG-carboxyl",
+   "attachment": "covalent (non-cleavable)",
+   "drug_to_carrier_feed_ratio": null,
+   "loading_pH": null,
+   "condition_label": "TRIL2 (IL2 on PEG-AuNR)"
+  }
+ ],
+ "notes": "Paper calls it 'loading efficiency' but defines it as 5 ug IL2 per 100 ug AuNR (mass drug/mass carrier), so metric taken from that definition. IL2 is a cytokine payload (amide bond to PEG-COOH). core_size_nm is rod length; diameter 12 nm."
+}

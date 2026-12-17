@@ -1,0 +1,51 @@
+{
+  "doi": "10.1038/s41598-018-26978-1",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/NaBH4 seed for rod growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 1, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 ml of cetyltrimethylammoniumbromide (CTAB) (Sinopharm) solution (0.2 M)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 ml of HAuCl4 (0.5 mM)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.12, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.12 ml of ice-cold 0.01 M NaBH4"}
+      ],
+      "temperature_C": {"value": 28, "evidence": "While the solution was stirred at 28 °C"},
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB growth solution with AgNO3 and ascorbic acid, seeded",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 50, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "50 ml of HAuCl4 (1 mM)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 50, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "50 ml of CTAB (0.2 M)"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 2.5, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "2.5 ml of AgNO3 (Sinopharm) (4 mM)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.67, "concentration_mM": 79, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "670 µl of ascorbic acid (0.079 M)"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.12, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "120 µl of the seed solution was added to the growth solution"}
+      ],
+      "temperature_C": {"value": 28, "evidence": "gently mixed at 28 °C"},
+      "time_min": {"value": 1440, "evidence": "After 24 hrs, the solution was centrifuged"},
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 40, "sd": 3.6, "evidence": "10 ± 2.3 nm in radius and 40 ± 3.6 nm in length"},
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "MUA-PEI coating, with folic acid (FA-PEI-MUA) in the FA-GNR version"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Rod dimensions given as radius 10 +/- 2.3 nm and length 40 +/- 3.6 nm with aspect ratio 4.0; radius not entered as width. Within 30 min the color changed during growth; total reaction time taken as 24 hrs before centrifugation. siRNA conjugation to GNR-PEI/FA is described (weight ratio 32:1) but no loading efficiency value given."
+}

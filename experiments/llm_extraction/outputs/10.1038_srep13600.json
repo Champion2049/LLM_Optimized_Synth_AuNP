@@ -1,0 +1,59 @@
+{
+  "doi": "10.1038/srep13600",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "sodium citrate added to boiling HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 50, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Aqueous solution of 1 mM tetrachloroauric acid (HAuCl4) was prepared"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 2.5, "concentration_mM": 38.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "After adding 2.5 ml of 38.8 mM sodium citrate to the boiling solution"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "After adding 2.5 ml of 38.8 mM sodium citrate to the boiling solution"},
+      "time_min": {"value": 15, "evidence": "the mixture was boiled for 15 minutes and stirred for additional 1 hour"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 10, "sd": null, "evidence": "Synthesis of 10-nm gold nanoparticle seeds."},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "stepwise NH2OH-seeded growth of 10 nm citrate seeds",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "stock aqueous solutions of 1% HAuCl4 and 0.294 M NH2OH were used as gold source and reducing reagent"},
+        {"role": "reducer", "name": "NH2OH", "volume_mL": null, "concentration_mM": 294, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "stock aqueous solutions of 1% HAuCl4 and 0.294 M NH2OH were used as gold source and reducing reagent"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 104.6, "sd": 10.1, "evidence": "After AuNPs (diameter = 104.6 ± 10.1 nm) were synthesized by seed-mediated method"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "particles concentrated by natural precipitation and redispersion"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S1 reagent volumes: 50 ml HAuCl4 of 1 mM and 2.5 ml of 38.8 mM citrate were taken from the text (HAuCl4 volume evidence '50 ml of the HAuCl4 aqueous solution' is in a different sentence from the 1 mM). Volumes for S2 reagents are not given; the method is cited (ref 24). The 104.6 nm size method (TEM/other) is not stated."
+}

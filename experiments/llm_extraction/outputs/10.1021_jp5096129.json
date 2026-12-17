@@ -1,0 +1,26 @@
+{
+  "doi": "10.1021/jp5096129",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "galvanic replacement of cobalt nanoparticles with HAuCl4 giving hollow gold",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.015, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 mL of distillated water with 15 µL of 0.1 M HAuCl4"},
+        {"role": "solvent", "name": "distilled water", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 mL of distillated water with 15 µL of 0.1 M HAuCl4"},
+        {"role": "stabilizer", "name": "PVP (for the cobalt template dispersion)", "volume_mL": 0.5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "500 µL of a 1 wt.% solution of poly(vinylpyrrolidone) (PVP) with an average molecular weight of 55000 Da"},
+        {"role": "reducer", "name": "NaBH4 (for the cobalt template)", "volume_mL": 0.1, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "100 µL of 0.1 M sodium borohydride (NaBH4) were injected under magnetic stirring"},
+        {"role": "other", "name": "cobalt nanoparticle dispersion", "volume_mL": 30, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "30 mL of this cobalt nanoparticle dispersion was transferred to a stirred solution"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": "other", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "SH-PEG functionalization or poly-L-lysine electrostatic coating (in some cases)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Hollow gold nanoparticles (HGNPs) made via galvanic replacement of cobalt, the dispersion preceded by 40 min argon deaeration. 1 wt.% PVP concentration is for the PVP stock; concentration_pct_wv left null because the final concentration in the cobalt dispersion is not given. No sizes with values are stated in the excerpts."
+}

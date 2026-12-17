@@ -1,0 +1,140 @@
+{
+  "doi": "10.1038/srep37879",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/NaBH4 seed for nanorod growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 0.25,
+          "concentration_mM": 10,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "0.25 mL of HAuCl4 (0.01 M) mixed with 5 mL of CTAB (0.2 M) in a 20 mL glass bottle under water bath (30 °C)"
+        },
+        {
+          "role": "surfactant",
+          "name": "CTAB",
+          "volume_mL": 5,
+          "concentration_mM": 200,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "0.25 mL of HAuCl4 (0.01 M) mixed with 5 mL of CTAB (0.2 M) in a 20 mL glass bottle under water bath (30 °C)"
+        },
+        {
+          "role": "reducer",
+          "name": "NaBH4",
+          "volume_mL": 0.6,
+          "concentration_mM": 10,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "0.6 mL of NaBH4 (0.01 M) freshly prepared by ice distilled water was rapidly added"
+        }
+      ],
+      "temperature_C": {
+        "value": 30,
+        "evidence": "0.25 mL of HAuCl4 (0.01 M) mixed with 5 mL of CTAB (0.2 M) in a 20 mL glass bottle under water bath (30 °C)"
+      },
+      "time_min": {
+        "value": 5,
+        "evidence": "followed by vigorous inversion (1200 r/min) for 5 min"
+      },
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB, AgNO3, ascorbic acid growth solution seeded",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {
+          "role": "surfactant",
+          "name": "CTAB",
+          "volume_mL": 100,
+          "concentration_mM": 200,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "100 mL of CTAB (0.2 M) was added to 1.25 mL of AgNO3 (0.01 M)"
+        },
+        {
+          "role": "shape_director",
+          "name": "AgNO3",
+          "volume_mL": 1.25,
+          "concentration_mM": 10,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "100 mL of CTAB (0.2 M) was added to 1.25 mL of AgNO3 (0.01 M)"
+        },
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 10,
+          "concentration_mM": 10,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "then 10 mL of HAuCl4 (0.01 M) was introduced to the mixture"
+        },
+        {
+          "role": "reducer",
+          "name": "ascorbic acid",
+          "volume_mL": 11,
+          "concentration_mM": 10,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "11 mL of ascorbic acid (0.01 M, AA) was slowly dripped into the resulting mixture"
+        },
+        {
+          "role": "seed",
+          "name": "seed solution",
+          "volume_mL": 0.4,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "0.4 mL of seed solution was quickly added to resultant mixture"
+        }
+      ],
+      "temperature_C": {
+        "value": 30,
+        "evidence": "Keep it at 30 °C in a water bath for at least 3 h to ensure full growth of AuNRs."
+      },
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "CTAB removed by centrifugation"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Growth time is 'at least 3 h' so time_min is null. Seed stored stationary at room temperature for at least 10 min. No sizes or SPR values for the as-synthesized rods in the excerpts."
+}

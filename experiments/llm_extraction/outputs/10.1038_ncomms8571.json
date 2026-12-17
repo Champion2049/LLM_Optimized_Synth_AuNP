@@ -1,0 +1,93 @@
+{
+  "doi": "10.1038/ncomms8571",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Citrate-NaBH4",
+      "route_reason": "citrate/NaBH4 seed solution for bipyramid growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "solvent", "name": "ultrapure water", "volume_mL": 18.95, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "gold seeds were prepared with 18.95 ml of ultrapure water, 0.25 ml of 10 mM HAuCl4 and 0.5 ml of freshly prepared 10 mM sodium citrate"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.25, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "gold seeds were prepared with 18.95 ml of ultrapure water, 0.25 ml of 10 mM HAuCl4 and 0.5 ml of freshly prepared 10 mM sodium citrate"},
+        {"role": "stabilizer", "name": "sodium citrate", "volume_mL": 0.5, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "gold seeds were prepared with 18.95 ml of ultrapure water, 0.25 ml of 10 mM HAuCl4 and 0.5 ml of freshly prepared 10 mM sodium citrate"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.3, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "followed by adding 0.3 ml of fresh and icecold 10 mM NaBH4 under 500 rpm with magnetic stirrer at room temperature"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB, HAuCl4, AgNO3, HCl, ascorbic acid growth with citrate seeds giving bipyramids",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 10, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "The bipyramids were grown in a solution containing 10 ml of 0.1 M CTAB, 0.5 ml of 0.01 M HAuCl4, 0.1 ml of 0.01 M AgNO3, 0.2 ml of 1 N HCl, 0.08 ml of 0.1 M ascorbic acid"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.5, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "The bipyramids were grown in a solution containing 10 ml of 0.1 M CTAB, 0.5 ml of 0.01 M HAuCl4, 0.1 ml of 0.01 M AgNO3, 0.2 ml of 1 N HCl, 0.08 ml of 0.1 M ascorbic acid"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.1, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "The bipyramids were grown in a solution containing 10 ml of 0.1 M CTAB, 0.5 ml of 0.01 M HAuCl4, 0.1 ml of 0.01 M AgNO3, 0.2 ml of 1 N HCl, 0.08 ml of 0.1 M ascorbic acid"},
+        {"role": "pH", "name": "HCl", "volume_mL": 0.2, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "The bipyramids were grown in a solution containing 10 ml of 0.1 M CTAB, 0.5 ml of 0.01 M HAuCl4, 0.1 ml of 0.01 M AgNO3, 0.2 ml of 1 N HCl, 0.08 ml of 0.1 M ascorbic acid"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.08, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "The bipyramids were grown in a solution containing 10 ml of 0.1 M CTAB, 0.5 ml of 0.01 M HAuCl4, 0.1 ml of 0.01 M AgNO3, 0.2 ml of 1 N HCl, 0.08 ml of 0.1 M ascorbic acid"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "was kept in an oil bath at 30 \u0002C for 2 h."},
+      "time_min": {"value": 120, "evidence": "was kept in an oil bath at 30 \u0002C for 2 h."},
+      "pH": null,
+      "product": {
+        "shape": "other",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "purification by BDAC depletion flocculation"
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "regrowth of purified bipyramids in CTAB growth solution",
+      "uses_seed_from": "S2",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 0.9, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "For the typical preparation of regrowth solution, 0.9 ml of 0.1 M CTAB solution was kept for 5 min in an oil bath at 30 \u0002C"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "For the typical preparation of regrowth solution, 0.9 ml of 0.1 M CTAB solution was kept for 5 min in an oil bath at 30 \u0002C"},
+      "time_min": {"value": 120, "evidence": "Finally, an amount of puriﬁed bipyramid seed solutions (Supplementary Table 1) was added and kept for 2 h."},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Seed volumes for S2 are written '110, 100, 95, 80 and 60 ml' (probably microlitres) and are not recorded. HCl is given in N, not converted. Seed stirring (2 h) and aging (a week) are separate stages so S1 time_min is null. Regrowth (S3) amounts of HAuCl4, AgNO3, HCl and ascorbic acid are in Supplementary Table 1 (not in excerpt); shape variants (binary surfactant CTAC/CTAB, no HCl/AgNO3) and oxidative etching (100 mL bipyramids in 900 mL of 100 mM BDAC at 120 C, 10-210 min) are described but not recorded as separate syntheses. No particle sizes in the excerpt. In the source the degree sign before C is a control character (U+0002), copied as is in evidence."
+}

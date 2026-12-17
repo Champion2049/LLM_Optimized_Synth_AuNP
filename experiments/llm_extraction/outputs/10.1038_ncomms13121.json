@@ -1,0 +1,96 @@
+{
+  "doi": "10.1038/ncomms13121",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "gold chloride injected into hot sodium citrate solution",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "gold chloride", "volume_mL": 1, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "an aqueous gold chloride solution (1 ml, 25 mM) was injected into an aqueous sodium citrate solution (150 ml, 2.2 mM) at 100 \u0002C."},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 150, "concentration_mM": 2.2, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "an aqueous gold chloride solution (1 ml, 25 mM) was injected into an aqueous sodium citrate solution (150 ml, 2.2 mM) at 100 \u0002C."}
+      ],
+      "temperature_C": {"value": 100, "evidence": "an aqueous gold chloride solution (1 ml, 25 mM) was injected into an aqueous sodium citrate solution (150 ml, 2.2 mM) at 100 \u0002C."},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 12.6, "sd": null, "evidence": "dcore (nm) dH (nm) PDI (%) Ligand type Ligand length (nm) Citrate–AuNPs 12.6 13.6 12 Citric acid 0.5"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 13.6, "evidence": "dcore (nm) dH (nm) PDI (%) Ligand type Ligand length (nm) Citrate–AuNPs 12.6 13.6 12 Citric acid 0.5"},
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "MUA-coated AuNPs; recipe not given in excerpt",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 6.1, "sd": null, "evidence": "MUA–AuNPs 6.1 9.4 10"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 9.4, "evidence": "MUA–AuNPs 6.1 9.4 10"},
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "MUS(m)-coated AuNPs; recipe not given in excerpt",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 4.4, "sd": null, "evidence": "MUS(m)–AuNPs 4.4 7.0 11"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 7.0, "evidence": "MUS(m)–AuNPs 4.4 7.0 11"},
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S4",
+      "source": "cited",
+      "route": "Other",
+      "route_reason": "MUS(s)-AuNPs made by previously reported method, then fractionated",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 2.2, "sd": null, "evidence": "MUS(s)–AuNPs 2.2 5.6 16"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 5.6, "evidence": "MUS(s)–AuNPs 2.2 5.6 16"},
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "fractionation by DGU to remove large particles and aggregates"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Only the citrate-AuNP recipe is given. In the source text the degree sign before C in '100 C' is a control character (U+0002), copied into the evidence as it appears. MUS(m) hydrodynamic diameter is given as 7.0 nm in Table 1 but as 7.6 nm in the text; Table 1 value used. The text also calls the citrate particles '14 nm citrate coated AuNPs' and 'dcore = 13 nm' (Table 1: 12.6 nm). Core diameter method not named. No drug loading (BSA adsorption on AuNPs, not drug)."
+}

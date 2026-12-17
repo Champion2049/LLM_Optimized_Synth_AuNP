@@ -1,0 +1,28 @@
+{
+ "doi": "10.3389/fphar.2024.1382399",
+ "pmcid": "PMC11116693",
+ "measurements": [
+  {
+   "drug": "midostaurin",
+   "metric": "loading_efficiency_pct",
+   "value": 94.65,
+   "sd": null,
+   "evidence": "The nanoconjugates have a very high MDS loading efficiency (94.65%)",
+   "definition_given": "%LE=TDrug−SDrugTDrug*100, where Tdrug is the total amount of the drug added and Sdrug represents the amount of the drug in the supernatant",
+   "core_material": "gold",
+   "shape": "sphere",
+   "core_size_nm": null,
+   "hydrodynamic_nm": {
+    "value": 123,
+    "evidence": "DLS measurements corroborate the results, as the measured hydrodynamic diameter systematically increases after each round of functionalization from approximately 25 nm in the case of bare nanoparticles to 45 nm and 123 nm, respectively, for polymer and MDS-polymer-coated ones"
+   },
+   "zeta_mV": null,
+   "surface_coating": "Pluronic polymer on citrate-AuNPs",
+   "attachment": "unclear",
+   "drug_to_carrier_feed_ratio": null,
+   "loading_pH": null,
+   "condition_label": "GNP-MDS-PLU"
+  }
+ ],
+ "notes": "Formula given: (total drug added - drug in supernatant)/total drug added, so efficiency."
+}

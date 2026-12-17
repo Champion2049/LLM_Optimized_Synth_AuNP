@@ -1,0 +1,161 @@
+{
+ "doi": "10.1038/srep10717",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB/NaBH4 seed solution (El-Sayed method)",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2.5,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2.5 mL of HAuCl4 (1 mM aqueous) and 7.4 mL of cetyltrimethylammonium bromide (CTAB, 0.1 M aqueous)"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 7.4,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2.5 mL of HAuCl4 (1 mM aqueous) and 7.4 mL of cetyltrimethylammonium bromide (CTAB, 0.1 M aqueous)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.6 mL freshly prepared NaBH4 (10 mM aqueous) solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 28,
+    "evidence": "magnetic stirring at 28 °C for 2 h"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "magnetic stirring at 28 °C for 2 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB growth solution with AgNO3, HCl and ascorbic acid, seeded",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 13.2,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "13.2 mL of CTAB (0.1 M aqueous) was mixed with 12 mL of HAuCl4 (1 mM aqueous)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 12,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "13.2 mL of CTAB (0.1 M aqueous) was mixed with 12 mL of HAuCl4 (1 mM aqueous)"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.24,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "240 μ L of AgNO3 (10 mM aqueous)"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": 0.22,
+     "concentration_mM": 2000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "220 μ L of HCl (2 M aqueous)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.192,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "192 μ L of ascorbic acid (AA, 0.1 M)"
+    },
+    {
+     "role": "seed",
+     "name": "seed solution",
+     "volume_mL": 0.12,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "120 μ L of the as–synthesized seed solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 28,
+    "evidence": "these NRs were kept at 28 °C for 5 h to ensure full growth"
+   },
+   "time_min": {
+    "value": 300,
+    "evidence": "these NRs were kept at 28 °C for 5 h to ensure full growth"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": {
+     "value": 50,
+     "sd": null,
+     "evidence": "which are ~15 nm in diameter and ~50 nm in length"
+    },
+    "rod_width_nm": {
+     "value": 15,
+     "sd": null,
+     "evidence": "which are ~15 nm in diameter and ~50 nm in length"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "In2O3 shell by co-precipitation and annealing (In2O3/Au nanorods)"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Gas-sensor paper. Sizes are approximate (~). In2O3/Au nanorods (average 75 nm diameter, 310 nm length) are the coated product, not the Au rods."
+}

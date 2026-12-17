@@ -1,0 +1,66 @@
+{
+ "doi": "10.1038/srep27336",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of refluxing HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.02,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.02% HAuCl4 solution was refluxed at 100 °C, and then 2% sodium citrate solution was added rapidly"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 2,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.02% HAuCl4 solution was refluxed at 100 °C, and then 2% sodium citrate solution was added rapidly"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "0.02% HAuCl4 solution was refluxed at 100 °C, and then 2% sodium citrate solution was added rapidly"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "the solution temperature was maintained for 15 min and then cooled slowly to room temperature"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 30,
+     "sd": null,
+     "evidence": "The GNPs generated were about 30 nm in diameter"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 34.7,
+     "sd": null,
+     "evidence": "displayed a mean diameter of 34.7"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 525,
+     "evidence": "The wavelengths corresponding to the maximum absorbance in GNPs and GNPs-ALD were found at 525 and 531 nm, respectively."
+    }
+   },
+   "post_synthesis_modification": "alendronate (ALD) conjugation, 0.204 mM ALD for 48 h, then dialysis"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Shape from text 'spheroidal GNPs with 30 nm diameter'. DLS mean 34.7 +/- 1.8 nm (sd not captured due to hidden characters in source). GNPs-ALD properties (32.9 nm DLS, 531 nm, zeta -40.75) belong to the modified particle and are omitted. Alendronate conjugated but no loading content or efficiency reported. Zeta of bare GNPs listed as 0 in a table, omitted."
+}

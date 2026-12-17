@@ -1,0 +1,114 @@
+{
+  "doi": "10.1007/s10856-019-6221-2",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "tannic acid reduction of HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "tannic acid", "volume_mL": 3, "concentration_mM": 6, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "AuNPs spheres were obtained by mixing solution of tannic acid (3 ml, 6 × 10−3 M) and hot solution of HAuCl4 (50 ml, 1.3 × 10−4 M) for 1 min."},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 50, "concentration_mM": 0.13, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "AuNPs spheres were obtained by mixing solution of tannic acid (3 ml, 6 × 10−3 M) and hot solution of HAuCl4 (50 ml, 1.3 × 10−4 M) for 1 min."}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 1, "evidence": "AuNPs spheres were obtained by mixing solution of tannic acid (3 ml, 6 × 10−3 M) and hot solution of HAuCl4 (50 ml, 1.3 × 10−4 M) for 1 min."},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 14, "sd": null, "evidence": "The major fraction of AuNPs spheres appears with an average size equaled to 14 nm."},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 530, "evidence": "The absorption band at 530 nm was observed for AuNPs spheres"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/NaBH4 seed solution for rod growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": null, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Firstly, seed solution was obtained by stirring 0.2 M CTAB solution with 0.5 mM gold precursor and 0.6 ml of 0.01 M NaBH4."},
+        {"role": "gold", "name": "gold precursor", "volume_mL": null, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Firstly, seed solution was obtained by stirring 0.2 M CTAB solution with 0.5 mM gold precursor and 0.6 ml of 0.01 M NaBH4."},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Firstly, seed solution was obtained by stirring 0.2 M CTAB solution with 0.5 mM gold precursor and 0.6 ml of 0.01 M NaBH4."}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB, AgNO3, ascorbic acid growth solution with seed",
+      "uses_seed_from": "S2",
+      "reagents": [
+        {"role": "gold", "name": "gold precursor", "volume_mL": 0.2, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Firstly, an aqueous solution of gold precursor (0.2 mL, 0.01 M) was added to the 0.1 M CTAB."},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": null, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Firstly, an aqueous solution of gold precursor (0.2 mL, 0.01 M) was added to the 0.1 M CTAB."},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": null, "concentration_mM": 40, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Then, AuNPs rods were prepared by mixing 5 mL CTAB, 40 mM AgNO3 solution, 5 mL HAuCl4 solution followed by the addition of 70 µL AA."},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.07, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Then, AuNPs rods were prepared by mixing 5 mL CTAB, 40 mM AgNO3 solution, 5 mL HAuCl4 solution followed by the addition of 70 µL AA."},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.012, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "The final step was the addition of 12 µL of the seed solution to the growth solution at 30 °C."}
+      ],
+      "temperature_C": {"value": 30, "evidence": "The final step was the addition of 12 µL of the seed solution to the growth solution at 30 °C."},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 45, "sd": null, "evidence": "The AuNPs rods with narrow size distribution of ~ 45 nm in length and ~16 nm diameter are shown in Fig. 1d–f."},
+        "rod_width_nm": {"value": 16, "sd": null, "evidence": "The AuNPs rods with narrow size distribution of ~ 45 nm in length and ~16 nm diameter are shown in Fig. 1d–f."},
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 680, "evidence": "The transverse and longitudinal LSPR extinction peaks located around 520 and 680 nm respectively, was observed for AuNPs rods prepared using seed-mediated synthesis."}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S4",
+      "source": "cited",
+      "route": "Other",
+      "route_reason": "star-shaped AuNPs prepared as described previously, no recipe given",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "star",
+        "tem_diameter_nm": {"value": 200, "sd": null, "evidence": "The major fraction of AuNPs stars appears with an average size of ~ 200 nm."},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Spheres, rods and stars were prepared 'as described in our previous articles' with modifications; recipes for spheres and rods are partly given in scattered sentences. Star size is tip-to-tip (170-260 nm). Rod SPR: transverse ~520 nm and longitudinal ~680 nm; 680 reported. Sphere temperature only stated as 'hot'. Rod growth-solution gold concentration not given."
+}

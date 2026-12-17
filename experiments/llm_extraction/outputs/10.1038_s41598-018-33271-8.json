@@ -1,0 +1,79 @@
+{
+ "doi": "10.1038/s41598-018-33271-8",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction with three successive HAuCl4 additions (nucleation and growth)",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 50,
+     "concentration_mM": 2.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a solution of sodium citrate (50 mL; 2.2 mM) was heated to boiling under reflux"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4 (addition 1)",
+     "volume_mL": 0.333,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "then, 333 µL of HAuCl4 25 mM were added"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4 (addition 2)",
+     "volume_mL": 0.333,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "333 µL of HAuCl4 25 mM were added again"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4 (addition 3)",
+     "volume_mL": 0.333,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a second identical volume of HAuCl4 25 mM was added"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "the mixture was cooled down to 90 °C and 333 µL of HAuCl4 25 mM were added again"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 25,
+     "sd": 3,
+     "evidence": "average diameter of 25 ± 3 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 524,
+     "evidence": "an extinction maximum at 524 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Three equal HAuCl4 additions of 333 uL (25 mM) are listed as three reagent entries; each stage was stirred 30 min (first at boiling, later at 90 C), with no total time stated, so time_min is null. Temperature 90 C applies to the second and third additions."
+}

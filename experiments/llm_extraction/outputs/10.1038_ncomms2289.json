@@ -1,0 +1,57 @@
+{
+  "doi": "10.1038/ncomms2289",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of boiling HAuCl4 to make seeds",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 100, "concentration_mM": 0.25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "citrate seeds were prepared by bringing 100 ml of aqueous 0.25 mM chloroauric acid (HAuCl4) to boiling temperature"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 3.5, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "Seed growth is initiated by the addition of 3.5 ml of aqueous 1 wt% sodium citrate solution."}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "citrate seeds were prepared by bringing 100 ml of aqueous 0.25 mM chloroauric acid (HAuCl4) to boiling temperature"},
+      "time_min": {"value": 20, "evidence": "A deep red colour after 20 min of boiling indicates the presence of gold nanoparticle seeds."},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 17, "sd": null, "evidence": "The concentration of HAuCl4 needed was calculated from the volume of gold required to grow the 17-nm diameter seeds to the desired diameter."},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "growth of citrate seeds in CTAB with HAuCl4 and ascorbic acid",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Growth solutions were then prepared by adding 1 ml of approximately 1 mM range concentration of aqueous HAuCl4 to 88 ml of 0.015 M cetyltrimethylammonium bromide."},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 88, "concentration_mM": 15, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Growth solutions were then prepared by adding 1 ml of approximately 1 mM range concentration of aqueous HAuCl4 to 88 ml of 0.015 M cetyltrimethylammonium bromide."},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "A volume of 1 ml of ascorbic acid is then added."},
+        {"role": "seed", "name": "seed solution", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "A volume of 10 ml of seed solution was then added to initiate growth of the seeds followed by stirring for a few minutes."}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 30, "sd": null, "evidence": "gold nanoparticles with 30 nm diameter and concentrations of approximately 6"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "oligonucleotide (thiol-DNA) functionalisation for self-assembly"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Spherical gold nanoparticles made by the cited Rodriguez-Fernandez wet chemical synthesis; HAuCl4 concentration in the growth solution is only 'approximately 1 mM range' and adjusted for the target diameter, ascorbic acid concentration set to a 2:1 ratio to HAuCl4 (no number). 30 nm diameter particles were used for assembly; the text does not state explicitly that these are the S2 product, so the link is inferred from the 'desired diameter' wording."
+}

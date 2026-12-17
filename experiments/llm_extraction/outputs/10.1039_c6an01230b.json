@@ -1,0 +1,62 @@
+{
+ "doi": "10.1039/C6AN01230B",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of HAuCl4 following Enustun and Turkevich",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.032,
+     "mass_mg": 12.5,
+     "evidence": "aqueous solutions of HAuCl4·3H2O (12.5 mg, 32 μmol, in 100 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate tribasic dihydrate",
+     "volume_mL": 50,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.168,
+     "mass_mg": 50,
+     "evidence": "sodium citrate tribasic dihydrate (50 mg, 168 μmol, in 50 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 85,
+    "evidence": "The temperature was increased to 85 °C and the solution was stirred for 2 h."
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "The temperature was increased to 85 °C and the solution was stirred for 2 h."
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": null,
+     "evidence": "The synthesis of water soluble AuNPs (ca. 15 nm) was achieved using citrate as both the reducing agent and the stabiliser of the gold core."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "surface plasmon absorption band centred at ca. 520 nm"
+    }
+   },
+   "post_synthesis_modification": "functionalised with sialic acid ligand 1 and PEG ligand 2 (thiol ligands, varying ratios)"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Solutions were first heated to 60 C, citrate added rapidly, then temperature raised to 85 C and stirred 2 h; the 85 C stage is recorded. Particle size 14.9 +/- 1.7 nm is for the ligand-functionalised glyconanoparticles, so not used. Source of the sizing method (TEM) for ca. 15 nm is not stated explicitly."
+}

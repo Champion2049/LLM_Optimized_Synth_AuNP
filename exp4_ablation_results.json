@@ -1,0 +1,118 @@
+{
+  "ablation": {
+    "Full model": {
+      "per_target": [
+        0.968,
+        0.967,
+        0.851,
+        0.898,
+        0.987
+      ],
+      "mean_r2": 0.934
+    },
+    "Remove Batch Normalization": {
+      "per_target": [
+        0.969,
+        0.945,
+        0.842,
+        0.886,
+        0.986
+      ],
+      "mean_r2": 0.926
+    },
+    "Remove Dropout": {
+      "per_target": [
+        0.967,
+        0.978,
+        0.824,
+        0.879,
+        0.977
+      ],
+      "mean_r2": 0.925
+    },
+    "Remove target loss weighting": {
+      "per_target": [
+        0.968,
+        0.973,
+        0.788,
+        0.81,
+        0.985
+      ],
+      "mean_r2": 0.905
+    },
+    "Remove classification head": {
+      "per_target": [
+        0.977,
+        0.985,
+        0.862,
+        0.907,
+        0.989
+      ],
+      "mean_r2": 0.944
+    },
+    "Single-layer shared trunk": {
+      "per_target": [
+        0.974,
+        0.975,
+        0.855,
+        0.897,
+        0.987
+      ],
+      "mean_r2": 0.937
+    },
+    "Replace Adam with SGD": {
+      "per_target": [
+        0.95,
+        0.934,
+        0.794,
+        0.819,
+        0.971
+      ],
+      "mean_r2": 0.894
+    }
+  },
+  "threshold_sweep": {
+    "0.20": {
+      "precision": 0.759,
+      "recall": 0.994,
+      "f1": 0.861
+    },
+    "0.30": {
+      "precision": 0.78,
+      "recall": 0.994,
+      "f1": 0.874
+    },
+    "0.35": {
+      "precision": 0.797,
+      "recall": 0.992,
+      "f1": 0.884
+    },
+    "0.40": {
+      "precision": 0.805,
+      "recall": 0.989,
+      "f1": 0.888
+    },
+    "0.50": {
+      "precision": 0.826,
+      "recall": 0.984,
+      "f1": 0.898
+    },
+    "0.60": {
+      "precision": 0.851,
+      "recall": 0.968,
+      "f1": 0.906
+    },
+    "0.70": {
+      "precision": 0.873,
+      "recall": 0.956,
+      "f1": 0.912
+    }
+  },
+  "auc": 0.993,
+  "confusion_at_0.5": {
+    "tp": 868,
+    "fp": 183,
+    "fn": 14,
+    "tn": 2935
+  }
+}

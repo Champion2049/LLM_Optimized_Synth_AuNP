@@ -1,0 +1,56 @@
+{
+  "doi": "10.1016/j.talanta.2017.07.011",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of HAuCl4 at 100 C",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 50, "concentration_mM": null, "concentration_pct_wv": 0.01, "amount_mmol": null, "mass_mg": null, "evidence": "50 mL 0.01% (w/w) HAuCl4 was reduced by 750"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 0.75, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "μL 1% (w/w) trisodium citrate solution at 100 °C"}
+      ],
+      "temperature_C": {"value": 100, "evidence": "at 100 °C under vigorous magnetic stirring"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 520, "evidence": "the absorption peak (λmax) shifted from 520 nm to 400 nm"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "silver shell grown on citrate gold seeds with citrate, boiling",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "other", "name": "AgNO3", "volume_mL": 0.6, "concentration_mM": null, "concentration_pct_wv": 0.5, "amount_mmol": null, "mass_mg": null, "evidence": "600 μL of AgNO3 solution (0.5 %, w/w) was added"},
+        {"role": "seed", "name": "gold seed solution", "volume_mL": 100, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "to 100 mL boiling gold seed solution"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL sodium citrate solution (1 %, 142 w/w) was added dropwise"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "to 100 mL boiling gold seed solution"},
+      "time_min": {"value": 60, "evidence": "The solution was boiled 143 for 1 h and then cooled down to room temperature"},
+      "pH": null,
+      "product": {
+        "shape": "shell",
+        "tem_diameter_nm": {"value": 40, "sd": null, "evidence": "core-shell nanoparticles with a mean 147 diameter of 40 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 400, "evidence": "the absorption peak (λmax) shifted from 520 nm to 400 nm"}
+      },
+      "post_synthesis_modification": "Au@Ag core-shell; later modified with thiol DNA reporter probe"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S1 heating time was given as a 15-20 min range, so time_min is null. Au@Ag diameter of 40 nm is for the core-shell particle. Illicit drug detection is a sensing assay, not drug loading."
+}

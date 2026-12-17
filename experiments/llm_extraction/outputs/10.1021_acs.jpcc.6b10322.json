@@ -1,0 +1,32 @@
+{
+  "doi": "10.1021/acs.jpcc.6b10322",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "citrate plus tannic acid method of Slot and Geuze",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "solution A: 1 mL 1% (w/v) HAuCl4 and 79 mL water"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 4, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "solution B: 4 mL 1% sodium citrate, 0.025 mL 1% tannic acid and 16 mL water"},
+        {"role": "reducer", "name": "tannic acid", "volume_mL": 0.025, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "solution B: 4 mL 1% sodium citrate, 0.025 mL 1% tannic acid and 16 mL water"}
+      ],
+      "temperature_C": {"value": 95, "evidence": "the mixture was heated up to 95°C for a few minutes and cooled on ice"},
+      "time_min": null,
+      "pH": {"value": 5.4, "evidence": "at the acidic pH of AuNPs solutions (pH=5.4)"},
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 13.5, "sd": 1, "evidence": "homogeneous particle size distribution with an average size of 13.5 ± 1 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 520, "evidence": "a narrow resonance plasmon band was present at 520 nm"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Recipe for 100 mL of a 14 nm diameter colloid: solutions A and B heated to 60°C under stirring then mixed, then heated to 95°C for a few minutes (multi-stage, so only 95°C recorded and no total time). Diclofenac is grafted covalently onto AuNP-decorated substrates for immunosensing; no loading values reported."
+}

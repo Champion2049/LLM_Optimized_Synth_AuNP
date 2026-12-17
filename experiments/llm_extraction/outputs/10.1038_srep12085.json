@@ -1,0 +1,31 @@
+{
+  "doi": "10.1038/srep12085",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "Frens-Turkevich citrate reduction at reflux",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 100, "concentration_mM": 0.6, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "A 100 ml solution of 0.6 mM HAuCl4 was heated to reflux."},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 2.5, "concentration_mM": null, "concentration_pct_wv": 5, "amount_mmol": null, "mass_mg": null, "evidence": "Then 2.5 ml of 5% sodium citrate was added and the mixture was stirred for 20 min."}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "A 100 ml solution of 0.6 mM HAuCl4 was heated to reflux."},
+      "time_min": {"value": 20, "evidence": "Then 2.5 ml of 5% sodium citrate was added and the mixture was stirred for 20 min."},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 15, "sd": 1, "evidence": "The TEM results showed an average particle size of 15 ± 1 nm (from 687 particles)."},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 20, "sd": 5, "evidence": "(DLS: 20 ± 5 nm, SAXS: 15 nm from Guinier plot analysis using spherical model)"},
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "HS-PEG-NH2 and HS-PEG-OMe ligand exchange, then dimerized with DMS"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "The DLS size of 20 nm is for the GNP monomer probe (includes PEG shell). The paper is a SAXS method study, not drug delivery."
+}

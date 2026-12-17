@@ -1,0 +1,194 @@
+{
+  "cross_validation_5x5": {
+    "route median": {
+      "n": 893,
+      "mae_nm": 20.922,
+      "median_ae_nm": 9.28,
+      "median_abs_pct_error": 49.86,
+      "within_25pct": 0.258,
+      "within_factor_1.5": 0.403,
+      "r2_log": 0.114,
+      "r2_log_within_route": -0.037,
+      "spearman": 0.336,
+      "r2_log_sd": 0.003
+    },
+    "calibrated law": {
+      "n": 893,
+      "mae_nm": 21.23,
+      "median_ae_nm": 9.708,
+      "median_abs_pct_error": 53.12,
+      "within_25pct": 0.213,
+      "within_factor_1.5": 0.366,
+      "r2_log": 0.11,
+      "r2_log_within_route": -0.042,
+      "spearman": 0.312,
+      "r2_log_sd": 0.013
+    },
+    "synthetic only": {
+      "n": 893,
+      "mae_nm": 21.242,
+      "median_ae_nm": 9.69,
+      "median_abs_pct_error": 53.62,
+      "within_25pct": 0.212,
+      "within_factor_1.5": 0.359,
+      "r2_log": 0.118,
+      "r2_log_within_route": -0.033,
+      "spearman": 0.325,
+      "r2_log_sd": 0.003
+    },
+    "real only": {
+      "n": 893,
+      "mae_nm": 21.12,
+      "median_ae_nm": 9.916,
+      "median_abs_pct_error": 53.84,
+      "within_25pct": 0.226,
+      "within_factor_1.5": 0.369,
+      "r2_log": 0.145,
+      "r2_log_within_route": -0.001,
+      "spearman": 0.385,
+      "r2_log_sd": 0.017
+    },
+    "synthetic + real fine-tune": {
+      "n": 893,
+      "mae_nm": 21.072,
+      "median_ae_nm": 9.9,
+      "median_abs_pct_error": 53.52,
+      "within_25pct": 0.215,
+      "within_factor_1.5": 0.364,
+      "r2_log": 0.152,
+      "r2_log_within_route": 0.007,
+      "spearman": 0.388,
+      "r2_log_sd": 0.01
+    }
+  },
+  "time_split_train_le_2015": {
+    "route median": {
+      "n": 282,
+      "mae_nm": 23.88,
+      "median_ae_nm": 10.1,
+      "median_abs_pct_error": 50.0,
+      "within_25pct": 0.27,
+      "within_factor_1.5": 0.372,
+      "r2_log": 0.038,
+      "r2_log_within_route": -0.087,
+      "spearman": 0.294
+    },
+    "calibrated law": {
+      "n": 282,
+      "mae_nm": 24.1,
+      "median_ae_nm": 10.63,
+      "median_abs_pct_error": 50.9,
+      "within_25pct": 0.248,
+      "within_factor_1.5": 0.355,
+      "r2_log": 0.04,
+      "r2_log_within_route": -0.084,
+      "spearman": 0.275
+    },
+    "synthetic only": {
+      "n": 282,
+      "mae_nm": 24.26,
+      "median_ae_nm": 10.81,
+      "median_abs_pct_error": 51.7,
+      "within_25pct": 0.216,
+      "within_factor_1.5": 0.358,
+      "r2_log": 0.049,
+      "r2_log_within_route": -0.074,
+      "spearman": 0.274
+    },
+    "real only": {
+      "n": 282,
+      "mae_nm": 24.75,
+      "median_ae_nm": 12.52,
+      "median_abs_pct_error": 55.2,
+      "within_25pct": 0.223,
+      "within_factor_1.5": 0.351,
+      "r2_log": 0.022,
+      "r2_log_within_route": -0.104,
+      "spearman": 0.254
+    },
+    "synthetic + real fine-tune": {
+      "n": 282,
+      "mae_nm": 24.44,
+      "median_ae_nm": 12.14,
+      "median_abs_pct_error": 53.8,
+      "within_25pct": 0.216,
+      "within_factor_1.5": 0.348,
+      "r2_log": 0.052,
+      "r2_log_within_route": -0.071,
+      "spearman": 0.277
+    }
+  },
+  "law_full_data": {
+    "Brust-Schiffrin": {
+      "intercept_size_nm": 6.4,
+      "log1p_nabh4_to_au": -0.002,
+      "temperature_c": 0.0,
+      "noise_log_sd": 1.139,
+      "n": 43
+    },
+    "Citrate-NaBH4": {
+      "intercept_size_nm": 13.4,
+      "log1p_nabh4_to_au": -0.079,
+      "log1p_citrate_to_au": -0.08,
+      "log_au_conc_mm": 0.055,
+      "noise_log_sd": 1.014,
+      "n": 193
+    },
+    "Polyol": {
+      "intercept_size_nm": 57.4,
+      "temperature_c": -0.0,
+      "noise_log_sd": 0.601,
+      "n": 6
+    },
+    "Seed-Mediated (CTAB)": {
+      "intercept_size_nm": 26.8,
+      "log_au_conc_mm": 0.0,
+      "log1p_ascorbic_to_au": -0.0,
+      "log_time_min": 0.0,
+      "noise_log_sd": 1.084,
+      "n": 73
+    },
+    "Seed-Mediated (citrate)": {
+      "intercept_size_nm": 27.6,
+      "log_au_conc_mm": 0.061,
+      "log1p_citrate_to_au": -0.0,
+      "log_time_min": 0.094,
+      "noise_log_sd": 0.98,
+      "n": 258
+    },
+    "Turkevich": {
+      "intercept_size_nm": 20.3,
+      "log1p_citrate_to_au": -0.0,
+      "temperature_c": -0.0,
+      "log_au_conc_mm": 0.024,
+      "noise_log_sd": 0.744,
+      "n": 320
+    }
+  },
+  "median_size_synthetic_vs_real": {
+    "Brust-Schiffrin": [
+      6.0,
+      4.9
+    ],
+    "Citrate-NaBH4": [
+      13.0,
+      12.5
+    ],
+    "Polyol": [
+      54.7,
+      60.2
+    ],
+    "Seed-Mediated (CTAB)": [
+      27.4,
+      32.0
+    ],
+    "Seed-Mediated (citrate)": [
+      28.0,
+      30.5
+    ],
+    "Turkevich": [
+      20.4,
+      18.0
+    ]
+  }
+}

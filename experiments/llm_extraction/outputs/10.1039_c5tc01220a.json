@@ -1,0 +1,60 @@
+{
+  "doi": "10.1039/C5TC01220A",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/NaBH4 seed solution for Au nanorods",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "CTAB solution (5 mL, 0.2 M) was mixed with 0.1 mL HAuCl4 (25 mM)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.1, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "CTAB solution (5 mL, 0.2 M) was mixed with 0.1 mL HAuCl4 (25 mM)"},
+        {"role": "reducer", "name": "NaBH4 (ice-cold)", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.6 mL of ice-cold NaBH4 (0.01 M) was quickly added"}
+      ],
+      "temperature_C": {"value": 29, "evidence": "it was stored at 29 °C for use"},
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB growth solution with AgNO3 and ascorbic acid, seeded",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 4, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "4 mL HAuCl4 (25 mM) and 0.3 mL AgNO3 (16 mM) were separately added into a 100 mL aqueous solution"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.3, "concentration_mM": 16, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "4 mL HAuCl4 (25 mM) and 0.3 mL AgNO3 (16 mM) were separately added into a 100 mL aqueous solution"},
+        {"role": "solvent", "name": "water", "volume_mL": 100, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "4 mL HAuCl4 (25 mM) and 0.3 mL AgNO3 (16 mM) were separately added into a 100 mL aqueous solution"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 100, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "then 100 mL CTAB solution (0.2 M) was added"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 1.5, "concentration_mM": 80, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "1.5 mL ascorbic acid (80 mM) was added to reduce Au3+ and Au+"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.24, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "240 μL seed solution was added into the prepared growth solution"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "the Au NRs were well formed after 24 h at 30 °C"},
+      "time_min": {"value": 1440, "evidence": "the Au NRs were well formed after 24 h at 30 °C"},
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 48, "sd": null, "evidence": "average length of about 48 nm and diameter of 24 nm"},
+        "rod_width_nm": {"value": 24, "sd": null, "evidence": "average length of about 48 nm and diameter of 24 nm"},
+        "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 628, "evidence": "a strong longitudinal localized SP resonance at 628 nm in deionized water"}
+      },
+      "post_synthesis_modification": "some rods silica-coated (Au@SiO2 NRs, ~8 nm shell) with TEOS at pH ~9"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Solar-cell paper. The 628 nm value is the longitudinal SP resonance. AgNO3 amount was varied (0.26 to 1 mL) in other batches to tune aspect ratio, but no per-sample sizes are given. Sizes 'measured from Fig. 2(b)' (TEM)."
+}

@@ -24,7 +24,7 @@ device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 print(f"Using device: {device}")
 
 # Define file paths and model directory
-DATA_FILE_PATH = "./aunp_synthesis_realistic_v1.csv"
+DATA_FILE_PATH = "./aunp_synthesis_realistic_v2.csv"
 MODEL_DIR = "saved_pytorch_models"
 
 # Define the model's output targets

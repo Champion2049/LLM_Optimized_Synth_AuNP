@@ -1,0 +1,148 @@
+{
+ "doi": "10.1016/j.colsurfa.2018.05.068",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB/HAuCl4/NaBH4 seeds for rod growth",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "CTAB 0.1 M, HAuCl4 0.25 mM, and NaBH4 0.6 mM"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "CTAB 0.1 M, HAuCl4 0.25 mM, and NaBH4 0.6 mM"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": 0.6,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "CTAB 0.1 M, HAuCl4 0.25 mM, and NaBH4 0.6 mM"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 2,
+    "evidence": "which was maintained under gently stirring during 2 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB/ascorbic acid/AgNO3 growth solution with seeds",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "CTAB 0.1 M, HAuCl4 0.5 mM, ascorbic acid 0.55 mM"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "CTAB 0.1 M, HAuCl4 0.5 mM, ascorbic acid 0.55 mM"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": 0.55,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "CTAB 0.1 M, HAuCl4 0.5 mM, ascorbic acid 0.55 mM"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": null,
+     "concentration_mM": 0.075,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the following conditions were fixed: 0.075 mM AgNO3 concentration, and 1 μL of Au seeds per mL of growth solution"
+    },
+    {
+     "role": "seed",
+     "name": "Au seeds",
+     "volume_mL": 0.001,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the following conditions were fixed: 0.075 mM AgNO3 concentration, and 1 μL of Au seeds per mL of growth solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 28,
+    "evidence": "the Au NRs were left to grow during 4 h under stirring at 28 °C"
+   },
+   "time_min": {
+    "value": 240,
+    "evidence": "the Au NRs were left to grow during 4 h under stirring at 28 °C"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": {
+     "value": 23,
+     "sd": null,
+     "evidence": "with an average length of about 23 nm, and an average width of about 6 nm"
+    },
+    "rod_width_nm": {
+     "value": 6,
+     "sd": null,
+     "evidence": "with an average length of about 23 nm, and an average width of about 6 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "S2 reagent volume for seeds is given per mL of growth solution (1 uL per mL), so volume_mL 0.001 is per mL growth solution. Parameter scan of AgNO3 (0.04, 0.075, 0.15 mM) and seed volumes (1-20 uL per mL); the fixed final conditions are reported. By-product spheres of about 9 nm also observed. Drug (cocaine) used only as SERS analyte, not loaded."
+}

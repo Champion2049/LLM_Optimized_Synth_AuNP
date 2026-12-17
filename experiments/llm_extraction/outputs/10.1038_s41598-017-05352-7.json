@@ -1,0 +1,72 @@
+{
+ "doi": "10.1038/s41598-017-05352-7",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "ascorbic acid reduction of chloroauric acid, citrate added to stop reaction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": 50,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 mL 0.1 mg mL−1 chloroauric acid is rapidly stirred for 2 minutes after 2.5 mL Vitamin C (4 mg mL−1) added"
+    },
+    {
+     "role": "reducer",
+     "name": "Vitamin C (ascorbic acid)",
+     "volume_mL": 2.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 mL 0.1 mg mL−1 chloroauric acid is rapidly stirred for 2 minutes after 2.5 mL Vitamin C (4 mg mL−1) added"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 0.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "And then 0.5 mL sodium citrate (10 mg mL−1) is added into the above solution to cease the chemical reaction."
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 2,
+    "evidence": "50 mL 0.1 mg mL−1 chloroauric acid is rapidly stirred for 2 minutes after 2.5 mL Vitamin C (4 mg mL−1) added"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": null,
+     "evidence": "the gold nanoparticles are monodispersed onto the surface of RGO, with the mean particle size being around 20 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -32.3,
+     "evidence": "The zeta potential of RGO and gold nanoparticles are −46.8 and −32.3 mV, respectively."
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "the one at 520 nm attributes to the typical surface-plasmon resonance band of gold nanoparticles"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Concentrations are given in mg/mL (0.1 mg/mL chloroauric acid, 4 mg/mL vitamin C, 10 mg/mL sodium citrate), not representable in the molar or percent fields, so left null. The 20 nm size was measured on AuNP deposited on RGO (RGO-AuNP composite) by TEM. The name 'seed-induced growth' is used in the text but no separate seed synthesis is described. Later RGO-AuNP mixing with RGO is a composite step, not a gold synthesis."
+}

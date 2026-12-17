@@ -1,0 +1,35 @@
+{
+  "doi": "10.1038/s41598-017-15210-1",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "chloroauric acid reduced by vitamin C, then quenched with citrate (called seed-induced growth)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "vitamin C", "volume_mL": 2.5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "An aliquot (2.5 mL) of vitamin C (4 mg mL−1) was added dropwise into 50 mL of a chloroauric acid solution (0.1 mg mL−1)"},
+        {"role": "gold", "name": "chloroauric acid", "volume_mL": 50, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "An aliquot (2.5 mL) of vitamin C (4 mg mL−1) was added dropwise into 50 mL of a chloroauric acid solution (0.1 mg mL−1)"},
+        {"role": "stabilizer", "name": "sodium citrate", "volume_mL": 0.5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Subsequently, 0.5 mL of a sodium citrate solution (10 mg mL−1) was added to quench the chemical reaction."}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 2, "evidence": "which was rapidly stirred for 2 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 20, "sd": null, "evidence": "AuNPs with an average particle size of approximately 20 nm were successfully anchored onto the surface of GO"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": {"value": 32.3, "evidence": "The zeta potentials of GO and the AuNPs were −46.8 and 32.3 mV, respectively."},
+        "spr_nm": {"value": 520, "evidence": "The other peak at approximately 520 nm may be attributed to the typical surface-plasmon resonance band of the AuNPs"}
+      },
+      "post_synthesis_modification": "attached to cysteine-modified reduced graphene oxide (rGO-AuNPs)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Reagent concentrations are given in mg/mL, so concentration_mM and concentration_pct_wv are null (mg/mL values: vitamin C 4, chloroauric acid 0.1, citrate 10). TEM size and SPR are measured on the rGO-AuNP composite. The excerpt is an analytical method for mycotoxin cleanup, with no drug loading."
+}

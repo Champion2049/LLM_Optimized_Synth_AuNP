@@ -1,0 +1,96 @@
+{
+  "doi": "10.1038/srep05550",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "chlorauric acid reduced by trisodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "chlorauric acid", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": 0.01, "amount_mmol": null, "mass_mg": null, "evidence": "synthesized by using 0.01 wt.% chlorauric acid and 1 wt.% trisodium citrate dehydrate"},
+        {"role": "reducer", "name": "trisodium citrate dihydrate", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "synthesized by using 0.01 wt.% chlorauric acid and 1 wt.% trisodium citrate dehydrate"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 30, "sd": null, "evidence": "Gold nanoparticles of 30 nm in size were synthesized"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 44, "sd": 4, "evidence": "The size of a single antibody conjugated spherical gold nanoparticle was about 44 6 4 nm"},
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "HS-PEG, then 4-aminothiophenol and glutaraldehyde, then anti-gB antibody"
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Citrate-NaBH4",
+      "route_reason": "spherical seeds from HAuCl4, trisodium citrate and sodium borohydride",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 0.025, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "we used 0.025 mM HAuCl4?3 H2O, 0.01 mM trisodium citrate and 0.01 M sodiumborohydride"},
+        {"role": "stabilizer", "name": "trisodium citrate", "volume_mL": null, "concentration_mM": 0.01, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "we used 0.025 mM HAuCl4?3 H2O, 0.01 mM trisodium citrate and 0.01 M sodiumborohydride"},
+        {"role": "reducer", "name": "sodium borohydride", "volume_mL": null, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "we used 0.025 mM HAuCl4?3 H2O, 0.01 mM trisodium citrate and 0.01 M sodiumborohydride"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": "sphere", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "CTAB and AgNO3 added to seed solution to give popcorn-shaped particles",
+      "uses_seed_from": "S2",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 10, "evidence": "we added 0.01 g of CTAB in 46.88 mL of H2O and 0.3 mL of 0.01 M AgNO3 in the seed solutions"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.3, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "we added 0.01 g of CTAB in 46.88 mL of H2O and 0.3 mL of 0.01 M AgNO3 in the seed solutions"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "other",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 47, "sd": 5, "evidence": "while a single antibody conjugated popcorn gold nanoparticle was 47 6 5 nm"},
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "HS-PEG, then 4-aminothiophenol and glutaraldehyde, then anti-gB antibody"
+    },
+    {
+      "id": "S4",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "higher CTAB concentration with AgNO3 added to seed solution to give nanostars",
+      "uses_seed_from": "S2",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 100, "evidence": "higher concentration of CTAB (0.1 gm CTAB in 46.88 ml H2O) was used with 0.3 ml 0.01 M AgNO3"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.3, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "higher concentration of CTAB (0.1 gm CTAB in 46.88 ml H2O) was used with 0.3 ml 0.01 M AgNO3"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "star",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 51, "sd": 4, "evidence": "and an antibody conjugated star-shape gold nanoparticle was 51 6 4 nm"},
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "HS-PEG, then 4-aminothiophenol and glutaraldehyde, then anti-gB antibody"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Hydrodynamic sizes (Zetasizer) are for antibody-conjugated particles, attached to the matching synthesis. Zeta potentials are given as 25.12, 23.28 and 22.12 mV, apparently with the minus sign lost in extraction, so they were not recorded. Seed volumes and heating conditions are not stated. About 350-450 antibody molecules per particle is an antibody count, not a drug loading percentage, so drug_loading is empty."
+}

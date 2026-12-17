@@ -1,0 +1,105 @@
+{
+  "doi": "10.1002/cphc.201900194",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "CTAC/NaBH4 seed solution for seed-mediated sphere growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAC", "volume_mL": 5, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "5 mL of 0.1 M CTAC was mixed with 250 µL of 5 mM HAuCl4"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.25, "concentration_mM": 5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "5 mL of 0.1 M CTAC was mixed with 250 µL of 5 mM HAuCl4"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.3, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "adding 0.3 mL of freshly prepared 10 mM NaBH4 under vigorous stirring"}
+      ],
+      "temperature_C": {"value": 25, "evidence": "The resulting solution was kept at 25 ◦C for 2 h before use in the next step"},
+      "time_min": {"value": 120, "evidence": "The resulting solution was kept at 25 ◦C for 2 h before use in the next step"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "CTAC growth solution with ascorbic acid and diluted seeds",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAC", "volume_mL": 40, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "mixing 40 mL of 0.1 M CTAC, 2 mL of 5 mM HAuCl4"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 2, "concentration_mM": 5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "mixing 40 mL of 0.1 M CTAC, 2 mL of 5 mM HAuCl4"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.32, "concentration_mM": 40, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "followed 10 min later by 0.32 mL of 40 mM ascorbic acid"},
+        {"role": "seed", "name": "diluted seed solution", "volume_mL": 0.04, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "a 40 µL aliquot of this diluted solution was added to the growth solution"}
+      ],
+      "temperature_C": {"value": 25, "evidence": "GNPs were aged for 48 h at 25 ◦C"},
+      "time_min": {"value": 2880, "evidence": "GNPs were aged for 48 h at 25 ◦C"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 48, "sd": 5, "evidence": "the ﬁnal size of the GNPs was 48 ± 5 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/NaBH4 seed solution for rod growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 4.7, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "4.7 mL of 0.1 M CTAB solution and 25 µL of 50 mM HAuCl4"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.025, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "4.7 mL of 0.1 M CTAB solution and 25 µL of 50 mM HAuCl4"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.3, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "with 300 µL of 10 mM NaBH4 at 30 ◦C"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "with 300 µL of 10 mM NaBH4 at 30 ◦C"},
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S4",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB growth solution with AgNO3, HCl, ascorbic acid and seed",
+      "uses_seed_from": "S3",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 45, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "mixing 45 mL of 0.2 M CTAB with 100 µL of 1M HCl"},
+        {"role": "pH", "name": "HCl", "volume_mL": 0.1, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "mixing 45 mL of 0.2 M CTAB with 100 µL of 1M HCl"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 9, "concentration_mM": 5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "followed by 9 mL of 5 mM HAuCl4 solution and 112.5 µL of 0.1 M AgNO3"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.1125, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "followed by 9 mL of 5 mM HAuCl4 solution and 112.5 µL of 0.1 M AgNO3"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 5.25, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "5.25 mL of 10 mM ascorbic acid was added to the solution"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.06, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "addition of 60 µL of the seed solution under vigorous stirring"}
+      ],
+      "temperature_C": {"value": 25, "evidence": "The resulting solution was aged for twelve hours at 25 ◦C"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 59, "sd": 5, "evidence": "a length of 59 ± 5 nm"},
+        "rod_width_nm": {"value": 21, "sd": 2, "evidence": "a transverse diameter of 21 ± 2 nm"},
+        "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Aging time for rods given as 'twelve hours' (words), so time_min left null. Seed solution for spheres diluted ten times in CTAC before use. Dimers/aggregation treatments are not syntheses."
+}

@@ -1,0 +1,55 @@
+{
+ "doi": "10.2147/ijn.s606457",
+ "pmcid": "PMC13525813",
+ "measurements": [
+  {
+   "drug": "PD (peptide drug, not expanded in excerpt)",
+   "metric": "loading_efficiency_pct",
+   "value": 83.23,
+   "sd": 0.23,
+   "evidence": "The DEE of GNR/PD-M was measured to be 83.23 ± 0.23% (n=3) with a DLE of 8.02%.",
+   "definition_given": null,
+   "core_material": "gold",
+   "shape": "rod",
+   "core_size_nm": null,
+   "hydrodynamic_nm": {
+    "value": 117.2,
+    "evidence": "were 117.2 ± 11.01 nm, 0.259 ± 0.02, and –6.85 ± 0.66 mV, respectively"
+   },
+   "zeta_mV": {
+    "value": -6.85,
+    "evidence": "were 117.2 ± 11.01 nm, 0.259 ± 0.02, and –6.85 ± 0.66 mV, respectively"
+   },
+   "surface_coating": "DSPE-PEG-FA/TPGS micelle",
+   "attachment": "unclear",
+   "drug_to_carrier_feed_ratio": null,
+   "loading_pH": null,
+   "condition_label": "GNR/PD-M DEE"
+  },
+  {
+   "drug": "PD (peptide drug, not expanded in excerpt)",
+   "metric": "loading_content_pct",
+   "value": 8.02,
+   "sd": null,
+   "evidence": "The DEE of GNR/PD-M was measured to be 83.23 ± 0.23% (n=3) with a DLE of 8.02%.",
+   "definition_given": "where M represents the total amount of PD added initially, W represents the amount of free (unencapsulated) PD in the supernatant after centrifugation, and M0 represents the total mass of the carrier materials (including GNRs, DSPE-PEG-FA, and TPGS).",
+   "core_material": "gold",
+   "shape": "rod",
+   "core_size_nm": null,
+   "hydrodynamic_nm": {
+    "value": 117.2,
+    "evidence": "were 117.2 ± 11.01 nm, 0.259 ± 0.02, and –6.85 ± 0.66 mV, respectively"
+   },
+   "zeta_mV": {
+    "value": -6.85,
+    "evidence": "were 117.2 ± 11.01 nm, 0.259 ± 0.02, and –6.85 ± 0.66 mV, respectively"
+   },
+   "surface_coating": "DSPE-PEG-FA/TPGS micelle",
+   "attachment": "unclear",
+   "drug_to_carrier_feed_ratio": null,
+   "loading_pH": null,
+   "condition_label": "GNR/PD-M DLE"
+  }
+ ],
+ "notes": "DLE formula is (M-W)/(M+M0), i.e. drug mass over drug plus carrier mass, so classed as loading content despite the name."
+}

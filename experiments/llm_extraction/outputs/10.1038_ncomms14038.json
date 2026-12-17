@@ -1,0 +1,82 @@
+{
+  "doi": "10.1038/ncomms14038",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "ice-cold NaBH4 reduction of HAuCl4 in CTAB to make seed for nanorods",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.25, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Approximately 0.25 ml of 10 mM HAuCl4 solution was added into a glass cuvette"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 9.4, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "containing 9.4 ml of 100 M CTAB solution"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.6 ml of freshly prepared ice-cold 10 mM NaBH4 solution was added"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "the solution was kept under 30 \u0002C for 2 h"},
+      "time_min": {"value": 120, "evidence": "the solution was kept under 30 \u0002C for 2 h"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB, AgNO3, ascorbic acid growth with borohydride seed",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 10, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "To 10 ml of 100 mM CTAB solution, 0.5 ml of 10 mM HAuCl4 solution"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.5, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "To 10 ml of 100 mM CTAB solution, 0.5 ml of 10 mM HAuCl4 solution"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": null, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "60 ml of 10 mM AgNO3 solution, 80 ml of 100 mM L-ascorbic acid solution"},
+        {"role": "reducer", "name": "L-ascorbic acid", "volume_mL": null, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "80 ml of 100 mM L-ascorbic acid solution and 24 ml seed solution"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "were added subsequently and kept under 30 \u0002C for 2 h to allow for the growth of gold nanorods"},
+      "time_min": {"value": 120, "evidence": "were added subsequently and kept under 30 \u0002C for 2 h to allow for the growth of gold nanorods"},
+      "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "gold nanorods etched with HAuCl4 and ascorbic acid in CTAB to give spheres",
+      "uses_seed_from": "S2",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 10, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "redispersed in water and then in 10 ml of 10 mM CTAB solution"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.5, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.5 ml of 10 mM HAuCl4 solution and 0.1 ml of 100 mM ascorbic acid solution were added in sequence"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.1, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.5 ml of 10 mM HAuCl4 solution and 0.1 ml of 100 mM ascorbic acid solution were added in sequence"}
+      ],
+      "temperature_C": {"value": 40, "evidence": "ascorbic acid solution were added in sequence at 40"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 40, "sd": null, "evidence": "Spherical nanocrystals (diameter 40 nm), obtained by etching nanorod precursors"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "redispersed in 100 mM CPC solution"
+    },
+    {
+      "id": "S4",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "seeded growth of polyhedra from spherical seeds in CPC with KBr, HAuCl4, ascorbic acid",
+      "uses_seed_from": "S3",
+      "reagents": [
+        {"role": "solvent", "name": "CPC solution", "volume_mL": 5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "were subsequently added into 5 ml of CPC solution at 30"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "were subsequently added into 5 ml of CPC solution at 30"},
+      "time_min": {"value": 120, "evidence": "The reacting solution was then left undisturbed at 30"},
+      "pH": null,
+      "product": {"shape": "other", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Seed CTAB concentration is written as '100 M' in the text (likely a lost prefix), so concentration is null. AgNO3 and ascorbic acid volumes appear as '60 ml' and '80 ml' (units likely lost), so volumes are null. The etching step in S3 had a later further etch (0.2 ml of 10 mM HAuCl4 at 40 C, aged 12 h); S3 time_min is null because of several stages. S4 amounts are in a supplementary table, not the text; polyhedra shapes (octahedra, cubes, rhombic dodecahedra) have edge lengths of 33 to 74 nm, not mapped to schema fields. S4 time 2 h = 120 min."
+}

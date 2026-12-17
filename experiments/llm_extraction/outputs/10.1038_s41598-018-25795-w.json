@@ -1,0 +1,80 @@
+{
+  "doi": "10.1038/s41598-018-25795-w",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "refluxing HAuCl4 reduced by sodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "HAuCl4 stock solution",
+          "volume_mL": 0.1,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "100 μL of a HAuCl4 stock solution (1.00 g/5.00 mL of DI water) was added to DI water (100 mL)"
+        },
+        {
+          "role": "solvent",
+          "name": "DI water",
+          "volume_mL": 100,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "100 μL of a HAuCl4 stock solution (1.00 g/5.00 mL of DI water) was added to DI water (100 mL)"
+        },
+        {
+          "role": "reducer",
+          "name": "sodium citrate",
+          "volume_mL": 3,
+          "concentration_mM": null,
+          "concentration_pct_wv": 5,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "a sodium citrate solution (3.00 mL, 5 wt.%) was added and the system was stirred for 10 min"
+        },
+        {
+          "role": "stabilizer",
+          "name": "PVP",
+          "volume_mL": 0.33,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "A fresh solution of PVP (0.33 mL, 0.013 g/1.00 mL) was added to a previously-prepared Au colloid."
+        }
+      ],
+      "temperature_C": {
+        "value": null,
+        "boiling_or_reflux": true,
+        "evidence": "The resulting solution was stirred under reflux."
+      },
+      "time_min": {
+        "value": 10,
+        "evidence": "a sodium citrate solution (3.00 mL, 5 wt.%) was added and the system was stirred for 10 min"
+      },
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {
+          "value": 12.4,
+          "sd": 1.5,
+          "evidence": "The 12.4 ± 1.5 nm Au NPs and Au@SS@MSs with silica core diameter of ~100 nm"
+        },
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "PVP coating (24 h), then silica/mesoporous silica shell and carbon shell"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Citrate synthesis states 13 nm Au NPs obtained; separate sentence gives 12.4 ± 1.5 nm Au NPs (assumed same colloid, the text does not state this explicitly). After the citrate step PVP was added, stirred 24 h and the colloid concentrated to 12.0 mL. Final Au@hmC samples have Au of 13.2 ± 2.2 nm and 13.3 ± 1.8 nm after high-temperature CVD and are not separate gold syntheses. Gold amount per stock aliquot not stated directly; PVP concentration given as 0.013 g/1.00 mL."
+}

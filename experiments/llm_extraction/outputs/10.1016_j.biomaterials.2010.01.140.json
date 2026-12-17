@@ -1,0 +1,58 @@
+{
+  "doi": "10.1016/j.biomaterials.2010.01.140",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/NaBH4 seed step for nanorod growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 2, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4$3H2O (0.5 mM, 2 mL,"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 2, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "CTAB (0.2 M, 2 mL,"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": null, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "NaBH4 (0.01 M, 240 mL,"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB growth solution with AgNO3 and ascorbic acid, seeded",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 15, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4$3H2O (1 mM, 15 mL)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 15, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "CTAB (0.2 M, 15 mL)"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": null, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "AgNO3 (0.004 M, Silver Nitrate, ACROS)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": null, "concentration_mM": 788, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "ascorbic acid (0.788 M, 220 mL, ACROS)"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 120, "evidence": "the samples were gently stirred for about 2 h till completion"},
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 800, "evidence": "a longitudinal absorption peak at 800 nm"}
+      },
+      "post_synthesis_modification": "PSS coating (CTAB replaced by polystyrenesulfonate)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Volumes of NaBH4 (240 mL), AgNO3 (w750 mL), ascorbic acid (220 mL) and seed (38 mL) are given in mL in the text but appear to have lost a micro symbol; left null for NaBH4, AgNO3 and ascorbic acid rather than guessed. Seed stirring 30 s then 15 min at 40-45 C (temperature range not recorded). Aspect ratio 3.92 reported, no length/width in text."
+}

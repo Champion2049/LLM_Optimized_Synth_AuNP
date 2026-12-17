@@ -1,0 +1,165 @@
+{
+ "doi": "10.1038/srep16137",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Brust-Schiffrin",
+   "route_reason": "HAuCl4 transferred to toluene with TOAB, reduced by NaBH4, then phase-transferred with DMAP",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 30,
+     "concentration_mM": 30,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "30 mL (30 mM) aqueous solution of HAuCl4·4H2O was added to 80 mL (25 mM) of TOAB solution in toluene."
+    },
+    {
+     "role": "surfactant",
+     "name": "TOAB",
+     "volume_mL": 80,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "30 mL (30 mM) aqueous solution of HAuCl4·4H2O was added to 80 mL (25 mM) of TOAB solution in toluene."
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 25,
+     "concentration_mM": 400,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "25 mL of 0.4 M aqueous NaBH4 solution was added to the mixture under stirring"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 30,
+    "evidence": "After 30 min, the two phases were separated"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 32.7,
+     "evidence": "average z-potential of 32.7 mV (five measurements on three different transfer experiments"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "DMAP ligand exchange (positively charged DMAP-stabilized seeds)"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "HAuCl4 and Na3Cit reduced with NaBH4 (Jana procedure)",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 25,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "25 mL HAuCl4 aqueous solution was taken in a screw-capped glass bottle"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.6 mL of aqueous NaBH4 (0.1 mM) solution was added under constant stirring"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -20.1,
+     "evidence": "The common Au seeds are negative charged, average z-potential of − 20.1 mV"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "hydroxylamine reduction of HAuCl4 in presence of DMAP-stabilized seeds, giving mesoporous gold sponges",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "seed",
+     "name": "DMAP-stabilized Au seeds solution",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 ml DMAP-stabilized Au seeds solution (or Common Au seeds solution) was added to 50 mL HAuCl4 aqueous solution (20 mM) and mixed."
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_mM": 20,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 ml DMAP-stabilized Au seeds solution (or Common Au seeds solution) was added to 50 mL HAuCl4 aqueous solution (20 mM) and mixed."
+    },
+    {
+     "role": "reducer",
+     "name": "NH2OH·HCl",
+     "volume_mL": 50,
+     "concentration_mM": 40,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Then 50 mL NH2OH·HCl aqueous solution (40 mM ) was added to the mixed solution quickly."
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 10,
+    "evidence": "The stirring was continued for about 10 min until the entire solution became colorless."
+   },
+   "pH": null,
+   "product": {
+    "shape": "other",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Product of S3 is a mesoporous gold sponge (shape other). The same recipe is run with common Au seeds (S2), giving quasi-spherical particles; not recorded as separate entry. Room temperature is mentioned but no number is given."
+}

@@ -1,0 +1,31 @@
+{
+  "doi": "10.1038/srep19173",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of HAuCl4 in heated solution",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 1.5, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "1.5 mL of 1% trisodium citrate was added to the 100 mL solution of 0.01% HAuCl4"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 100, "concentration_mM": null, "concentration_pct_wv": 0.01, "amount_mmol": null, "mass_mg": null, "evidence": "1.5 mL of 1% trisodium citrate was added to the 100 mL solution of 0.01% HAuCl4"}
+      ],
+      "temperature_C": {"value": 120, "evidence": "after the gold solution was heated to 120 °C"},
+      "time_min": {"value": 20, "evidence": "Heating and stirring were continued for 20 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 40, "sd": 5, "evidence": "the nanoparticles had an average diameter of 40 ±  5 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 532, "evidence": "a surface plasmon resonance band at 532 nm"}
+      },
+      "post_synthesis_modification": "dye (CV, CVa or MBA) then PAH coating and conjugation of NLS, FA or LHRH via EDC-NHS"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Dye/peptide conjugation described, not drug loading. Heating time of 20 min counted from color change."
+}

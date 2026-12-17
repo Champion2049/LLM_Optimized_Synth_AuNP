@@ -1,0 +1,119 @@
+{
+ "doi": "10.1038/s41598-019-42047-7",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB, AgNO3, ascorbic acid, NaBH4 seeds; AR ~4 rods",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 1.3,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AgNO3 (1.3 mL, 0.01 M) was added to a solution of CTAB"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AgNO3 (1.3 mL, 0.01 M) was added to a solution of CTAB"
+    }
+   ],
+   "temperature_C": {
+    "value": 27,
+    "evidence": "incubated at 27 °C overnight"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": {
+     "value": 47.1,
+     "sd": null,
+     "evidence": "average diameters of 47.1 nm and 12.7 nm for length and width, respectively"
+    },
+    "rod_width_nm": {
+     "value": 12.7,
+     "sd": null,
+     "evidence": "average diameters of 47.1 nm and 12.7 nm for length and width, respectively"
+    },
+    "hydrodynamic_nm": {
+     "value": 52.0,
+     "sd": null,
+     "evidence": "The average hydrodynamic diameter of CTAB-GNR of AR ~4 using DLS was ~52.0 nm"
+    },
+    "zeta_mV": {
+     "value": 57,
+     "evidence": "CTAB-GNR of AR ~ 4 and ~2 demonstrated positive zeta potentials (+57 and +58 mV, respectively, Fig. 2E)"
+    },
+    "spr_nm": {
+     "value": 830,
+     "evidence": "at 520 nm and 830 nm, respectively (Fig. 2A)"
+    }
+   },
+   "post_synthesis_modification": "m-PEG-SH ligand exchange (sizes given are for PEGylated GNR; zeta, hydrodynamic and SPR are for CTAB-GNR)"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "same CTAB/AgNO3/ascorbic acid recipe with 0.3 mL AgNO3; AR ~2 rods",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.3,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The previous procedure was repeated using 0.3 mL of AgNO3 to obtain CTAB-GNR of AR ~ 2."
+    }
+   ],
+   "temperature_C": {
+    "value": 27,
+    "evidence": "incubated at 27 °C overnight"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": {
+     "value": 33.1,
+     "sd": null,
+     "evidence": "average diameters of 33.1 nm and 15.2 nm for length and width, respectively"
+    },
+    "rod_width_nm": {
+     "value": 15.2,
+     "sd": null,
+     "evidence": "average diameters of 33.1 nm and 15.2 nm for length and width, respectively"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 58,
+     "evidence": "CTAB-GNR of AR ~ 4 and ~2 demonstrated positive zeta potentials (+57 and +58 mV, respectively, Fig. 2E)"
+    },
+    "spr_nm": {
+     "value": 640,
+     "evidence": "showed the plasmon peaks at 520 nm and 640 nm, respectively (Fig. 2B)"
+    }
+   },
+   "post_synthesis_modification": "m-PEG-SH ligand exchange (sizes given are for m-PEG-GNR; zeta and SPR are for CTAB-GNR)"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Recipe is a brief description of a previously published protocol; seed formation (NaBH4 added to CTAB and gold solution) has no quantities. HAuCl4 and ascorbic acid amounts not given. Time is 'overnight', so time_min null. SPR values are the longitudinal peaks (second of two peaks). TEM sizes are for PEGylated rods (AR ~4: 47.1 x 12.7; AR ~2 m-PEG-GNR: 33.1 x 15.2). Other PEG variants (COOH, NH2, DSPE, Chol) not recorded as separate syntheses."
+}

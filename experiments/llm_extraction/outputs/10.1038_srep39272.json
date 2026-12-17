@@ -1,0 +1,197 @@
+{
+ "doi": "10.1038/srep39272",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Brust-Schiffrin",
+   "route_reason": "two-phase HAuCl4/TOAB/toluene with DDT and NaBH4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid trihydrate",
+     "volume_mL": 6,
+     "concentration_mM": 30,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "chloroauric acid trihydrate (VWR, UK) (6 mL, 30 mM) was mixed with tetraoctylammonium bromide"
+    },
+    {
+     "role": "other",
+     "name": "tetraoctylammonium bromide (phase-transfer agent)",
+     "volume_mL": 16,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "tetraoctylammonium bromide (Sigma Aldrich, UK) (16 mL, 50 mM) in toluene"
+    },
+    {
+     "role": "stabilizer",
+     "name": "1-dodecanethiol (DDT)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 34,
+     "evidence": "1-dodecanethiol (DDT) (Sigma Aldrich) (34 mg) was added"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "volume_mL": 5,
+     "concentration_mM": 0.4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "sodium borohydride (VWR, UK) (5 mL, 0.4 mM) was added dropwise"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 180,
+    "evidence": "continuously stirred over a period of 3 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 2.0,
+     "sd": 0.4,
+     "evidence": "average particle size of 2.0 nm (s.d. 0.4 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "DDT thiol-capped; swell-encapsulated into polyurethane, then crystal violet coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "NaBH4/NaOH reduction of HAuCl4 in HCl, then transfer to hexane with DDT (Martin et al. method)",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "reducer",
+     "name": "sodium borohydride in sodium hydroxide",
+     "volume_mL": 0.75,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "An aqueous solution of sodium borohydride in sodium hydroxide (750 μ​L, 50 mM)"
+    },
+    {
+     "role": "gold",
+     "name": "chloroauric acid trihydrate",
+     "volume_mL": 0.25,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "chloroauric acid trihydrate (VWR, UK) (250 μ​L, 50 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "DDT",
+     "volume_mL": 0.001,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "DDT (1 μ​L) were added with further stirring"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 3.0,
+     "sd": 1.0,
+     "evidence": "HR-TEM for AuNPs of 3.0 nm (s.d. 1.0 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 517,
+     "evidence": "SPR) peaks at 517 nm and 532 nm, respectively"
+    }
+   },
+   "post_synthesis_modification": "DDT thiol-capped in hexane; swell-encapsulated into polyurethane, then crystal violet coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Brust-Schiffrin",
+   "route_reason": "two-phase reduction similar to Brust, without DDT (Palgrave method)",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid trihydrate",
+     "volume_mL": 15,
+     "concentration_mM": 28,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "chloroauric acid trihydrate (VWR, UK) (15 mL, 28 mM) was mixed with tetraoctylammonium bromide (40 mL, 50 mM) in toluene"
+    },
+    {
+     "role": "other",
+     "name": "tetraoctylammonium bromide (phase-transfer agent)",
+     "volume_mL": 40,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "chloroauric acid trihydrate (VWR, UK) (15 mL, 28 mM) was mixed with tetraoctylammonium bromide (40 mL, 50 mM) in toluene"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "volume_mL": 5,
+     "concentration_mM": 0.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Freshly made aqueous sodium borohydride (VWR) (5 mL, 0.2 mM)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 30,
+    "evidence": "continuous stirring over a period of 30 min period"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 5.0,
+     "sd": 1.5,
+     "evidence": "5.0 nm (s.d. 1.5 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 532,
+     "evidence": "SPR) peaks at 517 nm and 532 nm, respectively"
+    }
+   },
+   "post_synthesis_modification": "swell-encapsulated into polyurethane, then crystal violet coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "S3 is headed '5 nm AuNP' but the text says 'Synthesis of 6 nm AuNPs'; the results give 5.0 nm (s.d. 1.5 nm) by HR-TEM. Results text also says DDT-based syntheses were used for 2-5 nm, while S3 is described without DDT. The 2 nm AuNPs show no SPR peak. Crystal violet is an antibacterial dye, not a drug loading measurement."
+}

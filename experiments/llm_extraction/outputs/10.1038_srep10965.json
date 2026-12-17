@@ -1,0 +1,105 @@
+{
+ "doi": "10.1038/srep10965",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of boiling HAuCl4, Enustun and Turkevich",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.414,
+     "concentration_mM": 1400,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.414 mL of 1.4 M HAuCl4 solution in 200 mL water was added to a 250 mL single-neck round bottom flask"
+    },
+    {
+     "role": "solvent",
+     "name": "water",
+     "volume_mL": 200,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.414 mL of 1.4 M HAuCl4 solution in 200 mL water was added to a 250 mL single-neck round bottom flask"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 4.04,
+     "concentration_mM": 390,
+     "concentration_pct_wv": 10,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4.04 mL of a 10% sodium citrate solution (0.39M sodium citrate tribasic dihydrate 98%"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "stirred in an oil bath on a hot plate until boiled"
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "The solution was stirred for 5 minutes, and then the flask was removed from the hot oil"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": null,
+     "evidence": "where the spheres diameter was verified to be 20 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 532,
+     "evidence": "Spherical GNPs (shape 20 nm, peak at wavelength of 532 nm)"
+    }
+   },
+   "post_synthesis_modification": "PEG7 (carboxy-PEG-thiol) coating, then glucosamine coupling via EDC/NHS"
+  },
+  {
+   "id": "S2",
+   "source": "cited",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "synthesized using the seed mediated growth method (cited), CTAB-suspended rods",
+   "uses_seed_from": null,
+   "reagents": [],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": {
+     "value": 50,
+     "sd": null,
+     "evidence": "the rods dimensions were verified to be 15 nm × 50 nm"
+    },
+    "rod_width_nm": {
+     "value": 15,
+     "sd": null,
+     "evidence": "the rods dimensions were verified to be 15 nm × 50 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 785,
+     "evidence": "Rods GNPs (shape 15X55 nm, peak wavelength at 785 nm)"
+    }
+   },
+   "post_synthesis_modification": "mPEG-SH and SH-PEG-COOH coating, conjugated to CC49 antibody"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "S1 gold stock stated as 1.4 M in the text (concentration_mM 1400) as written. Sodium citrate given as both 10% and 0.39 M. Rod size from TEM section is 15 x 50 nm while methods state 15X55 nm; TEM values used for length and width. Rod synthesis only cited, no recipe."
+}

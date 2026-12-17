@@ -1,1 +1,14 @@
 .env
+GROQ_API_KEY.env
+# downloaded full texts (copyright of their publishers; not redistributed)
+experiments/fulltext/
+experiments/fulltext_pdf/
+experiments/fulltext_drug/
+
+# verbatim excerpts of published papers, fed to the extractor (publisher copyright; regenerate
+# with experiments/llm_extraction/prepare_inputs.py and prepare_drug_inputs.py)
+experiments/llm_extraction/inputs/
+experiments/llm_extraction/drug_inputs/
+
+# third-party datasets: redistribute per their own terms, see experiments/external_data/SOURCES.md
+experiments/external_data/*.xlsx

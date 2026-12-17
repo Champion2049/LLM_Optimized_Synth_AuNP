@@ -1,0 +1,144 @@
+{
+ "doi": "10.1039/C4FD00199K",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB/NaBH4 seed solution for rod growth",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 2.5,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2.5 ml HAuCl4·3H2O (0.001 M) and 0.6 ml ice-cold NaBH4 (0.01 M) were added into 7.5 ml cetyltrimethylammonium bromide (CTAB) (0.1 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2.5 ml HAuCl4·3H2O (0.001 M) and 0.6 ml ice-cold NaBH4 (0.01 M) were added into 7.5 ml cetyltrimethylammonium bromide (CTAB) (0.1 M)"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 7.5,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2.5 ml HAuCl4·3H2O (0.001 M) and 0.6 ml ice-cold NaBH4 (0.01 M) were added into 7.5 ml cetyltrimethylammonium bromide (CTAB) (0.1 M)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB/BDAC growth solution with AgNO3 and ascorbic acid, seeds injected",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "surfactant",
+     "name": "BDAC",
+     "volume_mL": null,
+     "concentration_mM": 150,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "adding 0.15 M BDAC, 25 ml HAuCl4·3H2O (0.001 M), 1 ml AgNO3 (0.004 M) and 350 µl Ascorbic Acid (0.778 M) to 25 ml CTAB solution (0.1 M)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 25,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "adding 0.15 M BDAC, 25 ml HAuCl4·3H2O (0.001 M), 1 ml AgNO3 (0.004 M) and 350 µl Ascorbic Acid (0.778 M) to 25 ml CTAB solution (0.1 M)"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 1,
+     "concentration_mM": 4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "adding 0.15 M BDAC, 25 ml HAuCl4·3H2O (0.001 M), 1 ml AgNO3 (0.004 M) and 350 µl Ascorbic Acid (0.778 M) to 25 ml CTAB solution (0.1 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.35,
+     "concentration_mM": 778,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "adding 0.15 M BDAC, 25 ml HAuCl4·3H2O (0.001 M), 1 ml AgNO3 (0.004 M) and 350 µl Ascorbic Acid (0.778 M) to 25 ml CTAB solution (0.1 M)"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 25,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "adding 0.15 M BDAC, 25 ml HAuCl4·3H2O (0.001 M), 1 ml AgNO3 (0.004 M) and 350 µl Ascorbic Acid (0.778 M) to 25 ml CTAB solution (0.1 M)"
+    },
+    {
+     "role": "seed",
+     "name": "seed solution (S1)",
+     "volume_mL": 0.08,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Then 80 µl seed solution (2 hours after preparation) was injected into growth solution to grow gold nanorods."
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 850,
+     "evidence": "The absorption spectrum shows a longitudinal plasmon mode centered at around 850 nm and a weak transverse plasmon mode at 550 nm."
+    }
+   },
+   "post_synthesis_modification": "CTAB replaced by mercaptohexanoic acid, then hairpin DNA functionalization"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Input file has no methods section header; recipe taken from the excerpt sentences. SPR value is the longitudinal mode. No size or temperature given."
+}

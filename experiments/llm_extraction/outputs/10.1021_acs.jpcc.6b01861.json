@@ -1,0 +1,208 @@
+{
+ "doi": "10.1021/acs.jpcc.6b01861",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "hollow gold nanospheres by galvanic replacement of sacrificial cobalt template",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate dihydrate",
+     "volume_mL": 0.6,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "600 L of 0.1 M sodium citrate dihydrate and 100 L of 0.4 M cobalt chloride were added to 100 mL of DI water"
+    },
+    {
+     "role": "other",
+     "name": "cobalt chloride (template)",
+     "volume_mL": 0.1,
+     "concentration_mM": 400,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "600 L of 0.1 M sodium citrate dihydrate and 100 L of 0.4 M cobalt chloride were added to 100 mL of DI water"
+    },
+    {
+     "role": "solvent",
+     "name": "DI water",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "600 L of 0.1 M sodium citrate dihydrate and 100 L of 0.4 M cobalt chloride were added to 100 mL of DI water"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "volume_mL": 0.1,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 L of 0.1 M sodium borohydride dissolved in degassed water was added and allowed to react for 30 min"
+    },
+    {
+     "role": "gold",
+     "name": "gold (III) chloride trihydrate",
+     "volume_mL": 0.125,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "125 L of 0.1 M gold (III) chloride trihydrate was added to 50 mL of degassed water and added to the cobalt nanoparticles"
+    },
+    {
+     "role": "solvent",
+     "name": "degassed water (for gold solution)",
+     "volume_mL": 50,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "125 L of 0.1 M gold (III) chloride trihydrate was added to 50 mL of degassed water and added to the cobalt nanoparticles"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 58,
+     "sd": null,
+     "evidence": "The two primary particles used in the experiments demonstrated here are 58 nm for HGN 670 and 64 nm for HGN 760 (see Table S1)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 670,
+     "evidence": "The procedure described above produces HGNs with LSPR of ca. 670 nm."
+    }
+   },
+   "post_synthesis_modification": "thiolated ssDNA conjugation, hybridized with FAM-tagged complementary strand"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "hollow gold nanospheres, cobalt template, less citrate and gold (HGN 760)",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate dihydrate",
+     "volume_mL": 0.4,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "400 L of 0.1 M sodium citrate dihydrate and 65 L of 0.1 M gold (III) chloride trihydrate were used"
+    },
+    {
+     "role": "gold",
+     "name": "gold (III) chloride trihydrate",
+     "volume_mL": 0.065,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "400 L of 0.1 M sodium citrate dihydrate and 65 L of 0.1 M gold (III) chloride trihydrate were used"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 64,
+     "sd": null,
+     "evidence": "The two primary particles used in the experiments demonstrated here are 58 nm for HGN 670 and 64 nm for HGN 760 (see Table S1)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 760,
+     "evidence": "we use hollow gold nanospheres (HGNs) with LSPRs of 670 nm and 760 nm"
+    }
+   },
+   "post_synthesis_modification": "thiolated ssDNA conjugation, hybridized with FAM-tagged complementary strand"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "standard citrate reduction of tetrachloroaurate at boil",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "sodium tetrachloroaurate (III) hydrate",
+     "volume_mL": 1,
+     "concentration_mM": 150,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "First, 1 mL of 0.15 m sodium tetrachloroaurate (III) hydrate was added to 500 mL water and heated to a boil."
+    },
+    {
+     "role": "solvent",
+     "name": "water",
+     "volume_mL": 500,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "First, 1 mL of 0.15 m sodium tetrachloroaurate (III) hydrate was added to 500 mL water and heated to a boil."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate dihydrate",
+     "volume_mL": 7.5,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Then, 7.5 mL of 0.025 M sodium citrate dihydrate was added and left to react while heating for 15 min."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "First, 1 mL of 0.15 m sodium tetrachloroaurate (III) hydrate was added to 500 mL water and heated to a boil."
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "Then, 7.5 mL of 0.025 M sodium citrate dihydrate was added and left to react while heating for 15 min."
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 30,
+     "sd": null,
+     "evidence": "Gold nanoparticles (~30nm) were fabricated using a standard citrate-reduction reaction."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "thiolated ssDNA conjugation, hybridized with FAM-tagged complementary strand"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Volume units in the source text appear as a private-use glyph (U+F06D) followed by L, read here as microlitres and converted to mL (e.g. 600 uL = 0.6 mL); evidence keeps the original glyph. HGN synthesis is multi-stage (30 min reduction, 10 min galvanic reaction, 45 min air), so time_min is null. HGN sizes (58 and 64 nm) come from a sentence that does not name the measurement method (Table S1, possibly zetasizer or SEM). The gold salt concentration for S3 is written '0.15 m' in the text and is recorded as 150 mM as given; it may be a typo. Hollow structure noted; shape recorded as sphere because the text says nanospheres."
+}

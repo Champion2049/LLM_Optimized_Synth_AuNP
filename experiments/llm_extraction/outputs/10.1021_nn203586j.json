@@ -1,0 +1,55 @@
+{
+  "doi": "10.1021/nn203586j",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/KBH4 seed solution for rod growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 10, "concentration_mM": 0.1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "to 10 mL of a solution containing HAuCl4 (0.1 mM) and C16TABr (25 mM)"},
+        {"role": "surfactant", "name": "C16TABr", "volume_mL": 10, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "to 10 mL of a solution containing HAuCl4 (0.1 mM) and C16TABr (25 mM)"},
+        {"role": "reducer", "name": "KBH4 (ice-cold)", "volume_mL": 0.5, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "adding 0.5 mL of ice-cold 0.01 M potassium borohydride"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "The seed solution was aged for one hour at 30ºC."},
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB growth solution with Ag+ and ascorbic acid, seeded",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "C16TABr", "volume_mL": 10, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "growth solutions (each of 10 mL volume) with the following concentrations were prepared: 0.1 M C16TABr, 0.5 mM tetrachloroauric acid (HAuCl4)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 10, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "growth solutions (each of 10 mL volume) with the following concentrations were prepared: 0.1 M C16TABr, 0.5 mM tetrachloroauric acid (HAuCl4)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "x mM ascorbic acid (where x varied from 0.4 to 1.0)"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "and 50, 70 or 100 µM silver nitrate (AgNO3)"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.01, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Growth was initiated by addition of 10 µL of the seed solution"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "the mixture was maintained at 30ºC for the duration of the reaction"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 680, "evidence": "produce a colloid with a final absorption peak at about 680 nm"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Ascorbic acid concentration (0.4-1.0 mM) and AgNO3 (50, 70 or 100 uM) varied between samples; no per-sample products given, so those concentrations are null. Ascorbic acid and AgNO3 volumes are the full 10 mL growth-solution volume (concentrations given for the whole solution), so volume_mL of those entries is the solution volume. The 680 nm peak is for the standard technique used for cryo-TEM, longitudinal band implied but not stated."
+}

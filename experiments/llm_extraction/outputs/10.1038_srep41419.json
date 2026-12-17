@@ -1,0 +1,101 @@
+{
+ "doi": "10.1038/srep41419",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate injected into heated HAuCl4, boiling 20 min",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of 2.5 × 10−4 M HAuCl4 aqueous solution was heated to 120 °C under vigorous stirring"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of 1% sodium citrate aqueous solution was injected rapidly into the gold solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 120,
+    "evidence": "100 mL of 2.5 × 10−4 M HAuCl4 aqueous solution was heated to 120 °C under vigorous stirring"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "Upon continuous boiling for 20 min, the color of the boiled solution changed to ruby red"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 18,
+     "sd": null,
+     "evidence": "Au NPs with an average diameter of 18 nm were prepared according to our previous reports"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "galvanic replacement of Ag NPs with HAuCl4 giving hollow Au-Ag particles",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "after the addition of different volumes of 0.01 M HAuCl4 from 0, 12, 24, 36, 48 to 50 μL"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAC",
+     "volume_mL": null,
+     "concentration_mM": 80,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "resuspended into equal amount of CTAC solution (80 mM)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "other",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "MUA ligand exchange, then antibody conjugation"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "S2 is hollow Ag-Au (silver template, gold only as replacement metal); HAuCl4 volumes 12, 24, 36, 48, 50 uL added to 5 mL CTAC-capped Ag NP solution, giving a series of samples, not split. The 30 C step is CTAC capping of Ag NPs, not the replacement reaction. Silver NP synthesis ignored. No size given for hollow particles; 410 to 657 nm absorption peak range across the series."
+}

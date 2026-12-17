@@ -1,0 +1,59 @@
+{
+  "doi": "10.1063/1.2177366",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB seed solution used to grow rods in CTAB/HAuCl4/AgNO3/ascorbic acid growth solution",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4 (seed solution)", "volume_mL": 2, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Firstly, a 2 ml aqueous solution containing 5 x 10-4 M HAuCl4 and 0.1M cetyltrimethylammonium bromide (CTAB) was prepared in a conical flask."},
+        {"role": "gold", "name": "HAuCl4 (seed solution)", "volume_mL": null, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Firstly, a 2 ml aqueous solution containing 5 x 10-4 M HAuCl4 and 0.1M cetyltrimethylammonium bromide (CTAB) was prepared in a conical flask."},
+        {"role": "surfactant", "name": "CTAB (seed solution)", "volume_mL": null, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Firstly, a 2 ml aqueous solution containing 5 x 10-4 M HAuCl4 and 0.1M cetyltrimethylammonium bromide (CTAB) was prepared in a conical flask."}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "growth solution with CTAB, AgNO3 and ascorbic acid, seeded",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Secondly, 5 ml 1 x 10-3 M HAuCl4 and 5 ml 0.2 M cetyltrimethylammonium bromide (CTAB) were mixed together in a clean beaker."},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Secondly, 5 ml 1 x 10-3 M HAuCl4 and 5 ml 0.2 M cetyltrimethylammonium bromide (CTAB) were mixed together in a clean beaker."},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.25, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Then, 0.25 ml 0.004M AgNO3 solution and 0.065 ml of 0.0788 M fresh ascorbic acid solution were added into the solution in turn."},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.065, "concentration_mM": 78.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Then, 0.25 ml 0.004M AgNO3 solution and 0.065 ml of 0.0788 M fresh ascorbic acid solution were added into the solution in turn."},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.02, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Finally, 0.020 ml of the seed solution was added."}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 800, "evidence": "the second SPR peak at 800 nm is due to the length area of the Au NRs which gives rise to the longitudinal mode of SPR with a higher peak."}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Only an average aspect ratio of 3.85 is given, no length or width. Transverse SPR peak at 520 nm. Text excerpt has no Methods section; recipe taken from the sentence list."
+}

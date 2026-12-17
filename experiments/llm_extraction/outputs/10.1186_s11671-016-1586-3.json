@@ -1,0 +1,62 @@
+{
+ "doi": "10.1186/s11671-016-1586-3",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "gold chloride boiled under reflux and reduced with sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "gold chloride hydrate",
+     "volume_mL": 800,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.02,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Briefly, 0.02 % gold chloride hydrate solution (800 ml) was boiled to 100 °C under a reflux condenser, and 2 % sodium citrate solution (15 ml) was added into the gold chloride hydrate solution."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 15,
+     "concentration_mM": null,
+     "concentration_pct_wv": 2,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Briefly, 0.02 % gold chloride hydrate solution (800 ml) was boiled to 100 °C under a reflux condenser, and 2 % sodium citrate solution (15 ml) was added into the gold chloride hydrate solution."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "Briefly, 0.02 % gold chloride hydrate solution (800 ml) was boiled to 100 °C under a reflux condenser, and 2 % sodium citrate solution (15 ml) was added into the gold chloride hydrate solution."
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "The temperature was held for 15 min and then allowed to cool gradually to room temperature."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 30,
+     "sd": null,
+     "evidence": "Spherical AuNPs, 30 nm in diameter, were successfully conjugated with S- β-CD."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 525,
+     "evidence": "The maximum absorbance of the control AuNPs group was found to occur at 525 nm."
+    }
+   },
+   "post_synthesis_modification": "thiolated beta-cyclodextrin (S-β-CD) conjugation, then baicalin loading"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Baicalin (BC) was loaded onto AuNP-S-β-CD (50 uM BC with 50 uM AuNP-S-β-CD, sonicated 5 min), but no numeric loading value is given in the excerpt, so no drug-loading entry. Percentages 0.02 % and 2 % recorded as concentration_pct_wv. The 30 nm diameter is stated for AuNPs conjugated with S-β-CD."
+}

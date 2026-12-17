@@ -1,0 +1,263 @@
+{
+  "extraction_counts": {
+    "Brust-Schiffrin: usable": 46,
+    "Seed-Mediated: usable": 994,
+    "Seed-Mediated: no usable size": 194,
+    "gold, route ambiguous or outside the four": 1273,
+    "Turkevich: usable": 1433,
+    "Polyol: no usable size": 6,
+    "not a gold synthesis": 773,
+    "Turkevich: no usable size": 415,
+    "Polyol: usable": 11,
+    "Brust-Schiffrin: no usable size": 9
+  },
+  "routes": {
+    "Turkevich": {
+      "n_usable": 1433,
+      "n_in_domain": 51,
+      "real_median_nm": 16.0,
+      "real_iqr_nm": [
+        12.5,
+        27.5
+      ],
+      "synthetic_median_nm": 21.3
+    },
+    "Seed-Mediated": {
+      "n_usable": 994,
+      "n_in_domain": 129,
+      "real_median_nm": 20.0,
+      "real_iqr_nm": [
+        10.0,
+        38.3
+      ],
+      "synthetic_median_nm": 42.7
+    },
+    "Brust-Schiffrin": {
+      "n_usable": 46,
+      "n_in_domain": 2,
+      "real_median_nm": 4.5,
+      "real_iqr_nm": [
+        3.0,
+        9.8
+      ],
+      "synthetic_median_nm": 2.0
+    },
+    "Polyol": {
+      "n_usable": 11,
+      "n_in_domain": 2,
+      "real_median_nm": 32.5,
+      "real_iqr_nm": [
+        21.5,
+        61.0
+      ],
+      "synthetic_median_nm": 96.6
+    }
+  },
+  "subsets": {
+    "in_domain": {
+      "Keras hybrid": {
+        "n": 184,
+        "mae": 24.16,
+        "median_abs_error": 21.51,
+        "r2": -0.318,
+        "spearman": 0.004,
+        "spearman_within_route": [
+          [
+            "Seed-Mediated",
+            129,
+            -0.113
+          ],
+          [
+            "Turkevich",
+            51,
+            0.053
+          ]
+        ]
+      },
+      "XGBoost": {
+        "n": 184,
+        "mae": 24.18,
+        "median_abs_error": 21.36,
+        "r2": -0.322,
+        "spearman": 0.015,
+        "spearman_within_route": [
+          [
+            "Seed-Mediated",
+            129,
+            -0.099
+          ],
+          [
+            "Turkevich",
+            51,
+            0.119
+          ]
+        ]
+      },
+      "Lookup (synthetic route mean)": {
+        "n": 184,
+        "mae": 23.58,
+        "median_abs_error": 20.9,
+        "r2": -0.267,
+        "spearman": 0.066,
+        "spearman_within_route": [
+          [
+            "Seed-Mediated",
+            129,
+            NaN
+          ],
+          [
+            "Turkevich",
+            51,
+            NaN
+          ]
+        ]
+      },
+      "Global mean": {
+        "n": 184,
+        "mae": 25.19,
+        "median_abs_error": 24.39,
+        "r2": -0.172,
+        "spearman": NaN,
+        "spearman_within_route": []
+      }
+    },
+    "all_usable_clipped": {
+      "Keras hybrid": {
+        "n": 2484,
+        "mae": 20.46,
+        "median_abs_error": 14.32,
+        "r2": -0.105,
+        "spearman": 0.073,
+        "spearman_within_route": [
+          [
+            "Brust-Schiffrin",
+            46,
+            0.11
+          ],
+          [
+            "Polyol",
+            11,
+            0.532
+          ],
+          [
+            "Seed-Mediated",
+            994,
+            -0.003
+          ],
+          [
+            "Turkevich",
+            1433,
+            -0.041
+          ]
+        ]
+      },
+      "XGBoost": {
+        "n": 2484,
+        "mae": 20.23,
+        "median_abs_error": 14.19,
+        "r2": -0.108,
+        "spearman": 0.068,
+        "spearman_within_route": [
+          [
+            "Brust-Schiffrin",
+            46,
+            0.065
+          ],
+          [
+            "Polyol",
+            11,
+            -0.432
+          ],
+          [
+            "Seed-Mediated",
+            994,
+            0.018
+          ],
+          [
+            "Turkevich",
+            1433,
+            -0.046
+          ]
+        ]
+      },
+      "Lookup (synthetic route mean)": {
+        "n": 2484,
+        "mae": 19.73,
+        "median_abs_error": 12.72,
+        "r2": -0.1,
+        "spearman": 0.099,
+        "spearman_within_route": [
+          [
+            "Brust-Schiffrin",
+            46,
+            NaN
+          ],
+          [
+            "Polyol",
+            11,
+            NaN
+          ],
+          [
+            "Turkevich",
+            1433,
+            NaN
+          ]
+        ]
+      },
+      "Global mean": {
+        "n": 2484,
+        "mae": 25.78,
+        "median_abs_error": 25.64,
+        "r2": -0.224,
+        "spearman": NaN,
+        "spearman_within_route": [
+          [
+            "Brust-Schiffrin",
+            46,
+            NaN
+          ],
+          [
+            "Polyol",
+            11,
+            NaN
+          ],
+          [
+            "Turkevich",
+            1433,
+            NaN
+          ]
+        ]
+      }
+    }
+  },
+  "direction_check": {
+    "Turkevich": {
+      "n": 51,
+      "assumed_sign_temperature": -1,
+      "assumed_sign_time": 1,
+      "rho_temperature": -0.176,
+      "p_temperature": 0.2163,
+      "rho_time": -0.222,
+      "p_time": 0.1178
+    },
+    "Seed-Mediated": {
+      "n": 129,
+      "assumed_sign_temperature": -1,
+      "assumed_sign_time": 1,
+      "rho_temperature": -0.081,
+      "p_temperature": 0.3619,
+      "rho_time": -0.12,
+      "p_time": 0.1756
+    },
+    "Brust-Schiffrin": {
+      "n": 2,
+      "assumed_sign_temperature": 1,
+      "assumed_sign_time": 1
+    },
+    "Polyol": {
+      "n": 2,
+      "assumed_sign_temperature": -1,
+      "assumed_sign_time": 1
+    }
+  }
+}

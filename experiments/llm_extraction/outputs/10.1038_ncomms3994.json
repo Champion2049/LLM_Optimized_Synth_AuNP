@@ -1,0 +1,45 @@
+{
+  "doi": "10.1038/ncomms3994",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "HAuCl4 reduced by trisodium citrate in hot bath",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Ten milligrams of HAuCl4"},
+        {"role": "solvent", "name": "triple distilled water", "volume_mL": 100, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "dissolved in 100 ml of triple distilled water"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 2.5, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "2.5 ml of 1 wt% trisodium citrate"}
+      ],
+      "temperature_C": {"value": 95, "evidence": "the mixture was heated to 95"},
+      "time_min": {"value": 20, "evidence": "After 20 min of incubation"},
+      "pH": null,
+      "product": {"shape": "sphere", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "commercial",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "purchased CTAB-capped Au nanorods",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 113, "sd": null, "evidence": "25 nm in diameter and 113 nm in length"},
+        "rod_width_nm": {"value": 25, "sd": null, "evidence": "25 nm in diameter and 113 nm in length"},
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "HAuCl4 mass stated as 'Ten milligrams' (words, no digit) so left null. Ag nanoparticle and Ag nanorod syntheses ignored. Temperature unit symbol missing from extracted text."
+}

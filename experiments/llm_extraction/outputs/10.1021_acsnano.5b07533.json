@@ -1,0 +1,417 @@
+{
+ "doi": "10.1021/acsnano.5b07533",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "borohydride reduction in presence of citrate (Jana protocol)",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 20,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A 20 mL aqueous solution containing 0.25 mM sodium citrate and 0.25 mM HAuCl4 solution was prepared"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 20,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A 20 mL aqueous solution containing 0.25 mM sodium citrate and 0.25 mM HAuCl4 solution was prepared"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Then, 0.6 mL of a 0.1 M freshly prepared NaBH4 solution was injected in one shot under vigorous stirring."
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5,
+     "sd": null,
+     "evidence": "Quasi-spherical citrate-stabilized AuNPs with an average particle size of ∼5 nm were synthesized"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of boiling HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1.75,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.75 mL of a 0.1 M HAuCl4 solution was added to 750 mL of Milli-Q water"
+    },
+    {
+     "role": "solvent",
+     "name": "Milli-Q water",
+     "volume_mL": 750,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.75 mL of a 0.1 M HAuCl4 solution was added to 750 mL of Milli-Q water"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 18,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Then, 18 mL of a 1 wt % sodium citrate solution was injected to the solution under vigorous stirring."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "and the solution was heated to boiling"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 16,
+     "sd": 2,
+     "evidence": "employing building blocks such as 16 ± 2 nm satellite NPs"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 519,
+     "evidence": "The satellite NPs reveal their localized surface plasmon resonance (LSPR) at 519 nm for citrate-coated NPs"
+    }
+   },
+   "post_synthesis_modification": "BSA coating by ligand exchange"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "CTAB-capped Au cluster seeds by NaBH4 reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.3,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "300 μL of a freshly prepared aqueous solution of NaBH4 (10 mM) was added to 4.7 mL of an aqueous solution containing HAuCl4 (0.25 mM) and CTAB (100 mM)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 4.7,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "300 μL of a freshly prepared aqueous solution of NaBH4 (10 mM) was added to 4.7 mL of an aqueous solution containing HAuCl4 (0.25 mM) and CTAB (100 mM)"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 4.7,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "300 μL of a freshly prepared aqueous solution of NaBH4 (10 mM) was added to 4.7 mL of an aqueous solution containing HAuCl4 (0.25 mM) and CTAB (100 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 45,
+    "evidence": "the CTAB-capped Au cluster seeds were aged for 20 min at 45 °C"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "CTAC/ascorbic acid growth on CTAB-capped cluster seeds",
+   "uses_seed_from": "S3",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 40,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "40 mL of a 0.5 mM HAuCl4 solution was added in one shot to a solution containing 40 mL of CTAC (200 mM), 3 mL of AA (1 M), and 460 μL of the aged CTAB-capped Au cluster seeds"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAC",
+     "volume_mL": 40,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "40 mL of a 0.5 mM HAuCl4 solution was added in one shot to a solution containing 40 mL of CTAC (200 mM), 3 mL of AA (1 M), and 460 μL of the aged CTAB-capped Au cluster seeds"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 3,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "40 mL of a 0.5 mM HAuCl4 solution was added in one shot to a solution containing 40 mL of CTAC (200 mM), 3 mL of AA (1 M), and 460 μL of the aged CTAB-capped Au cluster seeds"
+    },
+    {
+     "role": "seed",
+     "name": "aged CTAB-capped Au cluster seeds (S3)",
+     "volume_mL": 0.46,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "40 mL of a 0.5 mM HAuCl4 solution was added in one shot to a solution containing 40 mL of CTAC (200 mM), 3 mL of AA (1 M), and 460 μL of the aged CTAB-capped Au cluster seeds"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 15,
+    "evidence": "After 15 min, the resulting ∼10 nm Au seeds were centrifuged at 15 500 rcf for 20 min and washed with water."
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 10,
+     "sd": null,
+     "evidence": "After 15 min, the resulting ∼10 nm Au seeds were centrifuged at 15 500 rcf for 20 min and washed with water."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S5",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "second CTAC/ascorbic acid growth step on 10 nm seeds",
+   "uses_seed_from": "S4",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4 in CTAC",
+     "volume_mL": 200,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 mL of a 1 mM HAuCl4 in 50 mM CTAC solution was added dropwise (0.5 mL/min) to a solution containing 200 mL of CTAC (50 mM), 260 μL of AA (1 M), and 5 mL of the 10 nm Au seeds"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAC",
+     "volume_mL": 200,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 mL of a 1 mM HAuCl4 in 50 mM CTAC solution was added dropwise (0.5 mL/min) to a solution containing 200 mL of CTAC (50 mM), 260 μL of AA (1 M), and 5 mL of the 10 nm Au seeds"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.26,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 mL of a 1 mM HAuCl4 in 50 mM CTAC solution was added dropwise (0.5 mL/min) to a solution containing 200 mL of CTAC (50 mM), 260 μL of AA (1 M), and 5 mL of the 10 nm Au seeds"
+    },
+    {
+     "role": "seed",
+     "name": "10 nm Au seeds (S4)",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 mL of a 1 mM HAuCl4 in 50 mM CTAC solution was added dropwise (0.5 mL/min) to a solution containing 200 mL of CTAC (50 mM), 260 μL of AA (1 M), and 5 mL of the 10 nm Au seeds"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 15,
+    "evidence": "After 15 min, the resulting 32 nm Au NPs were centrifuged at 12 000 rcf for 20 min and washed with water."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 32,
+     "sd": null,
+     "evidence": "After 15 min, the resulting 32 nm Au NPs were centrifuged at 12 000 rcf for 20 min and washed with water."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S6",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction at 100 C giving seeds for Puntes seeded growth",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 150,
+     "concentration_mM": 2.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "150 mL of a 2.2 mM aqueous solution of sodium citrate was heated in an oil bath for 15 min under reflux"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "At 100 °C, 1 mL of a 25 mM HAuCl4 solution was immediately injected"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "At 100 °C, 1 mL of a 25 mM HAuCl4 solution was immediately injected"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S7",
+   "source": "cited",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "citrate seeded growth of Puntes et al., 9 growth steps, details cited",
+   "uses_seed_from": "S6",
+   "reagents": [],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 71,
+     "sd": null,
+     "evidence": "with an average particle size of ∼71 and ∼84 nm were synthesized"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S8",
+   "source": "cited",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "citrate seeded growth of Puntes et al., 10 growth steps, details cited",
+   "uses_seed_from": "S6",
+   "reagents": [],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 84,
+     "sd": 8,
+     "evidence": "84 ± 8 nm core NPs"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 552,
+     "evidence": "The designated Au core particles with an LSPR at 552 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "S3 timing: 2 min stirring then aging 20 min at 45 C, so time_min left null. S4 and S5 reagent volumes are given as stated; S4 time 15 min. S7 and S8: growth steps (9 and 10 consecutive steps) are only cited, successive addition details not given; S7 and S8 seed is the 100 C citrate synthesis S6. 84 nm LSPR 552 nm is for the citrate-stabilized core (Au84). Silver NP synthesis (21 nm AgNPs) ignored. Quasi-spherical mapped to sphere."
+}

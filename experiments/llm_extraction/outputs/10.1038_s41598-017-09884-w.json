@@ -1,0 +1,37 @@
+{
+  "doi": "10.1038/s41598-017-09884-w",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "borohydride seed, then AgNO3/ascorbic acid growth in CTAB",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB (seed)", "volume_mL": 2.5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "cetyltrimethylammonium bromide (CTAB) (2.5 mL, 0.20 M) with 2.5 mL of 1 mM HAuCl4"},
+        {"role": "gold", "name": "HAuCl4 (seed)", "volume_mL": 2.5, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "cetyltrimethylammonium bromide (CTAB) (2.5 mL, 0.20 M) with 2.5 mL of 1 mM HAuCl4"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "To this solution, 0.60 mL of 0.010 M NaBH4 was added"},
+        {"role": "surfactant", "name": "CTAB (growth)", "volume_mL": 50, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "CTAB (50 mL, 0.2 M) was added to 2.5 mL of 4 mM AgNO3"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 2.5, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "CTAB (50 mL, 0.2 M) was added to 2.5 mL of 4 mM AgNO3"},
+        {"role": "gold", "name": "HAuCl4 (growth)", "volume_mL": 50, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "followed by addition of 50.0 mL of 1 mM HAuCl4 to the solution"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.7, "concentration_mM": 78, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "followed by addition of 700 µL of 0.078 M Ascorbic acid"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.12, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Finally, 120 µL of the seed solution was added to the growth solution"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 300, "evidence": "These nanorods were aged for 5 h to ensure full growth"},
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 50, "sd": null, "evidence": "revealed the length of the rods as ~50 nm and the width as ~20 nm"},
+        "rod_width_nm": {"value": 20, "sd": null, "evidence": "revealed the length of the rods as ~50 nm and the width as ~20 nm"},
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "CTAB removed by centrifugation, redispersed in water"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Seed and growth steps are combined in one synthesis record (seed recipe given as seed reagents). Protein titration (ubiquitin, p50-NTD) is not drug loading."
+}

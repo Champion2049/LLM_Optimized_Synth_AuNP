@@ -1,0 +1,85 @@
+{
+  "doi": "10.1039/c4cp04757e",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "CTAB/NaBH4 seed mixture, first step of two-step sphere synthesis",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "5 mL of 0.2 M CTAB and 5 mL of 0.5 mM HAuCl4 aqueous solutions were mixed at 25 °C"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "5 mL of 0.2 M CTAB and 5 mL of 0.5 mM HAuCl4 aqueous solutions were mixed at 25 °C"},
+        {"role": "reducer", "name": "NaBH4 (ice-cold)", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "quick injection of 0.6 mL of 0.01 M ice-cold NaBH4 aqueous solution"}
+      ],
+      "temperature_C": {"value": 25, "evidence": "5 mL of 0.2 M CTAB and 5 mL of 0.5 mM HAuCl4 aqueous solutions were mixed at 25 °C"},
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "second step: S1 mixture grown with HAuCl4, CTAB and ethanolamine",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "seed", "name": "S1 mixture", "volume_mL": 0.5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.5 mL of the afore-mentioned mixture was mixed with 50 mg of CTAB, 0.05 mL of ethanolamine, 2 mL of 2.3 mM HAuCl4 and 5 mL of DI water"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 50,
+         "evidence": "0.5 mL of the afore-mentioned mixture was mixed with 50 mg of CTAB, 0.05 mL of ethanolamine, 2 mL of 2.3 mM HAuCl4 and 5 mL of DI water"},
+        {"role": "reducer", "name": "ethanolamine", "volume_mL": 0.05, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.5 mL of the afore-mentioned mixture was mixed with 50 mg of CTAB, 0.05 mL of ethanolamine, 2 mL of 2.3 mM HAuCl4 and 5 mL of DI water"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 2, "concentration_mM": 2.3, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.5 mL of the afore-mentioned mixture was mixed with 50 mg of CTAB, 0.05 mL of ethanolamine, 2 mL of 2.3 mM HAuCl4 and 5 mL of DI water"},
+        {"role": "solvent", "name": "DI water", "volume_mL": 5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.5 mL of the afore-mentioned mixture was mixed with 50 mg of CTAB, 0.05 mL of ethanolamine, 2 mL of 2.3 mM HAuCl4 and 5 mL of DI water"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 19, "sd": null, "evidence": "Au nanospheres of 19 nm in size"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 523, "evidence": "spherical Au seeds at 523 nm"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "seed-mediated Au nanostars with ethanolamine as capping and reducing agent in CTAB",
+      "uses_seed_from": "S2",
+      "reagents": [
+        {"role": "seed", "name": "19-nm Au nanosphere solution", "volume_mL": 0.1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.1 mL of 19-nm Au nanosphere solution was mixed with 50 mg of CTAB, 0.05 mL of ethanolamine and 1 mL of 2.3 mM HAuCl4 solution"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 50,
+         "evidence": "0.1 mL of 19-nm Au nanosphere solution was mixed with 50 mg of CTAB, 0.05 mL of ethanolamine and 1 mL of 2.3 mM HAuCl4 solution"},
+        {"role": "reducer", "name": "ethanolamine", "volume_mL": 0.05, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.1 mL of 19-nm Au nanosphere solution was mixed with 50 mg of CTAB, 0.05 mL of ethanolamine and 1 mL of 2.3 mM HAuCl4 solution"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 2.3, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.1 mL of 19-nm Au nanosphere solution was mixed with 50 mg of CTAB, 0.05 mL of ethanolamine and 1 mL of 2.3 mM HAuCl4 solution"},
+        {"role": "solvent", "name": "DI water", "volume_mL": 5.95, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Additional 5.95 mL of DI water was added to keep the overall volume to 7.1 mL"}
+      ],
+      "temperature_C": {"value": 25, "evidence": "The mixture was stirred at 25 °C overnight to ensure the completion of the reaction"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "star",
+        "tem_diameter_nm": {"value": 90, "sd": null, "evidence": "uniform with a typical overall size of about 90 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 734, "evidence": "show a primary absorption peak at 734 nm"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Pd nanocube, CuPt nanocube and M@Au hybrid nanostar syntheses are not recorded (other materials / no separate recipe). S1 stirring is 2 min then 30 min still (multi-stage), and S2/S3 are 'overnight', so time_min is null. The 90 nm S3 size is the 'overall size' including branches; the core grows from 19 nm to 53 nm with 1.0 mL HAuCl4. The 523 nm band is for the spherical seeds. Variants with 0.2-1.0 mL HAuCl4 and different temperatures (35-80 C) exist but per-sample sizes are not fully given."
+}

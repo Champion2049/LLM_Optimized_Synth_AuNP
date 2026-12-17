@@ -597,12 +597,12 @@ def _reconcile_banner(success_prediction: Optional[bool], has_deviations: bool) 
         return "The model predicts a **successful** synthesis and every property is in range."
     # model predicts UNSUCCESSFUL
     if has_deviations:
-        return ("**Note —** the model predicts this synthesis is **unsuccessful**, consistent "
+        return ("**Note:** the model predicts this synthesis is **unsuccessful**, consistent "
                 "with the out-of-range properties addressed below.")
-    return ("**Note —** the model predicts this synthesis is **unsuccessful even though every "
+    return ("**Note:** the model predicts this synthesis is **unsuccessful even though every "
             "property is within range**. In-range values are necessary but not sufficient: the "
             "success classifier weighs parameter interactions the per-property ranges don't "
-            "capture. There is no single property to target — revisit the synthesis route and "
+            "capture. There is no single property to target, so revisit the synthesis route and "
             "conditions holistically rather than tuning one output.")
 
 
@@ -673,14 +673,14 @@ def build_recommendation_report(
         if rule:
             applied.append({"dev": dev, "rule": rule})
             idx = len(applied)
-            lines.append(f"{idx}. **{label}** — {_format_gap(dev)}.")
+            lines.append(f"{idx}. **{label}**: {_format_gap(dev)}.")
             lines.append(f"   - **Action:** {rule['recommendation']}")
             lines.append(f"   - **Why:** {rule['mechanism']}")
         else:
             unmatched.append(dev)
             human_dir = "too high" if dev["direction"] == TOO_HIGH else "too low"
             method_name = method or "unknown method"
-            lines.append(f"- **{label}** — {_format_gap(dev)}. "
+            lines.append(f"- **{label}**: {_format_gap(dev)}. "
                          f"_No pre-validated rule for ({method_name}, {label}, {human_dir}); "
                          f"flagged for chemist review._")
         lines.append("")
@@ -744,16 +744,16 @@ def _explanation_prompt(report: Dict[str, Any]) -> str:
     return (
         "You are an expert in gold-nanoparticle (AuNP) synthesis writing a clear, instructive "
         "explanation for a researcher who will run the experiment. Explain the findings below "
-        "properly — do not merely restate them.\n\n"
+        "properly rather than merely restating them.\n\n"
         f"CONTEXT\n- Synthesis route: {method}\n- Target application: {use_case}\n- {verdict}.\n\n"
-        f"FINDINGS AND APPROVED ACTIONS (authoritative — these are fixed):\n{facts_block}\n\n"
+        f"FINDINGS AND APPROVED ACTIONS (authoritative and fixed):\n{facts_block}\n\n"
         "WRITE the explanation with these sections:\n"
-        "1. **What these results mean** — 2-3 sentences interpreting the overall picture for the "
+        "1. **What these results mean**: 2-3 sentences interpreting the overall picture for the "
         "target application, referring to the success verdict.\n"
-        "2. **Each adjustment, explained** — for every approved action, a short paragraph that "
+        "2. **Each adjustment, explained**: for every approved action, a short paragraph that "
         "(a) deepens the approved mechanism using established AuNP synthesis chemistry, and "
         "(b) gives concrete, practical lab guidance on how to make the change and what to watch for.\n"
-        "3. **Sequencing** — if the actions reinforce or conflict, explain a sensible order to try them.\n\n"
+        "3. **Sequencing**: if the actions reinforce or conflict, explain a sensible order to try them.\n\n"
         "STRICT RULES:\n"
         "- Use ONLY the approved actions above. Do NOT invent new actions, reagents, numbers, or properties.\n"
         "- Each 'APPROVED MECHANISM' is authoritative; you may expand on it with standard textbook "
