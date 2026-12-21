@@ -1,0 +1,79 @@
+{
+ "doi": "10.1021/acsomega.1c00359",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Modified synthesis using TEMPO-CNCs and NaOH",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 50,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the stock solution (50 mL) of 1 mM HAuCl4 was prepared in an aqueous medium"
+    },
+    {
+     "role": "reducer",
+     "name": "NaOH",
+     "volume_mL": null,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the pH ∼7 of the mixture solution was adjusted by incorporating the required amounts of 1 M NaOH solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "TEMPO-CNC",
+     "volume_mL": 0.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the addition of 500 μL of TEMPO-CNC solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "heated up to 90 °C with vigorous stirring"
+   },
+   "time_min": null,
+   "pH": {
+    "value": 7,
+    "evidence": "the pH ∼7 of the mixture solution was adjusted"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 30,
+     "sd": null,
+     "evidence": "The size of the synthesized AuNPs was approximately 30 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 1841,
+     "evidence": "1841 ± 7.0 nm"
+    },
+    "zeta_mV": {
+     "value": -43.4,
+     "evidence": "-43.4 ± 7.5 mV"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "the TC-AuNP solution exhibited an absorption peak at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "TC coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis was performed with some modifications as previously reported. The hydrodynamic radius is significantly larger than the TEM diameter, likely due to the TC coating. The route is labeled as 'Other' because it uses TEMPO-CNCs and NaOH, which is not a standard route.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

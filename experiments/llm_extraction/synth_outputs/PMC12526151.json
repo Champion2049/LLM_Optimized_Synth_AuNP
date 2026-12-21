@@ -1,0 +1,22 @@
+{
+  "doi": "10.3390/ma18194470",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other", "route_reason": "reactive high-energy ball milling of HAuCl4 with 2-propynylamine in water",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.508, "mass_mg": null, "evidence": "0.508 mmol of chloroauric acid trihydrate (HAuCl4·3H2O) and 1.632 mmol of 2-propynylamine"},
+        {"role": "stabilizer", "name": "2-propynylamine", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 1.632, "mass_mg": null, "evidence": "0.508 mmol of chloroauric acid trihydrate (HAuCl4·3H2O) and 1.632 mmol of 2-propynylamine"},
+        {"role": "solvent", "name": "DI water", "volume_mL": 30, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "were added to 30 mL of DI water"}
+      ],
+      "temperature_C": {"value": 4, "evidence": "for 2.5 h in a cold room around 4 °C"},
+      "time_min": {"value": 150, "evidence": "for 2.5 h in a cold room around 4 °C"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 520, "evidence": "the pellet solution displaying a pronounced absorption band centered around 520 nm"}},
+      "post_synthesis_modification": "CuAAC click functionalization with biotin-PEG4-azide"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Input excerpt is truncated, so TEM sizes are not available. Time-control experiments (15-120 min) and control experiments (glass/zirconia vials, iron flakes, reflux) are not recorded as separate syntheses."
+}

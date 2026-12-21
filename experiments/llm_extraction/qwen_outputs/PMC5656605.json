@@ -1,0 +1,60 @@
+{
+ "doi": "10.1038/s41598-017-14580-w",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "based on a modification of Turkevich’s method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a 100 mL solution of 1 mM HAuCl4 was boiled under stirring and uniform temperature until the formation of bubbles was observed."
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 10,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of preheated trisodium citrate (38.8 mM) was quickly added to the boiling HAuCl4 solution."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "a 100 mL solution of 1 mM HAuCl4 was boiled under stirring and uniform temperature until the formation of bubbles was observed."
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "The solution was then heated for another 25 min. Then, 10 mL of preheated trisodium citrate (38.8 mM) was quickly added to the boiling HAuCl4 solution. The solution was heated for another 5 min before cooling down to room temperature."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10,
+     "sd": 2,
+     "evidence": "The size of AuNPs was characterized to be 10 ± 2 nm in diameter using transmission electron microscopy (TEM, FEI Technai T12)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of AuNPs and their conjugation with DNA probes, but no drug loading data was reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

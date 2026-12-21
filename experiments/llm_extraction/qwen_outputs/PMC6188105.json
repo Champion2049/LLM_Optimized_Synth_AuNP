@@ -1,0 +1,148 @@
+{
+ "doi": "10.2147/ijn.s170209",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated method using CTAB as surfactant",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 250,
+     "concentration_mM": 0.01,
+     "evidence": "250 µL 0.01 M HAuCl4 into 9.75 mL 0.1 M CTAB"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 600,
+     "concentration_mM": 0.01,
+     "evidence": "600 µL 0.01 M ice-cold NaBH4 was added immediately"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 9.75,
+     "concentration_mM": 0.1,
+     "evidence": "9.75 mL 0.1 M CTAB"
+    }
+   ],
+   "temperature_C": {
+    "value": 28,
+    "evidence": "incubated for 2 hours at 28°C–30°C"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "incubated for 2 hours at 28°C–30°C"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 16.6,
+     "evidence": "TEM images (Figure 1C), the prepared Au NRs are observed to be well-dispersed and stable with 72.2 nm length and 16.6 nm width"
+    },
+    "rod_length_nm": {
+     "value": 72.2,
+     "evidence": "TEM images (Figure 1C), the prepared Au NRs are observed to be well-dispersed and stable with 72.2 nm length and 16.6 nm width"
+    },
+    "spr_nm": {
+     "value": 853,
+     "evidence": "absorption spectrum of Au NRs shows two peaks at 510 nm (radial surface plasma resonance) and 853 nm (longitudinal surface plasma resonance [LSPR])"
+    },
+    "zeta_mV": {
+     "value": 42.4,
+     "evidence": "zeta potentials of Au NRs and rGO–COOH (Figure S1) were determined to be 42.4 ± 4.1 mV and -51.4 ± 4.5 mV, respectively"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated method using CTAB as surfactant",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2,
+     "concentration_mM": 0.01,
+     "evidence": "2 mL 0.01 M HAuCl4"
+    },
+    {
+     "role": "reagent",
+     "name": "AgNO3",
+     "volume_mL": 400,
+     "concentration_mM": 0.01,
+     "evidence": "400 µL 0.01 M AgNO3"
+    },
+    {
+     "role": "reagent",
+     "name": "HCl",
+     "volume_mL": 800,
+     "concentration_mM": 0.1,
+     "evidence": "800 µL 0.1 M HCl"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 40,
+     "concentration_mM": 0.1,
+     "evidence": "40 mL 0.1 M CTAB"
+    },
+    {
+     "role": "seed",
+     "name": "Au NR seed solution",
+     "volume_mL": 200,
+     "evidence": "200 µL gold seed solution was added when the growth solution became colorless"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "the system was stored at 30°C overnight"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "the system was stored at 30°C overnight"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 16.6,
+     "evidence": "TEM images (Figure 1C), the prepared Au NRs are observed to be well-dispersed and stable with 72.2 nm length and 16.6 nm width"
+    },
+    "rod_length_nm": {
+     "value": 72.2,
+     "evidence": "TEM images (Figure 1C), the prepared Au NRs are observed to be well-dispersed and stable with 72.2 nm length and 16.6 nm width"
+    },
+    "spr_nm": {
+     "value": 853,
+     "evidence": "absorption spectrum of Au NRs shows two peaks at 510 nm (radial surface plasma resonance) and 853 nm (longitudinal surface plasma resonance [LSPR])"
+    },
+    "zeta_mV": {
+     "value": 42.4,
+     "evidence": "zeta potentials of Au NRs and rGO–COOH (Figure S1) were determined to be 42.4 ± 4.1 mV and -51.4 ± 4.5 mV, respectively"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S3",
+   "metric": "loading_content_pct",
+   "definition_given": "100% according to the equation (1)",
+   "value": 100,
+   "particle_size_nm": 0.21,
+   "surface_chemistry": "adsorbed onto rGO–COOH by π–π stacking and electrostatic interaction",
+   "evidence": "no free DOX could be detected in the supernatant by UV-Vis spectrometer, meaning that the loading percentage of DOX on rGO–COOH can be calculated as 100% according to the equation (1). It could also be expressed as 0.21 mg/mg of DOX adsorbed by rGO–COOH"
+  }
+ ],
+ "notes": "The drug loading is reported as 100% based on the absence of free DOX in the supernatant. The Au NRs synthesis is split into seed and growth steps. The rGO–COOH is not a gold synthesis and is omitted from the syntheses list.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

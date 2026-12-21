@@ -1,0 +1,124 @@
+{
+ "doi": "10.1038/s41420-026-03023-z",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 250,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "250 mL of 1 mM HAuCl4·3H2O"
+    },
+    {
+     "role": "stabilizer",
+     "name": "blueberry extract",
+     "volume_mL": 25,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "25 mL aqueous solutions of the berry extracts"
+    }
+   ],
+   "temperature_C": {
+    "value": 85,
+    "evidence": "stirred for 1 h under a magnetic stirrer at 85 °C"
+   },
+   "time_min": {
+    "value": 70,
+    "evidence": "stirred for 1 h under a magnetic stirrer at 85 °C and another 5 min until a stable color was observed"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 78.6,
+     "sd": 0.16,
+     "evidence": "average particle diameter calculated from TEM images for BLU-A ... was 78.6 ± 0.16 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -25.9,
+     "evidence": "average values for BLA-A and BLU-A were determined to be −28.9 ± 1.71 mV and −25.9 ± 1.41 mV"
+    },
+    "spr_nm": {
+     "value": 547,
+     "evidence": "Au plasmon peaks at 527 and 547 nm for BLA-A and BLU-A nanoparticles, respectively"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 250,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "250 mL of 1 mM HAuCl4·3H2O"
+    },
+    {
+     "role": "stabilizer",
+     "name": "blackberry extract",
+     "volume_mL": 25,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "25 mL aqueous solutions of the berry extracts"
+    }
+   ],
+   "temperature_C": {
+    "value": 85,
+    "evidence": "stirred for 1 h under a magnetic stirrer at 85 °C"
+   },
+   "time_min": {
+    "value": 70,
+    "evidence": "stirred for 1 h under a magnetic stirrer at 85 °C and another 5 min until a stable color was observed"
+   },
+   "pH": null,
+   "product": {
+    "shape": "polydisperse",
+    "tem_diameter_nm": {
+     "value": 57.6,
+     "sd": 1.37,
+     "evidence": "average particle diameter calculated from TEM images for BLA-A ... was 57.6 ± 1.37 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -28.9,
+     "evidence": "average values for BLA-A and BLU-A were determined to be −28.9 ± 1.71 mV and −25.9 ± 1.41 mV"
+    },
+    "spr_nm": {
+     "value": 527,
+     "evidence": "Au plasmon peaks at 527 and 547 nm for BLA-A and BLU-A nanoparticles, respectively"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Two distinct syntheses (S1 and S2) were extracted for BLU-A and BLA-A nanoparticles, respectively, based on the different shapes and sizes reported in the TEM images. The text does not provide a clear recipe for the blueberry and blackberry extracts, so their role is assumed to be as stabilizers.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

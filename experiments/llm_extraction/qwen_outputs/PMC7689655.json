@@ -1,0 +1,69 @@
+{
+ "doi": "10.1042/bsr20200115",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "green synthesis using plant extract",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 ml of (10−3 M) HAuCl4 aqueous solution"
+    },
+    {
+     "role": "reducer",
+     "name": "Curcuma longa extract",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Ten milliliters of extract (prepared in Step 1) was mixed with 100 ml of (10−3 M) HAuCl4 aqueous solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "at room temperature (25°C)"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "under continuous and vigorous stirring for 24 h at room temperature"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": 10,
+     "evidence": "the size of the synthesized AuNPs is ∼10−30 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 278.2,
+     "evidence": "The average particle size of the AuNPs was 278.2 nm"
+    },
+    "zeta_mV": {
+     "value": -35,
+     "evidence": "These hydroxyl groups lead to a negative charge around the AuNPs, which is evident from the negative ζ potential that is responsible for the stability of the C. longa AuNPs."
+    },
+    "spr_nm": {
+     "value": 530,
+     "evidence": "these were recorded in the spectral range of 190−1100 nm with a maximum absorbance peak at ∼530 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The DLS size (278.2 nm) is larger than the TEM size (10–30 nm), which is explained in the text as due to hydrodynamic effects. The SPR peak at 530 nm is consistent with spherical AuNPs. The synthesis uses plant extract as both reducer and stabilizer.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

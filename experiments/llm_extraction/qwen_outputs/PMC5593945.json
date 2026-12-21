@@ -1,0 +1,60 @@
+{
+ "doi": "10.1038/s41598-017-11750-8",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 0.01,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4.5 mL of 1% sodium citrate solution was added to 100 mL of boiling 0.01% HAuCl4 solution to obtain AuNPs of approximately 15 nm."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 4.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4.5 mL of 1% sodium citrate solution was added to 100 mL of boiling 0.01% HAuCl4 solution to obtain AuNPs of approximately 15 nm."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "boiling 0.01% HAuCl4 solution"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "After 4 mL of freshly prepared AuNPs sol were twice centrifuged at 3000 rpm for 10 min and at 10000 rpm for 30 min, and finally dispersed with 250 μL of water, a homogeneously sized AuNPs sol was acquired (0.76 mg mL−1)."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": null,
+     "evidence": "AuNPs with a diameter of ~15 nm are arranged in an orderly fashion on the surface of the ITO through the adherence of APTMS, forming a mono-dispersed homogeneous decorating layer."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "centrifugation and redispersion"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AuNPs were synthesized using a citrate reduction method and characterized by SEM as ~15 nm in diameter. The synthesis was based on a previously published method.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

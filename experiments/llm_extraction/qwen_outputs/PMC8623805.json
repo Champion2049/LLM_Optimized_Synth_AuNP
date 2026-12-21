@@ -1,0 +1,152 @@
+{
+ "doi": "10.3390/nano11112932",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction at boiling",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "evidence": "HAuCl4 (1 mL, 25 mM) was injected into a boiling aqueous solution of sodium citrate (2.2 mM, 150 mL)"
+    }
+   ],
+   "temperature_C": {
+    "boiling_or_reflux": true,
+    "evidence": "boiling aqueous solution"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "The solution was cooled to room temperature when the solution turned red."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 9,
+     "evidence": "TEM picture (Figure S1) showed that the Au-Cit NSs were monodispersed in water with an average diameter of 9 nm."
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The UV-Vis absorption spectroscopy showed that the surface plasmon resonance peak is red-shifted from 520 to 530 nm after being modified with peptide C-(ELP)20"
+    }
+   },
+   "post_synthesis_modification": "ligand exchange with C-(ELP)20"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "one-pot synthesis with tyrosine as reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.07,
+     "concentration_mM": 25,
+     "evidence": "an aqueous solution of HAuCl4 (70 µL, 25 mM) was added slowly to the CCY(ELP)20 solution (1.7 mL, 1 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "CCY(ELP)20",
+     "volume_mL": 1.7,
+     "concentration_mM": 1,
+     "evidence": "the tyrosine in the CCY(ELP)20 functioned as a reducing agent and participated in the formation of (ELP)20-Au NCs"
+    },
+    {
+     "role": "reducer",
+     "name": "NaOH",
+     "volume_mL": 0.3,
+     "concentration_mM": 500,
+     "evidence": "NaOH solution (300 µL, 0.5 M) was added to adjust the pH of the sample to 9"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The mixture was reacted for 12 h in the dark."
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "The mixture was reacted for 12 h in the dark."
+   },
+   "pH": {
+    "value": 9,
+    "evidence": "NaOH solution (300 µL, 0.5 M) was added to adjust the pH of the sample to 9"
+   },
+   "product": {
+    "shape": "nanocluster",
+    "tem_diameter_nm": {
+     "value": 1.29,
+     "evidence": "The negative-stain EM image and the histogram revealed the Au NCs with an average diameter of 1.29 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 40,
+     "evidence": "DLS results of (ELP)20-Au NCs (Figure 3d) showed that the hydrodynamic diameter was about 40 nm"
+    }
+   },
+   "post_synthesis_modification": "dialysis against buffer (50 mM Tris, 100 mM NaCl, pH 7.0)"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "one-pot synthesis with tyrosine as reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.066,
+     "concentration_mM": 25,
+     "evidence": "an aqueous solution of HAuCl4 (66 µL, 25 mM) was added slowly to the CCY(EAAAK)3 solution (1 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "CCY(EAAAK)3",
+     "volume_mL": 1.65,
+     "evidence": "The synthesis of (EAAAK)3-Au NCs was similar to (ELP)20-Au NCs. First, 3.4 mg peptide CCY(EAAAK)3 was dissolved in 1.65 mL H2O."
+    },
+    {
+     "role": "reducer",
+     "name": "NaOH",
+     "volume_mL": 0.3,
+     "concentration_mM": 500,
+     "evidence": "NaOH solution (300 µL, 0.5 M) was added to adjust the pH of the sample to 13"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The mixture was reacted for 12 h in the dark."
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "The mixture was reacted for 12 h in the dark."
+   },
+   "pH": {
+    "value": 13,
+    "evidence": "NaOH solution (300 µL, 0.5 M) was added to adjust the pH of the sample to 13"
+   },
+   "product": {
+    "shape": "nanocluster",
+    "tem_diameter_nm": {
+     "value": 1.1,
+     "evidence": "TEM images showed the morphology and monodispersity of (EAAAK)3-Au NCs with an average diameter of 1.1 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 3,
+     "evidence": "DLS results of (EAAAK)3-Au NCs (Figure 4d) showed an average diameter of ~3 nm"
+    }
+   },
+   "post_synthesis_modification": "dialysis against H2O"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper synthesizes three types of Au nanomaterials: Au-Cit NSs (S1), (ELP)20-Au NCs (S2), and (EAAAK)3-Au NCs (S3). The Au-Cit NSs are modified with C-(ELP)20 via ligand exchange. The NCs are synthesized using a one-pot method with tyrosine in the peptides acting as a reducing agent. The TEM diameters refer to the Au core, while the DLS diameters include the conjugated peptides. The cover rate is mentioned but not defined.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,23 @@
+{
+  "doi": "10.3390/s17020378",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "reverse Turkevich: HAuCl4 added to boiling citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": null, "concentration_mM": 25.4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a solution of 25.4 mM of sodium citrate is boiled"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 0.254, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4 was added to a final concentration of 0.254 mM HAuCl4"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "a solution of 25.4 mM of sodium citrate is boiled"},
+      "time_min": {"value": 10, "evidence": "heat was reduced and the solution was mixed for 10 min"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": {"value": 10.2, "sd": 2.7, "evidence": "generating a diameter of 10.2 ± 2.7 nm, see Figure S1"}, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Evidence for time: text reads 'heat was reduced and the solution was mixed for 10 min' (see check). The 80 nm particles were purchased and are not recorded. Diameter measurement method for 10.2 nm not named explicitly (TEM used in study)."
+}

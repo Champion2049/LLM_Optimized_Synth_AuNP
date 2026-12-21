@@ -1,0 +1,183 @@
+{
+ "doi": "10.2147/ijn.s82940",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.25,
+     "concentration_mM": 10,
+     "evidence": "250 μL of HAuCl4 (0.01 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "evidence": "600 μL of NaBH4 (0.01 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 9.4,
+     "concentration_mM": 100,
+     "evidence": "9.4 mL of aqueous solution containing 7.5 mL of CTAB (0.1 M)"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.8,
+     "concentration_mM": 10,
+     "evidence": "800 μL of AgNO3 (0.01 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 2,
+     "concentration_mM": 100,
+     "evidence": "2 mL of H2SO4 (0.5 M), and 800 μL of ascorbic acid (0.1 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "kept at 30°C for 3 hours"
+   },
+   "time_min": {
+    "value": 990,
+    "evidence": "stew for another 15 hours at 30°C"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 13.56,
+     "sd": 1.48,
+     "evidence": "the width and length were 47.23±4.92 nm and 13.56±1.48 nm"
+    },
+    "rod_length_nm": {
+     "value": 47.23,
+     "sd": 4.92,
+     "evidence": "the width and length were 47.23±4.92 nm and 13.56±1.48 nm"
+    },
+    "spr_nm": {
+     "value": 754,
+     "evidence": "GNRs that we synthesized had a strong longitudinal surface plasmon resonance peak approxiamtely 754 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "modified Stöber method",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "solvent",
+     "name": "ethanol",
+     "volume_mL": 0.3,
+     "evidence": "300 μL of 17% (v/v) TEOS in ethanol"
+    },
+    {
+     "role": "solvent",
+     "name": "ammonia",
+     "volume_mL": 0.005,
+     "evidence": "5 μL of 30% ammonia"
+    },
+    {
+     "role": "other",
+     "name": "TEOS",
+     "volume_mL": 0.3,
+     "evidence": "300 μL of 17% (v/v) TEOS in ethanol"
+    }
+   ],
+   "temperature_C": {
+    "value": 45,
+    "evidence": "refluxed for 10 hours at 45°C"
+   },
+   "time_min": {
+    "value": 900,
+    "evidence": "refluxed for 10 hours at 45°C"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": null,
+     "evidence": null
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "APTES and NHS-PEG3500-MAL functionalization",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "APTES",
+     "volume_mL": 0.5,
+     "evidence": "500 μL of APTES"
+    },
+    {
+     "role": "other",
+     "name": "NHS-PEG3500-MAL",
+     "mass_mg": 4,
+     "evidence": "4 mg of NHS-PEG3500-MAL"
+    },
+    {
+     "role": "other",
+     "name": "tLyp-1 peptide",
+     "mass_mg": 1.5,
+     "evidence": "1.5 mg of thiol end-capped tLyp-1 peptide"
+    }
+   ],
+   "temperature_C": {
+    "value": 37,
+    "evidence": "reacted for 1 hour at 37°C"
+   },
+   "time_min": {
+    "value": 2880,
+    "evidence": "reaction for 48 hours at the room temperature"
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": null,
+     "evidence": null
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "ICG",
+   "carrier_synthesis_id": "S3",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": null,
+   "surface_chemistry": null,
+   "evidence": "I-TMSG exhibited broad adsorption peak ranging from 650 nm to 900 nm"
+  }
+ ],
+ "notes": "The synthesis of GNRs@mSiO2 (MSG) and PEG-GNRs@mSiO2 (PMSG) are considered as separate syntheses. The PEG-GNRs@mSiO2-tLyp-1 (TMSG) is a modification of PMSG with tLyp-1 peptide. The TEM diameter of GNRs is reported as width and length, not as a single diameter. The shape of GNRs is rod, while the shape of MSG is spherical. The PEGylation and tLyp-1 functionalization are considered as post-synthesis modifications.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,49 @@
+{
+  "doi": "10.1038/s41467-024-45066-9",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Brust-Schiffrin", "route_reason": "two-phase toluene/water, TOAB phase transfer, NaBH4 reduction", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 20, "concentration_mM": 5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "an aqueous solution of HAuCl4 (20 mL, 5 mM) was mixed with a solution of TOAB in toluene (20 mL, 50 mM)"},
+        {"role": "surfactant", "name": "TOAB (tetraoctylammonium bromide)", "volume_mL": 20, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a solution of TOAB in toluene (20 mL, 50 mM)"},
+        {"role": "stabilizer", "name": "NaSiW9 (polyoxometalate)", "volume_mL": 20, "concentration_mM": 5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "an aqueous solution of NaSiW9 (20 mL, 5 mM) was then added to the organic layer"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 20, "concentration_mM": 20, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "A freshly prepared aqueous solution of NaBH4 (20 mL, 20 mM) was slowly added"}
+      ],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": null,
+        "tem_diameter_nm": {"value": 2.9, "sd": null, "evidence": "indicated an average particle size (2.9 nm)"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 524, "evidence": "was observed at 524 nm in the ultraviolet–visible (UV–vis) spectrum"}},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "cited", "route": "Brust-Schiffrin", "route_reason": "classic Brust-Schiffrin dodecanethiol-protected gold, comparative", "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": null,
+        "tem_diameter_nm": {"value": 2.6, "sd": null, "evidence": "(Au-dodecanethiol, 2.6 nm)"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3", "source": "described", "route": "Brust-Schiffrin", "route_reason": "same procedure as S1 without POM (TOAB only)", "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": null,
+        "tem_diameter_nm": {"value": 2.5, "sd": null, "evidence": "(Au-TOAB, 2.5 nm)"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S4", "source": "described", "route": "Brust-Schiffrin", "route_reason": "same procedure as S1 using K4SiW12O40", "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": null,
+        "tem_diameter_nm": {"value": 3.2, "sd": null, "evidence": "(Au-TOASiW12, 3.2 nm)"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Small gold particles in toluene stabilised by polyoxometalate. Au-TOASiW10/11 and other metals and solvents not recorded. Amounts for S3 and S4 not given beyond 'similar procedures'."
+}

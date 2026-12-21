@@ -1,0 +1,69 @@
+{
+ "doi": "10.1021/acsomega.2c04832",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Biosynthesis using plant extract",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "tetrachloroauric(III) acid trihydrate",
+     "volume_mL": null,
+     "concentration_mM": 2.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The optimal conditions for RR-AuNPs biosynthesis were 3 mg/mL RRE and 2 mM gold salt incubated at 70 °C for 20 min."
+    },
+    {
+     "role": "reducer",
+     "name": "RRE (extract of RR)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 3.0,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The optimal conditions for RR-AuNPs biosynthesis were 3 mg/mL RRE and 2 mM gold salt incubated at 70 °C for 20 min."
+    }
+   ],
+   "temperature_C": {
+    "value": 70,
+    "evidence": "The optimal conditions for RR-AuNPs biosynthesis were 3 mg/mL RRE and 2 mM gold salt incubated at 70 °C for 20 min."
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "The optimal conditions for RR-AuNPs biosynthesis were 3 mg/mL RRE and 2 mM gold salt incubated at 70 °C for 20 min."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 38.2,
+     "sd": 3.7,
+     "evidence": "The TEM images showed that RR-AuNPs had predominantly near-spherical and polygonal shapes with a mean diameter of 38.2 ± 3.7 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 293.0,
+     "evidence": "average intensity, volume, and number distributions of RR-AuNPs were 293.0, 104.1, and 72.1 nm, respectively"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 545,
+     "evidence": "RR-AuNPs synthesized under optimal conditions had an λmax of 545 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper mentions a previous study by Dubey et al. (2010) where AuNPs with a mean size of 11 nm were synthesized using RR leaf tissue, but no synthesis details are provided for that study. The current synthesis uses RRE as a reducing and capping agent. The DLS size is much larger than the TEM size, as expected.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

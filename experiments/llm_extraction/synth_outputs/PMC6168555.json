@@ -1,0 +1,38 @@
+{
+  "doi": "10.1038/s41377-018-0071-4",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich",
+      "route_reason": "refluxing HAuCl4 reduced with trisodium citrate (seed particles)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 125, "concentration_mM": 0.254, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "125 ml of 254 μM HAuCl4∙3H2O solution was prepared with deionized (DI) water"},
+        {"role": "reducer", "name": "trisodium citrate dihydrate", "volume_mL": 12.5, "concentration_mM": 40, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "12.5 ml of 40 mM trisodium citrate dehydrate prepared with DI water"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "boiled in a 250 ml round-bottom flask in an oil bath at reflux"},
+      "time_min": null, "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Seed-Mediated (spheres)",
+      "route_reason": "seed growth with HAuCl4 added to seeds in presence of hydroxylamine hydrochloride (HAHC)",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "seed", "name": "seed particle solution", "volume_mL": 30, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "30 ml of seed particle solution and 3 ml of 0.2 M HAHC"},
+        {"role": "reducer", "name": "hydroxylamine hydrochloride (HAHC)", "volume_mL": 3, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "30 ml of seed particle solution and 3 ml of 0.2 M HAHC"},
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 2.5, "concentration_mM": 25.4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "2.5 ml of 25.4 mM HAuCl4∙3H2O solution was added dropwise"},
+        {"role": "solvent", "name": "deionized water", "volume_mL": 270, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "added to 270 ml of DI water with vigorous stirring at RT"}
+      ],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": null,
+        "tem_diameter_nm": {"value": 20, "sd": null, "evidence": "HAHC-modified GNPs with a diameter of 20 nm are mixed with Escherichia coli"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null,
+        "zeta_mV": {"value": -10.9, "evidence": "The zeta-potentials of E. coli, HAHC-modified GNPs, and citrate-capped GNPs were found to be − 44.2 ± 10.3, − 10.9 ± 7.8, and − 30.3 ± 2.2 mV, respectively"},
+        "spr_nm": {"value": 522, "evidence": "exhibits a single surface plasmon resonance (SPR) band at 522 nm"}},
+      "post_synthesis_modification": "citrate replaced by HAHC (done during growth)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Seed step: 10 min reflux after citrate then 15 min at RT (stages), time_min null. HAuCl4 dropwise addition over 1 min in the growth step, not a reaction time."
+}

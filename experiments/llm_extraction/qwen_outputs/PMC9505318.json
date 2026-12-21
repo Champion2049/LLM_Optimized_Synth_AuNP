@@ -1,0 +1,54 @@
+{
+ "doi": "10.3390/mi13091506",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Frens method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "Gold(III) chloride hydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AuNPs were obtained by the approach described by Frens (1973)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "incubation for 10 min at RT"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "incubation for 10 min at RT"
+   },
+   "pH": {
+    "value": 9.0,
+    "evidence": "The pH of the AuNPs solution (OD520 = 1) was adjusted to 9.0."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 27.8,
+     "sd": 3.4,
+     "evidence": "The TEM study demonstrated that the AuNPs’ sample contained spherical homogeneous nanoparticles with a diameter of 27.8 ± 3.4 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "AuNPs were obtained by the approach described by Frens (1973) [31] and characterized by transmission electron microscopy (TEM) as reported by Hendrickson et al. (2018) [32] using a CX-100 microscope (Jeol, Tokyo, Japan). The pH of the AuNPs solution (OD520 = 1) was adjusted to 9.0."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The reagents ratio, duration of the synthesis, and temperature options ensured the production of nanoparticles with an average diameter near 30 nm, which are considered to be the optimal gold marker in the ICA [34].",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

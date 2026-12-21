@@ -1,0 +1,24 @@
+{
+  "doi": "10.3390/bios13050522",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich", "route_reason": "boiling HAuCl4 reduced with 1% sodium citrate", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5.2, "concentration_mM": 2.43, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "A 5.2 mL HAuCl4·3H2O solution at a concentration of 2.43 mM was diluted with 14.8 mL distilled (DI) water"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 2.4, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "This solution was boiled and slowly mixed with 2.4 mL 1% sodium citrate-reducing solution."}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "This solution was boiled and slowly mixed with 2.4 mL 1% sodium citrate-reducing solution."},
+      "time_min": {"value": 10, "evidence": "Afterward, the solution was stirred for 10 min to ensure the reduction process"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 12.2, "sd": 0.6, "evidence": "The AuNPs were complete spheres with no aggregation and a mean particle size of 12.2 ± 0.6 nm."},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 521, "evidence": "The maximum value of absorption peak occurs at 521 ± 0.6 nm."}
+      },
+      "post_synthesis_modification": "immobilized on MPDMS-modified optical fiber"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "FESEM size (13.4 ± 1.2 nm) refers to AuNPs immobilized on fiber, omitted."
+}

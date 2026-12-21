@@ -1,0 +1,33 @@
+{
+  "doi": "10.3390/ma13020375",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "HAuCl4 boiled under reflux and reduced by sodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "a 0.1 M HAuCl4 solution was boiled in reflux chamber under constant stirring"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": null, "concentration_mM": 680, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "added to a 0.68 M di-hydrated sodium citrate solution"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "The mixture was kept under ebullition and stirring for approximately 5 min"},
+      "time_min": {"value": 5, "evidence": "The mixture was kept under ebullition and stirring for approximately 5 min"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 11.5, "evidence": "Pure particles measured approximately 11.5 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 518, "evidence": "The two curves (AuNP and AuNP MUA, 518 and 519, respectively) were very similar"}
+      },
+      "post_synthesis_modification": "MUA thiol functionalisation, then EDC/NHS coupling of 5-FU and anti-EGFR antibody"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Volumes of HAuCl4 and citrate not given. The 11.5 nm value is not explicitly attributed to TEM in its sentence; TEM images showed spherical 11–18 nm polydisperse particles and 'approximately 10–15 nm'. No quantitative 5-FU loading value in the excerpt."
+}

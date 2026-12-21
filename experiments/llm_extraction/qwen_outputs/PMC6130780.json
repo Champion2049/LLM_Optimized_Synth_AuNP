@@ -1,0 +1,112 @@
+{
+ "doi": "10.1021/acsomega.8b00719",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method with CTAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 5,
+     "concentration_mM": 0.5,
+     "evidence": "HAuCl4·3H2O (5 mL, 5 × 10–4 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": 0.01,
+     "evidence": "NaBH4 (0.01 M) in CTAB (5 mL, 0.2 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 200,
+     "evidence": "CTAB (5 mL, 0.2 M)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 500,
+     "concentration_mM": 0.2,
+     "evidence": "100 mg of HAuCl4·3H2O were dissolved in 500 mL of deionized water"
+    },
+    {
+     "role": "reducer",
+     "name": "l-ascorbic acid",
+     "volume_mL": 7,
+     "concentration_mM": 77.8,
+     "evidence": "7 mL of a 0.0778 M aqueous solution of ascorbic acid"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 500,
+     "concentration_mM": 364.4,
+     "evidence": "18.22 g of CTAB"
+    },
+    {
+     "role": "gold",
+     "name": "AgNO3",
+     "volume_mL": null,
+     "mass_mg": 8.5,
+     "evidence": "8.5 mg of AgNO3"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "kept at room temperature"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "kept under vigorous stirring for 2 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 14.1,
+     "sd": 1.6,
+     "evidence": "diameter = 14.1 ± 1.6 nm"
+    },
+    "rod_length_nm": {
+     "value": 58.5,
+     "sd": 5.8,
+     "evidence": "length = 58.5 ± 5.8 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 86.1,
+     "evidence": "86.1 ± 0.5 nm for Au NRs"
+    },
+    "zeta_mV": {
+     "value": 36.4,
+     "evidence": "+36.4 mV"
+    },
+    "spr_nm": {
+     "value": 800,
+     "evidence": "longitudinal plasmon band at 800 nm"
+    }
+   },
+   "post_synthesis_modification": "PAA coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "horse heart cytochrome c",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 160.2,
+   "surface_chemistry": "CTAB-capped Au NRs wrapped with PAA, then conjugated with HCc",
+   "evidence": "160.2 ± 1.6 nm for AuHCc"
+  }
+ ],
+ "notes": "The PAA coating was applied via electrostatic interactions between CTAB and PAA. The conjugation of HCc was confirmed by ζ-potential, UV–vis absorption, TEM, FTIR, and RR spectroscopy. The hydrodynamic diameter increased from 86.1 nm for Au NRs to 160.2 nm for AuHCc.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

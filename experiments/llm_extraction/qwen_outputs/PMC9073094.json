@@ -1,0 +1,188 @@
+{
+ "doi": "10.1039/c9ra05399a",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "thermal reduction with trisodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 2.0,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "evidence": "An aliquot (2.0 mL) of gold (1 wt% HAuCl4·3H2O) or silver (0.5 wt% AgNO3) solution was diluted in 100 mL of water"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 1.5,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "evidence": "1 wt% trisodium citrate (1.5 mL for gold and 4.0 mL for silver) was quickly added to the boiling solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "the flask was heated to boiling"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "After vigorously stirring the solution for 15 min, the flask was heated to boiling"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 60,
+     "evidence": "AuNPs and AgNPs with ∼60 nm diameters were prepared"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -35,
+     "evidence": "the zeta potential measurements showed ≤ −35 mV for both citrate-stabilized AgNPs and AuNPs"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "the final solution was adjusted to ∼80 mL in total volume (exhibiting an extinction maximum of ∼2.4)"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "in situ method with galvanic reaction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "silver",
+     "name": "AgNO3",
+     "volume_mL": 2.0,
+     "concentration_pct_wv": 0.5,
+     "amount_mmol": null,
+     "evidence": "0.5 wt% AgNO3 was prepared in an aqueous solution of K2CO3"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4·H2O",
+     "volume_mL": 2.0,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "evidence": "A 1 wt% HAuCl4·H2O solution (2.0 mL) was then added to this solution"
+    },
+    {
+     "role": "reducer",
+     "name": "l-ascorbic acid sodium salt (AsA)",
+     "volume_mL": 0.6,
+     "concentration_mM": 100,
+     "amount_mmol": null,
+     "evidence": "The sequential addition of AsA (0.6 mL of 100 mM) and the aged gold solution (6.0 mL) to the silver solution led to the gradual color changes"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 5,
+    "evidence": "The sequential addition of AsA (0.6 mL of 100 mM) and the aged gold solution (6.0 mL) to the silver solution led to the gradual color changes from yellow, green, and brownish-blue in 5 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 60,
+     "evidence": "the final solution was centrifuged at 3000 rpm for 20 min and the precipitates were re-suspended in ∼10 mL water to exhibit an extinction peak of ∼2.4"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -17,
+     "evidence": "around −17 mV for Ag core–Au shell NPs"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "the final solution was centrifuged at 3000 rpm for 20 min and the precipitates were re-suspended in ∼10 mL water to exhibit an extinction peak of ∼2.4"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed-growth method with CTAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "silver",
+     "name": "AgNO3",
+     "volume_mL": 10,
+     "concentration_pct_wv": 0.5,
+     "amount_mmol": null,
+     "evidence": "The aged K-silver solution (10 mL) was placed in a 24 mL glass vial containing a magnetic stirring bar"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.04,
+     "concentration_mM": 3.2,
+     "amount_mmol": null,
+     "evidence": "The sequential addition of NaBH4 (0.04 mL of 3.2 mM) and AsA (0.6 mL of 100 mM) to the silver solution resulted in the formation of dark yellow Ag seeds"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4·H2O",
+     "volume_mL": 0.2,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "evidence": "a preheated CTAB solution (10 mL of 10 mM, ≥ 35 °C) containing 1 wt% HAuCl4·H2O solution (0.2 mL) and 100 mM of AsA (0.6 mL) was placed in a 15 mL polystyrene centrifuge tube"
+    },
+    {
+     "role": "shape_director",
+     "name": "CTAB",
+     "volume_mL": 10,
+     "concentration_mM": 10,
+     "amount_mmol": null,
+     "evidence": "a preheated CTAB solution (10 mL of 10 mM, ≥ 35 °C) containing 1 wt% HAuCl4·H2O solution (0.2 mL) and 100 mM of AsA (0.6 mL) was placed in a 15 mL polystyrene centrifuge tube"
+    }
+   ],
+   "temperature_C": {
+    "value": 35,
+    "evidence": "a preheated CTAB solution (10 mL of 10 mM, ≥ 35 °C)"
+   },
+   "time_min": {
+    "value": 40,
+    "evidence": "under a fluorescent light (a 35 W desk lamp providing ∼80 mW cm−2) for 40 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "anisotropic",
+    "tem_diameter_nm": {
+     "value": 60,
+     "evidence": "the final solution was centrifuged at 3000 rpm for 20 min twice, and the precipitates were re-suspended in water to exhibit an extinction peak of ∼2.4"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 30,
+     "evidence": "≥ +30 mV for anisotropic AuNPs"
+    },
+    "spr_nm": {
+     "value": 950,
+     "evidence": "the anisotropic plasmonic paper with a detectable broad peak over 950 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes three distinct syntheses: spherical AuNPs and AgNPs via thermal reduction with trisodium citrate, Ag core–Au shell NPs via an in situ method with galvanic reaction, and anisotropic AuNPs via a seed-growth method with CTAB. The TEM diameters and SPR peaks are reported for each. Zeta potentials are also reported for each type. The AgNPs and AuNPs are described as being slightly less uniform and more aggregated on filter paper. The anisotropic AuNPs show rough surfaces and local aggregation. The Ag core–Au shell NPs show cavities due to galvanic reaction and severe aggregation. The SPR peak for anisotropic AuNPs is reported at ~950 nm, indicating plasmonic coupling.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

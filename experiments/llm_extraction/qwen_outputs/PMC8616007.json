@@ -1,0 +1,227 @@
+{
+ "doi": "10.3390/bios11110458",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "solvent thermal reaction of dicyandiamide and p-benzaldehyde",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "other",
+     "name": "dicyandiamide",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.0045,
+     "mass_mg": 378,
+     "evidence": "An amount of 0.378 g of dicyandiamide (4.5 × 10−3 mol) and 0.101 g of p-benzaldehyde (7.5 × 10−2 mol) were dissolved in 20 mL DMSO at a ratio of 6:1"
+    },
+    {
+     "role": "other",
+     "name": "p-benzaldehyde",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.075,
+     "mass_mg": 101,
+     "evidence": "An amount of 0.378 g of dicyandiamide (4.5 × 10−3 mol) and 0.101 g of p-benzaldehyde (7.5 × 10−2 mol) were dissolved in 20 mL DMSO at a ratio of 6:1"
+    },
+    {
+     "role": "solvent",
+     "name": "DMSO",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "An amount of 0.378 g of dicyandiamide (4.5 × 10−3 mol) and 0.101 g of p-benzaldehyde (7.5 × 10−2 mol) were dissolved in 20 mL DMSO at a ratio of 6:1"
+    }
+   ],
+   "temperature_C": {
+    "value": 180,
+    "evidence": "and were completely dissolved via ultrasound, then the solution was transferred into the reaction kettle and heated for 3 h in the muffle furnace at 180 °C"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "and were completely dissolved via ultrasound, then the solution was transferred into the reaction kettle and heated for 3 h in the muffle furnace at 180 °C"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 68,
+     "sd": null,
+     "evidence": "the mean granule size of DdBd was approximately 68 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -1.29,
+     "evidence": "the charge distribution of DdBd is −1.29 Mv"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "HAuCl4-PEG600 nanoreaction catalyzed by DdBd",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.12,
+     "concentration_mM": 80,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "120 μL 1.00 g/L HAuCl4 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "PEG600",
+     "volume_mL": 0.2,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 μL 15.0 g/L PEG600 solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "HCl",
+     "volume_mL": 0.035,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "35 μL 10.0 mmol/L HCl solution"
+    },
+    {
+     "role": "other",
+     "name": "DdBd",
+     "volume_mL": 0.1,
+     "concentration_mM": 67.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 μL 6.75 mmol/L DdBd solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 80,
+    "evidence": "The tube was put in an 80 °C water bath to heat for 45 min"
+   },
+   "time_min": {
+    "value": 45,
+    "evidence": "The tube was put in an 80 °C water bath to heat for 45 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 30,
+     "sd": null,
+     "evidence": "The AuNP produced in the analysis system without OTC is quasi-spherical with a mean size of 30 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "HAuCl4-PEG600 nanoreaction catalyzed by DdBd with OTC",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.12,
+     "concentration_mM": 80,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "120 μL 1.00 g/L HAuCl4 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "PEG600",
+     "volume_mL": 0.2,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 μL 15.0 g/L PEG600 solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "HCl",
+     "volume_mL": 0.035,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "35 μL 10.0 mmol/L HCl solution"
+    },
+    {
+     "role": "other",
+     "name": "DdBd",
+     "volume_mL": 0.1,
+     "concentration_mM": 67.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 μL 6.75 mmol/L DdBd solution"
+    },
+    {
+     "role": "other",
+     "name": "OTC",
+     "volume_mL": 0.1,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1000 μL 0.100 nmol/L OTC solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 80,
+    "evidence": "The tube was put in an 80 °C water bath to heat for 45 min"
+   },
+   "time_min": {
+    "value": 45,
+    "evidence": "The tube was put in an 80 °C water bath to heat for 45 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": null,
+     "evidence": "after addition of OTC, the catalytic indicator nanoreaction enhanced to form more AuNPs with a size of 20 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The DdBd synthesis is a solvothermal reaction of dicyandiamide and p-benzaldehyde. The AuNP syntheses are catalyzed by DdBd. The AuNP synthesis without OTC is S2, and with OTC is S3. The particle size of AuNPs is reported as TEM diameters. The zeta potential of DdBd is reported as -1.29 mV. The DdBd has a mean particle size of 68 nm. The AuNPs without OTC have a mean size of 30 nm, and with OTC, 20 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

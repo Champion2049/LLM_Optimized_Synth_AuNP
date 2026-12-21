@@ -1,0 +1,133 @@
+{
+ "doi": "10.1038/srep34622",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Suspension polymerization",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "monomer",
+     "name": "N-isopropylacrylamide",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 2500,
+     "evidence": "2.5 g N-isopropylacrylamide and 0.1 g N,N′-methylene bis(acrylamide) were dissolved in deionized water (100 mL)"
+    },
+    {
+     "role": "crosslinker",
+     "name": "N,N′-methylene bis(acrylamide)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 100,
+     "evidence": "2.5 g N-isopropylacrylamide and 0.1 g N,N′-methylene bis(acrylamide) were dissolved in deionized water (100 mL)"
+    },
+    {
+     "role": "initiator",
+     "name": "potassium persulfate",
+     "volume_mL": 2,
+     "concentration_mM": 15.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 0.31,
+     "evidence": "2 mL potassium persulfate (0.031 g/mL)"
+    },
+    {
+     "role": "monomer",
+     "name": "allylamine",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 81,
+     "evidence": "81 μL allylamine"
+    }
+   ],
+   "temperature_C": {
+    "value": 80,
+    "evidence": "The mixture was stirred at 80 °C for 2–3 h"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "The mixture was stirred at 80 °C for 2–3 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 476,
+     "evidence": "The hydrodynamic diameters and zetapotentials of the colloids were 476 nm and +17 mV at 25 °C"
+    },
+    "zeta_mV": {
+     "value": 17,
+     "evidence": "The hydrodynamic diameters and zetapotentials of the colloids were 476 nm and +17 mV at 25 °C"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "Heating HAuCl4 with sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 95,
+     "concentration_mM": 0.26,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "95 mL of 0.26 mM HAuCl4 aqueous solution"
+    },
+    {
+     "role": "reducer",
+     "name": "tri-sodium citrate",
+     "volume_mL": 5,
+     "concentration_mM": 500,
+     "concentration_pct_wv": 0.5,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of tri-sodium citrate aqueous solution (0.5 wt%)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "95 mL of 0.26 mM HAuCl4 aqueous solution was heated to reach an equilibrium at 100 °C for 40 min"
+   },
+   "time_min": {
+    "value": 40,
+    "evidence": "95 mL of 0.26 mM HAuCl4 aqueous solution was heated to reach an equilibrium at 100 °C for 40 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "evidence": "For the synthesis of 15-nm (diameter) spherical Au NPs"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of hydrogel colloids and Au NPs, but the Au NPs are used as part of hybrid colloids and not for drug loading. The Au NP synthesis is described for 15 nm only in detail; 33 and 50 nm are mentioned as being synthesized using literature methods.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

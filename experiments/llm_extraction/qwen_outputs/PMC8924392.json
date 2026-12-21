@@ -1,0 +1,118 @@
+{
+ "doi": "10.14202/vetworld.2022.65-75",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "add 100 mL aqueous solution of 0.25 mM HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 3.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3.5 mL of 1%, aqueous solution (wt/v) of sodium citrate was added"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heat to boiling"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "boiling and stirring were extended for 30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 50,
+     "sd": null,
+     "evidence": "the diameter of AuNPs was 50 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 530,
+     "evidence": "a weak band at ~530 nm polarized along the short axis"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed growth approach",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "add 100 mL aqueous solution of 0.25 mM HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 3.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3.5 mL of 1%, aqueous solution (wt/v) of sodium citrate was added"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heat to boiling"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "boiling and stirring were extended for 30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 50.1,
+     "sd": 8.2,
+     "evidence": "the average size of AuNRs was found to be about 50.1±8.2 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 808,
+     "evidence": "a strong absorption band with a maximum at ~808 nm resulting from the electronic oscillation of the electrons of the nanorod along its long axis"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper does not report drug loading or conjugation of any kind. The AuNRs and AuNSs are used as experimental agents in a biological study, but no drug is loaded onto them.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,283 @@
+{
+ "doi": "10.1002/adma.202506769",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "metal source gold(III) chloride trihydrate (HAuCl4, 1 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": 64.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "ascorbic acid (64 mM) as the reducing agent"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 5.0,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 0.5 mM HAuCl4 in a glass scintillation vial"
+    },
+    {
+     "role": "surfactant",
+     "name": "sodium borohydride",
+     "volume_mL": null,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "fresh solution of sodium borohydride (10 mM)"
+    },
+    {
+     "role": "surfactant",
+     "name": "sodium oleate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "two surfactants, namely sodium oleate and hexadecyltrimethylammonium bromide (CTAB)"
+    },
+    {
+     "role": "shape_director",
+     "name": "silver nitrate",
+     "volume_mL": null,
+     "concentration_mM": 4.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "templating molecule silver nitrate (4 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "reaction was allowed to carry on for 15 h at 30 °C"
+   },
+   "time_min": {
+    "value": 900,
+    "evidence": "reaction was allowed to carry on for 15 h at 30 °C"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": null,
+     "evidence": null
+    }
+   },
+   "post_synthesis_modification": "ligand exchange with N,N'-bis(acryloyl)cystamine"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "in situ free radical polymerization",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "gold nanorods",
+     "volume_mL": 6.0,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "6 mL of gold nanorod solution was introduced"
+    },
+    {
+     "role": "stabilizer",
+     "name": "N,N'-methylenebisacrylamide",
+     "volume_mL": null,
+     "concentration_mM": 0.4,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.4,
+     "mass_mg": null,
+     "evidence": "60 mg (0.4 mmol) of N,N'-methylenebisacrylamide"
+    },
+    {
+     "role": "reducer",
+     "name": "AAPH",
+     "volume_mL": 0.48,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "480 µL of degassed 0.1 M 2,2′-azobis(2-methylpropionamidine) dihydrochloride (AAPH)"
+    },
+    {
+     "role": "other",
+     "name": "NIPMAM",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "respective amounts of N-isopropylmethacrylamide (NIPMAM)"
+    },
+    {
+     "role": "other",
+     "name": "NIPAM",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "respective amounts of N-isopropylacrylamide (NIPAM)"
+    },
+    {
+     "role": "other",
+     "name": "allylamine",
+     "volume_mL": 0.06,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "60 µL allylamine diluted in 1 mL degassed of HPW"
+    }
+   ],
+   "temperature_C": {
+    "value": 70,
+    "evidence": "heated to 70 °C under constant stirring"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "reaction was stirred for a total of 2 h at 70 °C"
+   },
+   "pH": null,
+   "product": {
+    "shape": "core-shell",
+    "tem_diameter_nm": {
+     "value": 351,
+     "sd": 25,
+     "evidence": "core-shell nanoactuators (351 ± 25 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": null,
+     "evidence": null
+    }
+   },
+   "post_synthesis_modification": "functionalized with click moiety dibenzocyclooctyne (DBCO)"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "in situ free radical polymerization",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "N,N'-methylenebisacrylamide",
+     "volume_mL": null,
+     "concentration_mM": 0.4,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.4,
+     "mass_mg": null,
+     "evidence": "60 mg (0.4 mmol) of N,N'-methylenebisacrylamide"
+    },
+    {
+     "role": "reducer",
+     "name": "AAPH",
+     "volume_mL": 0.48,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "480 µL of degassed 0.1 M 2,2′-azobis(2-methylpropionamidine) dihydrochloride (AAPH)"
+    },
+    {
+     "role": "other",
+     "name": "NIPMAM",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "respective amounts of N-isopropylmethacrylamide (NIPMAM)"
+    },
+    {
+     "role": "other",
+     "name": "NIPAM",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "respective amounts of N-isopropylacrylamide (NIPAM)"
+    },
+    {
+     "role": "other",
+     "name": "allylamine",
+     "volume_mL": 0.06,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "60 µL allylamine diluted in 1 mL degassed of HPW"
+    }
+   ],
+   "temperature_C": {
+    "value": 70,
+    "evidence": "heated to 70 °C under constant stirring"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "reaction was stirred for a total of 2 h at 70 °C"
+   },
+   "pH": null,
+   "product": {
+    "shape": "solid",
+    "tem_diameter_nm": {
+     "value": 461,
+     "sd": 66,
+     "evidence": "solid nanoactuators (461 ± 66 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": null,
+     "evidence": null
+    }
+   },
+   "post_synthesis_modification": "functionalized with click moiety dibenzocyclooctyne (DBCO)"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of gold nanorods (S1) and their subsequent use in the fabrication of core-shell nanoactuators (S2) and solid nanoactuators (S3). The core-shell nanoactuators are formed by coating the gold nanorods with a polymer, while the solid nanoactuators are synthesized without the gold nanorods. The paper also mentions the use of different monomer ratios for the polymer, but these are not captured in the reagents for S2 and S3 as the specific amounts are not provided. The post-synthesis modification for S2 and S3 includes functionalization with DBCO.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

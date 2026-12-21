@@ -1,0 +1,61 @@
+{
+  "doi": "10.2147/ijn.s494616",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "green synthesis, sericin protein reduces boiling HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·4H2O", "volume_mL": 0.1, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "the sericin solution was quickly added to 100 μL of HAuCl4·4H2O (1 mm)"},
+        {"role": "reducer", "name": "sericin", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 100,
+         "evidence": "First, 0.1 g of sericin was dissolved in 10 mL ultrapure water"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "the mixed solution was heated and boiled at different times with constant stirring"},
+      "time_min": {"value": 14, "evidence": "reached a plateau after 14 min"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 10.07, "sd": null, "evidence": "The average particle sizes of Ser-Au and Ser-Au@MMI were 10.07 nm and 8.79 nm, respectively"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 525, "evidence": "band of typical Au NPs was observed at 525 nm"}
+      },
+      "post_synthesis_modification": "sericin coating"
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "sericin-reduced Au boiled 14 min, then capped with 2-mercapto-1-methylimidazole",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·4H2O", "volume_mL": 0.1, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "100 μL of HAuCl4·4H2O (1 mm) was quickly added to the solution and boiled for 14 min"},
+        {"role": "reducer", "name": "sericin", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 100,
+         "evidence": "The 0.1 g of sericin was dissolved in 10 mL ultrapure water"},
+        {"role": "stabilizer", "name": "2-mercapto-1-methylimidazole (MMI)", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "MMI was added to the mixed solution according to different initial molar ratios (HAuCl4:MMI = 1:1, 1:5, 1:10, and 1:20)"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "100 μL of HAuCl4·4H2O (1 mm) was quickly added to the solution and boiled for 14 min"},
+      "time_min": {"value": 14, "evidence": "100 μL of HAuCl4·4H2O (1 mm) was quickly added to the solution and boiled for 14 min"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 8.79, "sd": null, "evidence": "The average particle sizes of Ser-Au and Ser-Au@MMI were 10.07 nm and 8.79 nm, respectively"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "MMI capping (1:1 to 1:20 HAuCl4:MMI), stirred 10 min"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S2 stands for four MMI ratio variants (Ser-Au@MMI1/5/10/20); a single size 8.79 nm is given for Ser-Au@MMI without saying which ratio. Heating time for S1 is varied in the kinetics study; 14 min is where the reaction plateaued."
+}

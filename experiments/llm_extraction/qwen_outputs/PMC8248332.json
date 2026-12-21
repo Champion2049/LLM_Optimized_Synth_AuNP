@@ -1,0 +1,90 @@
+{
+ "doi": "10.1002/cbic.202000761",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "uses NaAuCl4 and NaBH4 for reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "NaAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.0033,
+     "mass_mg": null,
+     "evidence": "1.4–19.5 μL NaAuCl4 (corresponding to 33–467 nmol gold) was added to the peptide solution under stirring."
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.001,
+     "mass_mg": null,
+     "evidence": "1–10 μL of 0.2 M NaBH4 solution (freshly prepared with 4 °C cold water; corresponding to 0.1–2 μmol) was added and stirred for another hour to reduce Au+I to Au0."
+    },
+    {
+     "role": "stabilizer",
+     "name": "peptide",
+     "volume_mL": 0.13,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.0001,
+     "mass_mg": null,
+     "evidence": "For the syntheses of peptide‐functionalized gold nanoparticles, we dissolved 0.1–1.4 μmol peptide in 0.13–1.87 mL degassed water and adjusted the pH to 5.5–5.7 with 0.1 M sodium hydroxide solution."
+    },
+    {
+     "role": "pH",
+     "name": "sodium hydroxide",
+     "volume_mL": null,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "adjusted the pH to 5.5–5.7 with 0.1 M sodium hydroxide solution."
+    }
+   ],
+   "temperature_C": {
+    "value": 4,
+    "evidence": "freshly prepared with 4 °C cold water"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "stirred for another hour to reduce Au+I to Au0"
+   },
+   "pH": {
+    "value": 5.5,
+    "evidence": "adjusted the pH to 5.5–5.7 with 0.1 M sodium hydroxide solution."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 1.55,
+     "sd": null,
+     "evidence": "At a FAM‐CRAf concentration of 179 μM as obtained by UV/Vis spectroscopy, this corresponds to 1.08×1020 FAM‐Raf molecules per L, giving 1.08×1020/5.85×1018=18 FAM‐CRaf molecules per gold nanoparticle."
+    },
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": null,
+     "evidence": null
+    }
+   },
+   "post_synthesis_modification": "peptide functionalization"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes a synthesis of ultrasmall gold nanoparticles functionalized with a modified CRaf peptide. The synthesis uses NaAuCl4 and NaBH4 under inert atmosphere. The particle size is calculated from AAS and UV/Vis data, and TEM is not explicitly used to measure the diameter. The shape is inferred as spherical from the context.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,62 @@
+{
+ "doi": "10.1016/j.micpath.2022.105687",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom synthesis method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "500 μl of HAuCl4 (1%) (10 mg/ml) (Sigma, US) was added to 25 ml of Milli-Q water (Sigma, US)."
+    },
+    {
+     "role": "reducer",
+     "name": "Na3C6H5O7",
+     "volume_mL": 3,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3 ml of 2H2O–Na3C6H5O7 (1%) (10 mg/ml) (Sigma, US) was added to the boiling solution."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heating the solution"
+   },
+   "time_min": {
+    "value": 22,
+    "evidence": "After 22 min, the color of the solution turned reddish, and the reaction stopped."
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 55,
+     "evidence": "The DLS and SEM results shown in Fig. 3-A & C, respectively revealed that the size of the synthesized Gold nanoparticles was about 50–60 nm."
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 525,
+     "evidence": "The UV–vis results in Fig. 3 -B indicated a strong absorption band at wavelength λ max = 525 nm."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis method is described as a custom method, not fitting any standard routes. The size is reported as 50–60 nm via DLS and SEM, but no TEM diameter is given. The SPR is reported at 525 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

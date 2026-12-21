@@ -1,0 +1,89 @@
+{
+ "doi": "10.1038/s41467-018-06400-0",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "GNRs capped with CTAB surfactant bilayers",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Chemical precursors used for the synthesis were purchased from commercial sources (as indicated) and used without further purification (unless otherwise specified)."
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Chemical precursors used for the synthesis were purchased from commercial sources (as indicated) and used without further purification (unless otherwise specified)."
+    },
+    {
+     "role": "stabilizer",
+     "name": "cetyltrimethylammonium bromide (CTAB)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Using a range of electron microscopy techniques, Kelvin probe microscopy, and simulations Kotov and co-workers showed that gold nanorods capped with CTAB surfactant bilayers (the starting point for the GNR synthesis and surface modification described herein) are non-centrosymmetric resulting from an uneven distribution of CTAB molecules on the nanorod surface."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_width_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": null,
+     "evidence": null
+    }
+   },
+   "post_synthesis_modification": "(3-mercaptopropyl)trimethoxysilane (MPS)–Chol-silane 1 conjugated, thiol-based ligand shell"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis details are described in the Supplementary Information and not in the main text. The GNRs are characterized by TEM, vis-NIR, CD, and TGA. The aspect ratios of GNR1 and GNR2 are 4.3 and 2.2, respectively. The post-synthesis modification involves ligand exchange from CTAB to a thiol-based ligand shell.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

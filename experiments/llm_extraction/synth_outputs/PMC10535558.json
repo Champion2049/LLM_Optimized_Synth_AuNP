@@ -1,0 +1,69 @@
+{
+ "doi": "10.3390/nano13182509",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of boiling HAuCl4 (Turkevich)",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "solvent",
+     "name": "water",
+     "volume_mL": 150,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "to 150 mL of boiling water"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 1.11,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "chloroauric acid (HAuCl4) at 1.11 mM"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 15,
+     "concentration_mM": 69.36,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "15 mL of trisodium citrate at 69.36 mM"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "to 150 mL of boiling water"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "The mixture was stirred whilst boiling for 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10,
+     "evidence": "spherical particles of about 10 nm in size"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "1-amino-6-hexanethiol (AHT) grafting onto TYMV virus capsid"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "HAuCl4 volume not given. A 20 nm gold variant is mentioned without recipe, omitted. Iron oxide synthesis ignored."
+}

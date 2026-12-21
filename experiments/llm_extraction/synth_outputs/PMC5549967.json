@@ -1,0 +1,41 @@
+{
+  "doi": "10.1371/journal.pone.0182985",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "HAuCl4 reduced with citrate in hot chitosan solution (gold-chitosan, AuChi)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "stabilizer", "name": "low molecular weight chitosan", "volume_mL": 100, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 200, "evidence": "200 mg of low molecular weight chitosan were added to 100 mL of miliQ water containing 1% of acetic acid"},
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 1.3, "concentration_mM": 9.6, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1.3 mL of a 9.6 mM HAuCl4 x 3H2O aqueous solution was added slowly"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 0.25, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "250 μL of a 0.1 M sodium citrate solution was added"}
+      ],
+      "temperature_C": {"value": 90, "evidence": "the mixture was heated at 90°C with vigorous stirring until complete dissolution of chitosan"},
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": {"value": 5.65, "sd": null, "evidence": "mean sizes, determined by HR-TEM, of 5.65 nm (AuChi) and 5.90 nm (AuCeO2)"}, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": {"value": 205, "evidence": "hydrodynamic sizes of 205 nm (AuChi) and 133 nm (AuCeO2)"}, "zeta_mV": {"value": 17, "evidence": "zeta potentials of + 17 mV (AuChi) and -19 mV (AuCeO2)"}, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "deposition-precipitation of Au(III) on CeO2 at pH 10, then H2 reduction at 300 °C (gold-ceria, AuCeO2)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 40, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 200, "evidence": "200 mg of HAuCl4 x 3H2O were dissolved in 40 mL of distilled water at RT"},
+        {"role": "pH", "name": "NaOH", "volume_mL": null, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a solution of 0.2 M NaOH was added until pH = 10"},
+        {"role": "other", "name": "CeO2", "volume_mL": 13, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 1000, "evidence": "a suspension of 1.0 g CeO2 in 13 mL of distilled water was added slowly"}
+      ],
+      "temperature_C": {"value": 300, "evidence": "The sample was then heated from RT to 300°C at a rate of 8°C/min during 4.5 h, in presence of H2"},
+      "time_min": null,
+      "pH": {"value": 10, "evidence": "a solution of 0.2 M NaOH was added until pH = 10"},
+      "product": {"shape": null, "tem_diameter_nm": {"value": 5.90, "sd": null, "evidence": "mean sizes, determined by HR-TEM, of 5.65 nm (AuChi) and 5.90 nm (AuCeO2)"}, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": {"value": 133, "evidence": "hydrodynamic sizes of 205 nm (AuChi) and 133 nm (AuCeO2)"}, "zeta_mV": {"value": -19, "evidence": "zeta potentials of + 17 mV (AuChi) and -19 mV (AuCeO2)"}, "spr_nm": null},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S1 stirred 5 min after HAuCl4 and another 5 min after citrate (two stages, no total time stated). S2: stirred overnight at pH 10, filtered, washed, then heated to 300 °C over 4.5 h under H2 (the 4.5 h is a ramp, not a hold). S2 gold particles are supported on CeO2."
+}

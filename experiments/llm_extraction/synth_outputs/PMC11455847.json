@@ -1,0 +1,29 @@
+{"doi":"10.1038/s41538-024-00321-7","syntheses":[
+{"id":"S1","source":"described","route":"Turkevich","route_reason":"boiling HAuCl4 reduced by sodium citrate","uses_seed_from":null,
+"reagents":[
+{"role":"gold","name":"HAuCl4·3H2O","volume_mL":0.5,"concentration_mM":null,"concentration_pct_wv":1,"amount_mmol":null,"mass_mg":null,"evidence":"0.50 mL of 1% HAuCl4·3H2O (1% w/v) was dissolved in a three necked bottle containing 52 mL of DDW"},
+{"role":"reducer","name":"sodium citrate","volume_mL":2,"concentration_mM":null,"concentration_pct_wv":1,"amount_mmol":null,"mass_mg":null,"evidence":"2 mL of sodium-citrate solution (1% w/v, containing 0.05% w/v citric acid) was injected rapidly"}],
+"temperature_C":{"value":null,"boiling_or_reflux":true,"evidence":"heated to boiling with vigorous magnetic stirring"},"time_min":{"value":5,"evidence":"After heating for 5 min, the resultant citrate-stabilized Au NPs colloids were naturally cooled"},"pH":null,
+"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":"aptamer conjugation (Apt-AuNPs)"},
+{"id":"S2","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB/NaBH4 seed solution for rods","uses_seed_from":null,
+"reagents":[
+{"role":"surfactant","name":"CTAB","volume_mL":5,"concentration_mM":200,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"5 mL of CTAB (0.20 M) and 5 mL of HAuCl4·3H2O (0.50 mM) was mixed"},
+{"role":"gold","name":"HAuCl4·3H2O","volume_mL":5,"concentration_mM":0.5,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"5 mL of CTAB (0.20 M) and 5 mL of HAuCl4·3H2O (0.50 mM) was mixed"},
+{"role":"reducer","name":"NaBH4","volume_mL":0.6,"concentration_mM":10,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"0.6 mL of NaBH4 solution (0.01 M) injected rapidly"}],
+"temperature_C":null,"time_min":null,"pH":null,
+"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":null},
+{"id":"S3","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB/5-bromosalicylic acid growth solution with AgNO3 and ascorbic acid","uses_seed_from":"S2",
+"reagents":[
+{"role":"surfactant","name":"CTAB","volume_mL":null,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":1810,"evidence":"1.81 g of CTAB and 0.23 g of 5-bromosalicylic acid were completely dissolved in 50 mL DDW"},
+{"role":"shape_director","name":"5-bromosalicylic acid","volume_mL":null,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":230,"evidence":"1.81 g of CTAB and 0.23 g of 5-bromosalicylic acid were completely dissolved in 50 mL DDW"},
+{"role":"shape_director","name":"AgNO3","volume_mL":2.42,"concentration_mM":4,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"2.42 mL of AgNO3 solution (4 mM) and 50 mL of HAuCl4·3H2O (1 mM) were added in sequence"},
+{"role":"gold","name":"HAuCl4·3H2O","volume_mL":50,"concentration_mM":1,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"2.42 mL of AgNO3 solution (4 mM) and 50 mL of HAuCl4·3H2O (1 mM) were added in sequence"},
+{"role":"reducer","name":"ascorbic acid","volume_mL":0.4,"concentration_mM":60,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"0.40 mL of AA (0.06 M) was injected"},
+{"role":"seed","name":"seed solution","volume_mL":0.16,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"0.16 mL of seed solution was added into the growth solution"}],
+"temperature_C":{"value":30,"evidence":"left undisturbed at 30 °C for 12 h"},"time_min":{"value":720,"evidence":"left undisturbed at 30 °C for 12 h"},"pH":null,
+"product":{"shape":"rod","tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":null}],
+"drug_loading":[],
+"notes":"No gold particle sizes given for S1/S3 (Apt-AuNPs hydrodynamic 33-49 nm is a range, omitted). Fe3O4/COF material ignored."}

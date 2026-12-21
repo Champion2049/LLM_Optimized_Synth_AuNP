@@ -1,0 +1,124 @@
+{
+ "doi": "10.3390/ma16175826",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "PVP10 used as stabilizer/reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "PVP10",
+     "volume_mL": 50,
+     "concentration_mM": null,
+     "concentration_pct_wv": 10,
+     "amount_mmol": null,
+     "mass_mg": 5000,
+     "evidence": "5 g of PVP10 were dispersed in 50 mL of H2O under stirring."
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2.5,
+     "concentration_mM": 3.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2.5 mL of a HAuCl4 3.8 × 10−3 M aqueous solution were added"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "the resulting mixture was left under stirring for 24 h at room temperature."
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "the resulting mixture was left under stirring for 24 h at room temperature."
+   },
+   "pH": {
+    "value": 6,
+    "evidence": "The final pH was 6."
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": 5,
+     "evidence": "the average size of Au NPs in solution was estimated to be approximately 15–20 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 537,
+     "evidence": "Au band is visible at 537 nm in solution"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate-based reduction synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 3.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of a HAuCl4, 3.8 × 10−3 M aqueous solution was added to 50 mL of H2O under stirring."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 5,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of a 38.8 mM sodium citrate solution were added."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "The solution was heated to the boiling point under reflux."
+   },
+   "time_min": {
+    "value": 310,
+    "evidence": "The final solution was left under stirring for 10 min and cooled at room temperature. In 30 min, the solution color changed to black and then red, proving Au NPs formation (AuNP_Citr). For completing the reaction, the solution was left under stirring at room temperature for further 4 h."
+   },
+   "pH": {
+    "value": 6,
+    "evidence": "The final pH was 6."
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 30,
+     "sd": 10,
+     "evidence": "Au NPs of about 30–40 nm in diameter are present."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 529,
+     "evidence": "the maximum absorption peak is centered at about 529 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Two syntheses described: one using PVP10 as stabilizer/reducing agent, another using citrate-based reduction (Turkevich method). Sizes estimated from UV-Vis and SEM. Citrate-based synthesis shows agglomeration on cotton fabric.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,20 @@
+{
+  "doi": "10.1021/acsnano.3c09027",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich", "route_reason": "refluxing HAuCl4 injected with sodium citrate", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 4, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "A 4 mL volume of 25 mM HAuCl4 stock was diluted in 96 mL of H2O"},
+        {"role": "reducer", "name": "sodium citrate tribasic", "volume_mL": 10, "concentration_mM": 38.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 mL of 38.8 mM sodium citrate tribasic was swiftly injected into the flask"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "Once boiling, 10 mL of 38.8 mM sodium citrate tribasic was swiftly injected into the flask and refluxed for 15 min"},
+      "time_min": {"value": 15, "evidence": "swiftly injected into the flask and refluxed for 15 min"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 520, "evidence": "by measuring the peak absorbance (∼520 nm)"}},
+      "post_synthesis_modification": "DNA functionalization (spherical nucleic acids)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Titled 15 nm gold nanoparticles; a numeric TEM size is not reported in the excerpt, so left null."
+}

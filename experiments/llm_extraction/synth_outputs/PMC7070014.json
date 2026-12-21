@@ -1,0 +1,33 @@
+{
+  "doi": "10.1038/s41598-020-60926-2",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "boiling HAuCl4 reduced with trisodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 100, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "100 ml of 1 mM HAuCl4 solution was allowed to boil"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 4, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "4 ml of 1% trisodium citrate was added dropwise"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "100 ml of 1 mM HAuCl4 solution was allowed to boil"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 18, "sd": 5, "evidence": "indicated a size of 18 ± 5 nm with fairly monodispersed particles"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 20, "evidence": "The hydrodynamic diameter of AuNPs was approximately 20 ± 5 nm with zeta potential of −38 mV"},
+        "zeta_mV": {"value": -38, "evidence": "The hydrodynamic diameter of AuNPs was approximately 20 ± 5 nm with zeta potential of −38 mV"},
+        "spr_nm": {"value": 520, "evidence": "The major peak was observed at 520 nm"}
+      },
+      "post_synthesis_modification": "Aflatoxin M1 aptamer adsorbed onto surface"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Heating time not stated."
+}

@@ -1,0 +1,25 @@
+{
+  "doi": "10.1021/acsnanomed.5c00114",
+  "syntheses": [
+    {"id": "S1", "source": "described", "route": "Brust-Schiffrin", "route_reason": "two-phase TOAB/toluene, NaBH4, thiol (MBT) capping", "uses_seed_from": null,
+     "reagents": [
+      {"role": "gold", "name": "HAuCl4", "volume_mL": 40, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 340, "evidence": "340 mg) was dissolved in 40 mL of distilled water"},
+      {"role": "solvent", "name": "toluene", "volume_mL": 70, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Toluene (#T/2250/17, ThermoFisher Scientific, UK, 70 mL)"},
+      {"role": "other", "name": "TOAB", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 2000, "evidence": "Fluorochem Limited, UK, 2 g) was added to the chloroauric acid solution"},
+      {"role": "reducer", "name": "NaBH4", "volume_mL": 20, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 304, "evidence": "UK, 304 mg, 20 mL) was slowly added to the oil phase"},
+      {"role": "stabilizer", "name": "p-methoxybenzenethiol (MBT)", "volume_mL": 20, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 2000, "evidence": "toluene (20 mL) containing MBT (#109525, Sigma-Aldrich, UK, 2 g) was added"}
+     ],
+     "temperature_C": {"value": 37, "evidence": "in an oil bath at 37 °C"},
+     "time_min": null,
+     "pH": null,
+     "product": {"shape": "sphere",
+      "tem_diameter_nm": {"value": 3.8, "sd": 0.8, "evidence": "average diameter of 3.8 ± 0.8 nm"},
+      "rod_length_nm": null, "rod_width_nm": null,
+      "hydrodynamic_nm": {"value": 4.8, "sd": 0.6, "evidence": "hydrodynamic diameter of the MBT-AuNPs was determined to be 4.8 ± 0.6 nm"},
+      "zeta_mV": null,
+      "spr_nm": {"value": 520, "evidence": "maximum absorption wavelength of approximately 520 nm"}},
+     "post_synthesis_modification": "Clustered with PLGA and coated with Ac-HSA to form Ac-HSA-PLGA-AuNCs"}
+  ],
+  "drug_loading": [],
+  "notes": "Time not given as a total: about 5 min reduction, then 4 h MBT stirring. The 5.8 nm particles in urine are excreted particles, not a synthesis product."
+}

@@ -9,6 +9,11 @@ paper can contribute several recipes, so papers never straddle folds), plus a ti
 Also reports the noise floor: the spread of sizes among recipes of the standard Turkevich
 formulation (citrate:Au 3-5 at ~100 C), compared with the same quantity in the automatic set.
 
+The headline numbers use the main tier only (Claude Sonnet extractions). Two checks use the second tier
+(Qwen3-32B extractions of papers the main extraction did not reach, filtered by a second-pass check; see
+verify_extractions.py): the same evaluation on both tiers pooled, and models trained on the main-tier
+papers and tested on the second-tier papers, which no model or prompt was tuned on.
+
 Usage: python experiments/llm_extraction/curated_models.py   (writes exp_curated_model_results.json)
 """
 
@@ -39,8 +44,14 @@ OUT = "exp_curated_model_results.json"
 RATIOS = ["citrate", "nabh4", "ascorbic", "ctab", "agno3", "tannic"]
 
 
-def load():
+def load(tiers=("main",)):
     d = pd.read_csv(DATA)
+    if "tier" in d:
+        d = d[d.tier.isin(tiers)]
+    # Routes come from the fixed reagent rule in verify_extractions.py, so grouping and the
+    # route baseline do not depend on which language model labelled the synthesis.
+    if "route_rule" in d:
+        d["route_llm"], d["route"] = d.route, d.route_rule
     d = d[(d.source == "described") & d.tem_diameter_nm.notna() & (d["shape"].fillna("sphere") == "sphere")]
     d = d[d.route.ne("Seed-Mediated (CTAB rods)") & d.tem_diameter_nm.between(1, 300)].copy()
     # Publication years come from whichever index the paper was drawn from: the text-mined
@@ -131,6 +142,58 @@ def time_split(d, X, cutoff=None):
             **{n: metrics(d.size_nm.values[te], P[n][te], d.route.values[te]) for n in names}}
 
 
+def learning_curve(d, X, fractions=(0.25, 0.5, 0.75, 1.0), repeats=5):
+    """Grouped-CV R^2 when only a fraction of the papers is available. A curve still rising at
+    1.0 says more papers would help; a flat one says the ceiling is in the data, not its size."""
+    papers = d.doi.unique()
+    out = {}
+    for f in fractions:
+        scores = {"route median": [], "XGBoost": [], "within_XGBoost": []}
+        for r in range(repeats):
+            rng = np.random.default_rng(SEED + 100 * r)
+            keep = set(rng.choice(papers, size=max(10, int(f * len(papers))), replace=False))
+            sub = d[d.doi.isin(keep)].reset_index(drop=True)
+            Xs = X.loc[d.doi.isin(keep)].reset_index(drop=True)
+            gid = pd.Series(rng.permutation(sub.doi.nunique()), index=sub.doi.unique())[sub.doi].values
+            P = {n: np.zeros(len(sub)) for n in ["global median", "route median", "Ridge", "Random forest", "XGBoost"]}
+            for tr, te in GroupKFold(n_splits=5).split(Xs, groups=gid):
+                predict_all(sub, Xs, tr, te, P)
+            m_rt = metrics(sub.size_nm.values, P["route median"], sub.route.values)
+            m_xg = metrics(sub.size_nm.values, P["XGBoost"], sub.route.values)
+            scores["route median"].append(m_rt["r2_log"])
+            scores["XGBoost"].append(m_xg["r2_log"])
+            scores["within_XGBoost"].append(m_xg.get("r2_log_within_route", np.nan))
+        out[str(f)] = {"papers": int(max(10, int(f * len(papers)))),
+                       **{k: round(float(np.nanmean(v)), 3) for k, v in scores.items()}}
+    return out
+
+
+def turkevich_frens(d):
+    """Within the Turkevich route alone: does size fall with the citrate-to-gold ratio, and can
+    a model using only that ratio, temperature and time beat the route median on held-out papers?"""
+    from scipy.stats import spearmanr
+    t = d[(d.route == "Turkevich") & d.citrate_to_au.gt(0)].reset_index(drop=True)
+    if len(t) < 30:
+        return {"skipped": f"only {len(t)} Turkevich recipes with a citrate ratio"}
+    rho, p = spearmanr(t.citrate_to_au, t.size_nm)
+    X = pd.DataFrame({"log_citrate_to_au": np.log(t.citrate_to_au), "temperature_c": t.temperature_c,
+                      "log_time_min": np.log10(t.time_min.clip(lower=0.1)),
+                      "log_au_conc_mm": np.log10(t.au_conc_mm.clip(lower=1e-4))})
+    y = np.log(t.size_nm.values)
+    pred_med, pred_rf = np.zeros(len(t)), np.zeros(len(t))
+    gid = pd.Series(np.random.default_rng(SEED).permutation(t.doi.nunique()), index=t.doi.unique())[t.doi].values
+    rf = make_pipeline(SimpleImputer(strategy="median", add_indicator=True),
+                       RandomForestRegressor(n_estimators=500, min_samples_leaf=3, random_state=SEED, n_jobs=-1))
+    for tr, te in GroupKFold(n_splits=5).split(X, groups=gid):
+        pred_med[te] = np.median(y[tr])
+        pred_rf[te] = rf.fit(X.iloc[tr], y[tr]).predict(X.iloc[te])
+    r2 = lambda p_: 1 - np.sum((y - p_) ** 2) / np.sum((y - y.mean()) ** 2)
+    return {"n_recipes": int(len(t)), "n_papers": int(t.doi.nunique()),
+            "spearman_size_vs_citrate_ratio": round(float(rho), 3), "p": float(f"{p:.2g}"),
+            "grouped_r2_median": round(float(r2(pred_med)), 3),
+            "grouped_r2_random_forest": round(float(r2(pred_rf)), 3)}
+
+
 def noise_floor(sizes):
     s = np.asarray(sizes, float)
     if len(s) < 5:
@@ -138,6 +201,19 @@ def noise_floor(sizes):
     return {"n": int(len(s)), "median_nm": round(float(np.median(s)), 1),
             "p10_p90_nm": [round(float(np.quantile(s, .1)), 1), round(float(np.quantile(s, .9)), 1)],
             "log_sd": round(float(np.std(np.log(s))), 3)}
+
+
+def cross_tier(d, routes):
+    """Train on the main-tier papers, predict the second-tier papers."""
+    X = features(d, routes)
+    tr = np.where(d.tier.values == "main")[0]
+    te = np.where(d.tier.values == "second")[0]
+    names = ["global median", "route median", "Ridge", "Random forest", "XGBoost"]
+    P = {n: np.zeros(len(d)) for n in names}
+    predict_all(d, X, tr, te, P)
+    return {"train_recipes": int(len(tr)), "train_papers": int(d.doi.iloc[tr].nunique()),
+            "test_recipes": int(len(te)), "test_papers": int(d.doi.iloc[te].nunique()),
+            **{n: metrics(d.size_nm.values[te], P[n][te], d.route.values[te]) for n in names}}
 
 
 def main():
@@ -155,7 +231,27 @@ def main():
         "time_split_median_year": time_split(d, X),
         "noise_floor_standard_turkevich": {"curated": noise_floor(std_curated.size_nm),
                                            "automatic": noise_floor(std_auto.size_nm.dropna())},
+        "learning_curve": learning_curve(d, X),
+        "turkevich_citrate_ratio": turkevich_frens(d),
     }
+    both = load(("main", "second"))
+    if both.tier.eq("second").any():
+        routes_b = sorted(both.route.unique())
+        Xb = features(both, routes_b)
+        res["with_second_tier"] = {
+            "n_recipes": int(len(both)), "n_papers": int(both.doi.nunique()),
+            "second_tier_recipes": int(both.tier.eq("second").sum()),
+            "second_tier_papers": int(both.doi[both.tier.eq("second")].nunique()),
+            "route_counts": both.route.value_counts().to_dict(),
+            "grouped_cv_5x5": grouped_cv(both, Xb),
+            "time_split_median_year": time_split(both, Xb),
+            "learning_curve": learning_curve(both, Xb),
+            "turkevich_citrate_ratio": turkevich_frens(both),
+            "train_main_test_second": cross_tier(both, routes_b),
+        }
+        second = both[both.tier.eq("second")].reset_index(drop=True)
+        res["with_second_tier"]["second_tier_feature_coverage"] = features(second, sorted(second.route.unique())).notna().mean().round(2).to_dict()
+        res["with_second_tier"]["second_tier_only_grouped_cv_5x5"] = grouped_cv(second, features(second, sorted(second.route.unique())))
     with open(OUT, "w") as f:
         json.dump(res, f, indent=2)
     print(json.dumps(res, indent=2))

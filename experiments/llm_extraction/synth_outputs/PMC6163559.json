@@ -1,0 +1,43 @@
+{
+  "doi": "10.3390/s18093035",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "Nikoobakht-type CTAB/AgNO3/ascorbic acid seed-mediated growth for small GNRs",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": null, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a growth solution containing 0.2 M CTAB, 1 mM HAuCl4"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a growth solution containing 0.2 M CTAB, 1 mM HAuCl4"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": null, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "various amounts of 4 mM AgNO3"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": null, "concentration_mM": 78.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "78.8 mM ascorbic acid reducing agent"},
+        {"role": "seed", "name": "seed solution (CTAB 0.4 M, HAuCl4 1 mM, NaBH4 10 mM)", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "addition of 12 to 24 μL of seed solution"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 30, "evidence": "the growth mechanism ends after around 30 min of reacting time"},
+      "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null,
+        "zeta_mV": {"value": 42.5, "evidence": "determined to be strongly positive, +42.5 mV"},
+        "spr_nm": {"value": 725, "evidence": "A representative TEM microscopic image of the GNRs at 725 nm"}},
+      "post_synthesis_modification": "immobilized on filter paper; p-ATP grafting"
+    },
+    {
+      "id": "S2", "source": "described", "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "Vigderman-Zubarev hydroquinone-reduced seed-mediated growth for high-LSPR GNRs",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": null, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a mixture of 0.1 M CTAB surfactant, 25 mM HAuCl4"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a mixture of 0.1 M CTAB surfactant, 25 mM HAuCl4"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": null, "concentration_mM": 20, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "different volumes ranging from 60 to 95 μL of 20 mM AgNO3"},
+        {"role": "reducer", "name": "hydroquinone", "volume_mL": null, "concentration_mM": 500, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.5 M hydroquinone reducing agent"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.3, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "A constant volume of 300 μL seed solution was added"},
+        {"role": "reducer", "name": "NaBH4 (seed)", "volume_mL": null, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "4 °C cold 10 mM NaBH4 solution"}
+      ],
+      "temperature_C": {"value": 45, "evidence": "The final solution was left undisturbed overnight at 45 °C"},
+      "time_min": null, "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Two protocols; longitudinal LSPR tuned 672-1042 nm (aspect ratio 2.5-6.2) by varying AgNO3/seed volumes. Sizes only given in simulation text (40 nm x 12 nm for one GNR), not attributed to a specific sample. Seed volumes in S1 given as range."
+}

@@ -1,0 +1,73 @@
+{
+ "doi": "10.1002/mp.18006",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1.18,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.18 mL of 1% tetrachloroauric acid (HAuCl4)"
+    },
+    {
+     "role": "reducer",
+     "name": "tribasic sodium citrate",
+     "volume_mL": 1.2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.2 mL of tribasic sodium citrate was rapidly added to the solution"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "brought to a boil"
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "left to boil for 5 min"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12.8,
+     "sd": 0.12,
+     "evidence": "TEM images confirm the core diameter of the as‐made citrate‐capped GNPs at 12.8 nm ± 0.12 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 16.2,
+     "evidence": "The hydrodynamic diameter of the GNPs increased from 16.2 nm ± 0.2 nm to 24.2 nm ± 0.1 nm with the conjugation of PEG and RGD"
+    },
+    "zeta_mV": {
+     "value": -37.95,
+     "evidence": "The ζ‐potential of the bare GNPs and GNP‐PEG‐RGD complex was measured to be −37.95 mV± 0.31 mV and −4.66 mV± 0.29 mV, respectively"
+    },
+    "spr_nm": {
+     "value": 521.75,
+     "evidence": "The addition of PEG and RGD red‐shifted the spectra peaks of UV‐VIS from 521.75 nm to 522.15 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The PEG and RGD conjugation is considered a post-synthesis modification. The hydrodynamic diameter is reported after PEG and RGD conjugation. The zeta potential is reported for both bare GNPs and the PEG-RGD complex. The UV-Vis SPR is reported for both bare GNPs and the PEG-RGD complex.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

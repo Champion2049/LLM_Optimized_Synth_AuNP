@@ -1,0 +1,33 @@
+{
+  "doi": "10.3390/molecules23081949",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "trisodium citrate heating reduction of chloroauric acid",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "chloroauric acid", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "a chloroauric acid solution (50 mg/L) was heated for boiling at 360 °C"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 4, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "then 4 mL of trisodium citrate solution (5 mg/mL) was added"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "a chloroauric acid solution (50 mg/L) was heated for boiling at 360 °C"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 27.8, "sd": 5.6, "evidence": "the minimum size of AuNPs was 16.7 nm, the maximum size was 36.7 nm, the average was 27.8 nm, and the standard deviation was 5.6 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 543, "evidence": "the UV/Visible characteristic absorption peak of AuNPs was at 543 nm"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Gold given as 50 mg/L and citrate as 5 mg/mL (mass concentrations, no volumes of gold solution), so not entered as mM or %. 360 C is the stirrer setting, not the solution temperature; recorded as boiling. Silver colloid used for SERS is not gold and ignored."
+}

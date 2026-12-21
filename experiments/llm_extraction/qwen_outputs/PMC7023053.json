@@ -1,0 +1,158 @@
+{
+ "doi": "10.3390/nano10010045",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "uses NaBH4 as reducing agent and taurine as capping agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.5,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "500 µL of 0.025 M chloroauric acid"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 1,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 0.1 M NaBH4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "taurine",
+     "volume_mL": 2,
+     "concentration_mM": 400,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of 0.4 M taurine"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "one at boiling temperature and the other at room temperature"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": 3.3,
+    "evidence": "the pH was set at 3.30"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 6.9,
+     "sd": null,
+     "evidence": "the average mean size of the nanospheres was about 6.9 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 73.09,
+     "evidence": "the average hydrodynamic radius ... was 73.09 nm"
+    },
+    "zeta_mV": {
+     "value": -32.5,
+     "evidence": "negative zeta potential values of −32.5 mV"
+    },
+    "spr_nm": {
+     "value": 515,
+     "evidence": "absorbance λmax values of 515 nm"
+    }
+   },
+   "post_synthesis_modification": "taurine capping"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "uses NaBH4 as reducing agent and taurine as capping agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.5,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "500 µL of 0.025 M chloroauric acid"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.5,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 mL of 0.1 M NaBH4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "taurine",
+     "volume_mL": 2,
+     "concentration_mM": 400,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of 0.4 M taurine"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "one at boiling temperature and the other at room temperature"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": 3.3,
+    "evidence": "the pH was set at 3.30"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 46.3,
+     "sd": null,
+     "evidence": "the average mean size of the nanospheres was about 46.3 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 106.8,
+     "evidence": "the average hydrodynamic radius ... was 106.8 nm"
+    },
+    "zeta_mV": {
+     "value": -40.5,
+     "evidence": "negative zeta potential values of −40.5 mV"
+    },
+    "spr_nm": {
+     "value": 545,
+     "evidence": "absorbance λmax values of 545 nm"
+    }
+   },
+   "post_synthesis_modification": "taurine capping"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Two different syntheses (S1 and S2) were performed with different amounts of NaBH4 (1 mL vs. 0.5 mL) and resulted in different nanoparticle sizes (6.9 nm and 46.3 nm). The temperature was not quantified but described as boiling and room temperature. The pH was reported for the final samples but not during synthesis. The paper mentions a control sample without taurine, but no details are given for its synthesis.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

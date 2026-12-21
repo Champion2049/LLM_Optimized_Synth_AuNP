@@ -1,0 +1,63 @@
+{
+ "doi": "10.3390/s20071820",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of 0.01% (w/v) HAuCl4∙3H2O"
+    },
+    {
+     "role": "reducer",
+     "name": "C6H5Na3O7·2H2O",
+     "volume_mL": 3.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3.5 mL of 1% (w/v) C6H5Na3O7∙2H2O"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "heated at 90 °C"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "30 min of reaction"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": 5,
+     "evidence": "measured average diameter of AuNPs was 20 ± 5 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "UV–Vis spectrum of colloid AuNPs exhibited a characteristic plasmon absorption peak at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "electrostatically adsorbed onto polyelectrolyte-coated latex spheres"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of AuNPs is described as a citrate reduction method. The AuNPs are later electrostatically adsorbed onto polyelectrolyte-coated latex spheres. The shape is inferred as spherical from the TEM measurement and the SPR peak at 520 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

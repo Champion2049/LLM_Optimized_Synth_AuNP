@@ -1,0 +1,101 @@
+{
+ "doi": "10.3390/nano10091644",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "reduction of HAuCl4 with sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 180,
+     "concentration_mM": 0.508,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.0914,
+     "mass_mg": 36,
+     "evidence": "0.036 g of sealed tetrachloroauric acid (HAuCl4·3H2O, MM = 393.835 g/mol, purity ≥ 99.9%, Sigma-Aldrich, Buchs, Switzerland) were dissolved in 180 mL of double distilled H2O (concentration of this stock solution 5.08 × 10−4 M, mols of Au3+ = 9.14 × 10−5)."
+    },
+    {
+     "role": "reducer",
+     "name": "Na3C6H5O7·2H2O",
+     "volume_mL": 2,
+     "concentration_mM": 23.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.0476,
+     "mass_mg": 14,
+     "evidence": "0.014 g of sodium citrate dihydrate (Na3C6H5O7·2H2O, MM = 294.10 g/mol, Sigma-Aldrich, Buchs, Switzerland) were dissolved in 2 mL of fresh, double distilled H2O (2.38 × 10−2 M, mols of Cit3− = 4.76 × 10−5) and added to the boiling tetrachloroauric acid solution while stirring, thus, obtaining a Cit3−/Au3+ ratio = 5.21 [46]."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "brought it to boil on a heating plate, while stirring."
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "This solution was refluxed 20 min and its color turned to ruby red, typical of Au NPs in water."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10,
+     "evidence": "While single and highly dispersed Au nanoparticles, having a mean radius of about 5 nm, have been obtained from the reduction of the tetrachloroauric acid with sodium citrate (Figure 7a),"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520.6,
+     "evidence": "The Au surface plasmon resonance (SPR) peak lies at 520.6 nm (Abs = 1.5)."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Au NPs–porphyrin nanostructures",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "Di-Triazine-Porphyrin",
+     "volume_mL": 0.9,
+     "concentration_mM": 20.7,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.0186,
+     "mass_mg": null,
+     "evidence": "aliquots of a 2.07 × 10−5 M porphyrin CH3OH solution (final added volume 900 µL, in 400 min, corresponding to 1.86 × 10−8 mol) to 100 µL of an Au NPs aqueous 1.97 × 10−7 M solution, diluted with 2 mL of CH3OH (final total volume 3 mL) [52]."
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 400,
+    "evidence": "aliquots of a 2.07 × 10−5 M porphyrin CH3OH solution (final added volume 900 µL, in 400 min, corresponding to 1.86 × 10−8 mol) to 100 µL of an Au NPs aqueous 1.97 × 10−7 M solution, diluted with 2 mL of CH3OH (final total volume 3 mL) [52]."
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 612,
+     "evidence": "the Au NPs plasmon resonance moved to 612 nm (already upon the addition of 240 µL of the porphyrin), thus, overlapping with the two higher wavelength Q-bands."
+    }
+   },
+   "post_synthesis_modification": "covalent anchoring with porphyrin"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The second synthesis (S2) is a post-synthesis modification of the first (S1) with porphyrin molecules. The TEM diameter is derived from the mean radius of 5 nm. The SPR peak of the Au NPs–porphyrin nanostructures is reported at 612 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

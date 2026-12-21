@@ -1,0 +1,23 @@
+{
+  "doi": "10.3390/s20113137",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Brust-Schiffrin", "route_reason": "NaBH4 reduction of HAuCl4 in chloroform with CTAB, organic-phase AuNPs",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 72.8, "evidence": "0.0728 g cetyltrimethylammonium bromide (CTAB)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1.78, "concentration_mM": 2.43, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1.78 mL of 2.43 mM hydrogen tetrachloroaurate (III) solution"},
+        {"role": "solvent", "name": "chloroform", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "mixed in chloroform with a final volume of 10 mL"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.8, "concentration_mM": 150, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "800 μL ethanolic solution of 0.15 M sodium borohydride (NaBH4)"}
+      ],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": "sphere",
+        "tem_diameter_nm": {"value": 7.7, "sd": 1.5, "evidence": "the mean diameter of the AuNPs is 7.7 ± 1.5 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 524, "evidence": "showed one peak wavelength at 524 nm with absorbance about 1.2 a.u."}},
+      "post_synthesis_modification": "immobilised on MPTMS-functionalised optical fibre (SEM size on fibre 7.7 ± 1.8 nm)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Stirring 10 min before and 30 min after NaBH4 addition, then 3 h standing, so total time left null."
+}

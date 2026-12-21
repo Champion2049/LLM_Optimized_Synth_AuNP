@@ -1,0 +1,69 @@
+{
+ "doi": "10.2147/ijn.s138178",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "biological reduction using plant extract",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a 1 mM HAuCl4 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "KC extract",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a mixture of a 1 mM HAuCl4 solution and the KC extract"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "incubated for 15 min at 200 rpm and 25°C"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "incubated for 15 min at 200 rpm and 25°C"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 41.07,
+     "sd": 3.05,
+     "evidence": "the synthesized KC-GNs were approximately spherical or hexagonal with lattice fringes and were ~41.07±3.05 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 54.02,
+     "evidence": "the average particle size of KC-GNs was 54.02±2.19 nm"
+    },
+    "zeta_mV": {
+     "value": -20.3,
+     "evidence": "the zeta potential was −20.3±0.04 mV"
+    },
+    "spr_nm": {
+     "value": 526,
+     "evidence": "the spectrum of the KC-GNs showed a characteristic absorption peak at a wavelength of ~526 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes a green synthesis of gold nanoparticles using a plant extract (KC). The synthesis is categorized as 'Other' due to the use of a biological reducing agent. The TEM diameter is reported as ~41.07 nm, while the hydrodynamic diameter is 54.02 nm. The SPR peak is at ~526 nm, and the zeta potential is -20.3 mV. The shape is described as spherical or hexagonal.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

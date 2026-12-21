@@ -1,0 +1,37 @@
+{
+  "doi": "10.1038/s42003-020-1016-z",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Seed-Mediated (CTAB rods)", "route_reason": "NaBH4/citrate seed mixture used in CTAB/AgNO3/ascorbic acid growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.08, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "80 μL of 0.01 M NaBH4"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.1, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "100 μL of 0.01 M HAuCl4"},
+        {"role": "stabilizer", "name": "sodium citrate", "volume_mL": 0.14, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "140 μL of 0.01 M citrate sodium"},
+        {"role": "solvent", "name": "ultrapure water", "volume_mL": 9.625, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "9.625 mL of ultrapure water"}
+      ],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Seed-Mediated (CTAB rods)", "route_reason": "growth solution with CTAB, AgNO3, HCl and ascorbic acid",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.8, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "800 μL of 0.01 M HAuCl4"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.1, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "100 μL of 0.01 M AgNO3"},
+        {"role": "pH", "name": "HCl", "volume_mL": 0.1, "concentration_mM": 800, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "100 μL of 0.8 M HCl"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.4, "concentration_mM": 150, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "400 μL of 0.15 M ascorbic acid"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 50, "concentration_mM": 90, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "50 mL of 0.09 M CTAB solution"}
+      ],
+      "temperature_C": {"value": 37, "evidence": "The reaction solution was left at 37 °C overnight."},
+      "time_min": null, "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null,
+        "zeta_mV": {"value": -38, "evidence": "Negative ζ potentials of −44 mV and −38 mV were obtained for GQDs and AuNPs"},
+        "spr_nm": {"value": 524, "evidence": "The absorption spectra of NFGL showed a sharp band at ~524 nm"}},
+      "post_synthesis_modification": "PEG dithiol surfactant exchange, then encapsulation in DSPC/cholesterol liposomes with GQDs (NFGL)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Seed volume added to growth solution is not given. Product is called AuNPs; the 524 nm band is from loaded AuNPs in NFGL liposomes. No numeric DOX loading in the excerpt; no numeric AuNP size."
+}

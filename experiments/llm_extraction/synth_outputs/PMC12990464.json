@@ -1,0 +1,20 @@
+{
+  "doi": "10.1186/s12951-026-04081-2",
+  "syntheses": [
+    {"id": "S1", "source": "described", "route": "Turkevich", "route_reason": "citrate reduction of HAuCl4 in boiling water", "uses_seed_from": null,
+     "reagents": [
+      {"role": "reducer", "name": "trisodium citrate dihydrate", "volume_mL": 150, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 97.1, "evidence": "97.1 mg of trisodium citrate dihydrate was dissolved in 150 mL of deionized water"},
+      {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 1, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of HAuCl4·3H2O (25 mM)"}
+     ],
+     "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "After the solution reached boiling for 15 min"},
+     "time_min": null, "pH": null,
+     "product": {"shape": "sphere",
+      "tem_diameter_nm": {"value": 10, "evidence": "average diameter of approximately 10 nm"},
+      "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null,
+      "zeta_mV": {"value": -17.17, "sd": 0.92, "evidence": "GNPs (zeta potential=−17.17 ± 0.92 mV)"},
+      "spr_nm": null},
+     "post_synthesis_modification": "Concentrated with PEG solution; conjugated to peptide nanofibers loaded with doxorubicin (PGDCs)"}
+  ],
+  "drug_loading": [],
+  "notes": "Reaction time not stated (heated until burgundy). DLS size given as a 20-80 nm range, omitted. DOX added at fixed concentrations; no loading efficiency reported in the excerpt."
+}

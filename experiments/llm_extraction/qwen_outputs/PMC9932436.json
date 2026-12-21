@@ -1,0 +1,132 @@
+{
+ "doi": "10.1049/nbt2.12100",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "Na3Cit added to boiling HAuCl4 solution",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 0.05,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 ml of deionised water was added to 58 μL of 0.05 M HAuCl4."
+    },
+    {
+     "role": "reducer",
+     "name": "Na3C6H5O7",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 ml of 1% Na3Cit solution should be suddenly added to boiling HAuCl4 solution with a concentration of 0.01 by weight."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "After about 5 min vigorously stirring at boiling temperature and complete colour change, the synthesis process was performed."
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "After about 5 min vigorously stirring at boiling temperature and complete colour change, the synthesis process was performed."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12,
+     "sd": 1,
+     "evidence": "The synthesised NPs were 12–19 nm and 13–29 nm in methods I and II respectively."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 19,
+     "evidence": "The synthesised NPs were 12–19 nm and 13–29 nm in methods I and II respectively."
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "SPR spectrum of AuNPs obtained from synthesis experiments in the tested range of initial temperature except for 25°C; exhibits the curves with a narrow and sharp peak around 520 nm in both methods."
+    }
+   },
+   "post_synthesis_modification": "citrate capping"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "HAuCl4 added to boiling Na3Cit solution",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 0.05,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 ml of deionised water was added to 58 μL of 0.05 M HAuCl4."
+    },
+    {
+     "role": "reducer",
+     "name": "Na3C6H5O7",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 ml of 1% Na3Cit solution should be suddenly added to boiling HAuCl4 solution with a concentration of 0.01 by weight."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "After about 5 min vigorously stirring at boiling temperature and complete colour change, the synthesis process was performed."
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "After about 5 min vigorously stirring at boiling temperature and complete colour change, the synthesis process was performed."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13,
+     "sd": 8,
+     "evidence": "The synthesised NPs were 12–19 nm and 13–29 nm in methods I and II respectively."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 29,
+     "evidence": "The synthesised NPs were 12–19 nm and 13–29 nm in methods I and II respectively."
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "SPR spectrum of AuNPs obtained from synthesis experiments in the tested range of initial temperature except for 25°C; exhibits the curves with a narrow and sharp peak around 520 nm in both methods."
+    }
+   },
+   "post_synthesis_modification": "citrate capping"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Two syntheses (S1 and S2) were performed using the Turkevich method with different addition orders of reagents. The particle sizes vary between 12–19 nm and 13–29 nm for methods I and II, respectively. The SPR peak is consistently around 520 nm. The pH was varied in experiments but not reported for the specific syntheses extracted here.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

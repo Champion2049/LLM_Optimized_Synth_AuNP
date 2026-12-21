@@ -1,0 +1,33 @@
+{
+  "doi": "10.3390/bios15010016",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "text says synthesized via the Turkevich method, citrate and HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 18, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "2 mL of sodium citrate (84 mM) was rapidly added to a 90 °C HAuCl4 solution (18 mL, 0.5 mM)"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 2, "concentration_mM": 84, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "2 mL of sodium citrate (84 mM) was rapidly added to a 90 °C HAuCl4 solution (18 mL, 0.5 mM)"}
+      ],
+      "temperature_C": {"value": 90, "evidence": "2 mL of sodium citrate (84 mM) was rapidly added to a 90 °C HAuCl4 solution (18 mL, 0.5 mM)"},
+      "time_min": {"value": 30, "evidence": "This mixture was continuously stirred at a speed of 500 rpm for 30 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 15, "sd": null, "evidence": "The GNPs used in these experiments exhibited a uniform monodisperse size distribution with an average diameter of 15 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 525, "evidence": "Initially, GNPs without cystine exhibited a red color and an absorption peak at 525 nm"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Paper is about cystine sensing/removal; the 15 nm diameter is stated for the GNPs used (Figure S1), method of measurement not explicit."
+}

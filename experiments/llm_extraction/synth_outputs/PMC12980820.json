@@ -1,0 +1,24 @@
+{
+  "doi": "10.1021/acs.langmuir.5c06700",
+  "syntheses": [
+    {"id": "S1", "source": "described", "route": "Brust-Schiffrin", "route_reason": "TOABr phase-transfer, butanethiol, NaBH4 reduction giving Au25(SC4)18 clusters", "uses_seed_from": null,
+     "reagents": [
+      {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 250, "evidence": "∼250 mg of HAuCl4·3H2O and 415 mg of TOABr"},
+      {"role": "other", "name": "TOABr", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 415, "evidence": "415 mg of TOABr were dissolved in 15 mL of tetrahydrofuran"},
+      {"role": "solvent", "name": "tetrahydrofuran", "volume_mL": 15, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "415 mg of TOABr were dissolved in 15 mL of tetrahydrofuran"},
+      {"role": "stabilizer", "name": "n-butanethiol", "volume_mL": 0.408, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.408 mL of n-butanethiol was added"},
+      {"role": "reducer", "name": "NaBH4", "volume_mL": 5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 240, "evidence": "∼240 mg of NaBH4 dissolved in 5 mL of cold water"}
+     ],
+     "temperature_C": null,
+     "time_min": {"value": 1440, "evidence": "the mixture was stirred for 24 h"},
+     "pH": null,
+     "product": {"shape": "cluster",
+      "tem_diameter_nm": {"value": 1.37, "sd": 0.44, "evidence": "TEM (1.37 ± 0.44 nm)"},
+      "rod_length_nm": null, "rod_width_nm": null,
+      "hydrodynamic_nm": {"value": 1.6, "sd": 0.12, "evidence": "measured using DLS, was 1.6 ± 0.12 nm"},
+      "zeta_mV": null, "spr_nm": null},
+     "post_synthesis_modification": null}
+  ],
+  "drug_loading": [],
+  "notes": "Au25 atomically precise nanocluster; sizes are cluster sizes. Subsequent oxidation, purification steps not recorded."
+}

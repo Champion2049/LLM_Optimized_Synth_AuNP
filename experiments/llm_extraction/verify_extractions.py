@@ -13,6 +13,18 @@ Outputs (experiments/llm_extraction/):
   verification_summary.json       pass/fail counts per field type
   validation_sample.csv           random sample for checking by hand against the papers
 
+The dataset has two tiers, recorded in the "tier" column:
+  main    outputs/ and synth_outputs/: Claude Sonnet subagents, except 15 synth_outputs papers extracted by
+          DeepSeek V4.1 Flash through the opencode agent (listed in opencode_runs.jsonl).
+  second  qwen_outputs/: Qwen3-32B-AWQ, served with vLLM, on papers the main extraction did not reach.
+          A mid-sized open model more often files the wrong number in a field, so each of its verified
+          sizes, temperatures and times was re-checked by the same model with the surrounding text
+          (run_local_judge.py -> size_judgments_v2_qwen32b.jsonl). Only sizes judged the measured diameter of
+          bare gold particles (and not belonging to a nanorod) and temperatures and times judged to belong to
+          the gold reaction step are kept. Its drug-loading values are not used.
+          The two tiers share no papers.
+manual_corrections.csv lists values removed after checking by hand.
+
 Usage: python experiments/llm_extraction/verify_extractions.py
 """
 
@@ -29,10 +41,26 @@ HERE = "experiments/llm_extraction"
 INPUTS, OUTPUTS = f"{HERE}/inputs", f"{HERE}/outputs"
 # (inputs, outputs) pairs to verify: the original corpus-derived set and the wider Europe PMC
 # synthesis set, which is keyed by PMCID instead of DOI.
-PAIRS = [(INPUTS, OUTPUTS), (f"{HERE}/synth_inputs", f"{HERE}/synth_outputs")]
+PAIRS = [(INPUTS, OUTPUTS, "main"), (f"{HERE}/synth_inputs", f"{HERE}/synth_outputs", "main"),
+         (f"{HERE}/synth_inputs", f"{HERE}/qwen_outputs", "second")]
+JUDGMENTS = f"{HERE}/size_judgments_v2_qwen32b.jsonl"
+CORRECTIONS = f"{HERE}/manual_corrections.csv"
+# Nanorod widths pass the value check as "diameters"; for the second tier they are dropped outright.
+ROD_EVIDENCE = re.compile(r"\brods?\b|nanorod|AuNRs?\b|GNRs?\b|\bNRs?\b|aspect ratio|\bwidth\b|transvers|length", re.I)
 NUM = re.compile(r"\d+(?:[.,]\d+)?")
 SCI = re.compile(r"(\d+(?:\.\d+)?)\s*[×xX]\s*10\s*[−\-–^]?\s*(\d+)")
 SCALES = (1, 1e3, 1e-3, 60, 1 / 60, 1e6, 1e-6)  # unit-prefix and h/min/s conversions only
+# Reagent amounts are checked against the unit written next to the number, so that "340 mM" cannot be
+# recorded as 340000 mM. Factors convert to the schema's units: mL, mM, mmol, mg.
+_MU = "[µμu]"
+UNITS = {
+    "vol": [(r"mL|ml", 1), (_MU + r"L|" + _MU + r"l", 1e-3), (r"nL", 1e-6), (r"L(?![a-z])|l(?![a-z])", 1e3)],
+    "conc": [(r"mM|mmol\s*(?:/|·|\s)\s*L|mmol\s*L\s*[−\-–]1", 1), (_MU + r"M|" + _MU + r"mol\s*/\s*L", 1e-3),
+             (r"nM", 1e-6), (r"M(?![a-zA-Z])|mol\s*(?:/|·|\s)\s*L|mol\s*L\s*[−\-–]1", 1e3)],
+    "mmol": [(r"mmol(?!\s*(?:/|·)?\s*L)", 1), (_MU + r"mol(?!\s*/\s*L)", 1e-3), (r"nmol", 1e-6),
+             (r"mol(?!\s*(?:/|·)?\s*L)", 1e3)],
+    "mass": [(r"mg", 1), (_MU + r"g", 1e-3), (r"ng", 1e-6), (r"kg", 1e6), (r"g(?![a-zA-Z])", 1e3)],
+}
 
 MOLAR_MASS = {"gold": 393.83, "citrate": 294.10, "nabh4": 37.83, "ascorbic": 176.12,
               "ctab": 364.45, "agno3": 169.87, "toab": 546.79, "tannic": 1701.2}
@@ -43,6 +71,34 @@ NAME_RX = {
     "agno3": r"agno3|silver nitrate", "toab": r"toab|tetraoctylammonium", "tannic": r"tannic",
 }
 NAME_RX = {k: re.compile(v, re.I) for k, v in NAME_RX.items()}
+PVP_EG = re.compile(r"polyvinylpyrrolidone|\bpvp\b|ethylene glycol|diethylene glycol", re.I)
+BOROHYDRIDE = re.compile(r"borohydride|bh4", re.I)
+THIOL = re.compile(r"thiol|-sh\b|\bsh\)|mercapto|tiopronin|glutathione|cysteine|nibc|toluene", re.I)
+
+
+def route_rule(names, seeded, shape, temp, llm_route):
+    """Route from the reagents named in a recipe, by fixed rule, so that the route used for
+    grouping and baselines does not depend on which language model labelled it. A record
+    that names no reagents at all gives the rule nothing to work with and keeps the
+    extractor's label; such records carry no recipe features either."""
+    if not any(names):
+        return llm_route or "Other"
+    has = {k for k, rx in NAME_RX.items() if any(rx.search(n) for n in names)}
+    bh4 = any(BOROHYDRIDE.search(n) for n in names)
+    if "ctab" in has and ("agno3" in has or shape == "rod"):
+        return "Seed-Mediated (CTAB rods)"
+    if seeded or ("ctab" in has and bh4):  # growth steps, and the CTAB seeds made for them
+        return "Seed-Mediated (spheres)"
+    if "toab" in has or (bh4 and any(THIOL.search(n) for n in names)):
+        return "Brust-Schiffrin"
+    if bh4 and "citrate" in has:
+        return "Citrate-NaBH4"
+    if "citrate" in has and not bh4 and (temp is None or temp >= 70):
+        return "Turkevich"
+    if any(PVP_EG.search(n) for n in names):
+        return "Polyol"
+    return "Other"
+
 
 stats = Counter()
 
@@ -75,14 +131,53 @@ def check(value, evidence, source, kind):
     return float(value)
 
 
+_NUMSCI = re.compile(r"(\d+(?:[.,]\d+)?)(?:\s*[×xX·∙⋅*]\s*10\s*\^?\s*([−\-–]?)\s*(\d+))?")
+
+
+def unit_after(text, dim):
+    """Conversion factor of a unit of this dimension at the start of text (after an optional hyphen), else None."""
+    for pattern, factor in UNITS[dim]:
+        if re.match(r"\s*-?\s*(?:" + pattern + ")", text):
+            return factor
+    return None
+
+
+def check_amount(value, evidence, source, dim):
+    """check(), plus a unit test: if the number the value came from is written with a unit of this
+    dimension, the value must equal that number converted from that unit (so "340 mM" cannot become
+    340000 mM). A number without its own unit (e.g. early items of "2.5, 1.9 and 1.2 mL") falls back
+    to check()'s scale rule."""
+    v = check(value, evidence, source, "reagent amount")
+    if v is None:
+        return None
+    ev, target, seen_unit = norm(evidence), abs(v), False
+    for m in _NUMSCI.finditer(ev):
+        n = float(m.group(1).replace(",", "."))
+        if m.group(3):
+            n *= 10 ** (-int(m.group(3)) if m.group(2) else int(m.group(3)))
+        f = unit_after(ev[m.end():], dim)
+        if f is None:
+            if any(abs(n * sc - target) <= 1e-9 + 0.005 * max(target, 1e-12) for sc in SCALES):
+                return v  # unitless occurrence of a matching number: old rule
+            continue
+        seen_unit = True
+        if abs(n * f - target) <= 1e-9 + 0.005 * max(target, 1e-12):
+            return v
+    if seen_unit:  # the number only appears with a unit that converts to something else
+        stats["reagent amount: verified"] -= 1
+        stats["reagent amount: unit mismatch"] += 1
+        return None
+    return v
+
+
 def reagent_parts(r, source):
     """Verified pieces of one reagent entry: (key, {vol, conc, mmol, mass})."""
     ev = r.get("evidence")
     parts = {
-        "vol": check(r.get("volume_mL"), ev, source, "reagent amount"),
-        "conc": check(r.get("concentration_mM"), ev, source, "reagent amount"),
-        "mmol": check(r.get("amount_mmol"), ev, source, "reagent amount"),
-        "mass": check(r.get("mass_mg"), ev, source, "reagent amount"),
+        "vol": check_amount(r.get("volume_mL"), ev, source, "vol"),
+        "conc": check_amount(r.get("concentration_mM"), ev, source, "conc"),
+        "mmol": check_amount(r.get("amount_mmol"), ev, source, "mmol"),
+        "mass": check_amount(r.get("mass_mg"), ev, source, "mass"),
     }
     pct = check(r.get("concentration_pct_wv"), ev, source, "reagent amount")
     key = "gold" if r.get("role") == "gold" else \
@@ -107,14 +202,60 @@ def combine_mmol(p, key):
 def field(obj, source, kind):
     if not obj:
         return None
+    if not isinstance(obj, dict):  # a bare value with no evidence span cannot be verified
+        return check(obj, None, source, kind)
     return check(obj.get("value"), obj.get("evidence"), source, kind)
 
 
+def load_judgments():
+    """(paper key, synthesis id, kind) -> category from the second-pass check of the Qwen values."""
+    if not os.path.exists(JUDGMENTS):
+        return {}
+    out = {}
+    for line in open(JUDGMENTS, encoding="utf-8"):
+        if line.strip():
+            j = json.loads(line)
+            _, key, sid, kind, _ = j["id"].split("|")
+            out[(key, sid, kind)] = j["category"]
+    return out
+
+
+def second_tier_filter(row, s, key, judged, tier_stats):
+    """Drop Qwen values the second-pass check did not accept."""
+    keep = {"size": "measured_diameter", "temperature": "gold_reaction_step", "time": "gold_reaction_step"}
+    for kind, col in (("size", "tem_diameter_nm"), ("temperature", "temperature_c"), ("time", "time_min")):
+        if row[col] is None:
+            continue
+        cat = judged.get((key, str(s.get("id")), kind))
+        ok = cat == keep[kind]
+        if ok and kind == "size":
+            ev = ((s.get("product") or {}).get("tem_diameter_nm") or {}).get("evidence") or ""
+            ok = "rod" not in str(row["shape"] or "").lower() and not ROD_EVIDENCE.search(ev)
+            if not ok:
+                tier_stats["second tier: size dropped (nanorod)"] += 1
+        if not ok:
+            if cat != keep[kind]:
+                tier_stats[f"second tier: {kind} dropped ({cat or 'not checked'})"] += 1
+            row[col] = None
+            if kind == "size":
+                row["tem_sd_nm"] = None
+        else:
+            tier_stats[f"second tier: {kind} kept"] += 1
+
+
 def main():
+    global stats
     syn_rows, dl_rows = [], []
-    outs = [(src_dir, o) for src_dir, out_dir in PAIRS
+    judged = load_judgments()
+    corrections = pd.read_csv(CORRECTIONS) if os.path.exists(CORRECTIONS) else pd.DataFrame(columns=["key", "synthesis_id", "field"])
+    fixes = {(r.key, r.synthesis_id): [] for r in corrections.itertuples()}
+    for r in corrections.itertuples():
+        fixes[(r.key, r.synthesis_id)].append(r.field)
+    tier_stats = {"main": Counter(), "second": Counter()}
+    outs = [(src_dir, o, tier) for src_dir, out_dir, tier in PAIRS
             for o in sorted(glob.glob(f"{out_dir}/*.json"))]
-    for src_dir, out in outs:
+    for src_dir, out, tier in outs:
+        stats = tier_stats[tier]  # check() counts into the current tier's counter
         key = os.path.splitext(os.path.basename(out))[0]
         src_path = f"{src_dir}/{key}.txt"
         if not os.path.exists(src_path):
@@ -122,12 +263,12 @@ def main():
             continue
         source = norm(open(src_path, encoding="utf-8").read())
         try:
-            ex = json.load(open(out, encoding="utf-8"))
+            ex = json.load(open(out, encoding="utf-8-sig"))  # some agents write a BOM
         except json.JSONDecodeError:
             stats["unparseable output"] += 1
             continue
         stats["papers"] += 1
-        doi = ex.get("doi") or key
+        doi = ex.get("doi") if ex.get("doi") not in (None, "", "nan") else key
         by_id = {}
         for s in ex.get("syntheses") or []:
             stats["syntheses"] += 1
@@ -153,8 +294,16 @@ def main():
                 temp, stats["temperature: boiling inferred"] = 100.0, stats["temperature: boiling inferred"] + 1
             p = s.get("product") or {}
             tem = p.get("tem_diameter_nm") or {}
+            names = [r.get("name") or "" for r in s.get("reagents") or []]
+            # Seeded growth adds gold to seeds; a seed link on a step with no gold reagent is a
+            # coating or ligand exchange of existing particles, not growth.
+            adds_gold = any(r.get("role") == "gold" for r in s.get("reagents") or [])
+            seeded = adds_gold and (bool(s.get("uses_seed_from")) or any(r.get("role") == "seed" for r in s.get("reagents") or []))
+            if tier == "second":  # boiling inferred without a checked temperature is not trusted here
+                temp = field(t, source, "temperature")
             row = {
-                "doi": doi, "id": s.get("id"), "source": s.get("source"), "route": s.get("route"),
+                "doi": doi, "tier": tier, "id": s.get("id"), "source": s.get("source"), "route": s.get("route"),
+                "route_rule": route_rule(names, seeded, p.get("shape"), temp, s.get("route")),
                 "uses_seed_from": s.get("uses_seed_from"), "shape": p.get("shape"),
                 "temperature_c": temp, "time_min": field(s.get("time_min"), source, "time"),
                 "ph": field(s.get("pH"), source, "pH"),
@@ -171,6 +320,13 @@ def main():
             for k in ("citrate", "nabh4", "ascorbic", "ctab", "agno3", "toab", "tannic"):
                 row[f"{k}_to_au"] = (mm[k] / mm["gold"]) if (k in mm and mm.get("gold")) else (0.0 if k not in mm and mm.get("gold") else None)
             row["au_conc_mm"] = (mm["gold"] / vol_total * 1e3) if (mm.get("gold") and vol_total) else None
+            if tier == "second":
+                second_tier_filter(row, s, key, judged, stats)
+            for col in fixes.get((key, str(s.get("id"))), []):
+                row[col] = None
+                stats["manual correction"] += 1
+                if col == "tem_diameter_nm":
+                    row["tem_sd_nm"] = None
             by_id[row["id"]] = row
             syn_rows.append(row)
         # attach seed properties to growth steps
@@ -179,7 +335,7 @@ def main():
             if seed:
                 row["seed_diameter_nm"] = seed["tem_diameter_nm"]
                 row["seed_au_mmol"] = seed["au_mmol"]
-        for dl in ex.get("drug_loading") or []:
+        for dl in (ex.get("drug_loading") or []) if tier == "main" else []:
             v = check(dl.get("value"), dl.get("evidence"), source, "drug loading")
             if v is None:
                 continue
@@ -194,15 +350,26 @@ def main():
     syn.to_csv(f"{HERE}/syntheses_verified.csv", index=False)
     pd.DataFrame(dl_rows).to_csv(f"{HERE}/drug_loading_verified.csv", index=False)
 
+    stats = tier_stats["main"]
     summary = dict(sorted(stats.items()))
     kinds = {k.split(":")[0] for k in stats if ":" in k}
     summary["verification_rate"] = {k: round(stats[f"{k}: verified"] / stats[f"{k}: reported"], 3)
                                     for k in kinds if stats[f"{k}: reported"]}
+    q = tier_stats["second"]
+    second = {k: v for k, v in sorted(q.items()) if k in ("papers", "syntheses") or k.startswith("second tier")}
+    if len(syn):
+        qs = syn[syn.tier == "second"]
+        second["syntheses with TEM size"] = int(qs.tem_diameter_nm.notna().sum())
+        second["described spheres with TEM size and gold amount"] = int(
+            ((qs.source == "described") & (qs["shape"] == "sphere") & qs.tem_diameter_nm.notna() & qs.au_mmol.notna()).sum())
+        syn_all, syn = syn, syn[syn.tier == "main"]
+    summary["second_tier"] = second
     if len(syn):
         summary["syntheses with TEM size"] = int(syn.tem_diameter_nm.notna().sum())
         summary["described spheres with TEM size and gold amount"] = int(
             ((syn.source == "described") & (syn["shape"] == "sphere") & syn.tem_diameter_nm.notna() & syn.au_mmol.notna()).sum())
         summary["drug loading values"] = len(dl_rows)
+    summary["manual corrections"] = int(stats["manual correction"])
     json.dump(summary, open(f"{HERE}/verification_summary.json", "w"), indent=2)
 
     if len(syn):

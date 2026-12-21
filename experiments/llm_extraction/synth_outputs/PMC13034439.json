@@ -1,0 +1,20 @@
+{
+  "doi": "10.1039/d5ra10028c",
+  "syntheses": [
+    {"id": "S1", "source": "described", "route": "Other", "route_reason": "o-hydroxybenzoic acid (o-HBA) as reducer and stabilizer at pH 12", "uses_seed_from": null,
+     "reagents": [
+      {"role": "reducer", "name": "o-HBA", "volume_mL": 5, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.01 M o-HBA solution (5 mL)"},
+      {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "100 ppm HAuCl4 solution (5 mL)"}
+     ],
+     "temperature_C": {"value": 98, "evidence": "heated at 98 °C for 20 minutes on a water bath"},
+     "time_min": {"value": 20, "evidence": "heated at 98 °C for 20 minutes on a water bath"},
+     "pH": {"value": 12, "evidence": "while maintaining the pH of 12"},
+     "product": {"shape": "sphere",
+      "tem_diameter_nm": {"value": 19.75, "evidence": "spherical, uniform, and had an average diameter of 19.75 nm"},
+      "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+      "spr_nm": {"value": 524, "evidence": "distinct SPR absorption at 524 nm"}},
+     "post_synthesis_modification": "EDC/NHS activation and NS1 monoclonal antibody conjugation"}
+  ],
+  "drug_loading": [],
+  "notes": "HAuCl4 given as 100 ppm, not converted to molarity."
+}

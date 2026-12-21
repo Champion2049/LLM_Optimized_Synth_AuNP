@@ -1,0 +1,79 @@
+{
+ "doi": "10.3390/antiox11071343",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "green synthesis using plant extract",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL boiling HAuCl4 1 mM solution"
+    },
+    {
+     "role": "reducer",
+     "name": "Cornus mas L. fruit extract",
+     "volume_mL": 25,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "fruit extract (25 mL) was brought to pH = 7.5 by adding NaOH 0.1 M solution"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": null,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "fruit extract (25 mL) was brought to pH = 7.5 by adding NaOH 0.1 M solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "boiling HAuCl4 1 mM solution"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "The resulted mixture was stirred for 30 min at room temperature until the colour changed from faint pink to intense purple."
+   },
+   "pH": {
+    "value": 7.5,
+    "evidence": "fruit extract (25 mL) was brought to pH = 7.5 by adding NaOH 0.1 M solution"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 19,
+     "sd": null,
+     "evidence": "The functionalized AuNPs were spherical in shape, dispersed and presented a mean diameter of 19 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -21.9,
+     "evidence": "The measured value of the zeta potential of the synthesized nanoparticles was −21.9 mV"
+    },
+    "spr_nm": {
+     "value": 528,
+     "evidence": "the spectrum of colloidal gold solution presented a peak at 528 nm (λmax)"
+    }
+   },
+   "post_synthesis_modification": "functionalized with bioactive compounds from Cornus mas L. extract"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis uses a plant extract as a reducing agent and stabilizer. The extract is prepared from Cornus mas L. fruit and contains antioxidant bioactive compounds. The nanoparticles are functionalized with these compounds.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,165 @@
+{
+ "doi": "10.3390/nano11061608",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed-mediated synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 150,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.038,
+     "mass_mg": null,
+     "evidence": "150 mL of HAuCl4⋅3H2O (0.038 mmol, 0.25 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate trihydrate",
+     "volume_mL": 4.5,
+     "concentration_mM": 34,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.15,
+     "mass_mg": null,
+     "evidence": "4.5 mL of trisodium citrate (34 mM, 0.15 mmol)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 120,
+     "concentration_mM": 95,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "120 µL of HAuCl4⋅3H2O (95 mM)"
+    },
+    {
+     "role": "seed",
+     "name": "gold seeds",
+     "volume_mL": 0.072,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "72 µL of the prepared seeds"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate trihydrate",
+     "volume_mL": 0.28,
+     "concentration_mM": 34,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "280 µL of trisodium citrate (34 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "hydroquinone",
+     "volume_mL": 0.28,
+     "concentration_mM": 140,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "280 µL of hydroquinone (140 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "O-(2-carboxyethyl)-O′-(2-mercaptoethyl) heptaethylene glycol",
+     "volume_mL": 0.03,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "30 µL of O-(2-carboxyethyl)-O′-(2-mercaptoethyl) heptaethylene glycol"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "boiling solution"
+   },
+   "time_min": {
+    "value": 360,
+    "evidence": "stirred for 6 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "other",
+    "tem_diameter_nm": {
+     "value": 180,
+     "sd": 10,
+     "evidence": "average size (calculated measuring the particle longest tip-to-tip distance) of 180 ± 10 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 800,
+     "evidence": "characteristic NIR-LSPR band centered near 800 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed-mediated synthesis",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 150,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.038,
+     "mass_mg": null,
+     "evidence": "150 mL of HAuCl4⋅3H2O (0.038 mmol, 0.25 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate trihydrate",
+     "volume_mL": 4.5,
+     "concentration_mM": 34,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.15,
+     "mass_mg": null,
+     "evidence": "4.5 mL of trisodium citrate (34 mM, 0.15 mmol)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "boiling solution"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": null,
+     "evidence": "15-nm gold seeds"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of 15-nm gold seeds is described as a separate step and is considered a distinct synthesis (S2). The BGNPs (S1) are synthesized using these seeds. The shape of the BGNPs is described as 'other' due to their irregular, non-geometrical shape with multiple tips. The PEGylation is noted as a post-synthesis modification.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

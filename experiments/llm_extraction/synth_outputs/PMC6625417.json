@@ -1,0 +1,107 @@
+{
+  "doi": "10.1039/c9sc02369k",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "NaBH4 reduction of HAuCl4 onto amine-functionalised silica (DPC-C0 seeds)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 43,
+         "evidence": "gold(iii) chloride hydrate salt (43 mg, taken from a stock solution of HAuCl4 dissolved in 10 mL water) was added dropwise"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 5, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "A freshly prepared NaBH4 solution (5 mL, 1 M in water) was added dropwise to this solution"},
+        {"role": "solvent", "name": "water with amine-functionalised silica (0.5 g)", "volume_mL": 50, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "The obtained material (0.5 g) was dispersed in water (50 mL)"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 3, "sd": null, "evidence": "STEM images of DPC-C0 indicate the formation of Au NPs, with average nanoparticle sizes of ∼3 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "growth of existing Au NPs on silica with K-gold and formaldehyde (DPC-C1)",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "seed", "name": "DPC-C0", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 100,
+         "evidence": "DPC-C0 seeds (100 mg) were added to a previously prepared 200 mL K-gold solution (made by adding 50 mM HAuCl4 to a 1 mM K2CO3 solution)"},
+        {"role": "gold", "name": "K-gold solution (HAuCl4 in K2CO3)", "volume_mL": 200, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "DPC-C0 seeds (100 mg) were added to a previously prepared 200 mL K-gold solution (made by adding 50 mM HAuCl4 to a 1 mM K2CO3 solution)"},
+        {"role": "reducer", "name": "formaldehyde", "volume_mL": 18, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "The formaldehyde solution (18 mL) was then added dropwise to the suspension."},
+        {"role": "pH", "name": "ammonium hydroxide (37%)", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Then 1 mL of ammonium hydroxide (37%) was added and stirred for 5 minutes."}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 1440, "evidence": "After stirring for 24 h, the solution was centrifuged at 10 000 rpm"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 5, "sd": null, "evidence": "DPC-C1 had a Au loading of 22 wt% and average particle size of ∼5 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "repeated growth cycles on silica-supported Au NPs (DPC-C3)",
+      "uses_seed_from": "S2",
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 7.4, "sd": null, "evidence": "DPC-C3 and C4 had a 48 and a 55 wt% Au loading, with a particle size of ∼7.4 and 8.6 nm, respectively"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S4",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "repeated growth cycles on silica-supported Au NPs (DPC-C4)",
+      "uses_seed_from": "S3",
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 8.6, "sd": null, "evidence": "DPC-C3 and C4 had a 48 and a 55 wt% Au loading, with a particle size of ∼7.4 and 8.6 nm, respectively"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "DPC-C3/C4 (and C6) are made by repeating the growth cycle of S2; the intermediate cycle (C2) is not described, so uses_seed_from for S3 and S4 is approximate, and no separate reagent amounts are given. DPC-C6 has no stated size. Au NPs are supported on dendritic fibrous silica spheres. Seed synthesis has several 2 h stages, so time_min left null."
+}

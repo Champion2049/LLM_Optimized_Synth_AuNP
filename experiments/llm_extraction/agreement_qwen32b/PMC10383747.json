@@ -1,0 +1,59 @@
+{
+ "doi": "10.3390/v15071607",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Citrate-NaBH4",
+   "route_reason": "trisodium citrate used as reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 1% HAuCl4 solution was added to 96 mL of ultrapure water"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 3,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1% trisodium citrate (3 mL) was added immediately to the mixture above"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated to boiling"
+   },
+   "time_min": {
+    "value": 25,
+    "evidence": "kept boiling for 10 min until the color changed to red. After stirring for another 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 30,
+     "evidence": "AuNPs, 30 nm in diameter, were successfully prepared"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "electrostatic adsorption of mAb"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis is cited from references [41,42,43]. The AuNP-mAb conjugate is prepared via electrostatic adsorption, but no drug loading metrics are reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

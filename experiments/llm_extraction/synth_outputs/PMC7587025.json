@@ -1,0 +1,155 @@
+{
+ "doi": "10.1016/j.acax.2019.100020",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB/NaBH4 seed",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of 0.5 mM HAuCl4 was mixed with 10 mL of 0.2 M hexadecyltrim-ethylammonium bromide (CTAB) solution"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 10,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of 0.5 mM HAuCl4 was mixed with 10 mL of 0.2 M hexadecyltrim-ethylammonium bromide (CTAB) solution"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 20,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.6 mL of freshly prepared 0.02 M ice-cold sodium borohydride (NaBH4) solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "the seed solution was aged at 25 °C for 2 h"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB/AgNO3/ascorbic acid/HCl growth",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 50,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 mL 0.2 M CTAB, 1 mL 10 mM AgNO3, 50 mL 1 mM HAuCl4 were mixed"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 1,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 mL 0.2 M CTAB, 1 mL 10 mM AgNO3, 50 mL 1 mM HAuCl4 were mixed"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 mL 0.2 M CTAB, 1 mL 10 mM AgNO3, 50 mL 1 mM HAuCl4 were mixed"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.7,
+     "concentration_mM": 79,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "then added 700 μL 0.079 M ascorbic acid"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": 0.2,
+     "concentration_mM": 12100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 μL of HCl (37 wt % in water, 12.1 M) was then introduced to adjust the pH"
+    },
+    {
+     "role": "seed",
+     "name": "gold seed solution",
+     "volume_mL": 0.12,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Finally, 120 μL of gold seed solution was added to the growth solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "The mixture solution to react overnight at 30 °C"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": {
+     "value": 75,
+     "sd": 8,
+     "evidence": "width: 17 ± 1 nm; length: 75 ± 8 nm"
+    },
+    "rod_width_nm": {
+     "value": 17,
+     "sd": 1,
+     "evidence": "width: 17 ± 1 nm; length: 75 ± 8 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "thiolated DNA (SDNA) modification"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Growth time 'overnight' left null; seed stirring 2 min then aging 2 h."
+}

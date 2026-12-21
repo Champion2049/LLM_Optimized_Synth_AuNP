@@ -1,0 +1,33 @@
+{
+  "doi": "10.1080/17458080.2015.1102343",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Citrate-NaBH4",
+      "route_reason": "NaBH4 reduction of HAuCl4 with MSA (mercaptosuccinic acid) stabiliser in ice bath",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4•3H2O", "volume_mL": 0.5, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4•3H2O at 0.5 ml of 1% (wt)"},
+        {"role": "stabilizer", "name": "2-mercaptosuccinic acid (MSA)", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "MSA at suitable concentrations"},
+        {"role": "pH", "name": "Na2CO3", "volume_mL": 0.5, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.5 ml Na2CO3 at 0.1 mol L−1"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 2.5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "2.5 ml of 0.5 mg ml−1 NaBH4 solution"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 15, "evidence": "The reaction was conducted under strenuous stirring for 15 min."},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 4.5, "sd": 1.07, "evidence": "uniform spherical shape with a mean diameter of 4.5 ± 1.07 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": {"value": -20.6, "evidence": "The Zeta potentials of WDU AuNPs and WDU AuNPs@DPAs were –20.6 and –17.2 mV, respectively."},
+        "spr_nm": {"value": 517, "evidence": "The maximal absorption peak of the WDU AuNPs was at 517 nm"}
+      },
+      "post_synthesis_modification": "dopamine shell coating (WDU AuNPs@DPAs, mean TEM diameter 5.4 nm, zeta -17.2 mV, SPR 524 nm)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Mixture is made up to 50 mL and cooled in an ice water bath for a few minutes before NaBH4 addition (no temperature number). MSA concentration not given. Dopamine coating treated as post-synthesis modification, not a separate synthesis. Route choice is uncertain: borohydride reduction with thiol stabiliser (no citrate)."
+}

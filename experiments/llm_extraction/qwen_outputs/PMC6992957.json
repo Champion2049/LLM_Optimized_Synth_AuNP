@@ -1,0 +1,73 @@
+{
+ "doi": "10.1117/1.jbo.24.5.055001",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "Trisodium citrate used as reducing agent and stabilizer",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "335 μl of 25 mM HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": null,
+     "concentration_mM": 110,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 ml of 110 mM trisodium citrate"
+    },
+    {
+     "role": "stabilizer",
+     "name": "trisodium citrate",
+     "volume_mL": null,
+     "concentration_mM": 60,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "335 μl of 60 mM trisodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "When the solution reached 100°C"
+   },
+   "time_min": {
+    "value": 17,
+    "evidence": "15 min, followed by the addition of 335 μl of 25 mM HAuCl4. After 15 min, the temperature was set to 90°C and the reaction occurred for 1 h."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": null,
+     "evidence": "Results in Fig. 2(a) indicated that the particles’ mean hydrodynamic diameter was ∼20 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 522,
+     "evidence": "as shown in Fig. 2(b), which demonstrated a change in the particles’ dielectric constant due to the presence of the oligomers."
+    }
+   },
+   "post_synthesis_modification": "DNA conjugation"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis was repeated as necessary, but no specific details on repetition are given. The 'seeded growth step' is mentioned but not clearly a separate synthesis. The 'hydrodynamic diameter' is reported but the TEM diameter is used as the 'tem_diameter_nm'.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

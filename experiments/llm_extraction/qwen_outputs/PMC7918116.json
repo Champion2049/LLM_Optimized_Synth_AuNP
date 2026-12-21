@@ -1,0 +1,148 @@
+{
+ "doi": "10.3390/ijms22041905",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "chloroauric acid reduced by sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4 ·3 H2O",
+     "volume_mL": 100,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.1,
+     "mass_mg": null,
+     "evidence": "chloroauric acid (HAuCl4, 3H2O: 1 × 10−4 mol) in water (100 cm3)"
+    },
+    {
+     "role": "reducer",
+     "name": "Na3C6H5O7",
+     "volume_mL": 5,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.5,
+     "mass_mg": null,
+     "evidence": "a solution containing 5 molar equivalents of sodium citrate (i.e., 5 × 10−4 mol) in water (5 cm3)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "brought to a boil without refrigerant"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12.1,
+     "sd": 1.1,
+     "evidence": "statistical analysis of the size distribution of the AuNPs and AgNPs highlights that both have a mean diameter close to 12 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 13.5,
+     "evidence": "the average hydrodynamic diameter for AuNPs is 13.5 ± 3.0 nm"
+    },
+    "zeta_mV": {
+     "value": -43,
+     "evidence": "AuNPs and AgNPs (−43 mV and −40 mV, respectively)"
+    },
+    "spr_nm": {
+     "value": 518,
+     "evidence": "the maximum wavelength at 518 ± 1 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "silver nitrate reduced by sodium borohydride and stabilized by sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "AgNO3",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "silver nanoparticles (AgNPs) were prepared by reducing silver nitrate by sodium borohydride in the presence of sodium citrate"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.5,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.05,
+     "mass_mg": null,
+     "evidence": "0.5 mL of a sodium borohydride solution (NaBH4: 5 × 10−5 mol) was added dropwise"
+    },
+    {
+     "role": "stabilizer",
+     "name": "Na3C6H5O7",
+     "volume_mL": 0.5,
+     "concentration_mM": 0.04,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.02,
+     "mass_mg": null,
+     "evidence": "a solution containing 1 molar equivalent of sodium citrate (i.e., 2 × 10−5 mol) in water (0.5 cm3)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12.2,
+     "sd": 2.7,
+     "evidence": "statistical analysis of the size distribution of the AuNPs and AgNPs highlights that both have a mean diameter close to 12 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 13.6,
+     "evidence": "for AgNPs, the main population has an average size of 13.6 ± 3.2 nm"
+    },
+    "zeta_mV": {
+     "value": -40,
+     "evidence": "AuNPs and AgNPs (−43 mV and −40 mV, respectively)"
+    },
+    "spr_nm": {
+     "value": 391,
+     "evidence": "the maximum wavelength at 391 ± 2 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes two syntheses: one for citrate-capped gold nanoparticles (Turkevich method) and one for citrate-capped silver nanoparticles (Citrate-NaBH4 method). The gold synthesis uses 100 cm3 of HAuCl4 and 5 cm3 of sodium citrate. The silver synthesis uses 0.5 cm3 of sodium citrate and 0.5 mL of NaBH4. The sizes are reported from TEM and DLS. The zeta potentials are reported for both. The paper does not describe any drug loading or encapsulation.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

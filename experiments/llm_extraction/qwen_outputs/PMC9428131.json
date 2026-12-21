@@ -1,0 +1,198 @@
+{
+ "doi": "10.3389/fbioe.2022.957349",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "uses CTAB, HAuCl4, AgNO3, and NaBH4 for AuNR synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.5,
+     "concentration_mM": 500,
+     "evidence": "500 µl of 0.5 mm HAuCl4 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.006,
+     "evidence": "6 µl of NaBH4 solution was added"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 100,
+     "evidence": "5 ml of 0.1 M CTAB solution"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.0325,
+     "concentration_mM": 40,
+     "evidence": "32.5 µl of 40 mm AgNO3 solution"
+    },
+    {
+     "role": "shape_director",
+     "name": "hydroxylamine hydrochloride",
+     "volume_mL": 0.05,
+     "evidence": "50 µl of hydroxylamine hydrochloride solution"
+    },
+    {
+     "role": "shape_director",
+     "name": "isopropylamine",
+     "volume_mL": 0.0135,
+     "evidence": "13.5 µl of isopropylamine"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "transferred to a water bath at 30°C for 11 min"
+   },
+   "time_min": {
+    "value": 11,
+    "evidence": "transferred to a water bath at 30°C for 11 min"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 55,
+     "evidence": "The average hydrodynamic diameter of AuNRs@CeO2 was 55 nm."
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 780,
+     "evidence": "AuNRs showed two absorption peaks at 500 and 780 nm, corresponding to the transverse and longitudinal SPR peaks, respectively."
+    }
+   },
+   "post_synthesis_modification": "CeO2 coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "coating of AuNRs with CeO2 using EDTA-NH3 and Ce(NO3)3",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 8,
+     "concentration_mM": 25,
+     "evidence": "10 ml of the AuNR solution was re-dispersed in 8 ml of 0.025 M CTAB solution"
+    },
+    {
+     "role": "coating",
+     "name": "Ce(NO3)3",
+     "volume_mL": 0.08,
+     "concentration_mM": 100,
+     "evidence": "80 µl of 0.1 M Ce(NO3)3 solution"
+    },
+    {
+     "role": "coating",
+     "name": "EDTA-NH3",
+     "volume_mL": 0.8,
+     "concentration_mM": 100,
+     "evidence": "0.8 ml of 0.1 M EDTA-NH3 solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "transferred to an oil bath at 90°C to react for 5–6 h"
+   },
+   "time_min": {
+    "value": 300,
+    "evidence": "react for 5–6 h"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 55,
+     "evidence": "The average hydrodynamic diameter of AuNRs@CeO2 was 55 nm."
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 808,
+     "evidence": "When coated with CeO2, the longitudinal peaks of AuNRs (located at 808 nm) showed a significant red shift."
+    }
+   },
+   "post_synthesis_modification": "Ce6 loading"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "loading of Ce6 into AuNRs@CeO2 using P(AAm-co-AN)-CPTD",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "P(AAm-co-AN)-CPTD",
+     "mass_mg": 10,
+     "evidence": "10 mg of P(AAm-Co-AN)-CPTD"
+    },
+    {
+     "role": "other",
+     "name": "Ce6",
+     "mass_mg": 2,
+     "evidence": "2 mg of Ce6"
+    }
+   ],
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 70,
+     "evidence": "For PA/ce6, the average size increased to 70 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PEGylation or polymer coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "Ce6",
+   "carrier_synthesis_id": "S3",
+   "metric": "encapsulation_efficiency_pct",
+   "definition_given": "EE =(weight of total encapsulated of Ce6)/(total feeding weight of Ce6) ×100%",
+   "value": null,
+   "particle_size_nm": 70,
+   "surface_chemistry": "P(AAm-co-AN)-CPTD",
+   "evidence": "We calculated the Ce6 encapsulation efficiency (EE) and loading efficiency (LE) with Eqs. 1, 2: EE =(weight of total encapsulated of Ce6)/(total feeding weight of Ce6) ×100% (1) LE =(weight of Ce6 in the nanocomplexes)/(weight of nanocomplexes)×100% (2)"
+  },
+  {
+   "drug": "Ce6",
+   "carrier_synthesis_id": "S3",
+   "metric": "loading_efficiency_pct",
+   "definition_given": "LE =(weight of Ce6 in the nanocomplexes)/(weight of nanocomplexes)×100%",
+   "value": null,
+   "particle_size_nm": 70,
+   "surface_chemistry": "P(AAm-co-AN)-CPTD",
+   "evidence": "We calculated the Ce6 encapsulation efficiency (EE) and loading efficiency (LE) with Eqs. 1, 2: EE =(weight of total encapsulated of Ce6)/(total feeding weight of Ce6) ×100% (1) LE =(weight of Ce6 in the nanocomplexes)/(weight of nanocomplexes)×100% (2)"
+  }
+ ],
+ "notes": "The paper describes a multi-step synthesis involving AuNRs, AuNRs@CeO2, and PA/Ce6. The AuNRs are synthesized using CTAB, HAuCl4, AgNO3, and NaBH4. The AuNRs@CeO2 are synthesized by coating AuNRs with CeO2 using EDTA-NH3 and Ce(NO3)3. The PA/Ce6 is synthesized by loading Ce6 into AuNRs@CeO2 using P(AAm-co-AN)-CPTD. The paper also reports on the characterization of these materials using TEM, DLS, and zeta potential. The drug loading of Ce6 into PA/Ce6 is described, but the actual values for encapsulation efficiency and loading efficiency are not provided.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

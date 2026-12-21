@@ -1,0 +1,69 @@
+{
+ "doi": "10.3390/ijms232214313",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "reduction of HAuCl4 with sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2.5 mL of 1% aqueous HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 7.75,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "7.75 mL of 1% sodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated to boiling"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "The mixture was vigorously stirred."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15.2,
+     "sd": 1.2,
+     "evidence": "As found by TEM, the mean nanoparticle diameter was 15.2 ± 1.2 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -38.4,
+     "evidence": "At pH = 7.5, the zeta potential of as-prepared gold nanoparticles has a typical value between −30 and −40 mV (−38.4 mV in our case)"
+    },
+    "spr_nm": {
+     "value": 518,
+     "evidence": "The extinction spectrum peak of fabricated GNPs is located at 518 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG-20,000 coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The conjugation process is not considered a synthesis of gold nanoparticles but a post-synthesis modification. The zeta potential and SPR values are reported for both as-prepared GNPs and conjugates.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

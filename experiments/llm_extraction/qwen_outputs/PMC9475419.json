@@ -1,0 +1,233 @@
+{
+ "doi": "10.1039/d2ra03903f",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Turkevich",
+   "route_reason": "AuNPs synthesized following a previously reported procedure",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "Chloroauric acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Chloroauric acid, sodium tetrahydroborate, trisodium citrate dehydrate and sodium hydroxide were purchased from Sinopharm Chemical Reagent Co., Ltd (Shanghai)."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium tetrahydroborate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Chloroauric acid, sodium tetrahydroborate, trisodium citrate dehydrate and sodium hydroxide were purchased from Sinopharm Chemical Reagent Co., Ltd (Shanghai)."
+    },
+    {
+     "role": "stabilizer",
+     "name": "trisodium citrate dehydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Chloroauric acid, sodium tetrahydroborate, trisodium citrate dehydrate and sodium hydroxide were purchased from Sinopharm Chemical Reagent Co., Ltd (Shanghai)."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": "The molar concentration of the AuNP solution was calculated from its absorbance at 450 nm measured on an UV-vis spectrophotometer (U-3010, Hitachi, Japan), using an extinction coefficient ε450 nm of 2.768 × 106 M−1 cm−1."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "The molar concentration of the AuNP solution was calculated from its absorbance at 450 nm measured on an UV-vis spectrophotometer (U-3010, Hitachi, Japan), using an extinction coefficient ε450 nm of 2.768 × 106 M−1 cm−1."
+   },
+   "pH": {
+    "value": null,
+    "evidence": "The molar concentration of the AuNP solution was calculated from its absorbance at 450 nm measured on an UV-vis spectrophotometer (U-3010, Hitachi, Japan), using an extinction coefficient ε450 nm of 2.768 × 106 M−1 cm−1."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 3.6,
+     "sd": null,
+     "evidence": "AuNPs with an average diameter of around 3.6 nm were synthesized following the procedure reported previously."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": "The hydrodynamic diameter distributions and zeta-potentials of the AuNPs and the PEGylated Goldbodies were measured by dynamic light scattering (DLS) at 90° with a glass cuvette (PCS1115) on a Nanosizer ZS90 (Malvern) at 25 °C."
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": "The hydrodynamic diameter distributions and zeta-potentials of the AuNPs and the PEGylated Goldbodies were measured by dynamic light scattering (DLS) at 90° with a glass cuvette (PCS1115) on a Nanosizer ZS90 (Malvern) at 25 °C."
+    },
+    "spr_nm": {
+     "value": 450,
+     "evidence": "The molar concentration of the AuNP solution was calculated from its absorbance at 450 nm measured on an UV-vis spectrophotometer (U-3010, Hitachi, Japan), using an extinction coefficient ε450 nm of 2.768 × 106 M−1 cm−1."
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "PEGylated anti-lysozyme Goldbody synthesis",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "AuNPs",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "To prepare the PEGylated anti-lysozyme Goldbody, the Pep1 solution in phosphate buffer (0.01 M, pH 7.4) was added dropwise to the AuNPs solution in molar ratio of AuNP : Pep1 = 1 : 5."
+    },
+    {
+     "role": "stabilizer",
+     "name": "Pep1",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "To prepare the PEGylated anti-lysozyme Goldbody, the Pep1 solution in phosphate buffer (0.01 M, pH 7.4) was added dropwise to the AuNPs solution in molar ratio of AuNP : Pep1 = 1 : 5."
+    },
+    {
+     "role": "stabilizer",
+     "name": "HS–PEG600–SH",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The obtained product, AuNP–5Pep1–15(HS–PEG600–SH), abbreviated as AuNP–5Pep1–15PEG is denoted as the PEGylated anti-lysozyme Goldbody."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "boiling_or_reflux": false,
+    "evidence": "All SPR experiments were carried out at 25 °C on a Biacore T200 instrument (Cytiva)."
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "After stirring for 1 h at room temperature, the HS–PEG600–SH aqueous solution was added dropwise to the AuNP–Pep1 solution, and the mixture was stirred for another 1 h at room temperature."
+   },
+   "pH": {
+    "value": 7.4,
+    "evidence": "To prepare the PEGylated anti-lysozyme Goldbody, the Pep1 solution in phosphate buffer (0.01 M, pH 7.4) was added dropwise to the AuNPs solution in molar ratio of AuNP : Pep1 = 1 : 5."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 3.6,
+     "sd": null,
+     "evidence": "AuNPs with an average diameter of 3.6 nm (Fig. 1A) were synthesized as previously reported."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": "The hydrodynamic diameter distributions and zeta-potentials of the AuNPs and the PEGylated Goldbodies were measured by dynamic light scattering (DLS) at 90° with a glass cuvette (PCS1115) on a Nanosizer ZS90 (Malvern) at 25 °C."
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": "The hydrodynamic diameter distributions and zeta-potentials of the AuNPs and the PEGylated Goldbodies were measured by dynamic light scattering (DLS) at 90° with a glass cuvette (PCS1115) on a Nanosizer ZS90 (Malvern) at 25 °C."
+    },
+    "spr_nm": {
+     "value": 450,
+     "evidence": "The molar concentration of the AuNP solution was calculated from its absorbance at 450 nm measured on an UV-vis spectrophotometer (U-3010, Hitachi, Japan), using an extinction coefficient ε450 nm of 2.768 × 106 M−1 cm−1."
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "PEGylated anti-EGFR Goldbody synthesis",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "AuNPs",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Similarly, the PEGylated anti-EGFR Goldbody (AuNP–5Pep2–15(HS–PEG600–SH)), abbreviated as AuNP–5Pep2–15PEG was prepared following the same procedure as described above except that the Pep2 solution was used instead of the Pep1 solution."
+    },
+    {
+     "role": "stabilizer",
+     "name": "Pep2",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Similarly, the PEGylated anti-EGFR Goldbody (AuNP–5Pep2–15(HS–PEG600–SH)), abbreviated as AuNP–5Pep2–15PEG was prepared following the same procedure as described above except that the Pep2 solution was used instead of the Pep1 solution."
+    },
+    {
+     "role": "stabilizer",
+     "name": "HS–PEG600–SH",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Similarly, the PEGylated anti-EGFR Goldbody (AuNP–5Pep2–15(HS–PEG600–SH)), abbreviated as AuNP–5Pep2–15PEG was prepared following the same procedure as described above except that the Pep2 solution was used instead of the Pep1 solution."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "boiling_or_reflux": false,
+    "evidence": "All SPR experiments were carried out at 25 °C on a Biacore T200 instrument (Cytiva)."
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "After stirring for 1 h at room temperature, the HS–PEG600–SH aqueous solution was added dropwise to the AuNP–Pep1 solution, and the mixture was stirred for another 1 h at room temperature."
+   },
+   "pH": {
+    "value": 7.4,
+    "evidence": "To prepare the PEGylated anti-lysozyme Goldbody, the Pep1 solution in phosphate buffer (0.01 M, pH 7.4) was added dropwise to the AuNPs solution in molar ratio of AuNP : Pep1 = 1 : 5."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 3.6,
+     "sd": null,
+     "evidence": "AuNPs with an average diameter of 3.6 nm (Fig. 1A) were synthesized as previously reported."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": "The hydrodynamic diameter distributions and zeta-potentials of the AuNPs and the PEGylated Goldbodies were measured by dynamic light scattering (DLS) at 90° with a glass cuvette (PCS1115) on a Nanosizer ZS90 (Malvern) at 25 °C."
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": "The hydrodynamic diameter distributions and zeta-potentials of the AuNPs and the PEGylated Goldbodies were measured by dynamic light scattering (DLS) at 90° with a glass cuvette (PCS1115) on a Nanosizer ZS90 (Malvern) at 25 °C."
+    },
+    "spr_nm": {
+     "value": 450,
+     "evidence": "The molar concentration of the AuNP solution was calculated from its absorbance at 450 nm measured on an UV-vis spectrophotometer (U-3010, Hitachi, Japan), using an extinction coefficient ε450 nm of 2.768 × 106 M−1 cm−1."
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of AuNPs and their PEGylation with peptides and PEGs. The PEGylated anti-lysozyme and anti-EGFR Goldbodies are considered as separate syntheses. The AuNPs are synthesized following a previously reported procedure, and the PEGylation is described in detail. The paper does not report drug loading or encapsulation efficiency.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

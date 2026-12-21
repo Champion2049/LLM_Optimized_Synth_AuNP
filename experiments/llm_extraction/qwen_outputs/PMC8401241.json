@@ -1,0 +1,173 @@
+{
+ "doi": "10.3390/molecules26164775",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "reduction using ascorbic acid in the presence of graphene oxide",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "Gold(III) chloride hydrate",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 60,
+     "evidence": "60 mg precursor in 2 mL of water"
+    },
+    {
+     "role": "reducer",
+     "name": "L (+)-ascorbic acid",
+     "volume_mL": 3,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 560,
+     "evidence": "560 mg in 3 mL water"
+    },
+    {
+     "role": "stabilizer",
+     "name": "polyvinylpyrrolidone",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 5,
+     "evidence": "5 mg of PVP in 5 mL water"
+    },
+    {
+     "role": "solvent",
+     "name": "Milli-Q water",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Milli-Q water was used in all experiments"
+    }
+   ],
+   "temperature_C": {
+    "value": 20,
+    "evidence": "at room temperature for 72 h"
+   },
+   "time_min": {
+    "value": 4320,
+    "evidence": "at room temperature for 72 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "star",
+    "tem_diameter_nm": {
+     "value": 110,
+     "sd": 90,
+     "evidence": "AuNP formed star-like aggregate with sizes in the range of 20–200 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "deposited onto graphene oxide platelets"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "reduction using ascorbic acid in the presence of graphene oxide",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "silver",
+     "name": "silver nitrate",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 60,
+     "evidence": "60 mg precursor in 2 mL of water"
+    },
+    {
+     "role": "reducer",
+     "name": "L (+)-ascorbic acid",
+     "volume_mL": 3,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 560,
+     "evidence": "560 mg in 3 mL water"
+    },
+    {
+     "role": "stabilizer",
+     "name": "polyvinylpyrrolidone",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 5,
+     "evidence": "5 mg of PVP in 5 mL water"
+    },
+    {
+     "role": "solvent",
+     "name": "Milli-Q water",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Milli-Q water was used in all experiments"
+    }
+   ],
+   "temperature_C": {
+    "value": 20,
+    "evidence": "at room temperature for 72 h"
+   },
+   "time_min": {
+    "value": 4320,
+    "evidence": "at room temperature for 72 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "irregular spherical",
+    "tem_diameter_nm": {
+     "value": 500,
+     "sd": 300,
+     "evidence": "AgNP forms large aggregates (200–800 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "deposited onto graphene oxide platelets"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "fluorescein",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": 1e-07,
+   "particle_size_nm": null,
+   "surface_chemistry": null,
+   "evidence": "Fl spectra onto the rGO/noble metal hybrids were determined up to 10−7 M"
+  },
+  {
+   "drug": "fluorescein",
+   "carrier_synthesis_id": "S2",
+   "metric": "other",
+   "definition_given": null,
+   "value": 1e-07,
+   "particle_size_nm": null,
+   "surface_chemistry": null,
+   "evidence": "Fl spectra onto the rGO/noble metal hybrids were determined up to 10−7 M"
+  }
+ ],
+ "notes": "The paper describes the synthesis of AuNP and AgNP in the presence of graphene oxide, but the exact molarity of the gold and silver precursors is not provided. The sizes reported are ranges and not single values. The post-synthesis modification involves deposition onto graphene oxide platelets.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

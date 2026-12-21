@@ -1,0 +1,152 @@
+{
+ "doi": "10.1039/c6nr00712k",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed mediated method involving prereduction of HAuCl4 with salicylic acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "prereduction of HAuCl4 with salicylic acid"
+    },
+    {
+     "role": "reducer",
+     "name": "salicylic acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "prereduction of HAuCl4 with salicylic acid"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "GNRs were then washed by centrifugation (7000 rpm, 40 min, 29 °C) and redispersed in 0.05 M CTAB to remove excess reactants."
+    }
+   ],
+   "temperature_C": {
+    "value": 29,
+    "evidence": "centrifugation (7000 rpm, 40 min, 29 °C)"
+   },
+   "time_min": {
+    "value": 240,
+    "evidence": "Nanorods with an absorption maximum at 780 nm were obtained within 4 h after seed addition."
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 57,
+     "sd": 5,
+     "evidence": "GNRs used in this work had dimensions of 57 ± 5 nm in length and 17 ± 2 nm in width"
+    },
+    "rod_length_nm": {
+     "value": 57,
+     "sd": 5,
+     "evidence": "GNRs used in this work had dimensions of 57 ± 5 nm in length and 17 ± 2 nm in width"
+    },
+    "rod_width_nm": {
+     "value": 17,
+     "sd": 2,
+     "evidence": "GNRs used in this work had dimensions of 57 ± 5 nm in length and 17 ± 2 nm in width"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 780,
+     "evidence": "Nanorods with an absorption maximum at 780 nm were obtained within 4 h after seed addition."
+    }
+   },
+   "post_synthesis_modification": "MUDOL coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "mesoporous silica film growth using TEOS in CTAB micelles",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 17.5,
+     "concentration_mM": 6.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "17.5 mL of a 6 mM CTAB solution in water"
+    },
+    {
+     "role": "solvent",
+     "name": "ethanol",
+     "volume_mL": 7.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "7.5 mL of ethanol"
+    },
+    {
+     "role": "pH",
+     "name": "NH3",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 25,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 μL of NH3 (25 vol%) was added to achieve a pH value between 9 and 10"
+    },
+    {
+     "role": "other",
+     "name": "TEOS",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 μL of TEOS was added dropwise while stirring vigorously"
+    }
+   ],
+   "temperature_C": {
+    "value": 60,
+    "evidence": "placed in an oven to incubate at 60 °C for three days"
+   },
+   "time_min": {
+    "value": 4320,
+    "evidence": "placed in an oven to incubate at 60 °C for three days"
+   },
+   "pH": {
+    "value": 9.5,
+    "evidence": "achieve a pH value between 9 and 10"
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "silica coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The silica coating procedure was applied to the GNRs synthesized in S1. The MUDOL coating was applied to the GNRs before the silica coating. The GNRs were synthesized using a seed-mediated method involving the prereduction of HAuCl4 with salicylic acid. The silica film was grown using TEOS in CTAB micelles. The GNRs were characterized by TEM and SEM, with dimensions of 57 ± 5 nm in length and 17 ± 2 nm in width. The silica film thickness varied with growth time. The study also involved the fabrication of microtextured molds for supercrystal assembly.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

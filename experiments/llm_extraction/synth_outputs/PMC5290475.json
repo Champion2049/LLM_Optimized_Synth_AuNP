@@ -1,0 +1,50 @@
+{
+  "doi": "10.1038/srep42069",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/NaBH4 seed solution for rod growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.25, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "250 μL of 0.5 mM HAuCl4 was added to 7.5 ml of 0.1 M cetyltrime thylammonium bromide (CTAB) water solution"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 7.5, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "250 μL of 0.5 mM HAuCl4 was added to 7.5 ml of 0.1 M cetyltrime thylammonium bromide (CTAB) water solution"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.06, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "60 μL of 10 mM ice-cold NaBH4 was added to the reaction mixture"}
+      ],
+      "temperature_C": {"value": 25, "evidence": "with gentle shaking for 2 min at 25 °C to make seed solution"},
+      "time_min": {"value": 2, "evidence": "with gentle shaking for 2 min at 25 °C to make seed solution"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "silver-assisted CTAB/ascorbic acid growth on seed solution",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.1, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "100 μL of 4 mM AgNO3 was added to the mixture of HAuCl4 (425 μL) and CTAB (10 mL) water solution"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.425, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "100 μL of 4 mM AgNO3 was added to the mixture of HAuCl4 (425 μL) and CTAB (10 mL) water solution"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "100 μL of 4 mM AgNO3 was added to the mixture of HAuCl4 (425 μL) and CTAB (10 mL) water solution"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.067, "concentration_mM": 78.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "67 μL of 78.8 mM ascorbic acid was added to the solution as a moderate reducing agent"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 40, "sd": null, "evidence": "with an approximately 40 nm long diameter, 10 nm short diameter, and the aspect ratios (length/width) is 4"},
+        "rod_width_nm": {"value": 10, "sd": null, "evidence": "with an approximately 40 nm long diameter, 10 nm short diameter, and the aspect ratios (length/width) is 4"},
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 790, "evidence": "two absorption peaks could be seen in the GNR spectrum at 520 nm and 790 nm (red)"}
+      },
+      "post_synthesis_modification": "thiolated porphyrin coating then glutaraldehyde-linked trastuzumab conjugation (TGNs)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Growth step kept overnight at 27-28 C (range, so no temperature value); seed volume added to growth solution and CTAB/HAuCl4 concentrations for growth solution not given. 790 nm is the longitudinal peak; the text later gives 800 nm."
+}

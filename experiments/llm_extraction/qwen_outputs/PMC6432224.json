@@ -1,0 +1,123 @@
+{
+ "doi": "10.3390/polym8040105",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "reduction of gold salt with polymeric amine",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 1,
+     "concentration_mM": 1.317,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A stock solution of hydrogen tetrachloroaurate (III) trihydrate (1.317 × 10−3 M) was purged with N2 for 30 min."
+    },
+    {
+     "role": "stabilizer",
+     "name": "PNIPAm/PEI microgel",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.4,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "added dropwise (1 mL) to the PNIPAm/PEI microgel dispersion (20 mL, 400 ppm, molar ratio of N/Au3+ = 28)."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The mixture was stirred at 250 rpm for 4 h at 25 °C."
+   },
+   "time_min": {
+    "value": 240,
+    "evidence": "The mixture was stirred at 250 rpm for 4 h at 25 °C."
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": 4,
+     "evidence": "The gold nanoparticles look like clusters of small gold nanoparticles with an average diameter of 15 ± 4.0 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "successive reduction of AgNO3 in presence of Au@PNIPAm/PEI",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 1,
+     "concentration_mM": 1.317,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A 1:1 molar ratio sample that contained 1 mL Au salt solution (1.317 × 10−3 M) and 1 mL Ag salt solution (1.317 × 10−3 M) was used in this study."
+    },
+    {
+     "role": "gold",
+     "name": "AgNO3",
+     "volume_mL": 1,
+     "concentration_mM": 1.317,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A 1:1 molar ratio sample that contained 1 mL Au salt solution (1.317 × 10−3 M) and 1 mL Ag salt solution (1.317 × 10−3 M) was used in this study."
+    }
+   ],
+   "temperature_C": {
+    "value": 60,
+    "evidence": "heating at 60 °C for another 30 min."
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "heating at 60 °C for another 30 min."
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 6.83,
+     "sd": 2.5,
+     "evidence": "It was noted that the average size of the bimetallic nanoparticles was only ca. 6.83 ± 2.5 nm as shown in Figure 1c."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "p-nitrophenol",
+   "carrier_synthesis_id": "S2",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 6.83,
+   "surface_chemistry": null,
+   "evidence": "The catalytic activities of the nanocomposite particles were studied through a model reaction to reduce p-nitrophenol to p-aminophenol with sodium borohydride."
+  }
+ ],
+ "notes": "The paper describes a two-step synthesis: first Au@PNIPAm/PEI nanocomposite particles, then Ag@Au/PNIPAm/PEI. The Au synthesis is based on reduction of gold salt with a polymeric amine, and the Ag@Au is a successive reduction using the Au particles as seeds. The TEM diameters are reported for both steps. The drug_loading section refers to the catalytic reduction of p-nitrophenol, which is not a drug but a model compound.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

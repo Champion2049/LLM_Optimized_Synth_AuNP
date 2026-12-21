@@ -1,0 +1,138 @@
+{
+ "doi": "10.1186/1556-276x-7-337",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "reaction of HAuCl4 and Na2S2O3",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 1.71,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "GNPs were prepared by mixing 1.71 mM HAuCl4 (Au 49.50%; Alfa Aesar, Ward Hill, MA, USA) with 3 mM Na2S2O3 (99.999%; Aldrich, St. Louis, MO, USA) solution."
+    },
+    {
+     "role": "reducer",
+     "name": "Na2S2O3",
+     "volume_mL": null,
+     "concentration_mM": 3,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "GNPs were prepared by mixing 1.71 mM HAuCl4 (Au 49.50%; Alfa Aesar, Ward Hill, MA, USA) with 3 mM Na2S2O3 (99.999%; Aldrich, St. Louis, MO, USA) solution."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The Na2S2O3 solution is quickly added into the HAuCl4 solution with the desired volume ratio and vortexed for 20 s for uniform mixing."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "The Na2S2O3 solution is quickly added into the HAuCl4 solution with the desired volume ratio and vortexed for 20 s for uniform mixing."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 3,
+     "sd": null,
+     "evidence": "This sample contains only spherical colloid GNPs with an average size around 3 nm, which correlates with only one SPR band at 530 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 530,
+     "evidence": "The first SPR peak centered at around 530 nm is the characteristic SPR of the spherical gold structures [24,25], and the second peak SPR component at the higher NIR wavelength is attributed to the multiple SPR band from the non-spherical gold nanostructures."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "reaction of HAuCl4 and Na2S2O3",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 1.71,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "They were synthesized by mixing 2.2, 2.0, 1.8, 1.6, 1.4, 1.2, 1.0, 0.8, and 4.0 mL (samples 1 through 9, respectively) of 3.0 mM Na2S2O3 with 5 mL of 1.71 mM HAuCl4."
+    },
+    {
+     "role": "reducer",
+     "name": "Na2S2O3",
+     "volume_mL": 4,
+     "concentration_mM": 3,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "They were synthesized by mixing 2.2, 2.0, 1.8, 1.6, 1.4, 1.2, 1.0, 0.8, and 4.0 mL (samples 1 through 9, respectively) of 3.0 mM Na2S2O3 with 5 mL of 1.71 mM HAuCl4."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The Na2S2O3 solution is quickly added into the HAuCl4 solution with the desired volume ratio and vortexed for 20 s for uniform mixing."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "The Na2S2O3 solution is quickly added into the HAuCl4 solution with the desired volume ratio and vortexed for 20 s for uniform mixing."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "other",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": {
+     "value": 45,
+     "sd": null,
+     "evidence": "In Figure 3b, the size of pseudo-spherical particles increases to 30 to 45 nm, and the edge of triangular nanoplates increases to 45 to 90 nm."
+    },
+    "rod_width_nm": {
+     "value": 8.5,
+     "sd": 1.5,
+     "evidence": "The thickness of the nanoplate structures, estimated from Z-contrast STEM images, is about 8.5 ± 1.5 nm."
+    },
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 950,
+     "evidence": "the second peak SPR component at the higher NIR wavelength is attributed to the multiple SPR band from the non-spherical gold nanostructures."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Multiple samples were synthesized with varying molar ratios of HAuCl4/Na2S2O3. The shape and size of the GNPs varied depending on the molar ratio. The synthesis route is not a standard one and is labeled as 'Other'.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

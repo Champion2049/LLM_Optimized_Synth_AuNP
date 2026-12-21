@@ -1,0 +1,127 @@
+{
+ "doi": "10.2147/ijn.s364795",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citric acid reduction of HAuCl4 under boiling",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 4,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a 4 mL 1% (w/v) HAuCl4 and 98 mL ultrapure water solution"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 11.4,
+     "concentration_mM": null,
+     "concentration_pct_wv": 5,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "11.4 mL of 5% (w/v) sodium citrate was rapidly added into the boiling HAuCl4 solution"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "heated, and then 11.4 mL of 5% (w/v) sodium citrate was rapidly added into the boiling HAuCl4 solution"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 16,
+     "sd": null,
+     "evidence": "the AuNPs had a uniform particle size about 16 nm in diameter"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 24.7,
+     "evidence": "the hydrated particle size of the unmodified AuNPs was 24.70 ± 1.04 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 519,
+     "evidence": "the maximum absorption peak of the unmodified AuNPs is at 519 nm"
+    }
+   },
+   "post_synthesis_modification": "BSA blocking"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "functionalization of AuNPs with HRP-labeled antibodies",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "Ab (HRP)",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 µL of the freshly prepared Ab (HPR) solution at a concentration of 100 μg/mL"
+    },
+    {
+     "role": "other",
+     "name": "BSA",
+     "volume_mL": 220,
+     "concentration_mM": null,
+     "concentration_pct_wv": 2,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "220 µL of 2% BSA solution was added while stirring for 30 minutes at room temperature for blocking"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "incubation at room temperature for 1 hour"
+   },
+   "time_min": {
+    "value": 90,
+    "evidence": "incubation at room temperature for 1 hour and 30 minutes"
+   },
+   "pH": {
+    "value": 9.0,
+    "evidence": "AuNPs solution (pH = 9.0)"
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 28.31,
+     "evidence": "the hydrated particle size of the composite increased to 28.31 ±1.15 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 524,
+     "evidence": "the probe complex, the AuNP coupled with HRP-labeled antibodies, exhibited the maximum absorption peak at 524 nm"
+    }
+   },
+   "post_synthesis_modification": "HRP-labeled antibody conjugation and BSA blocking"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The second synthesis (S2) is a functionalization of the AuNPs from S1 with HRP-labeled antibodies and BSA blocking. The first synthesis (S1) is a citrate-reduced AuNP synthesis, consistent with the Turkevich method. The TEM diameter is reported as 16 nm, and the DLS (hydrodynamic) diameter is 24.7 nm. After functionalization, the hydrodynamic diameter increases to 28.31 nm. The SPR peak shifts from 519 nm to 524 nm after conjugation with HRP-labeled antibodies.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

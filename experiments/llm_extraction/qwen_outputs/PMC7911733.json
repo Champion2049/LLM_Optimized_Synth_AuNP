@@ -1,0 +1,70 @@
+{
+ "doi": "10.3390/biom11020197",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "green synthesis using plant extract and microwave irradiation",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A 10 mM stock solution of HAuCl4 was prepared in double distilled water."
+    },
+    {
+     "role": "reducer",
+     "name": "Trachyspermum ammi seed extract",
+     "volume_mL": 6,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "6 mL T. ammi ml extract was added to 2 mL HAuCl4 solution"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": "The reaction mixture was then placed in microwave oven for 2 min (2.45 GHz, 300 W)."
+   },
+   "time_min": {
+    "value": 32,
+    "evidence": "placed on a magnetic stirrer for proper mixing for 30 min. The reaction mixture was then placed in microwave oven for 2 min"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 11.11,
+     "sd": null,
+     "evidence": "The average particle size using TEM analysis was found to be 11.11 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 24.4,
+     "evidence": "The average diameter of gold nanoparticles using DLS were found to be 24.4 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 550,
+     "evidence": "A broad band was recorded in 550–600 nm range which is indicative of the polydisperse nature of gold nanoparticles"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis uses a plant extract as both reducing and capping agent. The size distribution is polydisperse. The XRD-derived size is 16.63 nm, but the TEM-derived size is 11.11 nm. The DLS-derived size is 24.4 nm. The SPR is reported as a broad band between 550–600 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

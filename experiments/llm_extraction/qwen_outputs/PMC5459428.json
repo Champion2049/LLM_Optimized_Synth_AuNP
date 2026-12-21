@@ -1,0 +1,190 @@
+{
+ "doi": "10.1371/journal.pone.0178202",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom synthesis using glucose as reducing and capping agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4.3H2O",
+     "volume_mL": null,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.05 M HAucl4.3H2O"
+    },
+    {
+     "role": "reducer",
+     "name": "β-D-glucose",
+     "volume_mL": null,
+     "concentration_mM": 30,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "β-D-glucose (0.03 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaOH",
+     "volume_mL": null,
+     "concentration_mM": 500,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 M sodium hydroxide (NaoH)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "at room temperature"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "stirred for 30 minutes"
+   },
+   "pH": null,
+   "product": {
+    "shape": "triangle",
+    "tem_diameter_nm": {
+     "value": 19.05,
+     "sd": 1.13,
+     "evidence": "narrow particle size-distribution of range 19.05±1.13 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 540,
+     "evidence": "The strong absorbance peaks observed at 540 nm, 525 nm and 520 nm for Glu-AuNps, 2DG-AuNps and Citrate-AuNps respectively, show the presence AuNps."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom synthesis using 2-deoxy-D-glucose as reducing and capping agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4.3H2O",
+     "volume_mL": null,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.05 M HAucl4.3H2O"
+    },
+    {
+     "role": "reducer",
+     "name": "2-deoxy-D-glucose",
+     "volume_mL": null,
+     "concentration_mM": 40,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2-deoxy-D-glucose (0.04 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaOH",
+     "volume_mL": null,
+     "concentration_mM": 500,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 M sodium hydroxide (NaoH)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "at room temperature"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "stirred for 30 minutes"
+   },
+   "pH": null,
+   "product": {
+    "shape": "urchin",
+    "tem_diameter_nm": {
+     "value": 21.51,
+     "sd": null,
+     "evidence": "diameter of 21.51 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -19.1,
+     "evidence": "Zeta potential value of 2DG-AuNp is -19.1 mv"
+    },
+    "spr_nm": {
+     "value": 525,
+     "evidence": "The strong absorbance peaks observed at 540 nm, 525 nm and 520 nm for Glu-AuNps, 2DG-AuNps and Citrate-AuNps respectively, show the presence AuNps."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate method for gold nanoparticle synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "reduction of Au(III)Cl3 with trisodium citrate"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "reduction of Au(III)Cl3 with trisodium citrate"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 14.87,
+     "sd": 0.15,
+     "evidence": "majority of the particles having similar size of 14.87 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The strong absorbance peaks observed at 540 nm, 525 nm and 520 nm for Glu-AuNps, 2DG-AuNps and Citrate-AuNps respectively, show the presence AuNps."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes three syntheses: Glu-AuNps (S1), 2DG-AuNps (S2), and Citrate-AuNps (S3). Citrate-AuNps are synthesized using the Turkevich method. The Glu-AuNps and 2DG-AuNps are custom syntheses using glucose and 2-deoxy-D-glucose, respectively, as both reducing and capping agents. The TEM diameters and SPR values are reported for each. The zeta potential is only reported for 2DG-AuNps. No drug loading data is provided.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

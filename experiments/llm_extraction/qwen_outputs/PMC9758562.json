@@ -1,0 +1,64 @@
+{
+ "doi": "10.1016/j.xpro.2022.101916",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 225,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 88.61,
+     "evidence": "Add 225 mL of 1 mM HAuCl4 (88.61 mg) into the rounded bottom two-neck flask"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 25,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 285,
+     "evidence": "swiftly add 25 mL of 38.8 mM (285 mg) sodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "Turn on the heating mantle to reflux while stirring"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "Allow the system to reflux for another 30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 14,
+     "sd": null,
+     "evidence": "The obtained gold nanoparticles should be spherical under transmission electron microscopy (TEM), with a diameter of approximately 14 nm (13–15 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "Surface Plasmon Resonance peak at approximately 520 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The second synthesis (gold nanobeacons) is a functionalization of the first synthesis and not a separate synthesis. The PEGylation step is mentioned but not fully described.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,69 @@
+{
+ "doi": "10.1590/1414-431x2025e14761",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "HAuCl4 reduced with sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a 1-mM solution of HAuCl4·3H2O was prepared"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.0,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the color change to red was then achieved by adding 1% citrate to the solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "the solution was stirred until boiling"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 14.3,
+     "sd": 1.79,
+     "evidence": "the mean size of AuNPs was calculated from the STEM image and found to be 14.30±1.79 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 159,
+     "evidence": "the size of the conjugate was 159±4 nm according to the particle size analyzer indicating successful probe conjugation"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 521,
+     "evidence": "the maximum absorbance wavelength (λmax) and the average diameter of the unmodified AuNPs were determined to be 521 nm"
+    }
+   },
+   "post_synthesis_modification": "signal probe conjugation"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The conjugate is formed with signal probes at 2, 4, and 8 µM, but no drug is loaded. The conjugate is used for biosensing, not drug delivery.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

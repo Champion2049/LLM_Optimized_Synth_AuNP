@@ -1,0 +1,95 @@
+{
+  "doi": "10.1021/bc5000252",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB gold seed for large nanorods",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "adding 5 mL of a 0.0005 M HAuCl4 solution to 5 mL of an aqueous hexadecyltrimethylammonium bromide (CTAB) solution (0.2 M)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "adding 5 mL of a 0.0005 M HAuCl4 solution to 5 mL of an aqueous hexadecyltrimethylammonium bromide (CTAB) solution (0.2 M)"}
+      ],
+      "temperature_C": {"value": 25, "evidence": "the seed solution was kept in a water bath at 25 °C for up to 2 h"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/AgNO3/ascorbic acid growth solution seeded with gold seed",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 500, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Then, 500 mL of a 0.2 M aqueous CTAB solution was mixed with 0.1 mL AgNO3 at 0.004 M"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.1, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Then, 500 mL of a 0.2 M aqueous CTAB solution was mixed with 0.1 mL AgNO3 at 0.004 M"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 500, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "followed by addition of 500 mL of 0.001 M HAuCl4 to form the growth solution"},
+        {"role": "reducer", "name": "L-ascorbic acid", "volume_mL": 7, "concentration_mM": 78.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "7 mL of 0.0788 M l-ascorbic acid was added"},
+        {"role": "seed", "name": "gold seed solution", "volume_mL": 1.2, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "1.2 mL of the seed solution added, and the mixture stirred for 2 min"}
+      ],
+      "temperature_C": {"value": 25, "evidence": "the solution incubated in a 25 °C water bath"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 50, "sd": null, "evidence": "for large rods35 (20 × 50 nm2; Figure 1A)"},
+        "rod_width_nm": {"value": 20, "sd": null, "evidence": "for large rods35 (20 × 50 nm2; Figure 1A)"},
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "CTAB removal by HCl, MGITC Raman tag and PEG functionalization (SERS tag)"
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/HCl/ascorbic acid small rod growth; seed details not given in excerpt",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 666, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "666 mL of a 0.2 M aqueous CTAB solution was gently swirled with 333 mL HAuCl4 and warmed to 27 °C"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 333, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "666 mL of a 0.2 M aqueous CTAB solution was gently swirled with 333 mL HAuCl4 and warmed to 27 °C"},
+        {"role": "pH", "name": "HCl", "volume_mL": 1.27, "concentration_mM": 5000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Then 1.27 mL of 5 M HCl was added without mixing"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 4.6, "concentration_mM": 78, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "followed by addition of 4.6 mL of 0.078 M ascorbic acid"}
+      ],
+      "temperature_C": {"value": 27, "evidence": "666 mL of a 0.2 M aqueous CTAB solution was gently swirled with 333 mL HAuCl4 and warmed to 27 °C"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 25, "sd": null, "evidence": "smaller Au rods (10 × 25 nm2) were prepared as described.46"},
+        "rod_width_nm": {"value": 10, "sd": null, "evidence": "smaller Au rods (10 × 25 nm2) were prepared as described.46"},
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "Ag shell coating (Ag@Au rods; Ag from citrate/glycerol/H2O2/NaBH4 mixture), then SERS tag preparation"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Large rod size stated as 20 × 50 nm2 in one place and 'approximately 25 × 50 nm2' in another; the 20 × 50 value is attached to the described recipe. Rod dimension method (TEM or not) not stated. Ag plates and Ag-coating recipe fragments are not gold syntheses."
+}

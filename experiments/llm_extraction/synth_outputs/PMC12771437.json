@@ -1,0 +1,30 @@
+{
+  "doi": "10.1021/acsomega.5c08185",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "HAuCl4 reduced with sodium citrate under heating",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 1, "concentration_pct_wv": 1, "evidence": "1 mL of gold suspension HAuCl4·3H2O (1%, w/w) was diluted with 100 mL of distilled water"},
+        {"role": "solvent", "name": "distilled water", "volume_mL": 100, "evidence": "1 mL of gold suspension HAuCl4·3H2O (1%, w/w) was diluted with 100 mL of distilled water"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 1, "concentration_pct_wv": 1, "evidence": "Freshly prepared 1% sodium citrate (1 mL) was then added rapidly"}
+      ],
+      "temperature_C": {"value": 120, "evidence": "heated to 120 °C in a round-bottom flask"},
+      "time_min": {"value": 10, "evidence": "the solution was kept boiling for another 10 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 22.1, "sd": 2.7, "evidence": "the size of the AuNPs is 22.1 ± 2.7 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null,
+        "zeta_mV": {"value": -34.8, "sd": 2.8, "evidence": "the result was determined to be −34.8 ± 2.8 mV"},
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "Antibody (mAb) adsorption at pH 7.7 and BSA blocking"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "The 10 min boil is followed by 15 min cooling with stirring."
+}

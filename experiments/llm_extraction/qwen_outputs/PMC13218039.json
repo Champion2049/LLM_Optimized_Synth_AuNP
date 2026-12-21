@@ -1,0 +1,183 @@
+{
+ "doi": "10.1021/acsnano.6c00622",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom-synthesized 2-IB dendrimer with HEPES buffer",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 500,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 μM HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "2-IB",
+     "volume_mL": null,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 μM of 2-IB was reacted with 500 μM of Au(III)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "HEPES",
+     "volume_mL": null,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mM HEPES buffer"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "shaken at 25 °C for 5 h"
+   },
+   "time_min": {
+    "value": 240,
+    "evidence": "incubated with HAuCl4 for 4 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 6.6,
+     "sd": null,
+     "evidence": "Metal nanocluster growth with a vertical height of 6.6 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 500,
+     "evidence": "characteristic plasmonic absorbance peak in the 500–800 nm range"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "AuNP-DNA functionalization",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "AuNPs",
+     "volume_mL": null,
+     "concentration_mM": 48,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "48 nM AuNPs"
+    },
+    {
+     "role": "stabilizer",
+     "name": "thiol-DNA",
+     "volume_mL": null,
+     "concentration_mM": 30,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "30 μM of thiol-DNA"
+    },
+    {
+     "role": "surfactant",
+     "name": "sodium dodecyl sulfate",
+     "volume_mL": null,
+     "concentration_mM": 350,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "350 μM of sodium dodecyl sulfate"
+    }
+   ],
+   "temperature_C": {
+    "value": 45,
+    "evidence": "heated to 45 °C"
+   },
+   "time_min": {
+    "value": 780,
+    "evidence": "gradually cooled to 15 °C over 13 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 6.8,
+     "sd": null,
+     "evidence": "height of 6.8 nm and a diameter of ∼40 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "characteristic absorbance peak of AuNPs at 520 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "commercial",
+   "route": null,
+   "route_reason": null,
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "AuNPs",
+     "volume_mL": null,
+     "concentration_mM": 60,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "60 nM of AuNPs"
+    }
+   ],
+   "temperature_C": {
+    "value": 35,
+    "evidence": "heated to 35 °C"
+   },
+   "time_min": {
+    "value": 480,
+    "evidence": "gradually cooled to 4 °C over 8 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 5,
+     "sd": null,
+     "evidence": "5 nm sized, citrate-capped AuNP"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "characteristic absorbance peak of AuNPs at 520 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes multiple syntheses involving DNA origami templates and gold nanoclusters. The first synthesis (S1) involves a custom-synthesized 2-IB dendrimer and HEPES buffer for in situ metallization. The second synthesis (S2) involves AuNP-DNA functionalization. The third synthesis (S3) refers to commercially purchased 5 nm AuNPs. The paper also mentions fluorescence quenching and AFM height measurements for characterization.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

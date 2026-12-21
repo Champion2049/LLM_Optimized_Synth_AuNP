@@ -1,0 +1,128 @@
+{
+  "doi": "10.1063/5.0139929",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "one-pot seedless-mediated growth of CTAB-stabilized AuNRs",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "surfactant",
+          "name": "CTAB",
+          "volume_mL": 30,
+          "concentration_mM": 200,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "CTAB solution (30 ml, 0.2 M)"
+        },
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 30,
+          "concentration_mM": 1.0,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "30 ml of 1.0 mM HAuCl4"
+        },
+        {
+          "role": "shape_director",
+          "name": "AgNO3",
+          "volume_mL": 1.8,
+          "concentration_mM": 4,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "1.8 ml of 4 mM AgNO3"
+        },
+        {
+          "role": "pH",
+          "name": "HCl (37%)",
+          "volume_mL": 0.072,
+          "concentration_mM": null,
+          "concentration_pct_wv": 37,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "72 μl of HCl (37%)"
+        },
+        {
+          "role": "reducer",
+          "name": "ascorbic acid (AA)",
+          "volume_mL": 0.45,
+          "concentration_mM": 85.8,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "450 μl of 85.8 mM AA"
+        },
+        {
+          "role": "reducer",
+          "name": "NaBH4",
+          "volume_mL": 0.045,
+          "concentration_mM": 10,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "45 μl of 10 mM NaBH4"
+        }
+      ],
+      "temperature_C": {
+        "value": 30,
+        "evidence": "The resulting solution was kept for 6 h at 30 °C."
+      },
+      "time_min": {
+        "value": 360,
+        "evidence": "The resulting solution was kept for 6 h at 30 °C."
+      },
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {
+          "value": 25,
+          "evidence": "the AuNRs are about 25 nm in length and 8 nm in width"
+        },
+        "rod_width_nm": {
+          "value": 8,
+          "evidence": "the AuNRs are about 25 nm in length and 8 nm in width"
+        },
+        "hydrodynamic_nm": null,
+        "zeta_mV": {
+          "value": 23.3,
+          "evidence": "the AuNRs and CTAB-AuNRs@MSN exhibit a zeta potential of +23.3 and +22.2 mV, respectively."
+        },
+        "spr_nm": {
+          "value": 730,
+          "evidence": "longitudinal surface plasmon resonance (LSPR) peak of 730 nm"
+        }
+      },
+      "post_synthesis_modification": "Mesoporous silica shell coating (TEOS/NaOH sol–gel, then NH4NO3-ethanol CTAB extraction) to give AuNRs@MSN, DOX loading into silica pores, polydopamine (PDA) coating, and Btz conjugation to PDA"
+    }
+  ],
+  "drug_loading": [
+    {
+      "drug": "doxorubicin (DOX)",
+      "carrier_synthesis_id": "S1",
+      "metric": "other",
+      "definition_given": null,
+      "value": 115,
+      "particle_size_nm": 40,
+      "surface_chemistry": "DOX loaded into mesoporous silica shell pores of AuNRs@MSN; subsequent PDA coating",
+      "evidence": "The loading contents of DOX and Btz in PDA-AuNRs@MSN were measured to be 115 and 6.1 mg/g by calculating the absorbance of the supernatant according to the DOX and Btz standard curve"
+    },
+    {
+      "drug": "bortezomib (Btz)",
+      "carrier_synthesis_id": "S1",
+      "metric": "other",
+      "definition_given": null,
+      "value": 6.1,
+      "particle_size_nm": 40,
+      "surface_chemistry": "Btz conjugated to catechol groups of polydopamine on DOX-PDA-AuNRs@MSN via boronic acid",
+      "evidence": "The loading contents of DOX and Btz in PDA-AuNRs@MSN were measured to be 115 and 6.1 mg/g by calculating the absorbance of the supernatant according to the DOX and Btz standard curve"
+    }
+  ],
+  "notes": "Loading values are reported as 'loading contents' in mg/g (115 mg/g DOX, 6.1 mg/g Btz), which does not match the percentage metrics, so metric is 'other'; no numeric LE% is given, though the paper defines LE% = (MDOX1-MDOX2)/MDOX1 for DOX and LE% = (MBtz1-MBtz 2)/MBtz1 for Btz. particle_size_nm 40 is the hydrodynamic diameter reported for PDA-AuNRs@MSN, the final drug-loaded coated particle. The LSPR shifts to 757 nm after silica coating and 783 nm after PDA coating; zeta potentials of coated particles are +22.2 mV (CTAB-AuNRs@MSN), −14.5 mV (AuNRs@MSN), and −15.0 mV (PDA-AuNRs@MSN); these belong to modified particles and are not entered in S1 product. One-pot AuNR synthesis uses both AA and NaBH4; both recorded as reducer."
+}

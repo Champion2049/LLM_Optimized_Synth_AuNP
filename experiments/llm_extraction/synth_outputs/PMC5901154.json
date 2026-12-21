@@ -1,0 +1,23 @@
+{
+  "doi": "10.2147/ijn.s156240",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other",
+      "route_reason": "HAuCl4 reduced by ascorbic acid directly on liposome surface",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 1, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of 10 mM AA with different amounts of 50 mM HAuCl4"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of 10 mM AA with different amounts of 50 mM HAuCl4"},
+        {"role": "other", "name": "liposome solution (4 mg/mL lipids)", "volume_mL": 0.1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "100 μL of liposome solution (containing 4 mg/mL lipids)"}
+      ],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 96, "evidence": "had a median diameter of 96 nm according to the DLS results"},
+        "zeta_mV": null,
+        "spr_nm": {"value": 804, "evidence": "with NIR absorption at 804 nm"}},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Gold forms small GNPs on a drug-loaded thermosensitive liposome; HAuCl4 amount varied (Table S2 not in text). TEM 70-100 nm refers to the liposome-gold composite, not gold cores. Cantharidin loading values not given in text."
+}

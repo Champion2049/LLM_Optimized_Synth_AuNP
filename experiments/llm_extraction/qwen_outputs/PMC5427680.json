@@ -1,0 +1,72 @@
+{
+ "doi": "10.1039/c6sc04293g",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL HAuCl4 (0.01%)"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2.0 mL of trisodium citrate (1%)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "heated to boiling"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "boiling was continued for an additional 10 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13,
+     "sd": 2,
+     "evidence": "Transmission electron microscopy (TEM) images indicated that the particle sizes are 13 ± 2 nm (100 particles sampled)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "filtered through a 0.45 μm Millipore membrane filter"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "siRNA",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 13,
+   "surface_chemistry": "RNA secure reagent, SDS, NLS peptides",
+   "evidence": "Nanodrop 2000 was used to obtain the concentration of the RNA in the supernate, then the number of the siRNA on each nanocarrier was determined by: RNA concentration/AuNP concentration"
+  }
+ ],
+ "notes": "The paper describes a gold nanoparticle synthesis and subsequent functionalization with siRNA and NLS peptides. The drug loading is calculated using RNA concentration divided by AuNP concentration, but no specific value is provided in the excerpt. The TEM diameter is reported as 13 ± 2 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

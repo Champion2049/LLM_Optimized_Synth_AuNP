@@ -1,0 +1,37 @@
+{
+  "doi": "10.1002/advs.201801507",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "in situ reduction of HAuCl4 by hydroxylamine on a liposome template (honeycomb-like gold nanostructures, HGNs)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 0.1,
+         "evidence": "HAuCl4·3H2O (0.1 mg) and K2CO3 (2.5 mg) were added into 5 mL of liposome solution, stirred at room temperature for 4 h."},
+        {"role": "pH", "name": "K2CO3", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 2.5,
+         "evidence": "HAuCl4·3H2O (0.1 mg) and K2CO3 (2.5 mg) were added into 5 mL of liposome solution, stirred at room temperature for 4 h."},
+        {"role": "reducer", "name": "NH2OH·HCl", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 0.3,
+         "evidence": "Next, 0.3 mg of NH2OH·HCl was added into the above solution and stirred for another 10 min."},
+        {"role": "other", "name": "liposome solution (DPPC/DOPE/DSPE-PEG2000/CHOL)", "volume_mL": 5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "HAuCl4·3H2O (0.1 mg) and K2CO3 (2.5 mg) were added into 5 mL of liposome solution, stirred at room temperature for 4 h."}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 240, "evidence": "HAuCl4·3H2O (0.1 mg) and K2CO3 (2.5 mg) were added into 5 mL of liposome solution, stirred at room temperature for 4 h."},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 150, "sd": null, "evidence": "the used HGNs were monodispersed with uniform sizes of about 150 nm in diameter"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 175, "evidence": "The average hydrodynamic diameters of HGNs and liposomes were 175 and 112 nm measured by dynamic light scattering (DLS), respectively"},
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Size 150 nm is from SEM. Gold forms a honeycomb-like porous coating on liposomes (HGNs); shape left null. A further 10 min stir follows hydroxylamine addition; time_min is the 4 h step only."
+}

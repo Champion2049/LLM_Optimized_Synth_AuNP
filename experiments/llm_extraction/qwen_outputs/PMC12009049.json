@@ -1,0 +1,150 @@
+{
+ "doi": "10.2147/ijn.s508171",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction by sodium borohydride in the presence of sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 mL of 1% w/v citrate solution"
+    },
+    {
+     "role": "gold",
+     "name": "tetrachloroauric acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "tetrachloroauric acid instead of silver nitrate for gold nanoparticle synthesis"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of 0.1% w/v freshly prepared sodium borohydride solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 70,
+    "evidence": "heated to 70 °C"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "kept at 70 °C under vigorous stirring for 1 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5.2,
+     "sd": 0.6,
+     "evidence": "AuNPs were almost monodispersed, well-separated, and quasi-spherical with a narrow size distribution (5.2±0.6 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 3,
+     "evidence": "the average hydrodynamic diameter of AuNPs was between 3 and 10 nm"
+    },
+    "zeta_mV": {
+     "value": -42.9,
+     "evidence": "The zeta potentials of both nanoparticles were highly negative (AuNP: −42.9 ± 5 and AgNP: −43.3 ± 5 mV)"
+    },
+    "spr_nm": {
+     "value": 530,
+     "evidence": "the localized surface plasmon resonance (LSPR) peaks observed at 530 nm for AuNPs"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction by sodium borohydride in the presence of sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 mL of 1% w/v citrate solution"
+    },
+    {
+     "role": "silver",
+     "name": "silver nitrate",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of 1% w/v silver nitrate solution"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of 0.1% w/v freshly prepared sodium borohydride solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 70,
+    "evidence": "heated to 70 °C"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "kept at 70 °C under vigorous stirring for 1 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10.2,
+     "sd": 2.5,
+     "evidence": "AgNPs were also quasi-spherical, well separated from each other, only minor polydispersity could be observed (Figure 1A). The average size of the AgNPs is proved to be 10.2 ± 2.5 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 5,
+     "evidence": "the average hydrodynamic diameter of AgNPs was between 5 and 20 nm"
+    },
+    "zeta_mV": {
+     "value": -43.3,
+     "evidence": "The zeta potentials of both nanoparticles were highly negative (AuNP: −42.9 ± 5 and AgNP: −43.3 ± 5 mV)"
+    },
+    "spr_nm": {
+     "value": 400,
+     "evidence": "the localized surface plasmon resonance (LSPR) peaks observed at 400 nm for AgNPs"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of both AuNPs and AgNPs using the same method. The AuNPs and AgNPs are characterized separately. The paper does not mention drug loading or any specific surface modification beyond citrate coating.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

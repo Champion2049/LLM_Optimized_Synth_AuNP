@@ -1,0 +1,107 @@
+{
+ "doi": "10.1038/s41598-017-12677-w",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 200,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 ml of 0.01 % HAuCl4 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 4.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4.5 ml of 1 % trisodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "brought to boil"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "stirring constantly for an additional 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 6.53,
+     "sd": 1.8,
+     "evidence": "average size of 6.53 ± 1.8 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 7.48,
+     "evidence": "7.48 nm vs. 6.53 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "plasmon absorption peak was observed at ∼520 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "GSH capping",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "GSH",
+     "volume_mL": 30,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "An aliquot of GSH solution (10 mM, 30 mL)"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": 100,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Dilute HCl solution (10 mM, 100 mL)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": {
+    "value": 4,
+    "evidence": "lower the pH (~4)"
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "GSH coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of AuNPs using the Turkevich method and GSH-capped AuNPs. The AuNP - antibody conjugates are formed using EDC and sulfo-NHS crosslinkers, but the synthesis of the conjugates is not detailed as a separate synthesis step. The characterization methods (TEM, DLS, zeta potential) are described but not directly tied to a specific synthesis step.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

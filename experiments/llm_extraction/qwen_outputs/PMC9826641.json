@@ -1,0 +1,69 @@
+{
+ "doi": "10.2147/ijn.s378806",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Sericin-mediated synthesis using UV radiation",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4.3H2O",
+     "volume_mL": 10,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of the gold (III) chloride solution (1.0 mM, HAuCl4.3H2O) was taken in different 50-mL Erlenmeyer flasks"
+    },
+    {
+     "role": "reducer",
+     "name": "sericin",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.56,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of different dilutions of sericin solution was added separately dropwise for around 10 min"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "exposure to the UV radiation by the UV lamps in a clean bench for about 24 h at room temperature"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "exposure to the UV radiation by the UV lamps in a clean bench for about 24 h at room temperature"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10.819,
+     "sd": null,
+     "evidence": "The average size of the obtained nanoparticle in the TEM image was calculated as 10.819 nm by the ImageJ software"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 54.82,
+     "evidence": "The Z-average hydrodynamic diameter (size distribution) of SSP-AuNPs is calculated as 54.82 nm with a 0.307 PDI (polydispersity index) value"
+    },
+    "zeta_mV": {
+     "value": -19.8,
+     "evidence": "the zeta potential was found out −19.80 mV"
+    },
+    "spr_nm": {
+     "value": 522,
+     "evidence": "the surface plasmon resonance value was observed at 522 nm wavelength at 24 h"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis was performed using different dilutions of sericin, but only the 1.56% dilution was successful. The TEM and DLS sizes differ due to measurement techniques. The zeta potential indicates good colloidal stability.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

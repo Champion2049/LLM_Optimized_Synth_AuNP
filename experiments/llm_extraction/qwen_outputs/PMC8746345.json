@@ -1,0 +1,76 @@
+{
+ "doi": "10.3390/nano12010028",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated green synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.4,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mM gold (III) chloride trihydrate (0.4 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "Upland cress extract",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Extract (5 mL)"
+    },
+    {
+     "role": "solvent",
+     "name": "DI water",
+     "volume_mL": 35,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "DI water (35 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 37,
+    "evidence": "placed in a shaker (215 rpm) at 37 °C"
+   },
+   "time_min": {
+    "value": 360,
+    "evidence": "6-h incubation time was chosen for the nanoparticle synthesis"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10.7,
+     "sd": 2.2,
+     "evidence": "SEM imaging (Figure 3A) revealed the production of spherical Au NPs with uniform size (10.7 ± 2.2 nm) and without aggregation"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -36.8,
+     "evidence": "Zetasizer readings provided an average zeta (ζ) potential of −36.8 mV"
+    },
+    "spr_nm": {
+     "value": 529,
+     "evidence": "UV-Vis spectroscopy results (Figure 2B) indicated a characteristic absorption peak of about 529 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes a green synthesis of Au NPs using upland cress extract. The synthesis was incubated for 6 hours at 37°C. The product was characterized as spherical with a diameter of ~10.7 nm (SEM), a zeta potential of -36.8 mV, and a surface plasmon resonance peak at 529 nm. The purification process involved multiple washing steps with different solvents. The paper also mentions that the nanoparticles were oven-dried and stored at -20°C.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

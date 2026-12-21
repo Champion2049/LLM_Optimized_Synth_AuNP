@@ -1,0 +1,99 @@
+{
+ "doi": "10.3390/molecules26041099",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB used as surfactant, AgNO3 and NaBH4 added for growth",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4 solution was heated up to 75 °C"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "CTAB (hexadecyltrimethylammonium bromide) as a surfactant agent"
+    },
+    {
+     "role": "reducer",
+     "name": "L-ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AgNO3 solution, L-ascorbic acid solution, and NaBH4 were also added"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AgNO3 solution, L-ascorbic acid solution, and NaBH4 were also added"
+    },
+    {
+     "role": "reducer",
+     "name": "AgNO3",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AgNO3 solution, L-ascorbic acid solution, and NaBH4 were also added"
+    }
+   ],
+   "temperature_C": {
+    "value": 75,
+    "evidence": "HAuCl4 solution was heated up to 75 °C"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "the reaction mixture was stirred in darkness at room temperature for 30 min"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 5,
+     "sd": null,
+     "evidence": "TEM images showing spherical structures of AuNRs characterized by a diameter of ~5 nm"
+    },
+    "rod_length_nm": {
+     "value": 18,
+     "sd": null,
+     "evidence": "TEM images showing spherical structures of AuNRs characterized by a diameter of ~5 nm and ~18 nm in length"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 530,
+     "evidence": "The characteristic UV absorption spectrum (Figure 1C) shows two main features centered at ~530 nm"
+    }
+   },
+   "post_synthesis_modification": "AuNR_MgHA scaffold"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AuNR_MgHA scaffold is a composite, but the AuNR synthesis is described as a seed-mediated process with CTAB. The MgHA scaffold is cited as a commercial source. The AuNR synthesis is based on a cited method, so 'source' is 'cited'.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

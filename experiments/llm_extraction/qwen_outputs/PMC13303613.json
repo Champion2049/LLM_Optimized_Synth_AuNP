@@ -1,0 +1,80 @@
+{
+ "doi": "10.3389/fmicb.2026.1852773",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Biosynthesis by Methylophilus sp. F5P3.1 m bacteria",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 0.45,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "with the addition of 0.45 mM HAuCl4"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "pH was quickly adjusted to the desired value with NaOH and HCl solutions"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "pH was quickly adjusted to the desired value with NaOH and HCl solutions"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": "at the optimal cultivation temperature"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "over the next 15 h"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "the pH of the collected samples was varied using NaOH and HCl solutions in the range from 3 to 11"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 9.0,
+     "sd": 15.0,
+     "evidence": "predominant sizes of 9–24 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 14.0,
+     "evidence": "nanoparticles with a shell and a total diameter of 14–60 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 525.0,
+     "evidence": "the spectra of gold nanoparticle solutions separated from the biomass exhibited a shift in the absorption peak from λ 525 nm to λ 535 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis is biosynthetic, performed by Methylophilus sp. F5P3.1 m bacteria. The HAuCl4 concentration used is 0.45 mM. The pH was adjusted using NaOH and HCl, but the exact pH value is not specified. The temperature is described as 'optimal' but not quantified. The particle size distribution is reported as 9–24 nm by TEM and 14–60 nm by DLS. The SPR peak shifts from 525 nm to 535 nm during synthesis. The yield is 37 ± 6% of the initial gold content.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

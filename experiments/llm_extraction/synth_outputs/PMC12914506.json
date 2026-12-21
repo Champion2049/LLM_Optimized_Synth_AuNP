@@ -1,0 +1,53 @@
+{
+  "doi": "10.1039/d5ra08863a",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "HAuCl4 reduced by p-aminophenol in NaOH at 80 C, giving p-quinonimine-functionalized AuNPs",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 45, "mass_mg": 27, "evidence": "27 mg of tetrachloroauric(iii) acid trihydrate was dissolved in 45 ml of aqueous medium"},
+        {"role": "reducer", "name": "p-aminophenol", "volume_mL": 5, "concentration_mM": 50, "evidence": "0.05 M solution of respective reducing agent in 1 mL of 1 M aqueous sodium hydroxide diluted to 5 mL"}
+      ],
+      "temperature_C": {"value": 80, "evidence": "to reflux the reaction mixture constantly at 80 °C throughout the duration of the reaction"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 10, "evidence": "uniform and well distributed nearly perfect spherical 4-QI-functionalized AuNPs were found to have an average diameter of 10 nm"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 60.86, "evidence": "the corresponding average hydrodynamic size of the AuNPs was measured as 60.86 nm"},
+        "zeta_mV": {"value": -24.7, "evidence": "average zeta potential values of −24.7 mV within the range of 0 to −50 mV for p-QI-functionalized AuNPs"},
+        "spr_nm": {"value": 540, "evidence": "SPR absorption maxima in UV-vis spectrum at ∼540 nm"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "HAuCl4 reduced by p-hydroquinone in NaOH at 80 C, giving p-quinone-functionalized AuNPs",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 45, "mass_mg": 27, "evidence": "27 mg of tetrachloroauric(iii) acid trihydrate was dissolved in 45 ml of aqueous medium"},
+        {"role": "reducer", "name": "p-hydroquinone", "volume_mL": 5, "concentration_mM": 50, "evidence": "0.05 M solution of respective reducing agent in 1 mL of 1 M aqueous sodium hydroxide diluted to 5 mL"}
+      ],
+      "temperature_C": {"value": 80, "evidence": "to reflux the reaction mixture constantly at 80 °C throughout the duration of the reaction"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "other",
+        "tem_diameter_nm": {"value": 50, "evidence": "slightly bigger cylinder-shaped particles with an average size of 50 nm were observed in the TEM image of p-Q-functionalized AuNPs"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 110, "evidence": "a wide size distribution was observed ranging from 20 to 1000 nm having an average diameter of 110 nm"},
+        "zeta_mV": null,
+        "spr_nm": {"value": 540, "evidence": "SPR absorption maxima in UV-vis spectrum at ∼540 nm"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Two syntheses share a recipe except for the reducer (p-aminophenol gives p-QI AuNPs, p-hydroquinone gives p-Q AuNPs), as stated in the methods. Reducer solution is added at 1 drop per 2 minutes and then heated 30 min more, so time_min is null. Dark-field TEM of the 1:1 mixture gives about 14 nm (p-QI) and 46 nm (p-Q), and the p-QI zeta potential is also quoted as -25.3 mV elsewhere; the first-listed values were used. The 540 nm SPR maximum is stated for both colloids together."
+}

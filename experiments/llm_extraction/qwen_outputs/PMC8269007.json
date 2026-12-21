@@ -1,0 +1,84 @@
+{
+ "doi": "10.3390/cancers13133157",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "Tetrachloroauric(III) acid trihydrate",
+     "volume_mL": 0.9,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A 1% solution of the reducing agent was made for the GNP synthesis process. Tetrachloroauric(III) acid trihydrate (AuCl4H·3H2O) was used to make a 1% gold salt solution. To synthesize GNPs, 900 µL of the 1% gold solution was added to 90 mL of double-distilled water in an Erlenmeyer flask"
+    },
+    {
+     "role": "reducer",
+     "name": "Sodium citrate tribasic dihydrate",
+     "volume_mL": 1.8,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "When starting to boil, 1800 µL of the 1% reducing agent was added rapidly and was stirred while boiling for 10 min."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "and was stirred and heated until boiling."
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "was stirred while boiling for 10 min."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10.9,
+     "sd": 1.2,
+     "evidence": "GNPs of 10.9 ± 1.2 nm diameter were produced using a citrate reduction method."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 22.98,
+     "evidence": "The hydrodynamic diameter of citrate capped as-made GNPs was 22.98 ± 6.25 nm"
+    },
+    "zeta_mV": {
+     "value": -27.69,
+     "evidence": "surface charge from negative (−27.69 ± 1.04 mV)"
+    },
+    "spr_nm": {
+     "value": 518.8,
+     "evidence": "The peak wavelength of UV-visible absorption spectrum of bare GNPs was 518.8 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "docetaxel",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": 50,
+   "particle_size_nm": 10,
+   "surface_chemistry": "PEG-thiol, then RGD",
+   "evidence": "GNPs with a diameter of 10 nm for this study because the higher surface curvature of smaller NPs enabled efficient interaction between the RGD targeting ligand and cell surface integrins"
+  }
+ ],
+ "notes": "The post-synthesis modification includes PEG and RGD peptide functionalization. The hydrodynamic diameter increased after PEG and RGD addition. The zeta potential changed from negative to slightly positive. The drug loading metric is not explicitly defined in the paper.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

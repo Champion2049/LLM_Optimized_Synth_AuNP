@@ -1,0 +1,104 @@
+{
+  "doi": "10.1186/s40580-024-00449-y",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Citrate-NaBH4",
+      "route_reason": "HAuCl4 reduced by NaBH4 in water (Martin method nanoseeds)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 3, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 5.67, "evidence": "5.67 mg of NaBH4 in 50 mM NaOH solution (3 mL)"},
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 19.6, "evidence": "19.6 mg of HAuCl4∙3H2O in 50 mM HCl solution (1 mL)"},
+        {"role": "solvent", "name": "D.W.", "volume_mL": 96, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "were mixed in D.W. (96 mL)"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 60, "evidence": "The reaction was allowed to proceed for 1 h"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 5, "sd": null, "evidence": "Au nanoseeds with an average size of approximately 5 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "AuNPs grown around Au nanoseeds on silica with ascorbic acid (magenta PINs)",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.02, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 mM HAuCl4 solution (20 μL) and 10 mM ascorbic acid solution (40 μL)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.04, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 mM HAuCl4 solution (20 μL) and 10 mM ascorbic acid solution (40 μL)"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 7.9, "sd": null, "evidence": "The average sizes of the metal NPs on the brown, orange, yellow, red, magenta, purple, and navy PINs were 18.2 nm, 11.9 nm, 7.6 nm, 5.4 nm, 7.9 nm, 10.1 nm, and 12.7 nm, respectively."},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 542, "evidence": "542 nm for magenta, 574 nm for purple, and 622 nm for navy PINs"}
+      },
+      "post_synthesis_modification": "grown on aminated SiO2 core (PIN); precursor added every 5 min, repeated three times"
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "AuNPs grown around Au nanoseeds on silica with ascorbic acid (purple PINs)",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.02, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 mM HAuCl4 solution (20 μL) and 10 mM ascorbic acid solution (40 μL)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.04, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 mM HAuCl4 solution (20 μL) and 10 mM ascorbic acid solution (40 μL)"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 10.1, "sd": null, "evidence": "The average sizes of the metal NPs on the brown, orange, yellow, red, magenta, purple, and navy PINs were 18.2 nm, 11.9 nm, 7.6 nm, 5.4 nm, 7.9 nm, 10.1 nm, and 12.7 nm, respectively."},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 574, "evidence": "542 nm for magenta, 574 nm for purple, and 622 nm for navy PINs"}
+      },
+      "post_synthesis_modification": "grown on aminated SiO2 core (PIN); precursor added every 5 min, repeated seven times"
+    },
+    {
+      "id": "S4",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "AuNPs grown around Au nanoseeds on silica with ascorbic acid (navy PINs)",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.02, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 mM HAuCl4 solution (20 μL) and 10 mM ascorbic acid solution (40 μL)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.04, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 mM HAuCl4 solution (20 μL) and 10 mM ascorbic acid solution (40 μL)"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 12.7, "sd": null, "evidence": "The average sizes of the metal NPs on the brown, orange, yellow, red, magenta, purple, and navy PINs were 18.2 nm, 11.9 nm, 7.6 nm, 5.4 nm, 7.9 nm, 10.1 nm, and 12.7 nm, respectively."},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 622, "evidence": "542 nm for magenta, 574 nm for purple, and 622 nm for navy PINs"}
+      },
+      "post_synthesis_modification": "grown on aminated SiO2 core (PIN); precursor added every 5 min, repeated 11 times"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Red (Au+Ag) and yellow/orange/brown (Ag) PINs omitted (mixed or silver metal). Magenta/purple/navy sizes mapped by the order in the sentence listing sizes. The shared growth precursor volume is per addition, repeated the stated number of times."
+}

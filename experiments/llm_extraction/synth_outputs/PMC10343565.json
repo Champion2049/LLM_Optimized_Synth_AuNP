@@ -1,0 +1,26 @@
+{
+  "doi": "10.3390/molecules28134934",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other", "route_reason": "PVP-reduced HAuCl4 in PVP-SDS soft template with NaOH", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 0.25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "c(HAuCl4), 0.25 mmol·L−1; and c(NaOH), 2 mmol·L−1"},
+        {"role": "pH", "name": "NaOH", "volume_mL": null, "concentration_mM": 2, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "c(HAuCl4), 0.25 mmol·L−1; and c(NaOH), 2 mmol·L−1"},
+        {"role": "surfactant", "name": "SDS", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "c(SDS), 0–60 mmol·L−1"},
+        {"role": "reducer", "name": "PVP K30", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "c(PVP), 5–100 g·L−1; c(SDS), 0–60 mmol·L−1"}
+      ],
+      "temperature_C": {"value": 40, "evidence": "the above mixture was shaken at 40 °C in the dark for another 60 min"},
+      "time_min": {"value": 60, "evidence": "the above mixture was shaken at 40 °C in the dark for another 60 min"},
+      "pH": null,
+      "product": {
+        "shape": "other",
+        "tem_diameter_nm": {"value": 197, "sd": null, "evidence": "show that the average equivalent particle size is 197 nm, the average height of nano-protrusion is 19 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 576, "evidence": "cause an obvious LSPR characteristic peak at 576 nm"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Recipe concentrations of PVP and SDS given only as ranges; the 197 nm / 576 nm values refer to the typical nanoflowers (AuNFs), whose exact PVP/SDS values (PVP 50 g/L best) are not fully stated. Other morphologies (nanodendrites, 2D nanoflowers, nanoplates) not recorded separately. Premix at 40 C for 30 min before HAuCl4/NaOH addition."
+}

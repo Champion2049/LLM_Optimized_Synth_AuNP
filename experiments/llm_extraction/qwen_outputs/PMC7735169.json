@@ -1,0 +1,138 @@
+{
+ "doi": "10.1038/s41378-020-00219-w",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "reduction of HAuCl4 with sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4.3H2O",
+     "volume_mL": 80,
+     "concentration_mM": 0.04,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "80 mL of 40 µg/mL HAuCl4.3H2O solution"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 1% sodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "boiled"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "heated the solution for 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12,
+     "sd": null,
+     "evidence": "the hydrodynamic diameter of the nanospheres is smaller than that of other nanoparticles, with an average size of 12 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 12,
+     "evidence": "the hydrodynamic diameter of the nanospheres is smaller than that of other nanoparticles, with an average size of 12 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 560,
+     "evidence": "LSPR bands of 560 nm for individual particles/small aggregates"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (other)",
+   "route_reason": "seed-mediated growth with ascorbic acid and silver nitrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of the 0.25 mM gold solution"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "ascorbic acid and silver nitrate were then simultaneously added to the solution"
+    },
+    {
+     "role": "other",
+     "name": "silver nitrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "ascorbic acid and silver nitrate were then simultaneously added to the solution"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": 0.01,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 µL of 1 M HCl"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "star",
+    "tem_diameter_nm": {
+     "value": 60,
+     "sd": null,
+     "evidence": "the size of the individual nanostars varied between 50 and 100 nm with an average size of 60 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 700,
+     "evidence": "the average size of the aggregates was up to 700 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 760,
+     "evidence": "the band at 750 nm (particle #1) belongs to branches, which become stronger when they get longer"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper mentions DLS and zeta potential measurements but does not provide drug loading data. The nanostar synthesis is described as a seed-mediated approach but does not explicitly mention a seed synthesis step. The 'seed solution' is referenced but not characterized in detail.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

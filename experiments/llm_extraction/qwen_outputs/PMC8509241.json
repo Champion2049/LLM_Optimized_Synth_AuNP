@@ -1,0 +1,107 @@
+{
+ "doi": "10.3390/ijms221910755",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of gold salts using NaBH4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "immersed in 1 mM HAuCl4 solution for 5 min"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": 100.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "aqueous solution of 100 mM NaBH4 was added dropwise"
+    },
+    {
+     "role": "stabilizer",
+     "name": "gelatin",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.025,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 mL of gelatin solution 0.025% was added as a AuNPs-stabilizer agent"
+    },
+    {
+     "role": "stabilizer",
+     "name": "gelatin",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.025,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "cross-linked gelatin was considered as the surfactant stabilizing AuNPs"
+    }
+   ],
+   "temperature_C": {
+    "value": 40,
+    "evidence": "curing process for 1 h at 40 °C"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": 4.0,
+    "evidence": "resuspended in gelatin aqueous solutions pH 4.0"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 6.0,
+     "sd": null,
+     "evidence": "mean radius r of ~ 3 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 290,
+     "evidence": "DNPs-APT were characterized by a mean diameter of 290 (30) nm"
+    },
+    "zeta_mV": {
+     "value": 28,
+     "evidence": "charge of 28 (6) mV due to the presence of protonated NH3+ groups on their surface"
+    }
+   },
+   "post_synthesis_modification": "cross-linked gelatin shell"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "Galunisertib",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 2,
+   "particle_size_nm": 290,
+   "surface_chemistry": "gelatin-capped",
+   "evidence": "Galunisertib was loaded in gelatin-capped DNPs with a drug loading capacity of 2 μg∙100 μg−1 of DNPs"
+  },
+  {
+   "drug": "Galunisertib",
+   "carrier_synthesis_id": "S1",
+   "metric": "encapsulation_efficiency_pct",
+   "definition_given": null,
+   "value": 0.4,
+   "particle_size_nm": 290,
+   "surface_chemistry": "gelatin-capped",
+   "evidence": "an encapsulation efficiency (EE) of 0.4%"
+  }
+ ],
+ "notes": "The synthesis involves multiple steps including silanization of diatomite particles (DNPs), gold nanoparticle growth via NaBH4 reduction, and gelatin shell formation. The drug loading and encapsulation efficiency are reported for the gelatin-capped DNPs. The particle size and zeta potential are reported for the DNP-APT and AuDNP-LY@Gelx systems.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

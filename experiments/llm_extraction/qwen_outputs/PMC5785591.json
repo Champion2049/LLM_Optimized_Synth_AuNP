@@ -1,0 +1,175 @@
+{
+ "doi": "10.1186/s40580-018-0134-5",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 milliliters of 1% (w/w) HAuCl4·3H2O in Milli-Q water"
+    },
+    {
+     "role": "reducer",
+     "name": "Na3C6H5O7·2H2O",
+     "volume_mL": 4,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 mL of 1% (w/v) Na3C6H5O7·2H2O in Milli-Q water"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated to its boiling point (100 °C)"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "reflux for an additional 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": 0.3,
+     "evidence": "Au NPS were 15 nm (± 0.3 nm) in diameter and spherical in shape (TEM)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "citrate-capped"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "cluster formation via cross-linking of Au NPs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "SPDP",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "SPDP-activated Au NPs"
+    },
+    {
+     "role": "other",
+     "name": "diaminoketal (DAK)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "acid-cleavable diaminoketal (DAK) solution"
+    },
+    {
+     "role": "other",
+     "name": "amine-functionalized PEG (2 kDa)",
+     "volume_mL": 0.16,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1.6,
+     "evidence": "160 μL of amine-functionalized PEG (MW = 2 k Da, 10 mg/mL)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 85,
+     "sd": null,
+     "evidence": "acid-disassembling Au NCs were approximately 85 nm in diameter"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 531,
+     "evidence": "SPR absorption peak was shifted from 531 to 527 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "cluster formation via cross-linking of Au NPs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "SPDP",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "SPDP-activated Au NPs"
+    },
+    {
+     "role": "other",
+     "name": "diethylene glycol bis (3-amino propyl) ether",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.05,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.05 g/mL"
+    },
+    {
+     "role": "other",
+     "name": "amine-functionalized PEG (2 kDa)",
+     "volume_mL": 0.16,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1.6,
+     "evidence": "160 μL of amine-functionalized PEG (MW = 2 k Da, 10 mg/mL)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 80,
+     "sd": null,
+     "evidence": "non-acid-disassembling Au NCs were 80 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of Au NPs and Au NCs. The Au NCs are formed by cross-linking Au NPs with SPDP and DAK. The acid-disassembling Au NCs are approximately 85 nm in diameter, while the non-acid-disassembling Au NCs are 80 nm. The DLS peak for small particles (6 nm) is considered an artifact. The SPR absorption peak shifts from 531 to 527 nm upon disassembly.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,109 @@
+{
+ "doi": "10.3390/molecules25143182",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "successive seed-mediated growth approach",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.25 mM HAuCl4 (as Au precursor)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mM CTAB"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "addition of a NaBH4 solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAC",
+     "volume_mL": null,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 mM CTAC (serving as stabilizing agent)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AA (serving as reducing agents)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of 0.5 mM HAuCl4 solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 27,
+    "evidence": "15 min at 27 °C"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "left to react for 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10,
+     "sd": null,
+     "evidence": "Au seeds having 10 nm in diameter"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 44,
+     "evidence": "mean hydrodynamic diameter of 44 nm"
+    },
+    "zeta_mV": {
+     "value": 51,
+     "evidence": "positive value of + 51 mV"
+    },
+    "spr_nm": {
+     "value": 529,
+     "evidence": "exhibit one LSPR band at 529 nm"
+    }
+   },
+   "post_synthesis_modification": "CTAC coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AuNSs were further functionalized with P2 polypeptide, but this is not considered a drug loading process. The final AuNSs had a TEM diameter of 35 ± 2 nm, but the 10 nm diameter refers to the initial seeds. The hydrodynamic diameter of 44 nm was measured by DLS.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

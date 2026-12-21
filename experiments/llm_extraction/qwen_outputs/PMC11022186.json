@@ -1,0 +1,140 @@
+{
+ "doi": "10.1039/d4ra01551g",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth using CTAB as stabilizer",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 0.5,
+     "evidence": "5 mL of 0.5 mM aqueous solution of HAuCl4 was prepared separately."
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 72.88,
+     "evidence": "364.4 mg of CTAB was dissolved in 5 mL water"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "evidence": "600 μL of 10 mM ice cold NaBH4 solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 40,
+    "evidence": "under ultrasonication at 40 °C till the solution becomes clear"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "The seeds were left undisturbed for 2 hours before proceeding further."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    }
+   }
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth using CTAB as stabilizer",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_mM": 0.5,
+     "evidence": "50 mL of 0.5 mM aqueous solution of HAuCl4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 50,
+     "concentration_mM": 2.2,
+     "evidence": "different concentrations of CTAB (10 mM, 20 mM, 35 mM, 50 mM, 75 mM and 100 mM) together with 220 mg of hydroquinone was dissolved in 50 mL water"
+    },
+    {
+     "role": "reducer",
+     "name": "hydroquinone",
+     "mass_mg": 220,
+     "evidence": "220 mg of hydroquinone"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 2,
+     "concentration_mM": 4,
+     "evidence": "2 mL of 4 mM AgNO3 solution was added"
+    },
+    {
+     "role": "seed",
+     "name": "GNR seeds",
+     "volume_mL": 0.12,
+     "evidence": "120 μL of seeds were added immediately"
+    }
+   ],
+   "temperature_C": {
+    "value": 40,
+    "evidence": "under ultrasonication at 40 °C till a clear solution was obtained"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "the solution was incubated overnight"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_length_nm": {
+     "value": 115,
+     "sd": 3.2,
+     "evidence": "the average length increased gradually from 115 ± 3.2 to 157 ± 4.6 nm"
+    },
+    "rod_width_nm": {
+     "value": 57.5,
+     "sd": 2.1,
+     "evidence": "width decreased gradually from 57.5 ± 2.1 to 40.5 ± 1.8 nm"
+    },
+    "spr_nm": {
+     "value": 699,
+     "evidence": "the LSPR peaks shifted from 699 to 828 nm with an increase in AR"
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    }
+   },
+   "post_synthesis_modification": "LBL assembly with PSS and PAH"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "Eosin Y",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 1.25,
+   "particle_size_nm": 133,
+   "surface_chemistry": "LBL assembly with PSS and PAH",
+   "evidence": "the concentration of conjugated Ey was found to be in the range ∼1–1.25 μM"
+  }
+ ],
+ "notes": "The paper describes a seed-mediated growth process for GNRs using CTAB as a stabilizer. The seed synthesis is described in detail, followed by the growth process with varying CTAB concentrations. The final GNRs are coated with LBL layers of PSS and PAH, and Eosin Y is conjugated to the outer layers. The paper reports multiple GNRs with different aspect ratios and polymer layers, but only the synthesis of GNR4d is detailed in the main text. The drug loading of Eosin Y is reported as 1.25 μM for GNR4d.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

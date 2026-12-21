@@ -1,0 +1,60 @@
+{
+ "doi": "10.3762/bjoc.16.219",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "rapid addition of hot HAuCl4 to sodium citrate at 100 °C",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "tetrachloroauric(III) acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "hot aqueous solution of tetrachloroauric(III) acid"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "aqueous sodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "at 100 °C"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 9.1,
+     "sd": 2.4,
+     "evidence": "an average diameter of 9.1 ± 2.4 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 528,
+     "evidence": "a maximum of the SPR band in the UV–vis spectrum at 528 nm"
+    }
+   },
+   "post_synthesis_modification": "citrate to lipoic acid derivatives"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis is described as a modified Turkevich method. The size of the AuNPs is reported as 8–10 nm and 9.1 ± 2.4 nm by TEM. The SPR band is at 528 nm. Post-synthesis modification involves ligand exchange from citrate to lipoic acid derivatives.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

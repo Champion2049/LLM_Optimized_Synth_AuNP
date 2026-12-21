@@ -1,0 +1,76 @@
+{
+ "doi": "10.1021/acsmaterialsau.3c00058",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "uses NaBH4 as reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 2000,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 2000,
+     "evidence": "2 g of HAuCl4·3H2O was dissolved in 2 L of nanopure water containing 4 g of dissolved PVP"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 6,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "manual dropwise addition of 6 mL of stock NaBH4 using a disposable pipet to form PVP-AuNPs"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PVP",
+     "volume_mL": 2000,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.2,
+     "amount_mmol": null,
+     "mass_mg": 4000,
+     "evidence": "2 g of HAuCl4·3H2O was dissolved in 2 L of nanopure water containing 4 g of dissolved PVP"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "A room-temperature wet chemical reduction process was used to obtain PVP-capped Au nanoparticles (PVP-AuNPs)"
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "The resulting suspension was allowed to stir vigorously for 12 h"
+   },
+   "pH": {
+    "value": 12,
+    "evidence": "the pH adjusted to a pH of 12 with NaOH"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 28,
+     "sd": 22,
+     "evidence": "As seen in Figure 2c, the particles ranged from 6 to 50 nm and had a spherical to oval-shaped morphology"
+    },
+    "hydrodynamic_nm": {
+     "value": 10,
+     "evidence": "Figure 3f shows the DLS measurements of the nanomaterial inks, showing multiple peaks with average hydrodynamic diameters peaks corresponding to 10 and 100 nm"
+    },
+    "spr_nm": {
+     "value": 530.5,
+     "evidence": "The UV–vis spectra of the gold NPs (Figure 2d) in different solvents showed the SPR peak position at ∼530.5 nm in water"
+    }
+   },
+   "post_synthesis_modification": "PVP washing with NaBH4"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis includes a post-synthesis modification step involving washing with NaBH4 to remove excess PVP. The particle size distribution is broad (6–50 nm), and the SPR peak is consistent with this size range. The hydrodynamic diameter from DLS is reported as 10 and 100 nm, but only the 10 nm peak is included in the JSON as the primary value.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

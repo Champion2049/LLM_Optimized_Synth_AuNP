@@ -1,0 +1,68 @@
+{
+  "doi": "10.1021/acssensors.0c00654",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich", "route_reason": "citrate reflux then HAuCl4 injection (Bastus seed synthesis)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 15, "concentration_mM": 2.2, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "15 mL of sodium citrate (2.2 mM) was heated to reflux"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.1, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.1 mL of HAuCl4 (25 mM) was injected"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "15 mL of sodium citrate (2.2 mM) was heated to reflux"},
+      "time_min": {"value": 10, "evidence": "the solution was stirred for another 10 min, resulting in AuNPs of 7 nm diameter"},
+      "pH": null,
+      "product": {"shape": null,
+        "tem_diameter_nm": {"value": 7, "evidence": "AuNPs (∼7 nm in diameter as measured by TEM, Figure S1)"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null,
+        "zeta_mV": {"value": -25.2, "evidence": "the zeta potential ζ of the AuNPs was measured to be −25.2 mV"},
+        "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Seed-Mediated (spheres)", "route_reason": "Bastus seeded growth with HAuCl4 additions at 90 C",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.1, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.1 mL of a HAuCl4 solution (25 mM) was injected without stirring"}
+      ],
+      "temperature_C": {"value": 90, "evidence": "after the solution of Au seeds was cooled down to 90 °C"},
+      "time_min": null, "pH": null,
+      "product": {"shape": null,
+        "tem_diameter_nm": {"value": 20, "evidence": "The sizes measured by TEM were 20, 50, and 85 nm in diameter"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 28, "evidence": "with the hydrodynamic diameter measured by DLS being 28, 69, and 106 nm, respectively"},
+        "zeta_mV": {"value": -27.2, "evidence": "The ζ potentials of the AuNPs in water were −27.2, −25.8, and −27.4 mV, respectively"},
+        "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3", "source": "described", "route": "Seed-Mediated (spheres)", "route_reason": "same growth process repeated six more times",
+      "uses_seed_from": "S1",
+      "reagents": [],
+      "temperature_C": {"value": 90, "evidence": "after the solution of Au seeds was cooled down to 90 °C"},
+      "time_min": null, "pH": null,
+      "product": {"shape": null,
+        "tem_diameter_nm": {"value": 50, "evidence": "The sizes measured by TEM were 20, 50, and 85 nm in diameter"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 69, "evidence": "with the hydrodynamic diameter measured by DLS being 28, 69, and 106 nm, respectively"},
+        "zeta_mV": {"value": -25.8, "evidence": "The ζ potentials of the AuNPs in water were −27.2, −25.8, and −27.4 mV, respectively"},
+        "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S4", "source": "described", "route": "Seed-Mediated (spheres)", "route_reason": "same growth process repeated nine more times",
+      "uses_seed_from": "S1",
+      "reagents": [],
+      "temperature_C": {"value": 90, "evidence": "after the solution of Au seeds was cooled down to 90 °C"},
+      "time_min": null, "pH": null,
+      "product": {"shape": null,
+        "tem_diameter_nm": {"value": 85, "evidence": "The sizes measured by TEM were 20, 50, and 85 nm in diameter"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 106, "evidence": "with the hydrodynamic diameter measured by DLS being 28, 69, and 106 nm, respectively"},
+        "zeta_mV": {"value": -27.4, "evidence": "The ζ potentials of the AuNPs in water were −27.2, −25.8, and −27.4 mV, respectively"},
+        "spr_nm": null},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Larger particles (20, 50, 85 nm) from repeated growth cycles on 7 nm seeds; recipe for S3/S4 is the S2 cycle repeated (6 and 9 more times). S1 zeta sentence refers to the AuNPs used in the assay (~7 nm)."
+}

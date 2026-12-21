@@ -1,0 +1,80 @@
+{
+ "doi": "10.3390/bios15020071",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "alkaline synthesis with dextrin as capping agent and Na2CO3 as pH adjuster",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 8 g/L HAuCl4 solution."
+    },
+    {
+     "role": "stabilizer",
+     "name": "dextrin",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": 10,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 mL of sterile 25 g/L dextrin was added into the tube (Cf = 10 g/L)."
+    },
+    {
+     "role": "pH",
+     "name": "Na2CO3",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 10,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "pH of the solution was adjusted to pH 9.3 using sterile 10% (w/v) Na2CO3 solution."
+    }
+   ],
+   "temperature_C": {
+    "value": 50,
+    "evidence": "incubated for 6 h at 50 °C"
+   },
+   "time_min": {
+    "value": 360,
+    "evidence": "incubated for 6 h at 50 °C"
+   },
+   "pH": {
+    "value": 9.3,
+    "evidence": "pH of the solution was adjusted to pH 9.3 using sterile 10% (w/v) Na2CO3 solution."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 19.4,
+     "sd": 0.6,
+     "evidence": "average size obtained for the 1:9, 1:49, and 1:99 d-AuNP dilutions were 19.4 ± 0.6 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 19.4,
+     "evidence": "average size obtained for the 1:9, 1:49, and 1:99 d-AuNP dilutions were 19.4 ± 0.6 nm"
+    },
+    "zeta_mV": {
+     "value": -14.4,
+     "evidence": "obtained zeta (ζ) potentials were −14.4 ± 69.4, −21.0 ± 61.7, and −45.2 ± 62.4 mV"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "wavelength of maximum absorption was approximately 520 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes a dextrin-capped gold nanoparticle synthesis using HAuCl4 and Na2CO3. The size was measured via DLS and SEM. The zeta potential was measured but varied significantly. The shape was confirmed as spherical via SEM. The route is not a standard one like Turkevich or Brust-Schiffrin, so it is labeled as 'Other'.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

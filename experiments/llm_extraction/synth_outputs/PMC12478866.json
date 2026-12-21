@@ -1,0 +1,90 @@
+{
+  "doi": "10.1021/acs.chemmater.5c00909",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Seed-Mediated (CTAB rods)", "route_reason": "CTAB/n-decanol HAuCl4 reduced with NaBH4 (1-2 nm seeds)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 20, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "20 mL of an aqueous solution containing 50 mM CTAB and 13.5 mM n-decanol at 27 °C"},
+        {"role": "other", "name": "n-decanol", "volume_mL": 20, "concentration_mM": 13.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "20 mL of an aqueous solution containing 50 mM CTAB and 13.5 mM n-decanol at 27 °C"},
+        {"role": "pH", "name": "NaOH", "volume_mL": 0.05, "concentration_mM": 500, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "50 μL of NaOH 0.5 M was added"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.2, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "200 μL of a 50 mM HAuCl4 solution was added"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.8, "concentration_mM": 20, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "800 μL of fresh 20 mM NaBH4 was added"}
+      ],
+      "temperature_C": {"value": 27, "evidence": "20 mL of an aqueous solution containing 50 mM CTAB and 13.5 mM n-decanol at 27 °C"},
+      "time_min": {"value": 2, "evidence": "The reduction was allowed to proceed under stirring for 2 min"},
+      "pH": {"value": 7.6, "evidence": "to adjust the pH to 7.6"},
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Seed-Mediated (CTAB rods)", "route_reason": "CTAB/n-decanol, AgNO3, HCl, ascorbic acid growth on seeds",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 200, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "200 mL of an aqueous solution containing 50 mM CTAB and 13.5 mM n-decanol at 27 °C was prepared"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 1.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1.6 mL of 10 mM AgNO3, 14 mL of 1 M HCl, 2 mL of 50 mM HAuCl4, and 2.6 mL of 0.1 M ascorbic acid were added at 25 °C"},
+        {"role": "pH", "name": "HCl", "volume_mL": 14, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1.6 mL of 10 mM AgNO3, 14 mL of 1 M HCl, 2 mL of 50 mM HAuCl4, and 2.6 mL of 0.1 M ascorbic acid were added at 25 °C"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 2, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1.6 mL of 10 mM AgNO3, 14 mL of 1 M HCl, 2 mL of 50 mM HAuCl4, and 2.6 mL of 0.1 M ascorbic acid were added at 25 °C"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 2.6, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1.6 mL of 10 mM AgNO3, 14 mL of 1 M HCl, 2 mL of 50 mM HAuCl4, and 2.6 mL of 0.1 M ascorbic acid were added at 25 °C"},
+        {"role": "seed", "name": "seed solution (S1)", "volume_mL": 12, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "12 mL of the previously prepared seed solution was added under stirring, and the mixture was allowed to age for at least 4 h"}
+      ],
+      "temperature_C": {"value": 25, "evidence": "1.6 mL of 10 mM AgNO3, 14 mL of 1 M HCl, 2 mL of 50 mM HAuCl4, and 2.6 mL of 0.1 M ascorbic acid were added at 25 °C"},
+      "time_min": null, "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 730, "evidence": "the longitudinal LSPR band should be centered around 730 nm"}},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3", "source": "described", "route": "Seed-Mediated (CTAB rods)", "route_reason": "minirods grown from seeds with CTAB/n-decanol, AgNO3, HCl, ascorbic acid",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 200, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a 200 mL solution of CTAB 50 mM and n-decanol 13.5 mM was prepared"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 1.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1.6 mL of AgNO3 (10 mM), 14 mL of HCl (1 M)"},
+        {"role": "pH", "name": "HCl", "volume_mL": 14, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "14 mL of HCl (1 M) (HCl volume must be adjusted"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 2, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "2 mL of HAuCl4 (50 mM), and 2.6 mL of ascorbic acid (0.1 M)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 2.6, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "2 mL of HAuCl4 (50 mM), and 2.6 mL of ascorbic acid (0.1 M)"},
+        {"role": "seed", "name": "seed solution (S1)", "volume_mL": 12, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Then, 12 mL of the previously prepared seed solution was added under stirring, and the mixture was left for aging for at least 4 h"}
+      ],
+      "temperature_C": {"value": 25, "evidence": "ascorbic acid (0.1 M) were subsequently added at 25 °C"},
+      "time_min": null, "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 730, "evidence": "longitudinal plasmon should peak at 730 nm"}},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S4", "source": "described", "route": "Seed-Mediated (CTAB rods)", "route_reason": "achiral rods grown from minirods with CTAB/n-decanol, AgNO3, HCl, ascorbic acid",
+      "uses_seed_from": "S3",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 174, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "174 mL of an aqueous solution containing 50 mM CTAB and 11 mM n-decanol was prepared"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 2, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Then, 2 mL of 50 mM HAuCl4 was added"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 3, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "3 mL of 10 mM AgNO3, 20 mL of 1 M HCl, 1.6 mL of 0.1 M ascorbic acid, and 400 μL of 10 mM Au “minirods” were sequentially added"},
+        {"role": "pH", "name": "HCl", "volume_mL": 20, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "3 mL of 10 mM AgNO3, 20 mL of 1 M HCl, 1.6 mL of 0.1 M ascorbic acid, and 400 μL of 10 mM Au “minirods” were sequentially added"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 1.6, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "3 mL of 10 mM AgNO3, 20 mL of 1 M HCl, 1.6 mL of 0.1 M ascorbic acid, and 400 μL of 10 mM Au “minirods” were sequentially added"},
+        {"role": "seed", "name": "Au minirods (S3)", "volume_mL": 0.4, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "3 mL of 10 mM AgNO3, 20 mL of 1 M HCl, 1.6 mL of 0.1 M ascorbic acid, and 400 μL of 10 mM Au “minirods” were sequentially added"}
+      ],
+      "temperature_C": {"value": 16, "evidence": "left undisturbed for 10 min at 16 °C"},
+      "time_min": {"value": 300, "evidence": "The resulting mixture was left undisturbed for 5 h to allow complete anisotropic growth."},
+      "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 1150, "evidence": "The LSPR maximum was at 1150 nm."}},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S5", "source": "described", "route": "Seed-Mediated (CTAB rods)", "route_reason": "cysteine-induced chiral overgrowth on achiral rods in CTAC",
+      "uses_seed_from": "S4",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.2, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "200 μL of HAuCl4 (10 mM) was dispersed in 10 mL of a 10 mM CTAC solution"},
+        {"role": "surfactant", "name": "CTAC", "volume_mL": 10, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "200 μL of HAuCl4 (10 mM) was dispersed in 10 mL of a 10 mM CTAC solution"},
+        {"role": "reducer", "name": "L-ascorbic acid", "volume_mL": 0.2, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "200 μL of l-ascorbic acid (0.1 M), 40 to 60 μL of L-/d-cysteine (20 μM)"},
+        {"role": "shape_director", "name": "L-/D-cysteine", "volume_mL": null, "concentration_mM": 0.02, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "40 to 60 μL of L-/d-cysteine (20 μM)"},
+        {"role": "seed", "name": "achiral gold nanorods (S4)", "volume_mL": 0.012, "concentration_mM": 5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "12 μL of achiral gold nanorods with LSPR at 1150 nm (5 mM)"}
+      ],
+      "temperature_C": {"value": 40, "evidence": "incubated at 40 °C for 8–10 min"},
+      "time_min": null, "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S2 and S3 use the same recipe text (anisotropic seeds vs minirods) with 'at least 4 h' ageing (time left null). S5 gives a smaller-aspect-ratio variant (120 uL cysteine, 1040 nm rods, 14 uL) not recorded separately. Three final chiral rods (cGNR_1-3: L 114/104/89 nm, W 59/55/61 nm by TEM) are not mapped to specific recipe variants in the text, so sizes omitted."
+}

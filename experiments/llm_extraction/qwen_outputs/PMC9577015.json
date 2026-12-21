@@ -1,0 +1,64 @@
+{
+ "doi": "10.3389/fchem.2022.1028441",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Other",
+   "route_reason": "synthesis described in supplementary section",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The reagents used include oleic acid (OA), octadecene (ODE), polyethyleneimine (PEI), and chloroauric acid."
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "mixing with the sodium citrate-encapsulated AuNPs solution at a molar ratio of 200:1"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "heating at 90°C for 5 min"
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "heating at 90°C for 5 min"
+   },
+   "pH": {
+    "value": 7.0,
+    "evidence": "50 mM 4-(2-Hydroxyethyl)piperazine-1-ethanesulfonic acid (HEPES) buffer (300 mM NaCl, pH 7.0)"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13,
+     "sd": null,
+     "evidence": "The nanoparticles were well-dispersed and exhibited good uniform morphology, with an average particle size of about 13 nm."
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 518,
+     "evidence": "The maximum absorption wavelength of AuNPs was 518 nm"
+    }
+   },
+   "post_synthesis_modification": "DNAzyme modification via Au-S bond"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "AuNPs synthesis is cited from supplementary section S2. The DNAzyme modification is described but no drug is involved. The AuNPs-DNAzyme is a functionalized nanoparticle, not a drug-loaded one.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,63 @@
+{
+ "doi": "10.3390/bios13050525",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of 0.01% HAuCl4 had been brought to boiling."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 1.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.5 mL of 1% sodium citrate was added with vigorous stirring."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "The mixture was brought to a boil for 15 min"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "The mixture was brought to a boil for 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 17.6,
+     "sd": 2.6,
+     "evidence": "the average diameter of the nanoparticles was 17.6 ± 2.6 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "GNP conjugate with anti-IMD antibodies was immobilized on conjugate application membrane from a solution with OD520 = 5.0"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper does not report drug loading or conjugation efficiency metrics. The GNPs are used for biosensing applications, not drug delivery.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

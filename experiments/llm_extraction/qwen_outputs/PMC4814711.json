@@ -1,0 +1,152 @@
+{
+ "doi": "10.3389/fchem.2016.00013",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "HAuCl4 reduced by albumins at pH 6 and 7",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 450,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The 450 μM salt HAuCl4 were dissolved in 26 mM sodium phosphate buffer."
+    },
+    {
+     "role": "stabilizer",
+     "name": "BSA",
+     "volume_mL": null,
+     "concentration_mM": 1.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The final concentration of the albumins was 1.5 μM and of the HAuCl4 was 0.45 mM."
+    },
+    {
+     "role": "stabilizer",
+     "name": "HSA",
+     "volume_mL": null,
+     "concentration_mM": 1.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The final concentration of the albumins was 1.5 μM and of the HAuCl4 was 0.45 mM."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The samples containing HAuCl4 and albumins were incubated in the dark at room temperature, and the solution color checked daily."
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "The samples containing HAuCl4 and albumins were incubated in the dark at room temperature, and the solution color checked daily."
+   },
+   "pH": {
+    "value": 6,
+    "evidence": "The SPR bands were detected in the spectra of native and NEM-treated HSA and BSA incubated with HAuCl4 at pH 6 and 7."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13.8,
+     "sd": null,
+     "evidence": "Table 3 shows that the GNPs have an average crystallite size of 13.8 nm."
+    },
+    "hydrodynamic_nm": {
+     "value": 25,
+     "evidence": "The DLS analysis measured after 1 month of incubation revealed RH values around 25 nm for GNPs synthesized with native and NEM-treated HSA in pH 6."
+    },
+    "zeta_mV": {
+     "value": -27,
+     "evidence": "The ζ potential of GNPs produced by HSA and BSA in the native, heat-denatured and NEM-blocked SH forms varied from −5 to −27 mV."
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The SPR bands were detected in the spectra of native and NEM-treated HSA and BSA incubated with HAuCl4 at pH 6 and 7."
+    }
+   },
+   "post_synthesis_modification": "albumin coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "HAuCl4 reduced by albumins at pH 7",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 450,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The 450 μM salt HAuCl4 were dissolved in 26 mM sodium phosphate buffer."
+    },
+    {
+     "role": "stabilizer",
+     "name": "BSA",
+     "volume_mL": null,
+     "concentration_mM": 1.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The final concentration of the albumins was 1.5 μM and of the HAuCl4 was 0.45 mM."
+    },
+    {
+     "role": "stabilizer",
+     "name": "HSA",
+     "volume_mL": null,
+     "concentration_mM": 1.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The final concentration of the albumins was 1.5 μM and of the HAuCl4 was 0.45 mM."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The samples containing HAuCl4 and albumins were incubated in the dark at room temperature, and the solution color checked daily."
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "The samples containing HAuCl4 and albumins were incubated in the dark at room temperature, and the solution color checked daily."
+   },
+   "pH": {
+    "value": 7,
+    "evidence": "The SPR bands were detected in the spectra of native and NEM-treated HSA and BSA incubated with HAuCl4 at pH 6 and 7."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13.8,
+     "sd": null,
+     "evidence": "Table 3 shows that the GNPs have an average crystallite size of 13.8 nm."
+    },
+    "hydrodynamic_nm": {
+     "value": 32,
+     "evidence": "The GNPs synthesized with native, heat-denaturated and NEM-treated HSA in pH 7 presented RH values around 32 nm."
+    },
+    "zeta_mV": {
+     "value": -27,
+     "evidence": "The ζ potential of GNPs produced by HSA and BSA in the native, heat-denatured and NEM-blocked SH forms varied from −5 to −27 mV."
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The SPR bands were detected in the spectra of native and NEM-treated HSA and BSA incubated with HAuCl4 at pH 6 and 7."
+    }
+   },
+   "post_synthesis_modification": "albumin coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of GNPs using HAuCl4 and albumins (BSA and HSA) at pH 6 and 7. The synthesis is not a traditional method like Turkevich or Brust-Schiffrin, but rather a biomolecule-mediated reduction. The GNPs are characterized by TEM, DLS, and zeta potential measurements. The paper also discusses the effect of pH on the speciation of HAuCl4 and the reduction potential. The GNPs are coated with albumins, which influence their stability and surface charge.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,194 @@
+{
+ "doi": "10.1039/d1ra07686h",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "uses NaBH4 and PVA as stabilizer",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·4H2O",
+     "volume_mL": null,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4·4H2O aqueous solution (10−3 mol L−1)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": 100.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.1 mol L−1 NaHB4 was then added to reduce the HAuCl4 to gold colloid"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PVA",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.0,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1% PVA solution"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 2.5,
+     "sd": 0.5,
+     "evidence": "small particles of 2–3 nm are observed by TEM"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "uses NaBH4 and tannic acid as stabilizer",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "certain amount of chloroauric acid aqueous solution"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": 100.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "sodium borohydride solution (0.1 mol L−1)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "tannic acid",
+     "volume_mL": null,
+     "concentration_mM": 100.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "tannic acid (0.1 mol L−1)"
+    }
+   ],
+   "temperature_C": {
+    "value": 65,
+    "evidence": "heated to 65 °C"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "stirred for 10 minutes"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 9.1,
+     "sd": null,
+     "evidence": "the average sizes of the Au NPs in the Au/CNT-TH and Au-CNT-TL samples are 9.1 and 14.4 nm, respectively"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "uses sodium citrate as stabilizer and reducer",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "appropriate amount of 0.1 mol L−1 sodium citrate aqueous solution was added to the HAuCl4 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": 100.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "appropriate amount of 0.1 mol L−1 sodium citrate aqueous solution was added to the HAuCl4 solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 80,
+    "evidence": "at 80 °C"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "stirring for 30 min"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 21.9,
+     "sd": null,
+     "evidence": "the average size of Au/CNT-Na is 21.9 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Multiple gold colloids were synthesized with different stabilizers (PVA, tannic acid, sodium citrate). Each colloid was used to prepare Au/CNT catalysts. TEM sizes were reported for each Au/CNT sample. The paper also references other studies but does not describe drug loading or commercial sources.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

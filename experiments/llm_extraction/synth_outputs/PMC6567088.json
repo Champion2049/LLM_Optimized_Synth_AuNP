@@ -1,0 +1,33 @@
+{
+  "doi": "10.3390/nano9050765",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "green synthesis with Ricinus communis leaf extract as reductant",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 1, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "1 mL of 1 mM tetrachloroauric (III) acid trihydrate (HAuCl4·3H2O) solution was mixed with 99 mL of 1% stock solutions of RcExt"},
+        {"role": "reducer", "name": "R. communis leaf extract (RcExt)", "volume_mL": 99, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "1 mL of 1 mM tetrachloroauric (III) acid trihydrate (HAuCl4·3H2O) solution was mixed with 99 mL of 1% stock solutions of RcExt"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 536, "evidence": "an absorption peak at 536 nm was obvious, indicating the formation of nanoparticles"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Kept at room temperature (no number). Size reported only as a range (around 40-80 nm, from SEM image) so not recorded as a value."
+}

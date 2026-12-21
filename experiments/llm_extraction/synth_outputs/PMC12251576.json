@@ -1,0 +1,73 @@
+{
+  "doi": "10.3390/polym17131774",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich",
+      "route_reason": "boiling Au3+ reduced with sodium citrate (Au1)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "Au3+", "volume_mL": 200, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "200 mL of 1 mM Au3+ solution was heated and stirred"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 20, "concentration_mM": 38.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "20 mL and 10 mL of 38.8 mM sodium citrate were added rapidly for the preparation of Au1 and Au2, respectively"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "After reaching the boiling point, 20 mL and 10 mL of 38.8 mM sodium citrate were added"},
+      "time_min": {"value": 15, "evidence": "stirred at boiling for an additional 15 min"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 17, "evidence": "Au1 corresponds to nanospheres with a diameter of 17 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": "Centrifuged, redispersed, then incorporated into PNiPAAm/PVA hydrogel"
+    },
+    {
+      "id": "S2", "source": "described", "route": "Turkevich",
+      "route_reason": "boiling Au3+ reduced with less sodium citrate (Au2)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "Au3+", "volume_mL": 200, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "200 mL of 1 mM Au3+ solution was heated and stirred"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 10, "concentration_mM": 38.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "20 mL and 10 mL of 38.8 mM sodium citrate were added rapidly for the preparation of Au1 and Au2, respectively"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "After reaching the boiling point, 20 mL and 10 mL of 38.8 mM sodium citrate were added"},
+      "time_min": {"value": 15, "evidence": "stirred at boiling for an additional 15 min"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 30, "evidence": "Au2 refers to nanospheres with a diameter of 30 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": "Centrifuged, redispersed, then incorporated into PNiPAAm/PVA hydrogel"
+    },
+    {
+      "id": "S3", "source": "described", "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "step 1 seed: CTAB/HAuCl4 reduced with ice-cooled NaBH4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 5, "concentration_mM": 500, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4 × 3H2O (0.5 M, 5 mL)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "CTAB (0.2 M, 5 mL)"},
+        {"role": "reducer", "name": "NaBH4 (ice-cooled)", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "ice-cooled NaBH4 aqueous solution (0.01 M, 0.6 mL)"}
+      ],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S4", "source": "described", "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "step 2 growth with CTAB, AgNO3, HAuCl4 and ascorbic acid plus seed",
+      "uses_seed_from": "S3",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 5, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4 × 3H2O (1 mM, 5 mL) solutions"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 0.5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "CTAB (0.2 M, 0.5 mL) was mixed with AgNO3 (4 mM, 0.25 mL)"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.25, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "AgNO3 (4 mM, 0.25 mL)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 70, "concentration_mM": 0.778, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "ascorbic acid (0.778 mM, 70 mL)"},
+        {"role": "seed", "name": "Au seed", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 mL of Au seed was added"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 20, "evidence": "Within 20 min, with gentle stirring at room temperature"},
+      "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "25 mM NaBH4 added to remove excess CTAB, centrifuged, then incorporated into PNiPAAm/PVA hydrogel"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Seed HAuCl4 concentration is given as 0.5 M in the text (probably 0.5 mM; recorded as written). Au1/Au2 diameters are given in the sample-labelling sentence without naming the method (TEM is the method named for size and morphology). No nanorod dimensions in the excerpt."
+}

@@ -1,0 +1,175 @@
+{
+ "doi": "10.1039/d1ra01577j",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth using CTAB and AgNO3",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 0.5,
+     "evidence": "HAuCl4 (0.5 mM, 5 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 1,
+     "concentration_mM": 6,
+     "evidence": "NaBH4 (6 mM, 1 mL)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 200,
+     "evidence": "CTAB (200 mM, 5 mL)"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 18,
+     "concentration_mM": 4,
+     "evidence": "AgNO3 (4 mM, 18 mL)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 250,
+     "concentration_mM": 70,
+     "evidence": "CTAB (7 g) and NaOL (1.234 g) dissolved in warm water (50 °C, 250 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 1.25,
+     "concentration_mM": 64,
+     "evidence": "ascorbic acid (64 mM, 1.25 mL)"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": 3,
+     "concentration_mM": 12100,
+     "evidence": "pH of the solution was adjusted with HCl (12.1 M, 3 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "growth solution ... cooled to 30 °C"
+   },
+   "time_min": {
+    "value": 1020,
+    "evidence": "aged (without stirring) for 17.5 hours"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "pH of the solution was adjusted with HCl (12.1 M, 3 mL)"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 14.1,
+     "sd": 2.7,
+     "evidence": "these Au NRs have dimensions of 14.1 ± 2.7 nm in diameter"
+    },
+    "rod_length_nm": {
+     "value": 79.3,
+     "sd": 7.3,
+     "evidence": "79.3 ± 7.3 nm in length"
+    },
+    "zeta_mV": {
+     "value": 24.0,
+     "evidence": "zeta potential of the Au NRs solution, which dropped from 86.2 ± 2.5 mV to 24.0 ± 0.5 mV"
+    },
+    "spr_nm": {
+     "value": 982,
+     "evidence": "plasmon resonance peaks at 510 nm and 982 nm"
+    }
+   },
+   "post_synthesis_modification": "mesoporous silica coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "mesoporous silica coating via surface permeable etching",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "MPTMS",
+     "volume_mL": 0.15,
+     "concentration_mM": 0.54,
+     "evidence": "MPTMS (0.54 mM, 150 μL)"
+    },
+    {
+     "role": "other",
+     "name": "sodium silicate",
+     "volume_mL": 0.15,
+     "concentration_pct_wv": 0.54,
+     "evidence": "sodium silicate (0.54% SiO2 in weight, pH 10–11, 150 μL)"
+    },
+    {
+     "role": "other",
+     "name": "TEOS",
+     "volume_mL": 0.16,
+     "concentration_pct_wv": 10,
+     "evidence": "TEOS (10 v%, in ethanol, 160 μL)"
+    },
+    {
+     "role": "other",
+     "name": "NaOH",
+     "volume_mL": 0.1,
+     "concentration_mM": 100,
+     "evidence": "NaOH (0.1 M, 100 μL)"
+    },
+    {
+     "role": "other",
+     "name": "NaOH",
+     "volume_mL": 0.07,
+     "concentration_mM": 100,
+     "evidence": "NaOH (0.1 M, 70 μL)"
+    },
+    {
+     "role": "other",
+     "name": "CTAB",
+     "volume_mL": 0.14,
+     "concentration_mM": 100,
+     "evidence": "CTAB (0.1 M, 140 μL)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": {
+    "value": 10.5,
+    "evidence": "sodium silicate (0.54% SiO2 in weight, pH 10–11)"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 14.1,
+     "sd": 2.7,
+     "evidence": "these Au NRs have dimensions of 14.1 ± 2.7 nm in diameter"
+    },
+    "rod_length_nm": {
+     "value": 79.3,
+     "sd": 7.3,
+     "evidence": "79.3 ± 7.3 nm in length"
+    },
+    "spr_nm": {
+     "value": 1038,
+     "evidence": "red shift of the longitudinal peak to 1038 nm"
+    }
+   },
+   "post_synthesis_modification": "mesoporous silica coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of Au NRs@mSiO2 is a modification of the Au NRs synthesis. The silica coating process is described in detail, including the use of MPTMS, sodium silicate, TEOS, and NaOH. The final product is a mesoporous silica-coated Au NR with a thickness of ~50 nm. The zeta potential of the Au NRs solution was used to monitor NP stability. The TEM images show the successful coating of the Au NRs with a dense silica shell and the formation of mesopores after calcination. The UV-Vis spectra indicate a red shift in the longitudinal plasmon resonance peak due to the silica coating.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,264 @@
+{
+ "doi": "10.1038/s41467-020-17068-w",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "one-pot reduction in oleylamine and n-dodecylamine",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "potassium tetrachloroaurate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 3.0,
+     "evidence": "3.0 mg of potassium tetrachloroaurate were added into the glass vial containing Solution A"
+    },
+    {
+     "role": "solvent",
+     "name": "n-dodecylamine",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 960,
+     "evidence": "960 mg of n-dodeylamine were first dissolved into 0.8 mL of oleylamine in a glass vial to form a homogeneous solution"
+    },
+    {
+     "role": "solvent",
+     "name": "oleylamine",
+     "volume_mL": 0.8,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "960 mg of n-dodeylamine were first dissolved into 0.8 mL of oleylamine in a glass vial to form a homogeneous solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 65,
+    "evidence": "heated in an oil bath at 65 °C for 17 h"
+   },
+   "time_min": {
+    "value": 1020,
+    "evidence": "heated in an oil bath at 65 °C for 17 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 14.6,
+     "sd": 3.2,
+     "evidence": "the aspect ratio is ~2, with a length of 28.2 ± 5.7 nm and a width of 14.6 ± 3.2 nm"
+    },
+    "rod_length_nm": {
+     "value": 28.2,
+     "sd": 5.7,
+     "evidence": "the aspect ratio is ~2, with a length of 28.2 ± 5.7 nm and a width of 14.6 ± 3.2 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seeded growth method with CTAB",
+   "uses_seed_from": "S3",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.5,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 mL of HAuCl4 (10 mM, H2O) were mixed with 10 mL of CTAB (100 mM, H2O) to form a homogeneous solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 10,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 mL of HAuCl4 (10 mM, H2O) were mixed with 10 mL of CTAB (100 mM, H2O) to form a homogeneous solution"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "300 µL of freshly prepared ice-cold NaBH4 (10 mM, H2O) were added into the Solution B under vigorous stirring"
+    },
+    {
+     "role": "reducer",
+     "name": "L-ascorbic acid",
+     "volume_mL": 0.08,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "80 µL of L-ascorbic acid (100 mM, H2O) and 15 µL of the freshly prepared Au seed solution were successively added into the Solution C"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": 0.2,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 µL of HCl (1 M, H2O), 80 µL of L-ascorbic acid (100 mM, H2O) and 15 µL of the freshly prepared Au seed solution were successively added into the Solution C"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "The resultant growth solution was kept at 30 °C for 1.5 h"
+   },
+   "time_min": {
+    "value": 90,
+    "evidence": "The resultant growth solution was kept at 30 °C for 1.5 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of HAuCl4 with NaBH4 in CTAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.125,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "125 µL of HAuCl4 (10 mM, H2O) were mixed with 5 mL of CTAB (100 mM, H2O) to form a homogeneous solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "125 µL of HAuCl4 (10 mM, H2O) were mixed with 5 mL of CTAB (100 mM, H2O) to form a homogeneous solution"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.3,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "300 µL of freshly prepared ice-cold NaBH4 (10 mM, H2O) were added into the Solution B under vigorous stirring"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The resultant seed solution was aged for 20 min with continuous stirring under room temperature prior to use"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "The resultant seed solution was aged for 20 min with continuous stirring under room temperature prior to use"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "reduction of HAuCl4 in oleylamine/hexane",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 6.12,
+     "evidence": "6.12 mg of HAuCl4, 330 µL of oleylamine and 5.31 mL of hexane were successively added in a glass vial"
+    },
+    {
+     "role": "solvent",
+     "name": "oleylamine",
+     "volume_mL": 0.33,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "6.12 mg of HAuCl4, 330 µL of oleylamine and 5.31 mL of hexane were successively added in a glass vial"
+    },
+    {
+     "role": "solvent",
+     "name": "hexane",
+     "volume_mL": 5.31,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "6.12 mg of HAuCl4, 330 µL of oleylamine and 5.31 mL of hexane were successively added in a glass vial"
+    }
+   ],
+   "temperature_C": {
+    "value": 58,
+    "evidence": "The resultant growth solution in the glass vial was heated at 58 °C for 16 h"
+   },
+   "time_min": {
+    "value": 960,
+    "evidence": "The resultant growth solution in the glass vial was heated at 58 °C for 16 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of heterophase fcc-2H-fcc Au NRs, fcc Au NRs via a seeded growth method, and fcc Au NPs. The fcc Au NRs synthesis uses seeds from the fcc Au NPs synthesis. The heterophase Au NRs are synthesized via a one-pot method. The TEM measurements for the heterophase Au NRs are reported with length and width values.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

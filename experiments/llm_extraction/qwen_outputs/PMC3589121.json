@@ -1,0 +1,66 @@
+{
+ "doi": "10.2147/ijn.s37481",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "uses L-aspartate as both reducer and stabilizer",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_mM": 0.5,
+     "evidence": "HAuCl4 and L-aspartic acid solutions were prepared in concentrations of 0.5 × 10−3 M and 1.5 × 10−3 M, respectively."
+    },
+    {
+     "role": "reducer",
+     "name": "L-aspartate",
+     "volume_mL": 15,
+     "concentration_mM": 1.5,
+     "evidence": "HAuCl4 and L-aspartic acid solutions were prepared in concentrations of 0.5 × 10−3 M and 1.5 × 10−3 M, respectively."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "We slowly reduced a 50 mL solution of HAuCl4 at room temperature by adding 15 mL of aspartic acid solution."
+   },
+   "time_min": {
+    "value": 540,
+    "evidence": "after 9 hours, a persistent violet color"
+   },
+   "pH": {
+    "value": 2,
+    "evidence": "in a strong acidic medium (pH 2)"
+   },
+   "product": {
+    "shape": "triangle",
+    "tem_diameter_nm": {
+     "value": 55,
+     "evidence": "Triangular nanoparticles having a diameter of approximately 55 nm"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "One peak at around 520 nm corresponds to the gold nanoparticles"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "temozolomide",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 200,
+   "particle_size_nm": 55,
+   "surface_chemistry": "aspartate",
+   "evidence": "The quantity of drug that results in equilibrium is 200 μL"
+  }
+ ],
+ "notes": "The drug loading is reported as 200 μL, which may refer to the volume of drug solution added, not a percentage or mass-based metric. The shape is inferred from the text as 'triangular'.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

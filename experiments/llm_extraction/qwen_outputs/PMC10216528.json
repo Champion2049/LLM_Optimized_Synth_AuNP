@@ -1,0 +1,70 @@
+{
+ "doi": "10.3390/bios13050512",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "sodium citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a boiling 2.5 × 10−4 M HAuCl4 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "Na3C6H5O7",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a 1% Na3C6H5O7 solution"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "a boiling 2.5 × 10−4 M HAuCl4 solution"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "stirred into a boiling 2.5 × 10−4 M HAuCl4 solution for 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 17,
+     "sd": null,
+     "evidence": "an approximate diameter of 17 nm (CV < 10%)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 91,
+     "evidence": "the 91 nm observed in naked nanoparticles"
+    },
+    "zeta_mV": {
+     "value": -22.9,
+     "evidence": "Zeta potential value of AuNPs from −22.9 mV"
+    },
+    "spr_nm": {
+     "value": 523.13,
+     "evidence": "The characteristic plasmonic peak at 523.13 nm"
+    }
+   },
+   "post_synthesis_modification": "cysteamine coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The post-synthesis modification with cysteamine increased the hydrodynamic diameter to 188 nm and decreased the zeta potential to -11.0 mV. The SPR peak shifted to ~700 nm at pH 4, indicating aggregation. The plasmonic shift around 600 nm was observed in the presence of the anti-glyphosate antibody, confirming conjugation.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,36 @@
+{"doi":"10.1021/jp409298f","syntheses":[
+{"id":"S1","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB/HAuCl4 seed with NaBH4","uses_seed_from":null,"reagents":[
+{"role":"surfactant","name":"CTAB","volume_mL":7.5,"concentration_mM":200,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"7.5 mL of 0.2 M CTAB"},
+{"role":"gold","name":"HAuCl4","volume_mL":2.5,"concentration_mM":1,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"2.5 mL of 1.0 mM HAuCl4"},
+{"role":"reducer","name":"NaBH4","volume_mL":0.6,"concentration_mM":10,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"600 μL of 0.01 M NaBH4"}],
+"temperature_C":null,"time_min":null,"pH":null,"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},"post_synthesis_modification":null},
+{"id":"S2","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"seeded CTAB/AgNO3/ascorbic acid growth of large rods","uses_seed_from":"S1","reagents":[
+{"role":"gold","name":"HAuCl4","volume_mL":100,"concentration_mM":1,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"100 mL of 1.0 mM HAuCl4"},
+{"role":"surfactant","name":"CTAB","volume_mL":100,"concentration_mM":200,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"100 mL of 0.2 M CTAB, 5 mL of 4.0 mM silver nitrate"},
+{"role":"shape_director","name":"AgNO3","volume_mL":5,"concentration_mM":4,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"5 mL of 4.0 mM silver nitrate, and 1.4 mL of 78.8 mM ascorbic acid"},
+{"role":"reducer","name":"ascorbic acid","volume_mL":1.4,"concentration_mM":78.8,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"1.4 mL of 78.8 mM ascorbic acid. A 240 μL volume"},
+{"role":"seed","name":"seed solution","volume_mL":0.24,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"A 240 μL volume of the seed solution"}],
+"temperature_C":null,"time_min":null,"pH":null,
+"product":{"shape":"rod","tem_diameter_nm":null,"rod_length_nm":{"value":38,"sd":null,"evidence":"AuNRs approximately 38 nm in length and 11 nm in width"},"rod_width_nm":{"value":11,"sd":null,"evidence":"AuNRs approximately 38 nm in length and 11 nm in width"},"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":{"value":740,"evidence":"The surface plasmon resonance (SPR) of these AuNRs is around 740 nm"}},
+"post_synthesis_modification":"PEGylation with mPEG-SH"},
+{"id":"S3","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"seedless CTAB growth with acid and NaBH4 (28 x 8 nm rods)","uses_seed_from":null,"reagents":[
+{"role":"reducer","name":"NaBH4","volume_mL":0.3,"concentration_mM":10,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"300 μL of 0.01 M NaBH4"},
+{"role":"pH","name":"HCl (37%)","volume_mL":0.16,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"160 μL of 37% HCl, 100 mL of 1.0 mM HAuCl4"},
+{"role":"gold","name":"HAuCl4","volume_mL":100,"concentration_mM":1,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"100 mL of 1.0 mM HAuCl4, 100 mL of 0.2 M CTAB"},
+{"role":"surfactant","name":"CTAB","volume_mL":100,"concentration_mM":200,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"100 mL of 0.2 M CTAB, 5 mL of 4.0 mM silver nitrate"},
+{"role":"shape_director","name":"AgNO3","volume_mL":5,"concentration_mM":4,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"5 mL of 4.0 mM silver nitrate"},
+{"role":"reducer","name":"ascorbic acid","volume_mL":1.4,"concentration_mM":78.8,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"1.4 mL of 78.8 mM ascorbic acid"}],
+"temperature_C":null,"time_min":null,"pH":null,
+"product":{"shape":"rod","tem_diameter_nm":null,"rod_length_nm":{"value":28,"sd":null,"evidence":"28 nm in length and 8 nm in width"},"rod_width_nm":{"value":8,"sd":null,"evidence":"28 nm in length and 8 nm in width"},"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":{"value":770,"evidence":"The SPR of these AuNRs is around 770 nm"}},
+"post_synthesis_modification":"PEGylation with mPEG-SH"},
+{"id":"S4","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"seedless CTAB growth with acid and NaBH4 (17 x 5 nm rods)","uses_seed_from":null,"reagents":[
+{"role":"reducer","name":"NaBH4","volume_mL":0.15,"concentration_mM":10,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"150 μL of 0.01 M NaBH4"},
+{"role":"pH","name":"HCl (37%)","volume_mL":0.16,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"160 μL of 37% HCl, 50 mL of 1.0 mM HAuCl4"},
+{"role":"gold","name":"HAuCl4","volume_mL":50,"concentration_mM":1,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"50 mL of 1.0 mM HAuCl4, 100 mL of 0.2 M CTAB"},
+{"role":"surfactant","name":"CTAB","volume_mL":100,"concentration_mM":200,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"100 mL of 0.2 M CTAB, 5 mL of 4.0 mM silver nitrate"},
+{"role":"shape_director","name":"AgNO3","volume_mL":5,"concentration_mM":4,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"5 mL of 4.0 mM silver nitrate"},
+{"role":"reducer","name":"ascorbic acid","volume_mL":0.7,"concentration_mM":78.8,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"700 μL of 78.8 mM ascorbic acid"}],
+"temperature_C":null,"time_min":null,"pH":null,
+"product":{"shape":"rod","tem_diameter_nm":null,"rod_length_nm":{"value":17,"sd":null,"evidence":"17 nm in length and 5 nm in width"},"rod_width_nm":{"value":5,"sd":null,"evidence":"17 nm in length and 5 nm in width"},"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":{"value":755,"evidence":"The SPR of these AuNRs is around 755 nm"}},
+"post_synthesis_modification":"PEGylation with mPEG-SH"}],
+"drug_loading":[],"notes":"S3 and S4 are seedless growth (NaBH4 added to acidic growth solution instead of seed), so no seed link."}

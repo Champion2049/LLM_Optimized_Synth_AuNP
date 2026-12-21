@@ -1,0 +1,32 @@
+{
+  "doi": "10.3390/s24227124",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "boiling HAuCl4 reduced by sodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·4H2O", "volume_mL": 3.9, "concentration_mM": 4.86, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "3.9 mL of a 4.86 mM HAuCl4·4H2O solution was measured and added to 78.3 mL of deionized water"},
+        {"role": "solvent", "name": "deionized water", "volume_mL": 78.3, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "3.9 mL of a 4.86 mM HAuCl4·4H2O solution was measured and added to 78.3 mL of deionized water"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 6, "concentration_mM": 35, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "6 mL of a 0.035 M sodium citrate solution was added"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "which was then heated to boiling"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 19, "sd": null, "evidence": "the particle size of AuNPs was determined to be about 19 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 21, "evidence": "the average particle size measured by the dynamic light scattering (DLS) technique in Figure 2d was 21 nm"},
+        "zeta_mV": null,
+        "spr_nm": {"value": 526, "evidence": "When the absorption wavelength is around 526 nm"}
+      },
+      "post_synthesis_modification": "complexed with HPEI-IBAm polymer"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Boiling time not stated (until solution turned wine red)."
+}

@@ -1,0 +1,170 @@
+{
+  "doi": "10.3390/s25237156",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "boiling-water reduction of HAuCl4 by carboxymethyl dextran powder",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 25,
+          "concentration_mM": 0.25,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "25 mL of 0.25 mM HAuCl4 solution was heated to boiling"
+        },
+        {
+          "role": "reducer",
+          "name": "carboxymethyl dextran powder (CMDP)",
+          "volume_mL": 0.2,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": 35,
+          "evidence": "0.2 mL of CMDP solution (35 mg) and 0.1 mL of 1 M NaOH were rapidly added"
+        },
+        {
+          "role": "stabilizer",
+          "name": "carboxymethyl dextran powder (CMDP)",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "our CMDP preserves the reducing capability, as confirmed by the strong absorbance of the AuNP solution"
+        },
+        {
+          "role": "pH",
+          "name": "NaOH",
+          "volume_mL": 0.1,
+          "concentration_mM": 1000.0,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "0.2 mL of CMDP solution (35 mg) and 0.1 mL of 1 M NaOH were rapidly added"
+        }
+      ],
+      "temperature_C": {
+        "value": null,
+        "boiling_or_reflux": true,
+        "evidence": "maintained at boiling temperature for 25 min"
+      },
+      "time_min": {
+        "value": 25,
+        "evidence": "maintained at boiling temperature for 25 min"
+      },
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {
+          "value": 14.7,
+          "sd": null,
+          "evidence": "TEM analysis revealed a mean core diameter (Dc) of 14.7 nm (n = 100)"
+        },
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {
+          "value": 33.0,
+          "evidence": "The average hydrodynamic diameter (Dh) of AuNP@CMDP was determined to be 33.0 nm by DLS"
+        },
+        "zeta_mV": null,
+        "spr_nm": {
+          "value": 520,
+          "evidence": "strong absorbance of the AuNP solution at λp of ~520 nm"
+        }
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "one-step synthesis using an in-situ CMD solution from 5% dextran",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "reducer",
+          "name": "CMD solution from 5% dextran (CMD5%)",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": 5,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "AuNP@CMD synthesized from CMD5% and CMD1% solutions exhibited absorption peaks at 521 nm and 534 nm, respectively"
+        }
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {
+          "value": 18.3,
+          "sd": null,
+          "evidence": "TEM analysis revealed mean core diameters (Dc) of 18.3 nm and 30.4 nm (n = 100)"
+        },
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {
+          "value": 32.0,
+          "evidence": "the average hydrodynamic diameters (Dh) were 32.0 nm and 39.3 nm, respectively, as determined by DLS"
+        },
+        "zeta_mV": null,
+        "spr_nm": {
+          "value": 521,
+          "evidence": "exhibited absorption peaks at 521 nm and 534 nm, respectively"
+        }
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "one-step synthesis using an in-situ CMD solution from 1% dextran",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "reducer",
+          "name": "CMD solution from 1% dextran (CMD1%)",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": 1,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "AuNP@CMD synthesized from CMD5% and CMD1% solutions exhibited absorption peaks at 521 nm and 534 nm, respectively"
+        }
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {
+          "value": 30.4,
+          "sd": null,
+          "evidence": "TEM analysis revealed mean core diameters (Dc) of 18.3 nm and 30.4 nm (n = 100)"
+        },
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {
+          "value": 39.3,
+          "evidence": "the average hydrodynamic diameters (Dh) were 32.0 nm and 39.3 nm, respectively, as determined by DLS"
+        },
+        "zeta_mV": null,
+        "spr_nm": {
+          "value": 534,
+          "evidence": "exhibited absorption peaks at 521 nm and 534 nm, respectively"
+        }
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Paper is a DNA biosensor (FONLISA) study. S1 is AuNP@CMDP made with separately isolated carboxymethyl dextran powder; the CMDP preparation itself (dextran + sodium chloroacetate in 2.5 M NaOH, 60 °C, 90 min) is a polymer modification, not a gold synthesis, so it is not recorded as a synthesis. S2 and S3 are the one-step AuNP@CMD samples made from CMD5% and CMD1% solutions; the excerpt's section 2.3 ('One-Step Synthesis of AuNP@CMD with Different Particle Sizes') contains no text, so their HAuCl4 amount, NaOH concentration, temperature and time are not given here (only that NaOH concentration was lowered and reaction time extended). The two DLS and TEM sizes are reported as pairs in the order CMD5%, CMD1%. Section 2.4 is also missing and the last line of the excerpt is truncated. The AuNP@CMD particles were later coated/conjugated with Tween 20 and a ssDNA detection probe by EDC/NHS coupling to make AuNP@DP; the sample used for that conjugate is not specified, so it is not attached to a synthesis."
+}

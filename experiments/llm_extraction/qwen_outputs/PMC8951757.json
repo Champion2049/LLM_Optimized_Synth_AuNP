@@ -1,0 +1,189 @@
+{
+ "doi": "10.3390/pharmaceutics14030491",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Chitosan-mediated synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1.0,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "An aqueous solution of acid chloroauric (1.0 mM, 1.0 mL) was mixed with a diluted solution of chitosan (5.0 mL, 0.32 w/v%) under magnetic stirring"
+    },
+    {
+     "role": "stabilizer",
+     "name": "chitosan",
+     "volume_mL": 5.0,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.32,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "An aqueous solution of acid chloroauric (1.0 mM, 1.0 mL) was mixed with a diluted solution of chitosan (5.0 mL, 0.32 w/v%) under magnetic stirring"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "The mixture was heated for 30 min until a red suspension was obtained"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "The mixture was heated for 30 min until a red suspension was obtained"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 86,
+     "sd": 16,
+     "evidence": "A total of 86 ± 16 nm ChAuNPs were obtained"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 125,
+     "sd": 13,
+     "evidence": "The hydrodynamic diameter is 125 ± 13 nm"
+    },
+    "zeta_mV": {
+     "value": 22,
+     "evidence": "A total of 86 ± 16 nm ChAuNPs were obtained with a zeta potential of approximately 22 mV"
+    },
+    "spr_nm": {
+     "value": 526,
+     "evidence": "The concentration of the colloidal suspension ChAuNPs was 31.8 nM as calculated by the Lambert–Beer Law with a molar absorptivity of the AuNPs of 2.33 × 108 M−1 cm−1 (plasmon resonance band at 526 nm)"
+    }
+   },
+   "post_synthesis_modification": "EGCG conjugation via EDC/NHSS"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "Sodium citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 25,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "An aqueous solution of acid chloroauric (25 mL water, 17.2 μL HAuCl4) was mixed with a diluted solution of sodium citrate (2.5 mL, 0.03 g)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 2.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.2,
+     "amount_mmol": null,
+     "mass_mg": 30,
+     "evidence": "An aqueous solution of acid chloroauric (25 mL water, 17.2 μL HAuCl4) was mixed with a diluted solution of sodium citrate (2.5 mL, 0.03 g)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 11.5,
+     "evidence": "The final nanoparticles concentration was 11.5 nM"
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Cysteamine-mediated synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The estimated EGCG-CystAuNPs concentration was 1.36 nM"
+    },
+    {
+     "role": "stabilizer",
+     "name": "cysteamine",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The estimated EGCG-CystAuNPs concentration was 1.36 nM"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 111,
+     "sd": 1,
+     "evidence": "The synthesized EGCG-CystAuNPs (Figure 3B) present 111 ± 1 nm of diameter"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 54,
+     "sd": 9,
+     "evidence": "The average of the functionalized CystAuNP hydrodynamic diameters is 54 ± 9 nm"
+    },
+    "zeta_mV": {
+     "value": -37,
+     "evidence": "Their zeta potential is −37 mV"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "EGCG conjugation via EDC/NHSS"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "epigallocatechin gallate (EGCG)",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_efficiency_pct",
+   "definition_given": "Total EGCG in suspension−EGCG in supernatantTotal EGCG in suspension×100",
+   "value": 60,
+   "particle_size_nm": 125,
+   "surface_chemistry": "Chitosan-stabilized AuNPs, then EGCG via EDC/NHSS",
+   "evidence": "A total of 60 ± 2% and 78 ± 1.3% values of EGCG encapsulation efficiency achieved to EGCG-ChAuNPs and EGCG-CystAuNPs, respectively"
+  },
+  {
+   "drug": "epigallocatechin gallate (EGCG)",
+   "carrier_synthesis_id": "S3",
+   "metric": "loading_efficiency_pct",
+   "definition_given": "Total EGCG in suspension−EGCG in supernatantTotal EGCG in suspension×100",
+   "value": 78,
+   "particle_size_nm": 111,
+   "surface_chemistry": "Cysteamine-stabilized AuNPs, then EGCG via EDC/NHSS",
+   "evidence": "A total of 60 ± 2% and 78 ± 1.3% values of EGCG encapsulation efficiency achieved to EGCG-ChAuNPs and EGCG-CystAuNPs, respectively"
+  }
+ ],
+ "notes": "Multiple sizes and characterizations reported for different AuNPs. The synthesis of EGCG-ChAuNPs and EGCG-CystAuNPs are distinct from the sodium citrate-based synthesis. The study also references other AuNPs in the literature (e.g., 25 nm EGCGAuNPs, 414 nm Au/Ch/EGCG nanoconjugates), but these are not described in the methods and are not extracted.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

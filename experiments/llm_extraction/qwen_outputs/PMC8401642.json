@@ -1,0 +1,542 @@
+{
+ "doi": "10.3390/nano11081946",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom synthesis using CTAB, HAuCl4, formaldehyde, and GSH",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 0.8,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.8 mL of HAuCl4∙3H2O (0.05 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 50,
+     "evidence": "50 mg of CTAB"
+    },
+    {
+     "role": "reducer",
+     "name": "formaldehyde",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 3.7,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of formaldehyde (3.7 wt%)"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": null,
+     "concentration_mM": 500,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "NaOH (0.5 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 80,
+    "evidence": "After 15 min at 80 °C"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "After 15 min at 80 °C"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "aggregation of gold nanospheres using GSH",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "reducer",
+     "name": "GSH",
+     "volume_mL": 3,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3 mL of GSH solution at 6.13 mg/mL"
+    },
+    {
+     "role": "reducer",
+     "name": "GSH",
+     "volume_mL": 3.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3.5 mL of GSH solution at 6.13 mg/mL"
+    },
+    {
+     "role": "reducer",
+     "name": "GSH",
+     "volume_mL": 4,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 mL of GSH solution at 6.13 mg/mL"
+    },
+    {
+     "role": "reducer",
+     "name": "GSH",
+     "volume_mL": 4.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4.5 mL of GSH solution at 6.13 mg/mL"
+    },
+    {
+     "role": "reducer",
+     "name": "GSH",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of GSH solution at 6.13 mg/mL"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 90,
+    "evidence": "stirring for 90 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "cluster",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "mesoporous silica shell formation using TEOS and CTAB",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "shape_director",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 4.56,
+     "evidence": "4.56 mg of CTAB"
+    },
+    {
+     "role": "solvent",
+     "name": "TEOS",
+     "volume_mL": 0.2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 33,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.2 mL of TEOS (33% v/v in ethanol)"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": 0.0175,
+     "concentration_mM": 500,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "17.5 μL NaOH (0.5 M)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 120,
+    "evidence": "reacted for 2 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "core-shell",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 267.74,
+     "evidence": "Formula B: 267.74 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "mesoporous silica shell"
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "mesoporous silica shell formation using TEOS and CTAB",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "shape_director",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 4.56,
+     "evidence": "4.56 mg of CTAB"
+    },
+    {
+     "role": "solvent",
+     "name": "TEOS",
+     "volume_mL": 0.1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 33,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.100 mL of TEOS"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": 0.0175,
+     "concentration_mM": 500,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "17.5 μL NaOH (0.5 M)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 120,
+    "evidence": "reacted for 2 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "core-shell",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 202.86,
+     "evidence": "Formula F: 202.86 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "mesoporous silica shell"
+  },
+  {
+   "id": "S5",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "mesoporous silica shell formation using TEOS and CTAB",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "shape_director",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 4.56,
+     "evidence": "4.56 mg of CTAB"
+    },
+    {
+     "role": "solvent",
+     "name": "TEOS",
+     "volume_mL": 0.05,
+     "concentration_mM": null,
+     "concentration_pct_wv": 33,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.050 mL of TEOS"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": 0.0175,
+     "concentration_mM": 500,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "17.5 μL NaOH (0.5 M)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 120,
+    "evidence": "reacted for 2 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "core-shell",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 136,
+     "evidence": "Formula G: 136 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "mesoporous silica shell"
+  },
+  {
+   "id": "S6",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "mesoporous silica shell formation using TEOS and CTAB",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "shape_director",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 4.56,
+     "evidence": "4.56 mg of CTAB"
+    },
+    {
+     "role": "solvent",
+     "name": "TEOS",
+     "volume_mL": 0.2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 33,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.2 mL of TEOS (33% v/v in ethanol)"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": 0.0175,
+     "concentration_mM": 500,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "17.5 μL NaOH (0.5 M)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 120,
+    "evidence": "reacted for 2 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "core-shell",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 109.2,
+     "evidence": "Formula E: 109.20 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "mesoporous silica shell"
+  },
+  {
+   "id": "S7",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "mesoporous silica shell formation using TEOS and CTAB",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "shape_director",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 4.56,
+     "evidence": "4.56 mg of CTAB"
+    },
+    {
+     "role": "solvent",
+     "name": "TEOS",
+     "volume_mL": 0.1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 33,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.100 mL of TEOS"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": 0.0175,
+     "concentration_mM": 500,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "17.5 μL NaOH (0.5 M)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 120,
+    "evidence": "reacted for 2 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "core-shell",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 91.58,
+     "evidence": "Formula H: 91.58 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "mesoporous silica shell"
+  },
+  {
+   "id": "S8",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "mesoporous silica shell formation using TEOS and CTAB",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "shape_director",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 4.56,
+     "evidence": "4.56 mg of CTAB"
+    },
+    {
+     "role": "solvent",
+     "name": "TEOS",
+     "volume_mL": 0.05,
+     "concentration_mM": null,
+     "concentration_pct_wv": 33,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.050 mL of TEOS"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": 0.0175,
+     "concentration_mM": 500,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "17.5 μL NaOH (0.5 M)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 120,
+    "evidence": "reacted for 2 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "core-shell",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 89.67,
+     "evidence": "Formula I: 89.67 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "mesoporous silica shell"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "acridine orange",
+   "carrier_synthesis_id": "S8",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 89.67,
+   "surface_chemistry": "mesoporous silica shell",
+   "evidence": "The drug loading capacity was evaluated by immersing the AuMSS nanoclusters in an acridine orange (AO) methanol solution for 48 h."
+  }
+ ],
+ "notes": "Multiple formulations (Formulas A to I) were synthesized with varying amounts of GSH and TEOS. Only the most promising formulations (B, E, F, G, H, I) were characterized in detail. The drug loading was evaluated only for Formula H and I.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

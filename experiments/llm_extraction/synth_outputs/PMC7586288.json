@@ -1,0 +1,108 @@
+{
+ "doi": "10.1021/acsami.0c09075",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "thioglucose reduction of HAuCl4 to nanoclusters at room temperature",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "reducer",
+     "name": "1-thio-β-d-glucose sodium salt",
+     "volume_mL": 0.08,
+     "concentration_mM": 41.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1-thio-β-d-glucose sodium salt in MilliQ water (80.0 μL, 41.2 mM)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 2.9,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4 (1.0 mL, 2.9 mM)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "cluster",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "EDC/NHS conjugation of ciprofloxacin (Cipro@Glc-NCs) or ATTO 647N dye"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate added to boiling HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a preheated solution of sodium citrate (10 mL, 1%)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a solution of HAuCl4 (100 mL, 500 μM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "under boiling conditions (100 °C)"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "After 15 min, the red solution was cooled to room temperature"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "ciprofloxacin",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": 0.8,
+   "particle_size_nm": 2,
+   "surface_chemistry": "Glc-NCs with ciprofloxacin via secondary amine (EDC/sulfo-NHS)",
+   "evidence": "indicating 0.8 μM ciprofloxacin/μM gold loading"
+  }
+ ],
+ "notes": "Sizes of 2 nm (Glc-NCs) and 20 nm (Cit-AuNPs) appear only in sample names or for the drug conjugate, so no TEM size recorded for S1/S2. Drug loading is a molar ratio (uM drug per uM gold). Cipro@Glc-NCs TEM size 2 nm."
+}

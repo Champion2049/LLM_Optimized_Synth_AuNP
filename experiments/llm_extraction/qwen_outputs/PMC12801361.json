@@ -1,0 +1,117 @@
+{
+ "doi": "10.1002/adma.202513858",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "uses sodium borohydride as reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "tetrachloroauric acid",
+     "volume_mL": 50,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.846,
+     "mass_mg": 333,
+     "evidence": "tetrachloroauric acid (0.333 g, 0.846 mmol)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "reduced glutathione (GSH)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 1.89,
+     "mass_mg": 581,
+     "evidence": "reduced glutathione (GSH, 0.581 g, 1.89 mmol)"
+    },
+    {
+     "role": "pH",
+     "name": "lithium hydroxide monohydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 9.25,
+     "mass_mg": 388,
+     "evidence": "lithium hydroxide monohydrate (0.388 g, 9.25 mmol)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "volume_mL": 15,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 3.83,
+     "mass_mg": 145,
+     "evidence": "15 mL of a freshly prepared aqueous solution of sodium borohydride (0.145 g, 3.83 mmol)"
+    },
+    {
+     "role": "solvent",
+     "name": "methanol",
+     "volume_mL": 27.8,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "methanol (27.8 mL)"
+    },
+    {
+     "role": "solvent",
+     "name": "water",
+     "volume_mL": 22.2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "water (22.2 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "at 25 °C"
+   },
+   "time_min": {
+    "value": 4320,
+    "evidence": "After 48 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 2,
+     "sd": null,
+     "evidence": "average diameter of 2 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 350,
+     "evidence": "size of the aggregates increased to ≈350 and ≈530 nm after 7 and 14 days"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "absence of surface plasmon resonance (SPR) at a wavelength of ≈520 nm"
+    }
+   },
+   "post_synthesis_modification": "LiG coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "lithium",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 2,
+   "particle_size_nm": 2,
+   "surface_chemistry": "LiG coating",
+   "evidence": "LiG‐AuNPs, synthesized with precise size control (≈2 nm) and high lithium content (2 wt%)"
+  }
+ ],
+ "notes": "The synthesis of a-LiG-AuNPs is described in detail. The route is classified as Citrate-NaBH4 due to the use of sodium borohydride as the reducing agent. The particle size is measured by TEM as 2 nm. The hydrodynamic size is reported as 350 nm after 7 days. The lithium content is 2 wt% as determined by ICP-OES. The post-synthesis modification is described as LiG coating.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

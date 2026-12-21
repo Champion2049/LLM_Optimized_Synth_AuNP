@@ -1,0 +1,72 @@
+{
+ "doi": "10.1007/s10534-026-00896-6",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated green synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "adding the DV extract (1.25–10 mg/mL) to 1 mM HAuCl4·3H2O"
+    },
+    {
+     "role": "reducer",
+     "name": "Dodonaea viscosa aqueous extract",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.25,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "adding the DV extract (1.25–10 mg/mL) to 1 mM HAuCl4·3H2O"
+    }
+   ],
+   "temperature_C": {
+    "value": 50,
+    "evidence": "an extract concentration of 1.25 mg/mL, reaction temperature of 50 °C"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 19.6,
+     "sd": 3.59,
+     "evidence": "the mean particle diameter was calculated to be 19.60 ± 3.59 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 50,
+     "evidence": "DLS reveals the size of the DV-AuNPs to be ±50 nm"
+    },
+    "zeta_mV": {
+     "value": -25.5,
+     "evidence": "the associated zeta potential of − 25.5 mV indicated moderate colloidal stability"
+    },
+    "spr_nm": {
+     "value": 540,
+     "evidence": "the DV-AuNPs exhibited an SPR of 540 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis uses a plant extract as a reducing agent. The extract is prepared from Dodonaea viscosa leaves. The particle size is measured by both TEM and DLS. The zeta potential indicates moderate colloidal stability. The SPR is reported at 540 nm. The TEM diameter is 19.60 ± 3.59 nm, while DLS reports a hydrodynamic size of ±50 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

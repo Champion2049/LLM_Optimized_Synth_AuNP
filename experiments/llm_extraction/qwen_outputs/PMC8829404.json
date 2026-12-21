@@ -1,0 +1,73 @@
+{
+ "doi": "10.14202/vetworld.2021.3200-3210",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.09,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "90 μL of 1 mM aqueous solution of gold chloride (HAuCl4)"
+    },
+    {
+     "role": "reducer",
+     "name": "A. herba-alba leaf extract",
+     "volume_mL": 0.01,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 μL of A. herba-alba and M. alba leaf extract (v/v)"
+    },
+    {
+     "role": "reducer",
+     "name": "M. alba leaf extract",
+     "volume_mL": 0.01,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 μL of A. herba-alba and M. alba leaf extract (v/v)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "left at 25oC to react"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "incubated at 25oC for 24 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 26.0,
+     "sd": 16.0,
+     "evidence": "an average size of ~10-42 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "confirmed by UV spectrophotometry at a wavelength of 520-570 nm based on surface plasmon resonance (SPR)"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper reports multiple size ranges for AuNPs (10-42 nm, 20.65 nm, 36.05 nm, 7 nm) from different characterizations and references. The 26.0 nm average was calculated from the 10-42 nm range. The SPR is reported as a range (520-570 nm), but the 520 nm value is used as the central value.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

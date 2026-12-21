@@ -1,0 +1,414 @@
+{
+ "doi": "10.1039/d1na00082a",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of HAuCl4 with sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of HAuCl4 (25 mM) was added."
+    },
+    {
+     "role": "reducer",
+     "name": "SC",
+     "volume_mL": 150,
+     "concentration_mM": 2.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A solution of 2.2 mM SC solution in Milli-Q water (150 mL) was stirred and heated to boiling."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "stirred and heated to boiling"
+   },
+   "time_min": {
+    "value": 1,
+    "evidence": "the color of the solution changes from yellow to light pink, and finally to wine red"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 30,
+     "sd": null,
+     "evidence": "the average sizes of the AuNPs are 30 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 524,
+     "evidence": "the absorption peaks are centered at 524 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "growth of AuNPs using seed solution",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4 (25 mM, 1 mL) was added twice with an interval time of 30 min."
+    },
+    {
+     "role": "reducer",
+     "name": "SC",
+     "volume_mL": 2,
+     "concentration_mM": 60,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of SC (60 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "the temperature of the seed solution was quickly decreased and kept at 90 °C"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "added twice with an interval time of 30 min"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 36,
+     "sd": null,
+     "evidence": "the average sizes of the AuNPs are 36 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 525,
+     "evidence": "the absorption peaks are centered at 525 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "growth of AuNPs using seed solution",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4 (25 mM, 1 mL) was added twice with an interval time of 30 min."
+    },
+    {
+     "role": "reducer",
+     "name": "SC",
+     "volume_mL": 2,
+     "concentration_mM": 60,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of SC (60 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "the temperature of the seed solution was quickly decreased and kept at 90 °C"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "added twice with an interval time of 30 min"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 44,
+     "sd": null,
+     "evidence": "the average sizes of the AuNPs are 44 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 528,
+     "evidence": "the absorption peaks are centered at 528 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "growth of AuNPs using seed solution",
+   "uses_seed_from": "S3",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4 (25 mM, 1 mL) was added twice with an interval time of 30 min."
+    },
+    {
+     "role": "reducer",
+     "name": "SC",
+     "volume_mL": 2,
+     "concentration_mM": 60,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of SC (60 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "the temperature of the seed solution was quickly decreased and kept at 90 °C"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "added twice with an interval time of 30 min"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 54,
+     "sd": null,
+     "evidence": "the average sizes of the AuNPs are 54 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 533,
+     "evidence": "the absorption peaks are centered at 533 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S5",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "growth of AuNPs using seed solution",
+   "uses_seed_from": "S4",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4 (25 mM, 1 mL) was added twice with an interval time of 30 min."
+    },
+    {
+     "role": "reducer",
+     "name": "SC",
+     "volume_mL": 2,
+     "concentration_mM": 60,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of SC (60 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "the temperature of the seed solution was quickly decreased and kept at 90 °C"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "added twice with an interval time of 30 min"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 68,
+     "sd": null,
+     "evidence": "the average sizes of the AuNPs are 68 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 542,
+     "evidence": "the absorption peaks are centered at 542 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S6",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "growth of AuNPs using seed solution",
+   "uses_seed_from": "S5",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4 (25 mM, 1 mL) was added twice with an interval time of 30 min."
+    },
+    {
+     "role": "reducer",
+     "name": "SC",
+     "volume_mL": 2,
+     "concentration_mM": 60,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of SC (60 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "the temperature of the seed solution was quickly decreased and kept at 90 °C"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "added twice with an interval time of 30 min"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 86,
+     "sd": null,
+     "evidence": "the average sizes of the AuNPs are 86 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 550,
+     "evidence": "the absorption peaks are centered at 550 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S7",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "growth of AuNPs using seed solution",
+   "uses_seed_from": "S6",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4 (25 mM, 1 mL) was added twice with an interval time of 30 min."
+    },
+    {
+     "role": "reducer",
+     "name": "SC",
+     "volume_mL": 2,
+     "concentration_mM": 60,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of SC (60 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "the temperature of the seed solution was quickly decreased and kept at 90 °C"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "added twice with an interval time of 30 min"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 103,
+     "sd": null,
+     "evidence": "the average sizes of the AuNPs are 103 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 564,
+     "evidence": "the absorption peaks are centered at 564 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes a seed-mediated growth process for AuNPs, with seven generations (G1–G7) of AuNPs synthesized by repeating the growth process. Each generation is considered a separate synthesis with its own size and SPR characteristics.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

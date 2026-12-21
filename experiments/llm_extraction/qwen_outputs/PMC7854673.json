@@ -1,0 +1,69 @@
+{
+ "doi": "10.1038/s41598-020-80529-1",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "chemical reduction using trisodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 200,
+     "concentration_mM": 1.0,
+     "evidence": "5 mL of 1 wt% of trisodium citrate in aqueous medium was added by dropwise to 200 mL aliquot of 1 mM HAuCl4·3H2O boiling with stirring the solution under reflux condition."
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 5,
+     "concentration_pct_wv": 1.0,
+     "evidence": "5 mL of 1 wt% of trisodium citrate in aqueous medium was added by dropwise to 200 mL aliquot of 1 mM HAuCl4·3H2O boiling with stirring the solution under reflux condition."
+    }
+   ],
+   "temperature_C": {
+    "boiling_or_reflux": true,
+    "evidence": "boiling with stirring the solution under reflux condition"
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "the reaction was completed within 5 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 18,
+     "evidence": "The size of the AuNPs was found to be ~ 18 nm."
+    },
+    "spr_nm": {
+     "value": 527,
+     "evidence": "UV–Vis absorption spectra of the citrate capped AuNPs exhibited the Surface Plasmon Resonance (SPR) band at 527 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "docetaxel",
+   "carrier_synthesis_id": "S1",
+   "metric": "encapsulation_efficiency_pct",
+   "definition_given": null,
+   "value": 95,
+   "evidence": "The encapsulation efficiency of gold nanoformulations was observed at approximately ~ 95%."
+  },
+  {
+   "drug": "docetaxel",
+   "carrier_synthesis_id": "S1",
+   "metric": "encapsulation_efficiency_pct",
+   "definition_given": null,
+   "value": 96,
+   "evidence": "the encapsulation efficiency of the Dtx was found to be ~ 96%."
+  }
+ ],
+ "notes": "The paper describes a multi-step functionalization of AuNPs with PEG, FA, and Dtx. The drug loading is reported as ~95% and ~96% but the exact method is not fully detailed. The AuNPs are synthesized using the Turkevich method and then modified with SH-PEG-NH2, FA, and Dtx. The final nanoformulation is AuNPs-PEG-FA-Dtx.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

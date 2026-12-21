@@ -1,0 +1,73 @@
+{
+ "doi": "10.1021/acscatal.7b00829",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of HAuCl4 with NaBH4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a methanol solution (20 mL) containing PVP and HAuCl4·3H2O"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an appropriate amount of a freshly prepared solution of NaBH4 (NaBH4/Au = 10/1) in 5 mL of methanol"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PVP",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a methanol solution (20 mL) containing PVP and HAuCl4·3H2O"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The resulting red solution was stirred for 16 h"
+   },
+   "time_min": {
+    "value": 960,
+    "evidence": "The resulting red solution was stirred for 16 h"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "The resulting red solution was stirred for 16 h"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 2.3,
+     "sd": 0.8,
+     "evidence": "The size of the gold colloid before immobilization was 2.3 ± 0.8 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PVP removed by washing with Milli-Q water"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis describes the preparation of PVP-stabilized colloidal Au nanoparticles. The size of the gold colloid before immobilization is reported as 2.3 ± 0.8 nm. The nanoparticles are immobilized on a support (HSAG) and PVP is removed by washing with Milli-Q water. The paper also mentions growth of 2–4 nm Au particles into larger monocrystalline particles during HMF oxidation on all four HSAG supports.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

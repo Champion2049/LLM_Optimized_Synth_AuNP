@@ -1,0 +1,35 @@
+{
+  "doi": "10.3390/ijms16010907",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "Frens method: citrate added to boiling HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "chloroauric acid", "volume_mL": 0.2, "concentration_mM": null, "concentration_pct_wv": 5, "amount_mmol": null, "mass_mg": null,
+         "evidence": "A chloroauric acid (5%) solution (0.2 mL) was added to water (97.5 mL)"},
+        {"role": "solvent", "name": "water", "volume_mL": 97.5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "A chloroauric acid (5%) solution (0.2 mL) was added to water (97.5 mL)"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 1.5, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "then 1% sodium citrate solution (1.5 mL) was added with stirring"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "heated to boiling, and then 1% sodium citrate solution (1.5 mL) was added with stirring"},
+      "time_min": {"value": 25, "evidence": "The mixture was boiled for 25 min, cooled to room temperature"},
+      "pH": {"value": 5.4, "evidence": "The pH of the solution was 5.4."},
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 23.9, "sd": 2.7, "evidence": "The 57 tested particles had an average diameter of 23.9 ± 2.7 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 25.8, "evidence": "was 25.8 ± 1.5 nm"},
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "protein adsorption (conjugates)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Methods text also states 0.2 mL of 5% HAuCl4 added to 100 mL water. The TEM method for the 23.9 nm size is inferred from 'electron microscopy data' elsewhere in the excerpt."
+}

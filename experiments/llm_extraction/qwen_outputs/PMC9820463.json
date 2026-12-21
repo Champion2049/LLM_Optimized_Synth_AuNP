@@ -1,0 +1,147 @@
+{
+ "doi": "10.3390/ijms24010070",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Iron oxide synthesis followed by gold shell formation",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "iron",
+     "name": "ferric chloride hexahydrate",
+     "volume_mL": 32,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 3000,
+     "evidence": "ferric chloride hexahydrate (3 g)"
+    },
+    {
+     "role": "iron",
+     "name": "ferrous chloride tetrahydrate",
+     "volume_mL": 32,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1500,
+     "evidence": "ferrous chloride tetrahydrate (1.5 g)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "dextran T1",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1700,
+     "evidence": "dextran T1 (Mw = 41 kDa) solution (1.7 g in 20 mL deionized water)"
+    },
+    {
+     "role": "pH",
+     "name": "ammonium hydroxide",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 28,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "ammonium hydroxide (28%, 12.7 g)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 200,
+     "concentration_mM": null,
+     "concentration_pct_wv": 50,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Au solution (414 μL of 50% w/v HAuCl4 in 200 mL of purified water)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 10,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10% sodium citrate solution"
+    },
+    {
+     "role": "coating",
+     "name": "SH-PEG-COOH",
+     "volume_mL": 0.08,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 29.2,
+     "evidence": "SH-PEG-COOH (1 kDa) solution (80 µL, 36.5 mg/mL)"
+    },
+    {
+     "role": "coating",
+     "name": "D-(β)-glucosamine hydrochloride",
+     "volume_mL": 0.03,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 7.5,
+     "evidence": "D-(β)-glucosamine hydrochloride (30 µL, 25 mg/mL)"
+    },
+    {
+     "role": "crosslinker",
+     "name": "EDC",
+     "volume_mL": 0.2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 2,
+     "evidence": "N-ethyl-N-(3-dimethylaminopropyl) carbodiimide (EDC, 200 µL, 10 mg/mL)"
+    },
+    {
+     "role": "crosslinker",
+     "name": "NHS",
+     "volume_mL": 0.2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 2,
+     "evidence": "N-hydroxysuccinimide (NHS, 200 µL, 10 mg/mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "Au solution (414 μL of 50% w/v HAuCl4 in 200 mL of purified water) was heated until boiling"
+   },
+   "time_min": {
+    "value": 150,
+    "evidence": "stirred for 3 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 27,
+     "sd": null,
+     "evidence": "TEM imaging of the Fe3O4@Au nanoparticles showed that uniform spherical nanoparticles, sized 27 nm, were obtained"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 28.5,
+     "evidence": "The mean hydrodynamic diameter, according to DLS, was 28.5 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 522,
+     "evidence": "UV-vis spectra showed a surface plasmon resonance peak at 522 nm"
+    }
+   },
+   "post_synthesis_modification": "SH-PEG-COOH coating, then D-(β)-glucosamine hydrochloride via EDC/NHS"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves multiple steps including iron oxide nanoparticle preparation, gold shell formation, and surface modification. The Fe3O4@Au nanoparticles are characterized by TEM, DLS, and UV-vis. The gold and iron concentrations were determined by ICP-AES.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

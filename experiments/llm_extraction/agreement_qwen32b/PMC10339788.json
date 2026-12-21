@@ -1,0 +1,80 @@
+{
+ "doi": "10.1021/acsnano.3c03804",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate-stabilized GNPs prepared by a modified Turkevich method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 80,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "80 mL of chloroauric acid solution (1 mL of 1% w/w HAuCl4 in 79 mL of ultrapure water)"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 4,
+     "concentration_mM": null,
+     "concentration_pct_wv": 4,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 mL of 4% w/w trisodium citrate"
+    },
+    {
+     "role": "reducer",
+     "name": "tannic acid",
+     "volume_mL": 0.03,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.03 mL of 1% w/w tannic acid"
+    },
+    {
+     "role": "pH",
+     "name": "potassium carbonate",
+     "volume_mL": 0.05,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.05 mL of 50 mM potassium carbonate"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "The solution was maintained at 90 °C for 10 min after turning into ruby red"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "The solution was maintained at 90 °C for 10 min after turning into ruby red"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13.2,
+     "sd": 0.5,
+     "evidence": "Dynamic light scattering (DLS) was used to check the volume mean diameter of GNPs, giving a value of 13.2 ± 0.5 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of GNPs using a modified Turkevich method with additional reagents (tannic acid and potassium carbonate). The GNPs are used in the fabrication of superlattices, but no drug loading is reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

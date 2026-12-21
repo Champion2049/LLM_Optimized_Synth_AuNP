@@ -1,0 +1,157 @@
+{
+ "doi": "10.3390/molecules28124644",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "commercial",
+   "route": null,
+   "route_reason": null,
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "Citrate-based Biopure Gold (Au) nanoparticles",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The citrate-based Biopure Gold (Au) nanoparticles of different sizes were purchased from Nano Composix San Diego, CA, USA."
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5,
+     "sd": null,
+     "evidence": "Au decoration of the ZnO nanoparticles in the films was carried out via drop-casting Au NPs solution of sizes 5 nm, 7 nm, 10 nm, and 15 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "ZnO quantum dots synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "precursor",
+     "name": "zinc acetate dihydrate",
+     "volume_mL": 125,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 23,
+     "mass_mg": 631,
+     "evidence": "23 mmol (0.631 g) of zinc acetate dihydrate (Zn (CH3COO)2·2H2O) was taken in a clean glass beaker (beaker ‘A’)"
+    },
+    {
+     "role": "solvent",
+     "name": "methanol",
+     "volume_mL": 125,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "125 mL of methanol (MeOH) was added to this beaker under magnetic stirring"
+    },
+    {
+     "role": "pH",
+     "name": "potassium hydroxide",
+     "volume_mL": 65,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1570,
+     "evidence": "1.57 g of KOH dissolved in 65 mL of MeOH was prepared under magnetic stirring"
+    }
+   ],
+   "temperature_C": {
+    "value": 60,
+    "evidence": "the temperature was raised to 60 °C to dissolve zinc acetate completely"
+   },
+   "time_min": {
+    "value": 150,
+    "evidence": "continued heating for 90 min when the reaction solution became turbid from transparent. The reaction mixture was still heated to 60 °C and stirring was continued for another 60 min until noticing that the mixture color has become milky."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5,
+     "sd": null,
+     "evidence": "TEM studies revealed that the particle size of nanopowders is around 5–10 nm which falls in the range of QDs (quantum dots) that have a spherical shape."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "methylene blue",
+   "carrier_synthesis_id": "S2",
+   "metric": "degradation_efficiency_pct",
+   "definition_given": null,
+   "value": 90.2,
+   "particle_size_nm": 5,
+   "surface_chemistry": null,
+   "evidence": "Substantial degradation efficacy of 90.2% methylene blue (MB) was achieved in natural pH in 120 min using pure ZnO catalyst while one drop gold-loaded catalysts, ZnO: Au 5 nm, ZnO: Au 7 nm, ZnO: Au 10 nm and ZnO: Au 15 nm, conveyed MB degradation efficacy of 74.5% (in 245 min), 63.8% (240 min), 49.6% (240 min) and 34.0% (170 min) in natural pH, respectively."
+  },
+  {
+   "drug": "methylene blue",
+   "carrier_synthesis_id": "S2",
+   "metric": "degradation_efficiency_pct",
+   "definition_given": null,
+   "value": 74.5,
+   "particle_size_nm": 5,
+   "surface_chemistry": null,
+   "evidence": "Substantial degradation efficacy of 90.2% methylene blue (MB) was achieved in natural pH in 120 min using pure ZnO catalyst while one drop gold-loaded catalysts, ZnO: Au 5 nm, ZnO: Au 7 nm, ZnO: Au 10 nm and ZnO: Au 15 nm, conveyed MB degradation efficacy of 74.5% (in 245 min), 63.8% (240 min), 49.6% (240 min) and 34.0% (170 min) in natural pH, respectively."
+  },
+  {
+   "drug": "methylene blue",
+   "carrier_synthesis_id": "S2",
+   "metric": "degradation_efficiency_pct",
+   "definition_given": null,
+   "value": 63.8,
+   "particle_size_nm": 7,
+   "surface_chemistry": null,
+   "evidence": "Substantial degradation efficacy of 90.2% methylene blue (MB) was achieved in natural pH in 120 min using pure ZnO catalyst while one drop gold-loaded catalysts, ZnO: Au 5 nm, ZnO: Au 7 nm, ZnO: Au 10 nm and ZnO: Au 15 nm, conveyed MB degradation efficacy of 74.5% (in 245 min), 63.8% (240 min), 49.6% (240 min) and 34.0% (170 min) in natural pH, respectively."
+  },
+  {
+   "drug": "methylene blue",
+   "carrier_synthesis_id": "S2",
+   "metric": "degradation_efficiency_pct",
+   "definition_given": null,
+   "value": 49.6,
+   "particle_size_nm": 10,
+   "surface_chemistry": null,
+   "evidence": "Substantial degradation efficacy of 90.2% methylene blue (MB) was achieved in natural pH in 120 min using pure ZnO catalyst while one drop gold-loaded catalysts, ZnO: Au 5 nm, ZnO: Au 7 nm, ZnO: Au 10 nm and ZnO: Au 15 nm, conveyed MB degradation efficacy of 74.5% (in 245 min), 63.8% (240 min), 49.6% (240 min) and 34.0% (170 min) in natural pH, respectively."
+  },
+  {
+   "drug": "methylene blue",
+   "carrier_synthesis_id": "S2",
+   "metric": "degradation_efficiency_pct",
+   "definition_given": null,
+   "value": 34.0,
+   "particle_size_nm": 15,
+   "surface_chemistry": null,
+   "evidence": "Substantial degradation efficacy of 90.2% methylene blue (MB) was achieved in natural pH in 120 min using pure ZnO catalyst while one drop gold-loaded catalysts, ZnO: Au 5 nm, ZnO: Au 7 nm, ZnO: Au 10 nm and ZnO: Au 15 nm, conveyed MB degradation efficacy of 74.5% (in 245 min), 63.8% (240 min), 49.6% (240 min) and 34.0% (170 min) in natural pH, respectively."
+  }
+ ],
+ "notes": "The gold nanoparticles were purchased and not synthesized in the paper. The ZnO quantum dots were synthesized but not used as a carrier for drug loading. The drug loading data refers to the photocatalytic degradation of methylene blue using ZnO: Au composites.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

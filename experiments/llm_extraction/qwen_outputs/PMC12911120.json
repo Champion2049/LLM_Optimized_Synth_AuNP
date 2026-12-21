@@ -1,0 +1,69 @@
+{
+ "doi": "10.1002/smsc.202500584",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "temperature and time-controlled approach following the Turkevich method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4.xH2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "gold(III) chloride hydrate (HAuCl4.xH2O)"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 7.87,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "citrate was added at a higher molar ratio (7.87 molar ratio citrate to gold)"
+    }
+   ],
+   "temperature_C": {
+    "value": 70,
+    "evidence": "pre-heated (70 °C) solutions of trisodium citrate and gold salt dissolv"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13.3,
+     "sd": 1.7,
+     "evidence": "The mean particle diameter was found to be 13.3 ± 1.7 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 20.8,
+     "evidence": "A mean hydrodynamic diameter of 20.8 ± 2.4 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 522,
+     "evidence": "maximum peak absorbance of 522 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of AuNPs was carried out using the Turkevich method with a high molar ratio of citrate to gold. The particle size was characterized using TEM and DLS, with a mean diameter of 13.3 nm and a hydrodynamic diameter of 20.8 nm. The SPR peak was observed at 522 nm. The PDI was 0.30 ± 0.04, indicating a slightly polydisperse population. The second AuNP population at ≈190 nm may have contributed to the increased PDI value, likely due to aggregates. The core-shell fractal model was used to analyze the lipid-coated AuNPs, indicating a monolayer formation. The hydrodynamic diameter of BLC-AuNPs was 22.9 ± 1.8 nm, with a PDI of 0.4 ± 0.02.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,55 @@
+{
+  "doi": "10.3390/molecules29225270",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "Turkevich-Frens citrate reduction under reflux at 100 C (sample with 20 min reaction time)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 100, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "A volume of 100 mL of a HAuCl4·3H2O solution was heated at 100 °C"},
+        {"role": "reducer", "name": "sodium citrate tribasic dihydrate", "volume_mL": 10, "concentration_mM": 30, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 mL of a 0.030 M sodium citrate tribasic dihydrate solution was quickly added"}
+      ],
+      "temperature_C": {"value": 100, "evidence": "A volume of 100 mL of a HAuCl4·3H2O solution was heated at 100 °C"},
+      "time_min": {"value": 20, "evidence": "reaction times of 20, 60, and 100 min were set up"},
+      "pH": null,
+      "product": {"shape": "sphere", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "Turkevich-Frens citrate reduction under reflux at 100 C (sample with 60 min reaction time)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 100, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "A volume of 100 mL of a HAuCl4·3H2O solution was heated at 100 °C"},
+        {"role": "reducer", "name": "sodium citrate tribasic dihydrate", "volume_mL": 10, "concentration_mM": 30, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 mL of a 0.030 M sodium citrate tribasic dihydrate solution was quickly added"}
+      ],
+      "temperature_C": {"value": 100, "evidence": "A volume of 100 mL of a HAuCl4·3H2O solution was heated at 100 °C"},
+      "time_min": {"value": 60, "evidence": "reaction times of 20, 60, and 100 min were set up"},
+      "pH": null,
+      "product": {"shape": "sphere", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "Turkevich-Frens citrate reduction under reflux at 100 C (sample with 100 min reaction time)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 100, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "A volume of 100 mL of a HAuCl4·3H2O solution was heated at 100 °C"},
+        {"role": "reducer", "name": "sodium citrate tribasic dihydrate", "volume_mL": 10, "concentration_mM": 30, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 mL of a 0.030 M sodium citrate tribasic dihydrate solution was quickly added"}
+      ],
+      "temperature_C": {"value": 100, "evidence": "A volume of 100 mL of a HAuCl4·3H2O solution was heated at 100 °C"},
+      "time_min": {"value": 100, "evidence": "reaction times of 20, 60, and 100 min were set up"},
+      "pH": null,
+      "product": {"shape": "sphere", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Three AuNP sizes (targets 10, 16, 30 nm) made with reaction times 20, 60, 100 min and citrate:Au mass ratios 3.96:1, 8:1, 19.5:1; the text pairs times and ratios in order but does not state which size belongs to which sample, and measured sizes are only in a table not in the excerpt, so no sizes recorded. HAuCl4 concentration not given. Iron oxide (SPION) syntheses ignored."
+}

@@ -1,0 +1,64 @@
+{
+ "doi": "10.3390/bios15100699",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "aqueous reduction of HAuCl4 with trisodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 50,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 mL of 0.25 × 10−3 M HAuCl4 × 3 H2O was boiled under stirring"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": null,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a solution of 38.8 × 10−3 M sodium citrate was quickly added"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "50 mL of 0.25 × 10−3 M HAuCl4 × 3 H2O was boiled under stirring"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "stirring process continued for another 10–15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 50,
+     "sd": null,
+     "evidence": "the synthesized nanoparticles present an LSPR maximum at 537 nm, which corresponds to spherical nanoparticles of about 50 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 537,
+     "evidence": "the synthesized nanoparticles present an LSPR maximum at 537 nm"
+    }
+   },
+   "post_synthesis_modification": "aptamer M functionalization"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes functionalization with aptamer M and Atto647N oligomer, but no drug loading was reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

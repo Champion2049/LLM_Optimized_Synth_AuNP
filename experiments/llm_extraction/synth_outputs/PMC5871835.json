@@ -1,0 +1,31 @@
+{
+  "doi": "10.1038/s41598-018-23262-0",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "trisodium citrate added to boiling HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 0.25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4 was dissolved in water at a concentration of 0.25 mM"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": 5, "amount_mmol": null, "mass_mg": null, "evidence": "The corresponding amount of 5% (w/v) sodium citrate solution was quickly added"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "heated with magnetic stirring and brought to boiling"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 20, "sd": null, "evidence": "nanoparticles remaining spherical with an average diameter of 20 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 520, "evidence": "confirmed that the absorption peak is around 520 nm"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Final citrate to Au3+ molar ratio stated as 3.5:1 (not computed here). Size measured by STEM after plasma exposure of the colloid, reported as unchanged."
+}

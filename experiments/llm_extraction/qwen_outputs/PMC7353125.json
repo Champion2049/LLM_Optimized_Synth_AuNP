@@ -1,0 +1,60 @@
+{
+ "doi": "10.3390/nano10061223",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·xH2O",
+     "volume_mL": 0.054,
+     "concentration_mM": null,
+     "concentration_pct_wv": 10,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a 10% w/v of HAuCl4·xH2O (54 μL) was slowly added to a stirred solution of 60 mL of a HOC(COONa)(CH2COONa)2·2H2O (0.075% w/v)"
+    },
+    {
+     "role": "reducer",
+     "name": "HOC(COONa)(CH2COONa)2·2H2O",
+     "volume_mL": 60,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.075,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a stirred solution of 60 mL of a HOC(COONa)(CH2COONa)2·2H2O (0.075% w/v)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "a stirred solution of 60 mL of a HOC(COONa)(CH2COONa)2·2H2O (0.075% w/v) at 100 °C"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10.02,
+     "sd": 0.91,
+     "evidence": "gold nanoparticles (AuNPs: 10.02 ± 0.91 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -37.0,
+     "evidence": "the mean particle surface charge of the AuNPs (10.02 ± 0.91 nm) became less negative ranging from −37.0 mV to −29.7 mV"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis is described as a citrate reduction method, consistent with the Turkevich method. The size of the AuNPs is reported as 10.02 ± 0.91 nm from TEM. The zeta potential is reported to decrease from -37.0 mV to -29.7 mV after incubation with serum. The paper does not report drug loading or other nanoparticle modifications.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

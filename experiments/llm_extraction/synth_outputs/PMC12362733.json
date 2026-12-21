@@ -1,0 +1,76 @@
+{
+  "doi": "10.1002/smsc.202500099",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich",
+      "route_reason": "sodium citrate reduction of HAuCl4 in boiling water",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1.1, "concentration_mM": 17.3, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1.1 mL of 17.3 mm HAuCl4 was added to 43.6 mL of boiling Milli‐Q under stirring"},
+        {"role": "solvent", "name": "Milli-Q water", "volume_mL": 43.6, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1.1 mL of 17.3 mm HAuCl4 was added to 43.6 mL of boiling Milli‐Q under stirring"},
+        {"role": "reducer", "name": "trisodium citrate dihydrate", "volume_mL": 0.3, "concentration_mM": 245, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "300 μL of 0.245 m trisodium citrate dihydrate"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "The reaction was maintained at boiling for additional 30 min"},
+      "time_min": {"value": 30, "evidence": "The reaction was maintained at boiling for additional 30 min"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 20, "evidence": "with diameters of ≈20 nm"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 21, "sd": 2, "evidence": "21 ± 2 nm for spherical AuNPs"},
+        "zeta_mV": null,
+        "spr_nm": {"value": 518, "evidence": "redshifted from 518 nm to 523 nm"}
+      },
+      "post_synthesis_modification": "Ligand exchange with cysteine-tagged anti-FAP targeting molecules (ScFv or IgG4)"
+    },
+    {
+      "id": "S2", "source": "described", "route": "Other",
+      "route_reason": "seedless one-pot HEPES reduction giving gold nanostars",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "pH", "name": "HEPES buffer", "volume_mL": 25, "concentration_mM": 140, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "A 25 mL of 140 mM (pH 7.2)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.289, "concentration_mM": 17.3, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "289 μL (17.3 mM)"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 30, "evidence": "The mixture was stirred for 30 min and then left undisturbed at RT overnight"},
+      "pH": {"value": 7.2, "evidence": "A 25 mL of 140 mM (pH 7.2)"},
+      "product": {
+        "shape": "star",
+        "tem_diameter_nm": {"value": 20, "evidence": "with diameters of ≈20 nm"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 32, "sd": 5, "evidence": "32 ± 5 nm for AuNSs"},
+        "zeta_mV": null,
+        "spr_nm": {"value": 775, "evidence": "from 775 nm to 794 nm"}
+      },
+      "post_synthesis_modification": "Ligand exchange with cysteine-tagged anti-FAP targeting molecules (ScFv or IgG4)"
+    },
+    {
+      "id": "S3", "source": "commercial", "route": "Other",
+      "route_reason": "purchased spherical AuNPs (50 nm)",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 50, "evidence": "AuNPs with diameters of 50 nm and 70 nm were purchased"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S4", "source": "commercial", "route": "Other",
+      "route_reason": "purchased spherical AuNPs (70 nm)",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 70, "evidence": "AuNPs with diameters of 50 nm and 70 nm were purchased"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "The TEM sentence gives about 20 nm for both spherical and branched particles together. HEPES HAuCl4 volume 289 uL at 17.3 mM; molar precursor ratio 700:1 stated. Hydrodynamic and SPR values are for the unconjugated particles (SPR from the shift description)."
+}

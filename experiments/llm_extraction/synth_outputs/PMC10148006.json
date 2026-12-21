@@ -1,0 +1,62 @@
+{
+  "doi": "10.1186/s12951-023-01903-5",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "room-temperature citrate reduction of HAuCl4 in the presence of Ti3C2 MXene nanosheets",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 0.1,
+          "concentration_mM": 25,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "100 µL of HAuCl4 (25 mM)"
+        },
+        {
+          "role": "reducer",
+          "name": "sodium citrate",
+          "volume_mL": 0.05,
+          "concentration_mM": 40,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "50 µL of sodium citrate solution (40 mM)"
+        },
+        {
+          "role": "other",
+          "name": "Ti3C2 MXene nanosheets (1 mg/mL)",
+          "volume_mL": 0.1,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "colloidal solution of MXene (100 µL, 1 mg/mL)"
+        }
+      ],
+      "temperature_C": {
+        "value": 25,
+        "evidence": "Au3+ could be mildly reduced to Au+ by citrate at room temperature (25 °C)"
+      },
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Synthesis is the in-situ formation of AuNPs on Ti3C2 MXene nanosheets: HAuCl4-citrate solution is dropped into 100 µL of 1 mg/mL MXene colloid, sonicated 5 min, then reacted another 30 min (two stages with no total time stated, so time_min is null; reaction mixture centrifuged 7000 rpm 7 min and washed, final volume 150 µL). Citrate is stated to act as both reductant and stabilizer. No numeric AuNP size, shape, zeta potential, hydrodynamic size, or SPR peak is reported in the text (characterized by SEM/EDS and shown in figures, described only as 'several small particles'). The MXene preparation (HF etching of Ti3AlC2) is not a gold synthesis and is not recorded. No drug loading."
+}

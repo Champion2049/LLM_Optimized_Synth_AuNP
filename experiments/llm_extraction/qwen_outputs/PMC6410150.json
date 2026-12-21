@@ -1,0 +1,190 @@
+{
+ "doi": "10.3390/nano9020310",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Brust-Schiffrin",
+   "route_reason": "Brust-Schiffrin protocol",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·4H2O",
+     "volume_mL": 0.21,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.025,
+     "mass_mg": 10.3,
+     "evidence": "tetrachloroauric acid (HAuCl4·4H2O, Sinopharm, AR, 10.3 mg, 0.025 mmol)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.025,
+     "mass_mg": 9.5,
+     "evidence": "sodium borohydride (NaBH4, Alfa Aesar, 98%, 9.5 mg, 0.025 mmol)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PFcMAss",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.0375,
+     "mass_mg": 16.4,
+     "evidence": "PFcMAss homopolymer (16.4 mg, amount of –S–S– disulfide bond: 0.0375 mmol)"
+    },
+    {
+     "role": "solvent",
+     "name": "toluene",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of toluene"
+    },
+    {
+     "role": "solvent",
+     "name": "deionized water",
+     "volume_mL": 0.21,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.21 mL of deionized water"
+    },
+    {
+     "role": "other",
+     "name": "TOAB",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.025,
+     "mass_mg": 13.7,
+     "evidence": "tetraoctylammonium bromide (TOAB, J&K, 98%, 13.7 mg, 0.025 mmol)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirring at room temperature for 1 h"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "stirred for another 2 h"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 4.7,
+     "evidence": "the obtained AuNPs are spherical and uniform in size with an average diameter of 4.7 nm"
+    },
+    "spr_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null
+   },
+   "post_synthesis_modification": "PFcMAss coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Brust-Schiffrin",
+   "route_reason": "Brust-Schiffrin protocol",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·4H2O",
+     "volume_mL": 0.21,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.025,
+     "mass_mg": 10.3,
+     "evidence": "tetrachloroauric acid (HAuCl4·4H2O, 10.3 mg, 0.025 mmol)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.025,
+     "mass_mg": 9.5,
+     "evidence": "sodium borohydride (NaBH4, 9.5 mg, 0.025 mmol)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "GO-PFcMAss",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 10,
+     "evidence": "GO-PFcMAss (10 mg)"
+    },
+    {
+     "role": "solvent",
+     "name": "toluene",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of toluene"
+    },
+    {
+     "role": "solvent",
+     "name": "deionized water",
+     "volume_mL": 0.21,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.21 mL of deionized water"
+    },
+    {
+     "role": "other",
+     "name": "TOAB",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.025,
+     "mass_mg": 13.7,
+     "evidence": "tetraoctylammonium bromide (TOAB, 13.7 mg, 0.025 mmol)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirring at room temperature for 1 h"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "stirring overnight at room temperature"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 3.8,
+     "evidence": "the average diameter of formed AuNPs was calculated to be about 3.8 nm"
+    },
+    "spr_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null
+   },
+   "post_synthesis_modification": "GO-PFcMAss coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of PFcMAss monomer and its homopolymer via ATRP, and the grafting of PFcMAss onto GO sheets. The gold nanoparticles (AuNPs) were synthesized using the Brust-Schiffrin method with PFcMAss and GO-PFcMAss as stabilizers. The TEM diameter of AuNPs was measured as 4.7 nm and 3.8 nm for PFcMAss-AuNPs and GO-PFcMAss-AuNPs, respectively. The XRD and AFM data also support the formation of AuNPs with PFcMAss coating.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

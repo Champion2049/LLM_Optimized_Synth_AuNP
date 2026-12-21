@@ -1,0 +1,41 @@
+{
+  "doi": "10.1038/s41467-020-14400-2",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Brust-Schiffrin",
+      "route_reason": "phase-transfer with TOAB, thiol, NaBH4 reduction of Au/Cu precursors",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 100,
+         "evidence": "0.10 g HAuCl4·3H2O was dissolved in 5 mL nanopure water"},
+        {"role": "surfactant", "name": "TOAB", "volume_mL": 30, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 160,
+         "evidence": "0.16 g TOAB was dissolved in 30 mL toluene"},
+        {"role": "other", "name": "PPh3", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 100,
+         "evidence": "0.10 g PPh3 was added into the dichloromethane solution of Au(III)"},
+        {"role": "other", "name": "CuCl2", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 250,
+         "evidence": "Then, 0.25 g CuCl2 was added to a dichloromethane solution."},
+        {"role": "stabilizer", "name": "p-methylbenzenethiol (p-MBT)", "volume_mL": 0.35, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "After ~30 min, 0.35 mL p-MBT was added to the solution."},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 150,
+         "evidence": "5 mL aqueous solution of NaBH4 (150 mg) was rapidly added"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 960, "evidence": "The reaction was allowed to proceed for ~16 h."},
+      "pH": null,
+      "product": {
+        "shape": "cluster",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "[Au52Cu72(p-MBT)55]+ nanoalloy cluster (~3.0 nm pentagon by crystallography, not TEM). TBBT-protected and SbF6 variants made by the same method with ligand/counterion changes, not recorded separately. Concentration of added thiol/NaBH4 in molar units not given."
+}

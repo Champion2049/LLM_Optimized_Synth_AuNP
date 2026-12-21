@@ -1,0 +1,66 @@
+{
+  "doi": "10.1038/s41598-018-22112-3",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "biosynthesis with fungal cell-free extract (thermophilic fungi) as reducer and capper",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "tetrachloroauric acid trihydrate", "volume_mL": 0.1, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "100 µL of 0.01 M tetrachloroauric acid trihydrate"},
+        {"role": "reducer", "name": "fungal cell-free extract", "volume_mL": 0.45, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "450 µL of fungal cell-free extract"},
+        {"role": "pH", "name": "acetate buffer", "volume_mL": 0.45, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "450 µL acetate buffer (pH = 4.7)"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": {"value": 4.7, "evidence": "450 µL acetate buffer (pH = 4.7)"},
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "control: sterile potato-dextrose broth alone reduces gold salt",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 555, "evidence": "wavelength of maximum absorption peak in the UV-Vis spectra at 555 nm"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "control: ampicillin and kanamycin solution reduces gold salt",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 643, "evidence": "The wavelength of the maximum absorption peak in the UV-VIS spectra was at 643 nm"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S1 is the general recipe used for extracellular extract, autolysate and intracellular extract of several fungal strains; reaction ran at 35, 45 or 55 °C for 3-20 h, so temperature and time left null. Sizes are given only as ranges or averages per strain/medium (e.g. 6-12 nm, 13-20 nm), not as single values. S2 (PDB control, TEM size 1 to 80 nm, spherical and hexagonal) and S3 (antibiotic control, aggregated amorphous particles) have no recipe volumes given."
+}

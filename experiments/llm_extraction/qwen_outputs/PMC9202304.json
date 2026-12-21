@@ -1,0 +1,276 @@
+{
+ "doi": "10.1021/acs.chemmater.2c00097",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "emulsion polymerization",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "branched PEI",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 2,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 wt % HAuCl4·3H2O"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 2,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of a 2 wt % HAuCl4·3H2O to 400 mL DI water"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 5,
+     "concentration_mM": 20,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of NaBH4 (20 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "under constant stirring (500 rpm)"
+   },
+   "time_min": {
+    "value": 70,
+    "evidence": "After 30 min, 5 mL of NaBH4 (20 mM) was injected into the solution. The solution was further stirred for 1 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5,
+     "sd": 1,
+     "evidence": "The average AuNPs diameter was 5 nm (±1 nm), as determined by TEM"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 6.5,
+     "evidence": "DLS revealed only a minor increase in the hydrodynamic diameter from ≈6.5 to 8 nm as [Ca2+] was increased from 0 to 30 mM"
+    },
+    "zeta_mV": {
+     "value": 45.7,
+     "evidence": "ζ-potential measurements showed that they were positively charged at the pH = 9 used for CaCO3 precipitation (+45.7 mV)"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "the invariance of the surface plasmon resonance band at λ = 520 nm"
+    }
+   },
+   "post_synthesis_modification": "PEI coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "slow reduction with l-ascorbic acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "branched PEI",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 250,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a 10 mL PEI (MW = 10 000 g mol–1) solution (250 μM)"
+    },
+    {
+     "role": "gold",
+     "name": "AgNO3",
+     "volume_mL": 0.25,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "250 μL of an aqueous AgNO3 solution (10 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "l-ascorbic acid",
+     "volume_mL": 0.3,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "300 μL of l-ascorbic acid (100 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The solution was further stirred for 1 h and then subjected to multiple concentration/dilution cycles"
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "After 12 h, the solution was purified by dialysis against DI water"
+   },
+   "pH": {
+    "value": 4.5,
+    "evidence": "The pH of the solution was subsequently adjusted to 4.5 using HCl (aq) (1 M)"
+   },
+   "product": {
+    "shape": "cluster",
+    "tem_diameter_nm": {
+     "value": 2,
+     "sd": null,
+     "evidence": "Ag nanoclusters with <2 nm Ag cores"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 4,
+     "evidence": "≈4 nm hydrodynamic diameter"
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PEI coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "emulsion polymerization",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "branched PEI",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 2,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 g of branched PEI (MW = 25 000 g mol–1)"
+    },
+    {
+     "role": "monomer",
+     "name": "MMA",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 g of MMA monomer"
+    },
+    {
+     "role": "initiator",
+     "name": "TBHP",
+     "volume_mL": 0.5,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "TBHP (10 mM, 0.50 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 80,
+    "evidence": "The reaction mixture was allowed to react at 80 °C for 3 h"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "The reaction mixture was allowed to react at 80 °C for 3 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 150,
+     "sd": null,
+     "evidence": "SEM and TEM showed that the dry particles were highly monodisperse 150 nm spheres"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 200,
+     "evidence": "mean hydrodynamic diameter of 200 nm"
+    },
+    "zeta_mV": {
+     "value": 45.7,
+     "evidence": "ζ-potential measurements showed that they were positively charged at the pH = 9 used for CaCO3 precipitation (+45.7 mV)"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PEI coating"
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "crystallization with ZnO",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "Au/PEI",
+     "volume_mL": 2.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2.5 mL of 1 wt % Au/PEI"
+    },
+    {
+     "role": "metal salt",
+     "name": "zinc nitrate hexahydrate",
+     "volume_mL": null,
+     "concentration_mM": 1.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": 1.5,
+     "mass_mg": null,
+     "evidence": "aqueous solution of zinc nitrate hexahydrate (1.50 mmol)"
+    },
+    {
+     "role": "precipitant",
+     "name": "HMTA",
+     "volume_mL": 2.5,
+     "concentration_mM": 1.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": 1.5,
+     "mass_mg": null,
+     "evidence": "2.5 mL aqueous solution of HMTA (1.50 mmol)"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "placed in a preheated oil bath at 90 °C"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "The reaction was then allowed for 90 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "crystal",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 557,
+     "evidence": "The experimental extinction spectra of the Au/calcite crystals show that the Au plasmon peak is broadened and shifted to ≈557 nm"
+    }
+   },
+   "post_synthesis_modification": "ZnO coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The PMMA-PEI synthesis is a polymer-based nanoparticle, not a gold nanoparticle, and is excluded from the 'gold' syntheses. The Au/PEI–ZnO composite is a crystal with embedded Au/PEI nanoparticles. The Ag/PEI synthesis is a nanocluster, not a gold nanoparticle, and is excluded from the 'gold' syntheses.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

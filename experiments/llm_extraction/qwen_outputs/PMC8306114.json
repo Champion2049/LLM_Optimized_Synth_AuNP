@@ -1,0 +1,66 @@
+{
+ "doi": "10.3390/nano11071678",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Plasma jet reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 0.3,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "adding 300 μL of 10 mM HAuCl4 and 50 μL of 50 mM PEG to 4 mL of DI water."
+    },
+    {
+     "role": "stabilizer",
+     "name": "PEG",
+     "volume_mL": 0.05,
+     "concentration_mM": 25.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "adding 300 μL of 10 mM HAuCl4 and 50 μL of 50 mM PEG to 4 mL of DI water."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The HAuCl4–PEG solution was treated with the non-thermal plasma jet for 10 min with vigorous magnetic stirring"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "The HAuCl4–PEG solution was treated with the non-thermal plasma jet for 10 min with vigorous magnetic stirring"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 32.5,
+     "sd": 10.1,
+     "evidence": "The average particle diameter of Au@PEG NPs was calculated as 32.5 ± 10.1 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 530,
+     "evidence": "The plasma-treated HAuCl4–PEG solution exhibited an absorption peak at 530 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis uses a plasma jet for reduction, which is not a standard route. The PEG is used as a stabilizer. The particle size distribution includes a small fraction of non-spherical shapes (triangular and hexagonal).",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,266 @@
+{
+ "doi": "10.3390/nano10061025",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "two step seed-mediated approach",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mM HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mM NaBH4 reducing agent solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": 400.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.4 M CTAB surfactant"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "at room temperature"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "left undisturbed at room temperature until it stabilized"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 12.0,
+     "sd": null,
+     "evidence": "an average length x width of 38.5 nm × 12 nm for AuNRs"
+    },
+    "rod_length_nm": {
+     "value": 38.5,
+     "sd": null,
+     "evidence": "an average length x width of 38.5 nm × 12 nm for AuNRs"
+    },
+    "rod_width_nm": {
+     "value": 12.0,
+     "sd": null,
+     "evidence": "an average length x width of 38.5 nm × 12 nm for AuNRs"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 39.0,
+     "evidence": "the obtained values are 39 ± 0.3 mV for AuNRs"
+    },
+    "spr_nm": {
+     "value": 726.0,
+     "evidence": "the lLSPR bands with a maximum extinction located at 726 nm (red spectrum)"
+    }
+   },
+   "post_synthesis_modification": "CTAB coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth approach",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 1000.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 M HAuCl4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAC",
+     "volume_mL": null,
+     "concentration_mM": 250.0,
+     "concentration_pct_wv": 25.0,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "25 wt % CTAC solution"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": 50.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 mM NaBH4 as reducing agent"
+    },
+    {
+     "role": "pH",
+     "name": "HNO3",
+     "volume_mL": null,
+     "concentration_mM": 250.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.25 M HNO3"
+    },
+    {
+     "role": "stabilizer",
+     "name": "citric acid",
+     "volume_mL": null,
+     "concentration_mM": 1000.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 M citric acid"
+    }
+   ],
+   "temperature_C": {
+    "value": 80.0,
+    "evidence": "thermally treated at 80 °C"
+   },
+   "time_min": {
+    "value": 90.0,
+    "evidence": "for 60 to 90 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "other",
+    "tem_diameter_nm": {
+     "value": 23.0,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": {
+     "value": 68.0,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_width_nm": {
+     "value": 23.0,
+     "sd": null,
+     "evidence": null
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 27.0,
+     "evidence": "the obtained values are 27 ± 0.2 mV for AuBPs"
+    },
+    "spr_nm": {
+     "value": 753.0,
+     "evidence": "the lLSPR bands with a maximum extinction located at 753 nm (black spectrum)"
+    }
+   },
+   "post_synthesis_modification": "CTAB coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth approach",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 25.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "25 mM HAuCl4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": 45.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "45 mM CTAB stabilizing agent solution"
+    },
+    {
+     "role": "reducer",
+     "name": "HQL",
+     "volume_mL": null,
+     "concentration_mM": 400.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.4 M HQL as reducing agent"
+    },
+    {
+     "role": "other",
+     "name": "AgNO3",
+     "volume_mL": null,
+     "concentration_mM": 5.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mM AgNO3"
+    }
+   ],
+   "temperature_C": {
+    "value": 45.0,
+    "evidence": "left undisturbed at 45 °C"
+   },
+   "time_min": {
+    "value": 50.0,
+    "evidence": "for 50 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "other",
+    "tem_diameter_nm": {
+     "value": 23.0,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": {
+     "value": 68.0,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_width_nm": {
+     "value": 23.0,
+     "sd": null,
+     "evidence": null
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 27.0,
+     "evidence": "the obtained values are 27 ± 0.2 mV for AuBPs"
+    },
+    "spr_nm": {
+     "value": 753.0,
+     "evidence": "the lLSPR bands with a maximum extinction located at 753 nm (black spectrum)"
+    }
+   },
+   "post_synthesis_modification": "CTAB coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes two types of anisotropic gold nanoparticles (AuNRs and AuBPs) synthesized via seed-mediated growth methods. The AuNRs@720 and AuBPs@753 are synthesized in two steps. The AuBPs@753 synthesis includes a seed preparation step followed by a growth step. The AuNRs@720 synthesis is a single step. The AuBPs@753 growth step uses seeds from the same synthesis. The paper also mentions post-synthesis modifications such as CTAB and PSS coatings. The characterization methods include TEM, UV-Vis-NIR, zeta potential, and SERS. The AuNRs and AuBPs are immobilized on paper and used for sensing applications. The paper does not report drug loading or encapsulation efficiencies.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,113 @@
+{
+  "doi": "10.1021/acsomega.8b00538",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "catechol (pyrocatechol) reduction of HAuCl4 in DMA/water at 90 C",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5.5, "concentration_mM": 0.4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "The final concentrations were 0.4 mM for HAuCl4 and 2 mM for catechol."},
+        {"role": "reducer", "name": "catechol", "volume_mL": 4.5, "concentration_mM": 2, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "The final concentrations were 0.4 mM for HAuCl4 and 2 mM for catechol."}
+      ],
+      "temperature_C": {"value": 90, "evidence": "The mixture (5.5 mL) was magnetically stirred for 1 min at 90 °C, followed by the immediate addition of a catechol solution"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 550, "evidence": "as evidenced by the increased surface plasmon resonance (SPR) peak at 550 nm"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "catechol-grafted dextran as reducing and capping agent, high catechol concentration",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.5, "concentration_mM": 0.4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "The final concentrations were 0.4 mM for HAuCl4 and 2, 1, and 0.17 mM for the dextran-g-ct solutions."},
+        {"role": "reducer", "name": "dextran-g-ct (catechol-grafted dextran)", "volume_mL": 0.5, "concentration_mM": 2, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "The final concentrations were 0.4 mM for HAuCl4 and 2, 1, and 0.17 mM for the dextran-g-ct solutions."}
+      ],
+      "temperature_C": {"value": 90, "evidence": "The HAuCl4 solution (500 μL) was magnetically stirred for 1 min at 90 °C in an oil bath"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 7.2, "sd": 1.1, "evidence": "Spherical AuNPs with an average diameter of 7.2 ± 1.1 nm were synthesized at a high concentration of dextran-g-ct that contains 2 mM of catechol moiety"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "catechol-grafted dextran as reducing and capping agent, low catechol concentration giving nanodendrites",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.5, "concentration_mM": 0.4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "which were synthesized with 0.4 mM HAuCl4 and 0.17 mM catechol grafted on dextran-g-ct in an 85:15 (v/v) mixture of DMA and deionized water"},
+        {"role": "reducer", "name": "dextran-g-ct (catechol-grafted dextran)", "volume_mL": 0.5, "concentration_mM": 0.17, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "which were synthesized with 0.4 mM HAuCl4 and 0.17 mM catechol grafted on dextran-g-ct in an 85:15 (v/v) mixture of DMA and deionized water"}
+      ],
+      "temperature_C": {"value": 90, "evidence": "The HAuCl4 solution (500 μL) was magnetically stirred for 1 min at 90 °C in an oil bath"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "other",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S4",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "dextran-g-ct plus dopamine as reducing and capping agents giving AuNP clusters",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.5, "concentration_mM": 0.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "The solutions of HAuCl4 (0.8 mM), dopamine (4 mM), and dextran-g-ct (0.34 mM catechol) were prepared in an 85:15 (v/v) mixture of DMA and deionized water."},
+        {"role": "reducer", "name": "dopamine", "volume_mL": 0.5, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "The solutions of HAuCl4 (0.8 mM), dopamine (4 mM), and dextran-g-ct (0.34 mM catechol) were prepared in an 85:15 (v/v) mixture of DMA and deionized water."},
+        {"role": "reducer", "name": "dextran-g-ct (catechol-grafted dextran)", "volume_mL": 0.5, "concentration_mM": 0.34, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "The solutions of HAuCl4 (0.8 mM), dopamine (4 mM), and dextran-g-ct (0.34 mM catechol) were prepared in an 85:15 (v/v) mixture of DMA and deionized water."}
+      ],
+      "temperature_C": {"value": 90, "evidence": "The mixture was magnetically stirred for 10 min at 90 °C in the oil bath for reaction."},
+      "time_min": {"value": 10, "evidence": "The mixture was magnetically stirred for 10 min at 90 °C in the oil bath for reaction."},
+      "pH": null,
+      "product": {
+        "shape": "cluster",
+        "tem_diameter_nm": {"value": 66.7, "sd": 22.1, "evidence": "The clusters of small AuNPs were formed with an average size of 66.7 ± 22.1 nm (Figure S10)"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S1 recipe is the general pyrocatechol synthesis; the text gives outcomes in different solvents (~100 nm aggregates in water, polyhedral >250 nm after 30 min in DMA/water, ~2 nm in 85:15 DMA/water) without naming the exact catechol/condition for each, so no size is attached. S2 and S3 use dextran-g-ct at 2 and 0.17 mM catechol (a 1 mM variant exists, no outcome stated). The attachment of the 66.7 nm cluster size to the dextran-g-ct + dopamine recipe (S4) follows its position in the text; the 0.34 mM catechol dextran solution is mixed 1:1:1 by volume so final concentrations are lower than listed. Reaction time for S1-S3 not stated."
+}

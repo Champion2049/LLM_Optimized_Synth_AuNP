@@ -1,0 +1,151 @@
+{
+ "doi": "10.1039/c5tb01810b",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "synthesized by seeded growth",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "gold chloride trihydrate (HAuCl4·3H2O)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate tribasic dihydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "citrate stabilized gold nanoparticles"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "incubated for 30 min at room temperature"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "incubated for 30 min at room temperature"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 40,
+     "sd": 2.3,
+     "evidence": "spherical citrate stabilized gold nanoparticles with an average diameter of 40 ± 2.3 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 60,
+     "evidence": "total hydrodynamic diameter of about 60 nm"
+    },
+    "zeta_mV": {
+     "value": -29.1,
+     "evidence": "zeta potential measurements resulted in values of –29.1 mV for Au@citrate NPs"
+    },
+    "spr_nm": {
+     "value": 529,
+     "evidence": "LSPR band centered at 529 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG-SH coating, then INU-EDA coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "PEG-SH and INU-EDA coating",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "O-[2-(3-mercaptopropionylamino)ethyl]-O′-methylpolyethylene glycol",
+     "volume_mL": 0.381,
+     "concentration_mM": 0.0068,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "PEG-SH solution (381 μL, 6.8 × 10–6 M in Milli-Q H2O)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "INU-EDA",
+     "volume_mL": 0.9525,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 238.125,
+     "evidence": "INU-EDA copolymer (952.5 μL, 250 μg mL–1)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "incubated for 30 min at room temperature"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "incubated for 30 min at room temperature"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 40,
+     "sd": 2.3,
+     "evidence": "spherical citrate stabilized gold nanoparticles with an average diameter of 40 ± 2.3 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 60,
+     "evidence": "total hydrodynamic diameter of about 60 nm"
+    },
+    "zeta_mV": {
+     "value": 20.5,
+     "evidence": "zeta potential measurements resulted in values of +20.5 mV for Au@PEG-INU"
+    },
+    "spr_nm": {
+     "value": 529,
+     "evidence": "LSPR band centered at 529 nm"
+    }
+   },
+   "post_synthesis_modification": "doxorubicin loading"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 12,
+   "particle_size_nm": 60,
+   "surface_chemistry": "PEG-SH, then INU-EDA, then DOXO via hydrogen bonding and hydrophobic interactions",
+   "evidence": "The amount of doxorubicin loaded per unit mass of Au0, quantified by HPLC was 11.8 ± 1.2% (w/w)"
+  },
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S2",
+   "metric": "encapsulation_efficiency_pct",
+   "definition_given": null,
+   "value": 60,
+   "particle_size_nm": 60,
+   "surface_chemistry": "PEG-SH, then INU-EDA, then DOXO via hydrogen bonding and hydrophobic interactions",
+   "evidence": "an encapsulation efficacy of approximately 60%"
+  }
+ ],
+ "notes": "The drug loading was also measured by UV spectroscopy as 13% w/w with 66% encapsulation efficiency. The synthesis of INU-EDA is cited from a previous work.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

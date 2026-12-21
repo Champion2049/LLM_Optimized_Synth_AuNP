@@ -1,0 +1,39 @@
+{
+  "doi": "10.20517/evcna.2025.39",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "boiling HAuCl4 reduced with trisodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 20, "concentration_mM": 1, "evidence": "20 mL of 1 mM HAuCl4 solution was vigorously stirred at 80 °C until boiling"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 3, "concentration_pct_wv": 1, "evidence": "3 mL of 1% trisodium citrate solution was gently added"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "20 mL of 1 mM HAuCl4 solution was vigorously stirred at 80 °C until boiling"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 20, "evidence": "GNPs of ~20 nm in size were synthesized and confirmed by TEM"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 520, "evidence": "bare GNPs showed an absorption maximum at 520 nm"}
+      },
+      "post_synthesis_modification": "PEGylation (HS-PEG-OMe and HS-PEG-COOH) and cisplatin (CDDP) conjugation to give GNP-CDDP, loaded into EVs"
+    }
+  ],
+  "drug_loading": [
+    {
+      "drug": "cisplatin (CDDP)",
+      "carrier_synthesis_id": "S1",
+      "metric": "loading_efficiency_pct",
+      "definition_given": "% Conjugation or loading efficiency = (Initially added CDDP weight - weight of CDDP left in the supernatant) / Initial weight of CDDP added × 100",
+      "value": 50,
+      "particle_size_nm": 20,
+      "surface_chemistry": "HS-PEG-OMe and HS-PEG-COOH on citrate GNP, hydrated CDDP bound to the carboxyl groups; GNP-CDDP then loaded into extracellular vesicles",
+      "evidence": "The loading efficiency of GNP-CDDP on EVs was approximately 50% ± 17.5%, as determined by the OPDA assay."
+    }
+  ],
+  "notes": "The 50 percent loading efficiency is stated for loading GNP-CDDP onto EVs; the CDDP conjugation efficiency on GNPs is not given numerically in the text. Heating given as 80 C until boiling."
+}

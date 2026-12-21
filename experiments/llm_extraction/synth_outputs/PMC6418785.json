@@ -1,0 +1,35 @@
+{
+  "doi": "10.3390/polym9120716",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate added rapidly to boiling HAuCl4 (Turkevich method)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5.46, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "545 mL of water and 5.46 mL of HAuCl4 (0.05 M in water) were brought to the boil."},
+        {"role": "solvent", "name": "water", "volume_mL": 545, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "545 mL of water and 5.46 mL of HAuCl4 (0.05 M in water) were brought to the boil."},
+        {"role": "reducer", "name": "sodium citrate dihydrate", "volume_mL": 27.5, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "27.5 mL of a hot aqueous solution of sodium citrate dihydrate (1 wt %) were added rapidly under vigorous stirring"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "545 mL of water and 5.46 mL of HAuCl4 (0.05 M in water) were brought to the boil."},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 14.1, "sd": 1.2, "evidence": "According to TEM-analysis the AuNPs are spherical and monodisperse with a diameter of 14.1 ± 1.2 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "ligand exchange with thiol-terminated mannose glycomacromolecules (glyco-AuNPs)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Reaction time after citrate addition not stated ('after the reduction was completed'). Excerpt ends mid-sentence."
+}

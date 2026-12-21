@@ -1,0 +1,104 @@
+{
+ "doi": "10.3390/nano11040859",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "HAuCl4 boiled and reduced with sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 30,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 6,
+     "evidence": "6 mg of HAuCl4 is dissolved in 30 mL of dH2O and the solution is heated to 100 °C."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 3,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 30,
+     "evidence": "a solution of 3 mL of dH2O and 30 mg of sodium citrate is added"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "6 mg of HAuCl4 is dissolved in 30 mL of dH2O and the solution is heated to 100 °C."
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PEG-NH2 capping (PEG-capped GNPs, 15 nm) after removing citrate by membrane"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "NaBH4 reduction in presence of PEG-NH2 (Hussain method) for ~5 nm particles",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 20,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 4,
+     "evidence": "4 mg of HAuCl4 (0.5 mM) and 8 mg PEG-NH2 are placed in 20 mL dH2O."
+    },
+    {
+     "role": "stabilizer",
+     "name": "PEG-NH2",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 8,
+     "evidence": "4 mg of HAuCl4 (0.5 mM) and 8 mg PEG-NH2 are placed in 20 mL dH2O."
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 2,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 4,
+     "evidence": "4 mg of NaBH4 (50 mM) is placed in 2 mL of dH2O"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Particle sizes (15 nm, ~5 nm) appear only in section titles or as nominal sizes, no TEM measurement stated, so left null."
+}

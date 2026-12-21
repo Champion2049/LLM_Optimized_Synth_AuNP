@@ -1,0 +1,71 @@
+{
+ "doi": "10.1039/d3ra03186a",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of Au3+ with NaBH4 in the presence of APO fibrils",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.01,
+     "concentration_mM": 4.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "chloroauric acid (HAuCl4·3H2O, 4 mM) from Sigma Aldrich"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "reduced by NaBH4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "APO amyloid fibrils",
+     "volume_mL": 0.375,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "previously synthesized APO amyloid fibrils (375 μL, 0.1 wt%)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 15,
+    "evidence": "incubated with Au3+ ions for 15 min"
+   },
+   "pH": {
+    "value": 5,
+    "evidence": "1 M citrate pH 5 buffer"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5,
+     "sd": 2,
+     "evidence": "AuNPs (mean size value 5 nm± 2 nm)"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 530,
+     "evidence": "characteristic absorption wavelength at λ = 530 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves the use of APO amyloid fibrils as a template for AuNP growth. The AuNPs are formed by reduction of Au3+ with NaBH4 in the presence of the fibrils. The size of the AuNPs is reported as 5 ± 2 nm based on TEM. The SPR is at 530 nm. The synthesis is performed in different buffers (pH 6, pH 5 HEPES, and pH 5 citrate), but only the citrate buffer synthesis is detailed here.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

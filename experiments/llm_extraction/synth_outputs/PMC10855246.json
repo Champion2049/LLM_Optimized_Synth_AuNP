@@ -1,0 +1,22 @@
+{
+  "doi": "10.3390/ijms25031404",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich", "route_reason": "boiling HAuCl4 reduced with trisodium citrate", "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "trisodium citrate dihydrate", "volume_mL": 4, "concentration_mM": 26.2, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a solution of 26.2 mM trisodium citrate dihydrate (Na3C6H5O7·2H2O; molecular weight: 294.10) was prepared in distilled water"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 10, "concentration_mM": 2, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "chloroauric acid (HAuCl4, 2 mM) was dissolved in 10 mL of boiled distilled water, and 4 mL of the prepared trisodium citrate dihydrate solution was added to it"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "was boiled for 1.5 h"},
+      "time_min": {"value": 90, "evidence": "was boiled for 1.5 h"},
+      "pH": null,
+      "product": {"shape": "sphere", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 28.3, "evidence": "determined the average size of the nanoparticles to be 28.3 nm (Figure 1E)"},
+        "zeta_mV": {"value": -32.2, "evidence": "with a zeta potential of −32.2 mV (Figure 1F)"},
+        "spr_nm": {"value": 523, "evidence": "the surface plasmon resonance (SPR) peak was observed at 523 nm (Figure 1A)"}},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Spherical shape stated from TEM; 28.3 nm is DLS size. Reagent volume of citrate (4 mL of 26.2 mM) is given in the HAuCl4 sentence."
+}

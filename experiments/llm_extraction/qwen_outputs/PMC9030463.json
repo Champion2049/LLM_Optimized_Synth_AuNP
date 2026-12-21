@@ -1,0 +1,104 @@
+{
+ "doi": "10.1039/d1ra01093j",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "chemical reduction method with trisodium citrate as reducing agent and capping agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 20,
+     "concentration_mM": 1.0,
+     "evidence": "2 mL of trisodium citrate (1%) were added into the boiling gold chloride solution (20 mL, 1 mM)."
+    },
+    {
+     "role": "reducer",
+     "name": "Na3C6H5O7",
+     "volume_mL": 2,
+     "concentration_pct_wv": 1,
+     "evidence": "2 mL of trisodium citrate (1%) were added into the boiling gold chloride solution (20 mL, 1 mM)."
+    }
+   ],
+   "temperature_C": {
+    "boiling_or_reflux": true,
+    "evidence": "The colour of the solution turned from slightly yellow to a deep ruby red colour, approximately after 2 minutes, indicating the formation of AuNPs."
+   },
+   "time_min": {
+    "value": 2,
+    "evidence": "The colour of the solution turned from slightly yellow to a deep ruby red colour, approximately after 2 minutes, indicating the formation of AuNPs."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13.0,
+     "sd": 1.6,
+     "evidence": "TEM images of AuNPs showed that the majority of AuNPs were spherical in shape, with a mean size of 13.0 ± 1.6 nm and low polydispersity [Fig. 3(B)]."
+    },
+    "spr_nm": {
+     "value": 522,
+     "evidence": "The SPR peaks of AuNPs and PEGylated AuNPs were detected at 522 nm and 525.5 nm, respectively [Fig. 3(A)]."
+    }
+   },
+   "post_synthesis_modification": "PEGylation with HS-PEG-COOH"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "surface modification of AuNPs with HS-PEG-COOH via ligand exchange",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "HS-PEG-COOH",
+     "volume_mL": 1,
+     "concentration_mM": 1.0,
+     "evidence": "1 mL of 1 mM HS-PEG-COOH was added into 4 mL of the pristine AuNP colloid and incubated overnight at room temperature to allow for the ligand exchange to occur."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "1 mL of 1 mM HS-PEG-COOH was added into 4 mL of the pristine AuNP colloid and incubated overnight at room temperature to allow for the ligand exchange to occur."
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "1 mL of 1 mM HS-PEG-COOH was added into 4 mL of the pristine AuNP colloid and incubated overnight at room temperature to allow for the ligand exchange to occur."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 19.0,
+     "sd": 4.6,
+     "evidence": "The size of AuNPs increased from 13.0 ± 1.6 nm to 19.0 ± 4.6 nm after the modification with PEG, as in good agreement with the UV-Vis spectrometry characteristics might be from the agglomerates formation."
+    },
+    "hydrodynamic_nm": {
+     "value": 50.18,
+     "evidence": "The average hydrodynamic size of AuNPs and PEGylated AuNPs were 27.88 nm and 50.18 nm, respectively, and the PDI values were 0.408 and 0.521, respectively."
+    },
+    "spr_nm": {
+     "value": 525.5,
+     "evidence": "The SPR peaks of AuNPs and PEGylated AuNPs were detected at 522 nm and 525.5 nm, respectively [Fig. 3(A)]."
+    }
+   },
+   "post_synthesis_modification": "PEGylation with HS-PEG-COOH"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "5-FU",
+   "carrier_synthesis_id": "S2",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 50.18,
+   "surface_chemistry": "PEGylated AuNPs",
+   "evidence": "Direct loading of 5-FU onto the citrate-stabilized AuNPs surface is not possible because of the hydrophobic barrier posed by the citrate capping before hydrophilic 5-FU. Thus, the AuNPs surface needs to be modified for 5-FU functionalisation."
+  }
+ ],
+ "notes": "The PEGylation process caused an increase in particle size from 13.0 ± 1.6 nm to 19.0 ± 4.6 nm as measured by TEM. The hydrodynamic size increased to 50.18 nm as measured by DLS. The PDI increased from 0.408 to 0.521. The red shift in SPR peak from 522 nm to 525.5 nm is associated with the PEGylation. The PEGylation was performed via ligand exchange between citrate anions and thiolated PEG. The PEGylated AuNPs were used for 5-FU functionalisation, but no specific loading efficiency or content was reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

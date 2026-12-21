@@ -1,0 +1,104 @@
+{
+ "doi": "10.1021/acsomega.1c02143",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.414,
+     "concentration_mM": 1400,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.414 mL of 1.4 M HAuCl4 solution in 200 mL of water"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 4.04,
+     "concentration_mM": null,
+     "concentration_pct_wv": 10,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4.04 mL of 10% sodium citrate solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PEG7",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "PEG7 solution was then added to the GNP solution"
+    },
+    {
+     "role": "other",
+     "name": "EDC",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Excess N-ethyl-N'-(3-(dimethylamino)propyl) carbodiimide (EDC) was added to the solution"
+    },
+    {
+     "role": "other",
+     "name": "NHS",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Excess N-hydroxysuccinimide (NHS) (Thermo Fisher Scientific, Inc., Rockford, IL) was added to the solution"
+    },
+    {
+     "role": "other",
+     "name": "glucosamine hydrochloride",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 3,
+     "evidence": "d-(+)-glucosamine hydrochloride (3 mg; Sigma-Aldrich) was added"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "stirred in an oil bath on a hot plate until boiling"
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "The solution was stirred for 5 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": null,
+     "evidence": "displayed an average size of 20 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 525,
+     "evidence": "absorption peak at 525 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG7 coating, then glucose coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "PEG7 and glucose coatings are considered post-synthesis modifications. The synthesis includes multiple steps (citrate reduction, PEG7, and glucose coating). The size and SPR are reported after all modifications.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,83 @@
+{
+ "doi": "10.3390/ma18133003",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "green synthesis using L-ascorbic acid and PVP",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "poly(N-vinylpyrrolidone)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 10,
+     "amount_mmol": null,
+     "mass_mg": 1000,
+     "evidence": "dissolving 1 g of PVP into 10 g of distillate water"
+    },
+    {
+     "role": "gold",
+     "name": "tetrachloroauric acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 12.5,
+     "evidence": "dissolving 12.5 mg of tetrachloroauric acid in distilled water"
+    },
+    {
+     "role": "reducer",
+     "name": "L-ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a freshly aqueous solution of L-aa, as a reducing agent, was quickly injected"
+    },
+    {
+     "role": "support",
+     "name": "graphene oxide",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 40,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of aqueous solution of GO (40% in weight) was added"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "at room temperature (25 °C)"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "made to react for 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 11,
+     "sd": null,
+     "evidence": "the average size of the nanoparticles is 11 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 530,
+     "evidence": "λm shifts to higher wavelengths, from 530 nm to 590 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves varying the weight ratio of HAuCl4 to L-ascorbic acid, with eight different samples prepared. The text describes a shift in SPR from 530 nm to 590 nm as the weight ratio decreases. TEM analysis shows an average nanoparticle size of 11 nm with a narrow distribution. The PVP is used as a stabilizer but is not detectable in TEM images. The synthesis is green and uses L-ascorbic acid as a reducing agent.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

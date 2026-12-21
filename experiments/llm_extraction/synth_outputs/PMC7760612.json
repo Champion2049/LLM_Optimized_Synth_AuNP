@@ -1,0 +1,104 @@
+{
+  "doi": "10.3390/nano10122359",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "inverse Turkevich: HAuCl4 added to boiling citrate + PVA",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 0.6, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "DLS measurements of particles prepared with 0.6 mM Au and 3.6 mM Ct"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": null, "concentration_mM": 3.6, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "DLS measurements of particles prepared with 0.6 mM Au and 3.6 mM Ct"},
+        {"role": "stabilizer", "name": "PVA", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": 0.03, "amount_mmol": null, "mass_mg": null, "evidence": "particles were again prepared with 0.03% or 0% PVA"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "heated up to the boiling point with continuous magnetic stirring"},
+      "time_min": {"value": 25, "evidence": "Reactions were carried out for 25 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 9.34, "sd": 1.08, "evidence": "there was only a small change in mean size from 9.57 ± 1.10 to 9.34 ± 1.08 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 12.0, "evidence": "the number-weighted mean hydrodynamic diameter of the system with PVA was 12.0 ± 2.8 nm"},
+        "zeta_mV": {"value": -24.0, "evidence": "equaled −24.0 ± 7.5 mV and −44.1 ± 8.0 mV"},
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "inverse Turkevich without PVA (same Au and citrate)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 0.6, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "DLS measurements of particles prepared with 0.6 mM Au and 3.6 mM Ct"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": null, "concentration_mM": 3.6, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "DLS measurements of particles prepared with 0.6 mM Au and 3.6 mM Ct"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "heated up to the boiling point with continuous magnetic stirring"},
+      "time_min": {"value": 25, "evidence": "Reactions were carried out for 25 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 9.57, "sd": 1.10, "evidence": "there was only a small change in mean size from 9.57 ± 1.10 to 9.34 ± 1.08 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 8.9, "evidence": "compared to the 8.9 ± 1.9 nm for the system without PVA"},
+        "zeta_mV": {"value": -44.1, "evidence": "equaled −24.0 ± 7.5 mV and −44.1 ± 8.0 mV"},
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "inverse Turkevich, 5 mM Au, 0.5% PVA, Ct/Au = 3",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "the concentration of tetrachloroauric acid and PVA were kept fixed at 5 mM and 0.5% (wt%)"},
+        {"role": "stabilizer", "name": "PVA", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": 0.5, "amount_mmol": null, "mass_mg": null, "evidence": "the concentration of tetrachloroauric acid and PVA were kept fixed at 5 mM and 0.5% (wt%)"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "heated up to the boiling point with continuous magnetic stirring"},
+      "time_min": {"value": 25, "evidence": "Reactions were carried out for 25 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 11.13, "sd": 1.13, "evidence": "Upon increasing Ct/Au to 3 (Figure 4b), monodisperse GNPs were synthesized with a mean diameter of 11.13 ± 1.13 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S4",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "inverse Turkevich, 5 mM Au, 0.5% PVA, Ct/Au = 15",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "the concentration of tetrachloroauric acid and PVA were kept fixed at 5 mM and 0.5% (wt%)"},
+        {"role": "stabilizer", "name": "PVA", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": 0.5, "amount_mmol": null, "mass_mg": null, "evidence": "the concentration of tetrachloroauric acid and PVA were kept fixed at 5 mM and 0.5% (wt%)"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "heated up to the boiling point with continuous magnetic stirring"},
+      "time_min": {"value": 25, "evidence": "Reactions were carried out for 25 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 7.79, "sd": 1.20, "evidence": "the mean diameter decreased from 11.13 ± 1.13 nm to 7.79 ± 1.20 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "One synthesis per sample where the text gives a size. S3 and S4 differ only in citrate (Ct/Au 3 vs 15); the text does not give their citrate concentrations directly (series varies citrate 5 to 90 mM), so citrate left out. Ct/Au = 1 gave two populations (9.10 and 24.00 nm), not recorded. Heating before adding gold: 15 min boiling of citrate+PVA."
+}

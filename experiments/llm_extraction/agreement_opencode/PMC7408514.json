@@ -1,0 +1,179 @@
+{
+  "doi": "10.3390/nano10071251",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "photochemical reduction of Au(Me2S)Cl inside PNIPAm microgels",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "Au(Me2S)Cl",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": 0.00168,
+          "mass_mg": 5.0,
+          "evidence": "Au(Me2S)Cl (5.0 mg, 1.68 µmol) is directly added to the PNIPAm microgel solution"
+        },
+        {
+          "role": "stabilizer",
+          "name": "PNIPAm microgel (co-allylamine or co-acrylic acid)",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": 0.2,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "a particular weight percent concentration of PNIPAm solution (2.0% w/v) is initially diluted to 0.2% w/v with ultrapure water"
+        },
+        {
+          "role": "solvent",
+          "name": "ultrapure water",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "diluted to 0.2% w/v with ultrapure water"
+        }
+      ],
+      "temperature_C": {
+        "value": 22,
+        "evidence": "The temperature of the photochemistry chamber is maintained at 22 °C during the entire course of irradiation."
+      },
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "photoirradiation or heating of Au(Me2S)Cl in polymer/stabilizer media",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "Au(Me2S)Cl",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": 0.00168,
+          "mass_mg": 5.0,
+          "evidence": "Au(Me2S)Cl (5.0 mg, 1.68 µmol), is added to each of the abovementioned media"
+        },
+        {
+          "role": "stabilizer",
+          "name": "stabilizing media (alginic acid, chitosan, poly(acrylic acid), poly (vinyl alcohol), hydroxypropyl cellulose, sodium dodecyl sulfate, or bovine serum albumin)",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": 1.0,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "1.0% w/v of a stabilizing media (alginic acid, chitosan, poly(acrylic acid), poly (vinyl alcohol), hydroxypropyl cellulose, sodium dodecyl sulfate, and bovine serum albumin) is dissolved in ultrapure water and homogenized for 10 min."
+        },
+        {
+          "role": "solvent",
+          "name": "ultrapure water",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "is dissolved in ultrapure water and homogenized for 10 min"
+        }
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "photochemical or thermal reduction of Au(Me2S)Cl in PNIPAm-co-allylamine microgel at pH 4",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "Au(Me2S)Cl",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "Au(Me2S)Cl (3.0–9.0 mg, 1.02–3.02 µmol) was then added to the PNIPAm microgel solution"
+        },
+        {
+          "role": "stabilizer",
+          "name": "PNIPAm-co-allylamine microgel",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": 0.5,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "a particular weight percent concentration of the PNIPAm-co-allylamine solution (2.0% w/v) was initially diluted to 0.5% w/v with ultrapure water"
+        },
+        {
+          "role": "solvent",
+          "name": "ultrapure water",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "diluted to 0.5% w/v with ultrapure water"
+        },
+        {
+          "role": "pH",
+          "name": "acetic acid",
+          "volume_mL": 0.5,
+          "concentration_mM": 100,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "The pH of the diluted microgel solution was adjusted to 4.0 by the dropwise addition of 0.1 M acetic acid (0.5 mL)."
+        }
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": {
+        "value": 4.0,
+        "evidence": "The pH of the diluted microgel solution was adjusted to 4.0 by the dropwise addition of 0.1 M acetic acid (0.5 mL)."
+      },
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Omitted non-gold-particle preparations: synthesis of the molecular Au(I) precursor Au(Me2S)Cl from a gold coin (Section 2.2) and synthesis of PNIPAm microgel carrier particles (Section 2.3), which contain no gold. S1: reaction time is a range across conditions ('the total reaction time varied from 30 to 180 min'), so time_min is null; two microgel variants (co-allylamine or co-acrylic acid) share the recipe; irradiation with a medium-pressure mercury lamp; no TEM/DLS sizes stated in the excerpt. S2: seven alternative stabilizing media were tested individually; some samples were photoirradiated (temperature not stated) and some heated at 37 °C, so temperature_C is null; reaction time varied by stabilizer and reactions were stopped at absorbance 1.0–1.5, so time_min is null; 10 min homogenization is premixing. S3: Au(Me2S)Cl amount is a range (3.0–9.0 mg, 1.02–3.02 µmol) so mass_mg/amount_mmol are null; preparation has two variants: photoirradiated at 0–5 °C, or thermolysis at 37 °C for 10–15 min then held at 0–5 °C, total reaction time 45–90 min, so temperature_C and time_min are null; product is described only as anisotropic NIR-absorbing AuNPs (NIRAuNM), shape not named."
+}

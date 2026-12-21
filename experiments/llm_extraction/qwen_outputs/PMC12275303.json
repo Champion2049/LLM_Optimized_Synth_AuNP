@@ -1,0 +1,96 @@
+{
+ "doi": "10.1186/s12866-025-03859-y",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "uses NaBH4 as reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4.3H2O",
+     "volume_mL": 100,
+     "concentration_mM": 0.3,
+     "evidence": "To a mixture of gold chloride HAuCl4.3H2O (3 × 10− 4 M) and 10 mL of extracted lemon juice in 100 mL distilled water"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": 0.6,
+     "evidence": "NaBH4 (6 × 10− 4 M) was added dropwise under vigorous stirring at room temperature"
+    },
+    {
+     "role": "reducer",
+     "name": "lemon juice",
+     "volume_mL": 10,
+     "evidence": "10 mL of extracted lemon juice in 100 mL distilled water"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "under vigorous stirring at room temperature"
+   },
+   "time_min": {
+    "value": 35,
+    "evidence": "The color of the solution turns from yellow to reddish brown after 5 min.from the addition of NaBH4 with formation of a precipitate (Fig. 1). The stirring was continued for an additional 30 min to complete the reduction of HAuCl4 to Au NPs."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 40,
+     "evidence": "A representative TEM image of the Au NPs revealed spherical-like particles, with the average particle size measured to be approximately 40 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "composite synthesis",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "matrix",
+     "name": "DAC-CTI",
+     "volume_mL": null,
+     "evidence": "A mixture of Au NPs (0.1 g) and DAC-CTI Schiff base (1.0 g) in 30 mL of DMF was blended and stirred at 70 °C for 18 h."
+    }
+   ],
+   "temperature_C": {
+    "value": 70,
+    "evidence": "stirred at 70 °C for 18 h"
+   },
+   "time_min": {
+    "value": 1080,
+    "evidence": "stirred at 70 °C for 18 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "quasi-spherical",
+    "tem_diameter_nm": {
+     "value": 37.4,
+     "evidence": "The average particle size of the deposited Au NPs, as ascertained from the particle size distribution curve, was approximately 37.4 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of DAC-CTI/Au NPs composite and its characterization, but no drug loading data is provided.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

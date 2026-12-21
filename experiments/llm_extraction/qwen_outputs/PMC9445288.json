@@ -1,0 +1,69 @@
+{
+ "doi": "10.1016/j.heliyon.2022.e10409",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4 · 3H2O",
+     "volume_mL": 100,
+     "concentration_mM": 0.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.2 mM concentration of gold source was used in the entire experiments."
+    },
+    {
+     "role": "reducer",
+     "name": "A. calcarata root extract",
+     "volume_mL": 0.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "In every 100 ml of gold source was used for various volume of extract like 0.5, 0.75, 1 ml of A. calcarata root extract."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The formation of nanoparticles ended up within 25 h at room temperature."
+   },
+   "time_min": {
+    "value": 1500,
+    "evidence": "The formation of nanoparticles ended up within 25 h at room temperature."
+   },
+   "pH": {
+    "value": 7,
+    "evidence": "The pH value of the reaction solution is 7 < 9, it varies with reaction time."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 22.5,
+     "sd": 2.5,
+     "evidence": "High resolution TEM images show that the synthesised AuNPs are narrow size distributed with spherical shape (varies from 20 to 25 nm)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -35,
+     "evidence": "From the Zeta potential profile (Figure 7) the measured potential value is -35 mV and hence the prepared gold nanoparticles have high degrees of stability."
+    },
+    "spr_nm": {
+     "value": 521,
+     "evidence": "The surface plasmon resonance band obtained at 529, 521, 512 nm for different quantity of extract used to synthesis 0.5, 0.75, 1 ml respectively."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis uses varying volumes of A. calcarata root extract (0.5, 0.75, 1 ml) with the same gold concentration. The TEM diameter is an average from a range (20 to 25 nm). The SPR values vary with extract volume. The pH is given as a range (7 < 9) but the value 7 is used as the lower bound.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

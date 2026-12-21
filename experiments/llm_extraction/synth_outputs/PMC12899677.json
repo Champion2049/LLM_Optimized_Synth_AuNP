@@ -1,0 +1,62 @@
+{
+  "doi": "10.3390/nano16030217",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB-capped NaBH4 seed solution for rod growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 0.5, "evidence": "HAuCl4 3H2O (5 mL, 5 × 10−4 M)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "evidence": "CTAB (5 mL, 0.2 M) water solutions were mixed"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "evidence": "NaBH4 water solution (0.6 mL, 10−2 M)"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 20, "evidence": "to obtain the seed solution in 20 min"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB, AgNO3, ascorbic acid growth on seed solution",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "evidence": "CTAB solution (5 mL, 0.2 M), HAuCl4∙3H2O solution (5 mL, 10−3 M)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 1, "evidence": "HAuCl4∙3H2O solution (5 mL, 10−3 M)"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.2, "concentration_mM": 4, "evidence": "AgNO3 solution (0.2 mL, 4 × 10−3 M)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.07, "concentration_mM": 78, "evidence": "ascorbic acid solution (0.07 mL, 0.078 M)"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.024, "evidence": "followed by 0.024 mL of a seed solution"}
+      ],
+      "temperature_C": {"value": 25, "evidence": "The product is left at room temperature (25° C) for 24 h"},
+      "time_min": {"value": 1440, "evidence": "The product is left at room temperature (25° C) for 24 h"},
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 60, "sd": 15, "evidence": "longitudinal side, 60 ± 15 nm"},
+        "rod_width_nm": {"value": 20, "sd": 5, "evidence": "transversal side, 20 ± 5 nm"},
+        "hydrodynamic_nm": null,
+        "zeta_mV": {"value": 46, "sd": 4, "evidence": "ζ potential: 46 ± 4 mV"},
+        "spr_nm": {"value": 740, "evidence": "L-SPR, 740 nm"}
+      },
+      "post_synthesis_modification": "Mixed with [Cu(PTA)4]BF4 (Au/Cu = 6/1 w/w) to give AuNR-Cu(I) conjugate"
+    }
+  ],
+  "drug_loading": [
+    {
+      "drug": "[Cu(PTA)4]BF4 copper(I) complex",
+      "carrier_synthesis_id": "S2",
+      "metric": "loading_efficiency_pct",
+      "definition_given": null,
+      "value": 50,
+      "particle_size_nm": null,
+      "surface_chemistry": "CTAB-stabilized gold nanorods mixed with the Cu(I) complex in water, Au/Cu = 6/1 w/w",
+      "evidence": "the best result was obtained from the ratio Cu(I)/Au = 1/6, reaching an η (%) of 50 ± 7%"
+    }
+  ],
+  "notes": "Variants AuNRs-1 and AuNRs-2 use 140 and 175 µL of 0.078 M ascorbic acid with aspect ratios 2.5 and 3.8, but no sizes are given for them, so they were not split out. Main characterization (20 x 60 nm rods) is for the standard recipe. Loading efficiency is calculated from calibration curves with no formula given."
+}

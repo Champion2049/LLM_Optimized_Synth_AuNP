@@ -1,0 +1,66 @@
+{
+ "doi": "10.2147/ijn.s94064",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "aqueous reduction of HAuCl4 with trisodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4:3H2O",
+     "volume_mL": 100,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of 1 mM HAuCl4:3H2O was boiled"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 10,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a solution of 38.8 mM sodium citrate (10 mL) was quickly added"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "100 mL of 1 mM HAuCl4:3H2O was boiled"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12,
+     "sd": null,
+     "evidence": "bare GNPs have a physical diameter of ~12 nm as measured by TEM"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 17,
+     "evidence": "while a hydrodynamic diameter of 17 nm is observed on DLS"
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes a synthesis of citrate-capped spherical GNPs using the Turkevich method. The particle size was measured by TEM and DLS. The DLS measurement includes the surface coating, while the TEM measurement refers to the core diameter. The paper also mentions drug conjugation and characterization techniques, but no specific drug loading data was provided.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

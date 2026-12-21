@@ -1,0 +1,131 @@
+{
+ "doi": "10.1038/s41598-025-29820-7",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "reduction of HAuCl4 by sodium citrate in aqueous solution",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 10,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A 10 mL aqueous solution of 1 mM HAuCl4 was prepared by dissolving an appropriate amount of HAuCl4·3H2O in deionized water."
+    },
+    {
+     "role": "reducer",
+     "name": "Na3C6H5O7·2H2O",
+     "volume_mL": 1,
+     "concentration_mM": 400.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of a 0.04 M sodium citrate solution was rapidly added to the boiling HAuCl4 solution."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "The gold precursor solution was heated to boiling under vigorous stirring using a magnetic stirrer and a hot plate."
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "The reaction was allowed to proceed for 10–15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 57,
+     "sd": null,
+     "evidence": "These surface plasmon bands correspond to size of the gold nanoparticles about 57 and 74 nm for the AuNPs and AuNPs@BSA, respectively23."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 50.8,
+     "evidence": "The results revealed that the average hydrodynamic diameter of the AuNPs was 50.8 ± 9.1 nm"
+    },
+    "zeta_mV": {
+     "value": -71.2,
+     "evidence": "The AuNPs prior to ligand exchange exhibited a highly negative zeta potential of − 71.2 mV"
+    },
+    "spr_nm": {
+     "value": 535,
+     "evidence": "The results indicate that the AuNPs and AuNPs@BSA colloid have absorption maximum at approximately 535 and 545 nm, respectively."
+    }
+   },
+   "post_synthesis_modification": "BSA coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "BSA coating of AuNPs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "BSA",
+     "volume_mL": 5,
+     "concentration_pct_wv": 1.0,
+     "concentration_mM": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "aqueous solution of BSA (1% w/w)"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the pH was adjusted 11–12 with sodium hydroxide (2 M)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 15,
+    "evidence": "The obtained mixture was strongly stirred for 15–20 min"
+   },
+   "pH": {
+    "value": 11.5,
+    "evidence": "the pH was adjusted 11–12 with sodium hydroxide (2 M)"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 74,
+     "sd": null,
+     "evidence": "These surface plasmon bands correspond to size of the gold nanoparticles about 57 and 74 nm for the AuNPs and AuNPs@BSA, respectively23."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 77.3,
+     "evidence": "the AuNPs@BSA exhibited a slightly larger size of 77.3 ± 13.4 nm"
+    },
+    "zeta_mV": {
+     "value": -7.0,
+     "evidence": "Following BSA conjugation (AuNPs@BSA), the zeta potential shifted significantly to − 7.0 mV"
+    },
+    "spr_nm": {
+     "value": 545,
+     "evidence": "The results indicate that the AuNPs and AuNPs@BSA colloid have absorption maximum at approximately 535 and 545 nm, respectively."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper does not report drug loading data. The BSA coating is considered a post-synthesis modification of the AuNPs. The AuNPs@BSA is a separate synthesis step using the AuNPs from S1 as a seed.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

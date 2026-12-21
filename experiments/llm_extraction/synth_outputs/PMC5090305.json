@@ -1,0 +1,31 @@
+{
+  "doi": "10.1088/1468-6996/14/6/065004",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "BSA-mediated reduction of HAuCl4 in water at 80 C",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 0.25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a solution of chloroauric acid (final concentration of 0.25 mM), BSA (at the appropriate concentration) and water was prepared"},
+        {"role": "stabilizer", "name": "BSA", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "BSA (at the appropriate concentration)"}
+      ],
+      "temperature_C": {"value": 80, "evidence": "the mixture was heated for 4 h at 80 °C"},
+      "time_min": {"value": 240, "evidence": "the mixture was heated for 4 h at 80 °C"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 50, "sd": null, "evidence": "First, the TEM images indicate that the NPs are roughly 50 nm in diameter."},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 20, "evidence": "For Au/BSA of below 94, the DLS data indicate an average NP diameter of roughly 20 nm."},
+        "zeta_mV": null,
+        "spr_nm": {"value": 535, "evidence": "At Au/BSA of below 122.6, the absorbance maximum is steady at around 535 nm."}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Au/BSA ratio varied from 18 to 160; BSA concentrations are not given and results depend on the ratio (fibres form at high ratios), so one synthesis is recorded. The 50 nm TEM size is stated by the authors but they say it is more likely about 10 nm (core) in line with DLS and prior reports; treat the TEM value as doubtful. DLS 20 nm and 535 nm apply to ratios below 94 and 122.6 respectively."
+}

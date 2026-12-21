@@ -1,0 +1,90 @@
+{
+ "doi": "10.3390/polym14030406",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of HAuCl4 with NaBH4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AuNPs with an average particle size of about 8 nm were prepared by the method of reducing HAuCl4·3H2O with NaBH4."
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AuNPs with an average particle size of about 8 nm were prepared by the method of reducing HAuCl4·3H2O with NaBH4."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "AuNPs with an average particle size of about 8 nm were prepared by the method of reducing HAuCl4·3H2O with NaBH4."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "AuNPs with an average particle size of about 8 nm were prepared by the method of reducing HAuCl4·3H2O with NaBH4."
+   },
+   "pH": {
+    "value": null,
+    "evidence": "AuNPs with an average particle size of about 8 nm were prepared by the method of reducing HAuCl4·3H2O with NaBH4."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 8,
+     "sd": 0.5,
+     "evidence": "The TEM image of PLENB3-SH@Au (Figure 6E) shows that Au NPs loaded on the PLENB3-SH micelles, and the size of PLENB3-SH@Au aggregates were about 105 ± 5 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 105,
+     "evidence": "The TEM image of PLENB3-SH@Au (Figure 6E) shows that Au NPs loaded on the PLENB3-SH micelles, and the size of PLENB3-SH@Au aggregates were about 105 ± 5 nm."
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 510,
+     "evidence": "The absorption peak of Au NPs was located at 510 nm."
+    }
+   },
+   "post_synthesis_modification": "coated with PLENB3-SH"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": null,
+   "metric": "loading_content_pct",
+   "definition_given": "(1)DLC%=Weight of drug in micelleWeight of copolymer×100%",
+   "value": null,
+   "particle_size_nm": null,
+   "surface_chemistry": null,
+   "evidence": "As for as the data of drug loading (DLC) and encapsulation efficiency (EE), they were defined and calculated according to the follow formula [37]:(1)DLC%=Weight of drug in micelleWeight of copolymer×100% (2)EE%=Weight of drug in micelleWeight of drug in feeding×100%"
+  },
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": null,
+   "metric": "encapsulation_efficiency_pct",
+   "definition_given": "(2)EE%=Weight of drug in micelleWeight of drug in feeding×100%",
+   "value": null,
+   "particle_size_nm": null,
+   "surface_chemistry": null,
+   "evidence": "As for as the data of drug loading (DLC) and encapsulation efficiency (EE), they were defined and calculated according to the follow formula [37]:(1)DLC%=Weight of drug in micelleWeight of copolymer×100% (2)EE%=Weight of drug in micelleWeight of drug in feeding×100%"
+  }
+ ],
+ "notes": "The synthesis of AuNPs is described as being prepared by the method of reducing HAuCl4·3H2O with NaBH4, but the exact concentrations and volumes of reagents are not provided. The particle size of 8 nm is derived from TEM characterization. The post-synthesis modification involves coating with PLENB3-SH. Drug loading calculations are defined but not quantified in the text.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

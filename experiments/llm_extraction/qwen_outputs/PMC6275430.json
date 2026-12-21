@@ -1,0 +1,128 @@
+{
+ "doi": "10.22074/cellj.2019.5691",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method with CTAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 0.25,
+     "concentration_mM": 10,
+     "evidence": "HAuCl4·3H2O (250 µL, 0.01 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "evidence": "ice-cold NaBH4 solution (600 µL, 0.01M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 7.5,
+     "concentration_mM": 95,
+     "evidence": "CTAB (7. 5 mL, 0.095 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "kept undisturbed at room temperature"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "kept undisturbed at room temperature for a minimum of 2 hours"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5.55,
+     "sd": 1.56,
+     "evidence": "An average diameter of 5.55 ± 1.56 nm was determined from the statistical analysis of the TEM images"
+    }
+   }
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method with CTAB",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 0.4,
+     "concentration_mM": 10,
+     "evidence": "HAuCl4·3H2O (400 µL, 0.01 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 9.5,
+     "concentration_mM": 95,
+     "evidence": "CTAB (9. 5 mL, 0.095 M)"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.06,
+     "concentration_mM": 10,
+     "evidence": "AgNO3 (60 µL, 0.01 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.064,
+     "concentration_mM": 100,
+     "evidence": "ascorbic acid (64 µL 0.10 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "kept undisturbed at room temperature"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "It takes several hours for termination of the reaction and formation of rod-shaped nanostructures"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 5.55,
+     "sd": 1.56,
+     "evidence": "An average diameter of 5.55 ± 1.56 nm was determined from the statistical analysis of the TEM images"
+    },
+    "rod_length_nm": {
+     "value": 20.43,
+     "sd": 2.18,
+     "evidence": "The size of the nanostructures was 20.43 ± 2.18 nm in length and 5.55 ± 1.56 nm in width"
+    },
+    "spr_nm": {
+     "value": 798,
+     "evidence": "appearance of a strong longitudinal surface plasmon resonance (LSPR) band around 798 nm"
+    }
+   },
+   "post_synthesis_modification": "silica coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "folic acid",
+   "carrier_synthesis_id": "S2",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 20.43,
+   "surface_chemistry": "silica-coated GNRs",
+   "evidence": "interaction of silica coated GNRs with folate shows a decreased intensity of both transverse and LSPR absorption bands, representing physisorption of folate onto the matrix of silica coated GNRs"
+  }
+ ],
+ "notes": "The silica coating thickness is reported as 2.56 ± 0.62 nm. The toxicity of F-Si-GNRs was tested on EL4s and SSCs with various concentrations and incubation times.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,67 @@
+{
+ "doi": "10.1186/s12934-023-02063-9",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 ml of 0.5 mM HAuCl4 solution was prepared in a beaker"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 5,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 ml of 38.8 mM trisodium citrate solution was added to the beaker"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "boiled on a magnetic stirrer until it was fully dissolved and the solution started to steam"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "After reacting for 10 min at boiling temperatures"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 19.79,
+     "sd": 5.41,
+     "evidence": "The particle distribution analysis determined the average size of the synthesized AuNPs to be 19.79 nm with a StDev of 5.41 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 521,
+     "evidence": "Figure 1A shows the 521 nm narrow surface plasmon resonance (SPR) peak"
+    }
+   },
+   "post_synthesis_modification": "thiolated oligonucleotides"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis was performed using the Turkevich method with HAuCl4 and trisodium citrate. The AuNPs were characterized by TEM and UV-vis spectroscopy. The SPR peak was observed at 521 nm, and the average size was 19.79 nm with a standard deviation of 5.41 nm. The post-synthesis modification involved thiolated oligonucleotides.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

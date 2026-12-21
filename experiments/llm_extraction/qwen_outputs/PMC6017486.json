@@ -1,0 +1,63 @@
+{
+ "doi": "10.3390/molecules23020338",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.55,
+     "concentration_mM": null,
+     "concentration_pct_wv": 4,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.55 mL of 4% HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": 132,
+     "evidence": "0.132 g of sodium citrate (10 mg/mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "triple distilled water, which had been heated to the boiling point"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "the mixture was boiled for 10 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 18,
+     "sd": null,
+     "evidence": "The average diameter of AuNPs was found to be approximately 18 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 523.6,
+     "evidence": "a bathochromic shift in the peak from 523.6 to 529.3 nm"
+    }
+   },
+   "post_synthesis_modification": "anti-SSd MAb conjugation"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "AuNPs were conjugated with anti-SSd MAbs, but no drug loading metrics were reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

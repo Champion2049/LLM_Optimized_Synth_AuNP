@@ -1,0 +1,33 @@
+{
+  "doi": "10.3390/ijms20071731",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "boiling HAuCl4 reduced with trisodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 100, "concentration_mM": null, "concentration_pct_wv": 0.01, "amount_mmol": null, "mass_mg": null,
+         "evidence": "a 100 mL of 0.01% HAuCl4 solution was heated for boiling"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 0.5, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "then 0.5 mL of 1% of Na3C6H5O7 solution was added"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "a 100 mL of 0.01% HAuCl4 solution was heated for boiling"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 50, "sd": null, "evidence": "the average diameter of as-synthesized AuNPs was about 50 nm in the red-cycle area"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Boiling time varied (10, 15, 20, 25, 30 min) so time_min left null; the 50 nm TEM size is attached to this recipe in general (Fig 1 TEM). Heating time series and citrate-amount series not given as separate recipes with separate sizes."
+}

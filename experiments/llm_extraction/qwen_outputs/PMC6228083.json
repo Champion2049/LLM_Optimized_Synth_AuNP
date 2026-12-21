@@ -1,0 +1,82 @@
+{
+ "doi": "10.2147/ijn.s171804",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method with CTAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.1,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 µL of 0.01 M HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.5,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "500 µL of 0.01 M NaBH4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 8,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "CTAB solution (8.0 mL, 0.05 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "kept at 25°C for 2 hours"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "kept at 25°C for 2 hours"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 10.18,
+     "sd": null,
+     "evidence": "mean length of 39.2 nm and their average aspect ratio was approximately 3.85"
+    },
+    "rod_length_nm": {
+     "value": 39.2,
+     "evidence": "mean length of 39.2 nm"
+    },
+    "rod_width_nm": {
+     "value": 10.18,
+     "evidence": "average aspect ratio was approximately 3.85"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 38.8,
+     "evidence": "zeta-potential of the Au NRs is 38.8 mV in the CTAB solution"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "two peaks centered at 520/785 nm"
+    }
+   },
+   "post_synthesis_modification": "HOOC-mPEG-SH coating, then 4-Amino-TEMPO via EDC/NHS"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of Au NRs is described in detail. The seed solution is prepared separately and then added to the growth solution. The final Au NRs are modified with HOOC-mPEG-SH and 4-Amino-TEMPO. The zeta potential changes are noted during the modification process.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

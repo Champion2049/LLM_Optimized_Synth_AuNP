@@ -1,0 +1,22 @@
+{"doi":"10.2147/ijn.s641926","syntheses":[
+{"id":"S1","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB-capped NaBH4 seed for rod growth","uses_seed_from":null,
+"reagents":[
+{"role":"gold","name":"HAuCl4","volume_mL":5,"concentration_mM":0.5,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"mixing 5 mL HAuCl4 solution (0.5 mM) with 5 mL CTAB solution (0.2 M)"},
+{"role":"surfactant","name":"CTAB","volume_mL":5,"concentration_mM":200,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"mixing 5 mL HAuCl4 solution (0.5 mM) with 5 mL CTAB solution (0.2 M)"},
+{"role":"reducer","name":"NaBH4","volume_mL":0.6,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"rapid addition of 0.6 mL freshly prepared NaBH4 under vigorous stirring for 2 min"}],
+"temperature_C":null,"time_min":null,"pH":null,
+"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":null},
+{"id":"S2","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB/AgNO3/ascorbic acid growth of gold nanorods from seeds","uses_seed_from":"S1",
+"reagents":[
+{"role":"gold","name":"HAuCl4","volume_mL":5,"concentration_mM":1,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"5 mL CTAB solution (0.2 M) and 5 mL HAuCl4 solution (1 mM)"},
+{"role":"surfactant","name":"CTAB","volume_mL":5,"concentration_mM":200,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"5 mL CTAB solution (0.2 M) and 5 mL HAuCl4 solution (1 mM)"},
+{"role":"shape_director","name":"AgNO3","volume_mL":0.2,"concentration_mM":4,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"0.2 mL AgNO3 solution (4 mM)"},
+{"role":"reducer","name":"ascorbic acid","volume_mL":0.07,"concentration_mM":100,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"0.07 mL ascorbic acid solution (0.1 M)"},
+{"role":"seed","name":"seed solution","volume_mL":0.048,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"0.048 mL of the seed solution was added"}],
+"temperature_C":{"value":30,"evidence":"incubated in a water bath at 30 °C for 12 h"},
+"time_min":{"value":720,"evidence":"incubated in a water bath at 30 °C for 12 h"},"pH":null,
+"product":{"shape":"rod","tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":"PVP ligand exchange; then ZIF-8 encapsulation with alpha-mangostin and FA-PEG coating"}],
+"drug_loading":[{"drug":"alpha-mangostin","carrier_synthesis_id":"S2","metric":"loading_content_pct","definition_given":null,"value":21.89,"particle_size_nm":null,"surface_chemistry":"PVP-AuNR in ZIF-8, FA-PEG coating","evidence":"drug loading capacity of 21.89 ± 0.02%"}],
+"notes":"No particle sizes given in the excerpt. Entrapment efficiency only stated as above 80%."}

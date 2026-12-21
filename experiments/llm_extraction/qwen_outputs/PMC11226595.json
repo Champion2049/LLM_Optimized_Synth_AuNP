@@ -1,0 +1,63 @@
+{
+ "doi": "10.1038/s41598-024-65971-9",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 500,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Stock solutions of 50 mM HAuCl4 and 38.7 mM of sodium citrate were prepared in MilliQ water. 500 µL of the gold solution was added to 125 mL MilliQ water and vigorously stirred and heated to 95 °C."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 2,
+     "concentration_mM": 38.7,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Then, 2 mL of the sodium citrate solution was added to the solution, resulting in a rapid color change from pale yellow to dark red."
+    }
+   ],
+   "temperature_C": {
+    "value": 95,
+    "evidence": "500 µL of the gold solution was added to 125 mL MilliQ water and vigorously stirred and heated to 95 °C."
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": null,
+     "evidence": "TEM observations showed that the AuNP morphology was uniform and spherical of about 20 nm diameter (Fig. 3B)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 20,
+     "evidence": "Moreover, particles had a quite narrow size distribution with a hydrodynamic diameter of about 20 ± 3 nm, as estimated from DLS measurements (Fig. 3C)."
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The initial solution of a red color had plasmonic band at ∼520 nm, while the solution with aggregated AuNPs of a blue-to-violet color had plasmonic band at ∼630 nm (Fig. 3D)."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "AuNPs aggregation was confirmed by DLS measurements because the hydrodynamic diameter shifted to 170 ± 5 nm (Fig. 3C).",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

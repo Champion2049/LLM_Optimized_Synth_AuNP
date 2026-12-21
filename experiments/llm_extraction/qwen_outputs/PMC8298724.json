@@ -1,0 +1,202 @@
+{
+ "doi": "10.1186/s11671-021-03572-5",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 16,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "16 mL of HAuCl4 (0.01 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "Rumex hymenosepalus extract",
+     "volume_mL": 16,
+     "concentration_mM": null,
+     "concentration_pct_wv": 10,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "16 mL of Rumex solution was mixed with 32 mL of ultrapure water"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "reaction was held for one hour under laboratory lighting conditions and at room temperature"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "reaction was held for one hour"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 24,
+     "sd": 4,
+     "evidence": "histogram presents Gaussian distribution with a mean size of 24 ± 4 nm (AuNPs)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 122,
+     "evidence": "mean diameter around 122 nm for AuNPs"
+    },
+    "zeta_mV": {
+     "value": -40,
+     "evidence": "nanoparticles exhibit zeta potential values more negative than -30 mV, reaching values of -40 mV at a concentration of 100 µg/mL for Au@AgNPs"
+    },
+    "spr_nm": {
+     "value": 544,
+     "evidence": "intensity of surface plasmon resonance (λSPR = 540 nm)"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "silver",
+     "name": "AgNO3",
+     "volume_mL": 8,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "8 mL of AgNO3 0.1 M"
+    },
+    {
+     "role": "reducer",
+     "name": "Rumex hymenosepalus extract",
+     "volume_mL": 16,
+     "concentration_mM": null,
+     "concentration_pct_wv": 10,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "16 mL of extract solution (10 mg/mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "reaction was carried out for one hour under laboratory lighting conditions at 25 °C"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "reaction was carried out for one hour"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13,
+     "sd": 3,
+     "evidence": "histogram presents Gaussian distribution with a mean size of 13 ± 3 nm (AgNPs)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 135,
+     "evidence": "mean diameter around 135 nm for AgNPs"
+    },
+    "zeta_mV": {
+     "value": -38,
+     "evidence": "nanoparticles exhibit zeta potential values more negative than -30 mV, reaching values of -38 mV for AgNPs"
+    },
+    "spr_nm": {
+     "value": 445,
+     "evidence": "surface plasmon resonance (λSPRAg = 440 nm)"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated synthesis",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "AuNPs",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 4.6,
+     "evidence": "2 mL of the AuNPs aqueous dispersion (2300 µg/mL)"
+    },
+    {
+     "role": "silver",
+     "name": "AgNO3",
+     "volume_mL": 0.8,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.8 mL of AgNO3 (0.1 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "Rumex hymenosepalus extract",
+     "volume_mL": 0.8,
+     "concentration_mM": null,
+     "concentration_pct_wv": 10,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.8 mL of Rumex hymenosepalus solution (10 mg/mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": "mixture was sonicated for 3 h in an ultrasonic cleaner bath"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "mixture was sonicated for 3 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "core@shell",
+    "tem_diameter_nm": {
+     "value": 36,
+     "sd": 11,
+     "evidence": "histogram presents Gaussian distribution with a mean size of 36 ± 11 nm (Au@AgNPs)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 250,
+     "evidence": "mean diameter of Au@AgNPs is around 250 nm"
+    },
+    "zeta_mV": {
+     "value": -40,
+     "evidence": "nanoparticles exhibit zeta potential values more negative than -30 mV, reaching values of -40 mV at a concentration of 100 µg/mL for Au@AgNPs"
+    },
+    "spr_nm": {
+     "value": 474,
+     "evidence": "Au@AgNps absorption spectrum in Fig. 1a has a single band centered at 474 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The Au@AgNPs have a silver shell thickness between 3 and 5 nm. The Au@AgNPs have a silver content of 77% and gold content of 23% by atomic weight percent. The Au@AgNPs have a core diameter of 24 nm and a total diameter of 36 nm. The Au@AgNPs have a single surface plasmon resonance band at 474 nm, indicating a core@shell structure. The Au@AgNPs have a zeta potential of -40 mV at 100 µg/mL. The Au@AgNPs have a mean diameter of 250 nm by DLS and 36 nm by TEM. The Au@AgNPs have a polydispersity index (PDI) that is not explicitly stated.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

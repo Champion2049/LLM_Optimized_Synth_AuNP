@@ -1,0 +1,66 @@
+{
+ "doi": "10.3390/jof8050442",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 45,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "45 mL of 1 mM aqueous HAuCl4 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "L. hastata extract",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Five mL of the plant extract was added to 45 mL of 1 mM aqueous HAuCl4 solution."
+    }
+   ],
+   "temperature_C": {
+    "value": 37,
+    "evidence": "24 h at 37 °C"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "24 h at 37 °C"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 17.5,
+     "sd": 12.5,
+     "evidence": "TEM revealed a majority of spherical or hexagonal shapes with lattice fringes nanoparticles and sizes ranging from 5 to 30 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -26.1,
+     "evidence": "The zeta potential of the LH-AuNPs was −26.1 mV ± 0.2 mV"
+    },
+    "spr_nm": {
+     "value": 544,
+     "evidence": "The most extreme peak with maximum absorbance was recorded at 1:2, which showed an SPR peak at 544 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The shape is inferred as 'sphere' based on the TEM description of 'spherical or hexagonal shapes'. The average diameter is calculated as 17.5 nm from the range 5–30 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

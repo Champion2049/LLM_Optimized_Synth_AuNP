@@ -1,0 +1,39 @@
+{
+  "doi": "10.1186/s12938-023-01131-w",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Seed-Mediated (CTAB rods)", "route_reason": "CTAB/NaBH4 seed", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "gold salt", "volume_mL": 0.25, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "A solution of 0.25 ml gold salt (10 mM) was mixed with a 7.5 ml CTAB solution (100 mM)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 7.5, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "A solution of 0.25 ml gold salt (10 mM) was mixed with a 7.5 ml CTAB solution (100 mM)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "then ice-cold NaBH4 solution (0.6 mL, 10 mM) was added"}
+      ],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": {"value": 4, "sd": null, "evidence": "the CTAB-coated gold seeds (~ 4 nm) were prepared by the chemical reduction method"}, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Seed-Mediated (CTAB rods)", "route_reason": "CTAB growth solution with AgNO3 and ascorbic acid", "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 1000, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "adding CTAB (1 l, 100 mM), chloroauric acid (HAuCl4, 50 ml, 10 mM), silver nitrate (AgNO3, 9 ml, 10 mM), and sulfuric acid (20 ml, 0.5 mM)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 50, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "adding CTAB (1 l, 100 mM), chloroauric acid (HAuCl4, 50 ml, 10 mM), silver nitrate (AgNO3, 9 ml, 10 mM), and sulfuric acid (20 ml, 0.5 mM)"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 9, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "adding CTAB (1 l, 100 mM), chloroauric acid (HAuCl4, 50 ml, 10 mM), silver nitrate (AgNO3, 9 ml, 10 mM), and sulfuric acid (20 ml, 0.5 mM)"},
+        {"role": "pH", "name": "sulfuric acid", "volume_mL": 20, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "adding CTAB (1 l, 100 mM), chloroauric acid (HAuCl4, 50 ml, 10 mM), silver nitrate (AgNO3, 9 ml, 10 mM), and sulfuric acid (20 ml, 0.5 mM)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 8, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "ascorbic acid (8 ml, 100 mM) was added under a strong stirring"},
+        {"role": "seed", "name": "gold seeds", "volume_mL": 2.5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "the synthesized gold seeds (2.5 ml) were added under stirring for 2 min, then incubated at 30 °C for 6 h"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "the synthesized gold seeds (2.5 ml) were added under stirring for 2 min, then incubated at 30 °C for 6 h"},
+      "time_min": {"value": 360, "evidence": "the synthesized gold seeds (2.5 ml) were added under stirring for 2 min, then incubated at 30 °C for 6 h"},
+      "pH": null,
+      "product": {
+        "shape": "rod", "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 54.2, "sd": 9.1, "evidence": "Based on TEM measurements, the length of AuNRs was 54.2 ± 9.1 nm"},
+        "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 800, "evidence": "two notable plasmon peaks, one at 510 nm and the other at 800 nm"}
+      },
+      "post_synthesis_modification": "CTAB replaced by BSA, then attached to Fe3O4@CMD"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Zeta potential of CTAB-coated rods (41.3 mV) not recorded because mapping of the list to samples is by order only."
+}

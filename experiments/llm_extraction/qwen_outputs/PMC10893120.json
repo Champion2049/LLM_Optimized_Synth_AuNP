@@ -1,0 +1,142 @@
+{
+ "doi": "10.3390/pharmaceutics16020208",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 90,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "90 mL of 0.5 mM chloroauric acid (HAuCl4)"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 10,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of 38.8 mM trisodium citrate (Na3C6H5O7)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "heated until the sample started boiling"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "Heating was stopped after a pale-violet colour became evident and the solution was further stirred until a blood-red-coloured suspension of citrate stabilised AuNPs was obtained"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 17.5,
+     "sd": 1.5,
+     "evidence": "TEM images show that AuNPs were synthesised in nanorange with an almost spherical shape and a narrow size distribution (Figure 2a). The average particle size has been estimated to be 17.5 ± 1.5 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 16.4,
+     "evidence": "AuNPs were successfully synthesised with a hydrodynamic size distribution of 16.4 ± 0.4 nm with a PDI of 0.218 ± 0.013."
+    },
+    "zeta_mV": {
+     "value": -11.3,
+     "evidence": "a considerable shift in surface potential to −11.3 ± 0.6 mV was observed after the chemical conjugation of Dox using EDC/NHS chemistry"
+    },
+    "spr_nm": {
+     "value": 524,
+     "evidence": "The surface plasmon resonance (SPR) band at 524 nm corresponds to AuNPs"
+    }
+   },
+   "post_synthesis_modification": "γ-globulin coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "protein corona formation",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "γ-globulin",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "incubated with l ml of 6.25 µM γ-Gl solution in double distilled water"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "the reaction was allowed to proceed for 30 min at ambient temperature"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "the reaction was allowed to proceed for 30 min at ambient temperature"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 18.3,
+     "sd": 0.9,
+     "evidence": "incubation with γ-globulin leads to the surface coating of AuNPs resulting in an increased average size of 18.3 ± 0.9 nm with a PDI of 0.274 ± 0.021."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 19.1,
+     "evidence": "Zeta size analysis reported a minimal increase in the hydrodynamic size (19.1 ± 0.7 nm) with a uniform distribution pattern, i.e., a PDI value of 0.218 ± 0.23,"
+    },
+    "zeta_mV": {
+     "value": 7.21,
+     "evidence": "the surface potential of γG-AuNPs is on a much more positive side (7.21 ± 0.19 mV) when compared to plain AuNPs (Figure S1)."
+    },
+    "spr_nm": {
+     "value": null,
+     "evidence": null
+    }
+   },
+   "post_synthesis_modification": "Dox conjugation via EDC/NHS"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 28.4,
+   "particle_size_nm": 20,
+   "surface_chemistry": "γ-globulin corona, Dox conjugated via EDC/NHS",
+   "evidence": "Drug loading estimation (as per Equation (2)) revealed that 28.4 ± 1.32% of Dox loading was observed after EDC/NHS crosslinking."
+  },
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 2.43,
+   "particle_size_nm": 20,
+   "surface_chemistry": "γ-globulin corona, Dox conjugated via EDC/NHS",
+   "evidence": "It was further calculated that 24.35 ± 0.64 µg of Dox was conjugated per milligram of Dox-γG-AuNPs nanobioconjugate (which is 2.43%)."
+  }
+ ],
+ "notes": "The γ-globulin corona is considered a post-synthesis modification of the AuNPs. The Dox conjugation is also a post-synthesis modification. The hydrodynamic size of γG-AuNPs is reported as 19.1 nm, but the TEM diameter is 18.3 nm. The final Dox-γG-AuNPs have a slightly increased diameter as observed in TEM. The drug loading is reported as both 28.4% and 2.43% depending on the metric used.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

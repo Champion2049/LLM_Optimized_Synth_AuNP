@@ -1,0 +1,70 @@
+{
+ "doi": "10.3390/nano13243137",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate-stabilized AuNPs synthesized using HAuCl4 and trisodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "hydrogen tetrachloroaurate(III)",
+     "volume_mL": 200,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A 1 mM solution (200 mL) of tetrachloroaurate(III) in Milli Q water (18 MΩ) was heated to boiling in a clean conical flask."
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 15,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 290,
+     "evidence": "Trisodium citrate (0.29 g) was dissolved in 15 mL of Milli Q water and added to the boiling HAuCl4 solution under stirring and reflux."
+    },
+    {
+     "role": "stabilizer",
+     "name": "trisodium citrate",
+     "volume_mL": 15,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 290,
+     "evidence": "Trisodium citrate (0.29 g) was dissolved in 15 mL of Milli Q water and added to the boiling HAuCl4 solution under stirring and reflux."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "A 1 mM solution (200 mL) of tetrachloroaurate(III) in Milli Q water (18 MΩ) was heated to boiling in a clean conical flask."
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "After 10 min, the reflux was stopped but the stirring continued for another 10 min."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "evidence": "The average size of the NPs was estimated at ~15 nm (see below)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The PEG-AuNP composite films were prepared by a one-pot method, but the AuNPs were synthesized separately and then incorporated into the PEG matrix. The PEG-AuNP composite films are not considered a separate synthesis but a post-synthesis modification of the AuNPs. The AuNPs were characterized by SEM as having an average diameter of ~15 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,221 @@
+{
+ "doi": "10.15386/mpr-2905",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "L-ascorbic acid served as the reducing agent and PVP was used as the stabilizer",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 20,
+     "concentration_mM": 0.15,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The total reaction volume was maintained at 20 mL (HAuCl4 and L-ascorbic acid). The initial concentrations were: HAuCl4 – 0.15 mM and ascorbic acid – 1.5 mM (molar ratio 1:10)."
+    },
+    {
+     "role": "reducer",
+     "name": "L-ascorbic acid",
+     "volume_mL": 20,
+     "concentration_mM": 1.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The initial concentrations were: HAuCl4 – 0.15 mM and ascorbic acid – 1.5 mM (molar ratio 1:10)."
+    },
+    {
+     "role": "stabilizer",
+     "name": "PVP K60",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "PVP was added directly into the L-ascorbic acid/ethanol-water solvent mixture to a final concentration of 1% (w/v)"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": null,
+     "concentration_mM": 2000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The pH of the reducing solution was adjusted to 10.5 by dropwise addition of 2 M NaOH."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The reaction mixture was stirred at 800 rpm for 30 minutes at room temperature"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "The reaction mixture was stirred at 800 rpm for 30 minutes at room temperature"
+   },
+   "pH": {
+    "value": 10.5,
+    "evidence": "The pH of the reducing solution was adjusted to 10.5 by dropwise addition of 2 M NaOH."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 40.4,
+     "sd": null,
+     "evidence": "The nanostructures exhibited a spherical morphology with an average measured diameter of approximately 40.4 nm."
+    },
+    "hydrodynamic_nm": {
+     "value": 12.82,
+     "evidence": "DLS measurements revealed the hydrodynamic diameters of the different nanoparticle complexes (Figure 5): GNPs (12.82 nm)"
+    },
+    "zeta_mV": {
+     "value": -33.8,
+     "evidence": "Zeta potential measurements confirmed the surface charge of each nanostructure: GNPs (−33.8 mV)"
+    },
+    "spr_nm": {
+     "value": 522,
+     "evidence": "The spectrum presents a distinct absorption band with a maximum at 522 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "GNP-PEI synthesis",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 32.6,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.42 mL of PEI (2.3 mM) was added to 32.6 mL of 1 mM HAuCl4 solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PEI",
+     "volume_mL": 1.42,
+     "concentration_mM": 2.3,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.42 mL of PEI (2.3 mM) was added to 32.6 mL of 1 mM HAuCl4 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "L-ascorbic acid",
+     "volume_mL": 0.5,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "followed by 0.5 mL of freshly prepared 100 mM ascorbic acid"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The solution was left to react overnight at room temperature."
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "The solution was left to react overnight at room temperature."
+   },
+   "product": {
+    "shape": null,
+    "hydrodynamic_nm": {
+     "value": 18.97,
+     "evidence": "GNP-PEI (18.97 nm)"
+    },
+    "zeta_mV": {
+     "value": 44.7,
+     "evidence": "GNP-PEI (+44.7 mV)"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "GNP-PEI-FA-Cad-1 synthesis",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "folic acid",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.0005663,
+     "mass_mg": 250,
+     "evidence": "0.25 g (5.663 × 10−4 mol) of folic acid was homogenized in 10 mL of dry DMSO"
+    },
+    {
+     "role": "other",
+     "name": "NHS",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.0011295,
+     "mass_mg": 130,
+     "evidence": "0.13 g (1.1295 × 10−3 mol, ~2 equivalents) of N-hydroxysuccinimide (NHS)"
+    },
+    {
+     "role": "other",
+     "name": "DCC",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.001138,
+     "mass_mg": 235,
+     "evidence": "0.235 g (1.138 × 10−3 mol, ~2 equivalents) of N,N′-dicyclohexylcarbodiimide (DCC)"
+    },
+    {
+     "role": "other",
+     "name": "anti-Cadherin-1 antibody",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "negatively charged Cad-1 antibodies (IGG-CF) were coated with folic acid on the GNP-PEI via electrostatic interactions"
+    }
+   ],
+   "product": {
+    "shape": null,
+    "hydrodynamic_nm": {
+     "value": 47.25,
+     "evidence": "GNP-PEI-FA-Cad-1 (47.25 nm)"
+    },
+    "zeta_mV": {
+     "value": -36.7,
+     "evidence": "GNP-PEI-FA-Cad-1 (−36.7 mV)"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "anti-Cadherin-1 antibody",
+   "carrier_synthesis_id": "S3",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 47.25,
+   "surface_chemistry": "GNP-PEI-FA-Cad-1",
+   "evidence": "negatively charged Cad-1 antibodies (IGG-CF) were coated with folic acid on the GNP-PEI via electrostatic interactions, forming stable anionic complexes."
+  }
+ ],
+ "notes": "The paper describes multiple functionalization steps on the same gold nanoparticle core. The first synthesis (S1) is the base GNP, the second (S2) is GNP-PEI, and the third (S3) is GNP-PEI-FA-Cad-1. The AFM measurement of 40.4 nm is reported as the physical size of the nanostructures, while DLS reports hydrodynamic diameters. The zeta potential changes with each functionalization step. The UV-Vis spectrum shows a SPR peak at 522 nm. The paper also mentions that the size and shape of the nanoparticles influence their behavior in vivo.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

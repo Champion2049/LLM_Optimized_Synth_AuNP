@@ -1,0 +1,90 @@
+{
+ "doi": "10.3390/nano14231967",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "QT used as reductant and stabilizer",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 0.8,
+     "concentration_mM": 20,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "800 µL (optimized volume) of 20 mM HAuCl4.3H2O solution was injected under vigorous stirring."
+    },
+    {
+     "role": "reducer",
+     "name": "Quercetin",
+     "volume_mL": 2,
+     "concentration_mM": 5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of 5 mM QT in ethanol was added"
+    },
+    {
+     "role": "stabilizer",
+     "name": "Quercetin",
+     "volume_mL": 2,
+     "concentration_mM": 5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "QT possesses multiple hydroxyl groups, which can act as a strong reductant towards gold salts (Au3+) as shown in Scheme 1."
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": 0.68,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "680 µL of sodium hydroxide (NaOH) 0.1 M solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The synthesis reaction volume was maintained at 30 mL."
+   },
+   "time_min": {
+    "value": 40,
+    "evidence": "The reaction mixture was allowed to proceed for 40 min"
+   },
+   "pH": {
+    "value": 10,
+    "evidence": "under NaOH charging for pH adjustment, the multitudinous hydroxyl groups of QT can be deprotonated in solution, which increases its reductive efficiency and thus facilitates rapid nanoparticle nucleation, growth, and particle maturation processes"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 7.85,
+     "sd": 1.2,
+     "evidence": "Measuring the sizes of 50 particles on ImageJ software (version 1.54k) shows the particle sizes ranged between 1 and 20 nm, with an average size around 7.85 ± 1.2 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 425.2,
+     "evidence": "The hydrodynamic diameters (Dh) for F− addition at 0, 150, and 500 µM are shown in Figure 4d–f, with Dh values at 425.2 ± 3.9 nm"
+    },
+    "zeta_mV": {
+     "value": -4.8,
+     "evidence": "The zeta potential of QT-AuNPs/Al3+ probe in the presence of F− ion at 0, 150, and 500 µM showed values of −4.8 ± 0.9, −15.3 ± 0.9, and −28.9 ± 1.2 mV, respectively."
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The absorption spectra of QT-AuNPs show a sharp peak at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "Al3+ chelation"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis uses quercetin as both reductant and stabilizer. The final pH is around 6.7. The particle size measured by TEM is 7.85 ± 1.2 nm, while the hydrodynamic diameter is 425.2 ± 3.9 nm. The zeta potential is -4.8 ± 0.9 mV. The SPR is at 520 nm. The post-synthesis modification involves Al3+ chelation.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

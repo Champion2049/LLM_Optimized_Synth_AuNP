@@ -1,0 +1,124 @@
+{
+ "doi": "10.1039/d1ra02669k",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "uses tri-sodium citrate as reducing and stabilizing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 7.88,
+     "evidence": "A reaction volume of 20 mL of strength 394 μg mL−1 HAuCl4·3H2O was stirred continuously at 850 rpm at a temperature of 60 °C for 20 minutes"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 4,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 0.42,
+     "evidence": "4 mL of 105 μg mL−1 solution of tri-sodium citrate was added"
+    }
+   ],
+   "temperature_C": {
+    "value": 60,
+    "evidence": "stirred continuously at 850 rpm at a temperature of 60 °C for 20 minutes"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "stirred continuously at 850 rpm at a temperature of 60 °C for 20 minutes"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": 5,
+     "evidence": "DLS data regarding nanoparticles size is also confirmed by TEM image (Fig. 1B) which indicates the presence of particles of size 15–20 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 20,
+     "evidence": "DLS measurement performed, showed that the nanoparticles dispersion contains maximum gold nanoparticles of size 20–30 nm (Fig. 1A)"
+    },
+    "zeta_mV": {
+     "value": -31,
+     "evidence": "Surface charge on the citrate stabilized gold nanoparticles was found to be −31 mV"
+    },
+    "spr_nm": {
+     "value": 535,
+     "evidence": "UV-Vis spectrum (Fig. 1D) clearly reveals the peak of standard gold nanoparticles near 535 nm forming due to surface plasmon resonance of gold nanoparticles"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "uses plant extract as stabilizing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 7.88,
+     "evidence": "4 mL of the M. oliefera leaf extract (105 μg mL−1 in 2% DMSO in water) was added to the 20 mL gold chloride solution (394 μg mL−1 concentration)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "Moringa oleifera leaf extract",
+     "volume_mL": 4,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 mL of the M. oliefera leaf extract (105 μg mL−1 in 2% DMSO in water) was added to the 20 mL gold chloride solution (394 μg mL−1 concentration)"
+    }
+   ],
+   "temperature_C": {
+    "value": 75,
+    "evidence": "The mixture was kept under continuous stirring on a magnetic stirrer at temperature of 75 °C till the color of the mixture becomes reddish brown"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 17,
+     "sd": 10,
+     "evidence": "The plot implies that majority of the particles falls in the range of 17–27 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 30,
+     "evidence": "DLS measurement revealed that the nanoparticles dispersion contains maximum gold nanoparticles of size bellow 30 nm as shown in Fig. 2A"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 540,
+     "evidence": "It is seen that strong absorbance peak near wavelength of 540 nm, which indicate the presence of gold nanoparticles"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Two syntheses: one using trisodium citrate (S1), another using Moringa oleifera leaf extract (S2). Both syntheses produce spherical gold nanoparticles. S1 has zeta potential and SPR data. S2 has no zeta potential but has SPR. Both have TEM and DLS sizes. No drug loading reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

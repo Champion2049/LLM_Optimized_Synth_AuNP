@@ -1,0 +1,75 @@
+{
+ "doi": "10.3390/nano10101921",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "in situ citrate reduction of HAuCl4 on graphene oxide at 90 C",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "other",
+     "name": "graphene oxide",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of graphene oxide (1.5 mg/mL) was sonicated for 5 min"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4·3H2O (0.1 mg/mL, 100 mL) was added"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "sodium citrate (0.035 g/mL, 1 mL), was added"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "The solution was heated at 90 °C"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "The reaction was continued for 1 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15.6,
+     "sd": 1.3,
+     "evidence": "spherical AuNPs were randomly distributed and localized on the surface of GO sheets with a diameter of 15.6 ± 1.3 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -30.53,
+     "evidence": "AuNPs, GO, and GO-AuNPs were −15.43 ± 2.73, −41.87 ± 0.87, and −30.53 ± 1.36 mV, respectively"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "an absorption peak of AuNPs and GO-AuNPs at 520 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Concentrations given as mg/mL or g/mL so only volumes recorded (HAuCl4 0.1 mg/mL; citrate 0.035 g/mL). Zeta value is for GO-AuNPs composite."
+}

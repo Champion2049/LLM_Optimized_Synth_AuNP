@@ -1,0 +1,77 @@
+{
+ "doi": "10.1038/s41467-024-55223-9",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "AuNPs were synthesized following the Turkevich method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "hydrogen tetrachloroaurate (III) hydrate",
+     "volume_mL": null,
+     "concentration_mM": 945.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a solution of 945.2 µM hydrogen tetrachloroaurate (III) hydrate in RNAse-free water"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate tribasic",
+     "volume_mL": null,
+     "concentration_mM": 40000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a solution of 40 mM sodium citrate tribasic was added"
+    }
+   ],
+   "temperature_C": {
+    "value": 140,
+    "evidence": "stirred and heated at 140 °C under reflux until boiling"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "the mixture was stirred for 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": null,
+     "evidence": "spherical nanoparticles with a size of ca. 15 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 30,
+     "evidence": "the hydrodynamic size of the different carriers remained essentially constant regardless of the nucleic acid employed (ca. 30–40 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "showing all of them a maximum at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "oligonucleotide-functionalized"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "oligonucleotides",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 2,
+   "particle_size_nm": 30,
+   "surface_chemistry": "thiol group linker",
+   "evidence": "AuNPs oligonucleotide loadings were 2 ± 0.1 µM"
+  }
+ ],
+ "notes": "AuNPs were functionalized with various oligonucleotides including aptamers, miR-206, miR-39, and imaging oligonucleotides. The functionalization process involved decaging the thiol group, salt addition, and washing. The final AuNP concentration was adjusted to 33.6 nM. The hydrodynamic size was measured by DLS, and the colloidal stability was confirmed. The zeta potential was affected by the biomolecular corona.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

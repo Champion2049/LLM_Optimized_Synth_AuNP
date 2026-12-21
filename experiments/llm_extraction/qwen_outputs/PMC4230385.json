@@ -1,0 +1,136 @@
+{
+ "doi": "10.1021/la5032637",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "delay-time procedure with NaSCN reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2.8,
+     "concentration_mM": 1.0,
+     "evidence": "2.8 mL of ∼25 mM gold chloride (HAuCl4: final concentration 1 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaSCN",
+     "volume_mL": 0.7,
+     "concentration_mM": 10.0,
+     "evidence": "700 μL of 1 molal NaSCN (final concentration 10 mM)"
+    },
+    {
+     "role": "buffer",
+     "name": "borax",
+     "volume_mL": 7,
+     "concentration_mM": 10.0,
+     "evidence": "7 mL of 0.1 molal borax (Na2B4O7·10H2O: final concentration 10 mM)"
+    },
+    {
+     "role": "solvent",
+     "name": "H2O",
+     "volume_mL": 59.5,
+     "evidence": "59.5 g of H2O"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "kept at room temperature at least overnight"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "kept overnight to ensure completion of the reduction"
+   },
+   "pH": {
+    "value": 8.6,
+    "evidence": "at the resulting final reaction pH (∼8.6)"
+   },
+   "product": {
+    "shape": "oligoclusters",
+    "tem_diameter_nm": {
+     "value": 1.5,
+     "evidence": "the radius of the cores of the 5 s oligoclusters, as judged from TEM images, is ∼1.5 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 15,
+     "evidence": "the hydrodynamic radius of the same clusters is more than 10 times larger"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "the particles formed with longer delay times were oligoclusters of small yellow subunits"
+    }
+   },
+   "post_synthesis_modification": "GSH coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "add-on procedure with preformed seeds",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2.8,
+     "concentration_mM": 1.0,
+     "evidence": "2.8 mL of ∼25 mM gold chloride (HAuCl4: final concentration 1 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaSCN",
+     "volume_mL": 0.7,
+     "concentration_mM": 10.0,
+     "evidence": "700 μL of 1 molal NaSCN (final concentration 10 mM)"
+    },
+    {
+     "role": "buffer",
+     "name": "borax",
+     "volume_mL": 7,
+     "concentration_mM": 10.0,
+     "evidence": "7 mL of 0.1 molal borax (Na2B4O7·10H2O: final concentration 10 mM)"
+    },
+    {
+     "role": "solvent",
+     "name": "H2O",
+     "volume_mL": 59.5,
+     "evidence": "59.5 g of H2O"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "kept at room temperature at least overnight"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "kept overnight to allow completion of the reduction"
+   },
+   "pH": {
+    "value": 8.6,
+    "evidence": "at the resulting final reaction pH (∼8.6)"
+   },
+   "product": {
+    "shape": "oligoclusters",
+    "tem_diameter_nm": {
+     "value": 1.5,
+     "evidence": "the radius of the cores of the 5 s oligoclusters, as judged from TEM images, is ∼1.5 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 15,
+     "evidence": "the hydrodynamic radius of the same clusters is more than 10 times larger"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "the particles formed with longer delay times were oligoclusters of small yellow subunits"
+    }
+   },
+   "post_synthesis_modification": "GSH coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes two procedures for synthesizing gold oligoclusters: a delay-time procedure and an add-on procedure. The delay-time procedure is used to create seeds, and the add-on procedure uses these seeds to control the size of the oligoclusters. The TEM diameter of the cores is reported as ~1.5 nm, but the hydrodynamic radius is much larger (~15 nm). The SPR is inferred from the yellow color of the particles. The add-on procedure is described as using preformed seeds from the delay-time procedure.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,66 @@
+{
+ "doi": "10.1002/advs.202200491",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "Gold (III) chloride trihydrate",
+     "volume_mL": 5,
+     "concentration_mM": 10000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mM gold III chloride trihydrate solution (cat. 520 918, Sigma‐Aldrich, St. Louis, MO, USA) (5 ml)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate tribasic trihydrate",
+     "volume_mL": 200,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Prewarmed 1% sodium citrate tribasic trihydrate solution was added to a final volume of 200 ml"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated to boiling"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "the solution was maintained at boiling for 10–15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": null,
+     "evidence": "20 nm GNPs were prepared as we previously described"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 21,
+     "evidence": "DLS showed the GNPs had a diameter of ≈21 nm"
+    },
+    "zeta_mV": {
+     "value": -44,
+     "evidence": "zeta potential measurements showed a net negative charge of ≈−44 mV"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis is described as previously reported, but the details are included in the text. The TEM diameter is stated as 20 nm, while the DLS diameter is 21 nm. The zeta potential is reported as -44 mV. The particle shape is confirmed as spherical via TEM.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,44 @@
+{
+  "doi": "10.3390/nano10040690",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Seed-Mediated (CTAB rods)", "route_reason": "CTAB/NaBH4 seed solution for gold nanorods",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "sodium borohydride solution (600 µL, 0.01 M)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.25, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "250 µL of 0.01 M HAuCl4"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 9.75, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "9.75 mL of 0.1 M cetyltrimethylammonium bromide (CTAB)"}
+      ],
+      "temperature_C": {"value": 27, "evidence": "The seed solution was kept at 27 °C for 2 h"},
+      "time_min": {"value": 120, "evidence": "The seed solution was kept at 27 °C for 2 h"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Seed-Mediated (CTAB rods)", "route_reason": "CTAB/AgNO3/ascorbic acid growth solution seeded with GNP seeds",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.055, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "55 µL of 0.1 M ascorbic acid solution"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.075, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "75 µL of 0.01 M AgNO3"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 9.5, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "9.5 mL of 0.1 M CTAB"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.5, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "500 µL of 0.01 M HAuCl4"},
+        {"role": "pH", "name": "HCl", "volume_mL": 0.25, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "250 µL of 0.1 M HCl"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.012, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "12 µL of the previously prepared seed solution"}
+      ],
+      "temperature_C": {"value": 27, "evidence": "The solution was incubated for 10 min at 27 °C"},
+      "time_min": {"value": 10, "evidence": "The solution was incubated for 10 min at 27 °C"},
+      "pH": null,
+      "product": {"shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 33, "sd": 5, "evidence": "obtaining a length of 33 ± 5 nm and a width of 8 ± 1 nm"},
+        "rod_width_nm": {"value": 8, "sd": 1, "evidence": "obtaining a length of 33 ± 5 nm and a width of 8 ± 1 nm"},
+        "hydrodynamic_nm": null,
+        "zeta_mV": {"value": 27, "evidence": "the naked GNRs (CTAB capped) had a high positive value of +27 mV"},
+        "spr_nm": null},
+      "post_synthesis_modification": "HS-PEG-OMe/HS-PEG-COOH PEGylation then D1 peptide conjugation via EDC/Sulfo-NHS"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Rod sizes measured by STEM. Hydrodynamic size (46 nm) belongs to the PEG-functionalised rods, so omitted. Reported bands (520/750 nm) are labelled ambiguously, so spr omitted."
+}

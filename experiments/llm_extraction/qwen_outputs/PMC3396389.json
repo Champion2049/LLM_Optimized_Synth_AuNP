@@ -1,0 +1,69 @@
+{
+ "doi": "10.2147/ijn.s31219",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "modified Turkevich–Frens method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 20,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mM HAuCl4 ( Sigma-Aldrich, St Louis, MO) was mixed with 20 mL distilled water"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate dehydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1% of trisodium citrate dehydrate (Na3C6O7 · 2H2O; Sigma-Aldrich) reducing agent was added to the solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 80,
+    "evidence": "kept on a hot plate in stirring condition at about 80°C"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "after 10 minutes it changed to a deep-red wine color"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 21,
+     "sd": 2.5,
+     "evidence": "GNP size (21 ± 2.5 nm) and hydrodynamic mean diameter (22.4 nm) were analyzed and measured by TEM"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 22.4,
+     "evidence": "GNP size (21 ± 2.5 nm) and hydrodynamic mean diameter (22.4 nm) were analyzed and measured by TEM and cross-correlation spectroscopy instruments"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 534,
+     "evidence": "In the UV-visible spectrum of GNP, nanoparticles absorb light at around 534 nm"
+    }
+   },
+   "post_synthesis_modification": "MB coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis uses a modified Turkevich–Frens method. The GNPs are used in a conjugate with MB (Methylene Blue), which is analyzed for its effect on Candida cells. The post-synthesis modification is described as MB coating. The particle size is confirmed by TEM and photon cross-correlation spectroscopy.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

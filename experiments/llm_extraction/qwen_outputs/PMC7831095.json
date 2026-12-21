@@ -1,0 +1,79 @@
+{
+ "doi": "10.3390/ma14020443",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction at boiling",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "evidence": "1 mL HAuCl4 (25 mM) aqueous was injected into 150 mL of boiling solution sodium citrate (2.2 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 150,
+     "concentration_mM": 2.2,
+     "evidence": "1 mL HAuCl4 (25 mM) aqueous was injected into 150 mL of boiling solution sodium citrate (2.2 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "the solution was kept boiling for 10 min"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "the solution was kept boiling for 10 min"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10,
+     "evidence": "citrate-capped AuNPs used as the seed solution (~10 nm"
+    }
+   },
+   "post_synthesis_modification": "citrate coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "gold added to seed solution",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "evidence": "addition of 1 mL of HAuCl4 solution (25 mM) to the left seed solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "keeping the temperature of the solution constant at a temperature of 90 °C for 30 min"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "keeping the temperature of the solution constant at a temperature of 90 °C for 30 min"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "evidence": "This process produces AuNPs with a size of ~20 nm"
+    }
+   },
+   "post_synthesis_modification": "citrate coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "AuNPs-PNIPAM is a post-synthesis modification of S2. PNIPAM-SH is a polymer synthesized separately and used to modify AuNPs. The AuNPs-PNIPAM system is studied for conformational changes and stability under various conditions. The zeta potential and SPR changes are reported but not directly linked to a drug loading process.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

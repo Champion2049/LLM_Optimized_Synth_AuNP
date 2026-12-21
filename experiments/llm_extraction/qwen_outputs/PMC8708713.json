@@ -1,0 +1,111 @@
+{
+ "doi": "10.3390/nano11123277",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "evidence": "One millilitre of 1% HAuCl4 was added to 95 mL of deionized water."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 4,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "evidence": "then, 4 mL of 1% sodium citrate was added."
+    }
+   ],
+   "temperature_C": {
+    "boiling_or_reflux": true,
+    "evidence": "The mixture was continuously stirred and heated to the boiling point; then, 4 mL of 1% sodium citrate was added. The Au NP solution was continuously boiled for another 30 min"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "The Au NP solution was continuously boiled for another 30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 14.4,
+     "sd": 1.3,
+     "evidence": "the TEM obtained an average diameter of 14.4 ± 1.3 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 22,
+     "evidence": "the DLS method showed that the hydrodynamic diameter was 22 ± 6.2 nm"
+    },
+    "spr_nm": {
+     "value": 521,
+     "evidence": "the colour of Au nanoparticle can vary from purple or red depending on the shape, size, and aggregation... the absorption maximum at a wavelength of 521 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Pt shell on Au core",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "Au NP solution",
+     "volume_mL": 20,
+     "concentration_mM": 1,
+     "evidence": "20 mL of 1 nM Au NP solution"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium ascorbic salt",
+     "volume_mL": 4,
+     "concentration_mM": 50,
+     "evidence": "4 mL of 50 mM sodium ascorbic salt was added"
+    },
+    {
+     "role": "other",
+     "name": "Na2PtCl6",
+     "volume_mL": 4,
+     "concentration_mM": 10,
+     "evidence": "4 mL of 10 mM Na2PtCl6 solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 80,
+    "evidence": "80 ± 2 °C"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "the mixture was stirred for 30 min at 80 ± 2 °C"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 34.3,
+     "sd": 2.8,
+     "evidence": "TEM showed an average diameter of 34.3 ± 2.8 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 48.4,
+     "evidence": "DLS showed that the hydrodynamic diameter was 48.4 ± 8.2 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes conjugation of Au NPs and Au@Pt NPs with antibodies, but these are not considered drug loading. The Au@Pt NPs are synthesized using Au NPs as a seed. The Au NPs are synthesized using the citrate method. The Au@Pt NPs are synthesized using a Pt salt and ascorbic acid as a reducing agent. The Au NPs have a TEM diameter of 14.4 ± 1.3 nm and a hydrodynamic diameter of 22 ± 6.2 nm. The Au@Pt NPs have a TEM diameter of 34.3 ± 2.8 nm and a hydrodynamic diameter of 48.4 ± 8.2 nm. The Au NPs have an SPR at 521 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

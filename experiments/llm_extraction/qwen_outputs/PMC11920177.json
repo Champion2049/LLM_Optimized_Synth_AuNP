@@ -1,0 +1,63 @@
+{
+ "doi": "10.3389/fchem.2025.1521089",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "uses plant extract as reducing and stabilizing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 190,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "190 mL of a 1 mM HAuCl4 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "M. oleifera aqueous extract",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of an aqueous extract of M. oleifera"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The reaction mixture was maintained at ambient temperature"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "maintained at ambient temperature for 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 30,
+     "sd": null,
+     "evidence": "The mean size of the Au-NP was determined to be around 30 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 540,
+     "evidence": "revealing a characteristic absorption peak at 540 nm"
+    }
+   },
+   "post_synthesis_modification": "dialysis against 10 mM sodium phosphate buffer (pH 7.0)"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper mentions drug loading capacity in general terms but does not provide specific values or experimental data for drug loading metrics.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

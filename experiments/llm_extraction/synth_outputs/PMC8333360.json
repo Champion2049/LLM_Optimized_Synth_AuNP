@@ -1,0 +1,28 @@
+{
+  "doi": "10.1038/s41598-021-94983-y",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of HAuCl4 under reflux",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 25, "concentration_mM": 0.25, "concentration_pct_wv": null, "amount_mmol": 0.00625, "mass_mg": null, "evidence": "HAuCl4 · 3H2O (4.43 μL, 6.25 μmol) was added to deionized water (25 mL) to a concentration of 0.25 mM"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 0.214, "concentration_mM": null, "concentration_pct_wv": 5, "amount_mmol": 0.0438, "mass_mg": null, "evidence": "5% aqueous solution of trisodium citrate (214 μL, 43.8 μmol)"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "The reaction mixture was heated to reflux with continuous stirring"},
+      "time_min": {"value": 20, "evidence": "the mixture was further heated under reflux for 20 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 17.6, "sd": 1.5, "evidence": "with diameters of 17.6 ± 1.5 nm determined by TEM"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 520, "evidence": "Our citrate stabilized-AuNPs exhibited an absorption maximum at around 520 nm"}
+      },
+      "post_synthesis_modification": "Tween80, then lipoic acid cap analogs (or CALNN/4E-BP1 peptides) ligand exchange"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Zeta potentials in the text belong to functionalized particles, so omitted."
+}

@@ -1,0 +1,35 @@
+{
+  "doi": "10.3390/ijms21031066",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Brust-Schiffrin",
+      "route_reason": "thiol-ligand-protected AuNPs from HAuCl4 reduced with NaBH4 in ethanol",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 200, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 1.2, "mass_mg": null,
+         "evidence": "1.2 mmol of HAuCl4 was dissolved in 200 mL of ethanol"},
+        {"role": "stabilizer", "name": "MUS ligand (mercaptoundecane sulfonate-type thiol)", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 1.2, "mass_mg": null,
+         "evidence": "Then, 1.2 mmol of the hydrophilic 11-mercapto-1-dodecanethiol/diphenyl thiol ligand (MUS) ligand"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "A saturated ethanol solution of sodium borohydride was added dropwise over 2 h."}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 4.5, "sd": 0.6, "evidence": "The diameter of the AuNPs obtained by analyzing TEM images analysis was 4.5 ± 0.6 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "mApoE peptide attached to the AuNP surface (AuNP-mApoE)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Stages: NaBH4 added over 2 h, stirred 3 h, left overnight at 4 C; no single total time given so time_min is null. AFM height 6.1 ± 0.5 nm (gold core plus ligand) deliberately not recorded as TEM size."
+}

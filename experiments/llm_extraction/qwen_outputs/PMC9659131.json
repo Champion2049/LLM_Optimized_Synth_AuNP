@@ -1,0 +1,109 @@
+{
+ "doi": "10.3390/ijms232113109",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method with CTAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 7.5,
+     "concentration_mM": 200,
+     "evidence": "7.5 mL of a 0.2 M CTAB solution was gently mixed with 0.25 mL of 0.01 M HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "evidence": "0.6 mL of ice-cold 0.01 M NaBH4 was added in one pull to the former"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 7.5,
+     "concentration_mM": 200,
+     "evidence": "7.5 mL of a 0.2 M CTAB solution was gently mixed with 0.25 mL of 0.01 M HAuCl4"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 850,
+     "concentration_mM": 10,
+     "evidence": "850 µL of a 0.01 M HAuCl4 solution was added to 20 mL of 0.2 M CTAB"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 20,
+     "concentration_mM": 200,
+     "evidence": "850 µL of a 0.01 M HAuCl4 solution was added to 20 mL of 0.2 M CTAB"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 126,
+     "concentration_mM": 10,
+     "evidence": "Different volumes of the silver solution (ranging from 126 µL to 246 µL) were added to the Au growth solution"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 136,
+     "concentration_mM": 100,
+     "evidence": "136 µL of a 0.1 M ascorbic acid (AA) solution was added"
+    }
+   ],
+   "temperature_C": {
+    "value": 28,
+    "evidence": "CTAB was left at a constant temperature of 28 °C for one day under constant stirring of 200 rpm to achieve full solubilization and avoid foaming prior to use"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "This solution was mixed gently by hand for 2 min and then left undisturbed in a water bath at 28 °C for 1 h to allow the excess sodium borohydride to be decomposed"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 32,
+     "evidence": "particle lengths and widths within a very narrow range of 32–36 and 8–12 nm"
+    },
+    "rod_length_nm": {
+     "value": 32,
+     "evidence": "particle lengths and widths within a very narrow range of 32–36 and 8–12 nm"
+    },
+    "rod_width_nm": {
+     "value": 8,
+     "evidence": "particle lengths and widths within a very narrow range of 32–36 and 8–12 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 14.4,
+     "evidence": "hydrodynamic radii of AuNRs were found to be between 14.4 ± 0.5 nm and 17.1 ± 0.4 nm"
+    },
+    "spr_nm": {
+     "value": null,
+     "evidence": null
+    }
+   },
+   "post_synthesis_modification": "LbL assembly with PSS, PLL, and HA"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S1",
+   "metric": "encapsulation_efficiency_pct",
+   "definition_given": "encapsulation efficiency (EE%)",
+   "value": 70,
+   "particle_size_nm": 32,
+   "surface_chemistry": "LbL assembly with PSS, PLL, and HA",
+   "evidence": "Prior to PLL deposition, the chemodrug DOXO was incorporated under suitable solution conditions to maximize its loading, reaching up to ca. 350 μg/mL with an encapsulation efficiency (EE%) of 70% in a single drug coating step."
+  }
+ ],
+ "notes": "The paper describes a seed-mediated growth method for AuNRs with CTAB. The synthesis includes multiple steps and variations in silver concentration to tune the aspect ratio. The drug loading is reported with encapsulation efficiency. The TEM diameters and SPR are reported for AuNRs with a longitudinal LSPR at 802 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

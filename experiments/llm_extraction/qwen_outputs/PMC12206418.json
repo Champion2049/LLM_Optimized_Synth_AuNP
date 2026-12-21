@@ -1,0 +1,80 @@
+{
+ "doi": "10.2147/ijn.s513400",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Brust-Schiffrin",
+   "route_reason": "modified Brust-Schiffrin method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "tetrachloroauric (III) acid trihydrate",
+     "volume_mL": 20,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "tetrachloroauric (III) acid trihydrate (HAuCl4·3H2O, 25 mM, H2O, 20 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "volume_mL": 20,
+     "concentration_mM": 250,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "sodium borohydride (NaBH4, 250 mM, H2O, 20 mL) added dropwise."
+    },
+    {
+     "role": "stabilizer",
+     "name": "biphenyl-4-thiol",
+     "volume_mL": 20,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "biphenyl-4-thiol (BPT, 50 mM, toluene, 20 mL)"
+    },
+    {
+     "role": "surfactant",
+     "name": "tetraoctylammonium bromide",
+     "volume_mL": 20,
+     "concentration_mM": 75,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "tetraoctylammonium bromide (TOAB, 75 mM, toluene, 20 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 20,
+    "evidence": "All experiments were conducted at room temperature (20–25°C) unless otherwise stated"
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "5 minutes between each addition"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 2.37,
+     "sd": 0.91,
+     "evidence": "The particles are quasi-spherical with an average diameter of 2.37 ± 0.91 nm (n=1193)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "clustering with GCPQ polymer"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of AuNCs is described as a clustering process using GCPQ polymer, but the exact conditions for this step are not detailed in the provided text. The hydrophobic ultrasmall AuNPs are synthesized via a modified Brust-Schiffrin method. The TEM size is reported as quasi-spherical with an average diameter of 2.37 ± 0.91 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

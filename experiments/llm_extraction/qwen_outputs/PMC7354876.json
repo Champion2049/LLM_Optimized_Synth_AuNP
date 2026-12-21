@@ -1,0 +1,60 @@
+{
+ "doi": "10.1007/s11696-020-01280-5",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction at elevated temperature",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4.3H2O",
+     "volume_mL": 50,
+     "concentration_mM": 1.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "250 µL of tetrachloroauric (III) acid (25 mM, HAuCl4.3H2O) solution was first diluted to 50 mL"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.5,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 1.5% trisodium citrate solution was slowly added under 500 rpm vigorous stirring at 98 °C"
+    }
+   ],
+   "temperature_C": {
+    "value": 98,
+    "evidence": "under 500 rpm vigorous stirring at 98 °C"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "Upon color change to wine red, the colloidal solution was cooled down to 4 °C"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 35,
+     "sd": 25,
+     "evidence": "Figure 5a shows the TEM image of synthesized AuNP confirming 10–60 nm size spherical-like AuNPs was successfully synthesized"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "washed with UPW and absolute ethanol"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AuNPs were used to modify carbonaceous disk electrodes, but no drug loading was reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

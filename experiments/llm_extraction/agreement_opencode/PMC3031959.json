@@ -1,0 +1,89 @@
+{
+  "doi": "10.1007/s00216-010-4419-8",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "thiol-protected MPC reduction in MeOH/acetic acid with NaBH4",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "stabilizer",
+          "name": "tiopronin",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "tiopronin-protected gold nanoparticles were synthesized by dissolving tiopronin and HAuCl4·3H2O (3:1) into a MeOH/acetic acid solution (6:1)."
+        },
+        {
+          "role": "gold",
+          "name": "HAuCl4·3H2O",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "tiopronin and HAuCl4·3H2O (3:1) into a MeOH/acetic acid solution (6:1)"
+        },
+        {
+          "role": "solvent",
+          "name": "MeOH/acetic acid (6:1)",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "into a MeOH/acetic acid solution (6:1)"
+        },
+        {
+          "role": "reducer",
+          "name": "NaBH4",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "NaBH4 was then added in 10× molar excess of gold."
+        },
+        {
+          "role": "pH",
+          "name": "concentrated HCl",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "the pH was lowered to 1 with concentrated HCl"
+        }
+      ],
+      "temperature_C": null,
+      "time_min": {
+        "value": 60,
+        "evidence": "Reaction product was stirred for 1 h."
+      },
+      "pH": {
+        "value": 1,
+        "evidence": "the pH was lowered to 1 with concentrated HCl"
+      },
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {
+          "value": 2.6,
+          "sd": 0.6,
+          "evidence": "TEM analysis of the tiopronin–gold nanoparticles (Au–tiop) resulted in an average cluster size of 2.6 ± 0.6 nm"
+        },
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Recipe is introduced as previously described [29–31] but brief details are given. Before NaBH4 addition the mixture was stirred 30 min and cooled in an ice bath (no temperature stated); time_min records the 1 h post-reduction stirring. Product purified by dialysis; Au544Tiop204 composition calculated from TEM and TGA."
+}

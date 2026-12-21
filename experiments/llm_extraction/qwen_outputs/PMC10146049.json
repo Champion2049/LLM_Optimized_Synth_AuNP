@@ -1,0 +1,100 @@
+{
+ "doi": "10.3390/ijms24087600",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Brust-Schiffrin",
+   "route_reason": "synthesized from tetrachloroauric acid and 1-dodecanethiol according to the literature",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "tetrachloroauric acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "synthesized from tetrachloroauric acid and 2 according to the literature"
+    },
+    {
+     "role": "stabilizer",
+     "name": "1-dodecanethiol",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "synthesized from tetrachloroauric acid and 2 according to the literature"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": "synthesized from tetrachloroauric acid and 2 according to the literature"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 2.5,
+     "sd": null,
+     "evidence": "The nanoparticle diameter could be predicted to be ca. 2.5 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "disulfide ligand exchange with porphyrin"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "post-synthetic disulfide ligand exchange",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "disulfide-type porphyrin ligand",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1@AuNP: Two hundred microliters each toluene solution of 2@AuNP (50 mg/mL = 0.48 mmol/L, when assuming chemical composition of Au400(C12H25S)126 = 1.04 × 105 kg/mol) and 1 (4.23 mg/mL = 2.95 mmol/L) were placed in a glass vial together with a stir bar, and heated and stirred in an oil bath at 60 °C or 80 °C."
+    }
+   ],
+   "temperature_C": {
+    "value": 80,
+    "evidence": "heated and stirred in an oil bath at 60 °C or 80 °C"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "heated and stirred in an oil bath at 60 °C or 80 °C"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 2.5,
+     "sd": null,
+     "evidence": "The nanoparticle diameter could be predicted to be ca. 2.5 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "disulfide ligand exchange with porphyrin"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of 1@AuNP is a post-synthetic modification of S1. The disulfide ligand exchange is a surface modification rather than a new synthesis. The particle size is estimated from the literature and not directly measured in the text.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

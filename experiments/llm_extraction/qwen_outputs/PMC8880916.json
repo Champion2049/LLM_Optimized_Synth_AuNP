@@ -1,0 +1,84 @@
+{
+ "doi": "10.5152/balkanmedj.2021.21013",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "uses sodium citrate as reducing agent and heating",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.072,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "72 μL of hydrochloroauric acid (HAuCl4) (Sigma-Aldrich, Taufkirchen, Germany) solution was added to 95 mL purified water"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "sodium citrate solution (Sigma-Aldrich, Taufkirchen, Germany) was added to 5 mL of distilled water in a bath type sonicator for 30 minutes"
+    }
+   ],
+   "temperature_C": {
+    "value": 97,
+    "evidence": "When the hydrochloroauric acid solution reached 97°C, the solution containing sodium citrate was added at 1 mL/s"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "The mixture was held on a heating plate (280°C) for 10 minutes"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": null,
+     "evidence": "The results suggested that GNPs were spherical, and the core diameters were approximately 15 nm (Figure 2A)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 525,
+     "evidence": "Figure 2B clearly shows that unconjugated GNP of 15 nm size gave a maximum peak at approximately 525 nm wavelength"
+    }
+   },
+   "post_synthesis_modification": "PEG-NH2 coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "cetuximab",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 25,
+   "particle_size_nm": 15,
+   "surface_chemistry": "PEG-NH2",
+   "evidence": "The nanodrug complex was obtained by binding of 25 µg cetuximab (CTX) (Merck, Darmstadt, Germany) and conjugation of 5 µg cisplatin (Pt(NH3)2Cl2) (CDDP) (Sigma-Aldrich, Taufkirchen, Germany) to GNP surfaces functionalized with PEG-NH2"
+  },
+  {
+   "drug": "cisplatin",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 5,
+   "particle_size_nm": 15,
+   "surface_chemistry": "PEG-NH2",
+   "evidence": "The nanodrug complex was obtained by binding of 25 µg cetuximab (CTX) (Merck, Darmstadt, Germany) and conjugation of 5 µg cisplatin (Pt(NH3)2Cl2) (CDDP) (Sigma-Aldrich, Taufkirchen, Germany) to GNP surfaces functionalized with PEG-NH2"
+  }
+ ],
+ "notes": "The drug loading values are given as absolute amounts (25 µg CTX and 5 µg CDDP) but not as percentages of the carrier. The PEGylation step is described as post-synthesis modification. The particle size (15 nm) is derived from TEM characterization.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

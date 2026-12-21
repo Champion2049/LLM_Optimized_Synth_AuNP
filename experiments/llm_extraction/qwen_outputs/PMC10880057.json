@@ -1,0 +1,78 @@
+{
+ "doi": "10.1021/acsabm.3c01158",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "thermal reduction of HAuCl4 in the presence of PEG750-SH",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.075,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "75 μL of 1 M HAuCl4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PEG750-SH",
+     "volume_mL": 25,
+     "concentration_mM": 2.4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "25 mL of 2.4 mM PEG750-SH water solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 95,
+    "evidence": "heated at 95 °C"
+   },
+   "time_min": {
+    "value": 35,
+    "evidence": "heated at 95 °C for 35 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 1.9,
+     "sd": 0.3,
+     "evidence": "The core size of the PEG-AuNPs was determined by TEM imaging and appeared to be 1.9 ± 0.3 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 4.3,
+     "sd": 0.8,
+     "evidence": "the hydrodynamic diameter of the PEG-AuNPs was measured by dynamic light scattering (DLS) and appeared to be 4.3 ± 0.8 nm"
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "125I",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": 37,
+   "particle_size_nm": 2,
+   "surface_chemistry": "PEG-thiol",
+   "evidence": "125I-PEG-AuNPs having 37 kBq 125I"
+  }
+ ],
+ "notes": "The PEG-AuNPs were synthesized by thermal reduction of HAuCl4 in the presence of PEG750-SH. The core size was measured by TEM as 1.9 ± 0.3 nm, and the hydrodynamic diameter by DLS as 4.3 ± 0.8 nm. The PEG coating was responsible for the neutral zeta potential. The PEG-AuNPs were radiolabeled with 125I for in vitro studies.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

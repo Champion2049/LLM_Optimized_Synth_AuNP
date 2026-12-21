@@ -1,0 +1,93 @@
+{
+ "doi": "10.1002/open.201402092",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Brust-Schiffrin",
+   "route_reason": "The Brust–Schiffrin method was used for the synthesis of water-soluble GNPs.",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3 H2O",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.16,
+     "mass_mg": 63,
+     "evidence": "HAuCl4⋅3 H2O (63 mg, 0.16 mmol) was dissolved in H2O (5 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 1.26,
+     "mass_mg": 45,
+     "evidence": "An excess of aqueous reducing agent NaBH4 (45 mg, 1.26 mmol) in H2O (5 mL) was also added to the mixture"
+    },
+    {
+     "role": "stabilizer",
+     "name": "tetraoctyl ammonium bromide",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.37,
+     "mass_mg": 202,
+     "evidence": "tetraoctyl ammonium bromide (202 mg, 0.37 mmol) in toluene (10 mL)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PR-SH",
+     "volume_mL": 1.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.021,
+     "mass_mg": 20,
+     "evidence": "PR-SH (20 mg, 0.021 mmol) was dissolved in toluene (1.5 mL)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "thiol-PEG",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.042,
+     "mass_mg": 20,
+     "evidence": "thiol-PEG (20 mg, 0.042 mmol) was added to the biphasic solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The reaction was allowed to occur while stirring at rt overnight."
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "The reaction was allowed to occur while stirring at rt overnight."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 3.75,
+     "sd": 0.5,
+     "evidence": "The corresponding histogram shows diameters in the range of 3.5 to 4 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The typical surface plasmon resonance (SPR) peak of the GNP at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of GNP-PR/PEG was performed using the Brust–Schiffrin method. The GNPs were characterized using TEM, UV/Vis, and XPS. The diameter of the GNPs was reported as 3.5 to 4 nm. The SPR peak was observed at 520 nm. The porphyrin to NP ratio was estimated as 33 porphyrin adducts per GNP based on the absorption spectra and TEM diameter.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

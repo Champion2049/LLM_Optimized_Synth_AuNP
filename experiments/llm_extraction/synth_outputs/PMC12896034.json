@@ -1,0 +1,33 @@
+{
+  "doi": "10.1186/s12951-026-04031-y",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB, AgNO3, HCl and hydroquinone with NaBH4 injection gives gold nanorods",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.0225, "concentration_mM": 100, "evidence": "22.5 µL of AgNO3 (100 mM)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.4, "concentration_mM": 10, "evidence": "0.4 mL of HauCl4 (10 mM)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 10, "concentration_mM": 100, "evidence": "10 mL of CTAB (0.1 M)"},
+        {"role": "pH", "name": "HCl", "concentration_mM": 1000, "evidence": "10–30 µL of HCl (1 M)"},
+        {"role": "reducer", "name": "hydroquinone", "volume_mL": 0.525, "concentration_mM": 100, "evidence": "525 µL of hydroquinone (0.1 M)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.025, "evidence": "25 µL of precooled NaBH4 solution"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 960, "evidence": "The reaction liquid was stirred at room temperature for 16 h"},
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null,
+        "zeta_mV": {"value": 25.3, "sd": 3.6, "evidence": "the zeta potential was 25.3 ± 3.6 mV"},
+        "spr_nm": {"value": 1000, "evidence": "The maximum LSPR peak of the AuNRs prepared in this work is located at approximately 1000 nm"}
+      },
+      "post_synthesis_modification": "CTAB replaced with PVP, then Cu2-xSe grown on the rods (lollipop nanoprobe)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Rod dimensions are not stated in the text (only in figures). The 117 nm hydration radius belongs to the Cu2-xSe-coated nanoprobe and is omitted. HCl volume is a range (10-30 µL), so volume was left null. NaBH4 concentration not given."
+}

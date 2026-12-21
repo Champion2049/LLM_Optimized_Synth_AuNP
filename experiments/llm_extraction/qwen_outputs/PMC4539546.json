@@ -1,0 +1,121 @@
+{
+ "doi": "10.1038/srep13181",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "HAuCl4 mixed with MWCNT and sonicated",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a solution of HAuCl4 (~10−4 mole %)"
+    },
+    {
+     "role": "other",
+     "name": "MWCNT",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 15,
+     "evidence": "MWCNT (15–25 mg in 10 mL DI water)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "room temperature experiments"
+   },
+   "time_min": {
+    "value": 40,
+    "evidence": "after mixing manually for around 10 min, it was kept for 30 min in an ultrasound bath"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 90,
+     "sd": 10,
+     "evidence": "The size of gold nanoparticles formed under these conditions is around 90–100 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 548,
+     "evidence": "The absorbance peak of the nanocomposite is measured at 548 nm."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "HAuCl4 mixed with MWCNT and frozen",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "aqueous solutions of gold chloride having concentrations in the range of 1.0 × 10−4–4.0 × 10−4 mol %"
+    },
+    {
+     "role": "other",
+     "name": "MWCNT",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 10,
+     "evidence": "MWCNTs (10 mg) were suspended in 10 mL DI water"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The temperature in the vacuum chamber of the instrument during the whole experiment was well below of the melting point of the HAuCl4 solution."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 80,
+     "sd": 20,
+     "evidence": "The size of nanoparticles is found in the range of 80–100 nm as shown in the size distribution in Fig. 5(d)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes two syntheses involving HAuCl4 and MWCNT. The first synthesis involves sonication and room temperature, while the second involves freezing. The sizes and SPR shifts are reported for both syntheses.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

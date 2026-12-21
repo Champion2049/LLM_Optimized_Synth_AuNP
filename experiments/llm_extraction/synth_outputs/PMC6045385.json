@@ -1,0 +1,23 @@
+{
+  "doi": "10.1021/acsomega.8b00215",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich",
+      "route_reason": "citrate reduction of chloroauric acid under boiling, stated as Turkevich method",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "chloroauric acid", "volume_mL": null, "concentration_mM": 0.1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "where 0.1 mM chloroauric acid was reduced by 10 mg/mL citric acid under boiling water conditions"},
+        {"role": "reducer", "name": "citric acid", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "reduced by 10 mg/mL citric acid under boiling water conditions"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "reduced by 10 mg/mL citric acid under boiling water conditions"},
+      "time_min": null, "pH": null,
+      "product": {"shape": null,
+        "tem_diameter_nm": {"value": 20, "sd": null, "evidence": "The transmission electron microscopy (TEM) analysis indicated that the particles are around 20 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 530, "evidence": "displayed a peak in the UV–vis spectrum at 530 nm"}},
+      "post_synthesis_modification": "coated on NH3 plasma-treated PEI films (SPR shifts to 580 nm)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "10 mg/mL citric acid is 1% w/v (stated as mg/mL, entered as 1 in pct field); volumes not given."
+}

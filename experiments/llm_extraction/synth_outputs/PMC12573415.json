@@ -1,0 +1,20 @@
+{
+  "doi": "10.1039/d5ra06637a",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich", "route_reason": "heated HAuCl4 reduced with sodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·H2O", "volume_mL": 20, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 8, "evidence": "The 20 mL of the HAuCl4·H2O solution (8 mg) was heated until it reached 105 °C."},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Then, the sodium citrate solution was added."}
+      ],
+      "temperature_C": {"value": 105, "evidence": "The 20 mL of the HAuCl4·H2O solution (8 mg) was heated until it reached 105 °C."},
+      "time_min": {"value": 10, "evidence": "Heating was maintained until the solution turned red, and for 10 minutes more."},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "SiO2 coating, TiO2 shell, SiO2 removal, nickel ferrite composite (AuNPs@TiO2@NF)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Sodium citrate amount not given. TEM size of pristine AuNPs is a range (15-30 nm), so no single value recorded. Time is 'until red plus 10 min more'."
+}

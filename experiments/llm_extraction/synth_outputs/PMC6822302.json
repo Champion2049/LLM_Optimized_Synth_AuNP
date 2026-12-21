@@ -1,0 +1,25 @@
+{"doi":"10.3389/fchem.2019.00715","syntheses":[
+{"id":"S1","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB-capped NaBH4 seed for gold nanorods","uses_seed_from":null,
+"reagents":[
+{"role":"surfactant","name":"CTAB","volume_mL":8,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"HAuCl4 (marked solution B) is added to 8 mL CTAB (marked solution A)"},
+{"role":"gold","name":"HAuCl4","volume_mL":null,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"HAuCl4 (marked solution B) is added to 8 mL CTAB (marked solution A)"},
+{"role":"reducer","name":"NaBH4","volume_mL":null,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"NaBH4 is added to the mixture with continuous stirring for 2 min"}],
+"temperature_C":{"value":35,"evidence":"mixed in a magnetic stirrer at 35°C, NaBH4 is added to the mixture"},
+"time_min":null,"pH":null,
+"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":null},
+{"id":"S2","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB, AgNO3, HCl, ascorbic acid growth with seed","uses_seed_from":"S1",
+"reagents":[
+{"role":"surfactant","name":"CTAB","volume_mL":20,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"are added, respectively, to 20 mL CTAB (marked solution a)"},
+{"role":"shape_director","name":"AgNO3","volume_mL":null,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"AgNO3 (marked solution c) and HAuCl4 (marked solution b) are added"},
+{"role":"gold","name":"HAuCl4","volume_mL":null,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"AgNO3 (marked solution c) and HAuCl4 (marked solution b) are added"},
+{"role":"pH","name":"HCl","volume_mL":null,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"then added HCl to the solution (a)"},
+{"role":"reducer","name":"ascorbic acid","volume_mL":null,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"AA is added to growth solution"},
+{"role":"seed","name":"seed solution","volume_mL":null,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"Adding seed solution to growth solution and setting the mixture in an incubator for 12 h"}],
+"temperature_C":{"value":35,"evidence":"mixed on a magnetic stirrer at 35°C (marked solution 1)"},
+"time_min":{"value":720,"evidence":"setting the mixture in an incubator for 12 h"},
+"pH":null,
+"product":{"shape":"rod","tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":null}],
+"drug_loading":[],
+"notes":"No reagent concentrations or volumes given beyond CTAB volumes. Seed: 2 min stirring then 2 h incubation, so time_min left null. 'Average diameters of these GNRs are 58.7 nm' is ambiguous (diameter vs length), not recorded."}

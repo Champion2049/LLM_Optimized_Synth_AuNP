@@ -1,0 +1,128 @@
+{
+ "doi": "10.1002/ppsc.202300043",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method using CTAB as a surfactant",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4 · 3H2O",
+     "volume_mL": 5,
+     "concentration_mM": 0.5,
+     "evidence": "CTAB solution (5 mL, 0.2 m) was mixed with HAuCl4 · 3H2O (5 mL, 0.0005 m)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "evidence": "ice-cold NaBH4 (600 µL, 0.01 m) was added into the above mixture"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4 · 3H2O",
+     "volume_mL": 45,
+     "concentration_mM": 1,
+     "evidence": "HAuCl4 · 3H2O (45 mL, 0.001 m) was mixed with AgNO3"
+    },
+    {
+     "role": "shape_director",
+     "name": "CTAB",
+     "volume_mL": 45,
+     "concentration_mM": 100,
+     "evidence": "CTAB (45 mL, 0.1 m)"
+    },
+    {
+     "role": "reducer",
+     "name": "Vitamin C",
+     "volume_mL": 0.72,
+     "concentration_mM": 10,
+     "evidence": "addition of Vitamin C (0.72 mL, 0.1 m)"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 3.6,
+     "concentration_mM": 4,
+     "evidence": "AgNO3 (3.60 mL, 0.004 m)"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": 1.44,
+     "concentration_mM": 1000,
+     "evidence": "HCl solution (1.44 mL, 1 m) was then added"
+    }
+   ],
+   "temperature_C": {
+    "value": 28,
+    "evidence": "kept in a water bath at 28 °C for at least 2 h before use"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "kept at 28 °C overnight"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 12.8,
+     "sd": 1.5,
+     "evidence": "particle length and width of 47.8±3.1 and 12.8±1.5 nm, respectively"
+    },
+    "rod_length_nm": {
+     "value": 47.8,
+     "sd": 3.1,
+     "evidence": "particle length and width of 47.8±3.1 and 12.8±1.5 nm, respectively"
+    },
+    "spr_nm": {
+     "value": 848,
+     "evidence": "LLSPR peak of 848 nm"
+    }
+   },
+   "post_synthesis_modification": "dialysis followed by centrifugation"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method using CTAB as a surfactant",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "MeO-PEG-SH",
+     "volume_mL": 0.2,
+     "concentration_mM": 5,
+     "evidence": "MeO-PEG-SH (200 µL, 5 mm)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirred for 24 h at RT"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "stirred for 24 h at RT"
+   },
+   "product": {
+    "shape": "rod",
+    "zeta_mV": {
+     "value": -12.7,
+     "evidence": "zeta potential of PEG-AuNRs however decreased dramatically to −12.7 ± 8.1 mV"
+    },
+    "spr_nm": {
+     "value": 856,
+     "evidence": "LLSPR peak of PEG-AuNRs demonstrated a slight redshift from 845 to 856 nm"
+    }
+   },
+   "post_synthesis_modification": "PEGylation"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of CTAB-AuNRs and their subsequent PEGylation. The purification method (dialysis and centrifugation) is considered a post-synthesis modification. The PEGylation step is a separate synthesis (S2) that uses the CTAB-AuNRs from S1. The TEM diameter and rod length are derived from the TEM images of CTAB-AuNRs-4′. The LLSPR peak of 848 nm is from the purified CTAB-AuNRs-4′. The PEG-AuNRs show a slight redshift in the LLSPR peak to 856 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

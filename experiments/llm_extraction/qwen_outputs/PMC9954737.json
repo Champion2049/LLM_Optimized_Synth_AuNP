@@ -1,0 +1,90 @@
+{
+ "doi": "10.3390/bios13020272",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "constant pressure plating and cyclic voltammetry",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "prepared solution (10 mM HAuCl4,0.5 M H2SO4)"
+    },
+    {
+     "role": "solvent",
+     "name": "H2SO4",
+     "volume_mL": null,
+     "concentration_mM": 500,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "prepared solution (10 mM HAuCl4,0.5 M H2SO4)"
+    },
+    {
+     "role": "reducer",
+     "name": "HCl",
+     "volume_mL": null,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "plating solution (1 M HCL, 0.3 M aniline, 12 mg/mL PSS)"
+    },
+    {
+     "role": "shape_director",
+     "name": "aniline",
+     "volume_mL": null,
+     "concentration_mM": 300,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "plating solution (1 M HCL, 0.3 M aniline, 12 mg/mL PSS)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PSS",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.2,
+     "amount_mmol": null,
+     "mass_mg": 12,
+     "evidence": "plating solution (1 M HCL, 0.3 M aniline, 12 mg/mL PSS)"
+    }
+   ],
+   "temperature_C": {
+    "value": 37,
+    "evidence": "60 min in a 37 °C thermostat"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "60 min in a 37 °C thermostat"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 100,
+     "sd": null,
+     "evidence": "the surface morphology of the electropolymerized PANI electrode is a striped mesh of polyaniline with a diameter of about 100 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PANI:PSS film via cyclic voltammetry"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves the preparation of a PANI:PSS film on an electrode surface via cyclic voltammetry and gold reduction. The particle size of 100 nm is derived from the description of the surface morphology of the electropolymerized PANI electrode. The PSS concentration is given as 12 mg/mL, which is recorded as concentration_pct_wv.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

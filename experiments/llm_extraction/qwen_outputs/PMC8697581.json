@@ -1,0 +1,148 @@
+{
+ "doi": "10.1039/d0ra09417j",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "reduction of silver ions in organic solvent at high temperatures",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·xH2O",
+     "volume_mL": 15,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 15,
+     "evidence": "15 mg HAuCl4·xH2O dissolving in 15 mL dibenzyl ether and 0.5 mL OLA"
+    },
+    {
+     "role": "stabilizer",
+     "name": "OLA",
+     "volume_mL": 0.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "15 mg HAuCl4·xH2O dissolving in 15 mL dibenzyl ether and 0.5 mL OLA"
+    },
+    {
+     "role": "solvent",
+     "name": "dibenzyl ether",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL solution of the purified Ag sample was diluted into 20 mL dibenzyl ether"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "The solution was magnetically stirred and then slowly heated to the desired temperature."
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "After 10 min, the solution was cooled down to room temperature."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "hollow",
+    "tem_diameter_nm": {
+     "value": 16,
+     "sd": null,
+     "evidence": "Small hollow Au nanostructures (≈16 nm) were fabricated utilizing Ag nanoparticles as self-sacrificed nanotemplates."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 26,
+     "evidence": "As for the NaCl concentrations up to 280 mM, the hydrodynamic size remained almost unchanged at around 26 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 700,
+     "evidence": "The obtained hollow Au NPs showed a red-shift of the SPR peak to 700 nm"
+    }
+   },
+   "post_synthesis_modification": "PMAO encapsulation"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "reduction of silver ions in organic solvent at high temperatures",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "AgNO3",
+     "volume_mL": 6,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AgNO3 was dissolved in 6 mL OLA."
+    },
+    {
+     "role": "solvent",
+     "name": "OLA",
+     "volume_mL": 6,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AgNO3 was dissolved in 6 mL OLA."
+    },
+    {
+     "role": "solvent",
+     "name": "DCB",
+     "volume_mL": 40,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The mixture of AgNO3 in 6 mL OLA was then added into a three-neck flask containing 40 mL DCB."
+    }
+   ],
+   "temperature_C": {
+    "value": 180,
+    "evidence": "The mixture was refluxed at around 180 °C at a heating rate of 5 °C min−1"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "and maintained for 60 min before cooling down to room temperature."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": null,
+     "evidence": "The Ag sample synthesized at 217 mM AgNO3 precursor (Fig. 1d) with a size of 15 nm was used as nanotemplate for the formation of the hollow gold nanoparticles."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 400,
+     "evidence": "The 15 nm Ag nanotemplate solution (0 mL HAuCl4) exhibited a typically narrow and strong SPR peak of solid Ag NPs at around 400 nm."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of Ag templates is described in detail, and the hollow Au nanostructures are synthesized using the Ag templates via a galvanic replacement method. The SPR peak of the hollow Au nanostructures is reported to shift to 700 nm. The Ag templates are spherical with a size of 15 nm. The hollow Au nanostructures are approximately 16 nm in size and are PMAO encapsulated.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

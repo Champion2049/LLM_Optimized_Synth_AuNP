@@ -1,0 +1,61 @@
+{
+ "doi": "10.3390/pharmaceutics12050481",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "gold nanoparticles formed on silicon surface via ion reaction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "gold ions",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "In solution, the ions of gold react with the exposed silicon surface yielding gold nanoparticles with an average particle size d ≈ 20 nm."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "MeP1 silicon with an average pore size of PS ≈ 11 nm was obtained using a mixture of HF, D.I. (de-ionized) water and ethanol in a proportion of 1:1:1 in volume. In the process, a value of current density of I = 20 mA/cm2 was applied for 5 min at 25 °C."
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "In the process, a value of current density of I = 20 mA/cm2 was applied for 5 min at 25 °C."
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 8,
+     "sd": 1,
+     "evidence": "SEM images of the sample surface (Figure 2d–f) and a convenient analysis of data (Supporting Information 2 of Supplementary Materials) indicate that the average diameter of the gold nanoparticles is snp = 8 nm, with a small deviation around the mean σ(snp) ≈ 1 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "anti-tumor drug",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": 87,
+   "particle_size_nm": 20,
+   "surface_chemistry": null,
+   "evidence": "When we considered the effect of the release over time of an anti-tumor drug, we observed that the maximum reduction of cell growth is found for MeP2 substrates 36 and 48 h after seeding, with a decrease in the number of adhering cells up to 87% with respect to the same substrates without drug."
+  }
+ ],
+ "notes": "The synthesis of gold nanoparticles is described as occurring on the silicon surface via reaction of gold ions with the silicon surface. The particle size is reported as 8 nm with a standard deviation of 1 nm. Drug loading is reported as a reduction in cell growth of up to 87% for MeP2 substrates with an anti-tumor drug.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

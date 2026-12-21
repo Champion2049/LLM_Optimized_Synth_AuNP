@@ -1,0 +1,72 @@
+{
+ "doi": "10.1186/s12934-026-02936-9",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "reduction of chloroauric acid with trisodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid (HAuCl₄)",
+     "volume_mL": 20,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 mL of 1.0 mM chloroauric acid (HAuCl₄)"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL aliquot of 1% (w/v) trisodium citrate dihydrate solution"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "heated to boiling under continuous magnetic stirring"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "The reaction mixture was maintained at a boiling temperature for 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 50,
+     "sd": 5,
+     "evidence": "SEM imaging at 110,000× magnification confirmed a monodisperse spherical morphology with a narrow size distribution (50 ± 5 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 55,
+     "sd": 3,
+     "evidence": "DLS measurements indicated a hydrodynamic diameter of 55 ± 3 nm"
+    },
+    "zeta_mV": {
+     "value": -32,
+     "sd": 2,
+     "evidence": "Zeta potential measurements in 0.02 M NaCl (pH 7.0) demonstrated a surface charge of -32 ± 2 mV"
+    },
+    "spr_nm": {
+     "value": 550,
+     "evidence": "revealing a distinct localized surface plasmon resonance (LSPR) peak at 550 nm"
+    }
+   },
+   "post_synthesis_modification": "precursor loading (L-phenylalanine, L-tyrosine, tyramine)"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of CH-AuNPs is described in detail. The nanoparticles are later used in experiments with fungal cultures, but no drug loading or encapsulation metrics are reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

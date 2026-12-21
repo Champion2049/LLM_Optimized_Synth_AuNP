@@ -1,0 +1,134 @@
+{
+ "doi": "10.1155/ijbm/1381604",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate capping method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AuNPs were synthesized following the citrate capping method"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AuNPs were synthesized by employing the temperature‐controlled reduction of HAuCl4 with trisodium citrate in an aqueous medium"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": "temperature‐controlled reduction"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 19.02,
+     "sd": 3.08,
+     "evidence": "The FE‐SEM (Figures 3(a), 3(b)) and TEM (Figure 4(a)) images of AuNP showed spherical‐shaped particles, with an average size of 20.35 ± 2.06 nm and 19.02 ± 3.08 nm, respectively."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 25,
+     "evidence": "The diffusivity of AuNPs in solution yielded an average hydrodynamic size of 25 ± 5 nm"
+    },
+    "zeta_mV": {
+     "value": -31.93,
+     "evidence": "The citrate‐stabilized AuNPs have a net charge of −31.93 mV"
+    },
+    "spr_nm": {
+     "value": 528,
+     "evidence": "The UV–visible spectra of the wine‐red colored colloidal solution of the synthesized AuNPs show a plasmon band at 528 nm"
+    }
+   },
+   "post_synthesis_modification": "p62 coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate capping method",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Gold nanoparticles (AuNPs) were kinetically synthesized from HAuCl4, which were then coated with the purified moringa leaf protein p62."
+    },
+    {
+     "role": "stabilizer",
+     "name": "p62",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Gold nanoparticles (AuNPs) were kinetically synthesized from HAuCl4, which were then coated with the purified moringa leaf protein p62."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 60,
+     "evidence": "The average hydrodynamic diameter (size distribution) of p62‐AuNPs, meanwhile, was calculated at 60 ± 7 nm"
+    },
+    "zeta_mV": {
+     "value": -12.92,
+     "evidence": "The zeta potential of the p62‐AuNPs was found to drop to −12.92 mV"
+    },
+    "spr_nm": {
+     "value": 524,
+     "evidence": "The UV–visible spectra for the p62‐AuNPs, when compared to that of the bare AuNPs, showed a blue shift with a plasmon band at 524 nm"
+    }
+   },
+   "post_synthesis_modification": "p62 coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes two syntheses: one for citrate-stabilized AuNPs (S1) and a second for p62-coated AuNPs (S2) using the same citrate method. The p62 coating is considered a post-synthesis modification. The hydrodynamic size of the p62-coated AuNPs is larger than the TEM-measured size of the bare AuNPs, which is consistent with the formation of a protein corona.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

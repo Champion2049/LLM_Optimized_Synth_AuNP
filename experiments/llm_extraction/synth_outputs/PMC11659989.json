@@ -1,0 +1,31 @@
+{
+  "doi": "10.1021/acsmeasuresciau.4c00032",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "boiling HAuCl4 reduced by sodium citrate (Turkevich with slight modification)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 50, "concentration_mM": 0.125, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a 50 mL 0.125 mM solution of HAuCl4·3H2O reached the boiling point"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 0.919, "concentration_mM": 34.0, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "919 μL of a 34.0 mM (1.0 wt %) NaCt solution"}
+      ],
+      "temperature_C": {"value": 100, "evidence": "The solution was then kept at 100 °C and stirred for another 20 min to complete the reaction."},
+      "time_min": {"value": 20, "evidence": "The solution was then kept at 100 °C and stirred for another 20 min to complete the reaction."},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 14.88, "sd": null, "evidence": "bare AuNPs possessed a spherical shape with an average diameter of about 14.88 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 21.71, "evidence": "Bare AuNPs were monodispersed with a hydrodynamic diameter of 21.71 ± 0.07 nm as measured by DLS"},
+        "zeta_mV": {"value": -33.6, "evidence": "positively shifted from −33.60 ± 1.089 mV to −12.40 ± 0.964 mV after PEG coating"},
+        "spr_nm": {"value": 519, "evidence": "the bare AuNPs showed maximum absorption and yielded a characteristic peak at 519 nm"}
+      },
+      "post_synthesis_modification": "HS-PEG12-COOH coating then anti-SARS-CoV-2 spike antibody conjugation"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Sodium citrate also given as 1.0 wt %, recorded as 34.0 mM."
+}

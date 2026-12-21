@@ -1,0 +1,80 @@
+{
+ "doi": "10.3390/molecules31101714",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "reduction of Au3+ with sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "heating 50 mL of a 1 mM HAuCl4 solution to boiling under reflux with continuous stirring."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 5,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 38.8 mM sodium citrate solution is added to the boiling mixture."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heating 50 mL of a 1 mM HAuCl4 solution to boiling under reflux with continuous stirring."
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "boiling continued for 15 min."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12,
+     "sd": 2,
+     "evidence": "SEM showed a nanoparticle size of 12 ± 2 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 11.4,
+     "evidence": "an average size of 11.4 ± 3.2 nm revealed by dynamic light scattering"
+    },
+    "zeta_mV": {
+     "value": -37,
+     "evidence": "the magnitude of cGNP zeta potential decreases from −37 mV to −17 mV"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "the extinction spectrum of the obtained GNP dispersion is characterized by a band centered at 520 nm."
+    }
+   },
+   "post_synthesis_modification": "L-cysteine, CTAB, PEG-SH, PDDA, PSS"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "sotalol",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 20,
+   "particle_size_nm": 12,
+   "surface_chemistry": "citrate-stabilized",
+   "evidence": "a number of sotalol molecules per m2 of gold surface was estimated as 1.2 × 1019 molecules per m2, which is equivalent to 20 μM per m2."
+  }
+ ],
+ "notes": "The zeta potential of the citrate-stabilized GNPs was reported to decrease from -37 mV to -17 mV when pH increased from 5.5 to 9. The surface modification with CTAB and PDDA resulted in positive zeta potentials (+27.4 mV and +43.2 mV, respectively).",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

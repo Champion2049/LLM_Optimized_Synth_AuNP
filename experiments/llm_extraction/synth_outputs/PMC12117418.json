@@ -1,0 +1,151 @@
+{
+  "doi": "10.1021/prechem.4c00105",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "CTAB-capped Au clusters from NaBH4 reduction, used as seeds",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "mixing 5 mL of aqueous CTAB (200 mM) and 5 mL of aqueous HAuCl4 (0.5 mM) in a 20 mL glass vial"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "mixing 5 mL of aqueous CTAB (200 mM) and 5 mL of aqueous HAuCl4 (0.5 mM) in a 20 mL glass vial"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "freshly prepared 0.6 mL of aqueous NaBH4 (10 mM) in one-shot at 27 °C"}
+      ],
+      "temperature_C": {"value": 27, "evidence": "freshly prepared 0.6 mL of aqueous NaBH4 (10 mM) in one-shot at 27 °C"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "cluster",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "CTAC/ascorbic acid growth of clusters into 10 nm spheres",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAC", "volume_mL": 2, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "2 mL of aqueous CTAC (200 mM), 2 mL of aqueous HAuCl4 (0.5 mM), and 1.5 mL of aqueous AA (100 mM) were mixed"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 2, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "2 mL of aqueous CTAC (200 mM), 2 mL of aqueous HAuCl4 (0.5 mM), and 1.5 mL of aqueous AA (100 mM) were mixed"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 1.5, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "2 mL of aqueous CTAC (200 mM), 2 mL of aqueous HAuCl4 (0.5 mM), and 1.5 mL of aqueous AA (100 mM) were mixed"},
+        {"role": "seed", "name": "Au clusters", "volume_mL": 0.05, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Then, 50 μL of the aqueous suspension of Au clusters was introduced"}
+      ],
+      "temperature_C": {"value": 27, "evidence": "The reaction was allowed to proceed at 27 °C for 15 min."},
+      "time_min": {"value": 15, "evidence": "The reaction was allowed to proceed at 27 °C for 15 min."},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 9.7, "sd": 0.2, "evidence": "we first prepared Au spheres of 9.7 ± 0.2 nm in diameter by following a protocol involving one-shot injection"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 521, "evidence": "For the 10 nm Au spheres, they exhibited a sharp LSPR peak at 521 nm"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "one-shot HAuCl4 injection with KBr (Br- caps {100}) on 10 nm seeds gives cubes",
+      "uses_seed_from": "S2",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAC", "volume_mL": 2, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "2 mL of aqueous CTAC (100 mM) was mixed with 130 μL of aqueous AA (10 mM), 10 μL of aqueous KBr (125 mM), and 20 μL of the 10 nm Au spheres"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.13, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "2 mL of aqueous CTAC (100 mM) was mixed with 130 μL of aqueous AA (10 mM), 10 μL of aqueous KBr (125 mM), and 20 μL of the 10 nm Au spheres"},
+        {"role": "shape_director", "name": "KBr", "volume_mL": 0.01, "concentration_mM": 125, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "2 mL of aqueous CTAC (100 mM) was mixed with 130 μL of aqueous AA (10 mM), 10 μL of aqueous KBr (125 mM), and 20 μL of the 10 nm Au spheres"},
+        {"role": "seed", "name": "10 nm Au spheres", "volume_mL": 0.02, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "2 mL of aqueous CTAC (100 mM) was mixed with 130 μL of aqueous AA (10 mM), 10 μL of aqueous KBr (125 mM), and 20 μL of the 10 nm Au spheres"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 2, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "followed by the one-shot injection of 2 mL of aqueous HAuCl4 (0.5 mM)"}
+      ],
+      "temperature_C": {"value": 27, "evidence": "Then, the reaction was allowed to proceed for 25 min at 27 °C."},
+      "time_min": {"value": 25, "evidence": "Then, the reaction was allowed to proceed for 25 min at 27 °C."},
+      "pH": null,
+      "product": {
+        "shape": "cube",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 544, "evidence": "Following their growth into nanocubes, the LSPR peak red-shifted to 544 nm"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S4",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "dropwise HAuCl4 addition by syringe pump to 10 nm seeds (comparison method)",
+      "uses_seed_from": "S2",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAC", "volume_mL": 2, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "a mixture of 2 mL of aqueous CTAC (100 mM), 130 μL of aqueous AA (10 mM), and 20 μL of the 10 nm Au spheres was prepared"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.13, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "a mixture of 2 mL of aqueous CTAC (100 mM), 130 μL of aqueous AA (10 mM), and 20 μL of the 10 nm Au spheres was prepared"},
+        {"role": "seed", "name": "10 nm Au spheres", "volume_mL": 0.02, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "a mixture of 2 mL of aqueous CTAC (100 mM), 130 μL of aqueous AA (10 mM), and 20 μL of the 10 nm Au spheres was prepared"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 2, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "2 mL of aqueous HAuCl4 (0.5 mM) was introduced dropwise using a syringe pump at an injection rate of 2 mL/h"}
+      ],
+      "temperature_C": {"value": 27, "evidence": "Afterward, the reaction was allowed to proceed for another 10 min at 27 °C"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 37.3, "sd": 0.5, "evidence": "the dropwise method yielded spheres with an average diameter of 37.3 ± 0.5 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S5",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "thermal aging of Au nanocubes in aqueous CTAC converts them to spheres",
+      "uses_seed_from": "S3",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAC (aqueous)", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Finally, we incubated the nanocubes in an aqueous CTAC solution at an elevated temperature to transform them into spheres"}
+      ],
+      "temperature_C": {"value": 97, "evidence": "followed by a shape transformation from cubes to spheres at 97 °C"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 35.5, "sd": 0.4, "evidence": "to transform them into spheres with an average diameter of 35.5 ± 0.4 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 523, "evidence": "the LSPR peak was blue-shifted to 523 nm"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S3 cubes have an average edge length of 30.4 ± 1.2 nm (no edge-length field, so tem_diameter left null). S5 incubation time and CTAC concentration not given in the excerpt (shift occurred within first 10 s to 1800 s of incubation)."
+}

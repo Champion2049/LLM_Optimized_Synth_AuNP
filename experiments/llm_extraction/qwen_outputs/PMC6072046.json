@@ -1,0 +1,96 @@
+{
+ "doi": "10.1371/journal.pone.0201626",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Other",
+   "route_reason": "aqueous-based seed-mediated growth using butenoic acid as reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the aqueous-based seed-mediated growth of monodisperse gold octahedra with wide range of sizes (50–150 nm in side length) has been investigated to reduce different amounts of HAuCl4 using butenoic acid as reducing agent"
+    },
+    {
+     "role": "reducer",
+     "name": "butenoic acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the aqueous-based seed-mediated growth of monodisperse gold octahedra with wide range of sizes (50–150 nm in side length) has been investigated to reduce different amounts of HAuCl4 using butenoic acid as reducing agent"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "octahedron",
+    "tem_diameter_nm": {
+     "value": 50,
+     "sd": 100,
+     "evidence": "monodisperse gold octahedra with wide range of sizes (50–150 nm in side length)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "the unfunctionalized AuNPs were stable in solution with a wine-red color and has an absorption peak at 520 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "cited",
+   "route": "Other",
+   "route_reason": "procedure previously described in the literature",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "we successfully prepared AuNPs with a uniform diameter of 13 nm by following a procedure previously described in the literature"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13,
+     "sd": null,
+     "evidence": "we successfully prepared AuNPs with a uniform diameter of 13 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "the unfunctionalized AuNPs were stable in solution with a wine-red color and has an absorption peak at 520 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper does not provide detailed synthesis recipes for the AuNPs, only citing previous methods. The 13 nm AuNPs are described as being prepared by a previously described procedure. The octahedral AuNPs are synthesized using butenoic acid as a reducing agent. The 520 nm SPR is associated with unfunctionalized AuNPs.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

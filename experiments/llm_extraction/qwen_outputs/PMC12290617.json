@@ -1,0 +1,76 @@
+{
+ "doi": "10.1021/acsomega.5c00379",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "reduction of HAuCl4 with sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 1% HAuCl4 solution was added"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 3,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3 mL of 1% trisodium citrate aqueous solution was added"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 0.1% ascorbic acid aqueous solution was added"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "brought to a boil"
+   },
+   "time_min": {
+    "value": 31,
+    "evidence": "kept boiling for 30 min, and 1 min of stirring after ascorbic acid addition"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 23.93,
+     "sd": 0.44,
+     "evidence": "DLS analysis revealed that the AuNPs had an average diameter of 23.93 ± 0.44 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 519,
+     "evidence": "the solution exhibited a maximum absorption peak at 519 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper does not report drug loading data. The synthesis is described using the Frens’ method, which is a variant of the Turkevich method. The time includes 30 min of boiling and 1 min of stirring after ascorbic acid addition.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

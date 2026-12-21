@@ -1,0 +1,66 @@
+{
+ "doi": "10.1186/1477-3155-10-11",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Turkevich",
+   "route_reason": "prepared as previously described by Turkevich et al.",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an aqueous solution of sodium citrate was added to a hydrogen tetrachloroaurate (HAuCl4) solution"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an aqueous solution of sodium citrate was added to a hydrogen tetrachloroaurate (HAuCl4) solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "previously heated to 90°C"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "the system was maintained under reflux with magnetic stirring for 20 min"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 25,
+     "sd": null,
+     "evidence": "TEM image of nanoparticles revealed the presence of nearly spherical particles with mean particles diameter of 25 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "the electron spectrum shows an absorption peak at approximately 520 nm, attributed to the surface plasmon resonance absorption"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis is cited from Turkevich et al. (1951), and no specific reagent concentrations or volumes are provided in the text.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

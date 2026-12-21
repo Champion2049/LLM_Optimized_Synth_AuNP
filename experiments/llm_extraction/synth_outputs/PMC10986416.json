@@ -1,0 +1,34 @@
+{
+  "doi": "10.2147/nsa.s448883",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other", "route_reason": "NaBH4 reduction of HAuCl4 in presence of DOX and carboxylated PEG", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 20, "concentration_mM": 80, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "20 mL of HAuCl4 solution (0.08M) was mixed with DOX (5 mL, 0.1M)"},
+        {"role": "other", "name": "doxorubicin", "volume_mL": 5, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "20 mL of HAuCl4 solution (0.08M) was mixed with DOX (5 mL, 0.1M)"},
+        {"role": "stabilizer", "name": "dicarboxylic PEG-600", "volume_mL": 0.25, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "250 µL of dicarboxylic PEG was added"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.8, "concentration_mM": 30, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "800 µL of aqueous 0.03M NaBH4 was added immediately"}
+      ],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Other", "route_reason": "gemcitabine grafted electrostatically onto S1 particles", "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "other", "name": "gemcitabine", "volume_mL": 1, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1mL of GEM (0.01M) was added to 20mL of DOX in PEG-AuNPs (0.1M)"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 1080, "evidence": "magnetically stirring for 18h at room temperature"},
+      "pH": null,
+      "product": {"shape": null,
+        "tem_diameter_nm": {"value": 33, "sd": 7.2, "evidence": "with an average size of 33 ± 7.2nm (Figure 1A)"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null,
+        "zeta_mV": {"value": -28, "evidence": "z-potential = −28 ±1 mV"},
+        "spr_nm": {"value": 555, "evidence": "a surface plasmon band at 555 nm (Figure 1A)"}},
+      "post_synthesis_modification": "gemcitabine grafted to carboxylic groups of PEG on DOX in PEG-AuNPs"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Drug loading efficiency was measured by UV-Vis but no value appears in the excerpt. Reaction temperature not stated (products stored at 27-29 C). S2 size, zeta and SPR belong to the GEM@DOX in PEG-AuNPs."
+}

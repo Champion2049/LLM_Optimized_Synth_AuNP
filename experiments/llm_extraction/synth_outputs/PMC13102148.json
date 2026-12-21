@@ -1,0 +1,31 @@
+{
+  "doi": "10.1039/d6ra02441f",
+  "syntheses": [
+    {"id": "S1", "source": "described", "route": "Seed-Mediated (spheres)", "route_reason": "CTAC/NaBH4 gold seeds", "uses_seed_from": null,
+     "reagents": [
+      {"role": "gold", "name": "HAuCl4", "volume_mL": 0.05, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "50 µL of 0.05 M chloroauric acid solution was added to 5 mL of 0.1 M CTAC solution"},
+      {"role": "surfactant", "name": "CTAC", "volume_mL": 5, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 mL of 0.1 M CTAC solution"},
+      {"role": "reducer", "name": "NaBH4", "volume_mL": 0.2, "concentration_mM": 20, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "200 µL of freshly prepared 0.02 M sodium borohydride solution"}
+     ],
+     "temperature_C": null,
+     "time_min": {"value": 3, "evidence": "After 3 minutes of reaction"},
+     "pH": null,
+     "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+     "post_synthesis_modification": null},
+    {"id": "S2", "source": "described", "route": "Seed-Mediated (spheres)", "route_reason": "seed growth in CTAC with ascorbic acid and HAuCl4, then NaClO etching", "uses_seed_from": "S1",
+     "reagents": [
+      {"role": "seed", "name": "gold seeds", "volume_mL": 0.01, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 µL of these gold seeds and ascorbic acid were introduced into 10 mL of growth solution"},
+      {"role": "solvent", "name": "growth solution", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "introduced into 10 mL of growth solution"},
+      {"role": "gold", "name": "HAuCl4", "volume_mL": 0.05, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "50 µL of 0.05 M chloroauric acid"}
+     ],
+     "temperature_C": {"value": 30, "evidence": "followed by incubation at 30 °C"},
+     "time_min": null,
+     "pH": null,
+     "product": {"shape": "sphere",
+      "tem_diameter_nm": {"value": 80, "evidence": "to ultimately produce around 80 nm gold nanospheres"},
+      "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+     "post_synthesis_modification": "Thiol-DNA origami assembly into multimers"}
+  ],
+  "drug_loading": [],
+  "notes": "Oxidative etching step with 10 uL NaClO and 35 uL of 0.05 M HAuCl4 follows growth. 80 nm is the stated target size, measurement method not given. Seeds are described as 1-3 nm (range, omitted)."
+}

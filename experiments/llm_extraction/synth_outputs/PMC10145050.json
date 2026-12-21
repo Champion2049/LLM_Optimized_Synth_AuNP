@@ -1,0 +1,153 @@
+{
+  "doi": "10.3390/pharmaceutics15041309",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "CTAB-stabilized Au seed via NaBH4 reduction of HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 0.25,
+          "concentration_mM": 10,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "HAuCl4 (10 mM, 250 µL)"
+        },
+        {
+          "role": "stabilizer",
+          "name": "CTAB",
+          "volume_mL": 9.75,
+          "concentration_mM": 100,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "CTAB (0.1 M, 9.75 mL)"
+        },
+        {
+          "role": "reducer",
+          "name": "NaBH4",
+          "volume_mL": 0.6,
+          "concentration_mM": 10,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "Iced NaBH4 solution (10 mM, 600 µL)"
+        }
+      ],
+      "temperature_C": {
+        "value": 30,
+        "evidence": "aged at 30 °C for 2 h"
+      },
+      "time_min": {
+        "value": 120,
+        "evidence": "aged at 30 °C for 2 h"
+      },
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "seed-mediated growth of CTAB-stabilized gold nanorods with AgNO3, HCl and ascorbic acid",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 10,
+          "concentration_mM": 10,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "HAuCl4 (10 mM, 10 mL)"
+        },
+        {
+          "role": "shape_director",
+          "name": "AgNO3",
+          "volume_mL": 2,
+          "concentration_mM": 10,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "AgNO3 (10 mM, 2 mL)"
+        },
+        {
+          "role": "pH",
+          "name": "HCl",
+          "volume_mL": 4,
+          "concentration_mM": 1000,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "HCl (1 M, 4 mL)"
+        },
+        {
+          "role": "reducer",
+          "name": "ascorbic acid (AA)",
+          "volume_mL": 1.6,
+          "concentration_mM": 100,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "AA solution (0.1 M, 1.6 mL)"
+        },
+        {
+          "role": "surfactant",
+          "name": "CTAB",
+          "volume_mL": 200,
+          "concentration_mM": 100,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "CTAB solution (0.1 M, 200 mL)"
+        },
+        {
+          "role": "seed",
+          "name": "seed solution from S1",
+          "volume_mL": 0.05,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "the prepared seed solution (50 µL) was quickly injected"
+        }
+      ],
+      "temperature_C": {
+        "value": 30,
+        "evidence": "was quickly injected and let stand at 30 °C"
+      },
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {
+          "value": 750,
+          "evidence": "CeO2 coating could redshift the LSPR peak of GNRs from 750 to 810 nm for both CEG and CBG NRs"
+        }
+      },
+      "post_synthesis_modification": "CeO2 coating with Pt end-deposition: GNRs centrifuged and redispersed in CTAB solution (0.1 mM, 25 mL), then K2PtCl4 (0.5 mM, 1 mL for CEG; 2 mM for CBG), Ce(AC)3 (50 mM, 2.5 mL for CEG; 0.2 M for CBG) and H2O (21.5 mL) heated at 100 °C for 1 h to give CEG or CBG NRs; CEG further conjugated with thiol-terminated PEG (PEG-SH, Mw = 5000)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S1 is the CTAB/NaBH4 seed and S2 is the seed-mediated GNR growth using 50 µL of the S1 seed. Growth time is stated only as 'overnight', so time_min is null. CEG and CBG NRs are GNRs coated with CeO2 (plus K2PtCl4) rather than separate gold syntheses, so their coating recipes are recorded under S2 post_synthesis_modification; their LSPR peak after CeO2 coating is 810 nm (redshifted from 750 nm for GNRs). PEG-SH conjugation (Mw = 5000) is described for CEG only. No numeric TEM size, hydrodynamic size, or zeta potential values appear in the text (values may be in figures). UV-Vis-NIR LSPR of uncoated GNRs is 750 nm. The seed-mediated method is cited as [39] but the recipe is given, so source is described."
+}

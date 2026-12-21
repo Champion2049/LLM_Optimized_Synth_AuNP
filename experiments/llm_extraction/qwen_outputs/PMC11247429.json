@@ -1,0 +1,89 @@
+{
+ "doi": "10.1021/acsami.4c05713",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "tannic acid used as reducing, capping, and stabilizing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "gold(III) chloride trihydrate",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.02,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.02% (w/v) gold(III) chloride trihydrate in 1 mL of deionized water"
+    },
+    {
+     "role": "reducer",
+     "name": "tannic acid",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 1% tannic acid"
+    },
+    {
+     "role": "reducer",
+     "name": "tannic acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.02,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.02% (w/v) solution of silver nitrate"
+    },
+    {
+     "role": "gold",
+     "name": "silver nitrate",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.02,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.02% (w/v) solution of silver nitrate was prepared in 100 mL of deionized water"
+    }
+   ],
+   "temperature_C": {
+    "value": 80,
+    "evidence": "heated to 80 °C"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "allowed to stir for 1 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": 5,
+     "evidence": "spherical morphology and a fairly similar size of 10–20 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 150,
+     "evidence": "they appeared as up to 10-fold larger aggregates"
+    },
+    "zeta_mV": {
+     "value": -24,
+     "evidence": "surface charges (−24 ± 1, – 21 ± 1, and −24 ± 1 mV for AgTANPs, AuTANPs, and Ag/AuTANPs, respectively)"
+    },
+    "spr_nm": {
+     "value": 600,
+     "evidence": "absorption maximum shifted to 600 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of AgTANPs and AuTANPs is described as part of the Ag/AuTANPs synthesis. The paper also mentions Gel-DOPA loading in a hybrid coating, but no specific drug loading metrics are provided.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

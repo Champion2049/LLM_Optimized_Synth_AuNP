@@ -1,0 +1,57 @@
+{
+ "doi": "10.1039/d6ra05164b",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "Sodium citrate added to HAuCl4 with stirring",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 10000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "condensed HAuCl4 (10 mg mL−1)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate dihydrate",
+     "volume_mL": null,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "sodium citrate dihydrate (38.8 mM)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 20,
+    "evidence": "leaving the mixture to condense with vigorous stirring for 20 minutes"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5.5,
+     "sd": 1.5,
+     "evidence": "Au NPs appear as uniformly distributed dark spots with particle size ∼4–7 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis is described as a citrate reduction method. The TEM size is given as a range (∼4–7 nm), so the mean is estimated as 5.5 nm with an SD of 1.5 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

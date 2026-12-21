@@ -1,0 +1,80 @@
+{
+ "doi": "10.1021/acsnano.4c14093",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "In situ synthesis within polymersome membranes",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4:3H2O",
+     "volume_mL": null,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Adequate volumes of a 50 mM HAuCl4:3H2O stock solution to reach the desired Au/DPA mol % were added dropwise to a PMPC–PDPA polymersome dispersion under vigorous stirring in an ice bath."
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "After 30 min, an equivalent volume of freshly prepared ice-cold 50 mM NaBH4 solution was added to the sample at once."
+    },
+    {
+     "role": "solvent",
+     "name": "PBS 1× pH 7.4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The sample was kept stirring under pH monitoring to allow the partial protonation of the PDPA blocks and the diffusion of the AuCl4– ions to the membrane."
+    }
+   ],
+   "temperature_C": {
+    "value": 0,
+    "evidence": "under vigorous stirring in an ice bath"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "After 30 min, an equivalent volume of freshly prepared ice-cold 50 mM NaBH4 solution was added to the sample at once."
+   },
+   "pH": {
+    "value": 7.4,
+    "evidence": "polymersomes were dispersed in phosphate saline buffer at pH 7.4"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 1.9,
+     "sd": 0.5,
+     "evidence": "The diameters of the embedded gold nanoparticles remain narrowly distributed around the mean value of 1.9 ± 0.5 nm as the Au/DPA ratio increases"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "the localized surface plasmon resonance (LSPR) appears as a broad feature centered around 520 nm in the spectra of hybrid polymersomes"
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "hydrodynamic_nm": {
+     "value": 100,
+     "evidence": "To validate our model, we selected a hybrid polymersome dispersion with φAu/m = 0.9 vol % and an average diameter of 100 nm"
+    }
+   },
+   "post_synthesis_modification": "embedded in PMPC–PDPA polymersome membranes"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves in situ growth of gold nanoparticles within PMPC–PDPA polymersome membranes. The gold nanoparticles are templated by the PDPA block and remain embedded in the membrane. The size of the gold nanoparticles is reported as 1.9 ± 0.5 nm by TEM. The LSPR is centered at 520 nm. The polymersomes have an average hydrodynamic diameter of 100 nm. The synthesis is carried out at 0°C in PBS 1× pH 7.4. The gold precursor is HAuCl4:3H2O at 50 mM, and the reducing agent is NaBH4 at 50 mM. The post-synthesis modification is the embedding of the gold nanoparticles in the polymersome membrane.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

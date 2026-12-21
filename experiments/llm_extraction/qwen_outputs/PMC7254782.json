@@ -1,0 +1,63 @@
+{
+ "doi": "10.1021/acsomega.0c00833",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "uses sodium citrate as reducing agent and heat",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL aqueous solution of HAuCl4·3H2O (0.1%) was dissolved in 100 mL of deionized water"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Solution of sodium citrate (1%, 2 mL) was mixed with the first solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "The reducing agent solution was added to a dilute aqueous solution of HAuCl4·3H2O at 100 °C."
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "Solution of sodium citrate (1%, 2 mL) was mixed with the first solution and stirred for 15 min."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 18,
+     "sd": 2,
+     "evidence": "AuNPs with an average size of 18 ± 2 nm were synthesized by using 1% solution of sodium citrate as a reducing agent."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The SPR absorption peak of synthesized AuNPs was observed around 520 nm in the visible range"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AuNPs were synthesized using a hydrothermal reduction method with sodium citrate as the reducing agent. The size of the AuNPs was confirmed by STEM to be 18 ± 2 nm. The SPR peak was observed at 520 nm. The paper also discusses the use of AuNPs in TiO2 inverse opal multilayers, but no drug loading or encapsulation data was reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

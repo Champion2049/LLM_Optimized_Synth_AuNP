@@ -1,0 +1,163 @@
+{
+ "doi": "10.1038/s41377-020-00418-0",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB/NaBH4 seed",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 0.2 M hexadecyltrimethylammonium bromide (CTAB) solution was mixed with 5 mL of 0.5 mM HAuCl4"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 0.2 M hexadecyltrimethylammonium bromide (CTAB) solution was mixed with 5 mL of 0.5 mM HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.6 mL of fresh 0.01 M NaBH4 was diluted to 1 mL with deionized water"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 3,
+    "evidence": "After continuous stirring for 3 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB/NaOL/AgNO3 binary surfactant growth",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "surfactant",
+     "name": "sodium oleate (NaOL)",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 25,
+     "evidence": "0.025 g of NaOL dissolved in 5 mL of deionized water was reacted with 0.137 g of CTAB"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 137,
+     "evidence": "0.025 g of NaOL dissolved in 5 mL of deionized water was reacted with 0.137 g of CTAB"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.018,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "18 μL of 100 mM AgNO3 solution"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 1 mM HAuCl4 solution and 72 μL of HCl (37 wt.% in water, 12.1 M) were added"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": 0.072,
+     "concentration_mM": 12100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 1 mM HAuCl4 solution and 72 μL of HCl (37 wt.% in water, 12.1 M) were added"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 1.25,
+     "concentration_mM": 64,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.25 mL of 0.064 M ascorbic acid (AA) was added"
+    },
+    {
+     "role": "seed",
+     "name": "seed solution",
+     "volume_mL": 0.2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A small amount of seed solution (0.2 mL) was then injected into the growth solution"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 720,
+    "evidence": "left undisturbed for 12 h at room temperature for NR growth"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": {
+     "value": 120,
+     "evidence": "assembled Au NRs with a length of 120 nm and diameter of 20 nm"
+    },
+    "rod_width_nm": {
+     "value": 20,
+     "evidence": "assembled Au NRs with a length of 120 nm and diameter of 20 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Three aspect ratios made by varying seed/HCl/NaOL; one recipe given, size is SEM of assembled film. UCNC and perovskite syntheses ignored."
+}

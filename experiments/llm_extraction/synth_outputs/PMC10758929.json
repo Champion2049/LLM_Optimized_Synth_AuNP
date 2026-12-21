@@ -1,0 +1,33 @@
+{
+  "doi": "10.1039/d3ra05644a",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other", "route_reason": "green synthesis with orange peel extract as reducer and capping agent", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 125, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "125 mL of 1 mM HAuCl4 and 40 mL of OPE"},
+        {"role": "reducer", "name": "orange peel extract (OPE)", "volume_mL": 40, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "125 mL of 1 mM HAuCl4 and 40 mL of OPE"}
+      ],
+      "temperature_C": {"value": 100, "evidence": "using 1 mM HAuCl4 at 100 °C for 30 min"},
+      "time_min": {"value": 30, "evidence": "using 1 mM HAuCl4 at 100 °C for 30 min"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 544, "evidence": "The absorption peak at 544 nm indicates the formation of AuNPs"}},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Other", "route_reason": "green synthesis with orange peel extract; optimised condition", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 125, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "125 mL of 0.5 mM HAuCl4 with 40 mL OPE"},
+        {"role": "reducer", "name": "orange peel extract (OPE)", "volume_mL": 40, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "125 mL of 0.5 mM HAuCl4 with 40 mL OPE"}
+      ],
+      "temperature_C": {"value": 100, "evidence": "we used AuNPs synthesized at 100 °C for 10 min"},
+      "time_min": {"value": 10, "evidence": "we used AuNPs synthesized at 100 °C for 10 min"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 542, "evidence": "yielded the smallest NPs (peak at 542 nm wavelength)"}},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S2 = 0.5 mM HAuCl4 optimum, 100 C, 10 min used for glucose sensing; 542 nm peak is for syntheses at >= 90 C for 10 min. pH and temperature series (0.5 mM) not split into separate syntheses; no TEM sizes in excerpt."
+}

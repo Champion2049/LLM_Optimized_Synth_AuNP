@@ -1,0 +1,75 @@
+{
+  "doi": "10.1021/acsnanoscienceau.5c00199",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "citrate/tannic acid reduction of HAuCl4 at 70 C (Piella method)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 150, "concentration_mM": 2.2, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a 150 mL of freshly prepared reducing solution of sodium citrate (SC, 2.2 mM)"},
+        {"role": "reducer", "name": "tannic acid", "volume_mL": 0.1, "concentration_mM": 2.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.1 mL of tannic acid (TA, 2.5 mM)"},
+        {"role": "pH", "name": "K2CO3", "volume_mL": 1, "concentration_mM": 150, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of potassium carbonate (K2CO3, 150 mM)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of tetrachloroauric acid (HAuCl4, 25 mM) was injected"}
+      ],
+      "temperature_C": {"value": 70, "evidence": "When the temperature reached 70 °C, 1 mL of tetrachloroauric acid"},
+      "time_min": {"value": 5, "evidence": "The solution was kept at 70 °C for another 5 min"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "growth by two HAuCl4 injections onto diluted S1 particles",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.5, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "two injections of 0.5 mL of HAuCl4 (25 mM)"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 55, "concentration_mM": 2.2, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "adding 55 mL of SC (2.2 mM)"}
+      ],
+      "temperature_C": {"value": 70, "evidence": "When the temperature reached again 70 °C"},
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "intracellular biosynthesis from HAuCl4 in cultured cells",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4 and NaAuS at desired concentrations were added to the cell culture"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 1440, "evidence": "incubated for 24 h"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 4, "sd": null, "evidence": "HAuCl4 generated numerous small NPs (∼4 nm)"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S4",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "extracellular reduction of HAuCl4 by cell culture medium components",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "at a final concentration of 500 μM and 37 °C"}
+      ],
+      "temperature_C": {"value": 37, "evidence": "at a final concentration of 500 μM and 37 °C"},
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": "other", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S1/S2 sizes not given in the excerpt. S4 forms small spherical NPs and flower-like aggregates over 24-64 h (several times), so no single time. S3 also run with NaAuS; HAuCl4 range 100 to 1000 uM."
+}

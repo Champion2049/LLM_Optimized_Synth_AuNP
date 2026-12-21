@@ -1,0 +1,123 @@
+{
+  "doi": "10.3390/polym18111375",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "Au(III) solid-phase extracted into a polymer matrix, then reduced by NaBH4",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 15,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "60 PMM plates were stirred with 15 mL of the solution on a rotator for 5 min"
+        },
+        {
+          "role": "reducer",
+          "name": "NaBH4",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": 1,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "A 1% NaBH4 solution (reduction time 1 min)"
+        },
+        {
+          "role": "other",
+          "name": "polymethacrylate matrix (PMM) with PEG 400",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "Stable Au NPs were formed directly in transparent PMM by reducing Au(III) ions after solid-phase extraction"
+        }
+      ],
+      "temperature_C": null,
+      "time_min": {
+        "value": 1,
+        "evidence": "A 1% NaBH4 solution (reduction time 1 min)"
+      },
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {
+          "value": 530,
+          "evidence": "the formation of spherical particles, colored red, with an absorption maximum at 530 nm"
+        }
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "Au(III) solid-phase extracted into a polymer matrix, then reduced by ascorbic acid",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 15,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "60 PMM plates were stirred with 15 mL of the solution on a rotator for 5 min"
+        },
+        {
+          "role": "reducer",
+          "name": "ascorbic acid",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": 5,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "a 5% ascorbic acid solution (reduction time 5 min)"
+        },
+        {
+          "role": "other",
+          "name": "polymethacrylate matrix (PMM) with PEG 400",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "Stable Au NPs were formed directly in transparent PMM by reducing Au(III) ions after solid-phase extraction"
+        }
+      ],
+      "temperature_C": null,
+      "time_min": {
+        "value": 5,
+        "evidence": "a 5% ascorbic acid solution (reduction time 5 min)"
+      },
+      "pH": null,
+      "product": {
+        "shape": "other",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {
+          "value": 580,
+          "evidence": "with a bathochromic shift in the plasmon resonance to 580 nm"
+        }
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Two Au syntheses inside a polymethacrylate (PMM) sensor matrix, differing only in reducing agent (S1 NaBH4, S2 ascorbic acid). The PMM plate preparation (98% methyl methacrylate + 2% PEG 400, 70 °C) is a polymer synthesis and is not recorded. HAuCl4 is given as a mass concentration (2.5–25.0 mg/L, optimum 5.0–7.5 mg/L) with no molarity, so concentration_mM is null; the immobilization step used 60 plates in 15 mL for 5 min. Reduction is stated to occur 'within 1–5 min at room temperature' but no numeric temperature is given, so temperature_C is null. The sensors overall show an absorption maximum at 535 nm, while S1 (NaBH4) is separately reported at 530 nm and S2 (ascorbic acid, anisotropic branched structures) at 580 nm; the 530 nm value is used for S1. No particle sizes are measured for these samples (the 10–20 nm figure is a general literature statement). Tetracycline and thiocyanate are analytes extracted into the sensor, not loaded drugs."
+}

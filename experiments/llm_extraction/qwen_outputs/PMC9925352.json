@@ -1,0 +1,194 @@
+{
+ "doi": "10.7150/ntno.79050",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "one-pot chemical reduction with ascorbic acid and d-PLL",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2,
+     "concentration_mM": 12.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL HAuCl4 (12.5 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.39,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.39 mL of ascorbic acid (0.1 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "d-PLL",
+     "volume_mL": 1.25,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.250 mL of d-PLL (200 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The solution was kept under stirring overnight."
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "The solution was kept under stirring overnight."
+   },
+   "pH": {
+    "value": null,
+    "evidence": "pH not mentioned"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 128,
+     "sd": 47,
+     "evidence": "SEM image demonstrates uniform AuNPs-d-PLL with a nearly spherical shape and a mean diameter of about 128 ± 47 nm as analyzed by Image J software (Figure 1D)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 118.8,
+     "evidence": "AuNPs-d-PLL had a hydrodynamic diameter of 118.8 ± 1 nm (Z avg), which increased with the gradual addition of SH-PEG-FA, reaching a size of 125.5 ± 5 nm (Table 1)."
+    },
+    "zeta_mV": {
+     "value": 32,
+     "evidence": "confirmed by the positive value of their zeta potential +32 mV as depicted in Table 1."
+    },
+    "spr_nm": {
+     "value": 570,
+     "evidence": "visible absorption spectrum at a maximum wavelength (λmax) centered at 570 nm as demonstrated by UV-visible spectroscopy (Figure 1B)."
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "PEGylation of AuNPs-d-PLL with SH-PEG 5000",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "SH-PEG 5000",
+     "volume_mL": 0.27,
+     "concentration_mM": 185,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.27 mL of SH-PEG 5000 (185 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "the solution was kept under stirring for two hours."
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "the solution was kept under stirring for two hours."
+   },
+   "pH": {
+    "value": null,
+    "evidence": "pH not mentioned"
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 125.5,
+     "evidence": "AuNPs-d-PLL had a hydrodynamic diameter of 125.5 ± 5 nm (Table 1)."
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "grafting SH-PEG-Folate to AuNPs-d-PLL",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "SH-PEG-FA 5000",
+     "volume_mL": 0.27,
+     "concentration_mM": 185,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.27 mL of a pre-synthesized SH-PEG-FA 5000 (185 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "the solution was kept under stirring for two hours."
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "the solution was kept under stirring for two hours."
+   },
+   "pH": {
+    "value": null,
+    "evidence": "pH not mentioned"
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 133.1,
+     "evidence": "AuNPs-d-PLL-PEG revealed the largest diameter of 133.1 ± 0.9 nm (Z avg) when compared to the previously mentioned particles in Figure 3."
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 574,
+     "evidence": "UV visible spectra of the resulting AuNPs-d-PLL-PEG nanoparticles show a clear redshift of about 4 nm from 570 to 574 nm for AuNPs-d-PLL-PEG-FA and 6 nm from 570 to 576 nm for AuNPs-d-PLL-PEG-OCH3."
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "siRNA",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_efficiency_pct",
+   "definition_given": null,
+   "value": 17,
+   "particle_size_nm": 193.5,
+   "surface_chemistry": "d-PLL, then PEGylation and FA grafting",
+   "evidence": "increased FL-1 fluorescence was marked for 25 and 50 nM AuNPs-d-PLL-PEG-FA.siRNA, which is quite significant compared to naked siRNA-NPs (~ 17%, and ~ 30%, respectively)."
+  },
+  {
+   "drug": "siRNA",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_efficiency_pct",
+   "definition_given": null,
+   "value": 30,
+   "particle_size_nm": 139.6,
+   "surface_chemistry": "d-PLL, then PEGylation and FA grafting",
+   "evidence": "increased FL-1 fluorescence was marked for 25 and 50 nM AuNPs-d-PLL-PEG-FA.siRNA, which is quite significant compared to naked siRNA-NPs (~ 17%, and ~ 30%, respectively)."
+  }
+ ],
+ "notes": "Multiple variations of the AuNPs were synthesized and characterized, including PEGylated and folate-grafted forms. The drug loading data refers to siRNA complexation with the AuNPs.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

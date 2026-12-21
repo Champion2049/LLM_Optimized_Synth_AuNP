@@ -1,0 +1,202 @@
+{
+ "doi": "10.1039/d1ra02576g",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of AgNO3 by trisodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "AgNO3",
+     "volume_mL": 0.05,
+     "concentration_mM": 20.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "fifty microliters of AgNO3 (0.02 M) was added to forty milliliters of water"
+    },
+    {
+     "role": "reducer",
+     "name": "TSC",
+     "volume_mL": 0.1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 2,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "one hundred microliters of 2% TSC was slowly added to the above solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "the temperature kept at 100 °C at the meantime"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "The mixture was vigorously stirred for 1 h to complete the reduction"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 7,
+     "sd": 1,
+     "evidence": "Numerous spherical particles with a diameter of 6–8 nm are nearly monodispersed"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 396,
+     "evidence": "The color of the Ag colloid is yellow, together with the significant characteristic SPR absorption peak at 396 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of HAuCl4 by trisodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.05,
+     "concentration_mM": 20000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a volume of 50 μl of aqueous 20 mM chloroauric acid (HAuCl4) solution was added to 40 ml distilled water"
+    },
+    {
+     "role": "reducer",
+     "name": "TSC",
+     "volume_mL": 0.1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 2,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 μl of 2% TSC was added to the HAuCl4 solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "boiling was continued for ca. 1 h"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "boiling was continued for ca. 1 h"
+   },
+   "pH": {
+    "value": 7.2,
+    "evidence": "The pH value of the reaction solution was measured to be 7.2"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 530,
+     "evidence": "The color of the Au colloid is purple, which corresponds to its characteristic absorption peak at 530 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "co-reduction of AgNO3 and HAuCl4 using TSC and PVP",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.05,
+     "concentration_mM": 20.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 μl of 0.02 M aqueous HAuCl4, 50 μl of 0.02 M aqueous AgNO3 and 0.4 ml of PVP aqueous solution (0.0067 M) were added to 80 ml of deionized water"
+    },
+    {
+     "role": "gold",
+     "name": "AgNO3",
+     "volume_mL": 0.05,
+     "concentration_mM": 20.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 μl of 0.02 M aqueous HAuCl4, 50 μl of 0.02 M aqueous AgNO3 and 0.4 ml of PVP aqueous solution (0.0067 M) were added to 80 ml of deionized water"
+    },
+    {
+     "role": "reducer",
+     "name": "TSC",
+     "volume_mL": 0.2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 2,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 μl of 2% TSC was gradually added to the aforementioned mixture"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PVP",
+     "volume_mL": 0.4,
+     "concentration_mM": 6.7,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.4 ml of PVP aqueous solution (0.0067 M) were added to 80 ml of deionized water"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "The reaction mixture was vigorously stirred at 100 °C for 1 h"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "The reaction mixture was vigorously stirred at 100 °C for 1 h"
+   },
+   "pH": {
+    "value": 7,
+    "evidence": "at pH 7"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 50,
+     "sd": 10,
+     "evidence": "The average sizes of the Ag/Au alloy NPs with the Ag : Au molar ratio of 3 : 1, 1 : 1, and 1 : 3 are about 40 nm, 50 nm, and 60 nm, respectively"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 480,
+     "evidence": "the characteristic absorption peak (433 nm to Ag3Au, 480 nm to AgAu, and 509 nm to AgAu3)"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The Ag/Au alloy NPs were synthesized with varying molar ratios of Ag+ : Au3+ (1 : 3, 1 : 1, and 3 : 1). The TEM diameters are reported as ranges (6–8 nm for AgNPs, 30–60 nm for AuNPs, and 40–60 nm for Ag/Au alloy NPs). The SPR peaks for AgNPs, AuNPs, and Ag/Au alloy NPs are reported at 396 nm, 530 nm, and 433–509 nm, respectively.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

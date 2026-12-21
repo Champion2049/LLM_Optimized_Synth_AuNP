@@ -1,0 +1,222 @@
+{
+ "doi": "10.2147/ijn.s130648",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seedless method for GNRs using CTAB and NaBH4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 25,
+     "concentration_mM": 1.0,
+     "evidence": "25 mL of cetyltrimethylammonium bromide (CTAB, 0.2 M) was added into a HAuCl4 aqueous solution (25 mL, 1 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 25,
+     "concentration_mM": 200,
+     "evidence": "25 mL of cetyltrimethylammonium bromide (CTAB, 0.2 M) was added into a HAuCl4 aqueous solution (25 mL, 1 mM)"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": null,
+     "concentration_mM": 4.0,
+     "evidence": "AgNO3 (4 mM) and HCl (50 μL, 37%) were then added while shaking gently to obtain a pH of 1–1.15"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.35,
+     "concentration_mM": 78800,
+     "evidence": "ascorbic acid (350 μL, 78.8 mM) was added"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.075,
+     "concentration_mM": 10,
+     "evidence": "a tiny volume (75 μL) of ice-cold NaBH4 (0.01 M) was injected"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": 0.05,
+     "concentration_pct_wv": 37,
+     "evidence": "AgNO3 (4 mM) and HCl (50 μL, 37%) were then added while shaking gently to obtain a pH of 1–1.15"
+    }
+   ],
+   "temperature_C": {
+    "value": 28,
+    "evidence": "left to react overnight at 28°C"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "left to react overnight at 28°C"
+   },
+   "pH": {
+    "value": 1.1,
+    "evidence": "obtain a pH of 1–1.15"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_length_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_width_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 780,
+     "evidence": "CTAB-stabilized GNRs contain a strong LSPR in the long-wavelength region (~780 nm)"
+    }
+   },
+   "post_synthesis_modification": "coated with GO"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "GO synthesized by pyrolysis of citric acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "other",
+     "name": "citric acid",
+     "mass_mg": 2000,
+     "evidence": "2 g CA was added to a 5 mL beaker"
+    },
+    {
+     "role": "other",
+     "name": "NaOH",
+     "volume_mL": 50,
+     "concentration_mM": 10,
+     "evidence": "dissolved with 50 mL of 10 mg/mL NaOH solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 200,
+    "evidence": "heated to 200°C by using a heating mantle"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "during the period of about 2 hours"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 100,
+     "evidence": "GO consists of mostly sheets with sizes ranging from tens to hundreds nanometers (average 100 nm)"
+    },
+    "rod_length_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_width_nm": {
+     "value": 1.8,
+     "evidence": "the thickness of GO is ~1.8 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": null,
+     "evidence": null
+    }
+   },
+   "post_synthesis_modification": "electrostatically bound with GNRs"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "GO@GNRs fabricated by electrostatic interaction",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "GNR dispersion",
+     "volume_mL": 10,
+     "evidence": "10 mL GNR dispersion was added to the GO solution"
+    },
+    {
+     "role": "other",
+     "name": "GO",
+     "volume_mL": null,
+     "evidence": "GO solution"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": 360,
+    "evidence": "stirring for 6 hours"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_length_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_width_nm": {
+     "value": 1.8,
+     "evidence": "the thickness of the GO shell was approximately 1.8 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 780,
+     "evidence": "GO@GNRs with LSPR peak at 780 nm"
+    }
+   },
+   "post_synthesis_modification": "GO shell"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The GO@GNRs synthesis (S3) is a post-synthesis modification of GNRs (S1) via electrostatic interaction with GO (S2). The GNRs are CTAB-capped and used as seeds for the GO@GNRs. The GO is synthesized separately and then combined with GNRs. The LSPR peak of GO@GNRs is reported at 780 nm. The GO@GNRs are described as having a GO shell of ~1.8 nm thickness. The GNRs are prepared using a seedless method with CTAB and NaBH4. The GO is prepared by pyrolysis of citric acid. The GO@GNRs are used for SERS experiments with dyes and cells.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,63 @@
+{
+ "doi": "10.3390/bios12090724",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4 (1 mM, 100 mL) was placed in a beaker"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 5,
+     "concentration_mM": 38.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a solution of sodium citrate (38.5 mM, 5 mL) was quickly added dropwise"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "The reaction was heated at 100 °C for a further 20 min"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "The reaction was heated at 100 °C for a further 20 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 16,
+     "sd": 4,
+     "evidence": "the majority of the particles measuring 16 ± 4 nm in size"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 524,
+     "evidence": "The absorbance of the AuNPs is observed at 524 nm by UV spectroscopy"
+    }
+   },
+   "post_synthesis_modification": "DNA modification"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The DNA modification is mentioned as a post-synthesis modification. The AuNPs were synthesized using the Turkevich method with citrate reduction. The size was measured by TEM. The SPR peak was measured by UV spectroscopy.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

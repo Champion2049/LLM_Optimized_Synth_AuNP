@@ -1,0 +1,60 @@
+{
+ "doi": "10.1021/acsomega.2c04521",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate-reduction procedure",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 1% (w/v) HAuCl4 was added to 99 mL of water"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 1% (w/v) sodium citrate was added to the mixed solution"
+    }
+   ],
+   "temperature_C": {
+    "boiling_or_reflux": true,
+    "evidence": "heated to boiling point under magnetic stirring at 600 rpm"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "the mixture was heated at boiling temperature for a further 20 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 55,
+     "sd": 10,
+     "evidence": "TEM reveals spherical nanoparticles with a size of around 45–65 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis is described as a citrate-reduction method, which is consistent with the Citrate-NaBH4 route. The temperature is reported as boiling, and the time is 20 minutes. The TEM size is given as a range (45–65 nm), so the mean is estimated as 55 nm with an SD of 10 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

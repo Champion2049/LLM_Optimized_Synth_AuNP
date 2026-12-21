@@ -1,0 +1,96 @@
+{
+ "doi": "10.1021/acsomega.4c04588",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "uses NaBH4 in toluene with hexanethiol",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "solvent",
+     "name": "toluene",
+     "volume_mL": 80,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "80 mL of toluene were measured and successively added to a flask."
+    },
+    {
+     "role": "stabilizer",
+     "name": "tetraoctylammonium bromide",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1500,
+     "evidence": "1.5 g of tetraoctylammonium bromide and 80 mL of toluene were measured and successively added to a flask."
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4·4H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 320,
+     "evidence": "0.32 g of chloroauric acid (HAuCl4·4H2O) was added"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 280,
+     "evidence": "0.28 g of NaBH4 dissolved in 20 mL of deionized water"
+    },
+    {
+     "role": "stabilizer",
+     "name": "hexanethiol",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 360,
+     "evidence": "0.36 g of hexanethiol was added to the stirring mixed solution using a pipette."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The mixture was stirred slowly until the tetraoctylammonium bromide was completely dissolved in the toluene."
+   },
+   "time_min": {
+    "value": 240,
+    "evidence": "The mixture was continuously stirred for 4 h."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10,
+     "sd": null,
+     "evidence": "1-Hexanethiol-modified AuNPs with mean diameters smaller than 10 nm were synthesized as previously reported."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 725,
+     "evidence": "both peaking at around 725 nm, with amplitudes of 0.37 and 0.34 OD, respectively."
+    }
+   },
+   "post_synthesis_modification": "hexanethiol coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper does not report drug loading or encapsulation efficiency. The AuNP synthesis is described in the 'Materials and Methods' section. The particle size distribution is reported in supplementary figures (Figure S2). The optical and SERS performance is discussed in the context of laser fluence and particle size distribution, but no drug-related metrics are mentioned.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

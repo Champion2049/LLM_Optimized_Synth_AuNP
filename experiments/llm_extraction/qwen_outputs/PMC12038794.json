@@ -1,0 +1,130 @@
+{
+ "doi": "10.1039/d5sm00317b",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seeded growth method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 25 mM HAuCl4·3H2O solution was quickly injected under vigorous stirring"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": 150,
+     "concentration_mM": 2.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "150 mL of 2.2 mM aqueous solution of trisodium citrate dihydrate was mixed with 0.1 mL of 2.5 mM tannic acid"
+    },
+    {
+     "role": "stabilizer",
+     "name": "tannic acid",
+     "volume_mL": 0.1,
+     "concentration_mM": 2.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.1 mL of 2.5 mM tannic acid"
+    },
+    {
+     "role": "pH",
+     "name": "potassium carbonate",
+     "volume_mL": 1,
+     "concentration_mM": 150,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 150 mM potassium carbonate in a 250 mL three-neck flask"
+    }
+   ],
+   "temperature_C": {
+    "value": 70,
+    "evidence": "The solution was heated to 70 °C in an oil bath"
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "the solution was kept at 70 °C for another 5 min"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 3.5,
+     "sd": null,
+     "evidence": "preparing gold seeds with an average diameter of 3.5 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seeded growth method",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 0.5,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 mL of 25 mM HAuCl4·3H2O solution was injected to initiate the growth of the seed"
+    },
+    {
+     "role": "stabilizer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": 55,
+     "concentration_mM": 2.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "55 mL of 2.2 mM citrate solution was added"
+    }
+   ],
+   "temperature_C": {
+    "value": 70,
+    "evidence": "After the temperature of the solution reached again 70 °C"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "After 10 min, an identical injection was carried out"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13,
+     "sd": null,
+     "evidence": "to obtain 13 nm AuNPs"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "MUTAB ligand exchange"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes a seeded growth method for AuNPs with tannic acid and citrate. The first synthesis (S1) creates 3.5 nm seeds, and the second (S2) grows them to 13 nm. The post-synthesis modification for S2 is MUTAB ligand exchange. The paper also mentions a hydrogel preparation but no drug loading.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

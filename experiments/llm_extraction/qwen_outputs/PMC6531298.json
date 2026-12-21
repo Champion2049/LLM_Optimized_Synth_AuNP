@@ -1,0 +1,143 @@
+{
+ "doi": "10.7150/thno.30649",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated surfactant-directed method with CTAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1.0,
+     "concentration_mM": 0.5,
+     "evidence": "1.0 mL of 0.5 mM HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "evidence": "0.6 mL of ice-cold 0.01 M NaBH4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 7.5,
+     "concentration_mM": 200,
+     "evidence": "7.5 mL of 0.20 M CTAB solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stored at 25℃"
+   },
+   "time_min": {
+    "value": 2,
+    "evidence": "continuous stirring of this seed solution for 2 min"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 8.3,
+     "evidence": "average width of 8.3 nm"
+    },
+    "rod_length_nm": {
+     "value": 30,
+     "evidence": "average length of the GNRs was about 30 nm"
+    },
+    "spr_nm": {
+     "value": 722,
+     "evidence": "the peak representing the GNRs shows a red shift from 722 nm to 707 nm"
+    }
+   }
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated surfactant-directed method with CTAB",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 10,
+     "evidence": "10 mL aliquots of synthesized GNRs"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 237.5,
+     "concentration_mM": 100,
+     "evidence": "237.5 mL of 0.1 M CTAB"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 1.5,
+     "concentration_mM": 0.01,
+     "evidence": "1.5 mL of 0.01 mM AgNO3"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 1.6,
+     "concentration_mM": 100,
+     "evidence": "1.6 mL of ascorbic acid (0.1 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 28.5,
+    "evidence": "temperature of the growth medium was kept constant at 27-30℃"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "color of the solution changed within 10-20 min gradually"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 8.3,
+     "evidence": "average width of 8.3 nm"
+    },
+    "rod_length_nm": {
+     "value": 30,
+     "evidence": "average length of the GNRs was about 30 nm"
+    },
+    "spr_nm": {
+     "value": 707,
+     "evidence": "the peak representing the GNRs shows a red shift from 722 nm to 707 nm"
+    }
+   },
+   "post_synthesis_modification": "thermozyme ST0779 and scFv 12B4 conjugation"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "thermozyme ST0779",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 0.46,
+   "particle_size_nm": 30,
+   "surface_chemistry": "Au-S bonds via cysteine thiol groups",
+   "evidence": "the optimum concentrations of APH and scFv is 0.46mg/ml and 18μM, respectively"
+  },
+  {
+   "drug": "scFv 12B4",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 18,
+   "particle_size_nm": 30,
+   "surface_chemistry": "Au-S bonds via cysteine thiol groups",
+   "evidence": "the optimum concentrations of APH and scFv is 0.46mg/ml and 18μM, respectively"
+  }
+ ],
+ "notes": "The synthesis of GNRs is described in two steps: seed solution (S1) and growth solution (S2). The post-synthesis modification involves conjugation of thermozyme and scFv. The shape of the GNRs is confirmed as rod with TEM measurements. The drug loading values are given as concentrations (0.46 mg/ml and 18 μM) but not as percentages.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

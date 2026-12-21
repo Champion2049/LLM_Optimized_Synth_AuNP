@@ -1,0 +1,55 @@
+{
+  "doi": "10.2147/ijn.s149819",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "green synthesis; Origanum vulgare aerial-part extract reduces hot HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 20, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "20 mL of an HAuCl4 (1 mM) stock solution"},
+        {"role": "reducer", "name": "O. vulgare extract (aerial parts, OH)", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "The maximum absorbance was reached for 1 mL OH extract"}
+      ],
+      "temperature_C": {"value": 85, "evidence": "reached 85°C, different volumes (between 0.25 and 2 mL) of plant extract solutions"},
+      "time_min": {"value": 1, "evidence": "After 60 s of stirring, the colloidal solution changed its color"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 534, "evidence": "the maximum plasmonic absorption peak is located at 534 nm"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "green synthesis; Origanum vulgare leaf extract reduces hot HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 20, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "20 mL of an HAuCl4 (1 mM) stock solution"},
+        {"role": "reducer", "name": "O. vulgare extract (leaves, OF)", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "The maximum absorption peak has been obtained again for a volume of 1 mL extract"}
+      ],
+      "temperature_C": {"value": 85, "evidence": "reached 85°C, different volumes (between 0.25 and 2 mL) of plant extract solutions"},
+      "time_min": {"value": 1, "evidence": "After 60 s of stirring, the colloidal solution changed its color"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 546, "evidence": "(556 nm for 0.5 mL, 546 nm for 1 mL and 536 nm for 1.5 mL extract volumes)"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Many extract volumes (0.25 to 2 mL, OH and OF) were run; only the 1 mL cases are recorded. Mean TEM and PCS sizes are in Table 1, not in the text. OH products were mostly spheres with some triangular nanoplates, so shape left null. Reaction pH 2.5-3.2 given as a range. Zeta potentials given as ranges only."
+}

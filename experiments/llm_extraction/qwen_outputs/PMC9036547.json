@@ -1,0 +1,90 @@
+{
+ "doi": "10.1039/d1ra02678j",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "GL used as reducing agent and stabilizer",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an aqueous solution of gold(iii) chloride trihydrate (HAuCl4) (mass fraction: 1%) was prepared as the gold source."
+    },
+    {
+     "role": "reducer",
+     "name": "glycyrrhizin (GL)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "GL, prepared in solutions with different concentrations, was used as a reducing agent."
+    },
+    {
+     "role": "stabilizer",
+     "name": "glycyrrhizin (GL)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "GL not only acts as a reducing agent in the synthesis of AuNPs, but also acts as a stabilizer to cap the surface of AuNPs."
+    },
+    {
+     "role": "solvent",
+     "name": "ultrapure water",
+     "volume_mL": 50,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "aqueous solutions of chloroauric acid and the three reductants described above were added to boiling ultrapure water under continuous and rapid agitation (the total reaction volume was 50 mL)."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "aqueous solutions of chloroauric acid and the three reductants described above were added to boiling ultrapure water under continuous and rapid agitation"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 35,
+     "sd": null,
+     "evidence": "TEM images of the AuNPs synthesized in this study show the existence of spherical particles with an average size of 35 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -33.7,
+     "evidence": "the zeta potential of the synthesized AuNPs with GL molecules on the surface was −33.7 mV"
+    },
+    "spr_nm": {
+     "value": 526,
+     "evidence": "the synthesized AuNPs had the largest absorption band in the range of 300–700 nm. This was due to the SPR of AuNPs with a maximum absorption peak at 526 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis uses glycyrrhizin (GL) as both reducing agent and stabilizer. The paper also tested d-glucuronic acid and glycyrrhetinic acid as reductants, but only d-glucuronic acid was effective. The zeta potential indicates moderate stability. The particle size distribution is narrow with a polydispersity index of 0.380.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,119 @@
+{
+ "doi": "10.3390/bios13080830",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Other",
+   "route_reason": "synthesis described in reference [32]",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "iron",
+     "name": "FeCl3·6H2O",
+     "volume_mL": 250,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 13560,
+     "evidence": "a solution containing 13.56 g of FeCl3·6H2O and 4.96 g of FeCl2·4H2O dissolved in 250 mL of distilled water"
+    },
+    {
+     "role": "iron",
+     "name": "FeCl2·4H2O",
+     "volume_mL": 250,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 4960,
+     "evidence": "a solution containing 13.56 g of FeCl3·6H2O and 4.96 g of FeCl2·4H2O dissolved in 250 mL of distilled water"
+    },
+    {
+     "role": "reagent",
+     "name": "ammonium hydroxide",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 mL of ammonium hydroxide was introduced into the flask"
+    }
+   ],
+   "temperature_C": {
+    "value": 80,
+    "evidence": "the mixture was vigorously stirred for 40 min at 80 °C"
+   },
+   "time_min": {
+    "value": 40,
+    "evidence": "the mixture was vigorously stirred for 40 min at 80 °C"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 12.03,
+     "sd": 3.1,
+     "evidence": "The developed Fe3O4 particles exhibited a mean diameter of approximately 12.03 ± 3.1 nm (n = 13)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1.25,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.25 mL of a 1.0 mM HAuCl4 aqueous solution"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate dihydrate",
+     "volume_mL": 0.25,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "250 µL of an aqueous solution of 38.8 mM sodium citrate dihydrate"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": "the sample vessel remained in the water bath at an ambient temperature"
+   },
+   "time_min": {
+    "value": 5.5,
+    "evidence": "Continuous sonication led to a subsequent transformation of the solution’s color to dark red after 5.5 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of Fe3O4 nanoparticles is cited from reference [32]. The gold nanoparticle synthesis is described as a citrate reduction method. The paper does not report TEM size for the AuNPs, only a colorimetric change indicating formation. The pH and zeta potential of AuNPs are not reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

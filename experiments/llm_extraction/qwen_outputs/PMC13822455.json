@@ -1,0 +1,124 @@
+{
+ "doi": "10.1039/d6ra10088k",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "The gold nanoparticles were obtained using the classical Turkevich citrate reduction method.",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of each 1.0 mM HAuCl4 solution was heated to boiling with vigorous magnetic stirring."
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 10,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of trisodium citrate solution (38.8 mM) was quickly injected into the boiling solution."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "The gold nanoparticles were obtained using the classical Turkevich citrate reduction method. In brief, 100 mL of each 1.0 mM HAuCl4 solution was heated to boiling with vigorous magnetic stirring."
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "The mixture was heated under reflux for another 15 min and allowed to cool spontaneously to room temperature with stirring."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5.6,
+     "sd": null,
+     "evidence": "The particle-size distribution histogram (Fig. 2B) indicates that the AuNPs@MPBA are relatively narrowly distributed quasi-spherical nanoparticles with an average particle diameter of about 5.6 nm, with most particles measured between 4–7 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 24.8,
+     "evidence": "Bare citrate-stabilized AuNPs showed a mean hydrodynamic size of 24.8 nm (Fig. 3A), consistent with a well-dispersed preparation via the Turkevich reduction route."
+    },
+    "zeta_mV": {
+     "value": -32.4,
+     "evidence": "The zeta potential of citrate-stabilized AuNPs is −32.4 mV, which is highly negative."
+    },
+    "spr_nm": {
+     "value": 521,
+     "evidence": "Citrate-stabilized AuNPs exhibited a characteristic localized surface plasmon resonance (LSPR) absorption band centered at about 521 nm."
+    }
+   },
+   "post_synthesis_modification": "MPBA functionalization"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "The citrate-stabilized AuNPs were post-functionalized with 4-mercaptophenylboronic acid (MPBA).",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "trisodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Citrate-stabilized AuNPs exhibited a characteristic localized surface plasmon resonance (LSPR) absorption band centered at about 521 nm."
+    },
+    {
+     "role": "stabilizer",
+     "name": "MPBA",
+     "volume_mL": 1.0,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "In summary, 1.0 mL of MPBA solution (10 mM in ethanol) was added dropwise to 20 mL citrate-stabilized AuNP suspension under gentle stirring."
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5.6,
+     "sd": null,
+     "evidence": "The particle-size distribution histogram (Fig. 2B) indicates that the AuNPs@MPBA are relatively narrowly distributed quasi-spherical nanoparticles with an average particle diameter of about 5.6 nm, with most particles measured between 4–7 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 31.6,
+     "evidence": "Similarly, the average hydrodynamic diameter increased to 31.6 nm after MPBA surface modification (Fig. 3B)."
+    },
+    "zeta_mV": {
+     "value": -21.7,
+     "evidence": "The zeta potential changed from −32.4 to −21.7 mV."
+    },
+    "spr_nm": {
+     "value": 526,
+     "evidence": "After post-functionalization with MPBA, the maximum LSPR shifted to 526 nm, accompanied by peak broadening and increased absorbance intensity."
+    }
+   },
+   "post_synthesis_modification": "MPBA functionalization"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes a citrate-stabilized AuNP synthesis (S1) and a post-functionalization with MPBA (S2). The characterization includes TEM, DLS, zeta potential, and UV-vis data. The functionalization with MPBA is considered a post-synthesis modification. The paper does not report drug loading or encapsulation data.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

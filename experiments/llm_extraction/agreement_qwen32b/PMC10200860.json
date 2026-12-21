@@ -1,0 +1,173 @@
+{
+ "doi": "10.1016/j.heliyon.2023.e15977",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seeds formed first, then growth steps",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "evidence": "adding 1 mL of HAuCl4 (25 mM) into 150 mL of trisodium citrate (2.2 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 150,
+     "concentration_mM": 2.2,
+     "evidence": "adding 1 mL of HAuCl4 (25 mM) into 150 mL of trisodium citrate (2.2 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 1,
+     "concentration_mM": 60,
+     "evidence": "successive additions of 1 mL of trisodium citrate (60 mM) and 1 mL of HAuCl4 (25 mM)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "evidence": "successive additions of 1 mL of trisodium citrate (60 mM) and 1 mL of HAuCl4 (25 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "at 100 °C"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "reaction is finished"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seeds formed first, then growth steps",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "evidence": "adding 1 mL of HAuCl4 (25 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "tannic acid",
+     "volume_mL": 0.1,
+     "concentration_mM": 2.5,
+     "evidence": "0.1 mL of tannic acid (2.5 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 150,
+     "concentration_mM": 2.2,
+     "evidence": "150 mL of sodium citrate (2.2 mM) at 70 °C"
+    },
+    {
+     "role": "reducer",
+     "name": "K2CO3",
+     "volume_mL": 1,
+     "concentration_mM": 150,
+     "evidence": "1 mL of K2CO3 (150 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 0.5,
+     "concentration_mM": 2.2,
+     "evidence": "successive additions of 0.5 mL of sodium citrate (2.2 mM) and 0.5 mL of HAuCl4 (25 mM)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.5,
+     "concentration_mM": 25,
+     "evidence": "successive additions of 0.5 mL of sodium citrate (2.2 mM) and 0.5 mL of HAuCl4 (25 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 70,
+    "evidence": "at 70 °C"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "reaction is finished"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "NaBH4 used as reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "evidence": "K-gold solution"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "evidence": "freshly prepared NaBH4 precursor solution"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 360,
+    "evidence": "kept under stirring for about 6 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes multiple gold nanoparticle syntheses, including seed-mediated growth using trisodium citrate and tannic acid, and a NaBH4-based synthesis. The TEM diameter and SPR values were not explicitly reported for any of the syntheses.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,157 @@
+{
+ "doi": "10.3390/bios12090765",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth with CTAB and ascorbic acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuClO4",
+     "volume_mL": null,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.01 M HAuClO4"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.01 M NaBH4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.1 M CTAB"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.01 M AgNO3, 0.1 M ascorbic acid"
+    },
+    {
+     "role": "gold",
+     "name": "HAuClO4",
+     "volume_mL": null,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.01 M HAuClO4"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "After waiting 2 h for Au NR formation"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "After waiting 2 h for Au NR formation"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 45,
+     "sd": 3,
+     "evidence": "the length of the major axis of gold nanorod particles is 45 ± 3 nm"
+    },
+    "rod_length_nm": {
+     "value": 45,
+     "sd": 3,
+     "evidence": "the length of the major axis of gold nanorod particles is 45 ± 3 nm"
+    },
+    "rod_width_nm": {
+     "value": 15,
+     "sd": 3,
+     "evidence": "the length of the minor axis is 15 ± 3 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 740,
+     "evidence": "absorption peaks at 520 nm and 740 nm"
+    }
+   },
+   "post_synthesis_modification": "4-ATP modification"
+  },
+  {
+   "id": "S2",
+   "source": "cited",
+   "route": "Other",
+   "route_reason": "core-shell Fe3O4@Au",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "gold chloride salt"
+    },
+    {
+     "role": "reducer",
+     "name": "hydroxylamine",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "hydroxylamine solution was used to reduce Au3+ into Au°"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "mixture of surfactant solution CTAB"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 9,
+     "sd": 1,
+     "evidence": "Fe3O4@Au MNPs (9 ± 1 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Au NRs are modified with 4-ATP. Fe3O4@Au MNPs are cited from a previous study. The Au NRs are used as Raman labels. The Fe3O4@Au MNPs are used as magnetic nanoparticles for E. coli capture.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

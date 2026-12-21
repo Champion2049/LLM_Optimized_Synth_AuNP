@@ -1,0 +1,88 @@
+{
+ "doi": "10.3390/bios10110184",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "Doxycycline acts as both reducer and stabilizer",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "Gold (III) chloride trihydrate",
+     "volume_mL": 4,
+     "concentration_mM": 0.4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "aqueous solutions of 4 mL gold chloride (0.4 mM) and 2 mL doxycycline (0.8 mM) were added in a conical flask."
+    },
+    {
+     "role": "reducer",
+     "name": "doxycycline hyclate",
+     "volume_mL": 2,
+     "concentration_mM": 0.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "aqueous solutions of 4 mL gold chloride (0.4 mM) and 2 mL doxycycline (0.8 mM) were added in a conical flask."
+    },
+    {
+     "role": "pH",
+     "name": "sodium hydroxide",
+     "volume_mL": 3,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3 mL sodium hydroxide (0.01 M) was added."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": null
+   },
+   "time_min": {
+    "value": 3,
+    "evidence": "The mixture was continuously stirred for 3 min."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 4.7,
+     "sd": 0.7,
+     "evidence": "Average particle size of doxy-AuNPs calculated was 4.7 ± 0.7 nm (n = 169, histogram in Supporting Information, Figure S1)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "A sharp surface plasmon resonance was observed at 520 nm, which is a characteristic LSPR (localized surface plasmon resonance) in spherical gold nanoparticles."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxycycline",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 4.7,
+   "surface_chemistry": null,
+   "evidence": "The interaction of doxycycline in synthesis of AuNPs was studied through FT-IR."
+  }
+ ],
+ "notes": "The doxycycline acts as both a reducing agent and a stabilizer in the synthesis. The SPR sensor measurements were performed using doxy-AuNPs, but the drug loading was not quantified in the paper.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

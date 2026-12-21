@@ -1,0 +1,31 @@
+{
+  "doi": "10.1002/advs.202406599",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "in situ NaBH4 reduction of HAuCl4 on a ZIF-8 composite, no stabiliser",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 0.15, "concentration_mM": 5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "150 µL of HAuCl4·3H2O (5 mM) was mixed with 5 mL of HC@Z at room temperature for 40 min"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 3.6, "evidence": "1 mL of 3.6 mg NaBH4 was added to reduce the precursor under stirring"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 120, "evidence": "After 2 h, the product was centrifuged and washed three times with fresh methanol."},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 3, "sd": null, "evidence": "the average particle size is ≈3 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 525, "evidence": "the generated AuNPs in HC@Z exhibited the absorbance peak at 525 nm"}
+      },
+      "post_synthesis_modification": "supported on hairpins&PCPs@ZIF-8; later DNAzyme-peptide conjugates"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "AuNPs grown on a ZIF-8 composite (HC@Z). Hairpin encapsulation efficiency (97.7%) refers to the ZIF-8 carrier, not gold, so not recorded. Copper peroxide synthesis ignored."
+}

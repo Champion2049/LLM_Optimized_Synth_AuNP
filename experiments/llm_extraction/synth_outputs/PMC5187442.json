@@ -1,0 +1,84 @@
+{
+  "doi": "10.1038/ncomms13818",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Brust-Schiffrin",
+      "route_reason": "NaBH4 reduction of HAuCl4 with tetraoctylammonium bromide in toluene, dodecanethiol capped",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "tetraoctylammonium bromide", "volume_mL": 80, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 2170, "evidence": "a solution containing 2.17 g of tetraoctylammonium bromide in 80 ml of toluene"},
+        {"role": "gold", "name": "tetrachloroauric acid", "volume_mL": 25, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 300, "evidence": "a solution containing 300 mg of tetrachloroauric acid in 25 ml of Milli-Q water"},
+        {"role": "reducer", "name": "sodium borohydride", "volume_mL": 25, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 334, "evidence": "A solution containing 0.334 g of sodium borohydride in 25 ml Milli-Q water was added dropwise"},
+        {"role": "stabilizer", "name": "dodecanethiol", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 ml of dodecanethiol was added and the solution heated at refluxed for 3 h at 65 °C"}
+      ],
+      "temperature_C": {"value": 65, "evidence": "10 ml of dodecanethiol was added and the solution heated at refluxed for 3 h at 65 °C"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 4.8, "sd": 1.3, "evidence": "a core diameter of dc=4.8±1.3 nm (s.d.; Supplementary Fig. 1)"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 8.28, "evidence": "a hydrodynamic diameter of dh=8.28±0.63 nm"},
+        "zeta_mV": {"value": -23.7, "evidence": "a zeta potential of ζ=–23.7±1.8 mV in water"},
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "transferred to water by amphiphilic polymer overcoating; then bis-amino-PEG and trastuzumab (Tz) antibody conjugation (hydrodynamic size and zeta values are for the polymer-coated NPs)"
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "boiling citrate/citric acid with EDTA reduction of HAuCl4 (Schulz et al. method)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "solvent", "name": "Milli-Q water", "volume_mL": 144, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "A volume of 144 ml of Milli-Q water was added to 250 ml a round-bottomed flask and heated up until boiling"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 3.5, "concentration_mM": 60, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "sodium citrate (3.5 ml; 60 mM) and citric acid (1.5 ml; 60 mM)"},
+        {"role": "pH", "name": "citric acid", "volume_mL": 1.5, "concentration_mM": 60, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "sodium citrate (3.5 ml; 60 mM) and citric acid (1.5 ml; 60 mM)"},
+        {"role": "other", "name": "EDTA", "volume_mL": 0.1, "concentration_mM": 30, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "100 μl of ethylene diamine tetraacetic acid (EDTA, 30 mM)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 ml of 25 mM hydrogen tetrachloroaurate (III) aqueous solution"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "heated up until boiling with a heating plate"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 13.4, "sd": 0.9, "evidence": "The core diameter for 12NP and 20NP was found to be dc=13.4±0.9 and 19.5±1.5 nm, respectively"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "Bastus-type seeded growth of 12 nm seeds with HAuCl4 injections at 90 C",
+      "uses_seed_from": "S2",
+      "reagents": [
+        {"role": "seed", "name": "12 nm Au NPs", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "The 12 nm NPs were used as seed to NPs of 20 nm diameter."},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Seeds were heated up to 90 °C, and then 1 ml of HAuCl4 (25 mM) was injected."}
+      ],
+      "temperature_C": {"value": 90, "evidence": "Seeds were heated up to 90 °C, and then 1 ml of HAuCl4 (25 mM) was injected."},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 19.5, "sd": 1.5, "evidence": "The core diameter for 12NP and 20NP was found to be dc=13.4±0.9 and 19.5±1.5 nm, respectively"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S3: HAuCl4 injected three times in total (process repeated twice more, 30 min after each addition), so time_min left null. Core sizes for 12NP/20NP come from the characterisation paragraph (TEM stated for the 5 nm NPs; 12NP/20NP method assumed the same, text says 'core diameter'). S1 hydrodynamic and zeta values are for the polymer-overcoated aqueous particles."
+}

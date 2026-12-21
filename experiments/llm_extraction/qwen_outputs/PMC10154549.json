@@ -1,0 +1,354 @@
+{
+ "doi": "10.3389/fonc.2023.1110909",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "ZIF synthesis using metal nitrate and 2-MIM",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "metal",
+     "name": "zinc nitrate hexahydrate",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 366,
+     "evidence": "366 mg of zinc nitrate hexahydrate. 358 mg of Co(NO3)2·6H2O was dissolved in 100 mL of methanol and mixed well."
+    },
+    {
+     "role": "metal",
+     "name": "cobaltous nitrate hexahydrate",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 358,
+     "evidence": "366 mg of zinc nitrate hexahydrate. 358 mg of Co(NO3)2·6H2O was dissolved in 100 mL of methanol and mixed well."
+    },
+    {
+     "role": "ligand",
+     "name": "2-Methylimidazole",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1620,
+     "evidence": "1.620 g of 2-MIM was dissolved in 100 mL of methanol and mixed well."
+    }
+   ],
+   "temperature_C": {
+    "value": 130,
+    "evidence": "put the three-necked flask into an oil bath, adjust the temperature to 130°C for heating"
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "stirred for 12 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "nanoparticle",
+    "tem_diameter_nm": {
+     "value": 80,
+     "sd": null,
+     "evidence": "the size of the produced Zn-Co ZIF nanoparticles is around 80 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 9.65,
+     "evidence": "Zn-Co ZIF had 9.65 ZD at -11.54 after loading with DOX and dropped to -14.27 after coating with chitosan"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "DOX encapsulation into Zn-Co ZIF",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "drug",
+     "name": "Doxorubicin hydrochloride",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "DOX was then encapsulated into the MOF structure using the physical encapsulation method"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 720,
+    "evidence": "stirred for 12 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "nanoparticle",
+    "tem_diameter_nm": {
+     "value": 200,
+     "sd": null,
+     "evidence": "the size of the DOX-loaded and CS-coated nanoparticles is around 200 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -11.54,
+     "evidence": "Zn-Co ZIF had 9.65 ZD at -11.54 after loading with DOX and dropped to -14.27 after coating with chitosan"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Chitosan coating of Zn-Co ZIF@DOX",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "coating",
+     "name": "chitosan",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": 10,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of 10% chitosan solution"
+    },
+    {
+     "role": "crosslinker",
+     "name": "glutaraldehyde",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of glutaraldehyde"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 360,
+    "evidence": "stirred for 6 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "nanoparticle",
+    "tem_diameter_nm": {
+     "value": 200,
+     "sd": null,
+     "evidence": "the size of the DOX-loaded and CS-coated nanoparticles is around 200 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -14.27,
+     "evidence": "Zn-Co ZIF had 9.65 ZD at -11.54 after loading with DOX and dropped to -14.27 after coating with chitosan"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "Citrate reduction of chloroauric acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1mL of dilute solution of chloroauric acid (1%), add water to configure 100mL of 0.01% chloroauric acid solution"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "add 1% trisodium citrate to the system"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "adjust the temperature to 100°C"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "heating for 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 40,
+     "sd": null,
+     "evidence": "nanoparticles with a diameter of around 40 nm were obtained"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S5",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Au NP attachment to Zn-Co ZIF@DOX-CS",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "linker",
+     "name": "tetra-arm mercaptopropionic acid",
+     "volume_mL": 0.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "adding 500 μL tetra-arm mercaptopropionic acid"
+    },
+    {
+     "role": "linker",
+     "name": "3-(2-Pyridinedimercapto) propionic acid N-hydroxysuccinimide ester",
+     "volume_mL": 0.2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "adding 200 μL 3-(2-Pyridinedimercapto) propionic acid N-hydroxysuccinimide ester (SPDP)"
+    },
+    {
+     "role": "nanoparticle",
+     "name": "Au NPs",
+     "volume_mL": 0.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "500 μL of the prepared Au NPs was added to the ZD-C solution"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 180,
+    "evidence": "stirred for 3 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "nanoparticle",
+    "tem_diameter_nm": {
+     "value": 250,
+     "sd": null,
+     "evidence": "the target product ZD-CAR is around 250 nm in size"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -22.58,
+     "evidence": "ZD-CA’s potential is -22.58 while ZD-CAR’s potential has -16.54"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S6",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "RGD and mercaptopropionic acid attachment to ZD-CAR",
+   "uses_seed_from": "S5",
+   "reagents": [
+    {
+     "role": "ligand",
+     "name": "RGD",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 3.4,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "adding 2 mL RGD (3.4 mg/mL)"
+    },
+    {
+     "role": "ligand",
+     "name": "mercaptopropionic acid",
+     "volume_mL": 0.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "adding 500 μL mercaptopropionic acid"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 300,
+    "evidence": "stirred for 5 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "nanoparticle",
+    "tem_diameter_nm": {
+     "value": 250,
+     "sd": null,
+     "evidence": "the target product ZD-CAR is around 250 nm in size"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -16.54,
+     "evidence": "ZD-CA’s potential is -22.58 while ZD-CAR’s potential has -16.54"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 15.67,
+   "particle_size_nm": 200,
+   "surface_chemistry": "chitosan-coated",
+   "evidence": "The calculated drug loading capacity is 15.67%"
+  },
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S2",
+   "metric": "encapsulation_efficiency_pct",
+   "definition_given": null,
+   "value": 53,
+   "particle_size_nm": 200,
+   "surface_chemistry": "chitosan-coated",
+   "evidence": "The encapsulation efficiency can be calculated as 53%"
+  }
+ ],
+ "notes": "Zn-Co ZIF@DOX-CS-Au-RGD is a composite nanoparticle with multiple components. The drug loading and encapsulation efficiency refer to the DOX encapsulation in the Zn-Co ZIF@DOX step. The final ZD-CAR nanoparticles have a zeta potential of -16.54 mV and a size of ~250 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

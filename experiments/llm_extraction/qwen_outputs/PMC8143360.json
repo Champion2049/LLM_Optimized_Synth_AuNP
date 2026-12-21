@@ -1,0 +1,137 @@
+{
+ "doi": "10.3390/nano11051066",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom synthesis using glutathione and NaBH3CN",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4•3H2O",
+     "volume_mL": 1.2,
+     "concentration_mM": 0.368,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.2 mL 0.368 mM methanol solution of gold (III) chloride trihydrate (HAuCl4•3H2O, 99.999%, Sigma Aldrich, Poznan, Poland)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH3CN",
+     "volume_mL": 4.5,
+     "concentration_mM": 220,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4.5 mL of 220 mM aqueous solution of sodium cyanoborohydride (NaBH3CN, 95%, Sigma Aldrich, Poznan, Poland)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "glutathione",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.3,
+     "mass_mg": 300,
+     "evidence": "300 mg of glutathione (GSH, purity ≥ 98.0%, Sigma Aldrich, Poznan, Poland)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The solution was sonicated to dissolve glutathione"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "After 30 min of vigorous stirring"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "The solution was sonicated to dissolve glutathione"
+   },
+   "product": {
+    "shape": "nanocluster",
+    "tem_diameter_nm": {
+     "value": 2.16,
+     "sd": 0.21,
+     "evidence": "The size of the nanoclusters was determined by TEM, and the average diameter was defined as 2.16 ± 0.21 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 560,
+     "evidence": "NCs present absorption bands at 560 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom synthesis using glutathione and NaBH4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_mM": 0.005,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 mL of methanolic solution of HAuCl4 (0.005 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 12.5,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "aqueous solution of NaBH4 (0.2 M, 12.5 mL)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "glutathione",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 1.0,
+     "mass_mg": null,
+     "evidence": "1.0 mmol of GSH"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The mixture was allowed to react for an hour"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "The mixture was allowed to react for an hour"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "The mixture was allowed to react for an hour"
+   },
+   "product": {
+    "shape": "nanocluster",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The second synthesis (S2) is described as a mixture of various sizes of AuSG nanoclusters, but no specific size or characterization is provided for it.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

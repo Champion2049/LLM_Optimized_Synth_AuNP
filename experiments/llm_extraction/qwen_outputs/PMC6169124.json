@@ -1,0 +1,67 @@
+{
+ "doi": "10.31661/jbpe.v8i3sep.819",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "reduction of chloroauric acid by sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "reduction of chloroauric acid (HAuCl4) was done by sodium citrate."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 2,
+     "concentration_mM": 34,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 ml of 34 mM sodium citrate was rapidly added to it"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "chloroauric acid was heated and allowed to boil with strong stirring"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": 5,
+     "evidence": "TEM image confirmed that size of synthesized Au NPs is about 20-25 nm; they have a spherical shape"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 525,
+     "evidence": "The UV-Visible spectrum also approved the size distribution by 525 nm peak in the absorption pattern"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis was performed using the Turkevich method. The temperature was boiling, and the time was not explicitly stated. The shape was determined from TEM imaging. The SPR peak was measured via UV-Visible spectroscopy.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

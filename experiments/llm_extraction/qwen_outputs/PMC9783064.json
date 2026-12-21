@@ -1,0 +1,198 @@
+{
+ "doi": "10.1021/acsphotonics.2c01457",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth using AuNRs as seeds",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.01,
+     "concentration_mM": 50.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 μL of HAuCl4 solution (50 mM, Aldrich)"
+    },
+    {
+     "role": "reducer",
+     "name": "l-ascorbic acid",
+     "volume_mL": 0.2,
+     "concentration_mM": 800.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 μL of l-ascorbic acid (0.8 M, Aldrich)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "hexadecyltrimethylammonium chloride (CTAC)",
+     "volume_mL": 35.0,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1120.0,
+     "evidence": "1.12g of hexadecyltrimethylammonium chloride (CTAC, 99%, ACROS)"
+    },
+    {
+     "role": "shape_director",
+     "name": "(R)-(+)-1,1-binaphthyl-2,2-diamine (R-BINAMINE)",
+     "volume_mL": 35.0,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 24.9,
+     "evidence": "24.9 mg of (R)-(+)-1,1-binaphthyl-2,2-diamine (R-BINAMINE, 99%, Aldrich)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "hexadecyltrimethylammonium chloride (CTAC)",
+     "volume_mL": 35.0,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "washed 3 times with CTAC solution (10 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "hexadecyltrimethylammonium chloride (CTAC)",
+     "volume_mL": 35.0,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "redispersed in CTAC (1 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "kept in darkness at room temperature"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "kept undisturbed for 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 28,
+     "sd": 3,
+     "evidence": "average length/diameter of 76 ± 4 nm/28 ± 3 nm"
+    },
+    "rod_length_nm": {
+     "value": 76,
+     "sd": 4,
+     "evidence": "average length/diameter of 76 ± 4 nm/28 ± 3 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "BINAMINE-CTAC coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth using AuNRs as seeds",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.01,
+     "concentration_mM": 50.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 μL of HAuCl4 solution (50 mM, Aldrich)"
+    },
+    {
+     "role": "reducer",
+     "name": "l-ascorbic acid",
+     "volume_mL": 0.2,
+     "concentration_mM": 800.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 μL of l-ascorbic acid (0.8 M, Aldrich)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "hexadecyltrimethylammonium chloride (CTAC)",
+     "volume_mL": 35.0,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1120.0,
+     "evidence": "1.12g of hexadecyltrimethylammonium chloride (CTAC, 99%, ACROS)"
+    },
+    {
+     "role": "shape_director",
+     "name": "(S)-(−)-1,1-binaphthyl-2,2-diamine (S-BINAMINE)",
+     "volume_mL": 35.0,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 24.9,
+     "evidence": "24.9 mg of (S)-(−)-1,1-binaphthyl-2,2-diamine (S-BINAMINE, 99%, Aldrich)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "hexadecyltrimethylammonium chloride (CTAC)",
+     "volume_mL": 35.0,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "washed 3 times with CTAC solution (10 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "hexadecyltrimethylammonium chloride (CTAC)",
+     "volume_mL": 35.0,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "redispersed in CTAC (1 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "kept in darkness at room temperature"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "kept undisturbed for 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 11,
+     "sd": 2,
+     "evidence": "average length/diameter of 60 ± 6 nm/11 ± 2 nm"
+    },
+    "rod_length_nm": {
+     "value": 60,
+     "sd": 6,
+     "evidence": "average length/diameter of 60 ± 6 nm/11 ± 2 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "BINAMINE-CTAC coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Two batches of chiral nanorods were synthesized with different sizes and surfactant concentrations. The synthesis uses single-crystalline AuNRs as seeds. The post-synthesis modification involves BINAMINE-CTAC coating. The paper also mentions spherical-like AuNPs with a diameter of 60 nm, but no synthesis details are provided for them.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,35 @@
+{
+  "doi": "10.1021/acsomega.6b00141",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "NaBH4 reduction of HAuCl4 with imidazolium zwitterion ligand as stabiliser",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 1.0, "concentration_mM": 6.9, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "A solution of 1.0 mL of HAuCl4·3H2O (6.9 mM) was added to 20 mL of water under stirring at 1000 rpm."},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.8, "concentration_mM": 26.4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.8 mL of NaBH4 solution (26.4 mM in water) was added."},
+        {"role": "stabilizer", "name": "imidazolium zwitterion ligand 4", "volume_mL": 0.8, "concentration_mM": 4.0, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Then, 0.8 mL of an appropriate solution of 1–4 (4.0 mM) was immediately added to the mixture."}
+      ],
+      "temperature_C": {"value": 40, "evidence": "The solution was stirred for 20 min at 40 °C and then cooled to room temperature."},
+      "time_min": {"value": 20, "evidence": "The solution was stirred for 20 min at 40 °C and then cooled to room temperature."},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 11.21, "sd": 0.07, "evidence": "revealed that the 4-AuNPs were spherical with an average particle size of 11.21 ± 0.07 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 517, "evidence": "exhibited a well-defined absorption band at 517 nm"}
+      },
+      "post_synthesis_modification": "Later immobilised on Zn/Al layered double hydroxide (LDH) for enantioselective separations"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "General procedure for ligands 1-4; size and 517 nm band are given for ligand 4 (4-AuNPs). Ligands 1-3 gave AuNPs with a 523 nm band, no sizes. The Zn/Al LDH and AuCl4 salt syntheses are not gold nanoparticle syntheses."
+}

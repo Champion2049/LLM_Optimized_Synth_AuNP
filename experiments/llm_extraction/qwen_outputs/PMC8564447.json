@@ -1,0 +1,141 @@
+{
+ "doi": "10.1002/advs.202102519",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "Citrate-reduction method with boiling",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 150,
+     "concentration_mM": 0.25,
+     "evidence": "Aqueous chloroauric acid (HAuCl4, 150 mL, 0.25 × 10−3 m, Sigma Aldrich) was brought to boil at 100°C for 15 min under continuous stirring"
+    },
+    {
+     "role": "reducer",
+     "name": "Na3C6H5O7",
+     "volume_mL": 2.9,
+     "concentration_mM": 38.75,
+     "evidence": "Approximately 2.9 and 4.8 mL of Na3C6H5O7 solutions were added to render AuNP seeds of 13 and 18 nm, respectively"
+    },
+    {
+     "role": "reducer",
+     "name": "Na3C6H5O7",
+     "volume_mL": 4.8,
+     "concentration_mM": 38.75,
+     "evidence": "Approximately 2.9 and 4.8 mL of Na3C6H5O7 solutions were added to render AuNP seeds of 13 and 18 nm, respectively"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "Aqueous chloroauric acid (HAuCl4, 150 mL, 0.25 × 10−3 m, Sigma Aldrich) was brought to boil at 100°C for 15 min under continuous stirring"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "Aqueous chloroauric acid (HAuCl4, 150 mL, 0.25 × 10−3 m, Sigma Aldrich) was brought to boil at 100°C for 15 min under continuous stirring"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13,
+     "evidence": "Approximately 2.9 and 4.8 mL of Na3C6H5O7 solutions were added to render AuNP seeds of 13 and 18 nm, respectively"
+    }
+   }
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "Growth of AuNPs from 13 nm seeds",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "seed",
+     "name": "AuNPs",
+     "volume_mL": 1.6,
+     "evidence": "The as‐synthesized 13 nm AuNPs seeds of 1.6 mL was added into 23.1 mL MilliQ water"
+    },
+    {
+     "role": "reducer",
+     "name": "NH2OH · HCl",
+     "volume_mL": 0.3,
+     "concentration_mM": 40,
+     "evidence": "Freshly prepared hydroxylammonium chloride (NH2OH · HCl, 40 × 10−3 m, 0.3 mL) was added to the mixture"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 1,
+     "evidence": "then 5 mL of HAuCl4 (1 × 10−3 m) was added in a dropwise manner"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The reaction was maintained in stirring conditions for another 2 h at room temperature to render the 30 nm AuNPs"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "The reaction was maintained in stirring conditions for another 2 h at room temperature to render the 30 nm AuNPs"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 30,
+     "evidence": "The reaction was maintained in stirring conditions for another 2 h at room temperature to render the 30 nm AuNPs"
+    }
+   }
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "Growth of AuNPs from 18 nm seeds",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "seed",
+     "name": "AuNPs",
+     "volume_mL": 0.4,
+     "evidence": "The 18 nm AuNPs of 0.4 mL were employed to produce the AuNPs of 70 nm according to the same process"
+    },
+    {
+     "role": "reducer",
+     "name": "NH2OH · HCl",
+     "volume_mL": 0.3,
+     "concentration_mM": 40,
+     "evidence": "Freshly prepared hydroxylammonium chloride (NH2OH · HCl, 40 × 10−3 m, 0.3 mL) was added to the mixture"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 1,
+     "evidence": "then 5 mL of HAuCl4 (1 × 10−3 m) was added in a dropwise manner"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The reaction was maintained in stirring conditions for another 2 h at room temperature to render the 30 nm AuNPs"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "The reaction was maintained in stirring conditions for another 2 h at room temperature to render the 30 nm AuNPs"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 70,
+     "evidence": "The 18 nm AuNPs of 0.4 mL were employed to produce the AuNPs of 70 nm according to the same process"
+    }
+   }
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper reports three AuNP sizes (13, 30, and 70 nm) synthesized via a modified Turkevich-Frens protocol and seed-mediated growth. The 13 nm AuNPs were used as seeds for 30 and 70 nm AuNPs. The sizes were confirmed by TEM. The paper also mentions zeta potential values but does not provide them in the excerpt. The hydrodynamic diameter is reported in the context of cell medium but not in the synthesis section.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

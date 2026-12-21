@@ -1,0 +1,65 @@
+{
+  "doi": "10.3390/bios3010077",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB-capped HAuCl4 reduced with ice-cold NaBH4 to make seeds",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 2, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Two milliliters of 0.20 M CTAB solution was sonicated with 2 mL of 0.5 mM HAuCl4 solution"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 2, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Two milliliters of 0.20 M CTAB solution was sonicated with 2 mL of 0.5 mM HAuCl4 solution"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.24, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "240 µL of 0.01 M ice-cold NaBH4 was added to it and stirred for 2 min"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 2, "evidence": "240 µL of 0.01 M ice-cold NaBH4 was added to it and stirred for 2 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "seed added to CTAB/AgNO3/HAuCl4/ascorbic acid growth solution",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "growth solution containing 5 mL of 0.2 M CTAB"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": null, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "50–200 µL of 0.0040 M AgNO3"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "5 mL of 0.0010 M HAuCl4 and 70 µL of 0.0788 M of ascorbic acid"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.07, "concentration_mM": 78.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "5 mL of 0.0010 M HAuCl4 and 70 µL of 0.0788 M of ascorbic acid"}
+      ],
+      "temperature_C": {"value": 28, "evidence": "growth solution maintained at a temperature of 28 °C and allowed to equilibrate for 3 h"},
+      "time_min": {"value": 180, "evidence": "growth solution maintained at a temperature of 28 °C and allowed to equilibrate for 3 h"},
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 45, "sd": 6, "evidence": "reveals rod-shaped well-dispersed nanoparticles 45 ± 6 nm in length and 12 ± 2 nm in width"},
+        "rod_width_nm": {"value": 12, "sd": 2, "evidence": "reveals rod-shaped well-dispersed nanoparticles 45 ± 6 nm in length and 12 ± 2 nm in width"},
+        "hydrodynamic_nm": null,
+        "zeta_mV": {"value": 38.8, "evidence": "the CTAB coated GNRs displayed a positive zeta potential of +38.8 ± 2"},
+        "spr_nm": {"value": 840, "evidence": "GNR formulations, corresponding to longitudinal peak of 840 nm, were synthesized using the seed-mediated procedure"}
+      },
+      "post_synthesis_modification": "PAA coating then anti-Glut-1 antibody conjugation (EDC/NHSS)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Seed volume stated inconsistently (12 µL and 120 µL), so no seed reagent volume recorded. AgNO3 volume given as a range (50-200 µL). Seed sonication at 40 C only dissolves CTAB/gold, so temperature left null. Zeta +38.8 mV is for CTAB-coated rods."
+}

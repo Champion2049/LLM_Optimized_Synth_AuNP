@@ -1,0 +1,134 @@
+{
+ "doi": "10.3390/bios12070456",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 50,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a clean flask containing 50 mL of 0.01% (w/v) HAuCl4 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 1.35,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.35 mL of 1% (w/v) trisodium citrate solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated to boiling"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "boiled until a wine-red colour appeared"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 23.24,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 23.24,
+     "evidence": null
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "the maximal LSPR absorption at 520 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seeding growth method",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 0.16,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.2,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "160 μL of 1.2% (w/v) HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 0.11,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "110 μL of 1% (w/v) trisodium citrate"
+    },
+    {
+     "role": "reducer",
+     "name": "hydroquinone",
+     "volume_mL": 0.84,
+     "concentration_mM": 30,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.84 mL of 30 mM hydroquinone solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 50,
+    "evidence": "the solution was heated to 50 °C"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "mixed at room temperature for 30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "other",
+    "tem_diameter_nm": {
+     "value": 83.74,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 83.74,
+     "evidence": null
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 620,
+     "evidence": "the maximal LSPR absorption at 620 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The red AuNPs were synthesized using the citrate reduction method, and the blue AuNPs were synthesized using a seeding growth method based on the red AuNPs. The blue AuNPs have a larger hydrodynamic diameter and a different LSPR absorption peak compared to the red AuNPs. The blue AuNPs were reported to have a unique size compared to previous reports, possibly due to different addition amounts of Au seeds and hydroquinone solution.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,37 @@
+{
+  "doi": "10.3390/molecules31081373",
+  "syntheses": [
+    {"id": "S1", "source": "described", "route": "Other", "route_reason": "green synthesis in alginate gel, xylose as reducing sugar", "uses_seed_from": null,
+     "reagents": [
+      {"role": "stabilizer", "name": "sodium alginate", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 2000, "evidence": "dissolving 2 g of sodium alginate (Table 2) in 98 g of distilled water"},
+      {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "2.6 g of chloroauric acid solution (HAuCl4 0.01 M)"},
+      {"role": "reducer", "name": "xylose", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": 4, "amount_mmol": null, "mass_mg": null, "evidence": "2 g of reducing sugar solution (xylose, 4%)"}
+     ],
+     "temperature_C": {"value": 80, "evidence": "stirred on a magnetic stirrer at 80 °C until the suspension turned purple"},
+     "time_min": null, "pH": null,
+     "product": {"shape": "sphere",
+      "tem_diameter_nm": {"value": 23.1, "sd": 7.2, "evidence": "mean equivalent diameter of 23.1 ± 7.2 nm"},
+      "rod_length_nm": null, "rod_width_nm": null,
+      "hydrodynamic_nm": {"value": 58, "evidence": "For the AlgAuXNP sample, the hydrodynamic diameter was 58 nm"},
+      "zeta_mV": {"value": -38.5, "evidence": "amounting to −38.5 mV for AlgAuXNPs and −32.5 mV for AlgAuMNPs"},
+      "spr_nm": {"value": 544, "evidence": "absorption maximum centered at 544 nm"}},
+     "post_synthesis_modification": null},
+    {"id": "S2", "source": "described", "route": "Other", "route_reason": "green synthesis in alginate gel, maltose as reducing sugar", "uses_seed_from": null,
+     "reagents": [
+      {"role": "stabilizer", "name": "sodium alginate", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 2000, "evidence": "dissolving 2 g of sodium alginate (Table 2) in 98 g of distilled water"},
+      {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "2.6 g of chloroauric acid solution (HAuCl4 0.01 M)"},
+      {"role": "reducer", "name": "maltose", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": 4, "amount_mmol": null, "mass_mg": null, "evidence": "2 g of reducing sugar solution (maltose, 4%)"}
+     ],
+     "temperature_C": {"value": 80, "evidence": "stirred on a magnetic stirrer at 80 °C until the suspension turned purple"},
+     "time_min": null, "pH": null,
+     "product": {"shape": "sphere",
+      "tem_diameter_nm": {"value": 25.8, "sd": 10.4, "evidence": "mean equivalent diameter of 25.8 ± 10.4 nm"},
+      "rod_length_nm": null, "rod_width_nm": null,
+      "hydrodynamic_nm": {"value": 82, "evidence": "whereas for AlgAuMNPs, it was 82 nm"},
+      "zeta_mV": {"value": -32.5, "evidence": "amounting to −38.5 mV for AlgAuXNPs and −32.5 mV for AlgAuMNPs"},
+      "spr_nm": {"value": 559, "evidence": "exhibited a red-shifted peak at 559 nm"}},
+     "post_synthesis_modification": null}
+  ],
+  "drug_loading": [],
+  "notes": "Two samples (xylose, maltose) share the recipe except the sugar; gel prepared with glycerol plasticizer. Initial gold concentration 50 mg/L. Quasi-spherical per TEM discussion."
+}

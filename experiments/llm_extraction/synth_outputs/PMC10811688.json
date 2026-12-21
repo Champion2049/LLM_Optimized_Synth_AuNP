@@ -1,0 +1,20 @@
+{
+  "doi": "10.1021/acsnano.3c04260",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other", "route_reason": "intracellular biomineralization of gold ions in cell culture", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "chloroauric acid", "volume_mL": null, "concentration_mM": 1.0, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1.0 mM chloroauric acid (as the source of Au3+ gold ions) in full cell media for 24 h"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 1440, "evidence": "1.0 mM chloroauric acid (as the source of Au3+ gold ions) in full cell media for 24 h"},
+      "pH": null,
+      "product": {"shape": "cluster",
+        "tem_diameter_nm": {"value": 3.1, "sd": 1.8, "evidence": "identifiable GNCs with a mean size of 3.1 ± 1.8 nm (n = 2196 particles)"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Gold nanoclusters formed in situ in PANC1 cells (also 0.10/0.20 mM Au3+ treatments); in vivo particles (3.5 and 10.3 nm) not recorded as separate syntheses."
+}

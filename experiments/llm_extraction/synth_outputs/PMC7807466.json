@@ -1,0 +1,32 @@
+{
+  "doi": "10.1021/acsomega.0c04461",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Citrate-NaBH4",
+      "route_reason": "NaBH4 reduction of HAuCl4, then capping with carbazole thiooctanoic acid",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "tetrachloroauric acid", "volume_mL": null, "concentration_mM": 0.1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "to reduce tetrachloroauric acid (10–4 M)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 10, "evidence": "0.01 g of NaBH4 was employed"},
+        {"role": "stabilizer", "name": "carbazole thiooctanoic acid (CT)", "volume_mL": null, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10–3 M aqueous solution of CT was used as a capping agent"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 45, "evidence": "The average hydrodynamic particle size obtained by DLS is 45 nm"},
+        "zeta_mV": {"value": -0.172, "evidence": "Zeta potential was found to be −0.172 mV"},
+        "spr_nm": {"value": 530, "evidence": "The characteristic peak at 530 nm (Figure 7 curve a) indicates the formation of gold nanoparticles"}
+      },
+      "post_synthesis_modification": "capped with carbazole thiooctanoic acid (CT)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "TEM size is given only as a range (5-10 nm), and the 5 nm in the methods is not attributed to a measurement, so tem_diameter_nm left null. CT nanoparticles (organic self-assemblies) are not gold."
+}

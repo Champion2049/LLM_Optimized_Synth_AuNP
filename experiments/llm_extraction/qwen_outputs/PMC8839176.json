@@ -1,0 +1,106 @@
+{
+ "doi": "10.3390/ma15031207",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "HAuCl4 and trisodium citrate used with color change to red",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 mL of 0.25 mM HAuCl4 was refluxed in water under constant and vigorous stirring."
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 1,
+     "concentration_mM": 34.0,
+     "concentration_pct_wv": 1.0,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 34.0 mM (1.0 wt.%) trisodium citrate (NaCt) was added."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "50 mL of 0.25 mM HAuCl4 was refluxed in water under constant and vigorous stirring."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "The reaction was carried out until the colour of the suspension did not undergo any further changes."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 24.58,
+     "sd": 5.85,
+     "evidence": "The size distribution of AuNPs is estimated using SEM analysis showing an average diameter of 24.58 ± 5.85 nm, as reported in Figure 1b."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The red colour corresponds to the formation of AuNPs (with a plasmon around 520 nm)."
+    }
+   },
+   "post_synthesis_modification": "Ru-TPP-CH2S-AuNPs"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Functionalization of AuNPs with Ru-TPP-CH2-SH porphyrin",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "Ru-TPP-CH2-SH (4)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1,
+     "evidence": "1 mg/mL of compound 4 dispersed in toluene."
+    },
+    {
+     "role": "solvent",
+     "name": "acetone",
+     "volume_mL": 0.6,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.6 mL of acetone used as transfer agent."
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "Ru-TPP-CH2S-AuNPs"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of AuNPs is described as a Turkevich method with HAuCl4 and trisodium citrate. The post-synthesis modification involves functionalization with Ru-TPP-CH2-SH porphyrin. The particle size is measured by SEM and reported as 24.58 ± 5.85 nm. The SPR is reported as 520 nm. The second synthesis is a functionalization step and is linked to the first synthesis via 'uses_seed_from'.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

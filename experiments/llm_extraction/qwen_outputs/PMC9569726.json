@@ -1,0 +1,119 @@
+{
+ "doi": "10.3390/ijms231911982",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "two-step seed-mediated approach",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.4 M CTAB with 1 mM HAuCl4 and 10 mM of freshly prepared ice-cold NaBH4 reducing agent solution"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.4 M CTAB with 1 mM HAuCl4 and 10 mM of freshly prepared ice-cold NaBH4 reducing agent solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": 400.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.4 M CTAB with 1 mM HAuCl4 and 10 mM of freshly prepared ice-cold NaBH4 reducing agent solution"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "12 to 16 µL of the obtained gold seeds were added to a growth solution, consisting of 0.2 M CTAB, 1 mM HAuCl4, AgNO3, and 78.8 mM ascorbic acid"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": 78.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "growth solution, consisting of 0.2 M CTAB, 1 mM HAuCl4, AgNO3, and 78.8 mM ascorbic acid"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": 200.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "growth solution, consisting of 0.2 M CTAB, 1 mM HAuCl4, AgNO3, and 78.8 mM ascorbic acid"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The mixture was left undisturbed at room temperature until it stabilized."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "The mixture was left undisturbed at room temperature until it stabilized."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 56.0,
+     "sd": null,
+     "evidence": "obtaining an average length of 56 nm."
+    },
+    "rod_length_nm": {
+     "value": 56.0,
+     "sd": null,
+     "evidence": "obtaining an average length of 56 nm."
+    },
+    "rod_width_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 680.0,
+     "evidence": "the longitudinal LSPR band was tuned along the spectrum, having spectral positions at 680 (red spectrum), 740 (blue spectrum), and 860 nm (green spectrum)."
+    }
+   },
+   "post_synthesis_modification": "PSS and PAH coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes three different AuNRs (680, 740, 873 nm) but only provides detailed size data for the 680 nm AuNRs. The other sizes are mentioned in the context of LSPR tuning but lack specific size measurements. The post-synthesis modification includes PSS and PAH layers, followed by QD attachment.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

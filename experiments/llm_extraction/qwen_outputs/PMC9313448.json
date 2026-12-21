@@ -1,0 +1,234 @@
+{
+ "doi": "10.3390/bios12070476",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "uses NaBH4 and HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.05,
+     "mass_mg": null,
+     "evidence": "0.05 M of HAuCl4·3H2O in aqueous HCl"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.05,
+     "mass_mg": null,
+     "evidence": "0.05 M of NaBH4 in an aqueous NaOH"
+    },
+    {
+     "role": "solvent",
+     "name": "H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "aqueous NaOH"
+    },
+    {
+     "role": "solvent",
+     "name": "HCl",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "aqueous HCl"
+    },
+    {
+     "role": "stabilizer",
+     "name": "dodecanethiol",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.1,
+     "mass_mg": null,
+     "evidence": "0.1 g of dodecanethiol in 5 mL of hexane"
+    },
+    {
+     "role": "solvent",
+     "name": "hexane",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of 5 × 10−4 M AuNPs solution"
+    },
+    {
+     "role": "solvent",
+     "name": "acetone",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of acetone was added to 10 mL of 5 × 10−4 M AuNPs aqueous solution"
+    },
+    {
+     "role": "solvent",
+     "name": "ethanol",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of ethanol to the concentrated hexane solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 21,
+    "evidence": "the evaporator temperature was 60 °C"
+   },
+   "time_min": {
+    "value": 3,
+    "evidence": "the deposition time was 3 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5.5,
+     "sd": 0.5,
+     "evidence": "Their sizes (5.5–6 nm) correspond to those in an AuNP solution studied by Eah et al."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "dodecanethiol coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "uses PVD method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "Au",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.006,
+     "mass_mg": 0.6,
+     "evidence": "the load of gold was varied from 0.6 to 5 mg, and the load of 0.6 mg was chosen as optimal"
+    },
+    {
+     "role": "solvent",
+     "name": "Ar",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "P = 10−6 Torr"
+    }
+   ],
+   "temperature_C": {
+    "value": 1532,
+    "evidence": "the evaporator temperature was 1532 °C"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "the deposition procedures were carried out until complete evaporation of Au (0.6 mg)"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 6.5,
+     "sd": null,
+     "evidence": "According to SEM data, ultradispersed AuNPs (sizes up to 6.5 nm) with uniform distribution were formed on the surface of CoPc films after the first deposition"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "uses MOCVD method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "(CH3)2Au(thd)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.003,
+     "mass_mg": 3,
+     "evidence": "the precursor weight was 3 mg"
+    },
+    {
+     "role": "solvent",
+     "name": "Ar",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Ar/O2 = 2"
+    },
+    {
+     "role": "solvent",
+     "name": "O2",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Ar/O2 = 2"
+    }
+   ],
+   "temperature_C": {
+    "value": 280,
+    "evidence": "the optimal deposition temperature was 280 °C"
+   },
+   "time_min": {
+    "value": 3,
+    "evidence": "the deposition time was 3 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5,
+     "sd": null,
+     "evidence": "This sample was characterized by a unimodal size distribution of AuNPs with a predominant size of 5 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes three different methods for AuNP synthesis: (1) Citrate-NaBH4 method with dodecanethiol coating, (2) PVD method, and (3) MOCVD method. The Citrate-NaBH4 method is described in detail in the DC section. The PVD and MOCVD methods are also described with their respective parameters. The TEM sizes are reported for each method. The PVD method resulted in AuNPs with sizes up to 6.5 nm, the MOCVD method resulted in AuNPs with a predominant size of 5 nm, and the Citrate-NaBH4 method resulted in AuNPs with sizes 5.5–6 nm. The post-synthesis modification for the Citrate-NaBH4 method is dodecanethiol coating.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

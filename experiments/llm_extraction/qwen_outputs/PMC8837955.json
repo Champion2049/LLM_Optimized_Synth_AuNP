@@ -1,0 +1,64 @@
+{
+ "doi": "10.3390/s22031281",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 100,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of 1 mM tetrachloroauric acid solution (HAuCl4·3H2O) was prepared with nanopure water"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 10,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of 38.8 mM trisodium citrate solution at pH 11"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated to boiling point"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "refluxed for an additional 30 min"
+   },
+   "pH": {
+    "value": 11,
+    "evidence": "trisodium citrate solution at pH 11"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": null,
+     "evidence": "TEM images (inset) showing typical spherical particles with diameters of ~15 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "absorbance at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "aptamer functionalization"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of AuNPs using the citrate reduction method. The AuNPs were functionalized with aptamers for antibiotic detection. The characterization methods included TEM and DLS, with TEM showing spherical particles of ~15 nm. The SPR peak was monitored at 520 nm and shifts to 620 and 720 nm were analyzed for aggregation. The post-synthesis modification is described as aptamer functionalization.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

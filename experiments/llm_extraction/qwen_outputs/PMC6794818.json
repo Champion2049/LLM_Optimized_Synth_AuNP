@@ -1,0 +1,195 @@
+{
+ "doi": "10.1186/s12951-019-0538-3",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "tetrachloroauric acid (HAuCl4·3H2O)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "ascorbic acid"
+    },
+    {
+     "role": "shape_director",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Hexadecyltrimethylammonium bromide for molecular biology (CTAB)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_width_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": null,
+     "evidence": null
+    }
+   },
+   "post_synthesis_modification": "PSS coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "tetrachloroauric acid (HAuCl4·3H2O)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "ascorbic acid"
+    },
+    {
+     "role": "shape_director",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Hexadecyltrimethylammonium bromide for molecular biology (CTAB)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_width_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": null,
+     "evidence": null
+    }
+   },
+   "post_synthesis_modification": "PSS/DOXO coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 0.5,
+   "particle_size_nm": 210,
+   "surface_chemistry": "PSS/DOXO-coated GNRs",
+   "evidence": "We also estimated the loading capacity (LC) and entrapment efficient (EE) of DOXO inside the hybrid protein NPs after PSS/DOXO-GNRs encapsulation to be 0.5 and 74%, respectively"
+  },
+  {
+   "drug": "docetaxel",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 3,
+   "particle_size_nm": 210,
+   "surface_chemistry": "PSS/DOXO-coated GNRs",
+   "evidence": "whereas that of DTX change from 3 to 5% and 20 to 40%, respectively, depending on the initial fed drug concentration"
+  }
+ ],
+ "notes": "The paper describes the synthesis of GNRs using a seed-mediated growth method and their subsequent coating with PSS and DOXO. The drug loading of DOXO and DTX into the hybrid nanoplatform was estimated. The paper also mentions the encapsulation efficiency and loading capacity of the drugs. The sizes of the particles were measured using DLS and TEM, but specific values were not provided in the excerpt.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

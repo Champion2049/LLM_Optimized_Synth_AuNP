@@ -1,0 +1,162 @@
+{
+ "doi": "10.1038/s41598-020-59226-6",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated method with CTAB and ascorbic acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 0.5,
+     "evidence": "5 ml of HAuCl4 (0.0005 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "evidence": "600 µl of NaBH4 (0.01 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 200,
+     "evidence": "5 ml of CTAB solution (0.2 M)"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.15,
+     "concentration_mM": 4,
+     "evidence": "150 µl of silver nitrate aqueous solution (0.004 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.07,
+     "concentration_mM": 78.8,
+     "evidence": "70 µl of ascorbic acid (0.0788 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 200,
+     "evidence": "5 ml of CTAB (0.2 M)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 1.0,
+     "evidence": "5 ml of HAuCl4 (0.001 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "the solution was kept at 30 °C for 40 minutes"
+   },
+   "time_min": {
+    "value": 40,
+    "evidence": "the solution was kept at 30 °C for 40 minutes"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 12.0,
+     "evidence": "TEM images indicated that the majority of the nanorods had a length of ~35.0 nm and a width of ~12.0 nm"
+    },
+    "rod_length_nm": {
+     "value": 35.0,
+     "evidence": "TEM images indicated that the majority of the nanorods had a length of ~35.0 nm and a width of ~12.0 nm"
+    },
+    "spr_nm": {
+     "value": 740,
+     "evidence": "The nanosystem showed two peaks at ~605 nm and ~740 nm"
+    }
+   },
+   "post_synthesis_modification": "HS-PEG-COOH coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "EDC/NHS coupling reaction for conjugation",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "HS-PEG-COOH",
+     "volume_mL": 2,
+     "concentration_mM": 2,
+     "evidence": "2 mg/mL of PEG powder in 2 mM of NaCl solution"
+    },
+    {
+     "role": "reducer",
+     "name": "EDC",
+     "volume_mL": 0.057,
+     "concentration_mM": 10,
+     "evidence": "57 μL of 10-mg/mL EDC"
+    },
+    {
+     "role": "reducer",
+     "name": "NHS",
+     "volume_mL": 0.028,
+     "concentration_mM": 10,
+     "evidence": "28 μL of 10-mg/mL NHS"
+    },
+    {
+     "role": "other",
+     "name": "NH2-TR-BDP",
+     "volume_mL": 0.4,
+     "concentration_mM": 250,
+     "evidence": "400 μL of NH2-TR-BDP, previously dissolved at 100 μg in 400 μL"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "maintained at 5 °C for at least 12 hours"
+   },
+   "time_min": {
+    "value": 240,
+    "evidence": "orbitally shaken for 4 hours"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 12.0,
+     "evidence": "TEM images indicated that the majority of the nanorods had a length of ~35.0 nm and a width of ~12.0 nm"
+    },
+    "rod_length_nm": {
+     "value": 35.0,
+     "evidence": "TEM images indicated that the majority of the nanorods had a length of ~35.0 nm and a width of ~12.0 nm"
+    },
+    "zeta_mV": {
+     "value": 25,
+     "evidence": "ζAuNR-S-PEG-CO-NH-TR-BDP = 25 mV ± 2 mV"
+    }
+   },
+   "post_synthesis_modification": "NH2-TR-BDP conjugation via EDC/NHS"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "NH2-TR-BDP",
+   "carrier_synthesis_id": "S2",
+   "metric": "other",
+   "definition_given": null,
+   "value": 10,
+   "particle_size_nm": 35,
+   "surface_chemistry": "PEG-thiol, then NH2-TR-BDP via EDC/NHS",
+   "evidence": "400 μL of NH2-TR-BDP, previously dissolved at 100 μg in 400 μL"
+  }
+ ],
+ "notes": "The AuNR synthesis is described as a seed-mediated method with CTAB and ascorbic acid. The conjugation step uses EDC/NHS to attach NH2-TR-BDP to PEG-coated AuNRs. The zeta potential measurements confirm the conjugation and subsequent release at low pH. The fluorescence release is significantly higher at pH 5.5 compared to pH 7.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

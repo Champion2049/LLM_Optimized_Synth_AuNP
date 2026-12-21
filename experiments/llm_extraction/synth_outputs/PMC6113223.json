@@ -1,0 +1,25 @@
+{
+  "doi": "10.1038/s41598-018-31221-y",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich",
+      "route_reason": "sodium citrate reduction of HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 100, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "100 mL of 1 mM HAuCl4 aqueous solution"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 10, "concentration_mM": 38.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a 10 mL of 38.8 mM sodium citrate solution was added immediately"}
+      ],
+      "temperature_C": {"value": 250, "evidence": "was stirred vigorously at 250 °C"},
+      "time_min": {"value": 10, "evidence": "left to react for 10 min"},
+      "pH": null,
+      "product": {"shape": null,
+        "tem_diameter_nm": {"value": 13, "sd": null, "evidence": "AuNPs with a size of 13 nm in diameter and surface potential of −34 mV"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null,
+        "zeta_mV": {"value": -34, "evidence": "AuNPs with a size of 13 nm in diameter and surface potential of −34 mV"},
+        "spr_nm": null},
+      "post_synthesis_modification": "aptamer adsorption"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "250 C is as stated (probably the hotplate setting). Stirred a further 15 min at room temperature. Size 13 nm attributed to TEM/DLS/PLS data jointly in the text."
+}

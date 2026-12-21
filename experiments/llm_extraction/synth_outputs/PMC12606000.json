@@ -1,0 +1,38 @@
+{
+  "doi": "10.1016/j.mtbio.2025.102453",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other", "route_reason": "CTAC/KI/NaOH/ascorbic acid one-pot synthesis of anisotropic GNPr (Chen et al. modification)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAC", "volume_mL": null, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a flask with 0.1 M Cetyltrimethylammonium chloride (CTAC, Sigma Aldrich) is first diluted with ultrapure water"},
+        {"role": "shape_director", "name": "KI", "volume_mL": null, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "followed by the addition of 0.01 M KI (Sigma Aldrich) under mild stirring for 2 min"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 29.4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a mix of 29.4 mM HAuCl4 (Sigma Aldrich) and 0.1 M NaOH (Sigma Aldrich) were poured to the flask"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": null, "concentration_mM": 64, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a 0.064 M ascorbic acid solution (Sigma Aldrich) was injected into the solution with mild stirring for 1 min"}
+      ],
+      "temperature_C": {"value": 27, "evidence": "The synthesis was realized in a water bath (27 °C)"},
+      "time_min": null, "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null,
+        "zeta_mV": {"value": 38, "evidence": "the GNPr from the synthesis exhibited a positive value, +38 mV"},
+        "spr_nm": null},
+      "post_synthesis_modification": "PSS and citrate buffer exchange, then PEG and peptide D3 functionalization"
+    },
+    {
+      "id": "S2", "source": "described", "route": "Turkevich", "route_reason": "modified Turkevich citrate reduction of hot HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 0.294, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "An aqueous solution of 0.294 mM HAuCl4 (Sigma Aldrich) was heated at 194 °C with continuous stirring for 10 min."},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "a citrate solution (1 % w/v, Sigma Aldrich) was injected to the gold solution"}
+      ],
+      "temperature_C": {"value": 194, "evidence": "An aqueous solution of 0.294 mM HAuCl4 (Sigma Aldrich) was heated at 194 °C with continuous stirring for 10 min."},
+      "time_min": {"value": 20, "evidence": "injected to the gold solution under continuous stirring for 20 min at 194 °C"},
+      "pH": {"value": 8.0, "evidence": "cooled down to room temperature, adjusted to pH 8.0, and filtered"},
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null,
+        "zeta_mV": {"value": -39, "evidence": "GNS from the synthesis had a negative value, −39 mV"},
+        "spr_nm": null},
+      "post_synthesis_modification": "PEG and peptide D3 functionalization"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Volumes of the GNPr reagents are not stated; NaOH is added twice (with HAuCl4 and at the end); stage times (2, 3, 1, 1, 0.33, 10 min) not summed so time_min null. SEM sizes (GNPr-PEG-D3 49 nm, GNS-PEG-D3 39 nm) belong to functionalized particles and are omitted. 'GNPr' and 'GNS' shapes are not defined in the excerpt. S2 is stated as 194 C heating of HAuCl4 for 10 min before citrate injection."
+}

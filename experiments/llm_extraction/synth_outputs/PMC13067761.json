@@ -1,0 +1,35 @@
+{
+  "doi": "10.1186/s12951-026-04246-z",
+  "syntheses": [
+    {"id": "S1", "source": "described", "route": "Seed-Mediated (CTAB rods)", "route_reason": "CTAB/NaBH4 gold seed", "uses_seed_from": null,
+     "reagents": [
+      {"role": "surfactant", "name": "CTAB", "volume_mL": 9.17, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 364, "evidence": "0.364 g of CTAB was dissolved in 9.17 mL of deionized water"},
+      {"role": "gold", "name": "HAuCl4", "volume_mL": 0.25, "concentration_mM": 0.012, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.25 mL of chloroauric acid (HAuCl4) solution (0.012 mM)"},
+      {"role": "reducer", "name": "NaBH4", "volume_mL": 0.58, "concentration_mM": 20, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.58 mL of ice-cold sodium borohydride aqueous solution (0.02 M)"}
+     ],
+     "temperature_C": {"value": 27, "evidence": "incubated in a 27 °C water bath for 2 h"},
+     "time_min": {"value": 120, "evidence": "incubated in a 27 °C water bath for 2 h"},
+     "pH": null,
+     "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+     "post_synthesis_modification": null},
+    {"id": "S2", "source": "described", "route": "Seed-Mediated (CTAB rods)", "route_reason": "CTAB/AgNO3/HCl/ascorbic acid growth with seed", "uses_seed_from": "S1",
+     "reagents": [
+      {"role": "surfactant", "name": "CTAB", "volume_mL": 44, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 1820, "evidence": "1.82 g of CTAB was dissolved in 44 mL of deionized water"},
+      {"role": "gold", "name": "HAuCl4", "volume_mL": 3, "concentration_mM": 0.012, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "3 mL of HAuCl4 solution (0.012 mM)"},
+      {"role": "shape_director", "name": "AgNO3", "volume_mL": 1.4, "concentration_mM": 5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1.4 mL of AgNO₃ solution (0.005 M)"},
+      {"role": "pH", "name": "HCl (37%)", "volume_mL": 0.4, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.4 mL of 37% HCl"},
+      {"role": "reducer", "name": "ascorbic acid", "volume_mL": 1.2, "concentration_mM": 0.05, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1.2 mL of ascorbic acid (AA) solution (0.05 mM)"},
+      {"role": "seed", "name": "gold seed solution", "volume_mL": 0.05, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.05 mL of the gold seed solution"}
+     ],
+     "temperature_C": {"value": 27, "evidence": "incubated in a 27 °C water bath for 12 h"},
+     "time_min": {"value": 720, "evidence": "incubated in a 27 °C water bath for 12 h"},
+     "pH": null,
+     "product": {"shape": "rod", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null,
+      "hydrodynamic_nm": {"value": 123.6, "evidence": "measured by dynamic light scattering are separately 123.6 nm"},
+      "zeta_mV": {"value": 22.36, "sd": 1.01, "evidence": "larger than 22.36 ± 1.01 mV of AuNRs"},
+      "spr_nm": null},
+     "post_synthesis_modification": "Ag overgrowth then Pt nanocluster growth at tips to give dumbbell AuNR@PtNCs; later ICG and peptide loading"}
+  ],
+  "drug_loading": [],
+  "notes": "HAuCl4 and AA concentrations written as mM in the text (0.012 mM, 0.05 mM); copied as stated, likely typos for M. AuNR aspect ratio about 5.64 stated; no AuNR length or width. Rod length of ~96 nm belongs to AuNR@PtNCs."
+}

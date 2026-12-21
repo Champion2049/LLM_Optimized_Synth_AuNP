@@ -1,0 +1,90 @@
+{
+ "doi": "10.1371/journal.pone.0327375",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Biological synthesis using TMM extract and chitosan",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.6,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.6 mL 0.1 M HAuCl4 solution were added to the chitosan solution"
+    },
+    {
+     "role": "reducer",
+     "name": "TMM extract",
+     "volume_mL": 4.4,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.125,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4.4 mL 0.125 mg/mL TMM extract and 0.6 mL 0.1 M HAuCl4 solution were added to the chitosan solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "chitosan",
+     "volume_mL": 1000,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a 1% w/v chitosan solution was prepared by dissolving 10 g chitosan in 1000 mL 1% v/v acetic acid"
+    }
+   ],
+   "temperature_C": {
+    "value": 40,
+    "evidence": "under magnetic stirring at 500 rpm for 12 h at 40–50°C"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "The mixture was then sonicated using a Branson Ultrasonic Cleaner, Model 3510, for 3–5 h until a wine-purple colour was observed"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 32.2,
+     "sd": 7.1,
+     "evidence": "TEM images (Fig 2) showed the core size of AuNPs to be 32.2 ± 7.1 nm (up-scaled) and 37.9 ± 9.3 nm (lab-scale), with most particles being spherical"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 331,
+     "evidence": "one formulation showed a decrease in AuNP size from 331 ± 0.9 nm to 251 ± 2.11 nm within 1 hour"
+    },
+    "zeta_mV": {
+     "value": 30,
+     "evidence": "The zeta potentials of both scales were positively charged (>+30), indicating the stability of the AuNPs suspension"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The presence of AuNPs was confirmed by UV-Vis spectrophotometry (Fig 1), by detecting the surface plasmon resonance (SPR) band at the range from 520 to 580 nm"
+    }
+   },
+   "post_synthesis_modification": "chitosan coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "DsiRNA",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": 15,
+   "particle_size_nm": 251,
+   "surface_chemistry": "AuNPs and DsiRNA incorporated into Pluronic gel",
+   "evidence": "The AuNPs-DsiRNA-loaded gel was prepared in a similar manner, with the addition of a solution containing 1.25 mg/mL AuNPs and 15 μg/mL DsiRNA"
+  }
+ ],
+ "notes": "The synthesis uses a biological reducing agent (TMM extract) and chitosan as a stabilizer. The particle size measured by TEM is smaller than that measured by DLS due to the presence of the chitosan coating. The zeta potential is reported as >+30 mV, indicating a stable suspension.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,78 @@
+{
+ "doi": "10.1126/sciadv.aef7843",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.5,
+     "concentration_mM": 10,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 ml of 1% (w/w) HAuCl4 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 4,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 milliliters of trisodium citrate solution (1% w/w)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "heated to boiling under continuous stirring"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "the reaction was stirred at 1500 rpm for 30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 40,
+     "sd": null,
+     "evidence": "AuNPs with an average core diameter of ∼40 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -8.95,
+     "evidence": "Bare AuNPs exhibited a zeta potential of −8.95 mV"
+    },
+    "spr_nm": {
+     "value": 530,
+     "evidence": "A distinct strong plasmon absorption peak originating from the AuNP core was observed at 530 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG2K coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "HS-PEG2K-HTL",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 100,
+   "surface_chemistry": "PEG2K with thiol group for Au-S coordination",
+   "evidence": "AuNP-Ligands exhibited an increased hydrodynamic diameter compared with bare AuNPs, consistent with the presence of the conjugated ligand layer"
+  }
+ ],
+ "notes": "The PEG2K ligand is thiol-functionalized and conjugated to HTL. The final AuNP-Ligands have a hydrodynamic diameter of ~100 nm, as measured by DLS. The zeta potential of the final AuNP-Ligands is -4.96 mV after purification. The PDI decreased from >0.40 to 0.26 after ligand modification.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

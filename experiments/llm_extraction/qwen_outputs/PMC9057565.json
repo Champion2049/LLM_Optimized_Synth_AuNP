@@ -1,0 +1,132 @@
+{
+ "doi": "10.1039/d0ra07098j",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "peptide-mediated synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.035,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "To this mixture, 35 μL of 1.0 mM HAuCl4 was added, and the mixture was gently stirred."
+    },
+    {
+     "role": "reducer",
+     "name": "AuBP1",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "At a peptide concentration of 100 μM, absorption derived from SPR at approximately 520–540 nm was confirmed for all peptides (Fig. 2a)."
+    },
+    {
+     "role": "reducer",
+     "name": "2W-AuBP1",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "At a peptide concentration of 100 μM, absorption derived from SPR at approximately 520–540 nm was confirmed for all peptides (Fig. 2a)."
+    },
+    {
+     "role": "reducer",
+     "name": "3W-AuBP1",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "At a peptide concentration of 100 μM, absorption derived from SPR at approximately 520–540 nm was confirmed for all peptides (Fig. 2a)."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "In kinetic analysis, the growth in the absorbance derived from SPR at 540 nm for each peptide was monitored over time for 24 h."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 8.6,
+     "sd": 1.8,
+     "evidence": "The TEM observations showed that using peptides with a large number of Trp residues produced gold nanoparticles of small size (Fig. 2c and S3a, ESI:† AuBP1 produced gold nanoparticles with diameters of 22.8 ± 6.3 nm; Fig. 2d and S3b, ESI:† 2W-AuBP1 produced gold nanoparticles with diameters of 11.7 ± 2.2 nm; Fig. 2e and S3c, ESI:† 3W-AuBP1 produced gold nanoparticles with diameters of 8.6 ± 1.8 nm)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -28.4,
+     "evidence": "The gold nanoparticles incubated with peptide for 24 h had a negative ζ potential value (−28.4 mV), as expected."
+    },
+    "spr_nm": {
+     "value": 540,
+     "evidence": "In kinetic analysis, the growth in the absorbance derived from SPR at 540 nm for each peptide was monitored over time for 24 h."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "trisodium citrate as a control sample",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "In general, the gold nanoparticles with size of 2 nm to 6 nm have high catalytic activity.34,35 Therefore, we used 5.9 ± 1.1 nm gold nanoparticles synthesized with trisodium citrate as a control sample (Fig. S7, ESI,† Sigma-Aldrich, 741949) and compared the catalytic activity of mineralized gold nanoparticles."
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "In general, the gold nanoparticles with size of 2 nm to 6 nm have high catalytic activity.34,35 Therefore, we used 5.9 ± 1.1 nm gold nanoparticles synthesized with trisodium citrate as a control sample (Fig. S7, ESI,† Sigma-Aldrich, 741949) and compared the catalytic activity of mineralized gold nanoparticles."
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5.9,
+     "sd": 1.1,
+     "evidence": "In general, the gold nanoparticles with size of 2 nm to 6 nm have high catalytic activity.34,35 Therefore, we used 5.9 ± 1.1 nm gold nanoparticles synthesized with trisodium citrate as a control sample (Fig. S7, ESI,† Sigma-Aldrich, 741949) and compared the catalytic activity of mineralized gold nanoparticles."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes multiple peptide-mediated syntheses with varying Trp residues, but only one synthesis (3W-AuBP1) is detailed with specific reagent amounts and conditions. The other syntheses (AuBP1 and 2W-AuBP1) are described in terms of outcomes but not in detail. The control sample (trisodium citrate) is also described.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

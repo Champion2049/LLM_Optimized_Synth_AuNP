@@ -1,0 +1,75 @@
+{
+ "doi": "10.1039/d4na00547c",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom two-step spontaneous emulsification/nanoprecipitation",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "GNPs were created by a reduction process with CTAB and the 99% pure gold chemical salt chloroauric acid (HAuCl4·3H2O)."
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The primary source of gold ions (Au3+) is the reduction of chloroauric acid (HAuCl4), whereas the bilayer structure containing Au-NPs are produced by cetyltrimethylammonium bromide (CTAB)."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": "GNPs were created by a reduction process with CTAB and the 99% pure gold chemical salt chloroauric acid (HAuCl4·3H2O)."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "GNPs were created by a reduction process with CTAB and the 99% pure gold chemical salt chloroauric acid (HAuCl4·3H2O)."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 50,
+     "sd": 100,
+     "evidence": "TEM examinations for the prepared core–shell nano-emulsion MQ/GNE-GNP exhibited their spherical shape with the size range of 50–150 nm without any aggregation, which confirmed their excellent colloidal stability, see Fig. 3."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "coated with drug-loaded nano-emulsion (core–shell structure)"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "mefloquine",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": 0.989,
+   "particle_size_nm": 50,
+   "surface_chemistry": null,
+   "evidence": "Mefloquine release in simulated intestinal fluid had an R2 value of 0.989, indicating high predictability."
+  }
+ ],
+ "notes": "The synthesis of GNPs is described as a reduction process with CTAB and HAuCl4·3H2O, but specific concentrations, volumes, or times are not provided. The core–shell nano-emulsion is formed by combining the GNPs with a drug-loaded nano-emulsion, but the exact method of gold nanoparticle synthesis is not detailed beyond the mention of CTAB and HAuCl4.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

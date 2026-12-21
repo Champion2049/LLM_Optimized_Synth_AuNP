@@ -1,0 +1,10 @@
+{"doi":"10.3390/ijms15058216","syntheses":[
+{"id":"S1","source":"described","route":"Other","route_reason":"autoclave reduction of HAuCl4 by carboxymethyl-chitosan","uses_seed_from":null,"reagents":[
+{"role":"gold","name":"HAuCl4","volume_mL":1,"concentration_mM":1,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"An aqueous solution of HAuCl4 (1 mL, 1 mM)"},
+{"role":"reducer","name":"CM-Chitosan","volume_mL":3,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"diluted solution of CM-Chitosan (3 mL, varied concentration)"}],
+"temperature_C":{"value":120,"evidence":"autoclaving for 10 min at 15 psi pressure and 120 °C temperature"},"time_min":{"value":10,"evidence":"autoclaving for 10 min at 15 psi pressure and 120 °C temperature"},"pH":null,
+"product":{"shape":"sphere","tem_diameter_nm":{"value":9,"sd":2,"evidence":"particle size distribution of gold nanoparticles to be 9 ± 2 nm"},"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":{"value":33.09,"evidence":"hydrodynamic diameter of CM-Chitosan capped AuNPs was equal to 33.09 ± 1 nm"},"zeta_mV":{"value":-21.6,"evidence":"was determined to be −21.6 mV"},"spr_nm":{"value":520,"evidence":"AuNPs exhibit SPR (surface plasmon resonance) at 520 nm"}},
+"post_synthesis_modification":"Loaded with doxorubicin"}],
+"drug_loading":[
+{"drug":"doxorubicin","carrier_synthesis_id":"S1","metric":"loading_efficiency_pct","definition_given":null,"value":83.3,"particle_size_nm":9,"surface_chemistry":"CM-chitosan capped AuNPs, DOX adsorbed","evidence":"it was found to be 83.3% ± 4% of DOX"}],
+"notes":"HAuCl4 and CM-Chitosan concentrations were varied (0.1 to 1 mM); autoclave time also varied (2-10 min); the 10 min recipe is recorded. Loading formula not reproduced in the text."}

@@ -1,0 +1,55 @@
+{
+ "doi": "10.3390/ijms23094639",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "synthesis of mesoporous molecular sieves with gold loading",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 2.2,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "aqueous solution of chloroauric acid (HAuCl4∙3H2O) as a metal precursor (2.2 wt. % of Au as assumed)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "stirred for 1 h at room temperature"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 5.7,
+     "sd": null,
+     "evidence": "the optimal Au NPs’ average size appeared to be 5.7 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 512,
+     "evidence": "the spectrum showed an increase in the absorption intensity in the range 300–450 nm, indicating the formation of peroxo/superoxo species"
+    }
+   }
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of mesoporous molecular sieves (MnSBA-15) and their modification with gold. The gold synthesis is part of a larger process involving mesoporous supports. The gold particle size is derived from TEM analysis and is reported as an average of 5.7 nm. The SPR band is reported at 512 nm. The synthesis of MnSBA-15 is not a gold nanoparticle synthesis and is therefore not included.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,56 @@
+{
+ "doi": "10.3390/molecules26195980",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of HAuCl4 with NaBH4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.4,
+     "amount_mmol": null,
+     "mass_mg": 4,
+     "evidence": "An aqueous solution of HAuCl4·3H2O (1 mL, 4 mg/mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "kept under stirring at room temperature for 24 h"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "kept under stirring at room temperature for 24 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 18.32,
+     "sd": 11.25,
+     "evidence": "dispersing sGNPs of 18.32 ± 11.25 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 156.5,
+     "evidence": "the size of the AuNSw was 156.50 ± 15.36 nm in phosphate buffer saline (PBS)"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 531,
+     "evidence": "the SPR peak of AuNSw in PBS was at around 800 nm before the addition of mPEG-SH, while it shifted to 531 nm, the characteristic SPR peak of sGNPs, after the addition of mPEG-SH"
+    }
+   },
+   "post_synthesis_modification": "mPEG-SH coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of AuNSw involves the conjugation of glycol chitosan with 5β-cholanic acid to form GCPs, which are then used as a stabilizer for the gold nanodot swarm. The AuNSw is characterized by DLS, UV-Vis, and TEM. The SPR peak shifts from 800 nm to 531 nm after the addition of mPEG-SH, indicating the release of sGNPs. The hydrodynamic size is reported as 156.50 ± 15.36 nm, while the TEM diameter is 18.32 ± 11.25 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

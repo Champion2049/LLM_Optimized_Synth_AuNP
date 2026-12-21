@@ -1,0 +1,69 @@
+{
+ "doi": "10.1021/acsomega.2c02725",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "Frens’ soft chemical reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 50,
+     "concentration_mM": 250,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an aliquot of a 50 mL aqueous solution of HAuCl4·3H2O (0.25 M) was heated to boil"
+    },
+    {
+     "role": "reducer",
+     "name": "Na3C6H5O7",
+     "volume_mL": 1.2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.2 mL of Na3C6H5O7 (1%) was added into the solution under vigorous stirring"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "an aliquot of a 50 mL aqueous solution of HAuCl4·3H2O (0.25 M) was heated to boil"
+   },
+   "time_min": {
+    "value": 2,
+    "evidence": "the boiling solution turned faintly blue. After 120 s, the blue color changed to deep red"
+   },
+   "pH": {
+    "value": 7,
+    "evidence": "the final concentration of the aqueous gold nanocolloidal solution was 0.1 mM at pH ∼ 7"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 27.5,
+     "evidence": "the average particle diameter was ∼27.5 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 48.04,
+     "evidence": "the average hydrodynamic diameter of the colloidal Au NPs as obtained from the DLS study was about 48.04 nm"
+    },
+    "zeta_mV": {
+     "value": -30.1,
+     "evidence": "the surface ζ potential of the Au NPs was found to be −30.1 mV"
+    },
+    "spr_nm": {
+     "value": 528,
+     "evidence": "the distinct absorption band with its maximum at around 528 nm due to the strong characteristic surface plasmon resonance (SPR) of the Au NPs"
+    }
+   },
+   "post_synthesis_modification": "citrate capping"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis uses the Frens’ soft chemical reduction method, which is a variant of the Turkevich method. The TEM diameter is reported as 27.5 nm, and the hydrodynamic diameter is 48.04 nm. The zeta potential is -30.1 mV. The SPR peak is at 528 nm. The paper does not report drug loading.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

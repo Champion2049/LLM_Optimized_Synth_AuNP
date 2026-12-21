@@ -1,0 +1,39 @@
+{
+  "doi": "10.3389/fimmu.2020.00968",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Seed-Mediated (CTAB rods)", "route_reason": "CTAB/NaBH4 seed solution",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 1, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of cetyltrimethylammonium bromide (CTAB) solution (0.2 M)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of HAuCl4 (0.5 mM)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.12, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.12 mL of ice-cold 0.01 M NaBH4"}
+      ],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Seed-Mediated (CTAB rods)", "route_reason": "CTAB/AgNO3/ascorbic acid growth solution seeded",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 2.5, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "2.5 mL of AgNO3 (4 mM)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 50, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "50 mL of HAuCl4 (1 mM)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 50, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "50 mL of CTAB (0.2 M)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": null, "concentration_mM": 79, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "670 mL of ascorbic acid (0.079 M)"},
+        {"role": "seed", "name": "seed solution", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "120 mL of the seed solution was added to the growth solution for 24 h"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 1440, "evidence": "120 mL of the seed solution was added to the growth solution for 24 h"},
+      "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 40, "evidence": "The GNRs were 10 × 40 nm (width x length)"},
+        "rod_width_nm": {"value": 10, "evidence": "The GNRs were 10 × 40 nm (width x length)"},
+        "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 770, "evidence": "a strong peak of longitudinal SPR (LSPR) at ~770 nm"}},
+      "post_synthesis_modification": "MUA-PEI (and folic acid) replacing CTAB"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Ascorbic acid and seed volumes are given as '670 mL' and '120 mL', probably microlitres; left null rather than guessing. Rod dimensions measured by TEM."
+}

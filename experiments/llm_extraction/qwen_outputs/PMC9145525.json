@@ -1,0 +1,236 @@
+{
+ "doi": "10.3390/nano12101723",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated method using CTAB and NaOL as surfactants",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·xH2O",
+     "volume_mL": 0.5,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 mL of the HAuCl4·xH2O (0.01 M) solution was added"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.46,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.46 mL freshly prepared ice-cold NaBH4 (0.1 M) in NaOH (0.1 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 9.5,
+     "concentration_mM": 37,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 700,
+     "evidence": "0.346 g of CTAB was added to 9.5 mL of warm deionized water (DW)"
+    },
+    {
+     "role": "shape_director",
+     "name": "NaOL",
+     "volume_mL": null,
+     "concentration_mM": 230,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1234,
+     "evidence": "binary surfactant solution of CTAB (0.037 M, 7 g) and NaOL (0.23 M, 1.234 g)"
+    },
+    {
+     "role": "reducer",
+     "name": "hydroquinone",
+     "volume_mL": 0.5,
+     "concentration_mM": 64,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.50 mL of different concentrations of hydroquinone (HQ) were added"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4·xH2O",
+     "volume_mL": 0.5,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.50 mL of 0.01 M HAuCl4·xH2O was added to 8 mL of the previously prepared binary solution"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": 0.045,
+     "concentration_mM": 12100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "40 μL of AgNO3 (0.1 M) and 12.1 M HCl solutions were introduced to the solution"
+    },
+    {
+     "role": "gold",
+     "name": "AgNO3",
+     "volume_mL": 0.04,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "40 μL of AgNO3 (0.1 M) and 12.1 M HCl solutions were introduced to the solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "solutions were left uninterrupted for 16−20 h at room temperature"
+   },
+   "time_min": {
+    "value": 960,
+    "evidence": "solutions were left uninterrupted for 16−20 h at room temperature"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 7.31,
+     "sd": 1.6,
+     "evidence": "27.39 ± 7.9 nm × 7.31 ± 1.6 nm"
+    },
+    "rod_length_nm": {
+     "value": 27.39,
+     "sd": 7.9,
+     "evidence": "27.39 ± 7.9 nm × 7.31 ± 1.6 nm"
+    },
+    "rod_width_nm": {
+     "value": 7.31,
+     "sd": 1.6,
+     "evidence": "27.39 ± 7.9 nm × 7.31 ± 1.6 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 49.9,
+     "evidence": "DLS results obtained were 49.9 × 2.4 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 800,
+     "evidence": "AuNRs absorbing at 800 nm were obtained"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated method using CTAB and NaOL as surfactants",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·xH2O",
+     "volume_mL": 100,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of 0.01 M HAuCl4·xH2O"
+    },
+    {
+     "role": "shape_director",
+     "name": "CTAB",
+     "volume_mL": 400,
+     "concentration_mM": 37,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "binary surfactant solution (CTAB 0.037 M and NaOL 0.23 M in 400 mL of warm DW)"
+    },
+    {
+     "role": "shape_director",
+     "name": "NaOL",
+     "volume_mL": 400,
+     "concentration_mM": 230,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "binary surfactant solution (CTAB 0.037 M and NaOL 0.23 M in 400 mL of warm DW)"
+    },
+    {
+     "role": "gold",
+     "name": "AgNO3",
+     "volume_mL": 2,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of AgNO3 (0.1 M)"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": 1.8,
+     "concentration_mM": 12100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.8 mL HCl (12.1 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "hydroquinone",
+     "volume_mL": 25,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "25 mL HQ (0.1 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "solution was left uninterrupted for 16−20 h at room temperature"
+   },
+   "time_min": {
+    "value": 960,
+    "evidence": "solution was left uninterrupted for 16−20 h at room temperature"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 9.1,
+     "sd": 9.1,
+     "evidence": "average length size of 40.70 ± 9.1 nm"
+    },
+    "rod_length_nm": {
+     "value": 40.7,
+     "sd": 9.1,
+     "evidence": "average length size of 40.70 ± 9.1 nm"
+    },
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 49.9,
+     "evidence": "DLS results obtained were 49.9 × 2.4 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 883,
+     "evidence": "bathochromic shifting of the LSPR peak by 83 nm compared to the small-scale AuNRs"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes two syntheses: a small-scale and a large-scale synthesis of AuNRs. The small-scale synthesis (S1) is used as a seed for the large-scale synthesis (S2). The shape of the AuNRs is explicitly stated as 'rod' in both cases. The LSPR peak for the small-scale synthesis is at 800 nm, and for the large-scale synthesis, it is shifted to 883 nm. The hydrodynamic size is reported from DLS, while the TEM size is reported for the core. The paper also mentions a photothermal conversion efficiency of 20.86% for the large-scale AuNRs, but this is not included in the drug_loading section as it is not a drug-loading metric.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

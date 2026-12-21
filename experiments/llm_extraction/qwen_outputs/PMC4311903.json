@@ -1,0 +1,108 @@
+{
+ "doi": "10.1186/s11671-014-0725-y",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.05,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 ml of 0.05% HAuCl4 was added to a 250-ml round-bottom flask and boiled."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 3.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3.5 ml of sodium citrate (1%) was added and further rapidly stirred for 15 min."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "boiled"
+   },
+   "time_min": {
+    "value": 45,
+    "evidence": "After stirring for 30 min, the solution was gradually cooled to room temperature. After 15 min, the liquid was extracted and filtrated by a 0.22-mm filter paper."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 6.3,
+     "sd": null,
+     "evidence": "GM and GF have a spherical morphology with mean diameter of 6.3 and 7.1 nm, respectively."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 6.5,
+     "evidence": "The mean diameter of GM and GF nanoparticles was 6.5 and 25 nm, respectively."
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "mercaptosuccinic acid coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "coating with mercaptosuccinic acid",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "mercaptosuccinic acid",
+     "volume_mL": 70,
+     "concentration_mM": 160,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Mercaptosuccinic acid (0.16 M) was dissolved in 70 ml of water into a 250-ml three-neck round-bottom flask containing gold nanoparticles."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirred for 3 h under nitrogen"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "The clear solution was stirred for 3 h under nitrogen."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 7.1,
+     "sd": null,
+     "evidence": "GM and GF have a spherical morphology with mean diameter of 6.3 and 7.1 nm, respectively."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 25,
+     "evidence": "The mean diameter of GM and GF nanoparticles was 6.5 and 25 nm, respectively."
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "folic acid conjugation"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The hydrodynamic diameter of GF is significantly larger than the TEM diameter due to the organic and solvation layers. The DLS measurement includes the solvation layer, while TEM measures the core only.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

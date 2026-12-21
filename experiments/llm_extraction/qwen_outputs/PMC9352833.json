@@ -1,0 +1,53 @@
+{
+ "doi": "10.1007/s40820-022-00888-4",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "electrochemical deposition",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The electrodeposition on the pretreated AuE was conducted at 0.5 V vs Ag/AgCl in a stable 5 mM HAuCl4 solution (pH 5.0) for 300 s by chronoamperometry."
+    }
+   ],
+   "temperature_C": {
+    "value": 37,
+    "evidence": "100 μM thiolated MB-ssDNA reporters were pretreated with 10 mM TCEP in the dark at 37 °C for 2 h to reduce the thiol–thiol bonds."
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "The electrodeposition on the pretreated AuE was conducted at 0.5 V vs Ag/AgCl in a stable 5 mM HAuCl4 solution (pH 5.0) for 300 s by chronoamperometry."
+   },
+   "pH": {
+    "value": 5.0,
+    "evidence": "The electrodeposition on the pretreated AuE was conducted at 0.5 V vs Ag/AgCl in a stable 5 mM HAuCl4 solution (pH 5.0) for 300 s by chronoamperometry."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 50,
+     "sd": null,
+     "evidence": "The average diameter of the electrochemically deposited AuNPs is about 50 nm, and AuE was covered by the homogeneous distributed AuNPs (Fig."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "MB-ssDNA reporter, then MCH passivation"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves electrochemical deposition of AuNPs on an AuE. The AuNPs are modified with MB-ssDNA reporter and passivated with MCH. The particle size is measured by SEM.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,64 @@
+{
+ "doi": "10.31557/apjcp.2019.20.11.3369",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of HAuCl4 with sodium citrate as capping agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4.3H2O",
+     "volume_mL": 50,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a volume of 2 ml 1% trisodium citrate solution was added quickly to 50 ml boiling 1 mM HAuCl4 solution."
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.0,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a volume of 2 ml 1% trisodium citrate solution was added quickly to 50 ml boiling 1 mM HAuCl4 solution."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "The boiling was continued for an additional 10 min"
+   },
+   "time_min": {
+    "value": 40,
+    "evidence": "The boiling was continued for an additional 10 min, then the heater was turned off and the solution was stirred for 30 min."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 19.0,
+     "sd": 0.37,
+     "evidence": "Transmission electron microscopy (TEM) of prepared AuNPs using citrate reduction method revealed an average particle size of 19±0.37 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 521,
+     "evidence": "spectral analysis of synthesized nanoparticles demonstrated an optimum absorption peak at 521 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper does not report any drug loading or encapsulation metrics for the AuNPs.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

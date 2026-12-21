@@ -1,0 +1,200 @@
+{
+ "doi": "10.3892/ijo.2026.5930",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "seedless synthesis method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2.5,
+     "concentration_mM": 1.0,
+     "evidence": "2.5 ml AgNO3 (4 mM) were added to a mixture solution (100 ml) of 0.2 M CTAB and 1 mM HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.15,
+     "concentration_mM": 10.0,
+     "evidence": "150 μl cold NaBH4 (0.01 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.7,
+     "concentration_mM": 78.8,
+     "evidence": "700 μl ascorbic acid (78.8 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 100,
+     "concentration_mM": 200.0,
+     "evidence": "a mixture solution (100 ml) of 0.2 M CTAB"
+    },
+    {
+     "role": "other",
+     "name": "AgNO3",
+     "volume_mL": 2.5,
+     "concentration_mM": 4.0,
+     "evidence": "2.5 ml AgNO3 (4 mM)"
+    },
+    {
+     "role": "other",
+     "name": "HCl",
+     "volume_mL": 0.08,
+     "concentration_pct_wv": null,
+     "evidence": "80 μl HCl (37%)"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "After stirring at 30°C for 6 h"
+   },
+   "time_min": {
+    "value": 360,
+    "evidence": "After stirring at 30°C for 6 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 11,
+     "evidence": "the long and short diameters of 48±8 and 11±2 nm, respectively"
+    },
+    "rod_length_nm": {
+     "value": 48,
+     "evidence": "the long and short diameters of 48±8 and 11±2 nm, respectively"
+    },
+    "rod_width_nm": {
+     "value": 11,
+     "evidence": "the long and short diameters of 48±8 and 11±2 nm, respectively"
+    },
+    "hydrodynamic_nm": {
+     "value": 50,
+     "evidence": "Dynamic light scattering showed a dominant hydrodynamic size peak at 50 nm"
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 785,
+     "evidence": "longitudinal and transverse plasmonic peaks at 785 and 520 nm"
+    }
+   },
+   "post_synthesis_modification": "mPECT coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "nanoprecipitation approach",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "mPECT",
+     "mass_mg": 200,
+     "evidence": "mPECT (200 mg) and SHK (2 mg) were dissolved in 2 ml THF"
+    },
+    {
+     "role": "other",
+     "name": "SHK",
+     "mass_mg": 2,
+     "evidence": "mPECT (200 mg) and SHK (2 mg) were dissolved in 2 ml THF"
+    },
+    {
+     "role": "solvent",
+     "name": "THF",
+     "volume_mL": 2,
+     "evidence": "mPECT (200 mg) and SHK (2 mg) were dissolved in 2 ml THF"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 1440,
+    "evidence": "After removing THF through vaporization for 24 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 141,
+     "evidence": "The hydrodynamic diameter of SHK-mPECTs was ~141 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 141,
+     "evidence": "The hydrodynamic diameter of SHK-mPECTs was ~141 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "lyophilization"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "ligand substitution method",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "LA-mPECT",
+     "volume_mL": 2,
+     "concentration_mM": 10,
+     "evidence": "2 ml LA-mPECT solution (10 mg/ml) in DMSO"
+    },
+    {
+     "role": "other",
+     "name": "AuNRs",
+     "volume_mL": 100,
+     "concentration_mM": 0.01,
+     "evidence": "100 ml AuNRs (0.01 mg/ml)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 1440,
+    "evidence": "followed by an overnight incubation"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 58,
+     "evidence": "Dynamic light scattering showed a dominant hydrodynamic size peak at 50 nm (PDI=0.642) for AuNRs and 58 nm (PDI= 0.449) for AuNR-mPECTs"
+    },
+    "hydrodynamic_nm": {
+     "value": 58,
+     "evidence": "Dynamic light scattering showed a dominant hydrodynamic size peak at 50 nm (PDI=0.642) for AuNRs and 58 nm (PDI= 0.449) for AuNR-mPECTs"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 785,
+     "evidence": "longitudinal and transverse plasmonic peaks at 785 and 520 nm"
+    }
+   },
+   "post_synthesis_modification": "mPECT coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "SHK",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 1.0,
+   "particle_size_nm": 141,
+   "surface_chemistry": "mPECT",
+   "evidence": "SHK could be encapsulated in the mPECT cores via a hydrophobic interaction"
+  }
+ ],
+ "notes": "The paper describes the preparation of AuNRs and AuNR-mPECTs using a seedless method and ligand substitution method, respectively. SHK-mPECTs were prepared via nanoprecipitation. The characterization of AuNR-mPECTs and SHK-mPECTs is detailed, including their size, shape, and optical properties. The drug loading of SHK into SHK-mPECTs is mentioned, but the exact loading efficiency is not provided.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

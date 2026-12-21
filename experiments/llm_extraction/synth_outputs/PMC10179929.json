@@ -1,0 +1,45 @@
+{
+  "doi": "10.3390/molecules28093780",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Seed-Mediated (CTAB rods)", "route_reason": "CTAB/NaBH4 seed for rod growth", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 mL of HAuCl4 (0.5 mM) mixed with 5 mL CTAB (0.2 M)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 mL of HAuCl4 (0.5 mM) mixed with 5 mL CTAB (0.2 M)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 1, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "an aqueous solution (1 mL) of 0.01 M NaBH4 was injected"}
+      ],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Seed-Mediated (CTAB rods)", "route_reason": "CTAB/NaOL growth solution with AgNO3 and ascorbic acid", "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 7000, "evidence": "7.0 g CTAB and 1.234 g NaOL were dissolved in a 1 L flask containing 250 mL of warm water"},
+        {"role": "surfactant", "name": "sodium oleate", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 1234, "evidence": "7.0 g CTAB and 1.234 g NaOL were dissolved in a 1 L flask containing 250 mL of warm water"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 24, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "an aqueous solution of AgNO3 (24 mL, 4 mM) was added"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 250, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Subsequently, 250 mL of HAuCl4 (1 mM) was added"},
+        {"role": "pH", "name": "HCl", "volume_mL": 3, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "3 mL HCl (12.1 M) were used to adjust the pH value close to 1.6"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 1.25, "concentration_mM": 64, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1.25 mL ascorbic acid (0.064 Μ) was added under vigorous stirring"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.4, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "400 μL of seed solution was added in the resulted mixture"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "left undisturbed at 30 °C overnight in order to form the AuNRs"},
+      "time_min": null,
+      "pH": {"value": 1.6, "evidence": "3 mL HCl (12.1 M) were used to adjust the pH value close to 1.6"},
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 90.0, "sd": 8.0, "evidence": "rod-shaped gold NPs with a length of 90.0 ± 8.0 nm and width of 15.3 ± 3.4 nm"},
+        "rod_width_nm": {"value": 15.3, "sd": 3.4, "evidence": "rod-shaped gold NPs with a length of 90.0 ± 8.0 nm and width of 15.3 ± 3.4 nm"},
+        "hydrodynamic_nm": null,
+        "zeta_mV": {"value": 36.7, "evidence": "high positive values of 36.7 mV (CTAB-covered AuNR s)"},
+        "spr_nm": {"value": 1025, "evidence": "~1025 nm (longitudinal SPR, l-SPR)"}
+      },
+      "post_synthesis_modification": "mPEG-SH PEGylation, then naproxen loading"
+    }
+  ],
+  "drug_loading": [
+    {"drug": "naproxen", "carrier_synthesis_id": "S2", "metric": "other", "definition_given": null, "value": 112.5, "particle_size_nm": null, "surface_chemistry": "mPEG-SH (6000) on AuNRs, NAP loaded in chloroform with sonication", "evidence": "it was found to be 112.5 mg/g (Figure S3)"}
+  ],
+  "notes": "Drug loading value is in mg/g (units as stated in text). Growth time stated as overnight. Zeta of CTAB-covered rods."
+}

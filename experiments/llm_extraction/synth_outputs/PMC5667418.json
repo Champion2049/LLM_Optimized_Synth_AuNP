@@ -1,0 +1,32 @@
+{
+  "doi": "10.7150/thno.19615",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "HAuCl4 in boiling water reduced by sodium citrate (Enüstün and Turkevich)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.414, "concentration_mM": null, "concentration_pct_wv": 50, "amount_mmol": null, "mass_mg": null, "evidence": "414 µL of 50% w/v HAuCl4 solution"},
+        {"role": "solvent", "name": "purified water", "volume_mL": 200, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "added to 200 mL purified water"},
+        {"role": "reducer", "name": "sodium citrate tribasic dihydrate", "volume_mL": 4.04, "concentration_mM": null, "concentration_pct_wv": 10, "amount_mmol": null, "mass_mg": null, "evidence": "4.04 mL of sodium citrate tribasic dihydrate (Sigma-Aldrich) 10% solution"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "the solution was heated in an oil bath until boiling"},
+      "time_min": {"value": 10, "evidence": "the solution was stirred for 10 min"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 20, "sd": null, "evidence": "the GNP appeared as uniformly distributed spheres of 20 nm diameter"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "HS-PEG-COOH PEGylation, then EDC/NHS conjugation of crizotinib antibody"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "TEM size of 20 nm is for the bare GNP before PEG coating (Figure 2A)."
+}

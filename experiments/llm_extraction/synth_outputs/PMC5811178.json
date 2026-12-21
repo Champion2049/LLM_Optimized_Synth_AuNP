@@ -1,0 +1,32 @@
+{
+  "doi": "10.2147/ijn.s152163",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "in situ NaBH4 reduction of HAuCl4 in graphene oxide dispersion with heating at 95 °C",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 1.25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "4.05 mg/mL GO, 1.25 mM HAuCl4, and 1.2 mM NaBH4 were thoroughly mixed"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": null, "concentration_mM": 1.2, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "4.05 mg/mL GO, 1.25 mM HAuCl4, and 1.2 mM NaBH4 were thoroughly mixed"},
+        {"role": "stabilizer", "name": "graphene oxide", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "4.05 mg/mL GO, 1.25 mM HAuCl4, and 1.2 mM NaBH4 were thoroughly mixed"}
+      ],
+      "temperature_C": {"value": 95, "evidence": "then heated at 95°C for 1 h before cooling down to form GO/GNPs hydrogel"},
+      "time_min": {"value": 60, "evidence": "then heated at 95°C for 1 h before cooling down to form GO/GNPs hydrogel"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 43, "sd": null, "evidence": "The average size of GNPs on GO sheet is 43 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "GO at 4.05 mg/mL has no field. The 43 nm size is from a figure histogram described alongside TEM, but the sentence does not name the method."
+}

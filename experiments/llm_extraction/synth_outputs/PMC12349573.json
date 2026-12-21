@@ -1,0 +1,43 @@
+{
+  "doi": "10.3390/s25154775",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/NaBH4 seed solution for gold nanorods",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 0.05, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "mixing 5 mL of HAuCl4 (0.05 mM) with 5 mL of CTAB (200 mM)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "mixing 5 mL of HAuCl4 (0.05 mM) with 5 mL of CTAB (200 mM)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": null, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 mL of CTAB (200 mM) and 1 mM NaBH4 under constant stirring"}
+      ],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "growth solution with CTAB, AgNO3, hydroquinone and seed",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "A growth solution was prepared using 0.5 mM HAuCl4, 100 mM CTAB, and 4 mM AgNO3"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": null, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "A growth solution was prepared using 0.5 mM HAuCl4, 100 mM CTAB, and 4 mM AgNO3"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": null, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "A growth solution was prepared using 0.5 mM HAuCl4, 100 mM CTAB, and 4 mM AgNO3"},
+        {"role": "reducer", "name": "hydroquinone", "volume_mL": null, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.1 × 103 mM hydroquinone was added with slow manual stirring"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.016, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "16 µL of the seed solution was added"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "the reaction was maintained at 30 °C for 24 h"},
+      "time_min": {"value": 1440, "evidence": "the reaction was maintained at 30 °C for 24 h"},
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 71.36, "sd": 6.5, "evidence": "average hydrodynamic diameter of 71.36 ± 6.5 nm"},
+        "zeta_mV": {"value": 55.2, "sd": 3.4, "evidence": "Zeta potential measurements showed a value of +55.2 ± 3.4 mV"},
+        "spr_nm": {"value": 927, "evidence": "a longitudinal plasmon absorption peak at 927 nm"}
+      },
+      "post_synthesis_modification": "PEI coating, then bioconjugation with antibodies 3H5 and 4G2 (biosensors)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Hydroquinone concentration written as 0.1 x 10^3 mM (converted to 100 mM). The SPR value is the longitudinal peak; transverse peak was 510 nm. Aspect ratio 5.5 stated but no TEM dimensions in the excerpt."
+}

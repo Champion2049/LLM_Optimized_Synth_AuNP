@@ -1,0 +1,87 @@
+{
+ "doi": "10.3390/molecules28062451",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction with sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": 1000.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": 12.6,
+     "mass_mg": null,
+     "evidence": "12.6 µmol HAuCl4·3H2O"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate dihydrate",
+     "volume_mL": 0.17,
+     "concentration_mM": 340000.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "340 mM, 170 µL"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": 0.4,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.1 M NaOH (~400 µL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 95,
+    "evidence": "heated for 30 min at 95°C"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "heated for a further 3 h"
+   },
+   "pH": {
+    "value": 4.5,
+    "evidence": "until pH ~4.5 was achieved"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 30.0,
+     "sd": null,
+     "evidence": "the prepared NPs were almost spherical with a core equal to 30 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 35.81,
+     "evidence": "AuNP size was slightly larger (35.81 ± 0.45 nm) than that detected by TEM"
+    },
+    "zeta_mV": {
+     "value": -45.3,
+     "evidence": "The ζ potentials obtained for AuNPs were −45.3 ± 1.8 mV"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_efficiency_pct",
+   "definition_given": null,
+   "value": 95.0,
+   "particle_size_nm": 30,
+   "surface_chemistry": "PEG-thiol, then DOX via amide bond",
+   "evidence": "The efficiency was 95.0 ± 3.5%"
+  }
+ ],
+ "notes": "The AuNPs were further modified with PEG and conjugated to Tmab and DOX. The drug loading efficiency was calculated using UV–vis spectroscopy. The particle size was measured by HR-TEM and DLS.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

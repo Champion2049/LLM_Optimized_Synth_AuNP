@@ -1,0 +1,51 @@
+{
+  "doi": "10.1155/bca/3836765",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other",
+      "route_reason": "aqueous NaBH4 reduction of HAuCl4 in presence of thiol-PEG-caffeic acid ligand",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1.56, "concentration_mM": 30, "concentration_pct_wv": null, "amount_mmol": 0.047, "mass_mg": 15.93, "evidence": "HAuCl4 (1.56 mL, 0.047 mmol, 30 mM, 15.93 mg)"},
+        {"role": "stabilizer", "name": "HS-PEG2K-CA (compound 1)", "volume_mL": 3.75, "concentration_mM": 12.5, "concentration_pct_wv": null, "amount_mmol": 0.047, "mass_mg": 100, "evidence": "compound 1 (3.75 mL, 0.047 mmol, 12.5 mM, 100 mg)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 1.17, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": 0.234, "mass_mg": 8.87, "evidence": "NaBH4 in deoxygenated water (1.17 mL, 0.234 mmol, 200 mM, 8.87 mg)"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 240, "evidence": "the mixture remained under stirring over 4 h"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 1.0, "evidence": "Mean diameter of gold core (TEM) was 1.0 nm"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 75.91, "sd": 3.09, "evidence": "DLS (Z-average diameter, nm): 75.91 ± 3.09"},
+        "zeta_mV": {"value": 1.10, "sd": 1.34, "evidence": "ZP (mV): +1.10 ± 1.34"},
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Other",
+      "route_reason": "aqueous NaBH4 reduction of HAuCl4 with two thiol ligands (PEG-caffeic acid and cationic carbosilane dendron)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.78, "concentration_mM": 30, "concentration_pct_wv": null, "amount_mmol": 0.027, "mass_mg": 10.71, "evidence": "HAuCl4 (0.78 mL, 0.027 mmol, 30 mM, 10.71 mg)"},
+        {"role": "stabilizer", "name": "HS-PEG2K-CA (compound 1) plus HS-G1-NMe3Cl", "volume_mL": 2.2, "concentration_mM": 12.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Deoxygenated aqueous solutions (2.2 mL, 12.5 mM)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.59, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": 0.117, "mass_mg": 4.44, "evidence": "NaBH4 (0.59 mL, 0.117 mmol, 200 mM, 4.44 mg)"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 240, "evidence": "the reaction mixture was stirred for 4 h"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 1, "evidence": "most nanoparticles were about 1 nm in diameter"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 53.61, "sd": 3.62, "evidence": "DLS (Z-average diameter, nm): 53.61 ± 3.62"},
+        "zeta_mV": {"value": 14.4, "sd": 1.36, "evidence": "ZP (mV): +14.4 ± 1.36"},
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S2 is the heterofunctionalized AuNP (compound 3). The TEM size for S2 is stated for both homo- and heterofunctionalized AuNPs together (about 1 nm). Mass 50 mg of compound 1 and 10.01 mg dendron for S2 given in text but not recorded as separate reagents."
+}

@@ -1,0 +1,26 @@
+{
+  "doi": "10.1038/s41598-023-41567-7",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other", "route_reason": "biosynthesis in fungal culture supernatant", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": null, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "The final concentration of HAuCl4⋅3H2O was 1 mmol"},
+        {"role": "solvent", "name": "culture supernatant", "volume_mL": 100, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "was added to 100 mL of the supernatant and its pH was adjusted to 7"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 1440, "evidence": "After 24 h of incubation with HAuCl4⋅3H2O, the color of the supernatant changed from yellow to crimson"},
+      "pH": {"value": 7, "evidence": "was added to 100 mL of the supernatant and its pH was adjusted to 7"},
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 25, "sd": null, "evidence": "The average size of the AuNP was 25 nm."},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 39, "evidence": "the zetasizer/DLS showed 39 nm particles"},
+        "zeta_mV": null,
+        "spr_nm": {"value": 533, "evidence": "The prepared AuNP had a maximum absorption peak at 533 nm."}
+      },
+      "post_synthesis_modification": "conjugated with ssRNA/dsRNA/DNA, PEI coating for transfection"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Supernatant of fungal culture grown in Sabouraud Dextrose Broth (30 C, 4 days); 100 uL of 1 M HAuCl4 added per 100 mL. TEM shapes described as round or hexagonal."
+}

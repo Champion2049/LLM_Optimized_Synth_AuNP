@@ -1,0 +1,75 @@
+{
+ "doi": "10.1039/d0ra03677c",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seeding and growth method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 25 mM HAuCl4 into 150 mL of sodium citrate (2.2 mM) solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 150,
+     "concentration_mM": 2.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "150 mL of sodium citrate (2.2 mM) solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 1,
+     "concentration_mM": 60,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 60 mM sodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "under vigorous stirring on a heating mantle at 90 °C"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "for 10 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 40,
+     "evidence": "AuNPs of 40 nm were synthesized"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -49.1,
+     "evidence": "The measured zeta potential of AuNPs was −49.10 mV"
+    },
+    "spr_nm": {
+     "value": 521,
+     "evidence": "The SPR band of AuNPs was present at 521 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of AuNPs@peptide is a post-synthesis modification of the AuNPs. The PEG coating is also a post-synthesis modification. The CuP shell formation is a separate process and not part of the AuNP synthesis.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

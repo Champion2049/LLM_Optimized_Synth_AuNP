@@ -1,0 +1,60 @@
+{
+ "doi": "10.3390/bios16060312",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "chemical reduction with sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 20,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 mL of 1 mM HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.0,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 1% sodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated at 100 °C"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "incubated for an additional 10 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 37.5,
+     "sd": 2.5,
+     "evidence": "sizes ranging from 35 to 40 nm and a near-spherical shape"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of AuNPs is described as a typical chemical reduction method with sodium citrate. The size range is reported as 35 to 40 nm, with an average of 37.5 nm and an SD of 2.5 nm inferred from the range.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

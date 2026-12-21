@@ -1,0 +1,70 @@
+{
+ "doi": "10.1371/journal.pntd.0012913",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "sodium citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 45,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mM of chloroauric acid solution (HAuCl4) (45 mL) was brought up to reflux under stirring conditions."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 5,
+     "concentration_mM": 38.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "38 mM sodium citrate solution (5 mL) was added."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "brought up to reflux under stirring conditions."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 18.99,
+     "sd": 0.41,
+     "evidence": "the average diameter of the AuNP and AuNP-FPAb conjugate particles was determined at 18.99 ± 0.41 nm and 37.52 ± 0.99 nm, respectively."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -34.5,
+     "evidence": "the citrate-capped AuNPs and AuNP-FPAb conjugate recorded zeta potential (mV) of −34.5 ± 0.173 mV and −26.8 ± 0.02 mV, respectively."
+    },
+    "spr_nm": {
+     "value": 527,
+     "evidence": "their UV-Vis spectra (400-700 nm) depicted a plasmonic peak at around 527 nm."
+    }
+   },
+   "post_synthesis_modification": "conjugated with FPAb"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AuNP-FPAb conjugate is a post-synthesis modification of the original AuNPs. The conjugation process is described but not quantified in terms of drug loading.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

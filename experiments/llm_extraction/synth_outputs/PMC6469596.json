@@ -1,0 +1,117 @@
+{
+  "doi": "10.1007/s12010-018-2896-y",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "chloroauric acid heated to boiling under reflux, sodium citrate added",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "chloroauric acid", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": 0.0181, "amount_mmol": null, "mass_mg": null,
+         "evidence": "An aqueous solution of chloroauric acid (95.4 g, 1.81·10–2% wt.) was heated under reflux to boiling point"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "sodium citrate solution was added (4.6 g, 1% wt.)"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "An aqueous solution of chloroauric acid (95.4 g, 1.81·10–2% wt.) was heated under reflux to boiling point"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 13, "sd": null, "evidence": "The size of the metallic core for each colloid was about 13, 20, 31, or 42 nm for the AuNPs"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "citrate growth on 13 nm AuNP seeds with continuous HAuCl4 feed",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "seed", "name": "AuNPs 13 nm colloid", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 20600,
+         "evidence": "A seed solution (20.6 g of AuNPs 13 nm colloid), deionized water (23.7 g), and sodium citrate solution (4%, 0.7 g) were heated to boiling under reflux."},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": 4, "amount_mmol": null, "mass_mg": null,
+         "evidence": "sodium citrate solution (4%, 0.7 g) were heated to boiling under reflux."},
+        {"role": "gold", "name": "chloroauric acid", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": 0.0453, "amount_mmol": null, "mass_mg": null,
+         "evidence": "a precursor of gold atoms (15.00 g, 0.0453% of chloroauric acid aqueous solution) was added"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "were heated to boiling under reflux."},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 20, "sd": null, "evidence": "The size of the metallic core for each colloid was about 13, 20, 31, or 42 nm for the AuNPs"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "citrate growth on 13 nm AuNP seeds with continuous HAuCl4 feed",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "seed", "name": "AuNPs 13 nm colloid", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 6100,
+         "evidence": "A seed solution (6.1 g of AuNPs 13 nm colloid), deionized water (37.9 g), and sodium citrate solution (4%, 1.0 g) were heated to boiling under reflux."},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": 4, "amount_mmol": null, "mass_mg": null,
+         "evidence": "sodium citrate solution (4%, 1.0 g) were heated to boiling under reflux."},
+        {"role": "gold", "name": "chloroauric acid", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": 0.062, "amount_mmol": null, "mass_mg": null,
+         "evidence": "The precursor (15.00 g, 0.0620% of chloroauric acid aqueous solution) was then added"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "were heated to boiling under reflux."},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 31, "sd": null, "evidence": "The size of the metallic core for each colloid was about 13, 20, 31, or 42 nm for the AuNPs"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S4",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "citrate growth on 13 nm AuNP seeds with continuous HAuCl4 feed",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "seed", "name": "AuNPs 13 nm colloid", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 2100,
+         "evidence": "containing seed solution (2.1 g of AuNPs 13 nm colloid), deionized water (34.5 g), and sodium citrate solution (4%, 0.9 g) heated to boiling under reflux."},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": 4, "amount_mmol": null, "mass_mg": null,
+         "evidence": "sodium citrate solution (4%, 0.9 g) heated to boiling under reflux."},
+        {"role": "gold", "name": "chloroauric acid", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": 0.0661, "amount_mmol": null, "mass_mg": null,
+         "evidence": "A precursor of gold atom (15.00 g, 0.0661% of chloroauric acid aqueous solution) was added"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "sodium citrate solution (4%, 0.9 g) heated to boiling under reflux."},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 42, "sd": null, "evidence": "The size of the metallic core for each colloid was about 13, 20, 31, or 42 nm for the AuNPs"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Four AuNP sizes (13, 20, 31, 42 nm). Mapping of the 20/31/42 nm cores to the three seeded-growth recipes follows the order in which the recipes are listed and the text's order of sizes; the text does not label each recipe with its size. Reagent amounts are given in g of solution; masses of seed colloid converted g->mg. Silver syntheses ignored. Core sizes are from STEM."
+}

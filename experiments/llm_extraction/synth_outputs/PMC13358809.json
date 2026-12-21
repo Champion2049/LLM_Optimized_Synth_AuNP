@@ -1,0 +1,114 @@
+{
+  "doi": "10.1039/d5tb02670a",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB-capped NaBH4 seed solution for nanorod growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 mL of 0.2 M CTAB"},
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 5, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 mL of 0.5 mM HAuCl4·3H2O"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.6 mL of ice cold NaBH4 of 10 mM"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "under mild stirring at 30 °C"},
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/sodium oleate growth solution with AgNO3, HCl and ascorbic acid (AuNR_710)",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 2.4, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "2.4 mL of 4 mM AgNO3"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 25, "concentration_mM": 37, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "25 mL aqueous solution containing 37 mM CTAB and 76 mM sodium oleate"},
+        {"role": "surfactant", "name": "sodium oleate", "volume_mL": null, "concentration_mM": 76, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "25 mL aqueous solution containing 37 mM CTAB and 76 mM sodium oleate"},
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 25, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "25 mL of 1 mM HAuCl4·3H2O"},
+        {"role": "pH", "name": "HCl (37%)", "volume_mL": 0.2, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.2 mL and 0.25 mL of 37% HCl were added to it for AuNR_710 and AuNR_750 respectively"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.125, "concentration_mM": 64, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.125 mL of ascorbic acid of 64 mM"},
+        {"role": "seed", "name": "seed solution (S1)", "volume_mL": 0.125, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.125 mL of seed solution was added at 1200 rpm"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "followed by incubating overnight at 30 °C"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 710, "evidence": "AuNR_710 with an aspect ratio of 2.5 and a peak plasmon resonance of 710 nm"}
+      },
+      "post_synthesis_modification": "EPC lipid coating"
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "same as S2 with 0.25 mL HCl (AuNR_750)",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 2.4, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "2.4 mL of 4 mM AgNO3"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 25, "concentration_mM": 37, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "25 mL aqueous solution containing 37 mM CTAB and 76 mM sodium oleate"},
+        {"role": "surfactant", "name": "sodium oleate", "volume_mL": null, "concentration_mM": 76, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "25 mL aqueous solution containing 37 mM CTAB and 76 mM sodium oleate"},
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 25, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "25 mL of 1 mM HAuCl4·3H2O"},
+        {"role": "pH", "name": "HCl (37%)", "volume_mL": 0.25, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.2 mL and 0.25 mL of 37% HCl were added to it for AuNR_710 and AuNR_750 respectively"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.125, "concentration_mM": 64, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.125 mL of ascorbic acid of 64 mM"},
+        {"role": "seed", "name": "seed solution (S1)", "volume_mL": 0.125, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.125 mL of seed solution was added at 1200 rpm"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "followed by incubating overnight at 30 °C"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 750, "evidence": "AuNR_750 with aspect ratio 2.9, whose longitudinal plasmon resonance peaks at 750 nm"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S4",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "adapted Turkevich citrate reduction at 110 C (20 nm AuNS)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 20, "concentration_mM": 0.254, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "20 mL of 0.254 mM HAuCl4·3H2O at 110 °C"},
+        {"role": "reducer", "name": "sodium citrate dihydrate", "volume_mL": 0.8, "concentration_mM": 34, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.8 mL of 34 mM sodium citrate dihydrate"}
+      ],
+      "temperature_C": {"value": 110, "evidence": "20 mL of 0.254 mM HAuCl4·3H2O at 110 °C"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 20, "sd": null, "evidence": "First 20 nm AuNS were prepared by reducing"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S5",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "growth of 60 nm AuNS onto 20 nm seeds with HAuCl4, citrate and ascorbic acid",
+      "uses_seed_from": "S4",
+      "reagents": [
+        {"role": "seed", "name": "20 nm AuNS (S4)", "volume_mL": 20, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "20 mL of this seed solution was diluted to 100 mL with water"},
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 80, "concentration_mM": 0.9, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "80 mL of 0.9 mM HAuCl4·3H2O"},
+        {"role": "stabilizer", "name": "sodium citrate dihydrate", "volume_mL": 80, "concentration_mM": 0.85, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "80 mL solution containing 0.85 mM sodium citrate dihydrate and 2.84 mM ascorbic acid"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": null, "concentration_mM": 2.84, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "80 mL solution containing 0.85 mM sodium citrate dihydrate and 2.84 mM ascorbic acid"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 60, "sd": null, "evidence": "it was used as a seed solution to grow 60 nm AuNS"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "AuNR_710 and AuNR_750 differ only in HCl volume (0.2 vs 0.25 mL). Sphere sizes (20, 60 nm) are nominal values from the recipe text, not measurement statements. Seed incubation 30 min at 30 C is stated for S1 but 'time' left null."
+}

@@ -1,0 +1,66 @@
+{
+ "doi": "10.1186/1475-2859-8-39",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Biosynthesis by Stenotrophomonas maltophilia",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A solution of gold chloride in a suspension of cell mass of Stenotrophomonas maltophilia changed progressively from light yellow to cherry red at temperature 25°C showing formation of gold nanoparticles."
+    },
+    {
+     "role": "reducer",
+     "name": "NADPH",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "addition of NADPH in the cell free extract at varying concentrations (C3 to C7) showed the synthesis of GNPs with gradual increase in color intensity"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "at temperature 25°C showing formation of gold nanoparticles"
+   },
+   "time_min": {
+    "value": 480,
+    "evidence": "after 8 hrs of incubation at 25°C"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 40,
+     "sd": 6,
+     "evidence": "Size distribution of GNPs was confirmed by coating a drop of the supernatant solution of disrupted cell suspension by TEM imaging. The images demonstrate gold nanoparticles possessing an average diameter of 40 nm (± 15%)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -16.7,
+     "evidence": "Zeta potential measurements of the GNPs showed a peak at -16.7 mV"
+    },
+    "spr_nm": {
+     "value": 530,
+     "evidence": "The spectra revealed a strong absorption at nearly 530 nm after 8 hrs of incubation at 25°C"
+    }
+   },
+   "post_synthesis_modification": "capping with phosphate groups"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis is a biological process using Stenotrophomonas maltophilia. The gold nanoparticles are capped with phosphate groups from NADP. The zeta potential and SPR are reported. The TEM diameter is 40 nm with ±15% variation.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

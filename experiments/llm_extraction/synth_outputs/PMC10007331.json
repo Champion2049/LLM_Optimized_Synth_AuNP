@@ -1,0 +1,76 @@
+{
+  "doi": "10.3390/s23052870",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "ascorbic acid reduction of HAuCl4 in graphene dispersion",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 5,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": 6,
+          "evidence": "adding 6 mg of HAuCl4 into 5 mL of DI water"
+        },
+        {
+          "role": "reducer",
+          "name": "ascorbic acid",
+          "volume_mL": 5,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": 30,
+          "evidence": "30 mg of ascorbic acid into 5 mL of DI water"
+        },
+        {
+          "role": "other",
+          "name": "marimo-like graphene (MG)",
+          "volume_mL": 10,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "10 mL MG water dispersion was mixed with the HAuCl4 and ascorbic acid solution"
+        },
+        {
+          "role": "solvent",
+          "name": "DI water",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "6 mg of HAuCl4 into 5 mL of DI water"
+        }
+      ],
+      "temperature_C": null,
+      "time_min": {
+        "value": 30,
+        "evidence": "followed by stirring for 30 min using a magnetic stirrer"
+      },
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {
+          "value": 10,
+          "sd": null,
+          "evidence": "several Au NPs decorate the graphene nanowalls, with a diameter range of 10–40 nm"
+        },
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Au NPs are formed in situ on marimo-like graphene. Only a diameter range of 10–40 nm is reported by TEM; tem_diameter_nm value records the lower bound of that range (sd null). No temperature is stated for the synthesis; 60 °C for 10 min refers to drying the electrode."
+}

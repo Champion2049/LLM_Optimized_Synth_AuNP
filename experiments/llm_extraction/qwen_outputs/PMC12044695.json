@@ -1,0 +1,80 @@
+{
+ "doi": "10.1021/acs.langmuir.4c05034",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate and sodium borohydride used as reductant",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "Gold(III) chloride",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 25,
+     "evidence": "Gold(III) chloride (25 mg) was dissolved in water (1 mL) and added to the citrate solution with very strong stirring."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 20,
+     "evidence": "Nanoparticles were precipitated by the addition of sodium borohydride (20 mg) dissolved in water (1 mL)."
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate tribasic dihydrate",
+     "volume_mL": 248,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 25,
+     "evidence": "Sodium citrate tribasic dihydrate (25 mg) was dissolved in Milli-Q water (248 mL)."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "Nanoparticles were precipitated by the addition of sodium borohydride (20 mg) dissolved in water (1 mL)."
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "After 1 h of stirring, the pH of the solution was increased to 11 by adding 0.1 M NaOH dropwise."
+   },
+   "pH": {
+    "value": 11,
+    "evidence": "After 1 h of stirring, the pH of the solution was increased to 11 by adding 0.1 M NaOH dropwise."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 4.01,
+     "sd": 0.14,
+     "evidence": "By TEM analysis, the diameter of AuNP cores for both samples were not significantly different (p > 0.05, two-tailed t test), averaging 4.01 and 3.87 nm, respectively (Figure 1b)."
+    },
+    "hydrodynamic_nm": {
+     "value": 30.0,
+     "evidence": "NTA demonstrated peak hydrodynamic diameters for AuNP-MSA and AuNP-WGAHRP to be 30.0 and 36.5 nm, respectively (Figure S1a, Table 1), which is in agreement with MADLS results."
+    },
+    "zeta_mV": {
+     "value": -43.66,
+     "evidence": "The zeta potential of the nanoparticles shifted slightly from −43.66 to −37.20 mV after conjugation of WGAHRP to the AuNP-MSA (Figure 1e)."
+    },
+    "spr_nm": {
+     "value": 504,
+     "evidence": "The absorbance peak of AuNP–WGAHRP was also slightly red-shifted compared to AuNP–MSA (514 vs 504 nm, respectively)."
+    }
+   },
+   "post_synthesis_modification": "MSA coating, then WGAHRP conjugation"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis is cited from previous work. The AuNP–MSA and AuNP–WGAHRP are post-synthesis modifications of the initial AuNP. The TEM diameter is reported as 4.01 nm, and the hydrodynamic diameter is 30.0 nm. The zeta potential is -43.66 mV. The SPR is 504 nm. The AuNP–WGAHRP has a slightly larger hydrodynamic diameter (36.5 nm) and a red-shifted SPR (514 nm).",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,61 @@
+{
+ "doi": "10.1021/acsami.0c06608",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "Frens citrate reduction of HAuCl4 at 100 C",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 25,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "25 mL of a 0.01% (w/v) HAuCl4 solution in water"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 0.18,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "180 μL of an aqueous sodium citrate solution (1% [w/v])"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "was heated to 100 °C and then mixed with 180 μL"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 68.5,
+     "evidence": "average size of 68.5 +/– 2.8 nm, as measured by NTA and visualized by TEM"
+    },
+    "zeta_mV": {
+     "value": -27,
+     "evidence": "average ζ-potential from −27 mV for citrate stabilized AuNPs"
+    },
+    "spr_nm": {
+     "value": 530,
+     "evidence": "absorption wavelength maximum of around 530 nm"
+    }
+   },
+   "post_synthesis_modification": "ligand exchange with thiol-terminated LPEI5 (cationic AL NP)"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "68.5 nm is stated as measured by NTA (visualized by TEM), so stored as hydrodynamic, not TEM. LPEI coating treated as modification, not a new synthesis."
+}

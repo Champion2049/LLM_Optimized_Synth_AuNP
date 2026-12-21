@@ -1,0 +1,20 @@
+{"doi":"10.3390/bios14040198","syntheses":[
+{"id":"S1","source":"described","route":"Seed-Mediated (spheres)","route_reason":"citrate-reduced gold seeds at 110 C","uses_seed_from":null,
+"reagents":[
+{"role":"gold","name":"HAuCl4","volume_mL":1,"concentration_mM":29.43,"evidence":"reducing HAuCl4 (29.43 mM, 1 mL) with SC (14.55 mM, 10 mL) at 110 °C in ultrapure water (99 mL) for 20 min"},
+{"role":"reducer","name":"sodium citrate","volume_mL":10,"concentration_mM":14.55,"evidence":"reducing HAuCl4 (29.43 mM, 1 mL) with SC (14.55 mM, 10 mL) at 110 °C in ultrapure water (99 mL) for 20 min"}],
+"temperature_C":{"value":110,"evidence":"reducing HAuCl4 (29.43 mM, 1 mL) with SC (14.55 mM, 10 mL) at 110 °C in ultrapure water (99 mL) for 20 min"},
+"time_min":{"value":20,"evidence":"reducing HAuCl4 (29.43 mM, 1 mL) with SC (14.55 mM, 10 mL) at 110 °C in ultrapure water (99 mL) for 20 min"},"pH":null,
+"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":null},
+{"id":"S2","source":"described","route":"Seed-Mediated (spheres)","route_reason":"seeds grown with HAuCl4 and hydroxylamine hydrochloride","uses_seed_from":"S1",
+"reagents":[
+{"role":"seed","name":"gold seeds","volume_mL":1.2,"evidence":"Based on gold seeds (1.2 mL)"},
+{"role":"gold","name":"HAuCl4","volume_mL":1,"concentration_mM":3.52,"evidence":"reducing HAuCl4 (3.52 mM, 1 mL) with HONH3Cl (40 mM, 1 mL) in ultrapure water (20 mL)"},
+{"role":"reducer","name":"HONH3Cl","volume_mL":1,"concentration_mM":40,"evidence":"reducing HAuCl4 (3.52 mM, 1 mL) with HONH3Cl (40 mM, 1 mL) in ultrapure water (20 mL)"},
+{"role":"surfactant","name":"SDS","volume_mL":5,"concentration_pct_wv":0.3,"evidence":"we dispersed the Au NPs in the SDS (0.3%, 5 mL) solution"}],
+"temperature_C":null,"time_min":null,"pH":null,
+"product":{"shape":null,"tem_diameter_nm":{"value":58,"evidence":"with an average size of approximately 58 nm"},"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":{"value":552,"evidence":"the UV-visible spectrum absorption peak of Au NPs was 552 nm"}},
+"post_synthesis_modification":"thiolated aptamer conjugation"}],
+"drug_loading":[],
+"notes":"Method of measuring the 58 nm size not stated in the sentence (size distribution from Figure 3b, TEM was used)."}

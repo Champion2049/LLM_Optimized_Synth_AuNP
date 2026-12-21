@@ -1,0 +1,34 @@
+{
+  "doi": "10.2147/ijn.s480168",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "in-situ NaBH4 reduction of HAuCl4 on amino-modified diatomite nanoparticles with PEG stabiliser",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 2.5, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "dispersed in 10−3 M HAuCl4 aqueous solution (2.5 mL)"},
+        {"role": "stabilizer", "name": "dicarboxylic PEG", "volume_mL": 0.2, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Subsequently, 0.2 mL of PEG were added and stirred vigorously for 5 min."},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.15, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Finally, 0.15 mL of 0.1M NaBH4 aqueous solution was introduced."}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 25, "sd": null, "evidence": "in-situ synthesized AuNPs with a mean size of about 25 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 561.5, "evidence": "was observed at 561.5 ± 0.7 nm"}
+      },
+      "post_synthesis_modification": "supported on diatomite nanoparticles (DNPs); later gelatin shell with LY and antibody"
+    }
+  ],
+  "drug_loading": [
+    {"drug": "galunisertib (LY2157299)", "carrier_synthesis_id": "S1", "metric": "loading_content_pct", "definition_given": null, "value": 5.0, "particle_size_nm": null, "surface_chemistry": "DNPs-AuNPs capped with crosslinked gelatin shell, anti-L1CAM antibody via protein A", "evidence": "50 μg mg−1 of DNPs, corresponding to a 5.0 ± 0.5% LC"}
+  ],
+  "notes": "AuNPs are formed on porous diatomite carriers; the 25 nm size is for the AuNPs, the carrier is about 400 nm. Time of NaBH4 reduction not stated. Drug loading refers to the whole DNPs-AuNPs-LY@Gel-Ab carrier."
+}

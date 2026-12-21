@@ -1,0 +1,63 @@
+{
+  "doi": "10.3389/fchem.2018.00482",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "Frens citrate reduction of boiling HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "chloroauric acid", "volume_mL": null, "concentration_mM": 25.4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "1.06 mg of chloroauric acid aqueous solution (0.0254 M) was added into a 250 mL round-bottomed flask loaded with 99 mL distilled water"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 1.0, "concentration_mM": 38.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "1.0 mL of freshly prepared sodium citrate aqueous solution (0.0388 M) was added into the mixture"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "99 mL distilled water and heated to boil"},
+      "time_min": {"value": 20, "evidence": "with stirring and kept boiling for another 20 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 60, "sd": null, "evidence": "the AuNPs show good size-uniformity with an average diameter of about 60 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 538, "evidence": "has a narrow peak at 538 nm"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "growth of 60 nm seeds with HAuCl4, citrate and hydroxylamine",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "seed", "name": "60 nm AuNPs", "volume_mL": 4, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "4 mL of as-prepared 60 nm AuNPs, 900 μL of freshly prepared sodium citrate aqueous solution (0.0388 M) and 52 mL deionized water"},
+        {"role": "stabilizer", "name": "sodium citrate", "volume_mL": 0.9, "concentration_mM": 38.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "900 μL of freshly prepared sodium citrate aqueous solution (0.0388 M)"},
+        {"role": "gold", "name": "chloroauric acid", "volume_mL": 0.88, "concentration_mM": 25.4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.88 mL of aqueous chloroauric acid solution (0.0254 M) was quickly added"},
+        {"role": "reducer", "name": "hydroxylamine hydrochloride", "volume_mL": 0.7, "concentration_mM": 10.1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "700 μL of freshly prepared hydroxylamine hydrochloride aqueous solution (0.0101 M) was injected into above mixture solution twice"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 120, "evidence": "the reaction solution was incubated for 2 h to yield AuNPs with an average diameter of about 130 nm"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 130, "sd": null, "evidence": "the AuNPs have an average diameter of about 130 nm, with some variation in their shapes"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 593, "evidence": "with a peak wavelength of 593 nm"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Text says '1.06 mg of chloroauric acid aqueous solution (0.0254 M)' which is likely 1.06 mL; volume left null. Hydroxylamine 700 uL injected twice. S2 shapes vary (sphere, polyhedron, rod-like)."
+}

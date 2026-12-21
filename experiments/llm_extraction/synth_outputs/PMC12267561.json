@@ -1,0 +1,45 @@
+{
+  "doi": "10.1038/s41598-025-11107-6",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich",
+      "route_reason": "trisodium citrate added to boiling chloroauric acid",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "Trisodium citrate (1%) was added to boiling chloroauric acid (0.8 mM)"},
+        {"role": "gold", "name": "chloroauric acid", "volume_mL": null, "concentration_mM": 0.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Trisodium citrate (1%) was added to boiling chloroauric acid (0.8 mM)"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "added to boiling chloroauric acid (0.8 mM)"},
+      "time_min": {"value": 15, "evidence": "changing its color to red in 15 min"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 16.48, "sd": 2.13, "evidence": "spherical-shaped GNPs with an average diameter of 16.48 ± 2.13 and 31.23 ± 6.21 for C-G and U-G respectively"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 522, "evidence": "SPR band of C-G was observed at 522 nm"}
+      },
+      "post_synthesis_modification": "Cysteamine/Tween 20 coating then boswellic acid conjugation via EDC/NHS (C-G-BA)"
+    },
+    {
+      "id": "S2", "source": "described", "route": "Other",
+      "route_reason": "UV irradiation of HAuCl4 with Triton X-100",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a solution of HAuCl₄ and TX-100 to UV irradiation for 10 min"},
+        {"role": "stabilizer", "name": "Triton X-100", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a solution of HAuCl₄ and TX-100 to UV irradiation for 10 min"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 10, "evidence": "a solution of HAuCl₄ and TX-100 to UV irradiation for 10 min"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 31.23, "sd": 6.21, "evidence": "spherical-shaped GNPs with an average diameter of 16.48 ± 2.13 and 31.23 ± 6.21 for C-G and U-G respectively"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 530, "evidence": "shifting from 530 nm to 536 nm compared to U-G"}
+      },
+      "post_synthesis_modification": "Boswellic acid (5 mM in DMSO) non-covalently conjugated, 48 h (U-G-BA)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Evidence for the TEM sizes quotes the one sentence giving both values (C-G first, U-G second). U-G SPR 530 nm inferred from the shift description of U-G-BA relative to U-G."
+}

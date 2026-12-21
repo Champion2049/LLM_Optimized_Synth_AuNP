@@ -1,0 +1,70 @@
+{
+ "doi": "10.1039/d2ra04981c",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract used as reductant and stabilizer",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Au3+ concentration of 1.0 mM"
+    },
+    {
+     "role": "reducer",
+     "name": "Michelia tonkinensis seed extract",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "aqueous MT extract"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "reaction temperature of 90 °C"
+   },
+   "time_min": {
+    "value": 40,
+    "evidence": "reaction time of 40 min"
+   },
+   "pH": {
+    "value": 5.5,
+    "evidence": "zeta potential of MT-AuNPs at pH of 5.5"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": null,
+     "evidence": "MT-AuNPs crystals were spherical with an average diameter of about 15 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 190,
+     "evidence": "average diameter of 190 nm"
+    },
+    "zeta_mV": {
+     "value": -39.4,
+     "evidence": "zeta potential of MT-AuNPs at pH of 5.5 was −39.4 mV"
+    },
+    "spr_nm": {
+     "value": 540,
+     "evidence": "characteristic absorbance at around 540 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis was optimized for Au3+ concentration, reaction time, and temperature. The optimal conditions were 1.25 mM Au3+, 40 min reaction time, and 90 °C. The zeta potential was measured at pH 5.5. The hydrodynamic diameter is larger than the TEM diameter due to DLS measurement.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

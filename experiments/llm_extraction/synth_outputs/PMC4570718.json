@@ -1,0 +1,37 @@
+{
+  "doi": "10.1186/s13046-015-0214-x",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Brust-Schiffrin",
+      "route_reason": "two-phase HAuCl4/TOAB/toluene with pentanethiol and NaBH4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "hydrogen tetrachloroaurate", "volume_mL": 250, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 1000,
+         "evidence": "An aqueous solution of hydrogen tetrachloroaurate (1 g, 250 ml) was mixed with a solution of tetraoctylammonium bromide in toluene (2.1 g, 500 ml)"},
+        {"role": "other", "name": "tetraoctylammonium bromide (TOAB)", "volume_mL": 500, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 2100,
+         "evidence": "An aqueous solution of hydrogen tetrachloroaurate (1 g, 250 ml) was mixed with a solution of tetraoctylammonium bromide in toluene (2.1 g, 500 ml)"},
+        {"role": "stabilizer", "name": "pentanethiol (C5SH)", "volume_mL": 0.337, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "C5SH (0.337 ml) was then added to the organic phase"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 2000,
+         "evidence": "A freshly prepared aqueous solution of sodium borohydride (2 g, use small amount of water to dissolve) was quickly added"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 2, "sd": null, "evidence": "from pentane thiol-capped gold NPs (~2 nm core) via a place exchange reaction"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "place exchange with COOH-PEG-SH (AuCOOH), then Cy5 labelling and mAb198.3 or isotype antibody coupling"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Reaction time given as overnight. Mole ratio HAuCl4:TOAB:C5SH:NaBH4 = 1:1.5:1.2:20 stated but not recorded. Ligand-exchanged AuCOOH particles (10-20 nm TEM range; 12-24 nm DLS range; zeta values) are modified particles with range-only sizes, so omitted from product fields. The 2 nm core size is the pentanethiol-capped particle."
+}

@@ -1,0 +1,99 @@
+{
+ "doi": "10.1016/j.xpro.2023.102339",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·4H2O",
+     "volume_mL": 0.1,
+     "concentration_mM": 250.0,
+     "evidence": "add 0.1 mL of 250 mM HAuCl4·4H20"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 1.0,
+     "concentration_pct_wv": 30.0,
+     "evidence": "add 1 mL of trisodium citrate solution (30 mg/mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "when the solution starts to boil"
+   },
+   "time_min": {
+    "value": 7,
+    "evidence": "continue stirring for 7 min"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13.0,
+     "evidence": "seed solution can be spherical under transmission electron microscopy (TEM), with a diameter of approximately 13 nm"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "surface plasmon resonance peak is near 520 nm"
+    }
+   }
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed-growth method",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·4H2O",
+     "volume_mL": 0.4,
+     "concentration_pct_wv": 1.0,
+     "evidence": "add 0.4 mL 1% HAuCl4·4H2O to the solution above"
+    },
+    {
+     "role": "reducer",
+     "name": "NH2OH·HCl",
+     "volume_mL": 0.2,
+     "concentration_mM": 100.0,
+     "evidence": "0.2 mL NH2OH·HCl (100 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 0.2,
+     "concentration_pct_wv": 10.0,
+     "evidence": "0.2 mL trisodium citrate (10 mg/mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "temperature set at 300°C"
+   },
+   "time_min": {
+    "value": 65,
+    "evidence": "continue stirring for 1 h"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 40.0,
+     "evidence": "seed solution should be spherical under transmission electron microscopy (TEM), with a diameter of approximately 40 nm"
+    },
+    "spr_nm": {
+     "value": 526,
+     "evidence": "surface plasmon resonance peak is near 526 nm"
+    }
+   }
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of 40 nm GNPs using a seed-mediated growth method. The seed solution is first synthesized using the citrate reduction method. The final GNPs are characterized by TEM and UV-vis spectroscopy. The paper also mentions DNA ligation and hybridization experiments, but no drug loading is reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

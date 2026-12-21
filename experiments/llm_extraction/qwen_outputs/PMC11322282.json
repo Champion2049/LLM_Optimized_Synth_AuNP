@@ -1,0 +1,113 @@
+{
+ "doi": "10.1007/s10856-024-06819-6",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth of GNRs using CTAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4.3H2O",
+     "volume_mL": 10,
+     "concentration_mM": 0.5,
+     "evidence": "10 ml of 0.5 mM HAuCl4.3H2O aqueous solution"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 1.2,
+     "concentration_mM": 10,
+     "evidence": "1200 µL of 10 mM NaBH4 aqueous solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "mass_mg": 728.8,
+     "volume_mL": 10,
+     "evidence": "CTAB aqueous solution (728.8 mg, 10 mL de-ionized water)"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.4,
+     "concentration_mM": 4,
+     "evidence": "400 μl (G1), 800 μl (G2), and 1200 μl (G3) of 4 mM AgNO3 aqueous solution"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4.3H2O",
+     "volume_mL": 10,
+     "concentration_mM": 1,
+     "evidence": "10 ml of 1 mM HAuCl4.3H2O aqueous solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "mass_mg": 364.4,
+     "volume_mL": 10,
+     "evidence": "364.4 mg of CTAB in 10 mL de-ionized water"
+    },
+    {
+     "role": "shape_director",
+     "name": "hydroquinone",
+     "mass_mg": 44,
+     "evidence": "44 mg hydroquinone"
+    }
+   ],
+   "temperature_C": {
+    "value": 40,
+    "evidence": "under ultrasonication at 40 °C"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "Gained suspensions were kept undisturbed for 24 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_length_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_width_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": null,
+     "evidence": null
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S1",
+   "metric": "encapsulation_efficiency_pct",
+   "definition_given": "Encapsulation efficiency = (Total amount of DOX - Free DOX) / (Total amount of DOX) × 100",
+   "value": 31,
+   "particle_size_nm": 103.4,
+   "surface_chemistry": null,
+   "evidence": "The highest entrapment efficiency (about 31%) was selected as the optimized formulation"
+  }
+ ],
+ "notes": "The GNRs synthesis is described with multiple AgNO3 concentrations (G1, G2, G3), but only one synthesis is recorded as the route and reagents are averaged. The DLS sizes of MFG1, MFG2, and MFG3 are reported but not directly linked to the GNRs synthesis.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

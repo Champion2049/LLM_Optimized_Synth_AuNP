@@ -1,0 +1,138 @@
+{
+ "doi": "10.1039/d0na00406e",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seeding-growth method with CTAB as stabilizer",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.125,
+     "concentration_mM": 10,
+     "evidence": "125 μL of 0.01 M HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.3,
+     "evidence": "300 μL NaBH4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 3.75,
+     "concentration_mM": 100,
+     "evidence": "3.75 mL 0.1 M CTAB solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "room temperature of about 25 °C"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "left undisturbed in the dark for 2 h"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null
+   }
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seeding-growth method with CTAB as stabilizer",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1.8,
+     "concentration_mM": 10,
+     "evidence": "1.8 mL of 0.01 M HAuCl4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 42.75,
+     "concentration_mM": 100,
+     "evidence": "42.75 mL of a 0.1 M CTAB solution"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.27,
+     "concentration_mM": 10,
+     "evidence": "270 μL of an aqueous 0.01 M AgNO3 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.288,
+     "concentration_mM": 100,
+     "evidence": "288 μL of an aqueous 0.1 M ascorbic acid solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "room temperature"
+   },
+   "time_min": {
+    "value": 150,
+    "evidence": "solution turned purple after 30 min and was allowed to rest undisturbed and in the dark over night at room temperature"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 17,
+     "sd": 1,
+     "evidence": "17 ± 1 nm wide"
+    },
+    "rod_length_nm": {
+     "value": 43,
+     "sd": 4,
+     "evidence": "43 ± 4 nm long"
+    },
+    "spr_nm": {
+     "value": 675,
+     "evidence": "measured a corresponding longitudinal surface plasmon resonance at about 675 nm"
+    }
+   },
+   "post_synthesis_modification": "CTAB coating"
+  },
+  {
+   "id": "S3",
+   "source": "commercial",
+   "route": null,
+   "route_reason": null,
+   "uses_seed_from": null,
+   "reagents": [],
+   "temperature_C": null,
+   "time_min": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 25,
+     "evidence": "length and width of 40 nm and 25 nm"
+    },
+    "rod_length_nm": {
+     "value": 40,
+     "evidence": "length and width of 40 nm and 25 nm"
+    },
+    "spr_nm": {
+     "value": 525,
+     "evidence": "plasmon resonances were specified as 525 nm and 570 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The commercial AuNRs (S3) are not synthesized in the paper but purchased. The AuNRs in S2 are modified with CTAB and later with MUTAB, which is a post-synthesis modification. The TEM measurements for S2 are based on the synthesized AuNRs. The AuNRs in S2 are used for microtubule attachment via MUTAB monolayer. The zeta potential of MUTAB AuNRs is reported as 31 ± 2 mV.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

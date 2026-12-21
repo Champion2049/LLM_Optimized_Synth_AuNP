@@ -1,0 +1,33 @@
+{
+  "doi": "10.3390/nano9121774",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "green synthesis, E. annuus leaf extract reduces HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 10, "concentration_mM": 2, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "HAuCl4·3H2O (0.002 M) was dissolved in 10 mL DI water"},
+        {"role": "reducer", "name": "E. annuus leaf extract", "volume_mL": 2, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "2 mL E. annuus leaf extract was added to the solution dropwise under continuous stirring"}
+      ],
+      "temperature_C": {"value": 85, "evidence": "placed on a magnetic stirrer at 85 °C and 450 rpm"},
+      "time_min": {"value": 30, "evidence": "under continuous stirring, and the reaction was run for 30 min"},
+      "pH": null,
+      "product": {
+        "shape": "plate",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 83.3, "evidence": "the Z-average diameter of the AuNPs was 83.3 nm"},
+        "zeta_mV": {"value": -26.7, "evidence": "The zeta potential of the AuNPs was determined to be −26.7 mV"},
+        "spr_nm": {"value": 547, "evidence": "an intense peak at 547 nm was observed in the UV–Vis spectrum"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "TEM showed triangular and hexagonal particles with a wide size range (5-178 nm), no mean TEM diameter given. Extract-volume and temperature (85-200 C) series reported only DLS Z-averages; not recorded as separate syntheses."
+}

@@ -1,0 +1,189 @@
+{
+ "doi": "10.1038/lsa.2016.217",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method with CTAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.25,
+     "concentration_mM": 10.0,
+     "evidence": "0.25 ml of 0.01 M HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10.0,
+     "evidence": "0.6 ml freshly prepared ice-cold aqueous solution of 0.01 M NaBH4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 9.75,
+     "concentration_mM": 100.0,
+     "evidence": "9.75 ml of 0.1 M CTAB solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "kept at room temperature"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "2–5 h before use"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 32,
+     "sd": 3,
+     "evidence": "The average length and diameter of the synthesized CTAB-coated GNRs that met these requirements were determined to be 82±7 nm and 32±3 nm, respectively"
+    },
+    "rod_length_nm": {
+     "value": 82,
+     "sd": 7,
+     "evidence": "The average length and diameter of the synthesized CTAB-coated GNRs that met these requirements were determined to be 82±7 nm and 32±3 nm, respectively"
+    },
+    "spr_nm": {
+     "value": 724,
+     "evidence": "the as-prepared GNRs have an ensemble longitudinal LSPR wavelength at 724 nm"
+    }
+   },
+   "post_synthesis_modification": "mesoporous silica coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method with CTAB",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2.0,
+     "concentration_mM": 10.0,
+     "evidence": "2 ml of 0.01 M HAuCl4"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1.5,
+     "concentration_mM": 10.0,
+     "evidence": "adding 1.5 ml more 0.01 M HAuCl4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 40.0,
+     "concentration_mM": 100.0,
+     "evidence": "40 ml 0.1 M CTAB"
+    },
+    {
+     "role": "reducer",
+     "name": "AA",
+     "volume_mL": 0.32,
+     "concentration_mM": 100.0,
+     "evidence": "0.32 ml of 0.1 M AA"
+    },
+    {
+     "role": "other",
+     "name": "AgNO3",
+     "volume_mL": 0.4,
+     "concentration_mM": 10.0,
+     "evidence": "0.4 ml of 0.01 M AgNO3"
+    },
+    {
+     "role": "other",
+     "name": "HCl",
+     "volume_mL": 0.8,
+     "concentration_mM": 1000.0,
+     "evidence": "0.8 ml of 1 M HCl"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "left undisturbed at room temperature"
+   },
+   "time_min": {
+    "value": 360,
+    "evidence": "left undisturbed at room temperature for at least 6 h"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 32,
+     "sd": 3,
+     "evidence": "The average length and diameter of the synthesized CTAB-coated GNRs that met these requirements were determined to be 82±7 nm and 32±3 nm, respectively"
+    },
+    "rod_length_nm": {
+     "value": 82,
+     "sd": 7,
+     "evidence": "The average length and diameter of the synthesized CTAB-coated GNRs that met these requirements were determined to be 82±7 nm and 32±3 nm, respectively"
+    },
+    "spr_nm": {
+     "value": 655,
+     "evidence": "the longitudinal LSPR wavelength will be reduced to 655 nm"
+    }
+   },
+   "post_synthesis_modification": "mesoporous silica coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "modified Stöber method",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "TEOS",
+     "volume_mL": 0.025,
+     "evidence": "25 , 30, 40, 50 and 65 μl of 10 vol% TEOS methanol solution"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": 0.1,
+     "concentration_pct_wv": 0.1,
+     "evidence": "100 μl of 0.1 M NaOH aqueous solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "kept stirring for 12 h until the reactions were complete"
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "kept stirring for 12 h until the reactions were complete"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 32,
+     "sd": 3,
+     "evidence": "The average length and diameter of the synthesized CTAB-coated GNRs that met these requirements were determined to be 82±7 nm and 32±3 nm, respectively"
+    },
+    "rod_length_nm": {
+     "value": 82,
+     "sd": 7,
+     "evidence": "The average length and diameter of the synthesized CTAB-coated GNRs that met these requirements were determined to be 82±7 nm and 32±3 nm, respectively"
+    },
+    "spr_nm": {
+     "value": 668,
+     "evidence": "The pronounced longitudinal LSPR peak at 668 nm matches well with the one in our experiment"
+    }
+   },
+   "post_synthesis_modification": "CaF2:Yb3+,Er3+ NCs attachment"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes multiple silica shell thicknesses (9, 15, 19, 23, and 35 nm) but does not provide distinct synthesis steps for each. The synthesis of CaF2:Yb3+,Er3+ NCs is cited from previous works and not described in detail.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

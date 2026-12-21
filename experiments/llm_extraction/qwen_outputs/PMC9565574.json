@@ -1,0 +1,203 @@
+{
+ "doi": "10.3390/nano12193382",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated method with CTAB and hydroquinone",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·xH2O",
+     "volume_mL": 2.5,
+     "concentration_mM": 10,
+     "evidence": "2.5 mL of HAuCl4·xH2O (0.01 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 6.0,
+     "concentration_mM": 10,
+     "evidence": "6.0 mL of freshly prepared ice-cold 0.010 M NaBH4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 95.0,
+     "concentration_mM": 100,
+     "evidence": "95.0 mL of CTAB (0.10 M)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4·xH2O",
+     "volume_mL": 100,
+     "concentration_mM": 10,
+     "evidence": "100 mL of HAuCl4·xH2O (0.01 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 400,
+     "concentration_mM": 37,
+     "evidence": "400 mL of CTAB (37.0 mM)"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 2,
+     "concentration_mM": 100,
+     "evidence": "2 mL of freshly prepared AgNO3 (0.10 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "hydroquinone",
+     "volume_mL": 25.0,
+     "concentration_mM": 10,
+     "evidence": "25.0 mL hydroquinone (0.10 M)"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": 1.8,
+     "concentration_mM": 1000,
+     "evidence": "1.80 mL HCl (1.0 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "kept unstirred for an hour at room temperature"
+   },
+   "time_min": {
+    "value": 1220,
+    "evidence": "solution was left unstirred for 20 h at room temperature"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 9.16,
+     "sd": 1.3,
+     "evidence": "size range of 40.70 ± 9.1 nm × 9.16 ± 1.3 nm"
+    },
+    "rod_length_nm": {
+     "value": 40.7,
+     "sd": 9.1,
+     "evidence": "size range of 40.70 ± 9.1 nm × 9.16 ± 1.3 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 44.6,
+     "evidence": "hydrodynamic size of 44.6 nm"
+    },
+    "spr_nm": {
+     "value": 820,
+     "evidence": "longitudinal surface plasmon resonance (LSPR) at 820 nm"
+    }
+   },
+   "post_synthesis_modification": "CTAB coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "coating of AuNRs with GO",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "GO",
+     "volume_mL": 100,
+     "evidence": "100 µL GO to 2 mL AuNRs"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 1440,
+    "evidence": "stirred for 24 h at ambient temperature"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "hydrodynamic_nm": {
+     "value": 1000,
+     "evidence": "extra peak at around 1000 nm due to the GO sheet"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "GO coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "coating of AuNRs with PVP",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "PVP",
+     "mass_mg": 16,
+     "evidence": "16 mg of PVP"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 1440,
+    "evidence": "stirred for 24 h at ambient temperature"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "hydrodynamic_nm": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PVP coating"
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "coating of AuNRs with modified GO",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "PVP",
+     "mass_mg": 16,
+     "evidence": "16 mg of PVP"
+    },
+    {
+     "role": "other",
+     "name": "GO",
+     "volume_mL": 4,
+     "evidence": "GO dispersion (4 mL, 0.1 mg/mL)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 1440,
+    "evidence": "stirred for 24 h at ambient temperature"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "hydrodynamic_nm": {
+     "value": 1000,
+     "evidence": "extra peak at around 1000 nm due to the GO sheet"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PVP and GO coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of AuNRs using a seed-mediated method with CTAB and hydroquinone. The AuNRs are then coated with GO, PVP, or modified GO. The TEM image shows rod-shaped particles with a size range of 40.70 ± 9.1 nm × 9.16 ± 1.3 nm and an aspect ratio of 4.4. The DLS results show a hydrodynamic size of 44.6 nm for AuNRs and an additional peak at around 1000 nm for GO@AuNRs and mGO@AuNRs due to the GO sheet. The PVP@AuNRs did not show any additional peaks. The UV-Vis-NIR spectrum of the as-synthesised AuNRs shows two peaks at 512 nm and 820 nm, corresponding to the transverse and longitudinal surface plasmon resonance, respectively. The AuNRs solution also had a small number of spherical shapes with an average size of 15 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

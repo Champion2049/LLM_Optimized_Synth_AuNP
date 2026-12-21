@@ -1,0 +1,76 @@
+{
+ "doi": "10.3390/ph19101635",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "green synthesis using plant extract",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 40,
+     "concentration_mM": 0.64,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 10,
+     "evidence": "10 mg of gold chloride trihydrate (HAuCl4·3H2O; batch no. MKCH8321; molecular weight 393.83 g/mol) was dissolved in 40 mL of 70% ethanol to obtain a 0.64 mM gold precursor solution."
+    },
+    {
+     "role": "stabilizer",
+     "name": "O. paniculosa extract",
+     "volume_mL": 25,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 15,
+     "evidence": "15 mg of each crude extract was dispersed in 25 mL of 70% ethanol."
+    },
+    {
+     "role": "solvent",
+     "name": "70% ethanol",
+     "volume_mL": 65,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The precursor and extract solutions were then combined to obtain a final reaction volume of 65 mL."
+    }
+   ],
+   "temperature_C": {
+    "value": 37,
+    "evidence": "The reaction mixture was stirred at 37 °C until a visible colour change and precipitate formation were observed."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "The reaction mixture was stirred at 37 °C until a visible colour change and precipitate formation were observed."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 19.2,
+     "sd": 2.76,
+     "evidence": "Evidently, the crystallite sizes calculated using the same equation were recorded to be 19.2 ± 2.76, 9.67 ± 3.24 and 7.79 ± 2.20 nm using all four diffraction peaks from the patterns for n-hexane, DCM and 70% EtOH-AuNPs, respectively."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 550,
+     "evidence": "The observed absorption maximum at 550–560 nm (Figure 6B) suggests the formation of predominantly spherical AuNPs with relatively larger particle sizes or slight aggregation compared with smaller AuNPs, which typically exhibit SPR bands near 520–530 nm."
+    }
+   },
+   "post_synthesis_modification": "extract-passivated"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis uses a plant extract as a stabilizer and reducing agent. The particle size was calculated using the Scherrer equation from XRD data and confirmed by TEM. The SPR band at 550–560 nm indicates spherical particles. The extract is from O. paniculosa and is used in a 1:1.5 mass ratio with the gold precursor.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

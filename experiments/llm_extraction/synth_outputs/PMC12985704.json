@@ -1,0 +1,27 @@
+{
+  "doi": "10.3390/ma19050924",
+  "syntheses": [
+    {"id": "S1", "source": "described", "route": "Seed-Mediated (CTAB rods)", "route_reason": "citrate/NaBH4 seed for pentahedrally twinned nanorods", "uses_seed_from": null,
+     "reagents": [
+      {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 20, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 1.97, "evidence": "HAuCl4·3H2O (1.97 mg) and sodium citrate (1.47 mg) in 20 mL of deionized water"},
+      {"role": "stabilizer", "name": "sodium citrate", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 1.47, "evidence": "sodium citrate (1.47 mg) in 20 mL of deionized water"},
+      {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "ice-cold NaBH4 (0.6 mL, 0.1 M)"}
+     ],
+     "temperature_C": null, "time_min": null, "pH": null,
+     "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+     "post_synthesis_modification": null},
+    {"id": "S2", "source": "described", "route": "Seed-Mediated (CTAB rods)", "route_reason": "CTAB growth solution with ascorbic acid and seed, three-flask protocol", "uses_seed_from": "S1",
+     "reagents": [
+      {"role": "surfactant", "name": "CTAB", "volume_mL": 880, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 64060, "evidence": "CTAB (64.06 g) was dissolved in 880 mL DI water"},
+      {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 880, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 173.4, "evidence": "HAuCl4·3H2O (173.4 mg) was dissolved in 880 mL DI water"},
+      {"role": "reducer", "name": "ascorbic acid", "volume_mL": null, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "ascorbic acid solution (0.1 M; 176 mg dissolved in 10 mL DI water)"},
+      {"role": "seed", "name": "seed solution", "volume_mL": 4, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "introducing 4 mL of seed solution into flask A"}
+     ],
+     "temperature_C": {"value": 27, "evidence": "maintained undisturbed at 27 °C"},
+     "time_min": null, "pH": null,
+     "product": {"shape": "rod", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+     "post_synthesis_modification": "Purified by precipitation and oxidative CTAB/Au(III) treatment; later rings fused by Au(I)/CTAB/AA overgrowth on TEM grids"}
+  ],
+  "drug_loading": [],
+  "notes": "Growth is a three-flask serial dilution; time_min left null (color change over about 30 min, then an additional 14 h). Seed size given only as a ~3-4 nm range. Ring outer diameters of 200-500 nm are assemblies, not particle sizes."
+}

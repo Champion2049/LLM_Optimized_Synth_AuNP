@@ -1,0 +1,89 @@
+{
+  "doi": "10.1186/s11671-015-0940-1",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "gold-gold sulfide nanoparticles from HAuCl4 and sodium thiosulfate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": null, "concentration_mM": 2, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "2 mM hydrogen tetrachloroaurate (III) trihydrate (HAuCl4:3H2O, Sigma Aldrich) and 1 mM sodium thiosulfate"},
+        {"role": "reducer", "name": "Na2S2O3", "volume_mL": null, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "2 mM hydrogen tetrachloroaurate (III) trihydrate (HAuCl4:3H2O, Sigma Aldrich) and 1 mM sodium thiosulfate"}
+      ],
+      "temperature_C": {"value": 25, "evidence": "added to the HAuCl4 in a round bottom flask under mild stirring at room temperature (25 °C)"},
+      "time_min": {"value": 60, "evidence": "allowed to react for 1 h at a volumetric ratio of 1.03:1, forming the GGS NP"},
+      "pH": null,
+      "product": {
+        "shape": "other",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 800, "evidence": "compared to the conventional synthesis which results in a NIR peak ~800 nm"}
+      },
+      "post_synthesis_modification": "PEGylation with PEG-SH (2000 MW)"
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Citrate-NaBH4",
+      "route_reason": "5 nm gold seeds from HAuCl4, citrate and NaBH4 (Haiss et al.)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "1 mL of 1 wt% HAuCl4 was first added to 90 mL Milli-Q H20"},
+        {"role": "stabilizer", "name": "sodium citrate", "volume_mL": 2, "concentration_mM": 38.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "followed by the addition of 2 mL of 38.8 mM sodium citrate while the solution stirred for 2 min"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": 0.075, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Fresh 0.075 wt% NaBH4 was then added drop wise until the solution turned a red wine color"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 5, "sd": null, "evidence": "Small gold seeds (5 nm) were successfully synthesized as previously reported"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "seed-mediated gold-gold sulfide synthesis: seeds aged with thiosulfate then HAuCl4 added",
+      "uses_seed_from": "S2",
+      "reagents": [
+        {"role": "other", "name": "Na2S2O3", "volume_mL": 2, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "2 mL of 1 mM Na2S2O3 were mixed with 0.25 mL of gold seed and aged for 24 h"},
+        {"role": "seed", "name": "gold seed", "volume_mL": 0.25, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "2 mL of 1 mM Na2S2O3 were mixed with 0.25 mL of gold seed and aged for 24 h"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1.75, "concentration_mM": 2, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "1.75 mL of 2 mM HAuCl4 was added to the solution of gold seed and Na2S2O3 while stirring"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 60, "evidence": "allowed to react for 1 h at room temperature"},
+      "pH": null,
+      "product": {
+        "shape": "other",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 717, "evidence": "The seed-mediated method resulted in a NIR peak located at ~717 nm (Fig. 4)"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S1 yields a mixture of icosahedra, nanoplates and irregular particles (shape 'other'); also a 520 nm band from small spheres. Temperature variants (0, 4, 50 C) and a microwave-nucleation variant (10 s at 450 W) are described without full recipes and not recorded as separate syntheses. S3 products are mostly icosahedral (~82 %) plus nanoplates (~50 nm)."
+}

@@ -1,0 +1,55 @@
+{
+  "doi": "10.3390/ma10050557",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "sodium alginate acts as reducer and stabilizer, heated",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 0.25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "AuNPs prepared with 0.25 (a), 1.0 (b), 3.5 (c) mM HAuCl4 were used"},
+        {"role": "reducer", "name": "sodium alginate", "volume_mL": 5, "concentration_mM": null, "concentration_pct_wv": 1.0, "amount_mmol": null, "mass_mg": null, "evidence": "Preparation of AuNPs using 1.0% sodium alginate was evaluated under varying HAuCl4 concentrations"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": "sphere", "tem_diameter_nm": {"value": 10, "sd": null, "evidence": "the prepared particle size was around 10 nm at low concentrations of HAuCl4"}, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "alginate reduction, 1.0 mM HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 1.0, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "AuNPs prepared with 0.25 (a), 1.0 (b), 3.5 (c) mM HAuCl4 were used"},
+        {"role": "reducer", "name": "sodium alginate", "volume_mL": 5, "concentration_mM": null, "concentration_pct_wv": 1.0, "amount_mmol": null, "mass_mg": null, "evidence": "Preparation of AuNPs using 1.0% sodium alginate was evaluated under varying HAuCl4 concentrations"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "alginate reduction, 3.5 mM HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 3.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "AuNPs prepared with 0.25 (a), 1.0 (b), 3.5 (c) mM HAuCl4 were used"},
+        {"role": "reducer", "name": "sodium alginate", "volume_mL": 5, "concentration_mM": null, "concentration_pct_wv": 1.0, "amount_mmol": null, "mass_mg": null, "evidence": "Preparation of AuNPs using 1.0% sodium alginate was evaluated under varying HAuCl4 concentrations"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": {"value": 50, "evidence": "the particle size increased to be 50 nm with the increase of HAuCl4 concentration up to 3.5 mM"}, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Samples differ by HAuCl4 concentration (0.25, 1.0, 3.5 mM); alginate 1.0% assumed for all from the HAuCl4-variation sentence. 5 mL alginate solution receives HAuCl4 (24 mM stock) dropwise. Temperatures 50–100 °C and times 20–60 min varied; best conditions not stated. 'Around 10 nm' (TEM) is for low HAuCl4 concentrations and attached only to the 0.25 mM sample; TEM 10–60 nm range at 3.5 mM not recorded as one value; DLS 7–9 nm at low concentration not assigned. Zeta −52.3 mV not tied to a sample."
+}

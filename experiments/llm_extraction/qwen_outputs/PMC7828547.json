@@ -1,0 +1,154 @@
+{
+ "doi": "10.3390/biomedicines9010074",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4 3H2O",
+     "volume_mL": 45,
+     "concentration_mM": 1.1,
+     "evidence": "45 mL (1.1 mM) of HAuCl4 3H2O boiling water solution"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 5,
+     "concentration_mM": 38.8,
+     "evidence": "5 mL (38.8 mM) of sodium citrate solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "boiling water solution"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "The mixture was stirred for 20 min"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12,
+     "sd": 0.1,
+     "evidence": "diameter of 12 ± 0.1 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 17.4,
+     "sd": 0.4,
+     "evidence": "Hydrodynamic diameter of AuNPs was 17.40 ± 0.40 nm"
+    },
+    "zeta_mV": {
+     "value": -33.6,
+     "sd": 2.04,
+     "evidence": "zeta potential was −33.60 ± 2.04 mV"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "maximum absorption spectrum was 520 nm"
+    }
+   },
+   "post_synthesis_modification": "citrate-stabilized"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "albumin conjugation",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "PFT-Hcy-HSA-Cy7-pTFT",
+     "volume_mL": 0.1,
+     "concentration_mM": 0.1,
+     "evidence": "conjugates PFT-Hcy-HSA-Cy7-pTFT (0.1 mL of 0.1 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "24 h at room temperature"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "24 h at room temperature"
+   },
+   "product": {
+    "shape": null,
+    "hydrodynamic_nm": {
+     "value": 25.93,
+     "sd": 0.6,
+     "evidence": "hydrodynamic diameter of 25.93 ± 0.60 nm"
+    },
+    "zeta_mV": {
+     "value": -32.05,
+     "sd": 4.7,
+     "evidence": "zeta potential of −32.05 ± 4.70 mV"
+    },
+    "spr_nm": {
+     "value": 524,
+     "evidence": "bathochromic shift of the longitudinal SPR band from 521 to 524 nm"
+    }
+   },
+   "post_synthesis_modification": "PFT-Hcy-HSA-Cy7-pTFT conjugation"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "albumin conjugation",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "HSA-Cy5-Hcy-TFAc-B12H12",
+     "volume_mL": 0.1,
+     "concentration_mM": 0.1,
+     "evidence": "conjugates HSA-Cy5-Hcy-TFAc-B12H12 (0.1 mL of 0.1 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "24 h at room temperature"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "24 h at room temperature"
+   },
+   "product": {
+    "shape": null,
+    "hydrodynamic_nm": {
+     "value": 28.93,
+     "sd": 0.08,
+     "evidence": "hydrodynamic diameter of 28.93 ± 0.08 nm"
+    },
+    "zeta_mV": {
+     "value": -22.43,
+     "sd": 1.12,
+     "evidence": "zeta potential of −22.43 ± 1.12 mV"
+    }
+   },
+   "post_synthesis_modification": "HSA-Cy5-Hcy-TFAc-B12H12 conjugation"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "trifluorothymidine",
+   "carrier_synthesis_id": "S2",
+   "metric": "other",
+   "definition_given": null,
+   "value": 0.307,
+   "particle_size_nm": 25.93,
+   "surface_chemistry": "PFT-Hcy-HSA-Cy7-pTFT conjugation",
+   "evidence": "0.307 µg of boron/mg of gold"
+  }
+ ],
+ "notes": "The paper describes the synthesis of AuNPs using the citrate method (Turkevich route) and their subsequent functionalization with two different HSA-based theranostic conjugates. The drug loading for boron was measured as 0.307 µg of boron per mg of gold. The zeta potential and hydrodynamic diameter were measured for the final conjugates. The paper also includes in vivo experiments with mice, but no additional gold synthesis was described.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

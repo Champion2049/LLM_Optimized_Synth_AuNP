@@ -1,0 +1,35 @@
+{
+  "doi": "10.1038/srep08244",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "sodium citrate added to boiling HAuCl4 (Enustun and Turkevich)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.414, "concentration_mM": 1400, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.414 mL of 1.4 M HAuCl4 solution in 200 mL water was added to a 250 mL single-neck round bottom flask"},
+        {"role": "solvent", "name": "water", "volume_mL": 200, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.414 mL of 1.4 M HAuCl4 solution in 200 mL water was added to a 250 mL single-neck round bottom flask"},
+        {"role": "reducer", "name": "sodium citrate tribasic dihydrate", "volume_mL": 4.04, "concentration_mM": 390, "concentration_pct_wv": 10, "amount_mmol": null, "mass_mg": null,
+         "evidence": "4.04 mL of a 10% sodium citrate solution (0.39 M sodium citrate tribasic dihydrate 98%"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "stirred in an oil bath on a hot plate until boiled"},
+      "time_min": {"value": 5, "evidence": "The solution was stirred for 5 min, and then the flask was removed from the hot oil"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 20, "sd": null, "evidence": "verified to be 20 nm diameter spheres (Figure 3 (a))"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 532, "evidence": "presents a clear peak absorption at 532 nm as expected"}
+      },
+      "post_synthesis_modification": "PEG protective layer then glucose coating"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "HAuCl4 stock is stated as 1.4 M (seems unusually high) and recorded as written."
+}

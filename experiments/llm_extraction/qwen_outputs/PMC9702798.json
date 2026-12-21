@@ -1,0 +1,70 @@
+{
+ "doi": "10.1039/d2ra06419g",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "β-CD and HAuCl4 used with NaOH and heating",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.2,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 μL of HAuCl4 50 mmol L−1"
+    },
+    {
+     "role": "stabilizer",
+     "name": "β-CD",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 23,
+     "evidence": "0.023 g of β-CD"
+    },
+    {
+     "role": "reducer",
+     "name": "NaOH",
+     "volume_mL": null,
+     "concentration_mM": 70,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "NaOH (0.07 g mL−1) solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "The solution was heated to 100 °C"
+   },
+   "time_min": {
+    "value": 8,
+    "evidence": "Approximately 8 minutes later"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 30,
+     "sd": null,
+     "evidence": "an average size of <30 nm that was confirmed by dynamic light scattering"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of β-CD-modified AuNPs is described in detail. The TEM and DLS measurements indicate spherical particles with an average size of <30 nm. The paper discusses the use of these AuNPs in an EME method for methadone extraction, but no drug loading data is provided.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

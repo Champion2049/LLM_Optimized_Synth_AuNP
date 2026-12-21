@@ -1,0 +1,31 @@
+{
+  "doi": "10.1021/acsami.5c15866",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "NaBH4 reduction of HAuCl4 with alginate as stabilizer",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 5, "evidence": "5 mL of 1.5 mg/mL NaBH4 was added to 160 mL of the mixture"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 160, "concentration_mM": 0.275, "evidence": "160 mL of the mixture containing 0.275 mM HAuCl4 and 1 mg/mL sodium alginate"},
+        {"role": "stabilizer", "name": "sodium alginate", "evidence": "0.275 mM HAuCl4 and 1 mg/mL sodium alginate under vigorous stirring"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 3.0, "evidence": "TEM revealed that usAuNPs have a uniform size distribution with an average particle diameter of 3.0 nm"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 4.8, "evidence": "an average hydrodynamic diameter of 4.8 nm and a ζ potential of −36.8 mV"},
+        "zeta_mV": {"value": -36.8, "evidence": "an average hydrodynamic diameter of 4.8 nm and a ζ potential of −36.8 mV"},
+        "spr_nm": {"value": 511, "evidence": "localized surface plasmon resonance (LSPR) band at 511 nm"}
+      },
+      "post_synthesis_modification": "FITC labeling for fluorescence imaging"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "NaBH4 and alginate concentrations are in mg/mL, which the schema has no field for, so no concentration_mM was given for them."
+}

@@ -1,0 +1,28 @@
+{
+  "doi": "10.1016/j.fochx.2025.102613",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich",
+      "route_reason": "citrate reduction of HAuCl4 in boiling water",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 4, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "4 mL of a 1 % (w/v) HAuCl4 solution was rapidly injected into 100 mL of boiling ultrapure water"},
+        {"role": "solvent", "name": "ultrapure water", "volume_mL": 100, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "4 mL of a 1 % (w/v) HAuCl4 solution was rapidly injected into 100 mL of boiling ultrapure water"},
+        {"role": "reducer", "name": "sodium citrate trihydrate", "volume_mL": 8, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "8 mL of a 1 % (w/v) sodium citrate trihydrate solution was added"}
+      ],
+      "temperature_C": {"value": 80, "evidence": "maintained at 80 ± 2 °C with continuous stirring for 10 min"},
+      "time_min": {"value": 10, "evidence": "maintained at 80 ± 2 °C with continuous stirring for 10 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null,
+        "zeta_mV": {"value": -34.5, "sd": 1.7, "evidence": "the native GNPs displayed a surface charge of −34.5 ± 1.7 mV at pH 7.4"},
+        "spr_nm": {"value": 526, "evidence": "surface plasmon resonance peak at 526 nm"}
+      },
+      "post_synthesis_modification": "Conjugated with anti-DDVP monoclonal antibody (GNP-mAb immunoprobe), BSA blocked"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Average diameter given as a range (35-40 nm), so no single TEM value recorded. Excerpt says 'boiling' water, then reaction maintained at 80 +/- 2 C."
+}

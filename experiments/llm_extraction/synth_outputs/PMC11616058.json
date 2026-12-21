@@ -1,0 +1,37 @@
+{
+  "doi": "10.1016/j.ajps.2024.100963",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB, AgNO3, hydroquinone seed-mediated growth of gold nanorods",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "heat 5 ml of a 0.001 M HAuCl4 solution to boiling, and rapidly introduce 5 ml CTAB"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "heat 5 ml of a 0.001 M HAuCl4 solution to boiling, and rapidly introduce 5 ml CTAB"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.075, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "which consists of 75 µl of 100 mM AgNO3 (aq)"},
+        {"role": "reducer", "name": "hydroquinone", "volume_mL": 0.5, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "gently mix in 500 µl of a 0.1 M hydroquinone aqueous solution"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.015, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "introduce 15 µl the seed solution into the growth mixture and incubate it for 12 h"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 720, "evidence": "introduce 15 µl the seed solution into the growth mixture and incubate it for 12 h"},
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 107, "sd": null, "evidence": "determined the size of these AuNRs to be approximately 16 nm × 107 nm"},
+        "rod_width_nm": {"value": 16, "sd": null, "evidence": "determined the size of these AuNRs to be approximately 16 nm × 107 nm"},
+        "hydrodynamic_nm": null,
+        "zeta_mV": {"value": -36.53, "evidence": "which measured −36.53 ± 1.99 mV"},
+        "spr_nm": {"value": 1090, "evidence": "with an absorption wavelength of 1090 nm"}
+      },
+      "post_synthesis_modification": "citrate-coated rods, then PCB-Se-Se-LD polymer and ANG protein layer-by-layer (Au-PCBLD-ANG)"
+    }
+  ],
+  "drug_loading": [
+    {"drug": "levodopa (LD)", "carrier_synthesis_id": "S1", "metric": "loading_efficiency_pct", "definition_given": null, "value": 83.63, "particle_size_nm": null, "surface_chemistry": "PCB-Se-Se-LD prodrug polymer and ANG protein on AuNR by electrostatic layer-by-layer", "evidence": "we achieved EE and DL of approximately 83.63% and 16.76%, respectively"},
+    {"drug": "levodopa (LD)", "carrier_synthesis_id": "S1", "metric": "loading_content_pct", "definition_given": null, "value": 16.76, "particle_size_nm": null, "surface_chemistry": "PCB-Se-Se-LD prodrug polymer and ANG protein on AuNR by electrostatic layer-by-layer", "evidence": "we achieved EE and DL of approximately 83.63% and 16.76%, respectively"}
+  ],
+  "notes": "Seed preparation is described only partially (seed solution not separately specified), so only one rod synthesis recorded. Final Au-PCBLD-ANG TEM size 25 x 113 nm not recorded as particle_size_nm. Formulas for EE and DL are garbled in the text so definition left null."
+}

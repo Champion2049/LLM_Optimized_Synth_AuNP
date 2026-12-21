@@ -1,0 +1,334 @@
+{
+ "doi": "10.1039/d1na00455g",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Co-precipitation of iron salts",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "iron",
+     "name": "FeCl3·6H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 200,
+     "mass_mg": 54058,
+     "evidence": "FeCl3·6H2O (54.058 g)"
+    },
+    {
+     "role": "iron",
+     "name": "FeCl2·4H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 100,
+     "mass_mg": 19883,
+     "evidence": "FeCl2·4H2O (19.883 g)"
+    },
+    {
+     "role": "base",
+     "name": "NaOH",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 1120,
+     "mass_mg": 44789,
+     "evidence": "Sodium hydroxide (1.12 mol, 44.789 g)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "cooled to 25 °C"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "stirring velocity of 900 rpm for 30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10,
+     "sd": null,
+     "evidence": "transmission electron microscopy ranges from 5–18 nm with an average value of approx. 10 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 1000,
+     "evidence": "the particles agglomerate to μm-sized units especially at neutral pH"
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "Gold coating via iterative addition of HAuCl4 and hydroxylamine",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 6.5,
+     "concentration_mM": 29,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "6.5 mL HAuCl4 (29 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "NH2OH(HCl)",
+     "volume_mL": 3.75,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3.75 mL NH2OH(HCl) (0.2 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 3,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "sodium citrate (3 mL, 0.1 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "oleate",
+     "volume_mL": 30,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "30.0 mL of oleate (1 g L−1)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PEG4000",
+     "volume_mL": 15,
+     "concentration_mM": null,
+     "concentration_pct_wv": 10,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "15 mL of a PEG4000 (10 g L−1) solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "incubated for 24 h at room temperature"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "stirring for another 30 minutes"
+   },
+   "pH": {
+    "value": 12,
+    "evidence": "adjusted to a pH of 12 with NaOH"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 500,
+     "evidence": "gold-coated particles with a hydrodynamic diameter of around 500 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 590,
+     "evidence": "maximum is reached after 5 and 6 reactions at around 590 nm"
+    }
+   },
+   "post_synthesis_modification": "oleate and PEG coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "Gold coating via iterative addition of HAuCl4 and hydroxylamine",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5.27,
+     "concentration_mM": 29,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5.27 mL HAuCl4 (29 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "NH2OH(HCl)",
+     "volume_mL": 3.75,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3.75 mL NH2OH(HCl) (0.2 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 2,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL sodium citrate (0.1 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "APTES",
+     "volume_mL": 0.625,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 2.7,
+     "mass_mg": 590,
+     "evidence": "0.625 mL of 3-aminopropyltriethoxysilane (APTES) (0.59 g, 2.7 mmol)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirred at 600 rpm"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "stirred for 3 hours"
+   },
+   "pH": {
+    "value": 9.45,
+    "evidence": "achieve a pH of 9.45"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 550,
+     "evidence": "observable band at around 550 nm"
+    }
+   },
+   "post_synthesis_modification": "APTES functionalization"
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "Gold coating via iterative addition of HAuCl4 and hydroxylamine",
+   "uses_seed_from": "S3",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5.27,
+     "concentration_mM": 29,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5.27 mL HAuCl4 (29 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "NH2OH(HCl)",
+     "volume_mL": 3.75,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3.75 mL NH2OH(HCl) (0.2 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 2,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL sodium citrate (0.1 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "oleate",
+     "volume_mL": 30,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "30.0 mL of oleate (1 g L−1)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PEG4000",
+     "volume_mL": 15,
+     "concentration_mM": null,
+     "concentration_pct_wv": 10,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "15 mL of a PEG4000 (10 g L−1) solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "APTES",
+     "volume_mL": 0.625,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 2.7,
+     "mass_mg": 590,
+     "evidence": "0.625 mL of 3-aminopropyltriethoxysilane (APTES) (0.59 g, 2.7 mmol)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "incubated for 24 h at room temperature"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "stirring for another 30 minutes"
+   },
+   "pH": {
+    "value": 12,
+    "evidence": "adjusted to a pH of 12 with NaOH"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 590,
+     "evidence": "maximum is reached after 5 and 6 reactions at around 590 nm"
+    }
+   },
+   "post_synthesis_modification": "oleate, PEG, and APTES coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes multiple synthesis routes for gold-MNP hybrids, including oleate and PEG-stabilized, amine-functionalized, and combined approaches. The gold coating is achieved via iterative addition of HAuCl4 and hydroxylamine. The characterization includes DLS, zeta potential, and UV/Vis measurements. The magnetite nanoparticles are synthesized via co-precipitation and have an average TEM diameter of 10 nm. The hydrodynamic diameters vary depending on the stabilization method. The SPR peaks indicate the formation of gold nanoparticles.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

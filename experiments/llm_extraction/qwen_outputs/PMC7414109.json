@@ -1,0 +1,260 @@
+{
+ "doi": "10.1038/s41598-020-70148-1",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 10,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of 0.010 M of HAuCl4 3H2O was added to 0.39 L of ultrapure water."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 8,
+     "concentration_mM": null,
+     "concentration_pct_wv": 5,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "8.0 mL of 5.0 wt% sodium citrate was introduced to the solution."
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 0.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 5,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.50 mL of 5.0 wt% sodium citrate was added to the solution."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "The solution was stirred and heated to boiling on a hot plate."
+   },
+   "time_min": {
+    "value": 40,
+    "evidence": "the solution was continuously heated for 30 min... the solution was kept heated for an additional 10 min."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 18,
+     "sd": 3,
+     "evidence": "Figure 2b,c,d shows the transmission electron microscopy (TEM) images of citrate-AuNPs with average diameters of 18 ± 3, 40 ± 11 or 80 ± 10 nm (Table 1)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "citrate coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed-mediated growth method",
+   "uses_seed_from": "S3",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 10,
+     "concentration_mM": 100,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.0% (w/v) HAuCl4·3H2O"
+    },
+    {
+     "role": "reducer",
+     "name": "hydroquinone",
+     "volume_mL": 10,
+     "concentration_mM": 30,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of 0.030 M of hydroquinone"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 2.2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2.2 mL of 1.0 wt% sodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "the solution was stirred rapidly at room temperature."
+   },
+   "time_min": {
+    "value": 40,
+    "evidence": "the solution was kept stirred for ~ 40 min."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 40,
+     "sd": 11,
+     "evidence": "Figure 2b,c,d shows the transmission electron microscopy (TEM) images of citrate-AuNPs with average diameters of 18 ± 3, 40 ± 11 or 80 ± 10 nm (Table 1)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "citrate coating"
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed-mediated growth method",
+   "uses_seed_from": "S3",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 10,
+     "concentration_mM": 100,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.0% (w/v) HAuCl4·3H2O"
+    },
+    {
+     "role": "reducer",
+     "name": "hydroquinone",
+     "volume_mL": 10,
+     "concentration_mM": 30,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of 0.030 M of hydroquinone"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 2.2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2.2 mL of 1.0 wt% sodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "the solution was stirred rapidly at room temperature."
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "the growth solution was stirred for 60 min."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 80,
+     "sd": 10,
+     "evidence": "Figure 2b,c,d shows the transmission electron microscopy (TEM) images of citrate-AuNPs with average diameters of 18 ± 3, 40 ± 11 or 80 ± 10 nm (Table 1)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "citrate coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 1.2,
+     "concentration_mM": 10,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.2 mL of 1.0% (w/v) HAuCl4·3H2O"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 3.6,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3.6 mL of 1.0 wt% sodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "The solution was stirred and brought to a rolling boil."
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "the solution was continuously heated for an additional 10 min."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 40,
+     "sd": 11,
+     "evidence": "Figure 2b,c,d shows the transmission electron microscopy (TEM) images of citrate-AuNPs with average diameters of 18 ± 3, 40 ± 11 or 80 ± 10 nm (Table 1)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "citrate coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Multiple sizes of AuNPs were synthesized using different methods. The 40 nm and 80 nm AuNPs were synthesized using a seed-mediated growth method with the same growth solution but different amounts of seed and reaction times. The 18 nm AuNPs were synthesized using the Turkevich method. The 40 nm AuNPs were used as seeds for the 40 nm and 80 nm AuNPs. The post-synthesis modification for all AuNPs was citrate coating. The paper also mentions PAH-AuNPs, but the synthesis of these is not described in detail.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

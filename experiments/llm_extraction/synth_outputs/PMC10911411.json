@@ -1,0 +1,22 @@
+{
+  "doi": "10.1039/d4ra00291a",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other", "route_reason": "green synthesis, snail mucus extract as reducer and capping agent", "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "dried snail-mucus-extract (SME)", "volume_mL": 100, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 150, "evidence": "an amount of 150 mg of dried snail-mucus-extract was dispersed in a volume of 100 mL of MilliQ water"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.75, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "an aliquot of 750 μL of HAuCl4 5 × 10−2 M was added"}
+      ],
+      "temperature_C": {"value": 70, "evidence": "the mixture heated at 70 °C for 90 minutes"},
+      "time_min": {"value": 90, "evidence": "the mixture heated at 70 °C for 90 minutes"},
+      "pH": null,
+      "product": {"shape": "sphere", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 6.7, "evidence": "hydrodynamic diameter of 6.7 ± 1.5 nm and larger nanostructures sized 100.5 ± 10.1 nm"},
+        "zeta_mV": {"value": -21.1, "evidence": "a Z-potential value of −21.1 ± 2.9 mV"},
+        "spr_nm": {"value": 548, "evidence": "typical LSPR absorption bands for Au-nanostructures at 548 nm"}},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "DLS shows two populations (6.7 +/- 1.5 nm and 100.5 +/- 10.1 nm); the first is recorded. Size 5-30 nm is from AFM (sphere-like), not TEM, so not recorded as TEM diameter. 100 mL is the volume of the SME water dispersion."
+}

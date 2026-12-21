@@ -1,0 +1,74 @@
+{
+ "doi": "10.1111/cns.70263",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "classical citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4.0 mL sodium citrate (1% w/v) was added into 100 mL boiling HAuCl4 (0.01% w/v)."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 4.0,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.0,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4.0 mL sodium citrate (1% w/v) was added into 100 mL boiling HAuCl4 (0.01% w/v)."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "The reaction took place for 15 min until solution turned from blue to burgundy red, indicating the formation of GNPs."
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "The reaction took place for 15 min until solution turned from blue to burgundy red, indicating the formation of GNPs."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": null,
+     "evidence": "The average of diameter of GNPs was ~15 nm and increased to ~40 nm after surface modification."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 519,
+     "evidence": "The UV–Vis spectra showed that GNPs had a typical UV absorption peak at 519 nm."
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "CS15",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": "Drug-loading%= (Total drug−free drug)/GNPs or conjugated-GNPs + total drug−free drug×100%",
+   "value": 23.01,
+   "particle_size_nm": 40,
+   "surface_chemistry": "PEG2000-TK-COOH, then CS15 via EDC/NHS",
+   "evidence": "Drug loading of CS15-GNPs was determined to be 23.01% ± 0.29%."
+  }
+ ],
+ "notes": "The synthesis of the CS15 peptide is not a gold nanoparticle synthesis and was omitted. The post-synthesis modification of GNPs with PEG and CS15 is included in the 'post_synthesis_modification' field. The UV-Vis peak shift from 519 nm to 534 nm indicates successful CS15 coating.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

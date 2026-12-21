@@ -1,0 +1,75 @@
+{
+ "doi": "10.1155/2023/3251211",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate-reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 200,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 ml of 1% trisodium citrate dihydrate (Na3C6H5O7∙2H2O) was added to 200 ml of 1 mM HAuCl4∙3H2O"
+    },
+    {
+     "role": "reducer",
+     "name": "Na3C6H5O7·2H2O",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.0,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 ml of 1% trisodium citrate dihydrate (Na3C6H5O7∙2H2O) was added to 200 ml of 1 mM HAuCl4∙3H2O"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "the mixture was boiling for 10 min"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "the mixture was boiling for 10 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 19.45,
+     "sd": 0.5,
+     "evidence": "Results of transmission electron microscopy images showed AuNP-GAL average size at 19.45 ± 0.5 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 521,
+     "evidence": "Figure 2 shows the absorption spectra of AuNPs at ʎmax 521 nm"
+    }
+   },
+   "post_synthesis_modification": "galangin coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "galangin",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 19.45,
+   "surface_chemistry": "electrostatic interaction between cationic amine group of galangin and anionic carboxyl of AuNPs",
+   "evidence": "As a result of the electrostatic interaction between the cationic amine group of galangin and the anionic carboxyl of AuNPs, galangin was successfully loaded onto the NPs"
+  }
+ ],
+ "notes": "The AuNPs-GAL synthesis is a modification of the initial AuNP synthesis, with galangin loaded onto the AuNPs via electrostatic interaction. The TEM diameter of AuNP-GAL is reported as 19.45 ± 0.5 nm. The SPR of AuNPs is at 521 nm, and of AuNPs-GAL at 574 nm, indicating surface modification.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

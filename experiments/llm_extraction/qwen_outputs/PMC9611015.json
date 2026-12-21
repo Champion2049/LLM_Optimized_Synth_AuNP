@@ -1,0 +1,76 @@
+{
+ "doi": "10.3390/pharmaceutics14102147",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "APM (Atmospheric Pressure Plasma) treatment",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Appropriate amount of 10 mM HAuCl4 solution was introduced into the CS/acetic acid aqueous solutions to obtain HAuCl4/CS mixtures with 1% CS and different HAuCl4 concentrations."
+    },
+    {
+     "role": "stabilizer",
+     "name": "Chitosan",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4/CS mixtures with 1% CS and different HAuCl4 concentrations."
+    },
+    {
+     "role": "solvent",
+     "name": "acetic acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 2,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "As-purchased CS (l-CS, m-CS, h-CS) were dissolved in appropriate amount of 2% (v/v) acetic acid under room temperature to make 2 wt% CS aqueous solutions."
+    }
+   ],
+   "temperature_C": {
+    "value": 60,
+    "evidence": "The samples were then oven-dried at 60 °C overnight (until no further weight loss)."
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "The samples were then oven-dried at 60 °C overnight (until no further weight loss)."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12.4,
+     "sd": 3.5,
+     "evidence": "12.4 ± 3.5, and 12.6 ± 2.8 nm, respectively) (Figure 2d)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 30,
+     "evidence": "The AuNPs formed in the bulk solution were negatively charged (zeta potential: ~30 mV, see Figure 4)"
+    },
+    "spr_nm": {
+     "value": 529,
+     "evidence": "For AuNP/m-CS nanocomposite solutions, the concentration of HAuCl4 caused a red shift of the absorption resonant peak from 511 nm (0.1 mM) to 529 nm (2.0 mM)."
+    }
+   },
+   "post_synthesis_modification": "APM treatment"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves APM treatment of HAuCl4/CS mixtures. The paper reports that the HAuCl4 concentration affects AuNP size, morphology, and distribution. The zeta potential of AuNPs is ~30 mV, and the SPR peak shifts with HAuCl4 concentration. The shape is primarily spherical at lower concentrations but becomes anisotropic at higher concentrations. The TEM diameter is reported as 12.4 ± 3.5 nm for m-CS samples.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

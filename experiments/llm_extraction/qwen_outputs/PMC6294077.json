@@ -1,0 +1,182 @@
+{
+ "doi": "10.2147/ijn.s184728",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 0.5,
+     "evidence": "HAuCl4 aqueous solution (0.5 mM, 5 mL)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 200,
+     "evidence": "CTAB (0.2 M, 5 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "evidence": "ice-cold NaBH4 aqueous solution (10 mM, 600 µL)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 1,
+     "evidence": "HAuCl4 (1 mM, 100 mL)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 100,
+     "concentration_mM": 200,
+     "evidence": "CTAB (0.2 M, 100 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "AgNO3",
+     "volume_mL": 5,
+     "concentration_mM": 4,
+     "evidence": "AgNO3 solution (4 mM, 5 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "AA",
+     "volume_mL": 1.45,
+     "concentration_mM": 78.8,
+     "evidence": "AA solution (78.8 mM, 1.45 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 28,
+    "evidence": "Solution A was stored at 28°C for subsequent use."
+   },
+   "time_min": {
+    "value": 140,
+    "evidence": "The mixture was continuously stirred for 4–6 hours allowing it to fully react"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 12,
+     "sd": 2,
+     "evidence": "TEM images confirm the rod shape of GNRs and show an average length of 45±5 nm and diameter of 12±2 nm"
+    },
+    "rod_length_nm": {
+     "value": 45,
+     "sd": 5,
+     "evidence": "TEM images confirm the rod shape of GNRs and show an average length of 45±5 nm and diameter of 12±2 nm"
+    },
+    "spr_nm": {
+     "value": 795,
+     "evidence": "The absorption peak was around 795 and 802 nm for CTAB-GNRs and PEG-GNRs."
+    },
+    "zeta_mV": {
+     "value": 29.2,
+     "evidence": "The zeta potentials of the CTAB-GNRs and PEG-GNRs were 29.2±4.2 and −14.6±0.9 mV"
+    }
+   },
+   "post_synthesis_modification": "CTAB coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "mPEG-SH",
+     "evidence": "mPEG-SH solution was added into the GNR solution."
+    },
+    {
+     "role": "surfactant",
+     "name": "SDS",
+     "concentration_pct_wv": 0.08,
+     "evidence": "CTAB-GNRs were centrifuged and resuspended in an aqueous solution of SDS (0.08%)."
+    }
+   ],
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 12,
+     "sd": 2,
+     "evidence": "TEM images confirm the rod shape of GNRs and show an average length of 45±5 nm and diameter of 12±2 nm"
+    },
+    "rod_length_nm": {
+     "value": 45,
+     "sd": 5,
+     "evidence": "TEM images confirm the rod shape of GNRs and show an average length of 45±5 nm and diameter of 12±2 nm"
+    },
+    "spr_nm": {
+     "value": 802,
+     "evidence": "The absorption peak was around 795 and 802 nm for CTAB-GNRs and PEG-GNRs."
+    },
+    "zeta_mV": {
+     "value": -14.6,
+     "evidence": "The zeta potentials of the CTAB-GNRs and PEG-GNRs were 29.2±4.2 and −14.6±0.9 mV"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "nanoparticle colloidal suspension",
+   "reagents": [
+    {
+     "role": "drug",
+     "name": "PTX",
+     "evidence": "PTX and TPGS (or F127) with the weight ratio of 1:5 were first dissolved in chloroform."
+    },
+    {
+     "role": "stabilizer",
+     "name": "TPGS",
+     "evidence": "PTX and TPGS (or F127) with the weight ratio of 1:5 were first dissolved in chloroform."
+    }
+   ],
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 150,
+     "evidence": "TPGS-PTX NC exhibits a rod shape with a length of ~150–300 nm and a width of about 40 nm."
+    },
+    "rod_length_nm": {
+     "value": 300,
+     "evidence": "TPGS-PTX NC exhibits a rod shape with a length of ~150–300 nm and a width of about 40 nm."
+    },
+    "rod_width_nm": {
+     "value": 40,
+     "evidence": "TPGS-PTX NC exhibits a rod shape with a length of ~150–300 nm and a width of about 40 nm."
+    }
+   }
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "PTX",
+   "carrier_synthesis_id": "S3",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 20,
+   "particle_size_nm": 150,
+   "surface_chemistry": "TPGS",
+   "evidence": "PTX and TPGS (or F127) with the weight ratio of 1:5 were first dissolved in chloroform."
+  }
+ ],
+ "notes": "The GNRs-TPGS-PTX NC-gel system is a combination of multiple components and not a single synthesis. The drug loading is inferred from the weight ratio of PTX to TPGS.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

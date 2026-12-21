@@ -1,0 +1,17 @@
+{"doi":"10.1038/srep04752","syntheses":[
+{"id":"S1","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB/HAuCl4 seed reduced with NaBH4","uses_seed_from":null,"reagents":[
+{"role":"surfactant","name":"CTAB","volume_mL":5,"concentration_mM":200,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"5 ml of CTAB solution (0.2 M)"},
+{"role":"gold","name":"HAuCl4","volume_mL":5,"concentration_mM":0.5,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"5 ml of HAuCl4 (0.0005 M)"},
+{"role":"reducer","name":"NaBH4","volume_mL":0.6,"concentration_mM":10,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"600 μl of NaBH4 (0.01 M)"}],
+"temperature_C":null,"time_min":{"value":2,"evidence":"with stirring for two minutes"},"pH":null,
+"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},"post_synthesis_modification":null},
+{"id":"S2","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"silver-assisted seeded growth in CTAB","uses_seed_from":"S1","reagents":[
+{"role":"surfactant","name":"CTAB","volume_mL":5,"concentration_mM":200,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"5 ml of CTAB (0.2 M) were mixed with 150 μl of silver nitrate solution (0.004 M)"},
+{"role":"shape_director","name":"AgNO3","volume_mL":0.15,"concentration_mM":4,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"150 μl of silver nitrate solution (0.004 M)"},
+{"role":"gold","name":"HAuCl4","volume_mL":5,"concentration_mM":1,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"5 ml of HAuCl4 (0.001 M) were added"},
+{"role":"reducer","name":"ascorbic acid","volume_mL":0.07,"concentration_mM":78.8,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"70 μl of ascorbic acid 0.0788 M"},
+{"role":"seed","name":"seed solution","volume_mL":0.012,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"12 μl of seed solution were added"}],
+"temperature_C":{"value":30,"evidence":"kept at 30°C for 40 minutes"},"time_min":{"value":40,"evidence":"kept at 30°C for 40 minutes"},"pH":null,
+"product":{"shape":"rod","tem_diameter_nm":null,"rod_length_nm":{"value":36,"sd":0.8,"evidence":"length and diameter were approximately 36.00 ± 0.80 nm and 12.00 ± 0.41 nm"},"rod_width_nm":{"value":12,"sd":0.41,"evidence":"length and diameter were approximately 36.00 ± 0.80 nm and 12.00 ± 0.41 nm"},"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":{"value":766,"evidence":"longitudinal plasmon resonances at around 766 nm"}},
+"post_synthesis_modification":"Silver shell about 1.7 nm grown with PVP, AgNO3, ascorbic acid at pH 9"}],
+"drug_loading":[],"notes":"Aspect ratio about 3."}

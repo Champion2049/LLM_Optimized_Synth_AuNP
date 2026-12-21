@@ -1,0 +1,92 @@
+{
+ "doi": "10.3390/pharmaceutics17101283",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Other",
+   "route_reason": "prepared following a previously described method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "aqueous solutions of HAuCl4·3H2O, AgNO3, rosmarinic acid, and L-ascorbic acid were prepared."
+    },
+    {
+     "role": "reducer",
+     "name": "L-ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "aqueous solutions of HAuCl4·3H2O, AgNO3, rosmarinic acid, and L-ascorbic acid were prepared."
+    },
+    {
+     "role": "other",
+     "name": "AgNO3",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "aqueous solutions of HAuCl4·3H2O, AgNO3, rosmarinic acid, and L-ascorbic acid were prepared."
+    },
+    {
+     "role": "stabilizer",
+     "name": "rosmarinic acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "aqueous solutions of HAuCl4·3H2O, AgNO3, rosmarinic acid, and L-ascorbic acid were prepared."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "under magnetic stirring (800 rpm)"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "After 15 min, the synthesis was complete"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 118.2,
+     "evidence": "The AuNPs presented a mean size of 118.2 ± 7.1 nm"
+    },
+    "zeta_mV": {
+     "value": -32,
+     "evidence": "the zeta potential was −32 mV (t = 0)"
+    },
+    "spr_nm": {
+     "value": 808,
+     "evidence": "the absorbance at 808 nm was determined."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis is cited from a previous method. The size is reported as hydrodynamic (DLS), and the shape is not explicitly stated. The zeta potential and absorbance at 808 nm are included as reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

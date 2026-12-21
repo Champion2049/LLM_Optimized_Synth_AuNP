@@ -1,0 +1,223 @@
+{
+ "doi": "10.1016/j.heliyon.2024.e26662",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "text says 'Turkevich method'",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Chloroauric acid (HAuCl4), trisodium citrate (TSC), aniline, and graphite powder were acquired from Merck and used as received without any purification."
+    },
+    {
+     "role": "reducer",
+     "name": "TSC",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Chloroauric acid (HAuCl4), trisodium citrate (TSC), aniline, and graphite powder were acquired from Merck and used as received without any purification."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "Au NPs display plasmonic absorption at approximately 520 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "NaBH4 used as reducing and stabilizing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "AgNO3",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Silver nanoparticles were synthesized using chemical reduction of AgNO3 with NaBH4 as reducing and stabilizing agent"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Silver nanoparticles were synthesized using chemical reduction of AgNO3 with NaBH4 as reducing and stabilizing agent"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Au NPs solution added to CTAB solution",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 4,
+     "concentration_mM": 15,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "CTAB powder was dissolved in deionized (DI) water (15 mM) and stirred for 6 h, so that no bubbles were left."
+    },
+    {
+     "role": "gold",
+     "name": "Au NPs",
+     "volume_mL": 4,
+     "concentration_mM": 0.001,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 mL of Au NPs solution (10−13 M) was added to 4 mL of prepared CTAB solution"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "4 mL of Au NPs solution (10−13 M) was added to 4 mL of prepared CTAB solution and stirred for 30 min until micelles were formed on the outer layer of nanoparticles."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "GO coating"
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Ag NPs solution added to CTAB solution",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 4,
+     "concentration_mM": 15,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "CTAB powder was dissolved in deionized (DI) water (15 mM) and stirred for 6 h, so that no bubbles were left."
+    },
+    {
+     "role": "silver",
+     "name": "Ag NPs",
+     "volume_mL": 4,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 mL of Au NPs solution (10−13 M) was added to 4 mL of prepared CTAB solution and stirred for 30 min until micelles were formed on the outer layer of nanoparticles."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "4 mL of Au NPs solution (10−13 M) was added to 4 mL of prepared CTAB solution and stirred for 30 min until micelles were formed on the outer layer of nanoparticles."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "GO coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes multiple nanocomposite syntheses involving Au@GO/PANI, Ag@GO/PANI, and AuAg@GO/PANI, but no drug loading data was reported. The synthesis of Au@GO and Ag@GO is described as a core/shell structure with CTAB and GO. The Au and Ag NPs are synthesized separately and then used in the core/shell structure. The paper does not provide specific size measurements for the Au or Ag NPs, only general descriptions.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,102 @@
+{
+ "doi": "10.1039/d2ra03863c",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "urea and chloroauric acid with calcination",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "add 1 mL chloroauric acid"
+    },
+    {
+     "role": "reducer",
+     "name": "urea",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 200,
+     "evidence": "0.2 g urea was dissolved in 10 mL of deionized water"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "stir at 100 °C for 5 min"
+   },
+   "time_min": {
+    "value": 17,
+    "evidence": "reflux for 12 min and stir for 5 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 80,
+     "sd": null,
+     "evidence": "gold–urea complex with uniform size of 80 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "calcination of gold-urea complex",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "Au",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Au nanospheres with porous structure were obtained"
+    }
+   ],
+   "temperature_C": {
+    "value": 180,
+    "evidence": "when the gold–urea complex was burned at 180 °C"
+   },
+   "time_min": {
+    "value": 7,
+    "evidence": "Put in the oven at 180 °C for 7 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 8,
+     "sd": null,
+     "evidence": "many nanoparticles with average size of 8 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves two steps: first forming a gold-urea complex (S1), then calcining it to form porous Au nanospheres (S2). The TEM diameter of the final product is 8 nm, but the overall structure is a porous nanosphere. The paper does not report drug loading or zeta potential.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,191 @@
+{
+ "doi": "10.1186/s12951-020-00611-8",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "surfactant-free emulsion method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 100,
+     "evidence": "1 mL of gold (III) chloride solution (0.1 M) was added to construct a polyaniline (PANI)-Au hybrid nanoparticle under emulsification for 30 min with ultrasonication."
+    },
+    {
+     "role": "reducer",
+     "name": "aniline",
+     "volume_mL": 0.182,
+     "evidence": "Aniline monomer (0.182 mL, 2 mmol) was dispersed in 20 mL of deionized water."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "under emulsification for 30 min with ultrasonication."
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "under emulsification for 30 min with ultrasonication."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 150,
+     "evidence": "TEM images of synthesized PoGNP exhibited rough surfaces with 6 nm-sized nanosphere bundles, composing 150 nm sized spherical structure"
+    },
+    "hydrodynamic_nm": {
+     "value": 154.24,
+     "evidence": "Cumulative size of PoGNP, AgNP, and sGNP was 154.24 ± 37.05 nm, 140.23 ± 25.10 nm and 20.52 ± 4.49 nm, respectively"
+    },
+    "zeta_mV": {
+     "value": -3.5133,
+     "evidence": "Zeta potential of the formulated PoGNP was rather neutral charge (− 3.5133 ± 1.1548 mV), compared to sGNP (− 12.4733 ± 1.1243 mV) and AgNP (− 25.6167 ± 0.9810 mV)."
+    }
+   },
+   "post_synthesis_modification": "PANI etched by NMP"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 100,
+     "evidence": "1 mL of gold (III) chloride solution (0.1 M) was injected into the sodium citrate solution."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 100,
+     "concentration_mM": 5,
+     "evidence": "100 mL of sodium citrate solution (5 mM) was heated to 95 °C with vigorous stirring."
+    }
+   ],
+   "temperature_C": {
+    "value": 95,
+    "evidence": "100 mL of sodium citrate solution (5 mM) was heated to 95 °C with vigorous stirring."
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "After 30 min, a wine-colored GNP seed solution was obtained."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20.52,
+     "evidence": "Cumulative size of PoGNP, AgNP, and sGNP was 154.24 ± 37.05 nm, 140.23 ± 25.10 nm and 20.52 ± 4.49 nm, respectively"
+    },
+    "zeta_mV": {
+     "value": -12.4733,
+     "evidence": "Zeta potential of the formulated PoGNP was rather neutral charge (− 3.5133 ± 1.1548 mV), compared to sGNP (− 12.4733 ± 1.1243 mV) and AgNP (− 25.6167 ± 0.9810 mV)."
+    }
+   }
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.1,
+     "concentration_mM": 25,
+     "evidence": "100 μL of gold (III) chloride solution (25 mM) was added to GNP seed solution (0.8 μM) to give a final volume of 10 mL."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 0.022,
+     "concentration_mM": 30,
+     "evidence": "22 μL of sodium citrate solution (30 mM) was injected into the seed solution mixture, following the addition of 100 μL of hydroquinone solution (30 mM)."
+    },
+    {
+     "role": "stabilizer",
+     "name": "PVP",
+     "concentration_mg/mL": 0.002,
+     "evidence": "PVP solution (2 μg/mL) was added to prevent the aggregation of nanoparticles, followed by centrifugation at 10,000 rpm for 10 min."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The mixture was kept at room temperature (RT) for 24 h."
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "The mixture was kept at room temperature (RT) for 24 h."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20.52,
+     "evidence": "Cumulative size of PoGNP, AgNP, and sGNP was 154.24 ± 37.05 nm, 140.23 ± 25.10 nm and 20.52 ± 4.49 nm, respectively"
+    },
+    "zeta_mV": {
+     "value": -12.4733,
+     "evidence": "Zeta potential of the formulated PoGNP was rather neutral charge (− 3.5133 ± 1.1548 mV), compared to sGNP (− 12.4733 ± 1.1243 mV) and AgNP (− 25.6167 ± 0.9810 mV)."
+    }
+   }
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "AgNO3",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "evidence": "1 mL of silver (I) nitrate solution (25 mM) was quickly injected and reacted for 1 h at 95 °C."
+    },
+    {
+     "role": "reducer",
+     "name": "tannic acid",
+     "mass_mg": 42,
+     "evidence": "Tannic acid (42 mg, 0.025 mmol) and sodium citrate (150 mg, 0.5 mmol) were dissolved in 100 mL of deionized water, and the solution was heated to 95 °C with vigorous stirring."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "mass_mg": 150,
+     "evidence": "Tannic acid (42 mg, 0.025 mmol) and sodium citrate (150 mg, 0.5 mmol) were dissolved in 100 mL of deionized water, and the solution was heated to 95 °C with vigorous stirring."
+    }
+   ],
+   "temperature_C": {
+    "value": 95,
+    "evidence": "Tannic acid (42 mg, 0.025 mmol) and sodium citrate (150 mg, 0.5 mmol) were dissolved in 100 mL of deionized water, and the solution was heated to 95 °C with vigorous stirring."
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "reacted for 1 h at 95 °C."
+   },
+   "product": {
+    "shape": "sphere",
+    "hydrodynamic_nm": {
+     "value": 140.23,
+     "evidence": "Cumulative size of PoGNP, AgNP, and sGNP was 154.24 ± 37.05 nm, 140.23 ± 25.10 nm and 20.52 ± 4.49 nm, respectively"
+    },
+    "zeta_mV": {
+     "value": -25.6167,
+     "evidence": "Zeta potential of the formulated PoGNP was rather neutral charge (− 3.5133 ± 1.1548 mV), compared to sGNP (− 12.4733 ± 1.1243 mV) and AgNP (− 25.6167 ± 0.9810 mV)."
+    }
+   }
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Multiple syntheses for PoGNP, sGNP, and AgNP. PoGNP is a porous gold nanoparticle made via a surfactant-free emulsion method. sGNP is a non-porous gold nanoparticle made via seed-mediated growth method. AgNP is made via citrate reduction method. The paper also mentions a seed-mediated growth method for sGNP, which is a separate synthesis (S3) using the seed from S2.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

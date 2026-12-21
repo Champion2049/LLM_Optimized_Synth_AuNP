@@ -1,0 +1,135 @@
+{
+ "doi": "10.3390/ma7085554",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "trisodiumcitrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 38.8 mM trisodium citrate was added into 50 mL of 1 mM HAuCl4 boiling solution"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 5,
+     "concentration_mM": 38800,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 38.8 mM trisodium citrate was added into 50 mL of 1 mM HAuCl4 boiling solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "the resulting solution was then kept continuously boiling for 30 min until a red solution was obtained"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "the resulting solution was then kept continuously boiling for 30 min until a red solution was obtained"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12.8,
+     "sd": null,
+     "evidence": "Note that the size of the AuNPs measured by the zetasizer was larger than that obtained by TEM (12.8 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 22.1,
+     "evidence": "the z-average size of the Fc–MBA–AuNPs measured by a zetasizer was 26.7 nm, which is larger than that of bare AuNPs (22.1 nm)"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "the Fc–MBA–AuNPs suspension displayed a characteristic UV/Vis absorption spectrum with a plasmon band at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "Fc-P and MBA ligand exchange"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "ligand exchange on pre-synthesized AuNPs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "TCEP",
+     "volume_mL": 2,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "mixing 1 mL of the as-prepared AuNPs suspension with 1 mL of the PBS solution containing 50 µM TCEP and 5 µM Fc-P"
+    },
+    {
+     "role": "other",
+     "name": "Fc-P",
+     "volume_mL": 2,
+     "concentration_mM": 5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "mixing 1 mL of the as-prepared AuNPs suspension with 1 mL of the PBS solution containing 50 µM TCEP and 5 µM Fc-P"
+    },
+    {
+     "role": "stabilizer",
+     "name": "MBA",
+     "volume_mL": 0.02,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 µL of MBA at the concentration of 0.5 mM was added into the AuNPs suspension"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "Modification of AuNPs through the ligand-exchange reaction was performed at room temperature"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "After stirring overnight, 20 µL of MBA at the concentration of 0.5 mM was added into the AuNPs suspension. After reaction for 2 h again"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12.8,
+     "sd": null,
+     "evidence": "Note that the size of the AuNPs measured by the zetasizer was larger than that obtained by TEM (12.8 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 26.7,
+     "evidence": "the z-average size of the Fc–MBA–AuNPs measured by a zetasizer was 26.7 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "the Fc–MBA–AuNPs suspension displayed a characteristic UV/Vis absorption spectrum with a plasmon band at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "Fc-P and MBA ligand exchange"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes a synthesis of AuNPs using the trisodium citrate reduction method (Citrate-NaBH4 route) and a subsequent ligand exchange modification. The AuNPs were characterized by TEM, DLS, and UV/Vis. The z-average size of the AuNPs was larger than the TEM size. The Fc–MBA–AuNPs were stable and monodisperse. The paper does not report drug loading or encapsulation efficiency.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

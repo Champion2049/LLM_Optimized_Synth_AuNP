@@ -1,0 +1,42 @@
+{
+  "doi": "10.1016/j.heliyon.2023.e15977",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich", "route_reason": "citrate reduction of HAuCl4 at 100 C (Bastus seeds)", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "adding 1 mL of HAuCl4 (25 mM) into 150 mL of trisodium citrate (2.2 mM) at 100 °C"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 150, "concentration_mM": 2.2, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "adding 1 mL of HAuCl4 (25 mM) into 150 mL of trisodium citrate (2.2 mM) at 100 °C"}
+      ],
+      "temperature_C": {"value": 100, "evidence": "adding 1 mL of HAuCl4 (25 mM) into 150 mL of trisodium citrate (2.2 mM) at 100 °C"},
+      "time_min": null, "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Seed-Mediated (spheres)", "route_reason": "sequential citrate/HAuCl4 seeded growth at 90 C", "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 1, "concentration_mM": 60, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "successive additions of 1 mL of trisodium citrate (60 mM) and 1 mL of HAuCl4 (25 mM)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "successive additions of 1 mL of trisodium citrate (60 mM) and 1 mL of HAuCl4 (25 mM)"}
+      ],
+      "temperature_C": {"value": 90, "evidence": "the mixture is cooled down to 90 °C and growing of the seeds is achieved"},
+      "time_min": null, "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3", "source": "described", "route": "Seed-Mediated (spheres)", "route_reason": "tannic acid/citrate seeds with sequential growth (Piella)", "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "tannic acid", "volume_mL": 0.1, "concentration_mM": 2.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.1 mL of tannic acid (2.5 mM) and 1 mL of K2CO3 (150 mM) are added into 150 mL of sodium citrate (2.2 mM) at 70 °C"},
+        {"role": "pH", "name": "K2CO3", "volume_mL": 1, "concentration_mM": 150, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.1 mL of tannic acid (2.5 mM) and 1 mL of K2CO3 (150 mM) are added into 150 mL of sodium citrate (2.2 mM) at 70 °C"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 150, "concentration_mM": 2.2, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.1 mL of tannic acid (2.5 mM) and 1 mL of K2CO3 (150 mM) are added into 150 mL of sodium citrate (2.2 mM) at 70 °C"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "The gold seeds solution is achieved by adding 1 mL of HAuCl4 (25 mM)"}
+      ],
+      "temperature_C": {"value": 70, "evidence": "0.1 mL of tannic acid (2.5 mM) and 1 mL of K2CO3 (150 mM) are added into 150 mL of sodium citrate (2.2 mM) at 70 °C"},
+      "time_min": null, "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Input text is truncated; no gold particle sizes given in the excerpt. Gold seeding/growth on amine-silica not recorded as separate recipes (reagent amounts not stated for seeding)."
+}

@@ -1,0 +1,31 @@
+{
+  "doi": "10.3390/bios15120765",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "boiling HAuCl4 reduced with sodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1.0, "concentration_pct_wv": 1, "evidence": "1.0 mL of 1% HAuCl4 solution was added to 97.25 mL of deionized water"},
+        {"role": "solvent", "name": "deionized water", "volume_mL": 97.25, "evidence": "1.0 mL of 1% HAuCl4 solution was added to 97.25 mL of deionized water"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 1.75, "concentration_pct_wv": 1, "evidence": "1.75 mL of 1% sodium citrate solution was added"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "heated to boiling. After that, 1.75 mL of 1% sodium citrate solution was added and stirred while boiling for another 20 min"},
+      "time_min": {"value": 20, "evidence": "stirred while boiling for another 20 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 26.7, "sd": 3.6, "evidence": "According to TEM, the AuNPs’ diameters were 26.7 ± 3.6 nm"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 32.7, "evidence": "the AuNPs hydrodynamic diameter was 32.7 nm with a Pdi of 0.192"},
+        "zeta_mV": null,
+        "spr_nm": {"value": 523, "evidence": "the absorption maximum was observed at a wavelength of 523 nm"}
+      },
+      "post_synthesis_modification": "Conjugation with goat anti-rabbit immunoglobulins (GARI) and BSA blocking"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Antibody conjugation is a modification, not a new synthesis."
+}

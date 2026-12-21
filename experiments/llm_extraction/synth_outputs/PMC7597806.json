@@ -1,0 +1,93 @@
+{
+ "doi": "10.1093/rb/rbaa033",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "CTAB/AgNO3/ascorbic acid with NaBH4 then UV irradiation",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 15,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "15 ml aliquot of HAuCl4 5 × 10−4 M was heated"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 15,
+     "concentration_mM": 500,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the same volume of a CTAB solution of 5 × 10−1 M, under the previous conditions, was added"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 1,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 ml of a silver nitrate solution (1 × 10−1 M) was added"
+    },
+    {
+     "role": "reducer",
+     "name": "L-ascorbic acid",
+     "volume_mL": 1,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a volume of 1 ml of an l-ascorbic acid solution (1.0 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.01,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 µl of freshly prepared aqueous solution of sodium borohydride solution (1 × 10−2 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 75,
+    "evidence": "in a flask at 75°C and, under stirring"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": {
+     "value": 15,
+     "sd": 5,
+     "evidence": "mean value of 4 ± 2 nm and length of 15 ± 5 nm was found for the Au NRs"
+    },
+    "rod_width_nm": {
+     "value": 4,
+     "sd": 2,
+     "evidence": "mean value of 4 ± 2 nm and length of 15 ± 5 nm was found for the Au NRs"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 530,
+     "evidence": "plasmon absorption band centered at 530 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Stages: 10 min, AgNO3, ascorbic acid, NaBH4, 30 min stirring in dark, then 5 min UV irradiation; time null. Pd and iron oxide NPs ignored."
+}

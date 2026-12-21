@@ -1,0 +1,69 @@
+{
+ "doi": "10.3390/molecules29050923",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated biosynthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 250,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "used to produce 10 millimolar (mM) of 250 mL of HAuCI4 solution."
+    },
+    {
+     "role": "reducer",
+     "name": "Cucurbita moschata peel extract",
+     "volume_mL": 750,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The 250 mL HAuCI4.3H2O solution was mixed with 750 mL of plant extract (1:3 ratio)."
+    }
+   ],
+   "temperature_C": {
+    "value": 50,
+    "evidence": "The solution was mixed for 15 min at 50 °C using a magnetic heater at a rotation rate of 750 rpm."
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "The solution was mixed for 15 min at 50 °C using a magnetic heater at a rotation rate of 750 rpm."
+   },
+   "pH": {
+    "value": 7.8,
+    "evidence": "the optimum pH value was set at 7.8."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 18.1,
+     "sd": null,
+     "evidence": "The biogenic AuNPs in Figure 7a were shown to be stable in the predominant spherical and cubic morphologies, averaging 18.10 nm in size (Figure 7b)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -19.7,
+     "evidence": "The surface charge of the biosynthesized AuNPs was −19.7 mV."
+    },
+    "spr_nm": {
+     "value": 555.0,
+     "evidence": "maximum absorption bands at 555.0 nm wavelengths"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AFM analysis mentions an average particle size of 40–60 nm, but the TEM analysis gives a more precise average of 18.1 nm. The 18.1 nm value is used for 'tem_diameter_nm' as it is the most specific and directly measured. The AFM size is not used as it is a range and not directly tied to a specific measurement.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,113 @@
+{
+ "doi": "10.1021/ac500478g",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "commercial",
+   "route": null,
+   "route_reason": null,
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "AuNP seeds",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Gold nanoparticles (AuNPs, 83 nM) with a diameter of 5 nm were purchased from TED PELLA, Inc."
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5,
+     "sd": null,
+     "evidence": "Gold nanoparticles (AuNPs, 83 nM) with a diameter of 5 nm were purchased from TED PELLA, Inc."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Enzyme-catalyzed growth of AuNP seeds using H2O2",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "AuCl4–",
+     "volume_mL": null,
+     "concentration_mM": 0.6,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "To the resulted H2O2 solutions was then added 0.6 mM HAuCl4."
+    },
+    {
+     "role": "reducer",
+     "name": "H2O2",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "H2O2 can react with AuCl4– in the presence of 5 nm AuNP seeds and thus causes the enlargement of AuNPs"
+    },
+    {
+     "role": "gold",
+     "name": "AuNP seeds",
+     "volume_mL": null,
+     "concentration_mM": 8.3,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Finally, 8.3 nM AuNP seeds (5 nm in diameter) were added into each solution."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": "The mixtures were incubated at ambient temperature for 20 min."
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "The mixtures were incubated at ambient temperature for 20 min."
+   },
+   "pH": {
+    "value": 5.0,
+    "evidence": "glucose (5 mM) in pH 5.0 citrate–Na2HPO4 buffered solutions"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 24.5,
+     "sd": 12.2,
+     "evidence": "The AuNPs became spherical with relatively narrow size distribution (24.5 ± 12.2 nm)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 530,
+     "evidence": "The absorbance at around 530 nm is intensified with an increased amount of H2O2."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AuNP seeds are commercial. The growth step uses H2O2 as a reducing agent and AuCl4– as a gold source. The growth process is enzyme-catalyzed and leads to red coloration. The size of the final AuNPs varies with H2O2 concentration.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,27 @@
+{
+  "doi": "10.1021/acs.energyfuels.5c01537",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other",
+      "route_reason": "HAuCl4 reduced by sodium triethylborohydride within swollen PPO polymer in THF",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.508, "mass_mg": 200, "evidence": "HAuCl4·3H2O (0.200 g; 5.08 × 10–4 mol) was added at room temperature"},
+        {"role": "stabilizer", "name": "poly(2,6-dimethyl-1,4-phenylene oxide) (PPO)", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 4900, "evidence": "finely ground PPO (4.90 g) and anhydrous THF (800 mL)"},
+        {"role": "solvent", "name": "anhydrous THF", "volume_mL": 800, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "finely ground PPO (4.90 g) and anhydrous THF (800 mL)"},
+        {"role": "reducer", "name": "sodium triethylborohydride", "volume_mL": 4.1, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "sodium triethylborohydride (4.1 mL, 1 M) in THF was then introduced at room temperature"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Particle size reported only as ranges (4-6 nm by WAXD/TEM, most particles 3-6 nm), so no single TEM value. Text describes both spherical particles below 4 nm and cubic morphology, so shape left null. Catalyst has 2 wt% gold on PPO. Polymer swelled at THF reflux 1 h before gold addition."
+}

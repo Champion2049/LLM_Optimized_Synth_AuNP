@@ -1,0 +1,72 @@
+{
+ "doi": "10.1021/acsomega.6c05196",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "anodization of gold foil in citric acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "polycrystalline Au foil",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A polycrystalline Au foil (Nilaco, Japan, 0.05 mm thick, 99.95% purity) was cut to a size of 10 mm × 10 mm"
+    },
+    {
+     "role": "solvent",
+     "name": "citric acid",
+     "volume_mL": null,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A 1.0 mol L–1 aqueous citric acid solution was used as the electrolyte."
+    }
+   ],
+   "temperature_C": {
+    "value": 0,
+    "evidence": "The electrolyte temperature was maintained at 0 °C using a water bath with a thermostatic controller"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 22,
+     "sd": 5,
+     "evidence": "The mean diameter was 22 ± 5 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 30,
+     "evidence": "The average hydrodynamic diameter of the colloidal gold remained at ∼30 nm."
+    },
+    "zeta_mV": {
+     "value": -24,
+     "evidence": "the measured ζ-potential was approximately −24 mV"
+    },
+    "spr_nm": {
+     "value": 523,
+     "evidence": "A distinct peak at ∼523 nm attributable to the LSPR of Au NPs appeared after 3 days of immersion"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves anodization of gold foil in citric acid, followed by immersion in water to form Au NPs. The particle size was measured by TEM and DLS. The zeta potential was measured after adding KCl. The method is described as environmentally friendly and does not use HAuCl4 or strong reductants.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

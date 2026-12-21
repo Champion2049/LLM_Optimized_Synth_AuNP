@@ -1,0 +1,71 @@
+{
+ "doi": "10.3390/pharmaceutics12111029",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "reduction in chitosan solution",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 20,
+     "evidence": "20 mg/L of the gold solution was carefully added"
+    },
+    {
+     "role": "reducer",
+     "name": "chitosan",
+     "volume_mL": 30,
+     "concentration_mM": null,
+     "concentration_pct_wv": 2,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2% (w/v) chitosan solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 85,
+    "evidence": "PVA (15% w/v) was dissolved in double-distilled water at 85 °C"
+   },
+   "time_min": {
+    "value": 480,
+    "evidence": "After 8 h, a gold nanoparticle was formed"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 7.5,
+     "sd": 2.5,
+     "evidence": "the mean diameter of reduced gold between 5–10 nm with spherical monodisperse nature"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "moxifloxacin",
+   "carrier_synthesis_id": null,
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 200,
+   "surface_chemistry": null,
+   "evidence": "the average hydrodynamic size varied between 200 ± 26 to 389 ± 43 nm"
+  }
+ ],
+ "notes": "The synthesis of gold nanoparticles is described as being formed in a chitosan solution. The particle size is derived from TEM analysis. Drug loading is mentioned in the context of nanofibers but no specific value is given for moxifloxacin loading.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

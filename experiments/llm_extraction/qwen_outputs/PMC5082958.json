@@ -1,0 +1,84 @@
+{
+ "doi": "10.1371/journal.pone.0165419",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "uses aqueous extract of Plectranthus saccatus as reducing and capping agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Gold nanoparticles were produced based on the addition of an aqueous extract of Plectranthus saccatus (10 mg/ mL) as the main reducing and capping agent"
+    },
+    {
+     "role": "reducer",
+     "name": "aqueous extract of Plectranthus saccatus",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 10,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "aqueous extract of Plectranthus saccatus (10 mg/ mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": null,
+     "evidence": null
+    }
+   },
+   "post_synthesis_modification": "HAOA coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "EGF",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": null,
+   "surface_chemistry": "HAOA-coated",
+   "evidence": "EGF-conjugated HAOA-coated gold nanoparticles"
+  }
+ ],
+ "notes": "The synthesis of gold nanoparticles is described as using an aqueous extract of Plectranthus saccatus as the reducing and capping agent. The paper does not provide specific size measurements for the gold nanoparticles. The EGF is conjugated to the HAOA-coated gold nanoparticles, but no specific loading efficiency or content is provided.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

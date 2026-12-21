@@ -1,0 +1,156 @@
+{
+ "doi": "10.3390/nano10040688",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 mL of 1 mM aqueous solution of HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 1.65,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the proper amount of (0.1 M, 1.65 mL) trisodium citrate solution"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "heated to boiling under vigorous stirring"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 18,
+     "sd": null,
+     "evidence": "TEM images of bare AuNPs indicated an efficient synthesis of spherical metallic nanoparticles with an average size of 18 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 521,
+     "evidence": "AuNPs showed sharp absorption maxima at 521 nm"
+    }
+   },
+   "post_synthesis_modification": "PDOP coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "oxidative polymerization of dopamine",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "dopamine",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.2,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a thin conformal PDOP layer was coated onto the core surface with an oxidative polymerization of dopamine (2 mg/mL)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 180,
+    "evidence": "for different reaction times (30, 60, and 180 min)"
+   },
+   "pH": {
+    "value": 10.5,
+    "evidence": "in Tris buffer for different reaction times (30, 60, and 180 min) (pH: 10.5)"
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "AgNP coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "reduction of silver ions using PDOP layer",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "AgNO3",
+     "volume_mL": null,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AuNP@PDOP nanoparticles were immersed into the silver nitrate solution (10 mM AgNO3)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 60,
+    "evidence": "for different reduction times (30, and 60 min)"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "methylene blue",
+   "carrier_synthesis_id": "S3",
+   "metric": "other",
+   "definition_given": null,
+   "value": 1e-05,
+   "particle_size_nm": null,
+   "surface_chemistry": null,
+   "evidence": "900 µL of nanoparticle suspension and 100 µL of stock MB solution (1 × 10−4 M) were mixed to obtain the suspension in a desired MB final concentration (1 × 10−5 M)"
+  }
+ ],
+ "notes": "The PDOP layer thickness and silver shell thickness vary with polymerization and reduction times. The SERS performance is optimized at 30 min PDOP deposition time. The silver shell thickness ranges from 7 ± 3 to 12 ± 5 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

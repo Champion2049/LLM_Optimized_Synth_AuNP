@@ -1,0 +1,31 @@
+{
+  "doi": "10.1038/s41598-026-35246-6",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "poly(A) DNA-templated one-pot reduction of HAuCl4 by HEPES",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "solvent", "name": "HEPES buffer", "volume_mL": 0.02, "concentration_mM": 5, "evidence": "20 µL of HEPES buffer (5 mM, pH 7.4)"},
+        {"role": "stabilizer", "name": "Poly(A)20 oligonucleotide", "volume_mL": 0.0005, "evidence": "0.5 µL of oligonucleotide sequences (100 µM)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.0015, "concentration_mM": 50, "evidence": "1.5 µL of HAuCl4 (50 mM) was added to this mixture"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": {"value": 7.4, "evidence": "20 µL of HEPES buffer (5 mM, pH 7.4)"},
+      "product": {
+        "shape": "other",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": {"value": -22, "evidence": "zeta potential of -22 mV"},
+        "spr_nm": {"value": 530, "evidence": "visible range at about 530 nm"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Reaction at room temperature; solution turns reddish-violet after about 5 min (onset, not a reaction time). Product is a mixture of anisotropic AuNPs and ultrasmall AuNCs; hydrodynamic range 30-60 nm was not recorded as a single value. TEM sizes are only in figures."
+}

@@ -1,0 +1,111 @@
+{
+ "doi": "10.1038/srep44358",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1.1,
+     "concentration_mM": 17.3,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A 1.1 ml aliquote of a 1.73 × 10−2 M HAuCl4 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate 2-hydrate",
+     "volume_mL": 0.3,
+     "concentration_mM": 720,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "300 μl of 72 mg/ml trisodium citrate 2-hydrate"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "brought to boil on a Bunsen burner"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "boiling was continued for another 30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 19,
+     "sd": 2,
+     "evidence": "The diameter of the cit@AuNPs obtained was determined to be 19 ± 2 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 524,
+     "evidence": "For 20 nm sized monodispersed AuNPs, the SPR phenomenon causes the absorption of light at about 524 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "DNA and TOEG6 functionalization of AuNPs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "TOEG6",
+     "volume_mL": 0.015,
+     "concentration_mM": 300,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "15.0 μL of 300.0 μM (1-mercaptoundec-11-yl)hexa(ethylene glycol)"
+    },
+    {
+     "role": "pH",
+     "name": "citrate-HCl buffer",
+     "volume_mL": 1.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "pH of the mixture was subsequently adjusted to 4.3 by the addition of 1.5 ml of 0.1 M citrate-HCl buffer at pH 4.3"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": 4.3,
+    "evidence": "pH of the mixture was subsequently adjusted to 4.3"
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "DNA/TOEG6 coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the preparation of DNA-functionalized AuNPs and their use in a helicase activity assay. The SPR peak at 524 nm is associated with the citrate-stabilized AuNPs. The DNA/TOEG6@AuNP synthesis is a post-synthesis modification of the citrate-stabilized AuNPs.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

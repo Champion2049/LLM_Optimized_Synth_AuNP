@@ -1,0 +1,35 @@
+{
+  "doi": "10.1038/srep06808",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Polyol",
+      "route_reason": "ethylene glycol at 200 °C with PDDA, one-pot Au@Ag rods",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.05, "concentration_mM": 500, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.05 ml of 0.5 M HAuCl4 aqueous solution"},
+        {"role": "other", "name": "AgNO3", "volume_mL": 0.5, "concentration_mM": 500, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.5 ml of 0.5 M AgNO3 aqueous solution"},
+        {"role": "solvent", "name": "ethylene glycol", "volume_mL": 49, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "were added to 49 ml of ethylene glycol (EG) solution in a brown glass vial"}
+      ],
+      "temperature_C": {"value": 200, "evidence": "then incubated at 200°C for 72 h in an oil bath"},
+      "time_min": {"value": 4320, "evidence": "then incubated at 200°C for 72 h in an oil bath"},
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 220, "sd": null, "evidence": "with the average length of 220 nm and width of 70 nm from the transmission electron microscopy (TEM) image"},
+        "rod_width_nm": {"value": 70, "sd": null, "evidence": "with the average length of 220 nm and width of 70 nm from the transmission electron microscopy (TEM) image"},
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 803, "evidence": "two strong optical absorption peaks locating at 401 and 803 nm"}
+      },
+      "post_synthesis_modification": "layer-by-layer PDDA/PSS/R6G/pVIII protein coating"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "PDDA amount given as '1.2 ml of 1.25 mmol PDDA' (ambiguous), so not recorded. Au@Ag heterogeneous nanorods; spr is the longitudinal peak (the other peak is 401 nm). Zeta potentials reported belong to coated rods, omitted."
+}

@@ -1,0 +1,33 @@
+{
+  "doi": "10.3390/ijms21041282",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "green synthesis, Cudrania tricuspidata root extract reduces HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "an aqueous solution consisting of 1 mM HAuCl4 was mixed with the CTR extract (4 mg/mL)"},
+        {"role": "reducer", "name": "Cudrania tricuspidata root extract", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "an aqueous solution consisting of 1 mM HAuCl4 was mixed with the CTR extract (4 mg/mL)"}
+      ],
+      "temperature_C": {"value": 25, "evidence": "The mixture was rigorously stirred and kept at 25 °C for 15 min."},
+      "time_min": {"value": 15, "evidence": "The mixture was rigorously stirred and kept at 25 °C for 15 min."},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 23.3, "sd": 3.7, "evidence": "the CTR-GNPs were found to be an average diameter size of 23.3 ± 3.7 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 89, "sd": 5.21, "evidence": "were 89 ± 5.21 nm, −26.93 ± 1.41 mV"},
+        "zeta_mV": {"value": -26.93, "sd": 1.41, "evidence": "were 89 ± 5.21 nm, −26.93 ± 1.41 mV"},
+        "spr_nm": {"value": 520, "evidence": "the absorption peak (λmax) seen at 520 nm as a result of surface plasmon resonance"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Extract volume not stated. Stem, leaf and fruit extract GNPs have only DLS values and no recipe differences, not recorded."
+}

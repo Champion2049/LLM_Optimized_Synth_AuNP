@@ -1,0 +1,52 @@
+{
+  "doi": "10.1021/acsnano.9b08752",
+  "syntheses": [
+    {
+      "id": "S1", "source": "cited", "route": "Turkevich", "route_reason": "stated as standard Turkevich method",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": "sphere",
+        "tem_diameter_nm": {"value": 14.8, "sd": 0.9, "evidence": "The average diameter was estimated from TEM micrographs of NS2 (14.8 ± 0.9 nm)"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "HS-PEG-NH2 PEGylation (NS1), then pyranine conjugation via EDC/NHS (NS2)"
+    },
+    {
+      "id": "S2", "source": "described", "route": "Seed-Mediated (CTAB rods)", "route_reason": "CTAB/NaBH4 seed for nanorods",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.025, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "25 μL of a 0.05 M HAuCl4 solution was added to 4.7 mL of a 0.1 M CTAB solution"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 4.7, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "25 μL of a 0.05 M HAuCl4 solution was added to 4.7 mL of a 0.1 M CTAB solution"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.3, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "300 μL of a freshly prepared 0.01 M NaBH4 solution"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 30, "evidence": "aging the seed solution for 30 min at room temperature prior to use"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3", "source": "described", "route": "Seed-Mediated (CTAB rods)", "route_reason": "CTAB/AgNO3/ascorbic acid growth of rods from seed",
+      "uses_seed_from": "S2",
+      "reagents": [
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.5, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "500 μL of 0.01 M AgNO3"},
+        {"role": "pH", "name": "HCl", "volume_mL": 1, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of 1 M HCl"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.5, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "500 μL of 0.05 M HAuCl4"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.8, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "800 μL of 0.1 M ascorbic acid solution"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 50, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "were added to 50 mL of 0.1 M CTAB"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 3, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "3 mL of the seed solution was added under stirring"}
+      ],
+      "temperature_C": {"value": 25, "evidence": "The mixture was left undisturbed at 25 °C for at least 6 h"},
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 29, "evidence": "NR1 (longitudinal LSPR at 800 nm; length 29 nm; width 9 nm)"},
+        "rod_width_nm": {"value": 9, "evidence": "NR1 (longitudinal LSPR at 800 nm; length 29 nm; width 9 nm)"},
+        "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 800, "evidence": "NR1 (longitudinal LSPR at 800 nm; length 29 nm; width 9 nm)"}},
+      "post_synthesis_modification": "HS-PEG-NH2 PEGylation (NR2), then pyranine conjugation (NR3)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Time is 'at least 6 h', so time_min left null. Measurement method for NR1 size not stated."
+}

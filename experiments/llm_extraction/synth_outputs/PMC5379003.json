@@ -1,0 +1,69 @@
+{
+  "doi": "10.1038/srep07779",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/NaBH4 seed solution for rod growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "adding 0.6 mL of a 10 mmol ice-cold NaBH4 solution"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 10, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "into a 10 mL of another mixture including 0.1 M CTAB and 0.25 mmol HAuCl4 aqueous solution"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.25, "mass_mg": null, "evidence": "into a 10 mL of another mixture including 0.1 M CTAB and 0.25 mmol HAuCl4 aqueous solution"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 10, "evidence": "and stirred magnetically for 10 min"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB, AgNO3, ascorbic acid growth solution with seeds; aspect ratio 4.5",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 95, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "adding 95 mL of 0.1 M CTAB, 1.0 mL of 10 mmol AgNO3"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 1.0, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "adding 95 mL of 0.1 M CTAB, 1.0 mL of 10 mmol AgNO3"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 mL of 10 mmol HAuCl4, and 0.55 mL of 0.1 M ascorbic acid in the order"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.55, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 mL of 10 mmol HAuCl4, and 0.55 mL of 0.1 M ascorbic acid in the order"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.12, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Then 0.12 mL of newly prepared seed solution was mixed with the growth solution."}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 960, "evidence": "the mixture was kept in dark for 16 h to obtain AuNRs with the aspect ratio of 4.5"},
+      "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null, "rod_length_nm": {"value": 64.4, "sd": 7.3, "evidence": "while the average lengths are about 105.5 ± 20.2, 86.6 ± 10.7 and 64.4 ± 7.3 nm"}, "rod_width_nm": {"value": 14.7, "sd": 1.8, "evidence": "The average diameters of the AuNRs are about 14.1 ± 1.7, 14.0 ± 1.5 and 14.7 ± 1.8 nm"}, "hydrodynamic_nm": null, "zeta_mV": {"value": 30.8, "evidence": "zeta potential of +48.1 mV, +49.7 mV and +30.8 mV"}, "spr_nm": {"value": 830, "evidence": "is 1075, 1010, and 830 nm, respectively"}},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "commercial",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "purchased CTAB gold nanorods, aspect ratio 7.6",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null, "rod_length_nm": {"value": 105.5, "sd": 20.2, "evidence": "while the average lengths are about 105.5 ± 20.2, 86.6 ± 10.7 and 64.4 ± 7.3 nm"}, "rod_width_nm": {"value": 14.1, "sd": 1.7, "evidence": "The average diameters of the AuNRs are about 14.1 ± 1.7, 14.0 ± 1.5 and 14.7 ± 1.8 nm"}, "hydrodynamic_nm": null, "zeta_mV": {"value": 48.1, "evidence": "zeta potential of +48.1 mV, +49.7 mV and +30.8 mV"}, "spr_nm": {"value": 1075, "evidence": "is 1075, 1010, and 830 nm, respectively"}},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S4",
+      "source": "commercial",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "purchased CTAB gold nanorods, aspect ratio 6.3",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null, "rod_length_nm": {"value": 86.6, "sd": 10.7, "evidence": "while the average lengths are about 105.5 ± 20.2, 86.6 ± 10.7 and 64.4 ± 7.3 nm"}, "rod_width_nm": {"value": 14.0, "sd": 1.5, "evidence": "The average diameters of the AuNRs are about 14.1 ± 1.7, 14.0 ± 1.5 and 14.7 ± 1.8 nm"}, "hydrodynamic_nm": null, "zeta_mV": {"value": 49.7, "evidence": "zeta potential of +48.1 mV, +49.7 mV and +30.8 mV"}, "spr_nm": {"value": 1010, "evidence": "is 1075, 1010, and 830 nm, respectively"}},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Reagent concentrations given as '10 mmol' (unit ambiguous), so concentration_mM left null for those. NaYF4:Yb,Er upconversion nanoparticles ignored (not gold). SPR values are LSPR measured in water; in air 980, 915, 735 nm. Per-rod values assigned by order: 7.6 -> 105.5 x 14.1, 6.3 -> 86.6 x 14.0, 4.5 -> 64.4 x 14.7. AR 7.6 and 6.3 rods were purchased from Sigma Aldrich."
+}

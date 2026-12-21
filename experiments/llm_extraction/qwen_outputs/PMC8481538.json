@@ -1,0 +1,118 @@
+{
+ "doi": "10.1038/s41598-021-98929-2",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated method for synthesis of GNR",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.25,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "250 μL of 0.01M HAuCl4 was added in 7.5 mL of 0.1M CTAB"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "600 μL of ice-cold 0.01M NaBH4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 7.5,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "7.5 mL of 0.1M CTAB"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.4,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "400 μL of 0.01M HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.064,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "64 μL of 0.1M ascorbic acid"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.0356,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "35.6 μL of 0.1 M AgNO3"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 9.5,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "9.5 mL of 0.1M CTAB"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "kept under vigorous stirring condition at room temperature"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "mixed for 24 h at room temperature"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 10,
+     "sd": null,
+     "evidence": "The morphology of GNR from TEM revealed a width and length below 50 nm, as noted in Fig. 3a."
+    },
+    "rod_length_nm": {
+     "value": 40,
+     "sd": null,
+     "evidence": "The most typical size of GNR (40 nm and 10 nm in diameter) used for photothermal activation in the local surface area."
+    },
+    "rod_width_nm": {
+     "value": 10,
+     "sd": null,
+     "evidence": "The most typical size of GNR (40 nm and 10 nm in diameter) used for photothermal activation in the local surface area."
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper mentions the use of GNR in a scaffold with alginate and chitosan, but no drug loading data is provided.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

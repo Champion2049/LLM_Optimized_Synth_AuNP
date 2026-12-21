@@ -1,0 +1,70 @@
+{
+ "doi": "10.3390/foods15071164",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "green synthesis using p-coumaric acid as a reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": 5,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "incubated at 37 °C for 18 h at 180 rpm in the dark."
+    },
+    {
+     "role": "reducer",
+     "name": "p-coumaric acid",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 5,
+     "evidence": "suspended in ethanol (5 mL) containing p-coumaric acid (5 mg)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CD-MOF",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 50,
+     "evidence": "CD-MOF (50 mg) was first suspended in ethanol (5 mL) containing p-coumaric acid (5 mg)"
+    }
+   ],
+   "temperature_C": {
+    "value": 37,
+    "evidence": "incubated at 37 °C for 18 h at 180 rpm in the dark."
+   },
+   "time_min": {
+    "value": 1080,
+    "evidence": "incubated at 37 °C for 18 h at 180 rpm in the dark."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 7.23,
+     "sd": 2.09,
+     "evidence": "TEM analysis revealed that CL-AuNPs@CD-MOF consisted of well-dispersed spherical particles with a mean diameter of 7.23 ± 2.09 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "crosslinked with DPC"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of CD-MOF is described but not considered a gold nanoparticle synthesis. The AuNPs@CD-MOF are synthesized via a green method using p-coumaric acid as a reducing agent. The crosslinking step is considered a post-synthesis modification.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

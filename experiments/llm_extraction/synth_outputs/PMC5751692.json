@@ -1,0 +1,32 @@
+{
+  "doi": "10.3390/s17122931",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "HAuCl4 and Na-citrate added to boiling water (Turkevich et al.)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 50, "evidence": "50 mg of HAuCl4∙3H2O dissolved in 5 mL of H2O"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 12.5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 125, "evidence": "125 mg of Na-citrate dissolved in 12.5 mL of H2O"},
+        {"role": "solvent", "name": "boiling water", "volume_mL": 250, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "were added to 250 mL of boiling water"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "were added to 250 mL of boiling water"},
+      "time_min": {"value": 20, "evidence": "After 20 min, the red solution was allowed to cool down"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 13.8, "sd": 1.4, "evidence": "revealed a mean particle diameter of 13.8 ± 1.4 nm, determined by Scanning Electron Microscopy (SEM)"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 525, "evidence": "exhibits the typical plasmon peak at 525 nm"}
+      },
+      "post_synthesis_modification": "Ligand exchange with 4-mercaptophenylacetic acid (MPA) for 24 h, redispersed in HEPES pH 7.5"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "SEM size is for the MPA-functionalized particles; text elsewhere gives 13.8 ± 1.8 nm for the same SEM measurement. SPR peak is also for MPA-AuNP."
+}

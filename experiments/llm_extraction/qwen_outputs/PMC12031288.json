@@ -1,0 +1,73 @@
+{
+ "doi": "10.3390/s25082602",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citric acid reduction of HAuCl4 under boiling",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 0.01,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A 100 mL solution of 0.01% HAuCl4 was boiled for 30 min on a magnetic stirrer."
+    },
+    {
+     "role": "reducer",
+     "name": "citric acid trisodium",
+     "volume_mL": 5,
+     "concentration_mM": 40,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "While boiling, 5 mL of 0.04 M citric acid trisodium solution and 0.5 g of PVA were added."
+    },
+    {
+     "role": "stabilizer",
+     "name": "PVA",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 500,
+     "evidence": "While boiling, 5 mL of 0.04 M citric acid trisodium solution and 0.5 g of PVA were added."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "A 100 mL solution of 0.01% HAuCl4 was boiled for 30 min on a magnetic stirrer."
+   },
+   "time_min": {
+    "value": 45,
+    "evidence": "A 100 mL solution of 0.01% HAuCl4 was boiled for 30 min on a magnetic stirrer. The solution was boiled for another 15 min until it turned red."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 28,
+     "sd": null,
+     "evidence": "TEM images of the gold nanoparticles (AuNPs) show a diameter of approximately 28 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The UV-Vis spectroscopy results indicate a characteristic absorption peak at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "mAb conjugation"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of FLM and GLM involves conjugation of mAb to microspheres and AuNPs, but no drug loading is reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

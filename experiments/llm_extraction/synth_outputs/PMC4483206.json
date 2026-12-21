@@ -1,0 +1,177 @@
+{
+  "doi": "10.1186/s12989-015-0090-8",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "THPC/NaOH reduction of HAuCl4 with added citrate (2 nm particles)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "pH", "name": "NaOH", "volume_mL": 0.5, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.5 mL of freshly prepared 1 M NaOH"},
+        {"role": "reducer", "name": "THPC", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "1 mL of tetrakis (hydroxymethyl) phosphonium chloride (THPC) solution, obtained by adding 12 μL of 80 % THPC in water"},
+        {"role": "solvent", "name": "millipore water", "volume_mL": 45, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "were added to a beaker that contained 45 mL of millipore water"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 10, "concentration_mM": 5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "10 mL of 5 mM chloroauric acid (HAuCl4°3H2O, from gold (III) chloride trihydrate; Sigma-Aldrich)"},
+        {"role": "stabilizer", "name": "sodium citrate", "volume_mL": 0.4, "concentration_mM": 40, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "after 20 min 400 μL of 40 mM sodium citrate was added"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 2, "sd": null, "evidence": "The 2 nm gold particles were synthesized immediately before nebulizing in the ALICE."},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Citrate-NaBH4",
+      "route_reason": "HAuCl4 with citrate then ice-cold NaBH4 (Jana et al.)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "stabilizer", "name": "sodium citrate", "volume_mL": 2, "concentration_mM": 40, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "2 mL of 40 mM sodium citrate solution were mixed with 1.2 mL of 24.2 mM HAuCl4 in 90 mL of millipore water"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1.2, "concentration_mM": 24.2, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "2 mL of 40 mM sodium citrate solution were mixed with 1.2 mL of 24.2 mM HAuCl4 in 90 mL of millipore water"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 1, "concentration_mM": 20, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "1 mL of ice-cold 20 mM sodium borohydride (NaBH4; Sigma-Aldrich) was added to the stirred solution"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 5, "evidence": "Vigorous stirring of the gold dispersion was continued for 5 min."},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 7, "sd": null, "evidence": "The 7 nm gold particles were prepared as described by Jana et al. [69]."},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate added to boiling HAuCl4 (Grabar et al.)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 125, "concentration_mM": 0.25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "the vigorously stirred aqueous tetrachloroauric acid solution (125 mL, 0.25 mM HAuCl4 3H2O) was brought to boiling"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 12.5, "concentration_mM": 40, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "rapid addition of 12.5 mL of 40 mM sodium citrate to the vortexed HAuCl4 solution"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "The solution was maintained at boiling temperature for 15 min and then removed from heat."},
+      "time_min": {"value": 15, "evidence": "The solution was maintained at boiling temperature for 15 min and then removed from heat."},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 18, "sd": null, "evidence": "The 18 nm gold particles were synthesized using citrate to reduce Au3+"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S4",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "hydroxylamine-driven overgrowth of gold onto 18 nm citrate seeds",
+      "uses_seed_from": "S3",
+      "reagents": [
+        {"role": "reducer", "name": "NH2OH·HCl", "volume_mL": 3, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "hydroxylamine-hydrochloride (NH2OH∙HCl; 3 mL of 0.2 M; Sigma-Aldrich) and 18 nm citrate-capped AuNP dispersion (15 mL)"},
+        {"role": "seed", "name": "18 nm citrate-capped AuNP", "volume_mL": 15, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "hydroxylamine-hydrochloride (NH2OH∙HCl; 3 mL of 0.2 M; Sigma-Aldrich) and 18 nm citrate-capped AuNP dispersion (15 mL)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 270, "concentration_mM": 0.25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "to a solution of HAuCl4 (0.25 mM in 270 mL)"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 46, "sd": null, "evidence": "The 46 and 80 nm gold particles were synthesized by overgrowth of gold onto the 18 nm citrate-capped AuNP"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "functionalized with sodium citrate"
+    },
+    {
+      "id": "S5",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "first hydroxylamine overgrowth step on 18 nm seeds giving ~40 nm intermediate for the 80 nm synthesis",
+      "uses_seed_from": "S3",
+      "reagents": [
+        {"role": "reducer", "name": "NH2OH·HCl", "volume_mL": 3, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "the addition of NH2OH∙HCl (3 mL of 0.2 M) to a solution of gold HAuCl4 (0.25 mM in 270 mL of water)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 270, "concentration_mM": 0.25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "the addition of NH2OH∙HCl (3 mL of 0.2 M) to a solution of gold HAuCl4 (0.25 mM in 270 mL of water)"},
+        {"role": "seed", "name": "18 nm AuNP", "volume_mL": 30, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "followed by addition of the seed dispersion (18 nm AuNP; 30 mL)"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 40, "sd": null, "evidence": "resulting in spherical NPs of approximately 40 nm in diameter"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S6",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "second hydroxylamine overgrowth step on ~40 nm particles giving 80 nm AuNP",
+      "uses_seed_from": "S5",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": null, "concentration_mM": 0.25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.25 mM of HAuCl4°3H2O, 3 mL of 0.2 M of NH2OH∙HCl, and 30 mL of 40 nm AuNP"},
+        {"role": "reducer", "name": "NH2OH·HCl", "volume_mL": 3, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.25 mM of HAuCl4°3H2O, 3 mL of 0.2 M of NH2OH∙HCl, and 30 mL of 40 nm AuNP"},
+        {"role": "seed", "name": "40 nm AuNP", "volume_mL": 30, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.25 mM of HAuCl4°3H2O, 3 mL of 0.2 M of NH2OH∙HCl, and 30 mL of 40 nm AuNP"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 80, "sd": null, "evidence": "The 46 and 80 nm gold particles were synthesized by overgrowth of gold onto the 18 nm citrate-capped AuNP"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "functionalized with sodium citrate (1.7 mL of 40 mM)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Sizes are the nominal sizes the paper names for each particle batch; the measuring method is not stated. S6 HAuCl4 volume not given ('same procedure with adjusted concentrations')."
+}

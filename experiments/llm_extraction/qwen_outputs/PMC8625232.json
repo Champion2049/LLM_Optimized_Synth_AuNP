@@ -1,0 +1,233 @@
+{
+ "doi": "10.3390/ph14111137",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated method with CTAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.25,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "250 µL HAuCl4 solution (0.01 M) was added to the solution"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "freshly prepared 600 µL of ice-cold 0.01 M NaBH4 was then added"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 364.5,
+     "evidence": "364.50 mg of CTAB powder was added to 10 mL distilled water"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 12.4,
+     "concentration_mM": 4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "12.4 mL of 4 mM AgNO3 was added"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.625,
+     "concentration_mM": 64,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "625 µL of 0.064 M ascorbic acid were added"
+    },
+    {
+     "role": "solvent",
+     "name": "water",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "added to 10 mL distilled water"
+    },
+    {
+     "role": "solvent",
+     "name": "water",
+     "volume_mL": 617,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "in warm water (40 °C)"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": 3.4,
+     "concentration_mM": null,
+     "concentration_pct_wv": 37,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3.4 mL of HCl (37 wt.% in water)"
+    }
+   ],
+   "temperature_C": {
+    "value": 40,
+    "evidence": "added to 10 mL distilled water and heated to 40 °C"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "gentle stirring for 30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 10.1,
+     "sd": 0.35,
+     "evidence": "TEM confirmed that they are indeed rod-like in shape with an average length and diameter of 65.2 ± 2.4 nm and 10.1 ± 0.35 nm, respectively"
+    },
+    "rod_length_nm": {
+     "value": 65.2,
+     "sd": 2.4,
+     "evidence": "TEM confirmed that they are indeed rod-like in shape with an average length and diameter of 65.2 ± 2.4 nm and 10.1 ± 0.35 nm, respectively"
+    },
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": 42.13,
+     "evidence": "zeta potential changes from + 42.13 mV (CTAB-capped Au-NRs)"
+    },
+    "spr_nm": {
+     "value": 1045,
+     "evidence": "absorption at 1045 nm"
+    }
+   },
+   "post_synthesis_modification": "gelatin coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated method with CTAB",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "gelatin",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "mixing gelatin solution (dissolved in warm water) with the as-synthesized gold nanorods"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "400 rpm @ room temperature"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 10,
+     "sd": 1.6,
+     "evidence": "TEM micrograph (Figure 2b) shows that the Au-NRs after gelatin-coating (gelatin@Au-NRs) are rod-like in shape with an average length and diameter of 66.2 ± 2.3 nm and 10 ± 1.6 nm, respectively"
+    },
+    "rod_length_nm": {
+     "value": 66.2,
+     "sd": 2.3,
+     "evidence": "TEM micrograph (Figure 2b) shows that the Au-NRs after gelatin-coating (gelatin@Au-NRs) are rod-like in shape with an average length and diameter of 66.2 ± 2.3 nm and 10 ± 1.6 nm, respectively"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 0.23,
+     "evidence": "zeta potential changes from + 42.13 mV (CTAB-capped Au-NRs) to + 0.23 mV after gelatin coating"
+    },
+    "spr_nm": {
+     "value": 1045,
+     "evidence": "absorption at 1045 nm"
+    }
+   },
+   "post_synthesis_modification": "gelatin coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated method with CTAB",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "mPEG-SH",
+     "volume_mL": 0.5,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 mL of 1 mM mPEG-SH (MW 5000 Da)"
+    },
+    {
+     "role": "pH",
+     "name": "PBS",
+     "volume_mL": 0.1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.1 mL of PBS (phosphate buffer saline, pH = 7.4)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 1440,
+    "evidence": "under magnetic stirring for 24 h"
+   },
+   "pH": {
+    "value": 7.4,
+    "evidence": "PBS (phosphate buffer saline, pH = 7.4)"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 1045,
+     "evidence": "absorption at 1045 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes multiple variations of gelatin@Au-NRs with different volumetric ratios (10:1, 4:1, 2:1, 1:2), but only the 10:1 and 4:1 ratios are explicitly mentioned in the evidence for blue-shift in LSPR wavelength. The 2:1 and 1:2 ratios are also mentioned but not with sufficient detail for full extraction. The TEM diameter and rod length for gelatin@Au-NRs are extracted from the TEM micrograph in Figure 2b. The DLS results for S1 were not verbatim in the input and have been set to null. The time for S2 was not verbatim in the input and has been set to null.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,163 @@
+{
+ "doi": "10.1021/acsomega.3c04727",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction at 90 C in presence of covalently interconnected graphene (CIG)",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2,
+     "concentration_mM": 5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of freshly prepared aqueous HAuCl4 (0.005 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 1.2,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.2 mL of hot (90 °C) Na3Cit solution (0.05 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "the solution temperature was raised to 90 °C"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "stirred for an additional 2 h at the same temperature"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 1.99,
+     "sd": 0.2,
+     "evidence": "mean particle size of 1.99 ± 0.20 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "formed on covalently interconnected graphene nanoscaffold"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "control, no graphitic support",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2,
+     "concentration_mM": 5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of freshly prepared aqueous HAuCl4 (0.005 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 1.2,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.2 mL of hot (90 °C) Na3Cit solution (0.05 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "the solution temperature was raised to 90 °C"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "stirred for an additional 2 h at the same temperature"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 25.25,
+     "sd": 5.03,
+     "evidence": "mean particle size of 25.25 ± 5.03 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "control, aniline-functionalized graphene present",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2,
+     "concentration_mM": 5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of freshly prepared aqueous HAuCl4 (0.005 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 1.2,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.2 mL of hot (90 °C) Na3Cit solution (0.05 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "the solution temperature was raised to 90 °C"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "stirred for an additional 2 h at the same temperature"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 22.59,
+     "sd": 4.77,
+     "evidence": "mean particle size (22.59 ± 4.77 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "formed on aniline-modified graphene"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Recipe described for the CIG case ('typical procedure'); controls assumed to use the same gold and citrate amounts per the text. Abstract-style statement also gives 1.94 nm for US-AuNPs."
+}

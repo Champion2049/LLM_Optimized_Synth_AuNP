@@ -1,0 +1,35 @@
+{
+  "doi": "10.3390/nano9030324",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of HAuCl4 in the presence of clay platelets",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 6, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "HAuCl4 (5 mL, 6 mM) was added to the clay suspension"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 10, "concentration_mM": 20, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "solution of sodium citrate (10 mL, 0.02 M)"},
+        {"role": "stabilizer", "name": "clay (Laponite, MMT or mica)", "volume_mL": 5, "concentration_mM": null, "concentration_pct_wv": 5, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Laponite, MMT, or mica powder was well dispersed in water (5 mL, 5 wt%)"}
+      ],
+      "temperature_C": {"value": 60, "evidence": "maintained at 60 °C with constant stirring"},
+      "time_min": {"value": 360, "evidence": "After 6 h of redox reaction, the color of the aqueous solution changed from light yellow to pink."},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 25, "sd": null, "evidence": "Our TEM analysis confirmed the successful preparation of AuNPs with a narrow size distribution of 25 nm."},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 522, "evidence": "with the appearance of the typical absorption peak at ~522 nm"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Single recipe applied with three clays (laponite, MMT, mica); other sizes (~20 nm, ~35 nm, 30-50 nm) are clay-specific and not unambiguously tied to a recipe, so only the 25 nm TEM statement is recorded. Clay stirred at 80 C for 1 h before use."
+}

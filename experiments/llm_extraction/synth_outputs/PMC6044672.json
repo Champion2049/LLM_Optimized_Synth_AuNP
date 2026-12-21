@@ -1,0 +1,25 @@
+{
+  "doi": "10.1021/acsomega.7b01016",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich",
+      "route_reason": "boiling HAuCl4 reduced with sodium citrate, stated as Turkevich method",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 190, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "190 mL of 0.1 mg/mL HAuCl4 solution was brought to boil"},
+        {"role": "reducer", "name": "sodium citrate trihydrate", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "10 mL of 1% sodium citrate trihydrate"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "190 mL of 0.1 mg/mL HAuCl4 solution was brought to boil"},
+      "time_min": null, "pH": null,
+      "product": {"shape": null,
+        "tem_diameter_nm": {"value": 20, "sd": null, "evidence": "We therefore synthesized ∼20 nm AuNPs (via the well-reported Turkevich method)"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 46, "evidence": "The hydrodynamic diameter of AuNPs, pNIPAm, pNIPMAm50, and pNIPMAm75 was found to be 46 ± 2, 66 ± 1, 66.5 ± 5, and 62.5 ± 1 nm"},
+        "zeta_mV": null,
+        "spr_nm": {"value": 520, "evidence": "single peak with absorption maxima at 520 nm"}},
+      "post_synthesis_modification": "pNIPAm-NH2 coating (3 uM), then pNIPAm/pNIPMAm nanogel shell by precipitation polymerization (70 C, APS initiated, 4 h), shell 2 ± 0.1 nm by TEM; doxorubicin loading"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "HAuCl4 given as 0.1 mg/mL (not converted). Heating: turned red within 10 min and stirred another 20 min (stages), time_min null. Nanogel shell is a coating of the existing AuNP, not a new gold synthesis. Doxorubicin loading efficiency value not stated in the excerpt. The ~20 nm size is described as confirmed by TEM."
+}

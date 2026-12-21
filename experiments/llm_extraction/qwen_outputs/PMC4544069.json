@@ -1,0 +1,102 @@
+{
+ "doi": "10.1007/s12645-011-0022-8",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated synthesis using grape extract",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 ml of 1-mM aurochlorate"
+    },
+    {
+     "role": "reducer",
+     "name": "grape extract",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 ml of grape extracts"
+    },
+    {
+     "role": "stabilizer",
+     "name": "glutathione",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 20,
+     "evidence": "glutathione (20 mg)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "α-lipoic acid",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 600,
+     "mass_mg": null,
+     "evidence": "A 600-μmol portion of α-lipoic acid in 10 mL of NaOH 0.5 M solution"
+    },
+    {
+     "role": "solvent",
+     "name": "NaOH 0.5 M",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of NaOH 0.5 M solution"
+    },
+    {
+     "role": "solvent",
+     "name": "phosphate buffer",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "resuspended in 1 mL of phosphate buffer (pH 7)"
+    }
+   ],
+   "temperature_C": {
+    "value": 75,
+    "evidence": "heated to 75°C for 10 min"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "heated to 75°C for 10 min"
+   },
+   "pH": {
+    "value": 7,
+    "evidence": "resuspended in 1 mL of phosphate buffer (pH 7)"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 40,
+     "sd": 40,
+     "evidence": "sizes as measured by SEM and TEM are in the range of 40–80 nm"
+    },
+    "spr_nm": {
+     "value": 535,
+     "evidence": "The Plasmon resonance band at ∼535 nm confirmed the retention of nanoparticulates in all the above mixtures."
+    }
+   },
+   "post_synthesis_modification": "glutathione and lipoic acid capping"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves grape extract as a reducing agent and glutathione and lipoic acid as stabilizers. The particle size range is reported as 40–80 nm based on SEM and TEM. The SPR is at 535 nm. The post-synthesis modification includes capping with glutathione and lipoic acid.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

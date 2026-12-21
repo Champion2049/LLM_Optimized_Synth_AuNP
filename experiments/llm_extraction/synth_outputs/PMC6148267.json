@@ -1,0 +1,24 @@
+{
+  "doi": "10.1038/s41598-018-32510-2",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other",
+      "route_reason": "HAuCl4 reduced in presence of APTES (X. Sun method) with heating",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "stabilizer", "name": "APTES", "volume_mL": 0.4, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "400 μL of APTES were added to 0.84 mL of a 0.1 M HAuCl4 aqueous solution"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.84, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.84 mL of a 0.1 M HAuCl4 aqueous solution with 2.66 mL Milli-Q water"}
+      ],
+      "temperature_C": {"value": 100, "evidence": "the colloidal solution was heated up to 100 °C for 30 min"},
+      "time_min": {"value": 30, "evidence": "the colloidal solution was heated up to 100 °C for 30 min"},
+      "pH": null,
+      "product": {"shape": null,
+        "tem_diameter_nm": {"value": 4.2, "sd": null, "evidence": "an average diameter of 4.2 nm as observed by TEM measurement"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 519, "evidence": "the AuNPs alone have a SPR peak at 519 nm"}},
+      "post_synthesis_modification": "grafted onto AgNWs@TiO2 nanowires"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Silver nanowire and TiO2 coating syntheses are not gold and omitted. Grafting of APTES-AuNPs on AgNWs@TiO2 is an attachment, not a new gold synthesis."
+}

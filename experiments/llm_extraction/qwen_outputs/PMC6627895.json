@@ -1,0 +1,67 @@
+{
+ "doi": "10.3390/bios9020068",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Turkevich",
+   "route_reason": "reduction reaction of tetrachloroauric acid with trisodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 200,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a volume of 200 mL from a 0.01% w/v HAuCl4 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of a 1% w/v trisodium citrate solution"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "heated until boiling"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 14,
+     "sd": null,
+     "evidence": "an average diameter of ~14 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 521,
+     "evidence": "the maximum absorption shifted from 521 nm for the pure AuNPs"
+    }
+   },
+   "post_synthesis_modification": "casein coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AuNPs were prepared as described in a previous work and cited. The casein–AuNPs conjugates were prepared using a casein/AuNPs concentration ratio of 3:1. The size of the casein–AuNPs conjugates was reported as 18 ± 2 nm, but this is not included in the product size of the synthesis since it is a post-synthesis modification.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

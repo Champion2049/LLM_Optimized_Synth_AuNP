@@ -1,0 +1,132 @@
+{
+ "doi": "10.1039/d3na00091e",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "The Turkevich method was used to synthesize gold nanoparticles.",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a suspension of 0.5 mM gold (99% tetrachloroauric acid, HAuCl4·3H2O, Sigma-Aldrich, Switzerland)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": 1.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.5 mM of sodium citrate (≥98%, C6H5Na3O7·2H2O, Sigma-Aldrich, Switzerland)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "brought to boiling"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 16,
+     "sd": null,
+     "evidence": "resulting in the formation of 16 nm AuNPs capped with citrate"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PVP coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "Au41 was synthesized by using a seeded-growth method using Au16 as seeds",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "reduction of gold salt (0.25 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "hydroxylamine hydrochloride",
+     "volume_mL": null,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "mixed with hydroxylamine hydrochloride (0.2 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "in the presence of sodium citrate (0.5 mM)"
+    },
+    {
+     "role": "seed",
+     "name": "citrate capped 16 nm AuNPs",
+     "volume_mL": null,
+     "concentration_mM": 0.0125,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "as-prepared citrate capped 16 nm AuNPs (0.0125 mM)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 40.6,
+     "sd": null,
+     "evidence": "an average Feret diameter of 15.9 nm and of 40.6 nm for the Au16 and the Au41 nanoparticles, respectively"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 43.2,
+     "evidence": "a hydrodynamic diameter of about 23.9 nm and of 43.2 nm for the Au16 and the Au41 nanoparticles, respectively"
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PVP coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The Au16 and Au41 nanoparticles were surface-functionalized with PVP. The PVP coating is responsible for a size increase of a few nanometres in DLS measurements. The hydrodynamic diameter is higher than the TEM diameter due to the PVP coating and DLS sensitivity to larger particles.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

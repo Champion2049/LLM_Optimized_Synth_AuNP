@@ -1,0 +1,77 @@
+{
+ "doi": "10.1002/anbr.202500242",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "AuNP synthesized using the Turkevich method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Chloroauric acid, sodium citrate dibasic trihydrate, hydrochloric acid, and β-mercaptoethanol (BME) were purchased from Sigma-Aldrich"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate dibasic trihydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Chloroauric acid, sodium citrate dibasic trihydrate, hydrochloric acid, and β-mercaptoethanol (BME) were purchased from Sigma-Aldrich"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "AuNP of 15–20 nm in diameter is first synthesized using the Turkevich method"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "Nanoparticle synthesis involves less than 2 h of hands-on time"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "AuNP of 15–20 nm in diameter is first synthesized using the Turkevich method"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 17.5,
+     "sd": 2.5,
+     "evidence": "AuNP of 15–20 nm in diameter is first synthesized using the Turkevich method"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "visible–ultraviolet (UV–Vis) absorbance at 520 nm wavelength"
+    }
+   },
+   "post_synthesis_modification": "thiol-oligoethylene glycol-modified HDT"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "HDT",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 20,
+   "particle_size_nm": 97.2,
+   "surface_chemistry": "thiol-oligoethylene glycol-modified HDT and 25 nt ssDNA",
+   "evidence": "DLS analysis of nanoparticles formulated with 4 HDT and 200 ssDNA per core revealed monostability defined as mean hydrodynamic diameter of 97.2 ± 18 nm"
+  }
+ ],
+ "notes": "The synthesis of AuNP is described using the Turkevich method. The particle size is reported as 15–20 nm in diameter. The post-synthesis modification involves thiol-oligoethylene glycol-modified HDT and 25 nt ssDNA. The drug loading is calculated based on the molar ratio of HDT to AuNP and the hydrodynamic diameter of the nanoparticles.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

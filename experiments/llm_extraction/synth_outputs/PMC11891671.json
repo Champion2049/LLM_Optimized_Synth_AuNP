@@ -1,0 +1,59 @@
+{
+  "doi": "10.1016/j.heliyon.2025.e42614",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of HAuCl4 in boiling water",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 5.0, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "to make a 5.0 mM HAuCl4 solution. Then, 1 mL aliquot of the prepared HAuCl4 solution was added to 18 mL of boiling ultrapure water"},
+        {"role": "reducer", "name": "sodium citrate tribasic dehydrate", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": 0.5, "amount_mmol": null, "mass_mg": null,
+         "evidence": "additions of 1000 μL and 365 μL of sodium citrate tribasic dehydrate solution (0.5 % w/w) to synthesize AuNP20 and AuNP40"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "was added to 18 mL of boiling ultrapure water"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 24.58, "sd": null, "evidence": "ImageJ software was used to calculate the size of synthesized AuNP20 and AuNP40 and the calculated mean sizes were 24.58 nm and 44.30 nm, respectively"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 23.87, "evidence": "The hydrodynamic sizes (Z-average ± S.D.) of AuNP20 nm and AuNP40 nm were 23.87 ± 10.16 nm and 28.88 ± 13.42 nm, respectively."},
+        "zeta_mV": {"value": -32.6, "evidence": "indicate zeta potential for AuNP20 nm and AuNP40 nm as −32.6 ± 7.92 mV and −27.6 ± 6.81 mV, respectively"},
+        "spr_nm": {"value": 510, "evidence": "showed localized surface plasmon resonance (LSPR) peaks at 510 nm and 529 nm, respectively"}
+      },
+      "post_synthesis_modification": "L-cysteine functionalisation for sensing"
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "same citrate recipe with less citrate (365 uL) for larger particles",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 5.0, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "to make a 5.0 mM HAuCl4 solution. Then, 1 mL aliquot of the prepared HAuCl4 solution was added to 18 mL of boiling ultrapure water"},
+        {"role": "reducer", "name": "sodium citrate tribasic dehydrate", "volume_mL": 0.365, "concentration_mM": null, "concentration_pct_wv": 0.5, "amount_mmol": null, "mass_mg": null,
+         "evidence": "additions of 1000 μL and 365 μL of sodium citrate tribasic dehydrate solution (0.5 % w/w) to synthesize AuNP20 and AuNP40"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "was added to 18 mL of boiling ultrapure water"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "other",
+        "tem_diameter_nm": {"value": 44.3, "sd": null, "evidence": "ImageJ software was used to calculate the size of synthesized AuNP20 and AuNP40 and the calculated mean sizes were 24.58 nm and 44.30 nm, respectively"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 28.88, "evidence": "The hydrodynamic sizes (Z-average ± S.D.) of AuNP20 nm and AuNP40 nm were 23.87 ± 10.16 nm and 28.88 ± 13.42 nm, respectively."},
+        "zeta_mV": {"value": -27.6, "evidence": "indicate zeta potential for AuNP20 nm and AuNP40 nm as −32.6 ± 7.92 mV and −27.6 ± 6.81 mV, respectively"},
+        "spr_nm": {"value": 529, "evidence": "showed localized surface plasmon resonance (LSPR) peaks at 510 nm and 529 nm, respectively"}
+      },
+      "post_synthesis_modification": "L-cysteine functionalisation for sensing"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S1 = AuNP20 (1000 uL citrate), S2 = AuNP40 (365 uL citrate). AuNP40 described as moderately polydispersed, anisotropic, rod and spherical shape (shape = other). SD of 24.58/44.30 TEM means not given. Zeta/DLS values may refer to the L-cysteine functionalised particles."
+}

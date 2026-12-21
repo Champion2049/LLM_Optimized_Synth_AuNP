@@ -1,0 +1,83 @@
+{
+ "doi": "10.1039/c5sc01535a",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of chloroauric acid with sodium borohydride at 0 °C",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A solution of PS-Azo-Dye, chloroauric acid (HAuCl4·3H2O), and Aliquat 336 (a phase-transfer catalyst) in toluene was added to an ice-cold solution of sodium borohydride."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A solution of PS-Azo-Dye, chloroauric acid (HAuCl4·3H2O), and Aliquat 336 (a phase-transfer catalyst) in toluene was added to an ice-cold solution of sodium borohydride."
+    },
+    {
+     "role": "stabilizer",
+     "name": "PS-Azo-Dye",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A solution of PS-Azo-Dye, chloroauric acid (HAuCl4·3H2O), and Aliquat 336 (a phase-transfer catalyst) in toluene was added to an ice-cold solution of sodium borohydride."
+    },
+    {
+     "role": "surfactant",
+     "name": "Aliquat 336",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A solution of PS-Azo-Dye, chloroauric acid (HAuCl4·3H2O), and Aliquat 336 (a phase-transfer catalyst) in toluene was added to an ice-cold solution of sodium borohydride."
+    }
+   ],
+   "temperature_C": {
+    "value": 0,
+    "evidence": "A solution of PS-Azo-Dye, chloroauric acid (HAuCl4·3H2O), and Aliquat 336 (a phase-transfer catalyst) in toluene was added to an ice-cold solution of sodium borohydride."
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "after two hours, narrowly dispersed gold nanoparticles with average diameters in the range of 6 nm were formed"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 6,
+     "sd": 0.8,
+     "evidence": "narrowly dispersed gold nanoparticles with average diameters in the range of 6 nm were formed, as determined by transmission electron microscopy (TEM, Table 2, Fig. S5†)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The SPR λmax at 520 nm was also characteristic of gold nanoparticles in this size range"
+    }
+   },
+   "post_synthesis_modification": "PS-Azo-Dye coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis uses a modified two-phase method at 0 °C with sodium borohydride as the reducing agent and PS-Azo-Dye as the stabilizer. The particle size is determined by TEM and SPR. The post-synthesis modification is the PS-Azo-Dye coating.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

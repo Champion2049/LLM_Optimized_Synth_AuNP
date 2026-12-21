@@ -1,0 +1,127 @@
+{
+ "doi": "10.7150/thno.8934",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth procedure",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 0.5,
+     "evidence": "5 mL of HAuCl4 solution (0.5 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 200,
+     "evidence": "5 mL of CTAB solution (0.20 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "evidence": "0.60 mL of ice-cold NaBH4 solution (0.01 M)"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.2,
+     "concentration_mM": 4,
+     "evidence": "0.2 mL of AgNO3 (4 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "L-ascorbic acid",
+     "volume_mL": 0.07,
+     "concentration_mM": 78.8,
+     "evidence": "70 µL of L-ascorbic acid (0.0788 M) solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 28,
+    "evidence": "at 28°C"
+   },
+   "time_min": {
+    "value": 2,
+    "evidence": "vigorously stirred for 2 minutes"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 80,
+     "evidence": "average particle size of approximately 80 nm"
+    }
+   },
+   "post_synthesis_modification": "mesoporous silica coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "mesoporous silica coating",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "solvent",
+     "name": "n-octane",
+     "volume_mL": 0.333,
+     "evidence": "333 μL n-octane"
+    },
+    {
+     "role": "base",
+     "name": "NaOH",
+     "volume_mL": 0.1,
+     "concentration_mM": 100,
+     "evidence": "0.10 mL of 0.1 M NaOH solution"
+    },
+    {
+     "role": "precursor",
+     "name": "TEOS",
+     "volume_mL": 0.06,
+     "concentration_pct_wv": 20,
+     "evidence": "60 μL of 20% TEOS in methanol"
+    },
+    {
+     "role": "modifier",
+     "name": "APTMS",
+     "volume_mL": 0.035,
+     "evidence": "35 μL of APTMS (95%)"
+    }
+   ],
+   "temperature_C": {
+    "value": 28,
+    "evidence": "at 28 °C"
+   },
+   "time_min": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 80,
+     "evidence": "average particle size of approximately 80 nm"
+    }
+   },
+   "post_synthesis_modification": "PdTPP conjugation"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "PdTPP",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 80,
+   "surface_chemistry": "APTMS-modified PdTPP",
+   "evidence": "The amount of PdTPP loading in the MS-GNRs was determined by measuring the absorbance of the reaction solution at 400 nm (i.e., the Soret band of PdTPP)."
+  }
+ ],
+ "notes": "The PdTPP loading content was determined via absorbance at 400 nm but no specific value was provided in the text. The mesoporous silica coating was applied to the gold nanorods (S1) in a separate synthesis (S2).",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

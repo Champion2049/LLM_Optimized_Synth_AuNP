@@ -1,0 +1,135 @@
+{
+  "doi": "10.3390/s23073425",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "aqueous NaBH4 reduction of HAuCl4 with K2CO3, no citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": 4,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "Then, 4% HAuCl4 solution was mixed with 0.2 mol·L−1 K2CO3 in 100 mL nanopure water on ice for 30 min."
+        },
+        {
+          "role": "pH",
+          "name": "K2CO3",
+          "volume_mL": null,
+          "concentration_mM": 200,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "Then, 4% HAuCl4 solution was mixed with 0.2 mol·L−1 K2CO3 in 100 mL nanopure water on ice for 30 min."
+        },
+        {
+          "role": "solvent",
+          "name": "nanopure water",
+          "volume_mL": 100,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "Then, 4% HAuCl4 solution was mixed with 0.2 mol·L−1 K2CO3 in 100 mL nanopure water on ice for 30 min."
+        },
+        {
+          "role": "reducer",
+          "name": "NaBH4",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "Fresh 0.5 mg·mL−1 NaBH4 was added to the abovementioned mixture under rapid stirring until the color changed from blue–purple to red–orange."
+        }
+      ],
+      "temperature_C": null,
+      "time_min": {
+        "value": 30,
+        "evidence": "Then, 4% HAuCl4 solution was mixed with 0.2 mol·L−1 K2CO3 in 100 mL nanopure water on ice for 30 min."
+      },
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {
+          "value": 8,
+          "sd": null,
+          "evidence": "AuNP1 (size of 8 nm) shows an absorption peak maximum at a wavelength of 520 nm (Figure 1A)."
+        },
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {
+          "value": 520,
+          "evidence": "AuNP1 (size of 8 nm) shows an absorption peak maximum at a wavelength of 520 nm (Figure 1A)."
+        }
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of boiling HAuCl4, slight modification of Turkevich",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 250,
+          "concentration_mM": 1.0,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "Briefly, 250 mL of 1.0 mmol·L−1 HAuCl4 was boiled while stirring in a 500 mL round-bottom flask."
+        },
+        {
+          "role": "reducer",
+          "name": "trisodium citrate dihydrate",
+          "volume_mL": 25,
+          "concentration_mM": 38.8,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "Then, 25 mL of 38.8 mmol·L−1 sodium citrate was quickly added to the solution."
+        }
+      ],
+      "temperature_C": {
+        "value": null,
+        "boiling_or_reflux": true,
+        "evidence": "250 mL of 1.0 mmol·L−1 HAuCl4 was boiled while stirring"
+      },
+      "time_min": {
+        "value": 30,
+        "evidence": "The resulting mixture was refluxed for 30 min with continuous stirring."
+      },
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {
+          "value": 30,
+          "sd": null,
+          "evidence": "The size of nanoparticles characterized by standard scanning electron microscopy (SEM) (solution sputtered on a solid silicon substrate) was 30 nm."
+        },
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {
+          "value": 540,
+          "evidence": "A similar but somewhat different phenomenon is observed in the case of AuNP2 with an average particle size of 30 nm, which shows an absorption peak maximum at a wavelength of 540 nm (Figure 1E)."
+        }
+      },
+      "post_synthesis_modification": "trisodium citrate dihydrate capping (citrate acts as both reducing and stabilizing agent)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Two AuNP samples are described and recorded as separate syntheses: S1 = AuNP1 (borohydride reduction, 8 nm), S2 = AuNP2 (Turkevich-type citrate reduction, 30 nm). No particle shape is named for either sample, so shape is null. S1: no temperature value is stated (the mixture was kept 'on ice', so temperature_C is null); the volume of the 4% HAuCl4 solution and of the 0.5 mg·mL−1 NaBH4 (mg/mL, not converted) are not given; the 30 min refers to the HAuCl4/K2CO3 mixing on ice, while the time of NaBH4 addition (until a colour change) is not stated; the text also says 'AuNP1s of 8–12 nm were synthesized', so 8 nm is the lower bound of the stated range and the 8 nm value is taken from the UV-vis sentence. S2: the citrate is described as both reducing and stabilizing agent and the particles as 'trisodium citrate dihydrate-capped'; the 30 nm size is from SEM. A sentence states 'A 1% (w/w) solution of HAuCl4 and trisodium citrate was filtered through a 22 μm microporous membrane filter before use', which conflicts with the 1.0 mmol·L−1 HAuCl4 and 38.8 mmol·L−1 citrate used in the recipe; it is a w/w figure and is not recorded as a reagent concentration. No drug loading is reported; DNA is attached to the particles only in the biosensor step (4 μL of 1 mg·mL−1 dsDNA stock on the electrode, not on the AuNPs)."
+}

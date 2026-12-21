@@ -1,0 +1,30 @@
+{
+  "doi": "10.1038/s41467-025-66221-w",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "HAuCl4 reduced by glutathione, which also caps the particles",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "stabilizer", "name": "L-GSH", "volume_mL": 0.3, "concentration_mM": 50, "evidence": "Freshly prepared L-GSH solution (50 mM, 300 μl)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.2, "concentration_mM": 50, "evidence": "HAuCl4 solution (50 mM, 200 μl)"},
+        {"role": "solvent", "name": "ultrapure water", "volume_mL": 4, "evidence": "were mixed in 4 ml ultrapure water at room temperature"}
+      ],
+      "temperature_C": {"value": 70, "evidence": "The mixture was heated to 70 °C under gentle stirring (300 rpm) for 24 h."},
+      "time_min": {"value": 1440, "evidence": "The mixture was heated to 70 °C under gentle stirring (300 rpm) for 24 h."},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 1.7, "sd": 0.2, "evidence": "GNPs exhibited spherical nanostructures with an average diameter of 1.7 ± 0.2 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null,
+        "zeta_mV": {"value": -19, "evidence": "While the zeta potential of GNPs was approximately −19 mV"},
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "Peptide (pMurD and tSsrA) conjugation via Au-S to form bacNIDs"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Pd and Pt nanoparticle syntheses ignored. Peptide conjugation is a modification of the glutathione-capped GNPs."
+}

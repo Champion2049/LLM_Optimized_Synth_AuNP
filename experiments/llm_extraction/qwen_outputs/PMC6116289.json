@@ -1,0 +1,70 @@
+{
+ "doi": "10.3390/nano8080605",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction with trisodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "gold(III) chloride trihydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "40 mg of trisodium citrate was added to the boiling content."
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 40,
+     "evidence": "40 mg of trisodium citrate was added to the boiling content."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "added to the boiling content."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12,
+     "sd": null,
+     "evidence": "The size of gold particles ranged from 10 to 20 nm with the average value of 12 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -27.6,
+     "evidence": "with values of −27.6 ± 5.95 mV"
+    },
+    "spr_nm": {
+     "value": 530,
+     "evidence": "the peak near 530 nm indicated that there were particles about 10 nm in size."
+    }
+   },
+   "post_synthesis_modification": "h-BN nanocomposite"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of gold nanoparticles is described as a citrate reduction method. The size of the particles is reported as 10-20 nm with an average of 12 nm. The zeta potential and SPR are reported. The nanocomposite is formed with h-BN, but the synthesis of h-BN is not described in the provided text.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

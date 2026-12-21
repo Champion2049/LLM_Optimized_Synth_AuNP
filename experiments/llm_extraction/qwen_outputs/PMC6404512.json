@@ -1,0 +1,60 @@
+{
+ "doi": "10.3762/bjnano.10.43",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate as both reducing and capping agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.25 mM HAuCl4 in distilled water"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 0.5,
+     "concentration_mM": 34,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 mL of a 34 mM citrate solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "boiling solution of 0.25 mM HAuCl4"
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "solution was left boiling while stirring for 5 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "other",
+    "tem_diameter_nm": {
+     "value": 55,
+     "sd": 5,
+     "evidence": "polydisperse elongated nanoparticles of 50–60 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis is described as a modified Turkevich method with a citrate/gold molar ratio between 0.6 and 0.8, which is different from the classical 10 ratio. The nanoparticles are polydisperse and elongated with a mean aspect ratio of 1.4. The color change during synthesis suggests a more complex mechanism than seeded growth.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,151 @@
+{
+ "doi": "10.1016/j.jsps.2020.09.007",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of HAuCl4 with citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.1,
+     "mass_mg": null,
+     "evidence": "1 mL 0.1 M HAuCl4 solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "LMW CS",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1% w/v LMW CS (dissolved in 1% v/v acetic acid)"
+    }
+   ],
+   "temperature_C": {
+    "value": 40,
+    "evidence": "sonication for 2 h at 40 Hz"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "sonication for 2 h at 40 Hz"
+   },
+   "pH": {
+    "value": 7.4,
+    "evidence": "the pH of AuNPs solution was adjusted from pH 6.8 to 7.4 by adding 1 M sodium hydroxide dropwise"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": 2,
+     "evidence": "the average particle size of AuNPs-HLRE was approximately 20–22 nm, respectively as determined by TEM"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 190,
+     "evidence": "the particle size of AuNPs-HLRE (190 ± 33)"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 523,
+     "evidence": "the formation was confirmed by the absorption band around 523–544 nm"
+    }
+   },
+   "post_synthesis_modification": "CS coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of HAuCl4 with citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.1,
+     "mass_mg": null,
+     "evidence": "1 mL 0.1 M HAuCl4 solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "LMW CS",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1% w/v LMW CS (dissolved in 1% v/v acetic acid)"
+    }
+   ],
+   "temperature_C": {
+    "value": 40,
+    "evidence": "sonication for 2 h at 40 Hz"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "sonication for 2 h at 40 Hz"
+   },
+   "pH": {
+    "value": 7.4,
+    "evidence": "the pH of AuNPs solution was adjusted from pH 6.8 to 7.4 by adding 1 M sodium hydroxide dropwise"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": 2,
+     "evidence": "the average particle size of AuNPs-CLRE and -HLRE was approximately 15–17 nm and 20–22 nm, respectively as determined by TEM"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 208,
+     "evidence": "the particle size of AuNPs-CLRE was 208 ± 36 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 523,
+     "evidence": "the formation was confirmed by the absorption band around 523–544 nm"
+    }
+   },
+   "post_synthesis_modification": "CS coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "DsiRNA",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 190,
+   "surface_chemistry": "CS",
+   "evidence": "DsiRNA-AuNPs incorporated into the thermoresponsive gels were tested (F6-F11) by seeding HDFs on top of the gels"
+  },
+  {
+   "drug": "DsiRNA",
+   "carrier_synthesis_id": "S2",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 208,
+   "surface_chemistry": "CS",
+   "evidence": "DsiRNA-AuNPs incorporated into the thermoresponsive gels were tested (F6-F11) by seeding HDFs on top of the gels"
+  }
+ ],
+ "notes": "Two syntheses for AuNPs-CLRE and AuNPs-HLRE. The particle sizes differ between TEM and DLS measurements. Freeze drying may have caused aggregation. The route is inferred as Citrate-NaBH4 based on the reduction method described.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

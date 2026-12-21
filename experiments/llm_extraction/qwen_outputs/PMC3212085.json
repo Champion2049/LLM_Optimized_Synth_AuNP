@@ -1,0 +1,66 @@
+{
+ "doi": "10.1186/1556-276x-6-547",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "spontaneous reduction of Au3+ ions in detergent solution",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "KAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 0.4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.4 mM KAuCl4 was added to 10 mL of 1 wt.% aqueous solution of the detergent at room temperature"
+    },
+    {
+     "role": "stabilizer",
+     "name": "detergent",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of 1 wt.% aqueous solution of the detergent"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "at room temperature"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "the time needed for its completion mainly depended on the concentration of the reactants and on the reaction temperature"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "other",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 546,
+     "evidence": "the characteristic surface plasmon resonance band of AuNPs centered at 546 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis produces variable shapes (triangular, spherical, hexagonal, pentagonal) depending on temperature. The TEM images show a mixture of shapes and sizes. The SPR band at 546 nm is reported. The paper also mentions catalytic activity for 4-nitrophenol reduction.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

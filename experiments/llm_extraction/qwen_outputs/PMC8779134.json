@@ -1,0 +1,51 @@
+{
+ "doi": "10.3390/molecules27020538",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "sodium citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": 1,
+     "concentration_pct_wv": 1,
+     "evidence": "1 mL of 1% chloroauric acid solution"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 1.5,
+     "concentration_pct_wv": 1,
+     "evidence": "1.5 mL of 1% sodium citrate solution"
+    }
+   ],
+   "temperature_C": {
+    "boiling_or_reflux": true,
+    "evidence": "the solution was heated with a magnetic stirrer until it started to boil"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "the heating and stirring were continued for 10 min"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "the prepared colloidal gold solution had a single absorption peak at the detection wavelength of 520 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AuNPs were characterized by UV-vis absorption and TEM, but no specific TEM diameter was reported in the text.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

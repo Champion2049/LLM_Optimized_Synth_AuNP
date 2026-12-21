@@ -1,0 +1,21 @@
+{
+  "doi": "10.1002/agt2.70043",
+  "syntheses": [
+    {"id": "S1", "source": "described", "route": "Turkevich", "route_reason": "citrate reduction of boiling HAuCl4", "uses_seed_from": null,
+     "reagents": [
+      {"role": "reducer", "name": "sodium citrate tribasic dihydrate", "volume_mL": 5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 150, "evidence": "Sodium citrate tribasic dihydrate (150 mg, 5 mL)"},
+      {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 300, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 45, "evidence": "HAuCl4·3H2O (45 mg, 300 mL)"}
+     ],
+     "temperature_C": {"value": 120, "evidence": "under boiling conditions (120°C)"},
+     "time_min": {"value": 15, "evidence": "After 15 min, the solution mixture was cooled"},
+     "pH": null,
+     "product": {"shape": null,
+      "tem_diameter_nm": {"value": 20, "evidence": "Citrate-stabilized AuNPs (~20 nm)"},
+      "rod_length_nm": null, "rod_width_nm": null,
+      "hydrodynamic_nm": {"value": 18, "evidence": "The diameter of the AuNPs increases in size from 18 nm to a cluster of approximately 500 nm"},
+      "zeta_mV": null, "spr_nm": null},
+     "post_synthesis_modification": "Aggregated with arginine/cysteine-containing peptides"}
+  ],
+  "drug_loading": [],
+  "notes": "The ~20 nm size is the nominal size in the methods, method of measurement not stated. 18 nm is from the DLS study (Zetasizer) and a different count-based figure."
+}

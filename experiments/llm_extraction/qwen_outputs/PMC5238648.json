@@ -1,0 +1,236 @@
+{
+ "doi": "10.3762/bjnano.7.193",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "uses D-glucose as reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Colloidal gold NPs were synthesized using D-glucose as the reducing agent via a typical short procedure at 60 °C"
+    },
+    {
+     "role": "reducer",
+     "name": "D-glucose",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Colloidal gold NPs were synthesized using D-glucose as the reducing agent via a typical short procedure at 60 °C"
+    }
+   ],
+   "temperature_C": {
+    "value": 60,
+    "evidence": "Colloidal gold NPs were synthesized using D-glucose as the reducing agent via a typical short procedure at 60 °C"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "Colloidal gold NPs were synthesized using D-glucose as the reducing agent via a typical short procedure at 60 °C"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12,
+     "sd": null,
+     "evidence": "Figure 2A(b) shows the gold NPs with a mean diameter of 12 nm and spherical morphology"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The NPs were also analyzed using UV–vis spectroscopy (Lambda 950 UV–vis spectrophotometer, Perkin Elmer, USA) at about 520 nm after each preparation step"
+    }
+   },
+   "post_synthesis_modification": "coated with TMC@Fe3O4"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "coprecipitation of Fe(II) and Fe(III) chloride",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "other",
+     "name": "Fe(II) chloride",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "In order to synthesize the Fe3O4 NPs, Fe(II) and Fe(III) chloride (Fe(II)/Fe(III) ratio of 0.5) were coprecipitated in the presence of NaOH"
+    },
+    {
+     "role": "other",
+     "name": "Fe(III) chloride",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "In order to synthesize the Fe3O4 NPs, Fe(II) and Fe(III) chloride (Fe(II)/Fe(III) ratio of 0.5) were coprecipitated in the presence of NaOH"
+    },
+    {
+     "role": "other",
+     "name": "NaOH",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "In order to synthesize the Fe3O4 NPs, Fe(II) and Fe(III) chloride (Fe(II)/Fe(III) ratio of 0.5) were coprecipitated in the presence of NaOH"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 10,
+     "sd": null,
+     "evidence": "The synthesized uncoated Fe3O4 NPs with an average diameter of 10 nm can be observed in Figure 2A(a)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "coated with TMC and gold NPs"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "coating with TMC polymer",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "N-trimethylchitosan (TMC)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The N-trimethylchitosan (TMC) polymer was produced using iodomethane, N-methylpyrrolidone and NaOH according to the literature"
+    },
+    {
+     "role": "other",
+     "name": "glutaraldehyde",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 25,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "In the following, 200 mg of magnetic NPs was exposed to appropriate amount of previously produced TMC (Fe3O4/TMC molar ratio of 1) in a 20 mL solution containing glutaraldehyde (25%, 2 mL), NaCl (0.5 M), and SDS (0.025 M)"
+    },
+    {
+     "role": "other",
+     "name": "NaCl",
+     "volume_mL": null,
+     "concentration_mM": 500,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "In the following, 200 mg of magnetic NPs was exposed to appropriate amount of previously produced TMC (Fe3O4/TMC molar ratio of 1) in a 20 mL solution containing glutaraldehyde (25%, 2 mL), NaCl (0.5 M), and SDS (0.025 M)"
+    },
+    {
+     "role": "other",
+     "name": "SDS",
+     "volume_mL": null,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "In the following, 200 mg of magnetic NPs was exposed to appropriate amount of previously produced TMC (Fe3O4/TMC molar ratio of 1) in a 20 mL solution containing glutaraldehyde (25%, 2 mL), NaCl (0.5 M), and SDS (0.025 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 50,
+    "evidence": "The TMC-coated magnetic NPs were produced through stirring at 50 °C for 5 h"
+   },
+   "time_min": {
+    "value": 300,
+    "evidence": "The TMC-coated magnetic NPs were produced through stirring at 50 °C for 5 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 13,
+     "sd": null,
+     "evidence": "TEM results of the magnetic TMC@Fe3O4 NPs demonstrated their homogenous structure with a mean diameter of 13 nm (Figure 2A(c))"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "coated with gold NPs"
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "coating with gold NPs",
+   "uses_seed_from": "S3",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "gold NPs",
+     "volume_mL": 25,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Next, these TMC@Fe3O4 NPs were mixed with 25 mL of freshly prepared gold NPs; and the gold–magnetic nanocomplexes were finally obtained after stirring for 1 h at room temperature"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "Next, these TMC@Fe3O4 NPs were mixed with 25 mL of freshly prepared gold NPs; and the gold–magnetic nanocomplexes were finally obtained after stirring for 1 h at room temperature"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "Next, these TMC@Fe3O4 NPs were mixed with 25 mL of freshly prepared gold NPs; and the gold–magnetic nanocomplexes were finally obtained after stirring for 1 h at room temperature"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": null,
+     "evidence": "The mean diameter of the final nanocomposites has reasonably increased after the assembly of gold NPs and reached 20 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "functionalized with MUA, streptavidin, and P1"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of gold NPs, Fe3O4 NPs, TMC@Fe3O4 NPs, and gold–magnetic nanocomposites. The gold NPs are synthesized using D-glucose as a reducing agent. The Fe3O4 NPs are synthesized via coprecipitation. The TMC@Fe3O4 NPs are produced by coating Fe3O4 NPs with TMC polymer. The gold–magnetic nanocomposites are obtained by mixing TMC@Fe3O4 NPs with gold NPs. The final nanocomposites are functionalized with MUA, streptavidin, and P1. The paper does not report drug loading.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,129 @@
+{
+  "doi": "10.3390/pharmaceutics15030862",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "inverse citrate method (citrate boiled first, precursor injected)",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "reducer",
+          "name": "trisodium citrate dihydrate (NaCt, written as NaCl)",
+          "volume_mL": 50,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": 25.8,
+          "evidence": "25.8 mg NaCl (trisodium citrate dihydrate) was dissolved in 50 mL of water."
+        },
+        {
+          "role": "other",
+          "name": "EDTA (ethylenediaminetetraacetic acid)",
+          "volume_mL": 1,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "Then, 1 mL of EDTA (3.8 mg/mL, ethylenediaminetetraacetic acid) was added to the solution"
+        },
+        {
+          "role": "gold",
+          "name": "HAuCl4·3H2O",
+          "volume_mL": 1,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "The precursor solution (8.49 mg/mL HAuCl4·3H2O, gold(III) chloride) was prepared in a separate flask according to the calculated molar ratio (MR). After boiling, 1 mL of precursor solution was injected"
+        }
+      ],
+      "temperature_C": {
+        "value": null,
+        "boiling_or_reflux": true,
+        "evidence": "and boiled for 15 min before precursor addition"
+      },
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {
+          "value": 10.5,
+          "sd": 1.3,
+          "evidence": "The average diameter of the AuNPs reached about 10.5 nm +/− 1.3 nm and 30.9 nm +/− 1.8."
+        },
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "RGD-PEG800 and RGD-PEG2000 functionalization"
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of HAuCl4 in boiling water",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "solvent",
+          "name": "water",
+          "volume_mL": 25,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "25 mL of water was stirred in a flask and heated to 100 °C"
+        },
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 10,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "Separately, 52.4 mg of HAuCl4 was dissolved in 75 mL of water, and 10 mL of the solution was poured into the hot water flask."
+        },
+        {
+          "role": "reducer",
+          "name": "NaCt (trisodium citrate dihydrate)",
+          "volume_mL": 4,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "the citrate stock was prepared by dissolving 506.3 mg of NaCt in 75 mL of water. Then, 4 mL of the stock solution was added"
+        }
+      ],
+      "temperature_C": {
+        "value": 100,
+        "evidence": "25 mL of water was stirred in a flask and heated to 100 °C"
+      },
+      "time_min": {
+        "value": 90,
+        "evidence": "Then, 4 mL of the stock solution was added to HAuCl4 and boiled for 1.5 h."
+      },
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {
+          "value": 30.9,
+          "sd": 1.8,
+          "evidence": "The average diameter of the AuNPs reached about 10.5 nm +/− 1.3 nm and 30.9 nm +/− 1.8."
+        },
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "RGD-PEG800 and RGD-PEG2000 functionalization"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Two recipes are described, both giving spherical particles, so they are recorded as two syntheses (S1 = inverse/Schulz 10 nm, S2 = Turkevich/Wang 30 nm). S1: the citrate reagent is written 'NaCl (trisodium citrate dihydrate)' in the source; 25.8 mg in 50 mL. EDTA was added at 3.8 mg/mL (not convertible to mM from the text). The HAuCl4·3H2O precursor stock was 8.49 mg/mL and 1 mL was injected; mg/mL is not converted to mM. Heating in S1 has several stages (15 min pre-boil, then heating until the colour changed to wine-red and switched off at 70 °C) with no total time stated, so time_min is null. Reported sizes conflict slightly: the synthesis text says 'only 10 ± 2 nm nanospheres could be synthesized with MR = 4', while the TEM average is given as 10.5 +/− 1.3 nm and 30.9 +/− 1.8 nm for the two samples; the TEM averages were used, with each size assigned to its nominal sample (10 nm -> S1, 30 nm -> S2). S2: 52.4 mg HAuCl4 was dissolved in 75 mL water and only 10 mL of that stock was added, so mass_mg for the gold reagent is left null; likewise 506.3 mg NaCt was dissolved in 75 mL water and 4 mL of that stock was added. 1.5 h boiling converted to 90 min. Both AuNP samples were later functionalized with RGD and PEG (800 and 2000 Da) following Yang et al. [13]. No drug loading is reported in the excerpt."
+}

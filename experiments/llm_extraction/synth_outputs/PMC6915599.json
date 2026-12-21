@@ -1,0 +1,164 @@
+{
+ "doi": "10.3390/nano9111606",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of boiling HAuCl4, seed particles",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 150,
+     "concentration_mM": 0.17,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a seed suspension (~14 nm nanospheres) was obtained in water (150 mL total volume) by reduction of HAuCl4 (final concentration of 0.17 mM), at boiling temperature and under vigorous stirring, with 2.2 mM sodium citrate"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": 2.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a seed suspension (~14 nm nanospheres) was obtained in water (150 mL total volume) by reduction of HAuCl4 (final concentration of 0.17 mM), at boiling temperature and under vigorous stirring, with 2.2 mM sodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "at boiling temperature and under vigorous stirring"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "successive HAuCl4 additions to citrate seeds at 90 °C",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "successive growth steps by addition of 1 mL of 25 mM HAuCl4 until reaching the desired size (~40 nm)"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "Then the temperature was decreased to 90 °C"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 40.0,
+     "sd": 4.6,
+     "evidence": "The average size of the samples as measured by TEM was 40.0 ± 4.6 nm for nanospheres and 47.4 ± 10.7 nm for nanostars."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 52.6,
+     "evidence": "Hydrodynamic diameters determined by dynamic light scattering, DLS, (52.6 ± 0.1 nm for nanospheres and 64.4 ± 0.3 nm for nanostars)"
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "citrate exchanged for 11-mercaptoundecanoic acid (MUA)"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "seed-mediated star growth with ascorbic acid and AgNO3 (Yuan method)",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.45,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "by adding 450 µL of 50 mM HAuCl4, followed by simultaneously addition of 450 µL of 0.1 M ascorbic acid and 900 µL of 2 mM silver nitrate"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.45,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "by adding 450 µL of 50 mM HAuCl4, followed by simultaneously addition of 450 µL of 0.1 M ascorbic acid and 900 µL of 2 mM silver nitrate"
+    },
+    {
+     "role": "shape_director",
+     "name": "silver nitrate",
+     "volume_mL": 0.9,
+     "concentration_mM": 2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "by adding 450 µL of 50 mM HAuCl4, followed by simultaneously addition of 450 µL of 0.1 M ascorbic acid and 900 µL of 2 mM silver nitrate"
+    },
+    {
+     "role": "seed",
+     "name": "aqueous seeds suspension",
+     "volume_mL": 90,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "to 90 mL of aqueous seeds suspension (~14 nm nanospheres synthesized as previously described)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "star",
+    "tem_diameter_nm": {
+     "value": 47.4,
+     "sd": 10.7,
+     "evidence": "The average size of the samples as measured by TEM was 40.0 ± 4.6 nm for nanospheres and 47.4 ± 10.7 nm for nanostars."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 64.4,
+     "evidence": "Hydrodynamic diameters determined by dynamic light scattering, DLS, (52.6 ± 0.1 nm for nanospheres and 64.4 ± 0.3 nm for nanostars)"
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "citrate exchanged for MUA (300 µL of 10 mM in ethanol)"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Seed size '~14 nm' is stated without a measurement method, so S1 has no TEM size. Star size 47.4 nm is as reported by TEM. NTA sizes also given (59.1 and 60.0 nm), not recorded."
+}

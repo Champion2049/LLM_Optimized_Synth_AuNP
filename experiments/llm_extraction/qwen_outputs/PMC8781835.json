@@ -1,0 +1,156 @@
+{
+ "doi": "10.3390/pharmaceutics14010082",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": 4.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the optimized concentration of gold salt (HAuCl4·3H2O) was added to the SM"
+    },
+    {
+     "role": "reducer",
+     "name": "rowanberries extract",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Rowanberries extract reduced both gold and silver salt to RB-AuNPs and RB-AgNPs"
+    },
+    {
+     "role": "stabilizer",
+     "name": "rowanberries extract",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Rowanberries extract reduced both gold and silver salt to RB-AuNPs and RB-AgNPs"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "the reaction took place at room temperature"
+   },
+   "time_min": {
+    "value": 0.083,
+    "evidence": "the reaction took place at room temperature within 5 s"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 95,
+     "sd": 5,
+     "evidence": "For RB-AuNPs, the core particles range found was 90–100 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 280.1,
+     "evidence": "RB-AuNPs had a size of 280.1 nm"
+    },
+    "zeta_mV": {
+     "value": -25.6,
+     "evidence": "RB-AuNPs had a zeta potential value of −25.6 mV"
+    },
+    "spr_nm": {
+     "value": 550,
+     "evidence": "RB-AuNPs showed maximum absorbance in the region of 500–600 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "silver",
+     "name": "AgNO3",
+     "volume_mL": null,
+     "concentration_mM": 4.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the optimized concentration of silver salt (AgNO3) was added to the SM"
+    },
+    {
+     "role": "reducer",
+     "name": "rowanberries extract",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Rowanberries extract reduced both gold and silver salt to RB-AuNPs and RB-AgNPs"
+    },
+    {
+     "role": "stabilizer",
+     "name": "rowanberries extract",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Rowanberries extract reduced both gold and silver salt to RB-AuNPs and RB-AgNPs"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "temperature 90 °C"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "synthesis time 20 min"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 25,
+     "sd": 5,
+     "evidence": "For RB-AgNPs, the size distribution observed was 20–30 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 177.1,
+     "evidence": "RB-AgNPs had a size of 177.1 nm"
+    },
+    "zeta_mV": {
+     "value": -28.8,
+     "evidence": "RB-AgNPs had a zeta potential value of −28.8 mV"
+    },
+    "spr_nm": {
+     "value": 450,
+     "evidence": "RB-AgNPs showed maximum absorbance in the region of 400–500 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of RB-AuNPs and RB-AgNPs was conducted using rowanberries extract as both the reducing and stabilizing agent. The optimization parameters for RB-AuNPs included a 2:8 SM ratio, 4 mM gold salt concentration, and room temperature for 5 seconds. For RB-AgNPs, the optimized parameters were a 6:4 SM ratio, 4 mM silver salt concentration, 90°C temperature, and 20 minutes. The core sizes were determined via TEM, while hydrodynamic sizes were measured via DLS. The zeta potential values were also reported. The large difference between the TEM and DLS sizes for RB-AgNPs was attributed to the capping layer.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

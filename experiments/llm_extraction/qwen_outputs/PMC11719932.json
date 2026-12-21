@@ -1,0 +1,66 @@
+{
+ "doi": "10.3390/ijms26010210",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "Citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "tetrachloroauric(III) acid trihydrate",
+     "volume_mL": 0.25,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.25 mL of a 1% (38.8 mM) aqueous solution of tetrachloroauric(III) acid trihydrate"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate 5.5-hydrate",
+     "volume_mL": 0.75,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.75 mL of a 1% aqueous trisodium citrate 5.5-hydrate solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 85,
+    "evidence": "24 mL of deionized water preheated in a shaker to ~85 °C"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "The mixture was stirred in a shaker for 30 min."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 16.5,
+     "sd": 0.5,
+     "evidence": "The results of spectrophotometric measurements (see Figure 4) indicate that the size of the AuNPs synthesized in the present work is 16–17 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 521,
+     "evidence": "The absorbance peak wavelength can be observed at 521 nm."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AuNP size is reported as 16–17 nm from spectrophotometry and 10–15 nm from AFM/EM. The discrepancy is noted in the text and included in the 'tem_diameter_nm' field with an average value of 16.5 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

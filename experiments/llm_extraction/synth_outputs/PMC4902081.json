@@ -1,0 +1,55 @@
+{
+  "doi": "10.3762/bjnano.7.58",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "UV photoreduction of HAuCl4 in glycerol, 8 min irradiation",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 1.15, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a solution of 1.15 × 10−3 M HAuCl4 (SIGMA, USA) in glycerol"},
+        {"role": "solvent", "name": "glycerol", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a solution of 1.15 × 10−3 M HAuCl4 (SIGMA, USA) in glycerol"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 8, "evidence": "the AuNPs formed after 8 min of UV radiation are shape with a size of 10 ± 2 nm"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 10, "sd": 2, "evidence": "the AuNPs formed after 8 min of UV radiation are shape with a size of 10 ± 2 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 520, "evidence": "bands corresponding to the surface plasmon resonance (SPR) around 520 or 550 nm appeared"}
+      },
+      "post_synthesis_modification": "immobilised onto 1-undecanethiol-loaded DOPC large unilamellar vesicles (AuNPs-SH-DOPC LUVs)"
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "UV photoreduction of HAuCl4 in glycerol, 13 min irradiation",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 1.15, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a solution of 1.15 × 10−3 M HAuCl4 (SIGMA, USA) in glycerol"},
+        {"role": "solvent", "name": "glycerol", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a solution of 1.15 × 10−3 M HAuCl4 (SIGMA, USA) in glycerol"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 13, "evidence": "the AuNPs formed after 13 min exhibit a hollow spherical shape with a size of 50 ± 10 nm"},
+      "pH": null,
+      "product": {
+        "shape": "other",
+        "tem_diameter_nm": {"value": 50, "sd": 10, "evidence": "the AuNPs formed after 13 min exhibit a hollow spherical shape with a size of 50 ± 10 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 550, "evidence": "bands corresponding to the surface plasmon resonance (SPR) around 520 or 550 nm appeared"}
+      },
+      "post_synthesis_modification": "immobilised onto 1-undecanethiol-loaded DOPC large unilamellar vesicles (AuNPs-SH-DOPC LUVs)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Two irradiation times (8 and 13 min) treated as two samples. The text lists SPR 'around 520 or 550 nm' for the two times without explicitly pairing them; assigned in the order given. The 13 min particles are described as hollow spherical (shape set to other). Irradiation temperature not stated (stored at 6 C afterwards)."
+}

@@ -1,0 +1,67 @@
+{
+ "doi": "10.3390/bioengineering7030068",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Turkevich",
+   "route_reason": "reaction of chloroauric acid with sodium citrate as reducing and stabilizer agents",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "colloidal AuNPs were synthesized by reacting chloroauric acid solution (HAuCl4) with sodium citrate solution as the reducing and stabilizer agents"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "colloidal AuNPs were synthesized by reacting chloroauric acid solution (HAuCl4) with sodium citrate solution as the reducing and stabilizer agents"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "colloidal AuNPs were synthesized by reacting chloroauric acid solution (HAuCl4) with sodium citrate solution as the reducing and stabilizer agents"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 8,
+     "sd": 2,
+     "evidence": "the diameter of the nanoparticles is in the majority 8–10 nm and the distribution is quite narrow"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 542,
+     "evidence": "the AFM image and recorded LSPR spectra also confirm the homogeneity of AuNPs from the line profile analysis with 1.410 nm Ra and 1.785 nm Rrms roughness values and from the overlapping of five LSPR spectra collected from five different areas of an annealed coverslip with the maximum plasmonic resonance at 542 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of colloidal AuNPs is cited from references [14,15,16]. The AuNPs are used for characterization on coverslips, but the synthesis details are not described in the text. The size distribution and SPR are derived from SEM, AFM, and LSPR data.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

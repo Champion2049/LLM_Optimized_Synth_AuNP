@@ -1,0 +1,70 @@
+{
+ "doi": "10.1042/bsr20194296",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of HAuCl4 with sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_mM": 0.03,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 ml (0.03 mM) HAuCl4 was brought in the beaker to boil under stirring for 5 min."
+    },
+    {
+     "role": "reducer",
+     "name": "Tri-sodium citrate dehydrate",
+     "volume_mL": 0.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 ml Tri-sodium citrate dehydrate (1%) solution was added at once under continuous stirring."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "under boiling conditions"
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "5 min"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 30.5,
+     "sd": null,
+     "evidence": "The HR-TEM electrograph, used for determination of the nanoparticle morphology and size, revealed well-uniformed spheres with an average size of 30.5 nm (Figure 1B)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 37.31,
+     "evidence": "The particle size distribution curve obtained from DLS measurementswas 37.31 nm (Figure 1C)."
+    },
+    "zeta_mV": {
+     "value": -34.1,
+     "evidence": "The measurement of the GNPs surface charge and zeta potential was −34.1 mV by using DLS technique (Figure 1D)."
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper mentions other sizes (25 ± 5 nm, 100 nm, 50 nm, 10 nm, 25 nm, 60 nm, 100 nm, 8 nm, 20 nm) but these are either from other studies, sample names, or not linked to the synthesis described here. Only the synthesis described in the 'Preparation and characterization of gold nanoparticles' section is included.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

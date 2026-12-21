@@ -1,0 +1,131 @@
+{
+ "doi": "10.3390/nano12183119",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of HAuCl4 by sodium citrate dihydrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.12,
+     "concentration_mM": null,
+     "concentration_pct_wv": 25,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "120 uL of HAuCl4 (250 g/L)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate dihydrate",
+     "volume_mL": 400,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 60,
+     "evidence": "0.060 g of sodium citrate dihydrate was added to 400 mL of purified water"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "the solution was heated to a slight boil"
+   },
+   "time_min": {
+    "value": 1,
+    "evidence": "the solution was heated to a slight boil under strong magnetic stirring, followed by the addition of 120 uL of HAuCl4 (250 g/L), which continued to boil and then stopped"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": null,
+     "evidence": "Au seeds with an average diameter of approximately 20 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed-mediated method using Au seeds",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "AuNPs",
+     "volume_mL": 150,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "150 mL of the above AuNPs"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 18,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "18 mL of ascorbic acid (10 mM)"
+    },
+    {
+     "role": "gold",
+     "name": "silver nitrate",
+     "volume_mL": 7.5,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "7.5 mL of aqueous silver nitrate solution (10 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "All experiments were carried out at 25 °C."
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "the Au@AgNPs were synthesized when the solution gradually changed from burgundy to orange with continuous stirring for 30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 45,
+     "sd": null,
+     "evidence": "the transmission electron microscopy (TEM) image showed that Au@AgNPs were homogeneously dispersed with a particle size of approximately 45 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 45.37,
+     "evidence": "the dynamic light scattering (DLS) data demonstrated a radius of 45.37 nm for the nanoparticles"
+    },
+    "zeta_mV": {
+     "value": -20.1,
+     "evidence": "the potential value of Au@AgNPs measured by the Zeta potential was −20.1 mV"
+    },
+    "spr_nm": {
+     "value": 400,
+     "evidence": "a broad absorption peak at 400 nm was observed for Au@AgNPs through UV–Vis absorption spectroscopy"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The Au@AgNPs are core-shell structures with a shell thickness of approximately 10 nm. The Au seeds were used for the synthesis of Au@AgNPs. The TEM and DLS data are consistent.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

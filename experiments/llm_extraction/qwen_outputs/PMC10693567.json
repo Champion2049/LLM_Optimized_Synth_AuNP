@@ -1,0 +1,81 @@
+{
+ "doi": "10.1038/s41598-023-48082-9",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "uses trisodium citrate as reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": 0.5,
+     "concentration_mM": 4.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 mL of chloroauric acid (4 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 0.5,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 mL of trisodium citrate solution (38.8 mM)"
+    },
+    {
+     "role": "shape_director",
+     "name": "DOX",
+     "volume_mL": 0.02,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 μL of aqueous 10mM DOX"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "Gold ions were then reduced slowly by citrate at room temperature"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "until a red colloidal sol of spherical GNPs formed in under an hour"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 7.4,
+     "sd": 0.5,
+     "evidence": "7.4 ± 0.5 nm diameter spherical GNPS"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "DOX bound noncovalently to the surface"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 0.2,
+   "particle_size_nm": 7.4,
+   "surface_chemistry": "trisodium citrate and DOX bound noncovalently to the surface",
+   "evidence": "the concentration of the loaded DOX was 0.2 mM"
+  }
+ ],
+ "notes": "The DOX loading was determined indirectly by measuring un-bound DOX fluorescence in the supernatant. The paper states that the supernatant was colorless and displayed negligible fluorescence compared to the initial DOX concentration, leading to the conclusion that the loaded DOX concentration was 0.2 mM.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

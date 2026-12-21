@@ -1,0 +1,134 @@
+{
+ "doi": "10.3390/pharmaceutics13091359",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth using CTAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 10,
+     "concentration_mM": 37,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 364.5,
+     "evidence": "0.3645 g of CTAB to 10 mL 40 °C warm water"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4 xH2O",
+     "volume_mL": 0.25,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.250 mL of HAuCl4 xH2O solution (0.01 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.6 mL of 0.01 M NaBH4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 25,
+     "concentration_mM": 37,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 123.4,
+     "evidence": "0.037 M of CTAB and 0.1234 g NaOL were dissolved in 25 mL of warm water"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 1.2,
+     "concentration_mM": 4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.2 mL of AgNO3 (4 mM) solution"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4·H3O",
+     "volume_mL": null,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mM HAuCl4·H3O solution was added"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 1.25,
+     "concentration_mM": 64,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.25 mL of ascorbic acid (0.064 M)"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": 0.96,
+     "concentration_mM": 37000,
+     "concentration_pct_wv": 37,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.96 mL of 37% HCl"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "The solution was kept at 30 °C for 30 min before use"
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "the resultant mixture was stirred for 30 s and left undisturbed at 30 °C for 12 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 6.1,
+     "sd": null,
+     "evidence": "an average length of 92.9 nm and width of 6.1 nm"
+    },
+    "rod_length_nm": {
+     "value": 92.9,
+     "sd": null,
+     "evidence": "an average length of 92.9 nm and width of 6.1 nm"
+    },
+    "rod_width_nm": {
+     "value": 6.1,
+     "sd": null,
+     "evidence": "an average length of 92.9 nm and width of 6.1 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -5.27,
+     "evidence": "zeta-potential of AuNRs after ligand exchange with PEG changed from +42.01 mV to −5.27 mV"
+    },
+    "spr_nm": {
+     "value": null,
+     "evidence": null
+    }
+   },
+   "post_synthesis_modification": "mPEG-SH coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis includes a seed preparation and a growth step. The seed solution is part of the same synthesis (S1) as the growth step. The post-synthesis modification is a ligand exchange with mPEG-SH.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

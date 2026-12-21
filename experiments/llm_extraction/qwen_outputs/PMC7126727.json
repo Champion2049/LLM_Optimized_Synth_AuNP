@@ -1,0 +1,66 @@
+{
+ "doi": "10.1016/j.snb.2014.07.122",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction from aqueous HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 80,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 8,
+     "evidence": "0.008 g of HAuCl4 (Sigma Chemical, St. Louis, MO, USA) was dissolved in 80 ml of distilled water as a primer solution"
+    },
+    {
+     "role": "reducer",
+     "name": "citric acid",
+     "volume_mL": 4,
+     "concentration_mM": 3.4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an additional 4-ml mixture of 3.4-mM (concentration of mini-Molar) citric acid and 15.9 ml of distilled water were utilized as a reducing solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "the HAuCl4 and citric acid was fully heated through conduction at 100 °C"
+   },
+   "time_min": {
+    "value": 11,
+    "evidence": "for approximately 11 min to enhance the reaction"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 7.31,
+     "sd": 2.34,
+     "evidence": "the TEM analysis demonstrated that the AuNPs obtained from the Lego®-like SFMs on the left side and commercial standard on the right side were mono-disperse with a mean diameter of 7.31 ± 2.34 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 523,
+     "evidence": "the UV–vis spectra of the deep red AuNP suspensions indicated relatively narrow surface plasmon bands centered at λ = 523 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper also mentions a commercial standard with a mean diameter of 9.31 ± 2.28 nm and λ = 524 nm, but this is not part of the synthesis described in the experimental section.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

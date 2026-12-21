@@ -1,0 +1,104 @@
+{
+ "doi": "10.1021/acsomega.2c00410",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of HAuCl4 under boiling",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.3,
+     "concentration_mM": 25.0,
+     "evidence": "300 μL of HAuCl4 solution (25 mM) was quickly injected"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 2.0,
+     "concentration_mM": 60.0,
+     "evidence": "2.0 mL of sodium citrate solution (60.0 mM) was added to 50.0 mL of water"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "Once the boiling was reached"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "After 10 min, the seeds were formed"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20.0,
+     "sd": 2.9,
+     "evidence": "the diameter of metal nuclei presents a Gaussian distribution with a mean size of 20 nm and σ = 2.9 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 25.2,
+     "evidence": "the average size measured with dynamic light scattering (DLS), 25.2 nm"
+    },
+    "spr_nm": {
+     "value": 532,
+     "evidence": "the absorption peak close to 532 nm, the wavelength of the visible laser line employed in this experiment for s-SNOM imaging."
+    }
+   },
+   "post_synthesis_modification": "PSS/PDDA coating via LbL"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "growth of gold shell on pre-formed seeds via Ostwald ripening",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.3,
+     "concentration_mM": 25.0,
+     "evidence": "300 μL of HAuCl4 solution (25 mM) was quickly injected"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 0.33,
+     "concentration_mM": 60.0,
+     "evidence": "330 μL of sodium citrate solution (60.0 mM) was added"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "the temperature of the system was lowered to 90 °C"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "the system was left under stirring for 20 min"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20.0,
+     "sd": 2.9,
+     "evidence": "the diameter of metal nuclei presents a Gaussian distribution with a mean size of 20 nm and σ = 2.9 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 25.2,
+     "evidence": "the average size measured with dynamic light scattering (DLS), 25.2 nm"
+    },
+    "spr_nm": {
+     "value": 532,
+     "evidence": "the absorption peak close to 532 nm, the wavelength of the visible laser line employed in this experiment for s-SNOM imaging."
+    }
+   },
+   "post_synthesis_modification": "PSS/PDDA coating via LbL"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis is repeated 13 times with the same growth procedure. The PSS/PDDA coating is applied in a layer-by-layer process, but the exact number of layers varies (L3, L5, L7, L9). The TEM and DLS sizes differ slightly, likely due to sampling and measurement method differences.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

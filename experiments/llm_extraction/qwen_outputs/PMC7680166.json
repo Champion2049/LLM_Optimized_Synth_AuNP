@@ -1,0 +1,190 @@
+{
+ "doi": "10.2147/ijn.s276714",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "HAuCl4 reduced with NaBH4 and GSH as capping agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "Tetrachloric acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 8.5,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Tetrachloric acid (8.5 mg.mL−1) (Riedel-DeHaen AG, Germany) was mixed with GSH (Riedel-DeHaen AG, Germany) (5.84 mg.mL−1)."
+    },
+    {
+     "role": "reducer",
+     "name": "Sodium borohydride",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 2,
+     "evidence": "Sodium borohydride (2 mg) was used as a reducing agent."
+    },
+    {
+     "role": "stabilizer",
+     "name": "GSH",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 5.84,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Tetrachloric acid (8.5 mg.mL−1) (Riedel-DeHaen AG, Germany) was mixed with GSH (Riedel-DeHaen AG, Germany) (5.84 mg.mL−1)."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The reaction was allowed to continue overnight"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "The reaction was allowed to continue overnight"
+   },
+   "pH": {
+    "value": 8,
+    "evidence": "The pH value of the combination was set to 8."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5,
+     "sd": null,
+     "evidence": "The results showed that the particle size was around 5 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 535,
+     "evidence": "The top peak of GNPs can be observed in the 535 nm region."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Linalool conjugated to GSH-capped GNPs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "Linalool",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.54,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Linalool (1.54 mg.mL−1) (Sigma, USA) was combined with the prepared nanoparticles."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The mixture was stirred for 12 h at 25°C"
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "The mixture was stirred for 12 h at 25°C"
+   },
+   "pH": {
+    "value": 5,
+    "evidence": "The pH of the mixture was adjusted to 5."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 16,
+     "sd": null,
+     "evidence": "LG and LGC showed a slightly increased diameter, and their dimensions were 11 and 13 nm larger than the particles observed in GNPs, respectively."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 280,
+     "evidence": "LG displays a color change from red to turbid, and the top band can be observed at almost 280 nm."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "CALNN conjugated to linalool-GSH-capped GNPs",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "CALNN",
+     "volume_mL": null,
+     "concentration_mM": 1.38,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The prepared LG was combined with CALNN (1.38 mM) (University of Ioannina, Greece) at a ratio of 10:1."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "This combination was stirred overnight at room temperature"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "This combination was stirred overnight at room temperature"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 18,
+     "sd": null,
+     "evidence": "LG and LGC showed a slightly increased diameter, and their dimensions were 11 and 13 nm larger than the particles observed in GNPs, respectively."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 300,
+     "evidence": "After conjugating the target peptide with LG, the color shifted to colorless, and the top wavelength was in the 300 nm region."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "linalool",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 78.7,
+   "particle_size_nm": 16,
+   "surface_chemistry": "GSH-capped",
+   "evidence": "The outcome data showed that, for LG, a higher percentage of released drug could be achieved after 1440 min, with a cumulative release ratio of 78.7%."
+  },
+  {
+   "drug": "linalool",
+   "carrier_synthesis_id": "S3",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 93.2,
+   "particle_size_nm": 18,
+   "surface_chemistry": "GSH-capped, CALNN-conjugated",
+   "evidence": "LGC yielded a higher drug-releasing percentage compared with LG, with the cumulative ratio reaching 93.2% after 1440 min."
+  }
+ ],
+ "notes": "The particle sizes for S2 and S3 were calculated based on the statement that they are 11 and 13 nm larger than GNPs (5 nm), but the exact sizes are not directly stated in the text. The evidence for the sizes of S2 and S3 is derived from the relative increase in diameter.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

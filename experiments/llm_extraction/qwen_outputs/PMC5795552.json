@@ -1,0 +1,142 @@
+{
+ "doi": "10.3390/s18010218",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 20,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 mL of 0.5 mM HAuCl4 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 20,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 mL of 0.25 mM sodium citrate solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "heated up to 90 °C"
+   },
+   "time_min": {
+    "value": 35,
+    "evidence": "another 30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": 2,
+     "evidence": "spherical AuNPs with an average diameter of 15 ± 2 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 550,
+     "evidence": "pure Au exhibits a sharp absorption peak centred at around 550 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "ZnO/AuNPs nanocomposite synthesis",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "AuNPs",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "different amounts of AuNPs were added into precursors"
+    },
+    {
+     "role": "solvent",
+     "name": "precursor solvents",
+     "volume_mL": 30,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "30 mL different precursor solvents to ZnO/AuNPs"
+    },
+    {
+     "role": "shape_director",
+     "name": "MEA",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL MEA was added drop by drop into the mixture solution"
+    },
+    {
+     "role": "gold",
+     "name": "Zn(CH3COO)2·2H2O",
+     "volume_mL": null,
+     "concentration_mM": 350,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 2300,
+     "evidence": "2.3 g of Zn(CH3COO)2·2H2O in 30 mL different precursor solvents to ZnO/AuNPs (Table 1)"
+    }
+   ],
+   "temperature_C": {
+    "value": 65,
+    "evidence": "kept under vigorous stirring at 65 °C"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "continuously stirred for 2 h"
+   },
+   "pH": {
+    "value": 7.2,
+    "evidence": "the PH being maintained at 7.2"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 52.5,
+     "sd": 7.5,
+     "evidence": "ZnO/AuNPs nanorods show high uniformity and dense arrays with a smaller diameter from 45 nm to 60 nm"
+    },
+    "rod_length_nm": {
+     "value": 250,
+     "sd": 50,
+     "evidence": "grow in a vertical alignment with a length from 200 nm to 300 nm"
+    },
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "heat-treated in a quartz-tube furnace at 600 °C for 2 h in nitrogen (N2)"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The ZnO/AuNPs synthesis uses AuNPs from S1 as a seed. The ZnO/AuNPs nanorods are synthesized by adding AuNPs to ZnO precursors. The ZnO/AuNPs nanorods are heat-treated at 600 °C in nitrogen. The ZnO/AuNPs nanorods are used in humidity sensors. The ZnO/AuNPs nanorods show high uniformity and dense arrays with a smaller diameter from 45 nm to 60 nm and a length from 200 nm to 300 nm. The ZnO/AuNPs nanorods display an obvious additional broader absorption band in the visible light region ranging from 400 nm to 800 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

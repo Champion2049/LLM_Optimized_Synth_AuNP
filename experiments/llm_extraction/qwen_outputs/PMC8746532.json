@@ -1,0 +1,144 @@
+{
+ "doi": "10.3390/molecules27010127",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "uses NaBH4 as reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": 2.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "aqueous solution of HAuCl4·3H2O (2 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": 7.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "fresh NaBH4 (7 mM) solution was used as a reducing agent"
+    },
+    {
+     "role": "stabilizer",
+     "name": "Pluronic P103",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.0,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "aqueous solutions of the triblock copolymer Pluronic P103 were prepared at different concentrations (0.5, 1.0, and 10 wt%)"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "reactions were carried out at 30 °C"
+   },
+   "time_min": {
+    "value": 240,
+    "evidence": "reactions were carried out at 30 °C for 4 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 1.5,
+     "sd": 0.35,
+     "evidence": "tiny AuNPs are arranged on the surface of a soft template with a size of 1.5 ± 0.35 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 6,
+     "evidence": "predominant signal is obtained at 6 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 530,
+     "evidence": "surprisingly, an excess of polymer (10 wt%) shifts the plasmon position to a lower wavelength (530 nm)"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "uses NaBH4 as reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "silver",
+     "name": "AgNO3",
+     "volume_mL": null,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "aqueous solution of AgNO3 (1 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": 7.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "fresh NaBH4 (7 mM) solution was used as a reducing agent"
+    },
+    {
+     "role": "stabilizer",
+     "name": "Pluronic P103",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "aqueous solutions of the triblock copolymer Pluronic P103 were prepared at different concentrations (0.0, 0.01, 0.1, and 1.0 wt%)"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "reactions were carried out at 30 °C"
+   },
+   "time_min": {
+    "value": 240,
+    "evidence": "reactions were carried out at 30 °C for 4 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 4.2,
+     "sd": 2.0,
+     "evidence": "TEM shows AgNPs arranged on the surface of a soft template, with a size of 4.2 ± 2.0 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 50,
+     "evidence": "for AgNPs P103 0.1%, there is only one signal, both in intensity and volume, indicating the presence NPs of 50 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 383,
+     "evidence": "the spectra exhibit absorption bands between 383 and 394 nm, which are related to the LSPR of spherical AgNPs with a radius below 20 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper reports multiple AuNP and AgNP syntheses with varying Pluronic P103 concentrations. Only the 1.0 wt% and 0.1 wt% P103 syntheses are included here as representative examples. The paper does not report drug loading or encapsulation data.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

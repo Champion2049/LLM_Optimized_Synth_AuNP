@@ -1,0 +1,120 @@
+{
+ "doi": "10.1016/j.cej.2021.131686",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "uses NaBH4 and sodium citrate as reductants",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.05,
+     "concentration_mM": 10,
+     "evidence": "50 μL of HAuCl4 (0.01 M) solution"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.1,
+     "concentration_mM": 10,
+     "evidence": "100 μL of fresh NaBH4 (0.01 M) solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 0.05,
+     "evidence": "50 μL of sodium citrate solution"
+    },
+    {
+     "role": "support",
+     "name": "g-C3N4",
+     "volume_mL": 4,
+     "concentration_pct_wv": 0.015,
+     "evidence": "4 mL of g-C3N4 (0.15 mg mL−1)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirred at 25 °C for 20 min"
+   },
+   "time_min": {
+    "value": 130,
+    "evidence": "sonicated for 10 min, followed by stirring for 1 h, then stirred for 20 min"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 8,
+     "sd": 1,
+     "evidence": "AuNPs with a diameter size of 8 ± 1 nm"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "characteristic absorption peaks of Au nanoparticles are around 520 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "uses NaBH4 and sodium citrate as reductants",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "evidence": "600 μL of HAuCl4 (0.01 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "evidence": "600 μL of fresh NaBH4 (0.01 M)"
+    },
+    {
+     "role": "support",
+     "name": "Ti3C2",
+     "evidence": "Ti3C2 suspension"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PEI",
+     "concentration_pct_wv": 1,
+     "evidence": "PEI (1%, w/v)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirred for 1 h"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "stirred for 1 h"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 4.5,
+     "sd": 1,
+     "evidence": "the diameter of AuNPs was 4.5 ± 1 nm"
+    },
+    "spr_nm": {
+     "value": 525,
+     "evidence": "characteristic absorption peaks of Au nanoparticles are around 525 nm"
+    }
+   },
+   "post_synthesis_modification": "MCH coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Two syntheses of AuNPs are described. The first is Au-g-C3N4, the second is PEI-Ru@Ti3C2@AuNPs-S7. The second synthesis includes MCH coating as post-synthesis modification. The first synthesis includes sodium citrate as a stabilizer. The second synthesis does not mention sodium citrate but uses PEI as a stabilizer. Both syntheses use NaBH4 as a reducing agent.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

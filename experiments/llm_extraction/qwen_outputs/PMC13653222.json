@@ -1,0 +1,178 @@
+{
+ "doi": "10.1002/jssc.70546",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "uses sodium citrate as reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1.0,
+     "concentration_mM": 5.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.0 mL of HAuCl4 solution (5.0 × 10−3 M) was added to 18 mL of boiling water"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate tribasic dihydrate",
+     "volume_mL": 0.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.5,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 mL of sodium citrate tribasic dihydrate (0.5% w/w)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "added to 18 mL of boiling water"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13,
+     "sd": null,
+     "evidence": "For synthesizing 13 and 45 nm GNPs, 1.0 mL and 0.365 mL of sodium citrate solution were used, respectively."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "L-cysteine functionalization"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "uses sodium citrate as reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1.0,
+     "concentration_mM": 5.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.0 mL of HAuCl4 solution (5.0 × 10−3 M) was added to 18 mL of boiling water"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate tribasic dihydrate",
+     "volume_mL": 0.365,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.5,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "For synthesizing 13 and 45 nm GNPs, 1.0 mL and 0.365 mL of sodium citrate solution were used, respectively."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "added to 18 mL of boiling water"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 45,
+     "sd": null,
+     "evidence": "For synthesizing 13 and 45 nm GNPs, 1.0 mL and 0.365 mL of sodium citrate solution were used, respectively."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "L-cysteine functionalization"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "functionalization with L-cysteine",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "L-cysteine",
+     "volume_mL": 0.1,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.1 mL of 1.0 × 10−4 M L-cysteine solution in sodium citrate-citric acid buffer (0.01 M pH 5.5) was added to 5.0 mL of GNP solution"
+    },
+    {
+     "role": "other",
+     "name": "sodium citrate-citric acid buffer",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "in sodium citrate-citric acid buffer (0.01 M pH 5.5)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "kept under stirring for 2 h"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "kept under stirring for 2 h"
+   },
+   "pH": {
+    "value": 5.5,
+    "evidence": "in sodium citrate-citric acid buffer (0.01 M pH 5.5)"
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "pepsin",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 100,
+   "particle_size_nm": 13,
+   "surface_chemistry": "GNP with cysteine functionalization",
+   "evidence": "In all conditions, GNP presented a binding capacity of approximately 100%."
+  },
+  {
+   "drug": "pepsin",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 100,
+   "particle_size_nm": 45,
+   "surface_chemistry": "GNP with cysteine functionalization",
+   "evidence": "In all conditions, GNP presented a binding capacity of approximately 100%."
+  }
+ ],
+ "notes": "The paper discusses the immobilization of pepsin on various nanomaterials, including GNPs of 13 and 45 nm. The synthesis of GNPs is described using the citrate method. The functionalization of GNPs with cysteine is also described as a separate step. The immobilization efficiency of pepsin on GNPs is reported as approximately 100%.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

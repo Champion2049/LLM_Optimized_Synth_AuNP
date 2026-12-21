@@ -1,0 +1,100 @@
+{
+ "doi": "10.2147/ijn.s331909",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "Boiling HAuCl4 with sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4 4H2O",
+     "volume_mL": 100,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a 100 mL aqueous solution of HAuCl4 4H2O (1 mM, 99.99%, Sigma)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate tribasic dihydrate",
+     "volume_mL": 10,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of sodium citrate tribasic dihydrate solution (38.8 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "poly(ethylene glycol) methyl ether thiol",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 10,
+     "evidence": "Ten milligrams of poly(ethylene glycol) methyl ether thiol (mPEG-SH) (MW=6000, Sigma)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "brought to the boil"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "refluxed for an additional 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 16,
+     "sd": null,
+     "evidence": "TEM image of the prepared GNPs (Figure 1A) showed monodispersed spherical nanoparticles of mean diameter 16 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 22,
+     "evidence": "DLS measurements of GNPs colloid showed average hydrodynamic diameter of 22±2.1 nm"
+    },
+    "zeta_mV": {
+     "value": -16.42,
+     "evidence": "GNPs have a negative surface charge of −16.42 mV"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "extinction spectrum at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "sorafenib tosylate",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": null,
+   "surface_chemistry": null,
+   "evidence": null
+  },
+  {
+   "drug": "sorafenib tosylate",
+   "carrier_synthesis_id": "S1",
+   "metric": "encapsulation_efficiency_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": null,
+   "surface_chemistry": null,
+   "evidence": null
+  }
+ ],
+ "notes": "The drug loading and encapsulation efficiency values are not provided in the text, only the equations. The PEGylation step is considered a post-synthesis modification. The paper also describes other nanoparticles (PLGA and PCL) but they are not gold-based.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

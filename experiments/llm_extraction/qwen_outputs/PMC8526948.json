@@ -1,0 +1,305 @@
+{
+ "doi": "10.2147/ijn.s322856",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of HAuCl4 under boiling",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.156,
+     "concentration_mM": 150,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "156 μL of 150 mM HAuCl4 was dissolved in 80 mL of triple-distilled water by boiling in the dark for 10 min."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 3,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 92,
+     "evidence": "sodium citrate solution (92 mg dissolved in 3 mL of triple-distilled water) was injected with stirring while boiling for 30 min."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "by boiling in the dark for 10 min"
+   },
+   "time_min": {
+    "value": 40,
+    "evidence": "boiling in the dark for 10 min... boiling for 30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 18,
+     "sd": 1,
+     "evidence": "the shape of AuNP@MPA was almost spherical having a compact size of 18±1 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -25,
+     "evidence": "the unmodified AuNPs (Au@MPA) have a negative charge... charge value changed from −25 to +22 after FA modification"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "unmodified AuNPs have an absorption peak at 520 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "MPA coating of AuNPs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "MPA",
+     "volume_mL": 3,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3 mL of 0.01 M MPA ethanol solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "reaction with 3 mL of 0.01 M MPA ethanol solution was carried out for 2 h"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "reaction with 3 mL of 0.01 M MPA ethanol solution was carried out for 2 h"
+   },
+   "pH": {
+    "value": 11,
+    "evidence": "the pH was adjusted to 11"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 18,
+     "sd": 1,
+     "evidence": "the shape of AuNP@MPA was almost spherical having a compact size of 18±1 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -25,
+     "evidence": "the unmodified AuNPs (Au@MPA) have a negative charge... charge value changed from −25 to +22 after FA modification"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "unmodified AuNPs have an absorption peak at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "MPA coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "PEGylation of Au@MPA",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "PEG",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 20,
+     "evidence": "PEG (20 mg) was added"
+    },
+    {
+     "role": "other",
+     "name": "EDC",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 7,
+     "evidence": "EDC (7 mg) and NHS (10.5 mg) were added"
+    },
+    {
+     "role": "other",
+     "name": "NHS",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 10.5,
+     "evidence": "EDC (7 mg) and NHS (10.5 mg) were added"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "the mixture was stirred for 24 h at RT"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "the mixture was stirred for 24 h at RT"
+   },
+   "pH": {
+    "value": 6.5,
+    "evidence": "the solution pH was adjusted to 6.5 with MES"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 28,
+     "sd": 1,
+     "evidence": "the average diameter of AuNP@MPA-PEG-FA particles was 28±1 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 22,
+     "evidence": "charge value changed from −25 to +22 after FA modification"
+    },
+    "spr_nm": {
+     "value": 680,
+     "evidence": "surface modification of the AuNPs by FA and PEG led to a blue shift, showing an absorption peak at 680 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "FA modification of Au@MPA-PEG",
+   "uses_seed_from": "S3",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "FA",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of activated FA was added"
+    }
+   ],
+   "temperature_C": {
+    "value": 45,
+    "evidence": "the flask was maintained in a 45 °C oil bath for 5 min"
+   },
+   "time_min": {
+    "value": 360,
+    "evidence": "after 6 h of the reaction"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 28,
+     "sd": 1,
+     "evidence": "the average diameter of AuNP@MPA-PEG-FA particles was 28±1 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 22,
+     "evidence": "charge value changed from −25 to +22 after FA modification"
+    },
+    "spr_nm": {
+     "value": 680,
+     "evidence": "surface modification of the AuNPs by FA and PEG led to a blue shift, showing an absorption peak at 680 nm"
+    }
+   },
+   "post_synthesis_modification": "FA modification"
+  },
+  {
+   "id": "S5",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "PTX loading onto Au@MPA-PEG-FA",
+   "uses_seed_from": "S4",
+   "reagents": [
+    {
+     "role": "drug",
+     "name": "PTX",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 26,
+     "evidence": "26 mg of PTX was added"
+    },
+    {
+     "role": "other",
+     "name": "triethylamine",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 2,
+     "evidence": "triethylamine (2 mg) for 12 h"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "dropwise addition of triethylamine (2 mg) for 12 h in a nitrogen protection environment"
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "dropwise addition of triethylamine (2 mg) for 12 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 28,
+     "sd": 1,
+     "evidence": "the average diameter of AuNP@MPA-PEG-FA particles was 28±1 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 31,
+     "evidence": "charge value... then to +31 after PTX loading"
+    },
+    "spr_nm": {
+     "value": 680,
+     "evidence": "surface modification of the AuNPs by FA and PEG led to a blue shift, showing an absorption peak at 680 nm"
+    }
+   },
+   "post_synthesis_modification": "PTX loading"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "paclitaxel",
+   "carrier_synthesis_id": "S5",
+   "metric": "loading_efficiency_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 28,
+   "surface_chemistry": "MPA-PEG-FA",
+   "evidence": "Au@MPA-PEG-FA was loaded with the anti-tumor drug PTX to obtain the final product Au@MPA-PEG-FA-PTX"
+  }
+ ],
+ "notes": "The drug loading efficiency percentage is not explicitly stated in the text. The particle size reported for Au@MPA-PEG-FA-PTX is the same as for Au@MPA-PEG-FA, indicating no significant change in size after PTX loading.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

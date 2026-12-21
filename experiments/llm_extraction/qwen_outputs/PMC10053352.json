@@ -1,0 +1,70 @@
+{
+ "doi": "10.3390/pharmaceutics15030864",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "reduction of tetrachloroauric acid with sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "tetrachloroauric(III) acid trihydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "reduction of tetrachloroauric(III) acid with sodium citrate"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate tribasic dihydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "reduction of tetrachloroauric(III) acid with sodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "not specified"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "not specified"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "not specified"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 14.6,
+     "sd": 2.3,
+     "evidence": "TEM images analysis confirmed the DLS data (14.6 ± 2.3 nm mean size) and showed the spherical particles shape"
+    },
+    "hydrodynamic_nm": {
+     "value": 14.5,
+     "evidence": "DLS analysis of gold nanoparticles (AuNPs) obtained by reduction of tetrachloroauric(III) acid (HAuCl4) according to the Turkevich’s method showed a size of 14.5 ± 1.6 nm in number"
+    },
+    "zeta_mV": {
+     "value": -39.9,
+     "evidence": "The zeta potential analysis showed a slightly negative charge (−39.9 ± 3.3 mV)"
+    },
+    "spr_nm": {
+     "value": null,
+     "evidence": "not specified"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of FA-PEG3.5kDa-SH, Rho-PEG2kDa-SH, and FA-C5-Rho, but these are not gold nanoparticle syntheses. The only gold nanoparticle synthesis described is the Turkevich method. The paper also describes the decoration of AuNPs with these thiolated derivatives, but these are post-synthesis modifications and not separate syntheses.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

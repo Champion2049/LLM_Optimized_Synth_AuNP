@@ -1,0 +1,34 @@
+{"doi":"10.3762/bjnano.17.80","syntheses":[
+{"id":"S1","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"thermal polycrystalline seeds for bipyramid growth (CTAC, citric acid, NaBH4)","uses_seed_from":null,
+"reagents":[
+{"role":"gold","name":"HAuCl4·3H2O","volume_mL":10,"concentration_mM":0.25,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"10 mL of 0.25 mM HAuCl4·3H2O were reduced with 0.25 mL of 25 mM sodium borohydride"},
+{"role":"reducer","name":"NaBH4","volume_mL":0.25,"concentration_mM":25,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"10 mL of 0.25 mM HAuCl4·3H2O were reduced with 0.25 mL of 25 mM sodium borohydride"},
+{"role":"surfactant","name":"CTAC","volume_mL":null,"concentration_mM":50,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"in an aqueous solution containing 50 mM CTAC and 5 mM citric acid"},
+{"role":"other","name":"citric acid","volume_mL":null,"concentration_mM":5,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"in an aqueous solution containing 50 mM CTAC and 5 mM citric acid"}],
+"temperature_C":{"value":80,"evidence":"transferred to a silicone bath at 80 °C and stirred for 90 min"},"time_min":{"value":90,"evidence":"transferred to a silicone bath at 80 °C and stirred for 90 min"},"pH":null,
+"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},"post_synthesis_modification":null},
+{"id":"S2","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB/AgNO3/HCl/ascorbic acid overgrowth of seeds to bipyramids","uses_seed_from":"S1",
+"reagents":[
+{"role":"surfactant","name":"CTAB","volume_mL":50,"concentration_mM":100,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"a solution containing 50 mL of 100 mM CTAB, 2.5 mL of 10 mM HAuCl4·3H2O"},
+{"role":"gold","name":"HAuCl4·3H2O","volume_mL":2.5,"concentration_mM":10,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"50 mL of 100 mM CTAB, 2.5 mL of 10 mM HAuCl4·3H2O"},
+{"role":"shape_director","name":"AgNO3","volume_mL":0.5,"concentration_mM":10,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"500 µL of 10 mM silver nitrate"},
+{"role":"pH","name":"HCl","volume_mL":1,"concentration_mM":1000,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"1 mL of 1 M hydrochloric acid"},
+{"role":"reducer","name":"ascorbic acid","volume_mL":0.4,"concentration_mM":100,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"400 µL of 100 mM ascorbic acid"}],
+"temperature_C":{"value":30,"evidence":"The mixture was kept at 30 °C for about 2 h"},"time_min":{"value":120,"evidence":"The mixture was kept at 30 °C for about 2 h"},"pH":null,
+"product":{"shape":"other","tem_diameter_nm":null,"rod_length_nm":{"value":75,"sd":3,"evidence":"gold bipyramids with an average longitudinal size of 75 ± 3 nm"},"rod_width_nm":{"value":25,"sd":2,"evidence":"a transverse size of 25 ± 2 nm"},"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":{"value":753,"evidence":"a plasmon resonance maximum around 753 nm"}},"post_synthesis_modification":"NBT (4-nitrothiophenol) functionalization"},
+{"id":"S3","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB/NaBH4 seeds for thin long nanorods","uses_seed_from":null,
+"reagents":[
+{"role":"reducer","name":"NaBH4","volume_mL":0.6,"concentration_mM":10,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"aqueous sodium borohydride solution (10 mM, 0.6 mL)"},
+{"role":"surfactant","name":"CTAB","volume_mL":10,"concentration_mM":100,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"CTAB (0.1 M, 10 mL)"},
+{"role":"gold","name":"HAuCl4","volume_mL":0.25,"concentration_mM":10,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"HAuCl4 (10 mM, 0.25 mL)"}],
+"temperature_C":null,"time_min":null,"pH":null,
+"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},"post_synthesis_modification":null},
+{"id":"S4","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"silver-assisted hydroquinone growth of gold nanorods in CTAB","uses_seed_from":"S3",
+"reagents":[
+{"role":"shape_director","name":"AgNO3","volume_mL":3.5,"concentration_mM":100,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"Silver nitrate (3.5 mL, 0.1 M) was added"},
+{"role":"gold","name":"HAuCl4","volume_mL":500,"concentration_mM":0.5,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"HAuCl4 (500 mL, 0.5 mM) in 0.1 M CTAB"},
+{"role":"reducer","name":"hydroquinone","volume_mL":25,"concentration_mM":100,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"aqueous hydroquinone solution (25 mL, 0.1 M)"},
+{"role":"seed","name":"seed solution","volume_mL":8,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"Then, 8 mL of the seeds were added"}],
+"temperature_C":{"value":30,"evidence":"left overnight at 30 °C without stirring"},"time_min":null,"pH":null,
+"product":{"shape":"rod","tem_diameter_nm":null,"rod_length_nm":{"value":95,"sd":null,"evidence":"thin nanorods with an average thickness of about 20 nm and a length of about 95 nm"},"rod_width_nm":{"value":20,"sd":null,"evidence":"thin nanorods with an average thickness of about 20 nm and a length of about 95 nm"},"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":{"value":945,"evidence":"optical density of 2 at the longitudinal resonance at 945 nm"}},"post_synthesis_modification":"purification by CTAC precipitation; optional HAuCl4 titration/etching to tune LPR; NBT functionalization"}],
+"drug_loading":[],"notes":"Bipyramid dimensions placed in rod_length_nm/rod_width_nm (longitudinal/transverse). Bipyramid seed time/temperature are of the thermal ageing step. Nanorods were also length-etched (945 to 640 nm LPR) but recipe details beyond titration are not given. Overnight time not converted."}

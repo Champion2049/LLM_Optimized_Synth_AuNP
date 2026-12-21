@@ -1,0 +1,172 @@
+{
+  "doi": "10.1021/acsomega.5c00293",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "CTAC/NaBH4 gold seeds, step 1 of CTAC seeded growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.05, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "HAuCl4 (50 μL, 50 mM, aq) was added to CTAC (5 mL, 100 mM, aq), then freshly prepared ice-cold NaBH4 (2 mL, 20 mM, aq) was injected under vigorous stirring"},
+        {"role": "surfactant", "name": "CTAC", "volume_mL": 5, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "HAuCl4 (50 μL, 50 mM, aq) was added to CTAC (5 mL, 100 mM, aq), then freshly prepared ice-cold NaBH4 (2 mL, 20 mM, aq) was injected under vigorous stirring"},
+        {"role": "reducer", "name": "NaBH4 (ice-cold)", "volume_mL": 2, "concentration_mM": 20, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "HAuCl4 (50 μL, 50 mM, aq) was added to CTAC (5 mL, 100 mM, aq), then freshly prepared ice-cold NaBH4 (2 mL, 20 mM, aq) was injected under vigorous stirring"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 5, "evidence": "After 5 min, the dispersion was diluted by a factor of 10 with a CTAC solution (100 mM, aq)"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "CTAC/ascorbic acid growth on diluted seeds",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "seed", "name": "gold seeds", "volume_mL": 0.9, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "A portion of the gold seeds (0.9 mL) was combined with CTAC (200 mL, 25 mM, aq) and ascorbic acid (0.8 mL, 0.1 M, aq)"},
+        {"role": "surfactant", "name": "CTAC", "volume_mL": 200, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "A portion of the gold seeds (0.9 mL) was combined with CTAC (200 mL, 25 mM, aq) and ascorbic acid (0.8 mL, 0.1 M, aq)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.8, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "A portion of the gold seeds (0.9 mL) was combined with CTAC (200 mL, 25 mM, aq) and ascorbic acid (0.8 mL, 0.1 M, aq)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.05, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "HAuCl4 (50 μL, 50 mM, aq) was then rapidly injected at room temperature with vigorous stirring that continued for 15 min"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 15, "evidence": "HAuCl4 (50 μL, 50 mM, aq) was then rapidly injected at room temperature with vigorous stirring that continued for 15 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 10, "sd": null, "evidence": "The particles were found to grow to an average diameter of dave = 10 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "PEGylated with HS-PEG10k (PEG-AuNPs)"
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "tannic acid and citrate reduction of HAuCl4 at 70 C (Piella protocol), ultrasmall citrate AuNPs",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "tannic acid", "volume_mL": 0.15, "concentration_mM": 2.50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "tannic acid (0.15 mL, 2.50 mM, aq) was added to aqueous sodium citrate (150 mL, 1.93 mM, aq) and heated to 70 °C"},
+        {"role": "stabilizer", "name": "sodium citrate", "volume_mL": 150, "concentration_mM": 1.93, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "tannic acid (0.15 mL, 2.50 mM, aq) was added to aqueous sodium citrate (150 mL, 1.93 mM, aq) and heated to 70 °C"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 20, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "HAuCl4 (1 mL, 20 mM, aq) was injected under vigorous stirring, the mixture was heated for 5 min"}
+      ],
+      "temperature_C": {"value": 70, "evidence": "tannic acid (0.15 mL, 2.50 mM, aq) was added to aqueous sodium citrate (150 mL, 1.93 mM, aq) and heated to 70 °C"},
+      "time_min": {"value": 5, "evidence": "HAuCl4 (1 mL, 20 mM, aq) was injected under vigorous stirring, the mixture was heated for 5 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 6, "sd": null, "evidence": "Ultrasmall monodisperse citrate-capped AuNPs (cit-AuNP, d = 6 nm) were synthesized following the procedure of Piella et al."},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S4",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "two-stage CTAC/ascorbic acid growth on 10 nm particles, 0.2 mL seeds",
+      "uses_seed_from": "S2",
+      "reagents": [
+        {"role": "seed", "name": "10 nm CTAC-AuNPs", "volume_mL": 0.2, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "As-synthesized 10 nm CTAC-AuNPs (0.2 mL) and ascorbic acid (0.8 mL, 0.1 M, aq) were added to a stirred solution of CTAC (200 mL, 25 mM, aq) at room temperature."},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.8, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "As-synthesized 10 nm CTAC-AuNPs (0.2 mL) and ascorbic acid (0.8 mL, 0.1 M, aq) were added to a stirred solution of CTAC (200 mL, 25 mM, aq) at room temperature."},
+        {"role": "surfactant", "name": "CTAC", "volume_mL": 200, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "As-synthesized 10 nm CTAC-AuNPs (0.2 mL) and ascorbic acid (0.8 mL, 0.1 M, aq) were added to a stirred solution of CTAC (200 mL, 25 mM, aq) at room temperature."},
+        {"role": "gold", "name": "HAuCl4 (first addition)", "volume_mL": 1, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "HAuCl4 (1 mL, 50 mM, aq) was then injected rapidly, stirring was halted, and the mixture was left undisturbed for 1 h."},
+        {"role": "gold", "name": "HAuCl4 (second addition)", "volume_mL": 0.075, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Gentle stirring was then resumed, HAuCl4 (75 μL, 50 mM, aq) was added rapidly, and stirring was again halted."}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 41.9, "sd": null, "evidence": "The procedure yielded large spherical AuNPs having dave = 41.9 nm."},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "PEGylated with HS-PEG10k (PEG-AuNPs)"
+    },
+    {
+      "id": "S5",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "same two-stage growth with 0.5 mL seeds and 50 uL final HAuCl4",
+      "uses_seed_from": "S2",
+      "reagents": [
+        {"role": "seed", "name": "10 nm CTAC-AuNPs", "volume_mL": 0.5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.5 mL of 10 nm particles were added initially, and 50 μL of aq HAuCl4 (50 mM) were added in the last step."},
+        {"role": "gold", "name": "HAuCl4 (last step)", "volume_mL": 0.05, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.5 mL of 10 nm particles were added initially, and 50 μL of aq HAuCl4 (50 mM) were added in the last step."}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 31.0, "sd": null, "evidence": "To form smaller AuNPs (dave = 31.0 nm), the procedure above was repeated"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "PEGylated with HS-PEG10k (PEG-AuNPs)"
+    },
+    {
+      "id": "S6",
+      "source": "commercial",
+      "route": "Turkevich",
+      "route_reason": "purchased citrate-capped AuNPs",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 20, "sd": null, "evidence": "Larger cit-AuNPs (d = 20 nm) were purchased from TedPella and used as received."},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S4 and S5 have multi-stage additions so time_min null (1 h wait after first HAuCl4 addition). Seed for S4/S5 is the 10 nm CTAC-AuNP of S2. S4 base recipe stated for the 41.9 nm particles; S5 gives only differences. Hydrodynamic diameter of 88.1 nm belongs to PEG-AuNPs in DCM and is not attached. Bifrustum particles are mentioned but their recipe is not given."
+}

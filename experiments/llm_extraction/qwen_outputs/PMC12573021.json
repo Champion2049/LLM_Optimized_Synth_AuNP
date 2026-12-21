@@ -1,0 +1,77 @@
+{
+ "doi": "10.1021/acsomega.5c05251",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of HAuCl4 under reflux",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 0.25,
+     "concentration_mM": 40,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "250 μL of 40 mM HAuCl4·3H2O"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": 1,
+     "concentration_mM": 39.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 39.1 mM trisodium citrate dihydrate"
+    },
+    {
+     "role": "stabilizer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": 1,
+     "concentration_mM": 39.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 39.1 mM trisodium citrate dihydrate"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "The mixture was refluxed under vigorous stirring."
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "The mixture was refluxed for a further 15 min to ensure the complete formation of nanoparticles."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13.8,
+     "sd": null,
+     "evidence": "monodispersed, uniform spheres with an average size of ∼13.8 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 14.81,
+     "evidence": "The DLS data indicate average hydrodynamic diameters of AuNPs, AuNP–TTPY, and GSH-added AuNPs are 14.81,14.90, and 15.21 nm, respectively"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "a characteristic plasmonic peak of AuNPs at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "TTPY coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The TTPY synthesis is not a gold nanoparticle synthesis and is omitted. The AuNP–TTPY composite is a post-synthesis modification of the AuNPs. The GSH detection procedure is not a drug loading process.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,73 @@
+{
+ "doi": "10.3390/ma6010198",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "uses sodium citrate as reducing agent and HAuCl4 as gold source",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 50,
+     "concentration_mM": 2.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A solution of 2.5 mM of HAuCl4·3H2O was prepared by mixing 0.05 g of gold (III) chloride trihydrate in 50 mL of deionized water."
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": 100,
+     "concentration_mM": 6.6,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A second solution of 6.6 Mm sodium hydroxide (NaOH) was prepared by mixing 0.0264 g of NaOH in 100mL of deionized water."
+    },
+    {
+     "role": "reducer",
+     "name": "C6H5Na3O7",
+     "volume_mL": 50,
+     "concentration_mM": 5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A solution of 5 mM of sodium citrate (C6H5Na3O7) was prepared by mixing 0.073 g of sodium citrate with 50 mL of deionized water."
+    }
+   ],
+   "temperature_C": {
+    "value": 85,
+    "evidence": "The solution was heated to 85 °C under vigorous stirring for 30 min."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "The solution was heated to 85 °C under vigorous stirring for 30 min. Then a solution of 5 mM of sodium citrate (C6H5Na3O7) was prepared by mixing 0.073 g of sodium citrate with 50 mL of deionized water and heating 10 mL solution of sodium citrate to around 85 °C before adding it to the gold solution under vigorous mixing. The reaction was maintained at 85 °C for approximately 20 min."
+   },
+   "pH": {
+    "value": 6.6,
+    "evidence": "The pH of the 10 mL gold solution was controlled by adding NaOH until the pH reached 6.6."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 22,
+     "sd": null,
+     "evidence": "Results indicate average size diameter of 22 nm with a six-fold symmetry, as presented in Figure 1a,b."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper mentions a galvanic reaction equation but no drug loading or encapsulation data. The 'six-fold symmetry' is noted but not assigned to a specific shape category. The Berkovich indenter and hardness data are unrelated to nanoparticle characterization.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

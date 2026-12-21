@@ -1,0 +1,76 @@
+{
+ "doi": "10.1016/j.heliyon.2023.e22675",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "reduction of HAuCl4 with citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100.0,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a 1.0 mM HAuCl4 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 10.0,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10.0 mL of a 38.8 mM sodium citrate solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PVP",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 100.0,
+     "evidence": "100.0 mg of PVP"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "100 °C silicon oil bath"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "allowed to reflux for an additional 20 min"
+   },
+   "pH": {
+    "value": 6.5,
+    "evidence": "pH ≈ 6–7"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13,
+     "sd": null,
+     "evidence": "spherical AuNPs with dimensions of around 13 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 521,
+     "evidence": "absorption peak at 521 nm"
+    }
+   },
+   "post_synthesis_modification": "PVP coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The pH is given as a range (6–7), so a single value of 6.5 is used as a midpoint for simplicity. The PVP coating is considered a post-synthesis modification. The zeta potential and hydrodynamic diameter are not explicitly reported in the text.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

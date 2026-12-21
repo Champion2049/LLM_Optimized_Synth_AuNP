@@ -1,0 +1,153 @@
+{
+ "doi": "10.1039/d4ra05277c",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "cobalt template method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "quickly add 25 mM HAuCl4 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": 130,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.13 M sodium borohydride"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PVP K30",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 20,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "add PVP K30 solution with 20% (w/v)"
+    },
+    {
+     "role": "surfactant",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.05 M sodium citrate solution"
+    },
+    {
+     "role": "shape_director",
+     "name": "CoCl2",
+     "volume_mL": null,
+     "concentration_mM": 400,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.4 M cobalt chloride solution"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "stirring under ambient conditions"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "continue to stir for 6–8 min, ... continue to stir 30 min, ... continue to stir for 2 h"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "pH is adjusted with K2CO3 or HCl"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 61.9,
+     "sd": 1.03,
+     "evidence": "the average particle size is 61.90 ± 1.03 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -26.1,
+     "evidence": "the surface potential is −26 ± 0.25 mV"
+    },
+    "spr_nm": {
+     "value": 620,
+     "evidence": "the maximum absorption wavelength is 620 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "electrostatic adsorption of antibody",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "P24 monoclonal antibody (McAb, C4-016)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "P24 monoclonal antibody (McAb, C4-016) is added for electrostatic adsorption"
+    },
+    {
+     "role": "other",
+     "name": "BSA",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 10,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 μL 10% BSA is added"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "no temperature specified"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "seal for 20 min"
+   },
+   "pH": {
+    "value": 6.5,
+    "evidence": "when pH ≥ 6.5, the binding process is stable"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 61.9,
+     "sd": 1.03,
+     "evidence": "the morphology does not change compared with HGNPs"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -13,
+     "evidence": "the zeta potential of HGNPs–McAb is −13 ± 0.4 mV"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "antibody coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of HGNPs involves a cobalt template method with multiple steps and reagents. The antibody conjugation step (S2) is a post-synthesis modification of S1. The particle size of HGNPs–McAb is the same as HGNPs, indicating no significant change in core size. The zeta potential decreases after antibody conjugation.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

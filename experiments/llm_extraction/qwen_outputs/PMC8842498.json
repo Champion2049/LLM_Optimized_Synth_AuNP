@@ -1,0 +1,79 @@
+{
+ "doi": "10.1021/acs.jpcc.1c09573",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of HAuCl4 with NaBH4 in presence of sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 10,
+     "evidence": "0.01 g of HAuCl4 and 0.0075 g of sodium citrate were mixed with 100 mL of deionized water"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 3,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3 mL of 0.1 M freshly prepared NaBH4 solution was added to the mixture"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate dihydrate",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 7.5,
+     "evidence": "0.01 g of HAuCl4 and 0.0075 g of sodium citrate were mixed with 100 mL of deionized water"
+    }
+   ],
+   "temperature_C": {
+    "value": 20,
+    "evidence": "under constant stirring at 20 °C"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": 6,
+    "evidence": "zeta potential = −41.4 mV at pH 6"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 4,
+     "sd": 0.4,
+     "evidence": "the average size of 4 ± 0.4 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -41.4,
+     "evidence": "zeta potential = −41.4 mV at pH 6"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The peak at wavelength 520 nm is the signature of surface plasmon resonance"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of AuNPs and mesoporous silica, but no drug loading was reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

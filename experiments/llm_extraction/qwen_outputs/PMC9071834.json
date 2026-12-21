@@ -1,0 +1,103 @@
+{
+ "doi": "10.1039/c9ra05113a",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "electrospinning and calcination",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A given amount of gold precursor (HAuCl4·3H2O) were added directly into the PVP–TTIP solution under vigorous stirring to form PVP–TTIP–Au ES solution and the mass ratio of Au/TiO2 in the final products were 0 wt%, 3 wt%, 6 wt%, 9 wt%, and 12 wt%, respectively."
+    },
+    {
+     "role": "stabilizer",
+     "name": "PVP",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 7,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "PVP were dissolved in EtOH to obtain 7 wt% PVP–EtOH polymer solution"
+    },
+    {
+     "role": "solvent",
+     "name": "EtOH",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "PVP were dissolved in EtOH to obtain 7 wt% PVP–EtOH polymer solution"
+    },
+    {
+     "role": "other",
+     "name": "TTIP",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1500,
+     "evidence": "1.5 g of TTIP were added into a mixture of 3 mL HAc and 3 mL EtOH"
+    },
+    {
+     "role": "other",
+     "name": "HAc",
+     "volume_mL": 3,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.5 g of TTIP were added into a mixture of 3 mL HAc and 3 mL EtOH"
+    },
+    {
+     "role": "other",
+     "name": "EtOH",
+     "volume_mL": 3,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.5 g of TTIP were added into a mixture of 3 mL HAc and 3 mL EtOH"
+    }
+   ],
+   "temperature_C": {
+    "value": 500,
+    "evidence": "calcined at 500 °C for 2 hours in air to get the final products"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "calcined at 500 °C for 2 hours in air to get the final products"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10,
+     "sd": null,
+     "evidence": "From TEM images (Fig. 4a), it can be seen that the NFs is well decorated with spherical NPs, where the average size is ∼10 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "Comparing with the pure TiO2 NFs and P25 that can only absorb UV light, the TiO2–Au composite NFs have significant light absorption in the visible region (∼380–780 nm) due to the surface plasmon resonance (SPR) effect of gold."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves electrospinning and calcination to produce TiO2–Au composite NFs. The gold nanoparticles are formed during calcination and are embedded in the TiO2 matrix. The size of the gold nanoparticles is reported as ~10 nm based on TEM images. The SPR effect is observed in the visible region due to the gold nanoparticles.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

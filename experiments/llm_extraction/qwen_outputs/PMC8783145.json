@@ -1,0 +1,172 @@
+{
+ "doi": "10.1016/j.ultsonch.2022.105921",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "uses CTAB and ascorbic acid with iodide ions for shape control",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 8,
+     "concentration_mM": 100,
+     "evidence": "diluting CTAB (0.1 M) with ultrapure double distilled water (8 mL)"
+    },
+    {
+     "role": "shape_director",
+     "name": "KI",
+     "volume_mL": 0.075,
+     "concentration_mM": 10,
+     "evidence": "added KI (0.01 M, 75 µL)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.08,
+     "concentration_mM": 25400,
+     "evidence": "added HAuCl4 (25.4 mM, 80 µL)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.08,
+     "concentration_mM": 64,
+     "evidence": "ascorbic acid (0.064 M, 80 µL)"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": 0.0203,
+     "concentration_mM": 100,
+     "evidence": "NaOH (0.1 M, 20.3 µL)"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": 0.01,
+     "concentration_mM": 100,
+     "evidence": "10 µL of NaOH (0.1 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "With moderate shaking, ascorbic acid (0.064 M, 80 µL) was introduced into the solution"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "The growth process can be achieved in 10 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 40,
+     "sd": 6,
+     "evidence": "average diameter of 40 ± 6 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 550,
+     "evidence": "AuNPs show a UV–Vis absorption spectrum at 550 nm"
+    }
+   },
+   "post_synthesis_modification": "loaded onto B-GQDs via ultrasonication"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "hydrothermal synthesis of B-GQDs from glucose and boric acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "carbon_source",
+     "name": "glucose",
+     "mass_mg": 4000,
+     "evidence": "4 g of glucose was dissolved in 40 mL of deionized water"
+    },
+    {
+     "role": "dopant",
+     "name": "boric acid",
+     "mass_mg": 16,
+     "concentration_pct_wv": 0.4,
+     "evidence": "16 mg of boric acid was added (0.4 wt%)"
+    }
+   ],
+   "temperature_C": {
+    "value": 160,
+    "evidence": "hydrothermally treated for 3 h at 160 °C"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "hydrothermally treated for 3 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "other",
+    "tem_diameter_nm": {
+     "value": 4,
+     "sd": 2,
+     "evidence": "modest particle sizes ranging from 2 to 6 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "loaded with AuNPs via ultrasonication"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "ultrasonically loaded AuNPs onto B-GQDs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "carrier",
+     "name": "AuNPs",
+     "evidence": "1 mL of AuNPs"
+    },
+    {
+     "role": "carrier",
+     "name": "B-GQDs",
+     "evidence": "1 mL of B-GQDs"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "sonicated at 50 W for 1 h"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "sonicated at 50 W for 1 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "other",
+    "tem_diameter_nm": {
+     "value": 45,
+     "sd": 15,
+     "evidence": "size in the range 45 ± 15 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The Au@B-GQDs synthesis (S3) is a composite of AuNPs and B-GQDs. The AuNPs (S1) are synthesized using CTAB, ascorbic acid, and iodide ions. The B-GQDs (S2) are synthesized via hydrothermal treatment of glucose and boric acid. The Au@B-GQDs (S3) are prepared by ultrasonically loading AuNPs onto B-GQDs. The TEM diameter of AuNPs is 40 ± 6 nm, and the Au@B-GQDs have a size of 45 ± 15 nm. The SPR of AuNPs is at 550 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

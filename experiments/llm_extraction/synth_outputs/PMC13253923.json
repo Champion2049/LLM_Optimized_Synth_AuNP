@@ -1,0 +1,28 @@
+{
+  "doi": "10.1186/s11671-026-04708-1",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "NaBH4 reduction of HAuCl4 onto DSPE-PEG2000-coated Bi2S3 nanorods (surface-confined decoration)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of a HAuCl4·3H2O (10 mmol) aqueous solution"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "600 µL of ice-cold NaBH4 solution in DI water (1 mg/mL)"},
+        {"role": "stabilizer", "name": "DSPE-PEG2000", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 25, "evidence": "DSPE-PEG2000 (25 mg)"}
+      ],
+      "temperature_C": {"value": 95, "evidence": "stirring for an additional 30 min at 95 °C at 500 rpm"},
+      "time_min": {"value": 30, "evidence": "stirring for an additional 30 min at 95 °C at 500 rpm"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 3, "sd": null, "evidence": "The resultant AuNPs were typically ~3 nm in diameter"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": "lipid coating (DSPE-PEG2000 and phosphatidylcholine) of Au@Bi2S3 NRs"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Small AuNPs (~3-5 nm) decorate Bi2S3 nanorods (25 mg, 50 mL water, 80 C); the HAuCl4 amount is written as '10 mmol' (likely mM), so concentration left null. DLS sizes belong to the Au@Bi2S3 composite and are omitted. Bi2S3 synthesis ignored."
+}

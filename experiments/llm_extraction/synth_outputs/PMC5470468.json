@@ -1,0 +1,23 @@
+{
+  "doi": "10.3390/s17051078",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate added to hot HAuCl4 solution",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 20, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "20 mL of 0.5 mM HAuCl4 solution was heated to 90 °C"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 20, "concentration_mM": 0.25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "20 mL of 0.25 mM sodium citrate solution was quickly added in it"}
+      ],
+      "temperature_C": {"value": 90, "evidence": "20 mL of 0.5 mM HAuCl4 solution was heated to 90 °C"},
+      "time_min": {"value": 30, "evidence": "the reaction was allowed to continue for 30 min"},
+      "pH": null,
+      "product": {"shape": "sphere", "tem_diameter_nm": {"value": 13, "sd": 2, "evidence": "have a good spherical shape and uniform size with an average diameter of 13 ± 2 nm"}, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": {"value": 521, "evidence": "the UV-visible spectrum of AuNPs exhibits a characteristic absorption peak at 521 nm"}},
+      "post_synthesis_modification": "thiolated target DNA conjugation"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Heated 5 min at 90 °C before citrate addition; 30 min reaction after. DNA-conjugated particle size 15 ± 2 nm omitted (different particle)."
+}

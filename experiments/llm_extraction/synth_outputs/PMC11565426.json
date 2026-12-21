@@ -1,0 +1,42 @@
+{
+  "doi": "10.1016/j.reth.2024.10.003",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "boiling HAuCl4 reduced by sodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 100, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 10, "evidence": "10 mg of chloroauric acid (HAuCl₄) was dissolved in 100 mL of distilled water"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of 1 % sodium citrate solution was added to the boiling HAuCl₄ solution"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "1 mL of 1 % sodium citrate solution was added to the boiling HAuCl₄ solution"},
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "citrate seeds grown with HAuCl4 at 110 C to 60 nm AuNPs",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "seed", "name": "seed AuNPs solution", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "The seed AuNPs solution (10 mL) was diluted to 120 mL"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": null, "concentration_mM": 3.7, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "with the final trisodium citrate concentration of 3.7 × 10−3 M"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 24, "concentration_mM": 2.3, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "24 mL of HAuCl4 (2.3 × 10−3 M) was added to the solution"}
+      ],
+      "temperature_C": {"value": 110, "evidence": "The resultant mixture was heated to 110 °C"},
+      "time_min": {"value": 25, "evidence": "after the reaction had been going for around 25 min"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "FGF conjugation via SH-PEG-NHS, SH-PEG-CH3 stabilisation, then CS/HA hydrogel"
+    }
+  ],
+  "drug_loading": [
+    {"drug": "FGF (fibroblast growth factor)", "carrier_synthesis_id": "S2", "metric": "other", "definition_given": null, "value": 16, "particle_size_nm": 60, "surface_chemistry": "SH-PEG-NHS linker to FGF, SH-PEG-CH3 stabiliser", "evidence": "indicating over 16 FGF molecules attached to each AuNP"}
+  ],
+  "notes": "60 nm is the targeted AuNP size (no TEM value for the bare AuNPs); the 100-200 nm TEM size belongs to the hydrogel nanocomposite and is not recorded. Drug loading value is molecules of FGF per AuNP (lower bound)."
+}

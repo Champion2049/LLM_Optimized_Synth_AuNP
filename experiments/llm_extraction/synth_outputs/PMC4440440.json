@@ -1,0 +1,69 @@
+{
+  "doi": "10.7150/thno.11335",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB-capped HAuCl4 reduced with NaBH4 to make seeds",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "5 mL amount of 0.5 mM HAuCl4 was mixed with 5 mL of 0.2 M CTAB solution"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "5 mL amount of 0.5 mM HAuCl4 was mixed with 5 mL of 0.2 M CTAB solution"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "A 0.6 mL portion of fresh 0.01 M NaBH4 was diluted to 1 mL with water"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 5, "evidence": "the stirring was stopped after 5 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/sodium salicylate/AgNO3 growth solution seeded with S1",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 500, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 18000,
+         "evidence": "18.0 g of CTAB together with 2.2 g Sodium salicylate were dissolved in 500 mL of warm water (50-70°C)"},
+        {"role": "shape_director", "name": "sodium salicylate", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 2200,
+         "evidence": "18.0 g of CTAB together with 2.2 g Sodium salicylate were dissolved in 500 mL of warm water (50-70°C)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 20, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "20 mL of 25 mM HAuCl4 and 6 mL of 8 mM AgNO3 solution were added into the growth solution"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 6, "concentration_mM": 8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "20 mL of 25 mM HAuCl4 and 6 mL of 8 mM AgNO3 solution were added into the growth solution"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 1.28, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "1.28 mL of 0.1 M ascorbic acid was added"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 1.6, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Finally, 1.6 mL of seed solution was injected into the growth solution."}
+      ],
+      "temperature_C": {"value": 30, "evidence": "left undisturbed at 30 °C for 24 h for NR growth"},
+      "time_min": {"value": 1440, "evidence": "left undisturbed at 30 °C for 24 h for NR growth"},
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 47.26, "sd": 2.35, "evidence": "AuNRs have an average width of 22.34±1.57 nm and length of 47.26±2.35 nm"},
+        "rod_width_nm": {"value": 22.34, "sd": 1.57, "evidence": "AuNRs have an average width of 22.34±1.57 nm and length of 47.26±2.35 nm"},
+        "hydrodynamic_nm": {"value": 24.9, "evidence": "The hydrodynamic diameter of the AuNRs is estimated to be 24.90±2.15 nm."},
+        "zeta_mV": {"value": 33.33, "evidence": "The zeta potential of the prepared AuNRs is measured to be +33.33 mV"},
+        "spr_nm": {"value": 620, "evidence": "the naked AuNRs exhibit longitudinal surface plasmon resonance (LSPR) at 620 nm"}
+      },
+      "post_synthesis_modification": "PSS coating, then DOX and K-Ras siRNA complexation"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "No numeric DOX loading content or efficiency is stated in the excerpt (only release percentages), so drug_loading is empty. Final volume of the growth solution filled to 1000 mL."
+}

@@ -1,0 +1,138 @@
+{
+ "doi": "10.1186/s13036-026-00751-9",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom synthesis using HAuCl4, Na2CO3, dextrin",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "gold (III) chloride trihydrate (HAuCl₄), sodium carbonate (Na₂CO₃), dextrin, and sterile water"
+    },
+    {
+     "role": "stabilizer",
+     "name": "dextrin",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "dextrin"
+    },
+    {
+     "role": "pH",
+     "name": "Na2CO3",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl₄ was dissolved in water and neutralized with sodium carbonate before dextrin addition."
+    }
+   ],
+   "temperature_C": {
+    "value": 150,
+    "evidence": "The mixture was heated at 150 °C under continuous stirring until a characteristic wine-red coloration developed"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 19.64,
+     "sd": 1.39,
+     "evidence": "TEM characterization, as previously reported [48], demonstrated an average particle diameter of 19.64 ± 1.39 nm (range: 16.61–22.53 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "GNPs exhibited a localized SPR peak between 518 and 522 nm"
+    }
+   },
+   "post_synthesis_modification": "MUDA coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom synthesis using HAuCl4, sodium carbonate, and dextrin",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "gMNPs were synthesized in-house following a previously published protocol [25]"
+    },
+    {
+     "role": "stabilizer",
+     "name": "dextrin",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "gMNPs were synthesized in-house following a previously published protocol [25]"
+    },
+    {
+     "role": "pH",
+     "name": "sodium carbonate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "gMNPs were synthesized in-house following a previously published protocol [25]"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 40,
+     "sd": 260,
+     "evidence": "TEM analysis of gMNPs revealed predominantly spherical nanoparticles ranging from approximately 40 to 300 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 20,
+     "evidence": "Zeta potential measurements in this study showed that the gMNPs had an average surface charge of + 20 mV"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The gMNPs synthesis is described as following a previously published protocol [25], but no details are given in the text. The GNPs synthesis is described in detail. The gMNPs are described as spherical with a range of 40-300 nm, but no specific average is given. The GNPs are described with a specific average diameter of 19.64 ± 1.39 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

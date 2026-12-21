@@ -1,0 +1,115 @@
+{
+ "doi": "10.1039/d5ra05197e",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate-stabilized gold nanoparticles synthesized via boiling HAuCl4 and adding trisodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": 1.18,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A 1.18 mM solution of HAuCl4·3H2O was brought to a boil under reflux"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 10,
+     "concentration_mM": 40.67,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of 40.67 mM trisodium citrate was added"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "brought to a boil under reflux"
+   },
+   "time_min": {
+    "value": 18,
+    "evidence": "The reaction mixture was maintained under reflux for 18 minutes"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 11.87,
+     "sd": 1.45,
+     "evidence": "TEM analysis revealed that the average particle size increased from 11.87 ± 1.45 nm for C-AuNPs"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -6.47,
+     "evidence": "Zeta potential measurements showed a shift from −6.47 mV (C-AuNPs)"
+    },
+    "spr_nm": {
+     "value": 530,
+     "evidence": "Prior to centrifugation, the localized surface plasmon resonance maximum appeared at 530 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "DTT functionalization of pre-synthesized C-AuNPs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "1,4-dithioerythritol (DTT)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 30,
+     "evidence": "DTT (30 mg mL−1, dissolved in borate buffer at pH 10.0) was mixed with C-AuNPs"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 720,
+    "evidence": "shaken for 12 hours"
+   },
+   "pH": {
+    "value": 10.0,
+    "evidence": "dissolved in borate buffer at pH 10.0"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13.2,
+     "sd": 1.8,
+     "evidence": "TEM analysis revealed that the average particle size increased from 11.87 ± 1.45 nm for C-AuNPs to approximately 13.2 ± 1.8 nm following DTT functionalization"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -20.89,
+     "evidence": "Zeta potential measurements showed a shift from −6.47 mV (C-AuNPs) to −20.89 mV (DTT@C-AuNPs)"
+    },
+    "spr_nm": {
+     "value": 665,
+     "evidence": "post-centrifugation, this peak remained but exhibited a shoulder near 665 nm"
+    }
+   },
+   "post_synthesis_modification": "DTT coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The DTT@C-AuNPs synthesis is a post-synthesis modification of C-AuNPs. The size increase is attributed to the DTT layer. The zeta potential and SPR changes confirm surface modification. The paper does not report drug loading or encapsulation metrics.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

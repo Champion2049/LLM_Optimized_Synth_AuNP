@@ -1,0 +1,112 @@
+{
+ "doi": "10.3390/ma16031319",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate capped AuNPs prepared according to literature methods",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 1.0,
+     "evidence": "HAuCl4 (1 mM, 10 mL)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "evidence": "citrate capped AuNPs (cAuNPs) were also prepared according to well established literature methods"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "The citrate capped AuNPs formed only at higher temperatures (100 °C)"
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "after 5 min an SPR band was observed at 524 nm"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 14.5,
+     "evidence": "revealed spherical, monodispersed NPs which were on average 14.5 nm in size"
+    },
+    "spr_nm": {
+     "value": 524,
+     "evidence": "an SPR band was observed at 524 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "aqueous extract of Sargassum incisifolium used as capping and reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 1.0,
+     "evidence": "HAuCl4 (1 mM, 10 mL)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "Sargassum incisifolium aqueous extract (SiAE)",
+     "mass_mg": 20,
+     "evidence": "SiAE powder (20 mg) was added to HAuCl4 (1 mM, 10 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The sAuNPs were easily prepared at room temperature"
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "Aliquots (500 µL) were drawn from the reaction mixture and analyzed using UV-Visible spectroscopy every 30 s for 5 min and thereafter every 30 min for 5 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10.5,
+     "evidence": "TEM images showed spherically shaped, monodispersed sAuNPs which were 10.5 nm in size on average"
+    },
+    "hydrodynamic_nm": {
+     "value": 28.4,
+     "evidence": "DLS measurements revealed a hydrodynamic radius of 28.4 nm"
+    },
+    "zeta_mV": {
+     "value": -47.2,
+     "evidence": "a zeta potential of −47.2 mV"
+    },
+    "spr_nm": {
+     "value": 525,
+     "evidence": "UV/Visible absorption spectra revealed the characteristic surface plasmon resonance band at 525 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 10.5,
+   "surface_chemistry": "polysaccharide capping",
+   "evidence": "Loading of doxorubicin onto the sAuNPs required a few modifications, as adding doxorubicin as an aqueous solution (~2 mM) resulted in precipitation due to the acidic environment of the aqueous extract (sAuNPs have pH of ~4)"
+  }
+ ],
+ "notes": "The paper describes the synthesis of two types of AuNPs: cAuNPs (citrate capped) and sAuNPs (SiAE capped). The sAuNPs were used for drug loading with doxorubicin. The drug loading efficiency was not quantified in the provided text.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,90 @@
+{
+ "doi": "10.3390/biomedicines13081861",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "green reduction with resveratrol",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 200,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 mL 10−3 M HAuCl4 in bi-distilled water"
+    },
+    {
+     "role": "reducer",
+     "name": "resveratrol",
+     "volume_mL": 20,
+     "concentration_mM": 2.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 50,
+     "evidence": "a freshly prepared solution of 50 mg resveratrol in 20 mL 0.02 M NaOH"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": 20,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 mL 0.02 M NaOH"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "under steady stirring at 500 RPM for 10 min at room temperature"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "under steady stirring at 500 RPM for 10 min at room temperature"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 17.5,
+     "sd": 4.9,
+     "evidence": "The average diameter of GNP_R1 particles is 17.5 ± 4.9 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 46.8,
+     "evidence": "The average hydrodynamic diameter determined by dynamic light scattering (DLS) for GNP_R1 (46.8 nm) is smaller than that for GNP_R (63.3 nm) (the corresponding DLS plots are given in Figure S1A,C, Supplementary Material)."
+    },
+    "zeta_mV": {
+     "value": -16.8,
+     "evidence": "Washing reduces the zeta potential of GNP_R1 particles to −16.8 mV, compared to −20.7 mV for GNP_R, as seen from the corresponding zeta-potential plots in Figure S1B,D in Supplementary Material."
+    },
+    "spr_nm": {
+     "value": 535,
+     "evidence": "The SPR band in the visible domain of the UV-VIS spectrum, with the maximum intensity of the absorption peak at 535–538 nm, is shown in Figure 1."
+    }
+   },
+   "post_synthesis_modification": "centrifugation and washing"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": 2.9,
+   "particle_size_nm": 40,
+   "surface_chemistry": "resveratrol, piperine, and icariin",
+   "evidence": "HR-TEM images of GNP_R1 mixtures, with resveratrol and with the other biomolecules and doxorubicin, unveil the effects of therapeutic drugs"
+  }
+ ],
+ "notes": "The synthesis involves green reduction with resveratrol. The zeta potential values for functionalized GNPs are higher in magnitude compared to the original GNP_R1. The hydrodynamic diameter is larger than the TEM diameter due to the organic capping layer. The drug loading is described in terms of the presence of doxorubicin in the functionalized GNPs.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

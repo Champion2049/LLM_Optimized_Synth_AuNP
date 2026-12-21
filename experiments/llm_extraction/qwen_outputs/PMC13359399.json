@@ -1,0 +1,149 @@
+{
+ "doi": "10.1002/advs.76574",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed-mediated growth method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.5,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 mL of 25 mM HAuCl4 was added once the solution reached boiling."
+    },
+    {
+     "role": "stabilizer",
+     "name": "trisodium citrate",
+     "volume_mL": 75,
+     "concentration_mM": 2.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 48.5,
+     "evidence": "48.5 mg of trisodium citrate was dissolved in 75 mL of ultrapure water to prepare a 2.2 mM citrate solution."
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.5,
+     "concentration_mM": 60,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 mL of 60 mM trisodium citrate."
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "After boiling for 15 min, the temperature was stabilized at 90 °C"
+   },
+   "time_min": {
+    "value": 17,
+    "evidence": "After boiling for 15 min, the temperature was stabilized at 90 °C, followed by 0.5 mL of 60 mM trisodium citrate. 2 min later, HAuCl4 was added and this step was repeated for 12 cycles."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 50,
+     "sd": null,
+     "evidence": "Hydrodynamic size analysis showed a clear increase in particle size after each modification step, rising from 50 nm for Au NPs to about 75 nm for the SERS probe"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "Au NPs displayed a characteristic plasmonic absorption peak at ∼ 520 nm"
+    }
+   },
+   "post_synthesis_modification": "PB coating, CS layer, BSA stabilization"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "coating of Au NPs with PB",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "K3[Fe(CN)6]",
+     "volume_mL": 0.5,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 mL of K3[Fe(CN)6] was slowly added and stirred for 5 min"
+    },
+    {
+     "role": "other",
+     "name": "K4[Fe(CN)6]",
+     "volume_mL": 0.5,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 mL of the PB precursor solution (containing K4[Fe(CN)6] and FeCl3)"
+    },
+    {
+     "role": "other",
+     "name": "FeCl3",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 mL of the PB precursor solution (containing K4[Fe(CN)6] and FeCl3)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 300,
+    "evidence": "The reaction was maintained for 5 h under stirring to yield AuPB NPs"
+   },
+   "pH": {
+    "value": 9,
+    "evidence": "The AuPB NPs were redispersed in Na2CO3 buffer (pH = 9)"
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 75,
+     "sd": null,
+     "evidence": "Hydrodynamic size analysis showed a clear increase in particle size after each modification step, rising from 50 nm for Au NPs to about 75 nm for the SERS probe"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 700,
+     "evidence": "AuPB NPs exhibited an additional broad absorption band at 700 nm, attributable to the PB coating"
+    }
+   },
+   "post_synthesis_modification": "CS layer, BSA stabilization"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "colistin sulfate",
+   "carrier_synthesis_id": "S2",
+   "metric": "encapsulation_efficiency_pct",
+   "definition_given": "calculated from the residual colistin concentration in the supernatant after centrifugation of the SERS probe solution",
+   "value": 66.1,
+   "particle_size_nm": 75,
+   "surface_chemistry": "CS layer, BSA stabilization",
+   "evidence": "The encapsulation efficiency was calculated to be 66.1% based on the amount of CS in the supernatant and the encapsulated content."
+  }
+ ],
+ "notes": "The Au NPs were synthesized using a seed-mediated growth method with multiple cycles of HAuCl4 and trisodium citrate addition. The AuPB NPs were synthesized by coating Au NPs with PB. The SERS probe was obtained by further functionalizing AuPB NPs with a CS layer and BSA. The encapsulation efficiency of colistin sulfate was calculated based on the residual concentration in the supernatant.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

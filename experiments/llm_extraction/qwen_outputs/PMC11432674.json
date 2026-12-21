@@ -1,0 +1,236 @@
+{
+ "doi": "10.3390/ijms251810108",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction of Au3+ cations from tetrachloroauric acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "tetrachloroauric acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The first step involved the synthesis of [Au]NPs using the citrate reduction of Au3+ cations from tetrachloroauric acid."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The first step involved the synthesis of [Au]NPs using the citrate reduction of Au3+ cations from tetrachloroauric acid."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10.6,
+     "sd": 3.6,
+     "evidence": "TEM revealed that the [Au]NPs have a spherical shape with an average diameter of 10.6 ± 3.6 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 11.8,
+     "evidence": "DLS confirmed the homogeneity of the nanoparticles in the solution, showing a hydrodynamic diameter of 11.8 ± 3.5 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The absorption maximum corresponds to a wavelength of 518–520 nm, attributed to the surface plasmon resonance. The wavelength of 520 nm was selected for the quantitative assessment of nanoparticles in the conjugate solution."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "reduction of Pt4+ cations of sodium hexachloroplatinate with sodium ascorbate",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "[Au]NPs",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Based on the synthesized [Au]NPs, we conducted the synthesis of [Au@Pt]NPs by reducing Pt4+ cations of sodium hexachloroplatinate with sodium ascorbate"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium ascorbate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Based on the synthesized [Au]NPs, we conducted the synthesis of [Au@Pt]NPs by reducing Pt4+ cations of sodium hexachloroplatinate with sodium ascorbate"
+    },
+    {
+     "role": "gold",
+     "name": "sodium hexachloroplatinate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Based on the synthesized [Au]NPs, we conducted the synthesis of [Au@Pt]NPs by reducing Pt4+ cations of sodium hexachloroplatinate with sodium ascorbate"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 29.8,
+     "sd": 5.6,
+     "evidence": "TEM characterization of [Au@Pt]NPs confirmed that the particles are spherical with a spiky surface. The diameter of [Au@Pt]NPs was 29.8 ± 5.6 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 35.4,
+     "evidence": "DLS confirmed the homogeneity of the nanoparticles in solution, revealing a single peak with a hydrodynamic diameter of 35.4 ± 9.1 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 500,
+     "evidence": "For the quantitative assessment of nanoparticles in the conjugate solution, we selected absorption at a wavelength of 500 nm."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "freeze–thaw method with incubation at −20 °C for 1 h",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "oligonucleotide",
+     "name": "oligonucleotides",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The conjugation was performed using the freeze–thaw method with incubation at −20 °C for 1 h."
+    }
+   ],
+   "temperature_C": {
+    "value": -20,
+    "evidence": "The conjugation was performed using the freeze–thaw method with incubation at −20 °C for 1 h."
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "The conjugation was performed using the freeze–thaw method with incubation at −20 °C for 1 h."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 21,
+     "evidence": "For [Au]NP conjugates, a significant increase in hydrodynamic diameters to 21–23.9 nm was observed"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 21,
+     "evidence": "For [Au]NP conjugates, a significant increase in hydrodynamic diameters to 21–23.9 nm was observed"
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "freeze–thaw method with incubation at −20 °C for 1 h",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "oligonucleotide",
+     "name": "oligonucleotides",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The conjugation was performed using the freeze–thaw method with incubation at −20 °C for 1 h."
+    }
+   ],
+   "temperature_C": {
+    "value": -20,
+    "evidence": "The conjugation was performed using the freeze–thaw method with incubation at −20 °C for 1 h."
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "The conjugation was performed using the freeze–thaw method with incubation at −20 °C for 1 h."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 35.4,
+     "evidence": "For [Au@Pt]NP conjugates, the changes were less pronounced, with an increase of 2.1–10 nm relative to nanoparticles (hydrodynamic characteristics for all synthesized conjugates are presented in Table S1)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 35.4,
+     "evidence": "For [Au@Pt]NP conjugates, the changes were less pronounced, with an increase of 2.1–10 nm relative to nanoparticles (hydrodynamic characteristics for all synthesized conjugates are presented in Table S1)."
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of [Au]NPs and [Au@Pt]NPs, followed by the conjugation of these nanoparticles with oligonucleotides using the freeze–thaw method. The conjugation process is described as a separate synthesis for each type of nanoparticle. The paper also mentions the characterization of the conjugates using TEM, DLS, and FTIR spectroscopy. The conjugates are not considered as drug-loaded particles, so the drug_loading section is empty.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

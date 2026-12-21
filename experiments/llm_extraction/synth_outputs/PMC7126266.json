@@ -1,0 +1,33 @@
+{
+  "doi": "10.1016/j.bios.2015.04.035",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "boiling dilute HAuCl4 reduced with trisodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 100, "concentration_mM": null, "concentration_pct_wv": 0.01, "amount_mmol": null, "mass_mg": null,
+         "evidence": "100 mL 0.01% HAuCl4 solution was boiled for 2 min"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 3, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "3 mL 1% trisodium citrate solution (w/v) was added under constant stirring"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "100 mL 0.01% HAuCl4 solution was boiled for 2 min"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 15, "evidence": "TEM images revealed that the gold particles were uniform with an average size of 15 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 518, "evidence": "The UV–vis spectra of the gold particles displayed maximum absorbance at 518 nm"}
+      },
+      "post_synthesis_modification": "conjugated with staphylococcal protein A (SPA) at pH 6.5 and blocked with BSA"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "The 2 min boiling applies to the HAuCl4 solution before citrate addition; reaction time after citrate not stated. Colloid pH adjusted to 6.5 with K2CO3 after cooling, for conjugation."
+}

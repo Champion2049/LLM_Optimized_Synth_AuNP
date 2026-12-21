@@ -1,0 +1,55 @@
+{
+  "doi": "10.1016/j.toxrep.2021.07.002",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "HAuCl4 reduced by gallic acid at pH 10",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 100, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "solutions of 0.001 M gold (III) (HAuCl4•3H2O"},
+        {"role": "reducer", "name": "gallic acid", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Then, 100 mL of gold (III) solutions and 10 mL of the gallic acid solution were placed into a flask"},
+        {"role": "pH", "name": "NaOH", "volume_mL": null, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "adjusting pH to 10 using a basic solution of 1.0 M NaOH"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": {"value": 10, "evidence": "adjusting pH to 10 using a basic solution of 1.0 M NaOH"},
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 11.6, "sd": 2.82, "evidence": "spherical AuNPs have a slightly narrow size distribution with a mean particle size of 11.6 nm ± 2.82"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 13.5, "evidence": "The determination of hydrodynamic diameter (13.5 nm)"},
+        "zeta_mV": {"value": -23.5, "evidence": "zeta potential analysis determined a mean surface charge of -23.5 mV"},
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "HAuCl4 reduced by HEPES buffer",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": null, "concentration_mM": 0.25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "adding HAuCl4•3H2O (100 μg/mL or 0.25 mM) to the physiological solution"}
+      ],
+      "temperature_C": {"value": 37, "evidence": "(HEPES 0, 5, 10, 15, and 20 mM) at pH 7.4 and 37 °C"},
+      "time_min": null,
+      "pH": {"value": 7.4, "evidence": "(HEPES 0, 5, 10, 15, and 20 mM) at pH 7.4 and 37 °C"},
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 22.7, "sd": 5.82, "evidence": "TEM image exhibited spherical AuNPs with an average diameter of 22.7 ± 5.82 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 557, "evidence": "UV–vis spectra showed a signal of surface plasmon resonance at 557 nm"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S2 is an incidental HEPES-reduction experiment with HEPES 0-20 mM; the single TEM/SPR values are not tied to one HEPES concentration. Gallic acid '0.001 mol' amount is ambiguous so concentration left null."
+}

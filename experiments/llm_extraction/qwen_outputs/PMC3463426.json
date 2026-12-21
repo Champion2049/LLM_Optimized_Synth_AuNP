@@ -1,0 +1,94 @@
+{
+ "doi": "10.1186/1556-276x-7-450",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seeds prepared first, then growth reaction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "gold(III)chloride trihydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.1,
+     "mass_mg": 39.4,
+     "evidence": "39.4 mg (0.1 mmol) of gold(III)chloride trihydrate was dissolved in 100 mL deionized water."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate dihydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.4,
+     "mass_mg": 114,
+     "evidence": "114 mg (0.4 mmol) of sodium citrate dihydrate dissolved in 10 mL deionized water was injected to the boiling solution under vigorous stirring."
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate dihydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.4,
+     "mass_mg": 114,
+     "evidence": "114 mg (0.4 mmol) of sodium citrate dihydrate dissolved in 10 mL deionized water was injected to the boiling solution under vigorous stirring."
+    },
+    {
+     "role": "gold",
+     "name": "gold(III) chloride trihydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 3,
+     "mass_mg": 1176,
+     "evidence": "1,176 g (3 mmol) of gold(III) chloride trihydrate dissolved in 4,430 mL deionized water was slowly added to the solution with a constant flow of 420 mL/h."
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 20000,
+     "evidence": "after addition of 20 g of CTAB, was stirred for additional 3 h."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "The solution was heated to boil"
+   },
+   "time_min": {
+    "value": 570,
+    "evidence": "The solution was stirred for 8 h and after addition of 20 g of CTAB, was stirred for additional 3 h."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 55,
+     "sd": 9,
+     "evidence": "The diameter of the gold nanoparticles was not significantly influenced by thermal treatment and was determined from analyzing SEM images to be 55 ± 9 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "covered with thiol-terminated polystyrene"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis includes a seed preparation step and a growth step. The seed preparation is part of the same synthesis as the growth step. The final product is coated with polystyrene.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

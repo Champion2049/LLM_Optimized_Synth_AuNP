@@ -1,0 +1,67 @@
+{
+  "doi": "10.1021/acsomega.8b01591",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB-capped seed reduced with ice-cold NaBH4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 7.5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "7.5 mL of a 0.2 M CTAB solution was gently mixed with 0.25 mL of 0.01 M HAuCl4"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.25, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "7.5 mL of a 0.2 M CTAB solution was gently mixed with 0.25 mL of 0.01 M HAuCl4"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.6 mL of ice-cold 0.01 M NaBH4 was added to the Au–CTAB solution"}
+      ],
+      "temperature_C": {"value": 27, "evidence": "in a water bath at 27 °C. Next, a 0.01 M NaBH4 solution was prepared in ice-cold water"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/AgNO3/ascorbic acid growth solution seeded with CTAB-capped seeds",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.425, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "425 μL of a 0.01 M HAuCl4 solution was added to 10 mL of 0.2 M CTAB"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 10, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "425 μL of a 0.01 M HAuCl4 solution was added to 10 mL of 0.2 M CTAB"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": null, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Different volumes of the silver solution (ranging from 63 to 143 μL) were added to the Au growth solution"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.068, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "68 μL of a 0.1 M ascorbic acid solution was added followed by gentle stirring"},
+        {"role": "seed", "name": "Au seed solution", "volume_mL": 0.11, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "110 μL of the Au seed solution was gently added to the Au growth solution while stirring for 2 min"}
+      ],
+      "temperature_C": {"value": 27, "evidence": "in a water bath overnight at 27 °C, and the solution turned reddish pink"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 33, "sd": null, "evidence": "The resulting GNRs exhibit a size of 33 nm × 9 nm."},
+        "rod_width_nm": {"value": 9, "sd": null, "evidence": "The resulting GNRs exhibit a size of 33 nm × 9 nm."},
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "layer-by-layer PSS/PLL/HA coating with DOXO layers"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "AgNO3 stock 0.01 M; volumes 63-143 uL varied (no single value). Growth left overnight (no minutes). Seed rested 1 h before use. Only hydrodynamic sizes of coated rods given, omitted. No numeric DOX loading metric in the excerpt."
+}

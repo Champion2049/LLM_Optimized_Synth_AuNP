@@ -1,0 +1,74 @@
+{
+ "doi": "10.1186/s11671-016-1576-5",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "trisodium citrate added to HAuCl4 solution",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "appropriate volumes of 10 mM solution of trisodium citrate and 0.5 mM solution of gold trichloride were mixed to get a desired molar concentration ratio such that the total volume of the solution is 10 ml"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": 10,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "appropriate volumes of 10 mM solution of trisodium citrate and 0.5 mM solution of gold trichloride were mixed to get a desired molar concentration ratio such that the total volume of the solution is 10 ml"
+    },
+    {
+     "role": "pH",
+     "name": "HCl/NaOH",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "dilute HCl or NaOH is added to control the solution pH"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirred at room temperature for up to 48 h under ambient conditions"
+   },
+   "time_min": {
+    "value": 480,
+    "evidence": "stirred at room temperature for up to 48 h under ambient conditions"
+   },
+   "pH": {
+    "value": 5,
+    "evidence": "for a particular case of molar ratios 2:1 and 5:1 (pH 5)"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 11.7,
+     "sd": 2.2,
+     "evidence": "the synthesis of AuNPs via room temperature approach is simple and convenient and gives a narrow particle size distribution (11.7 ± 2.2 nm)"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 530,
+     "evidence": "the SPR is centered at 530, 532, 521, and 536 nm for pH values of 3, 4, 5, and 6, respectively"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes a room temperature citrate-based synthesis of AuNPs with varying citrate to gold ratios and pH. The optimal conditions for monodisperse AuNPs were found to be a citrate to gold ratio of 2:1 or 5:1 at pH 5. The synthesis was characterized by UV-Vis, TEM, FTIR, and XRD. The particles were stable for more than a month in colloidal form.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

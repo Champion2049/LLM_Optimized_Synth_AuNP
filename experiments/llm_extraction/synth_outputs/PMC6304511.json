@@ -1,0 +1,59 @@
+{
+  "doi": "10.1155/2018/4017519",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "GONR-catalysed reduction of HAuCl4 by H2O2 (no Na+)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.1, "concentration_mM": 2.9, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "100 μL 2.9 mmol/L HAuCl4, and 50 μL 0.1 mmoL/L H2O2 solutions were added before diluting to 1.5 mL with water"},
+        {"role": "reducer", "name": "H2O2", "volume_mL": 0.05, "concentration_mM": 0.1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "100 μL 2.9 mmol/L HAuCl4, and 50 μL 0.1 mmoL/L H2O2 solutions were added before diluting to 1.5 mL with water"}
+      ],
+      "temperature_C": {"value": 60, "evidence": "The mixed solution was placed in a 60°C water bath for reacting 20 min"},
+      "time_min": {"value": 20, "evidence": "The mixed solution was placed in a 60°C water bath for reacting 20 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 150, "sd": null, "evidence": "the produced nanogold in the solution was less (Figure 4(a)), with an average diameter of 150 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "GONR-catalysed reduction of HAuCl4 by H2O2 with Na+ added",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.1, "concentration_mM": 2.9, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "100 μL 2.9 mmol/L HAuCl4, and 50 μL 0.1 mmoL/L H2O2 solutions were added before diluting to 1.5 mL with water"},
+        {"role": "reducer", "name": "H2O2", "volume_mL": 0.05, "concentration_mM": 0.1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "100 μL 2.9 mmol/L HAuCl4, and 50 μL 0.1 mmoL/L H2O2 solutions were added before diluting to 1.5 mL with water"}
+      ],
+      "temperature_C": {"value": 60, "evidence": "The mixed solution was placed in a 60°C water bath for reacting 20 min"},
+      "time_min": {"value": 20, "evidence": "The mixed solution was placed in a 60°C water bath for reacting 20 min"},
+      "pH": null,
+      "product": {
+        "shape": "other",
+        "tem_diameter_nm": {"value": 100, "sd": null, "evidence": "resulting in a certain amount of nanogold with irregularly shaped particles with the average diameter of about 100 nm (Figure 4(b))"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Analytical RRS assay in which gold nanoparticles form catalytically; S1 = no Na+, S2 = Na+ added (concentration not given). Reagent volumes are for the procedure (final volume 1.5 mL); other components (ethanol, PA, GONRs 238 ng/mL) not entered. Microscopy method for the sizes is not stated explicitly (an SEM is listed in the instruments)."
+}

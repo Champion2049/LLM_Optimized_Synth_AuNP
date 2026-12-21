@@ -1,0 +1,135 @@
+{
+ "doi": "10.1021/am5017073",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "PAE templating with HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1,
+     "evidence": "1 mg of HAuCl4 or 0.1 mg of AgNO3 was coincubated with each of the PAE polymers or branched pEI25k [25 kDa poly(ethylenimine)] at polymer/metal salt weight ratios of 25:1, 50:1, and 100:1."
+    },
+    {
+     "role": "stabilizer",
+     "name": "PAE polymer",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mg of HAuCl4 or 0.1 mg of AgNO3 was coincubated with each of the PAE polymers or branched pEI25k [25 kDa poly(ethylenimine)] at polymer/metal salt weight ratios of 25:1, 50:1, and 100:1."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "Reactions were allowed to proceed in the dark at room temperature for 5 and 4 days for GNP and AgNP syntheses, respectively."
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "Reactions were allowed to proceed in the dark at room temperature for 5 and 4 days for GNP and AgNP syntheses, respectively."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": null,
+     "evidence": "The sizes of metal cores in NPGDE–1,4Bis-templated AgNPs are larger than 20 nm, with similar sizes across the three different tested weight ratios (Figure 6j–l)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 150,
+     "evidence": "The hydrodynamic diameters of all PAE–GNPs were in the sub-150 nm range (Figure 7a)."
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "This color change was corroborated by a light absorption peak maximum at approximately 520 nm, which is characteristic of spherical GNPs (Figure S3, Supporting Information)."
+    }
+   },
+   "post_synthesis_modification": "polymer/PAE coat"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "PAE templating with AgNO3",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "AgNO3",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 0.1,
+     "evidence": "1 mg of HAuCl4 or 0.1 mg of AgNO3 was coincubated with each of the PAE polymers or branched pEI25k [25 kDa poly(ethylenimine)] at polymer/metal salt weight ratios of 25:1, 50:1, and 100:1."
+    },
+    {
+     "role": "stabilizer",
+     "name": "PAE polymer",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mg of HAuCl4 or 0.1 mg of AgNO3 was coincubated with each of the PAE polymers or branched pEI25k [25 kDa poly(ethylenimine)] at polymer/metal salt weight ratios of 25:1, 50:1, and 100:1."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "Reactions were allowed to proceed in the dark at room temperature for 5 and 4 days for GNP and AgNP syntheses, respectively."
+   },
+   "time_min": {
+    "value": 576,
+    "evidence": "Reactions were allowed to proceed in the dark at room temperature for 5 and 4 days for GNP and AgNP syntheses, respectively."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": null,
+     "evidence": "The sizes of metal cores in NPGDE–1,4Bis-templated AgNPs are larger than 20 nm, with similar sizes across the three different tested weight ratios (Figure 6j–l)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 120,
+     "evidence": "All PAE-AgNPs exhibited hydrodynamic diameters in the sub-120 nm range (Figure 7b); no measurements were obtained for pEI25K due to lack of nanoparticle formation."
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 420,
+     "evidence": "Formation of AgNPs was visually observed by a change in solution color from clear to a yellow color, which was reflected in the appearance of a maximum absorption peak at approximately 420 nm (Figure S6, Supporting Information)."
+    }
+   },
+   "post_synthesis_modification": "polymer/PAE coat"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "pGL3 plasmid DNA",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 20,
+   "surface_chemistry": "positively charged polymer coating",
+   "evidence": "1,4C–1,4Bis–GNPs were then loaded with 1–250 ng of pGL3 plasmid DNA, which expresses the luciferase protein."
+  }
+ ],
+ "notes": "The paper describes multiple PAE polymers and their ratios with metal salts, but only one synthesis is detailed for each metal (Au and Ag). The PAE polymers are synthesized as described previously, but the exact synthesis is not detailed here. The UV irradiation is used for photoreduction but is not part of the nanoparticle synthesis route. The zeta potential and DNA loading are reported but not quantified in the JSON due to lack of specific values.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

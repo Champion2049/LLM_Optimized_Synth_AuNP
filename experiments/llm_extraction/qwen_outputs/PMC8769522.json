@@ -1,0 +1,85 @@
+{
+ "doi": "10.22038/ijbms.2021.58367.12960",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "uses gold salt and sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 3.9,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The aqueous HAuCl4 solution (3.9 ml with 1.25 g gold/liter) was prepared and then diluted 10 times."
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 3.9,
+     "concentration_mM": 0.02,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "NaBH4 solution (3.9 ml with 0.02 Mm concentration) and diluted 5 times."
+    },
+    {
+     "role": "stabilizer",
+     "name": "trisodium citrate",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a solution of trisodium citrate (1 ml with 1% weight) was added"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": null
+   },
+   "time_min": {
+    "value": 305,
+    "evidence": "The stirring was continued for another 5 hr until the solution was red"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5,
+     "sd": null,
+     "evidence": "The results of Transmission electron microscopy images (Figures 2 and 3) showed that the average size of the nanoparticles was 5 nm and the particles were almost spherical."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "conjugated with exotoxin A"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "exotoxin A",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 5,
+   "surface_chemistry": "conjugated by electrostatic forces",
+   "evidence": "The solutions were conjugated by electrostatic forces."
+  }
+ ],
+ "notes": "The paper does not provide a specific loading efficiency or content metric for exotoxin A conjugation. The conjugation is described as occurring via electrostatic forces.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

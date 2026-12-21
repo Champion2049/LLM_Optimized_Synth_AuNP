@@ -1,0 +1,232 @@
+{
+ "doi": "10.1038/s41598-025-32204-6",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "uses ascorbyl palmitate (AsP) as reductant and stabilizer",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.01,
+     "concentration_mM": 100000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 µL of HAuCl₄ (100 mgmL−1) was added"
+    },
+    {
+     "role": "reducer",
+     "name": "AsP",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.0,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "An AsP stock solution (1.0 mgmL−1) was prepared"
+    },
+    {
+     "role": "stabilizer",
+     "name": "AsP",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.0,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AsP was used as a surface-modifying agent"
+    },
+    {
+     "role": "solvent",
+     "name": "water",
+     "volume_mL": 9.0,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "9.0 mL of oxygen-free water was equilibrated at 70 °C"
+    }
+   ],
+   "temperature_C": {
+    "value": 70,
+    "evidence": "The reaction mixture was maintained at 70 °C for 20 min"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "The reaction mixture was maintained at 70 °C for 20 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 78,
+     "sd": null,
+     "evidence": "TEM images of the optimized formulation 2 ... show gold nanoparticles with a hydrodynamic diameter of 90.9 nanometers and an actual size of 78 nanometers"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 90.9,
+     "evidence": "DLS results for the optimal formulation at initial, 3, and 6 months are illustrated in Fig. 3A, showing an initial nanoparticle size of 90.9 nm"
+    },
+    "zeta_mV": {
+     "value": -1.1,
+     "evidence": "Surface charge measurements of the optimized formulation revealed a stable zeta potential of −1.1 mV initially"
+    },
+    "spr_nm": {
+     "value": 559,
+     "evidence": "The optimized AuNPs (sample 2), stabilized with AsP, exhibited a characteristic plasmon absorption band at 559 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "surface modification with gemcitabine",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "drug",
+     "name": "GEM",
+     "volume_mL": 0.5,
+     "concentration_mM": 10000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "500 µL of GEM stock solution (10 mgmL− 1) was mixed with 3.5 mL of optimized AuNPs (0.1 mgmL− 1)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "Tween 20",
+     "volume_mL": 1.05,
+     "concentration_mM": null,
+     "concentration_pct_wv": 30,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "30% Tween 20 as a surfactant and cosolvent"
+    },
+    {
+     "role": "solvent",
+     "name": "PEG",
+     "volume_mL": 2.45,
+     "concentration_mM": null,
+     "concentration_pct_wv": 70,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "70% matrix as the oil phase and 30% Tween 20 as a surfactant and cosolvent"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 106.0,
+     "evidence": "Dynamic light scattering analysis showed that the hydrodynamic diameter of the physically modified nanocarrier (Au-GEM-AsP-Phys) was 106.0 nm"
+    },
+    "zeta_mV": {
+     "value": -15.9,
+     "evidence": "Zeta potential measurements indicated a more negative surface charge for the surface-modified formulation (–18.3 mV) compared to the physically modified system (–15.9 mV)"
+    },
+    "spr_nm": {
+     "value": 571,
+     "evidence": "The Au-GEM-AsP-Phys formulation showed a further red shift to 571 nm"
+    }
+   },
+   "post_synthesis_modification": "GEM conjugation"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "surface modification with gemcitabine and encapsulation in AsP matrix",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "drug",
+     "name": "GEM",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "GEM-conjugated AuNPs were encapsulated within an AsP matrix"
+    },
+    {
+     "role": "stabilizer",
+     "name": "Tween 20",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 30,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AsP was dissolved in acetone (12.5 mg mL−1) and mixed with Tween 20 in a 70:30 ratio"
+    },
+    {
+     "role": "solvent",
+     "name": "AsP",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 70,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AsP was dissolved in acetone (12.5 mg mL−1) and mixed with Tween 20 in a 70:30 ratio"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 125.8,
+     "evidence": "The surface-modified formulation exhibited a hydrodynamic diameter of 125.8 nm"
+    },
+    "zeta_mV": {
+     "value": -18.3,
+     "evidence": "Zeta potential measurements indicated a more negative surface charge for the surface-modified formulation (–18.3 mV)"
+    },
+    "spr_nm": {
+     "value": 568,
+     "evidence": "In contrast, the surface-modified formulation (Au-GEM-AsP-MOD) exhibited a shift to 568 nm"
+    }
+   },
+   "post_synthesis_modification": "GEM conjugation and encapsulation"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "GEM",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 106.0,
+   "surface_chemistry": "Tween 20, GEM conjugation",
+   "evidence": "All formulations were prepared and tested at equivalent GEM concentrations, calculated from their encapsulation efficiency values determined by HPLC"
+  },
+  {
+   "drug": "GEM",
+   "carrier_synthesis_id": "S3",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 125.8,
+   "surface_chemistry": "Tween 20, GEM conjugation",
+   "evidence": "All formulations were prepared and tested at equivalent GEM concentrations, calculated from their encapsulation efficiency values determined by HPLC"
+  }
+ ],
+ "notes": "The paper describes multiple formulations of AuNPs with AsP and GEM. The first synthesis (S1) is the base AuNP synthesis using AsP as reductant and stabilizer. The second (S2) and third (S3) syntheses are surface-modified and encapsulated versions of the base AuNPs. The drug loading values are not explicitly stated as percentages but are mentioned as being calculated from encapsulation efficiency values determined by HPLC.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

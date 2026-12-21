@@ -1,0 +1,87 @@
+{
+ "doi": "10.3390/cancers15020523",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of gold salt by trisodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": 0.5,
+     "concentration_mM": 4.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 mL of aqueous solution of chloroauric acid (4 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 0.5,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 mL of aqueous trisodium citrate solution (38.8 mM)"
+    },
+    {
+     "role": "other",
+     "name": "DOX",
+     "volume_mL": 0.02,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 μL of aqueous 10 mM DOX solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "At room temperature"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "in less than an hour"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 7.4,
+     "sd": 0.5,
+     "evidence": "an average GNP diameter of 7.4 ± 0.5 nm was measured."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -30.29,
+     "evidence": "the average zeta potential was equal to −30.29 ± 1.00 mV"
+    },
+    "spr_nm": {
+     "value": 528,
+     "evidence": "the UV-vis spectra before LIPUS exposure displays a sharp peak (plasmon band) at 528 nm"
+    }
+   },
+   "post_synthesis_modification": "DOX non-covalently bound to surface"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 7.4,
+   "surface_chemistry": "trisodium citrate and DOX non-covalently bound to surface",
+   "evidence": "with trisodium citrate and DOX attached non-covalently to the surface of spherical GNPs"
+  }
+ ],
+ "notes": "The zeta potential after LIPUS exposure is included in the 'product' section as it is a post-synthesis measurement. The drug loading is marked as 'other' since the paper does not provide a specific loading efficiency or content percentage.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

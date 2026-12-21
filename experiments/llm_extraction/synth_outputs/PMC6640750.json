@@ -1,0 +1,63 @@
+{
+  "doi": "10.1021/acsomega.6b00140",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "peptide (AAAKCK) reduces HAuCl4 in phosphate buffer at room temperature",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.03, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "30 μL of 10 mM HAuCl4 was added to 270 μL of phosphate buffer solution (20 mM) and was reduced by 30 μL of each peptide solution (7 mM)"},
+        {"role": "solvent", "name": "phosphate buffer", "volume_mL": 0.27, "concentration_mM": 20, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "30 μL of 10 mM HAuCl4 was added to 270 μL of phosphate buffer solution (20 mM) and was reduced by 30 μL of each peptide solution (7 mM)"},
+        {"role": "reducer", "name": "peptide AAAKCK", "volume_mL": 0.03, "concentration_mM": 7, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "30 μL of 10 mM HAuCl4 was added to 270 μL of phosphate buffer solution (20 mM) and was reduced by 30 μL of each peptide solution (7 mM)"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": {"value": 9.0, "evidence": "GNPs produced at pH 9.0 (Figure 6C) did not present shape polydispersity"},
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 18, "sd": null, "evidence": "the size distribution histogram revealed the predominance of 18 nm GNPs"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "peptide (AAARCR) reduces HAuCl4 in phosphate buffer at room temperature",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.03, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "30 μL of 10 mM HAuCl4 was added to 270 μL of phosphate buffer solution (20 mM) and was reduced by 30 μL of each peptide solution (7 mM)"},
+        {"role": "solvent", "name": "phosphate buffer", "volume_mL": 0.27, "concentration_mM": 20, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "30 μL of 10 mM HAuCl4 was added to 270 μL of phosphate buffer solution (20 mM) and was reduced by 30 μL of each peptide solution (7 mM)"},
+        {"role": "reducer", "name": "peptide AAARCR", "volume_mL": 0.03, "concentration_mM": 7, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "30 μL of 10 mM HAuCl4 was added to 270 μL of phosphate buffer solution (20 mM) and was reduced by 30 μL of each peptide solution (7 mM)"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 79, "sd": 6, "evidence": "mean diameter of 79 ± 6 nm, as determined by scanning electron microscopy (SEM)"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 536, "evidence": "presented narrower plasmon resonance bands peaking at 536 nm"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Method section gives one general recipe ('each peptide solution (7 mM)'; buffer pH varied 2-11, kept at room temperature). S1 is AAAKCK at pH 9.0 (18 nm predominant size; technique not named in that sentence, TEM is the paper's morphology method). S2 is AAARCR, made at pH 9 and 10 (the text does not tie the 79 nm SEM size to one pH, so pH left null). Wide size ranges at pH 4 and 6 for AAAKCK not recorded."
+}

@@ -1,0 +1,105 @@
+{
+ "doi": "10.1186/s12951-021-00961-x",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method with CTAB as capping agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.25,
+     "concentration_mM": 10,
+     "evidence": "250 μL of 0.01 M HAuCl4 was added to 10 mL of 0.1 M CTAB"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "evidence": "600 μL of 0.01 M NaBH4 solution was prepared and quickly dissolved into the mixture solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 10,
+     "concentration_mM": 100,
+     "evidence": "250 μL of 0.01 M HAuCl4 was added to 10 mL of 0.1 M CTAB"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2,
+     "concentration_mM": 10,
+     "evidence": "40 mL of 4 mM CTAB was mixed with 2 mL of 0.01 M HAuCl4"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.4,
+     "concentration_mM": 10,
+     "evidence": "400 µL 0.01 M AgNO3 aqueous solution"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.32,
+     "concentration_mM": 100,
+     "evidence": "320 µL of 0.10 M ascorbic acid was added"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 40,
+     "concentration_mM": 4,
+     "evidence": "40 mL of 4 mM CTAB was mixed with 2 mL of 0.01 M HAuCl4"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "the mixture kept undisturbed in 4 h at 30 ℃ for the growth of gold nanorods"
+   },
+   "time_min": {
+    "value": 240,
+    "evidence": "the mixture kept undisturbed in 4 h at 30 ℃ for the growth of gold nanorods"
+   },
+   "pH": {
+    "value": 1,
+    "evidence": "The pH value of mixture was adjusted into 1 by addition of 1 M HCl"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 25,
+     "evidence": "the thickness of MOF shell layer is about ~ 25 nm"
+    },
+    "rod_length_nm": {
+     "value": 156,
+     "evidence": "the aspect ratio of AuNR core is about ~ 3.9"
+    },
+    "rod_width_nm": {
+     "value": 40,
+     "evidence": "the aspect ratio of AuNR core is about ~ 3.9"
+    }
+   },
+   "post_synthesis_modification": "PVP ligand exchange, ZIF-8 shell, PEG2000PE coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_efficiency_pct",
+   "definition_given": "DLEDOX = (Woriginal - Wresidual) / Woriginal",
+   "value": 37.32,
+   "particle_size_nm": 30,
+   "surface_chemistry": "PEG2000PE",
+   "evidence": "The drug loading content of Au@ZIF-8 was stable around 36% in different molar ratio and reached the highest at 37.32% with molar ratio of 3"
+  }
+ ],
+ "notes": "The Au@ZIF-8 synthesis involves multiple steps including PVP ligand exchange, ZIF-8 shell growth, and PEG2000PE coating. The drug loading efficiency is reported as ~37% with a defined formula. The shape of the AuNR core is rod with an aspect ratio of ~3.9.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

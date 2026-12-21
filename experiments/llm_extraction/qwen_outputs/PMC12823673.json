@@ -1,0 +1,83 @@
+{
+ "doi": "10.1038/s41598-025-32516-7",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "electrochemical deposition",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "conducted using CV in a HAuCl4 solution with a concentration of 0.1%"
+    },
+    {
+     "role": "solvent",
+     "name": "distilled water",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Distilled water was used to rinse the electrode between steps"
+    },
+    {
+     "role": "stabilizer",
+     "name": "Nafion",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "rGO solution, which had a concentration of 2000 µg/mL and included 0.1% Nafion"
+    },
+    {
+     "role": "support",
+     "name": "rGO",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 2000,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "five microliters of rGO solution, which had a concentration of 2000 µg/mL"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "null"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "10 cycles were applied within a potential range spanning from − 1.4 to + 0.6 V. The scan rate was controlled at 0.1 V/s"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "null"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 81,
+     "sd": null,
+     "evidence": "The size of the particles in the image with 75 kX magnification is about 81 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "EDC/NHS coupling of amino-modified aptamer"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The FESEM image reports a particle size of 298 nm for the APT/AuNPs/rGO film, but this is for a modified film and not the AuNPs themselves. The 81 nm TEM diameter is for the AuNPs on rGO. The HAuCl4 concentration was optimized at 0.1%.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

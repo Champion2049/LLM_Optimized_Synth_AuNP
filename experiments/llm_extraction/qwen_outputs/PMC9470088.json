@@ -1,0 +1,163 @@
+{
+ "doi": "10.1039/d2na00266c",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed-mediated approach",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 0.25,
+     "evidence": "10 mL of TSC (0.25 mM) and 10 mL of HAuCl4 (0.25 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.3,
+     "concentration_mM": 100,
+     "evidence": "0.3 mL of freshly prepared ice-cold NaBH4 solution (0.1 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "TSC",
+     "volume_mL": 10,
+     "concentration_mM": 0.25,
+     "evidence": "10 mL of TSC (0.25 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "under vigorous stirring"
+   },
+   "time_min": {
+    "value": 2,
+    "evidence": "These as-prepared seeds were used within 2 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 21.66,
+     "sd": 1.2,
+     "evidence": "TEM micrographs revealed the formation of uniformly distributed AuNSs (average size = 21.66 ± 1.20 nm)"
+    },
+    "zeta_mV": {
+     "value": 65.17,
+     "evidence": "The zeta potential values of AuNPs were found to be +65.17 ± 2.74 mV"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated approach",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 0.5,
+     "evidence": "5 mL of each HAuCl4 (0.50 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "evidence": "0.60 mL of freshly prepared ice-cold NaBH4 solution (10 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 200,
+     "evidence": "5 mL of CTAB solution (0.20 M)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 1,
+    "evidence": "The reaction mixture was continued to stir until the solution color changed to a brownish-yellow"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "rod_length_nm": {
+     "value": 63.27,
+     "sd": 4.23,
+     "evidence": "average length = 63.27 ± 4.23 nm"
+    },
+    "rod_width_nm": {
+     "value": 21.96,
+     "sd": 1.69,
+     "evidence": "average width = 21.96 ± 1.69 nm"
+    },
+    "zeta_mV": {
+     "value": 20.24,
+     "evidence": "The zeta potential values of AuNPs were found to be +20.24 ± 8.35 mV"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed-mediated approach",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 37,
+     "concentration_mM": 0.02,
+     "evidence": "37 mL of an aqueous solution containing TSC (0.02 mM) and HAuCl4 (0.02 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 1,
+     "concentration_mM": 100,
+     "evidence": "1 mL of freshly prepared ice-cold NaBH4 solution (100 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "TSC",
+     "volume_mL": 37,
+     "concentration_mM": 0.02,
+     "evidence": "37 mL of an aqueous solution containing TSC (0.02 mM) and HAuCl4 (0.02 mM)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 5,
+    "evidence": "The reaction solution was stirred for an additional 5 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "other",
+    "tem_diameter_nm": {
+     "value": 157.98,
+     "sd": 14.65,
+     "evidence": "edge length = 157.98 ± 14.65 nm"
+    },
+    "zeta_mV": {
+     "value": 9.31,
+     "evidence": "The zeta potential values of AuNPs were found to be +9.31 ± 0.92 mV"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of AuNSs, AuNRs, and AuNTs using seed-mediated approaches. The AuNSs and AuNRs are CTAB-capped, while the AuNTs are citrate-capped. The zeta potential values are reported for all three types of nanoparticles. The TEM sizes are reported for AuNSs, AuNRs, and AuNTs. The paper also describes the preparation of TMB2+ stock solution and its interaction with AuNPs.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

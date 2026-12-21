@@ -1,0 +1,66 @@
+{
+ "doi": "10.3390/nano13030387",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction at elevated temperature",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 4.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Stock solutions of gold (III) chloride trihydrate and trisodium citrate dihydrate (TCD) were prepared at molarities of 4.2 mM and 17 mM, respectively."
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": 1,
+     "concentration_mM": 17,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Stock solutions of gold (III) chloride trihydrate and trisodium citrate dihydrate (TCD) were prepared at molarities of 4.2 mM and 17 mM, respectively."
+    }
+   ],
+   "temperature_C": {
+    "value": 80,
+    "evidence": "GNPs were prepared at 80 °C"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "heating till the solution turned amber red"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": null,
+     "evidence": "The results show that the majority of the synthesized particles are of mean diameter 20 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": null,
+     "evidence": null
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis was performed in 18 mL of DI water. The time is not quantified as it depends on the color change. The PEG coating is mentioned but not detailed.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

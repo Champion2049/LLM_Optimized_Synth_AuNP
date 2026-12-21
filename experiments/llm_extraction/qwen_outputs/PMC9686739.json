@@ -1,0 +1,81 @@
+{
+ "doi": "10.3390/antiox11112082",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate and tannic acid used as reducing agents",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 80,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "80 mL of 1% tetrachloroauric acid (HAuCl4) was reduced by adding a mixture of 4 mL of 1% sodium citrate (w/v), 0.1 mL of 1% tannic acid (w/v), 1 mL of 25 mM sodium carbonate, and 14.9 mL of H2O at 60 °C under vigorous stirring."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 4,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "80 mL of 1% tetrachloroauric acid (HAuCl4) was reduced by adding a mixture of 4 mL of 1% sodium citrate (w/v), 0.1 mL of 1% tannic acid (w/v), 1 mL of 25 mM sodium carbonate, and 14.9 mL of H2O at 60 °C under vigorous stirring."
+    },
+    {
+     "role": "reducer",
+     "name": "tannic acid",
+     "volume_mL": 0.1,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "80 mL of 1% tetrachloroauric acid (HAuCl4) was reduced by adding a mixture of 4 mL of 1% sodium citrate (w/v), 0.1 mL of 1% tannic acid (w/v), 1 mL of 25 mM sodium carbonate, and 14.9 mL of H2O at 60 °C under vigorous stirring."
+    },
+    {
+     "role": "pH",
+     "name": "sodium carbonate",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "80 mL of 1% tetrachloroauric acid (HAuCl4) was reduced by adding a mixture of 4 mL of 1% sodium citrate (w/v), 0.1 mL of 1% tannic acid (w/v), 1 mL of 25 mM sodium carbonate, and 14.9 mL of H2O at 60 °C under vigorous stirring."
+    }
+   ],
+   "temperature_C": {
+    "value": 60,
+    "evidence": "80 mL of 1% tetrachloroauric acid (HAuCl4) was reduced by adding a mixture of 4 mL of 1% sodium citrate (w/v), 0.1 mL of 1% tannic acid (w/v), 1 mL of 25 mM sodium carbonate, and 14.9 mL of H2O at 60 °C under vigorous stirring."
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "After 10 min at stable temperature, the colloidal solution was cooled down at room temperature."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 9.6,
+     "sd": 2.2,
+     "evidence": "Transmission electron microscopy (TEM) images showed spherical shaped particles with an average diameter of 9.6 ± 2.2 nm, while dynamic light scattering (DLS) measurements revealed an average hydrodynamic diameter (intensity) of 11.3 ± 0.6 nm (Figure 2)."
+    },
+    "hydrodynamic_nm": {
+     "value": 11.3,
+     "sd": 0.6,
+     "evidence": "Transmission electron microscopy (TEM) images showed spherical shaped particles with an average diameter of 9.6 ± 2.2 nm, while dynamic light scattering (DLS) measurements revealed an average hydrodynamic diameter (intensity) of 11.3 ± 0.6 nm (Figure 2)."
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 517.5,
+     "evidence": "The AuNPs (9.6 nm) showed an absorption peak at 517.5 nm."
+    }
+   },
+   "post_synthesis_modification": "MUA coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis uses both sodium citrate and tannic acid as reducing agents, which is a variation of the Citrate-NaBH4 method. The post-synthesis modification with MUA is noted.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

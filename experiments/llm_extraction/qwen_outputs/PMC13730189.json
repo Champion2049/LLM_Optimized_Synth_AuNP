@@ -1,0 +1,84 @@
+{
+ "doi": "10.2147/nsa.s650515",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction with NaBH4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 10 mM HAuCl4 (Merck, Darmstadt, Germany) was added"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.4,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.4 mL of NaBH4 (100 mM; Merck) was added to the solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "polymer",
+     "volume_mL": 9,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "9 mL of 1 mg/mL correspondence polymer solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "All procedures were performed at 25°C."
+   },
+   "time_min": null,
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": 5,
+     "evidence": "a fraction of smaller particles with a size (diameter) of 20±5 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 30,
+     "evidence": "a low-intensity additional peak with a maximum at 30 nm appears"
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "Temoporfin coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "Temoporfin",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": 0.625,
+   "particle_size_nm": 30,
+   "surface_chemistry": "polymer-bound",
+   "evidence": "The DLS PSD and ζ potential were measured at a fixed Temoporfin concentration of 0.625 μg/mL"
+  }
+ ],
+ "notes": "The synthesis involves AuNPs in a polymer matrix. The AuNPs are described as having a bimodal size distribution (20±5 nm and 80±15 nm) in the D20-PAAan/AuNPs/Tem system. The larger particles are attributed to AuNPs bound to the polymer. The hydrodynamic diameter of individual AuNPs not bound to the polymer is 30 nm. The post-synthesis modification includes Temoporfin coating. The drug loading is reported at 0.625 μg/mL Temoporfin.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

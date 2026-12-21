@@ -1,0 +1,120 @@
+{
+ "doi": "10.3390/nano13121878",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "chemical reduction of HAuCl4 with Na3Cit",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 0.25 mM HAuCl4 was heated to 100 °C under constant stirring on a magnetic stirrer, and different amounts of 34 mM Na3Cit were added."
+    },
+    {
+     "role": "reducer",
+     "name": "Na3Cit",
+     "volume_mL": null,
+     "concentration_mM": 34,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 0.25 mM HAuCl4 was heated to 100 °C under constant stirring on a magnetic stirrer, and different amounts of 34 mM Na3Cit were added."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "5 mL of 0.25 mM HAuCl4 was heated to 100 °C under constant stirring on a magnetic stirrer, and different amounts of 34 mM Na3Cit were added."
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "a molar ratio of Na3Cit:HAuCl4 of 3.7:1 at pH 3.3, a synthesis temperature of 100 °C at 250 rpm and reaction duration of 5 min, resulted in approximately 18 nm sized particles, referred here as “small particle size”."
+   },
+   "pH": {
+    "value": 3.3,
+    "evidence": "a molar ratio of Na3Cit:HAuCl4 of 3.7:1 at pH 3.3, a synthesis temperature of 100 °C at 250 rpm and reaction duration of 5 min, resulted in approximately 18 nm sized particles, referred here as “small particle size”."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 17.65,
+     "sd": 0.38,
+     "evidence": "the results after dialysis of the nanosuspensions showed that a monomodal size distribution with a dh of 17.65 ± 0.38 nm was achieved with the reducing agent Na3Cit."
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -22.8,
+     "evidence": "the zeta potential values of produced AuNPs were −22.80 ± 2.50 mV and −37.60 ± 1.30 mV, respectively."
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "dialysis"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "chemical reduction of HAuCl4 with ascorbic acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 0.5 mM HAuCl4 were mixed with different amounts of 0.1 M AA, and agitated on a magnetic stirrer at RT."
+    },
+    {
+     "role": "reducer",
+     "name": "AA",
+     "volume_mL": null,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 0.5 mM HAuCl4 were mixed with different amounts of 0.1 M AA, and agitated on a magnetic stirrer at RT."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "5 mL of 0.5 mM HAuCl4 were mixed with different amounts of 0.1 M AA, and agitated on a magnetic stirrer at RT."
+   },
+   "time_min": {
+    "value": 2,
+    "evidence": "the use of a 1.2:1 AA:HAuCl4 molar ratio at pH 3.5 and 250 rpm and a reaction duration of 2 min resulted in about 56 nm, referred to here as “medium particle size”."
+   },
+   "pH": {
+    "value": 3.5,
+    "evidence": "the use of a 1.2:1 AA:HAuCl4 molar ratio at pH 3.5 and 250 rpm and a reaction duration of 2 min resulted in about 56 nm, referred to here as “medium particle size”."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 56.02,
+     "sd": 0.58,
+     "evidence": "when AA was used as the reductant, 56.02 ± 0.58 nm sized particles were obtained."
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -37.6,
+     "evidence": "the zeta potential values of produced AuNPs were −22.80 ± 2.50 mV and −37.60 ± 1.30 mV, respectively."
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "dialysis"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes two syntheses using Na3Cit and AA as reductants. The first synthesis (S1) uses the Turkevich method with Na3Cit, and the second (S2) uses ascorbic acid as the reducing agent. Both syntheses were optimized using DoE studies. The particle sizes were measured after dialysis. The paper also mentions the Brust method and seed-mediated growth but does not describe any syntheses using these methods.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

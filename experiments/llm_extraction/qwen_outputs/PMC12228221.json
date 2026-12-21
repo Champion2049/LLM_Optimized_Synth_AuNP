@@ -1,0 +1,222 @@
+{
+ "doi": "10.1186/s12943-025-02393-9",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "sodium citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 ml of 1% HAuCl4 was added to deionized water under continuous heating and vigorous stirring."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 ml of 1% sodium citrate was introduced, and the mixture was stirred until it turned a red wine color."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "under continuous heating and vigorous stirring"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "stirred until it turned a red wine color"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 28.17,
+     "sd": 0.8,
+     "evidence": "TEM analysis revealed an average particle size of 28.17 ± 0.8 nm for AuNPs"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 30.24,
+     "evidence": "DLS measurements indicated similar sizes for the FITC-peptide conjugates, with 30.24 ± 0.62 nm for FITC-TG-1-PEG-AuNPs"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 528,
+     "evidence": "UV-visible spectroscopy showed a shift in the maximum absorption wavelength (λmax) from 528 nm for bare AuNPs"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "PEGylation and peptide conjugation",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "HS-PEG-COOH",
+     "volume_mL": 0.1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 0.1,
+     "evidence": "HS-PEG-COOH was prepared in a 0.01% SDS solution at 0.1 mg/ml. To this, 100 µl of PEG solution was added to 1 ml of AuNPs (0.4 nmol/L)"
+    },
+    {
+     "role": "other",
+     "name": "EDC",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 4,
+     "evidence": "4 mg of EDC and 2 mg of Sulfo-NHS were mixed into 1 ml of MES buffer"
+    },
+    {
+     "role": "other",
+     "name": "Sulfo-NHS",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 2,
+     "evidence": "4 mg of EDC and 2 mg of Sulfo-NHS were mixed into 1 ml of MES buffer"
+    },
+    {
+     "role": "other",
+     "name": "FITC-labeled TG-1",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1,
+     "evidence": "FITC-labeled TG-1 or random peptides (1 mg/ml in PBS) were added to the pellets and reacted overnight in the dark."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "incubated overnight at room temperature"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "reacted overnight in the dark"
+   },
+   "pH": {
+    "value": 6.2,
+    "evidence": "1 ml of MES buffer (10 mM, pH = 6.2)"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 30.24,
+     "evidence": "DLS measurements indicated similar sizes for the FITC-peptide conjugates, with 30.24 ± 0.62 nm for FITC-TG-1-PEG-AuNPs"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 531,
+     "evidence": "UV-visible spectroscopy showed a shift in the maximum absorption wavelength (λmax) from 528 nm for bare AuNPs to 531 nm for FITC-TG-1-PEG-AuNPs after peptide conjugation"
+    }
+   },
+   "post_synthesis_modification": "peptide conjugation"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "DOX conjugation via EDC/NHS",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "EDC",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 4,
+     "evidence": "4 mg of EDC and 2 mg of Sulfo-NHS were mixed into 1 ml of MES buffer"
+    },
+    {
+     "role": "other",
+     "name": "Sulfo-NHS",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 2,
+     "evidence": "4 mg of EDC and 2 mg of Sulfo-NHS were mixed into 1 ml of MES buffer"
+    },
+    {
+     "role": "drug",
+     "name": "doxorubicin HCl",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 0.3,
+     "evidence": "1 µl of doxorubicin HCl (300 µg/ml in sterile water)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "treated for 30 min under gentle shaking at room temperature"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "allowed to react overnight in dark"
+   },
+   "pH": {
+    "value": 6.2,
+    "evidence": "1 ml of MES buffer (10 mM, pH = 6.2)"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 34.92,
+     "evidence": "The synthesized F-TG-1-AuNPs + DOX and F-Random-AuNPs + DOX displayed similar particle sizes of 34.92 ± 1.00 nm and 34.11 ± 1.00 nm, respectively"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 533,
+     "evidence": "Both formulations exhibited an absorption maximum (kmax) of 533 nm by UV-visible spectroscopy"
+    }
+   },
+   "post_synthesis_modification": "DOX conjugation"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S3",
+   "metric": "loading_efficiency_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 34.92,
+   "surface_chemistry": "PEG-thiol, then DOX via EDC/NHS",
+   "evidence": "Doxorubicin (DOX) was loaded into AuNPs using an EDC/NHS reaction similar to the peptide loading method."
+  }
+ ],
+ "notes": "The paper describes a multi-step synthesis involving AuNP preparation, PEGylation, peptide conjugation, and DOX loading. The drug loading efficiency is not explicitly quantified, so it is left as null. The particle sizes are reported via TEM and DLS, with DLS values used for hydrodynamic diameter.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

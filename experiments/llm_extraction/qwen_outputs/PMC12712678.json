@@ -1,0 +1,63 @@
+{
+ "doi": "10.1039/d5ra08168h",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "green synthesis using Acacia nilotica leaf extract",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 60,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Approximately 60 mL of a 1 mM aqueous HAuCl4 solution was taken in a conical flask"
+    },
+    {
+     "role": "reducer",
+     "name": "Acacia nilotica leaf extract",
+     "volume_mL": 15,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "15 mL of Acacia nilotica leaf extract was poured and swirled continuously for 2 h in a dark environment"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "kept under stirring at 800 rpm for 15 min at room temperature"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "swirled continuously for 2 h in a dark environment"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 37.5,
+     "sd": null,
+     "evidence": "The particles were generated in the size ranges of 20–60 nm with the average size range of 37.5 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 539.2,
+     "evidence": "The SRP peak at around 539.2 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis uses a plant extract as both reducing and stabilizing agent. The size range is given as 20–60 nm with an average of 37.5 nm. The SPR peak is at 539.2 nm. The paper also discusses the use of AuNPs in catalysis and dye degradation, but no drug loading data is provided.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

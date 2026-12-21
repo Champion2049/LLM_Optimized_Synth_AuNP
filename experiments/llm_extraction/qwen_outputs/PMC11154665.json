@@ -1,0 +1,69 @@
+{
+ "doi": "10.1021/acs.analchem.4c00831",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 50,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 mL of 1 mM HAuCl4·3H2O was heated at 90 °C."
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": null,
+     "concentration_mM": 40,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "40 mM of trisodium citrate solution was added quickly."
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "50 mL of 1 mM HAuCl4·3H2O was heated at 90 °C."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "The solution was magnetically stirred continuously until the color of the solution turned from black to wine red."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 52.4,
+     "sd": null,
+     "evidence": "The average particle size and ζ potential of the synthesized Au nanoparticles are characterized using the Horiba particle size measurement system and are measured to be ∼52.4 nm and −30.7 mV, respectively."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -30.7,
+     "evidence": "The average particle size and ζ potential of the synthesized Au nanoparticles are characterized using the Horiba particle size measurement system and are measured to be ∼52.4 nm and −30.7 mV, respectively."
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The UV–vis absorption spectrum shown in Figure 2a illustrates the absorption spectrum of gold colloids with a plasmonic peak of ∼520 nm."
+    }
+   },
+   "post_synthesis_modification": "APTES functionalization"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The particle size was reported as 52.4 nm from Horiba nanoparticle analyzer, and also as 20.7 ± 1.7 nm from FESEM and 16 nm from Gaussian fit. The discrepancy is noted in the notes.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

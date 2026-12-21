@@ -1,0 +1,140 @@
+{
+ "doi": "10.1021/acsomega.1c05596",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 1,
+     "concentration_mM": 11,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of the obtained leaf extract was mixed with 1 mL of HAuCl4·3H2O (0.011 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "P. salicifolia leaf extract",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of the obtained leaf extract was mixed with 1 mL of HAuCl4·3H2O (0.011 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "instantaneous color change was detected from golden yellow to violet at room temperature"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "instantaneous color change was detected from golden yellow to violet at room temperature"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": 5,
+     "evidence": "AuNPs decorating the rGO surface were shown to be mostly spherical with an average particle size of 15–20 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -30.4,
+     "evidence": "ζ potential analysis of GO showed a potential of −30.4 mV"
+    },
+    "spr_nm": {
+     "value": 530,
+     "evidence": "another peak was observed at 530 nm as shown in Figure 2b, which was accredited to the surface plasmon resonance (SPR) of AuNPs"
+    }
+   },
+   "post_synthesis_modification": "rGO-AuNPs"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated synthesis with graphene oxide",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 1,
+     "concentration_mM": 11,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of the gold ion solution was mixed with the graphene oxide (GO) solution, which was prepared via the modified Hummers method,107 with a concentration of 0.1 mg·mL–1"
+    },
+    {
+     "role": "reducer",
+     "name": "P. salicifolia leaf extract",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of the plant extract was added under stirring and heating at 70 °C for 6 h"
+    },
+    {
+     "role": "shape_director",
+     "name": "graphene oxide",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "graphene oxide (GO) solution, which was prepared via the modified Hummers method,107 with a concentration of 0.1 mg·mL–1"
+    }
+   ],
+   "temperature_C": {
+    "value": 70,
+    "evidence": "2 mL of the plant extract was added under stirring and heating at 70 °C for 6 h"
+   },
+   "time_min": {
+    "value": 360,
+    "evidence": "2 mL of the plant extract was added under stirring and heating at 70 °C for 6 h"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": 5,
+     "evidence": "AuNPs decorating the rGO surface were shown to be mostly spherical with an average particle size of 15–20 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -31.4,
+     "evidence": "it changed to a slightly higher ζ potential of −31.4 mV in rGO-AuNPs"
+    },
+    "spr_nm": {
+     "value": 530,
+     "evidence": "another peak was observed at 530 nm as shown in Figure 2b, which was accredited to the surface plasmon resonance (SPR) of AuNPs"
+    }
+   },
+   "post_synthesis_modification": "rGO-AuNPs"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes two syntheses: one for AuNPs using plant extract and another for rGO-AuNPs using plant extract and graphene oxide. The rGO-AuNPs are a composite material, and the AuNPs are spherical with an average size of 15–20 nm. The zeta potential and SPR values are reported for both syntheses.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

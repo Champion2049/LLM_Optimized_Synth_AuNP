@@ -1,0 +1,121 @@
+{
+ "doi": "10.3390/bios12020135",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method with CTAB and ascorbic acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 250,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.25 mM HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.6 mL of 0.01 M ice-cold NaBH4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 10,
+     "concentration_mM": 100000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.1 M CTAB"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of 1 mM HAuCl4"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 3,
+     "concentration_mM": 4000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3 mL of 4 mM AgNO3"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 1.58,
+     "concentration_mM": 79000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.58 mL of 79 mM ascorbic acid"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 100,
+     "concentration_mM": 200000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of 0.2 M CTAB"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "the solution was kept at 30 °C for 2 h"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "the solution was kept at 30 °C for 2 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 28,
+     "sd": null,
+     "evidence": "average length and width of 57 and 28 nm, respectively"
+    },
+    "rod_length_nm": {
+     "value": 57,
+     "sd": null,
+     "evidence": "average length and width of 57 and 28 nm, respectively"
+    },
+    "rod_width_nm": {
+     "value": 28,
+     "sd": null,
+     "evidence": "average length and width of 57 and 28 nm, respectively"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 658,
+     "evidence": "longitudinal adsorption peak of 658 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis includes a seed preparation step and a growth step. The seed solution is prepared separately and then added to the growth solution. The final AuNRs were purified by centrifugation.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

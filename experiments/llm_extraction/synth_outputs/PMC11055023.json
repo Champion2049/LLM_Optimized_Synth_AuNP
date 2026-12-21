@@ -1,0 +1,25 @@
+{"doi":"10.3390/nano14080650","syntheses":[
+{"id":"S1","source":"described","route":"Other","route_reason":"NaBH4 reduction with PEI stabilizer giving nanoclusters","uses_seed_from":null,
+"reagents":[
+{"role":"gold","name":"HAuCl4·3H2O","mass_mg":80,"amount_mmol":0.2,"volume_mL":60,"evidence":"a solution containing HAuCl4·3H2O (0.08 g, 0.2 mmol) and PEI (2 g) in ultrapure water (60 mL)"},
+{"role":"stabilizer","name":"branched PEI","mass_mg":2000,"evidence":"a solution containing HAuCl4·3H2O (0.08 g, 0.2 mmol) and PEI (2 g) in ultrapure water (60 mL)"},
+{"role":"reducer","name":"NaBH4","amount_mmol":2,"evidence":"a cold aqueous solution of freshly prepared sodium borohydride (2 mmol) was added"}],
+"temperature_C":{"value":7,"evidence":"was adjusted to about 7 °C in an ice bath"},"time_min":{"value":60,"evidence":"the mixture was allowed to react for 1 h"},"pH":null,
+"product":{"shape":"sphere","tem_diameter_nm":{"value":2.6,"evidence":"with a mean diameter of 3.2 nm for Au@DBU and 2.6 nm for Au@PEI"},"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":null},
+{"id":"S2","source":"described","route":"Other","route_reason":"NaBH4 reduction with DBU stabilizer replacing PEI","uses_seed_from":null,
+"reagents":[
+{"role":"stabilizer","name":"DBU","volume_mL":2,"amount_mmol":13,"evidence":"(DBU) (2 mL, 13 mmol) as a stabilizing ligand instead of PEI"}],
+"temperature_C":null,"time_min":null,"pH":null,
+"product":{"shape":"sphere","tem_diameter_nm":{"value":3.2,"evidence":"with a mean diameter of 3.2 nm for Au@DBU and 2.6 nm for Au@PEI"},"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":{"value":530,"evidence":"a clearly visible localized surface plasmon resonance (LSPR) band at around 530 nm"}},
+"post_synthesis_modification":null},
+{"id":"S3","source":"described","route":"Other","route_reason":"NaBH4 reduction in DMF with DBU, ice bath (Method 2 pre-formed NPs)","uses_seed_from":null,
+"reagents":[
+{"role":"gold","name":"HAuCl4·3H2O","mass_mg":60,"amount_mmol":0.15,"volume_mL":20,"evidence":"a solution containing HAuCl4·3H2O (0.06 g, 0.15 mmol) and 1,8-diazabicyclo [5.4.0]undec-7-ene (DBU) (1 mL, 6.55 mmol) in DMF (20 mL)"},
+{"role":"stabilizer","name":"DBU","volume_mL":1,"amount_mmol":6.55,"evidence":"a solution containing HAuCl4·3H2O (0.06 g, 0.15 mmol) and 1,8-diazabicyclo [5.4.0]undec-7-ene (DBU) (1 mL, 6.55 mmol) in DMF (20 mL)"},
+{"role":"reducer","name":"NaBH4","mass_mg":60,"amount_mmol":1.5,"volume_mL":5,"evidence":"A solution of sodium borohydride (0.06 g, 1.5 mmol) in DMF (5 mL) was added dropwise"}],
+"temperature_C":null,"time_min":{"value":60,"evidence":"The reaction mixture was stirred and allowed to react for 1 h"},"pH":null,
+"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":"subsequently embedded in Ce-MOF"}],
+"drug_loading":[],
+"notes":"Gold generated inside the MOF (Methods 1 and 3) not recorded as separate syntheses. S2 uses the same gold/NaBH4 amounts as S1 only by implication, so no gold/reducer reagents listed."}

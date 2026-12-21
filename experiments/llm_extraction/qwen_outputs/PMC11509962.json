@@ -1,0 +1,158 @@
+{
+ "doi": "10.3390/pharmaceutics16101244",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Hydrothermal synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "other",
+     "name": "KMnO4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1000,
+     "evidence": "1.0 g of KMnO4 (Sinopharm, Shanghai, China) and 0.4 g of MnSO4 (Sinopharm, Shanghai, China) powder were mixed in 30 mL of deionized water"
+    },
+    {
+     "role": "other",
+     "name": "MnSO4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 400,
+     "evidence": "1.0 g of KMnO4 (Sinopharm, Shanghai, China) and 0.4 g of MnSO4 (Sinopharm, Shanghai, China) powder were mixed in 30 mL of deionized water"
+    },
+    {
+     "role": "solvent",
+     "name": "deionized water",
+     "volume_mL": 30,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.0 g of KMnO4 (Sinopharm, Shanghai, China) and 0.4 g of MnSO4 (Sinopharm, Shanghai, China) powder were mixed in 30 mL of deionized water"
+    }
+   ],
+   "temperature_C": {
+    "value": 140,
+    "evidence": "The autoclave was then heated and stirred at 140 °C for 1 h"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "The autoclave was then heated and stirred at 140 °C for 1 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "nanoflower",
+    "tem_diameter_nm": {
+     "value": 580,
+     "sd": null,
+     "evidence": "both exhibit a flower-like morphology and similar particle dimensions, with an average size of approximately 580 nm for MnO2"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -21.53,
+     "evidence": "the zeta potentials of MnO2 and MnO2-Au were −21.53 mV and −21.83 mV"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Au NP decoration on MnO2 nanoflowers",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "MnO2 nanoflowers",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 100,
+     "evidence": "100 mg of MnO2 nanoflowers was added to 100 mL of deionized water"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PVP",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 140,
+     "evidence": "140 mg of PVP powder (Merck, Darmstadt, Germany) and 20 mg of sodium citrate (Sinopharm, Shanghai, China) were added"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 20,
+     "evidence": "140 mg of PVP powder (Merck, Darmstadt, Germany) and 20 mg of sodium citrate (Sinopharm, Shanghai, China) were added"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 mM/L of HAuCl4 (aq) (Merck, Darmstadt, Germany) was added to the reaction system"
+    },
+    {
+     "role": "solvent",
+     "name": "deionized water",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mg of MnO2 nanoflowers was added to 100 mL of deionized water"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated to boiling under continuous stirring"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "boiled for 1 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "nanoflower with Au NPs",
+    "tem_diameter_nm": {
+     "value": 540,
+     "sd": null,
+     "evidence": "an average size of approximately 540 nm for MnO2-Au"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -21.83,
+     "evidence": "the zeta potentials of MnO2 and MnO2-Au were −21.53 mV and −21.83 mV"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of MnO2 nanoflowers and their decoration with Au NPs, but no gold nanoparticle synthesis is described in isolation. The Au NPs are synthesized in situ on MnO2 nanoflowers. The MnO2 nanoflowers are synthesized separately and then used as a substrate for Au NP decoration. The characterization includes zeta potential and TEM size measurements.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

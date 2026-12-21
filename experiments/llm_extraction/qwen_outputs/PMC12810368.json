@@ -1,0 +1,162 @@
+{
+ "doi": "10.1021/acs.est.5c10183",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "uses NaBH4 as reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.25,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.250 mL of 10 mM HAuCl4 and 0.02 mL of 1 M HCl were added sequentially to 10.0 mL of 100 mM CTAC"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.60 mL of freshly prepared 10 mM NaBH4 was rapidly injected into the vigorously stirring solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAC",
+     "volume_mL": 10.0,
+     "concentration_mM": 100.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.250 mL of 10 mM HAuCl4 and 0.02 mL of 1 M HCl were added sequentially to 10.0 mL of 100 mM CTAC"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": 0.02,
+     "concentration_mM": 1000.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.250 mL of 10 mM HAuCl4 and 0.02 mL of 1 M HCl were added sequentially to 10.0 mL of 100 mM CTAC"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The solution was allowed to age at room temperature for 2 h."
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "The solution was allowed to age at room temperature for 2 h."
+   },
+   "pH": null,
+   "product": {
+    "shape": "cube",
+    "tem_diameter_nm": {
+     "value": 80,
+     "sd": null,
+     "evidence": "Scanning electron microscopy (SEM) and transmission electron microscopy (TEM) (Figure a,b) revealed the successful synthesis of approximately 80 nm concave cubes."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 785,
+     "evidence": "UV–visible spectroscopy indicated that the localized surface plasmon resonance (LSPR) of the Au concave cubic nanoparticles is centered near 785 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (cube)",
+   "route_reason": "uses seeds from S1 for growth",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.5,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.20 mL of 1 M HCl, 0.50 mL of 10 mM HAuCl4, and 100 μL of 10 mM AgNO3 were added sequentially into 10.0 mL of 100 mM CTAC"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAC",
+     "volume_mL": 10.0,
+     "concentration_mM": 100.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.20 mL of 1 M HCl, 0.50 mL of 10 mM HAuCl4, and 100 μL of 10 mM AgNO3 were added sequentially into 10.0 mL of 100 mM CTAC"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": 0.2,
+     "concentration_mM": 1000.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.20 mL of 1 M HCl, 0.50 mL of 10 mM HAuCl4, and 100 μL of 10 mM AgNO3 were added sequentially into 10.0 mL of 100 mM CTAC"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.1,
+     "concentration_mM": 100.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.10 mL of 100 mM ascorbic acid was introduced, causing a noticeable color change from light yellow to clear."
+    },
+    {
+     "role": "seed",
+     "name": "Au seeds",
+     "volume_mL": 0.1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.10 mL of an aliquot of seeds, which had been diluted 1000× in 100 mM CTAC, was then added to initiate the growth of particles."
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "cube",
+    "tem_diameter_nm": {
+     "value": 80,
+     "sd": null,
+     "evidence": "Scanning electron microscopy (SEM) and transmission electron microscopy (TEM) (Figure a,b) revealed the successful synthesis of approximately 80 nm concave cubes."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 785,
+     "evidence": "UV–visible spectroscopy indicated that the localized surface plasmon resonance (LSPR) of the Au concave cubic nanoparticles is centered near 785 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of the concave cubic gold nanoparticles involves two steps: seed synthesis and growth. The final product is described as concave cubes with a size of approximately 80 nm. The LSPR is centered at 785 nm. The paper does not report drug loading or encapsulation metrics.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

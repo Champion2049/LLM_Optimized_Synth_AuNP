@@ -1,0 +1,21 @@
+{"doi":"10.1039/d4na00654b","syntheses":[
+{"id":"S1","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB/NaBH4 seed for rod growth","uses_seed_from":null,
+"reagents":[
+{"role":"surfactant","name":"CTAB","volume_mL":9.5,"concentration_mM":100,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"9.5 mL of 0.1 M CTAB was added to a 20 mL scintillation vial"},
+{"role":"gold","name":"HAuCl4·3H2O","volume_mL":0.5,"concentration_mM":10,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"0.5 mL of 0.01 M HAuCl4·3H2O was added and mixed evenly with rapid stirring"},
+{"role":"reducer","name":"NaBH4 in NaOH","volume_mL":0.46,"concentration_mM":10,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"0.46 mL of 0.01 M solution of NaBH4 in 0.01 M NaOH, at ice-bath temperature"}],
+"temperature_C":{"value":28,"evidence":"the seeds were aged for 3 hours at a 28 °C water bath"},"time_min":null,"pH":null,
+"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":null},
+{"id":"S2","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB, AgNO3, hydroquinone growth of rods from seeds","uses_seed_from":"S1",
+"reagents":[
+{"role":"surfactant","name":"CTAB","volume_mL":475,"concentration_mM":100,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"475 mL of 0.1 M CTAB was combined with 25 mL of 0.01 M HAuCl4·3H2O"},
+{"role":"gold","name":"HAuCl4·3H2O","volume_mL":25,"concentration_mM":10,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"475 mL of 0.1 M CTAB was combined with 25 mL of 0.01 M HAuCl4·3H2O"},
+{"role":"shape_director","name":"AgNO3","volume_mL":0.7,"concentration_mM":100,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"0.7 mL of 0.1 M AgNO3 was added with stirring"},
+{"role":"reducer","name":"p-hydroquinone","volume_mL":25,"concentration_mM":100,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"25 mL of 0.1 M p-hydroquinone was added to the solution"},
+{"role":"seed","name":"CTAB coated gold seeds","volume_mL":7.5,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"7.5 mL of the CTAB coated gold seeds was added all at once"}],
+"temperature_C":{"value":28,"evidence":"allowed to age undisturbed overnight at 28 °C"},"time_min":null,"pH":null,
+"product":{"shape":"rod","tem_diameter_nm":null,"rod_length_nm":{"value":88,"sd":9,"evidence":"were a length of 88 ± 9 nm, and width of 27 ± 3 nm"},"rod_width_nm":{"value":27,"sd":3,"evidence":"were a length of 88 ± 9 nm, and width of 27 ± 3 nm"},"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":{"value":748,"evidence":"longitudinal SPR peak redshift (from 748 nm to 764 nm)"}},
+"post_synthesis_modification":"CTAB bilayer later coated with polyoxometalate (POM) in application"}],
+"drug_loading":[],
+"notes":"Growth time given as overnight (no number). The 748 nm longitudinal SPR is the value before POM addition."}

@@ -1,0 +1,147 @@
+{
+ "doi": "10.1021/acsomega.9b01994",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth using CTAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.25,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.25 mL of 0.01 M HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.6 mL of a freshly prepared, ice-cold 0.01 M NaBH4 solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 10,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of 0.1 M CTAB"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "kept at room temperature for at least 2 h"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "kept at room temperature for at least 2 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth using CTAB",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2.0,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2.0 mL of 0.01 M HAuCl4"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 40,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "40 mL of 0.1 M CTAB"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.4,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.4 mL of 0.01 M AgNO3 aqueous solution"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.32,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.32 mL of 0.1 M ascorbic acid (AA)"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": 0.8,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.8 mL of 1.0 M HCl"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "matured for 24 h under static conditions at room temperature"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "matured for 24 h under static conditions at room temperature"
+   },
+   "pH": {
+    "value": 1,
+    "evidence": "the pH of the solution was adjusted to 1–2"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of AuNRs using a seed-mediated growth method with CTAB. The seed solution is prepared first, then used in the growth solution. The final AuNRs are concentrated by centrifugation but no specific size measurements are reported in the provided text.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,173 @@
+{
+ "doi": "10.1016/j.ultsonch.2022.106016",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "two-step seed-mediated approach with CTAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 0.5,
+     "evidence": "HAuCl4 (5 mL, 0.0005 M)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 1.0,
+     "evidence": "HAuCl4 (5 mL, 0.001 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10.0,
+     "evidence": "ice-cold 0.01 M NaBH4"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.07,
+     "concentration_mM": 78.8,
+     "evidence": "AA (0.07 mL, 0.0788 M)"
+    },
+    {
+     "role": "shape_director",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 200.0,
+     "evidence": "CTAB (5 mL, 0.2 M)"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.2,
+     "concentration_mM": 4.0,
+     "evidence": "AgNO3 (0.2 mL, 0.004 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 27,
+    "evidence": "stirring at 27–30 °C"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "color change from yellowish-brown to violet after ∼20 min of stirring"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 10,
+     "evidence": "diameter and length of the NRs were found to be ∼10 and ∼30 nm"
+    },
+    "rod_length_nm": {
+     "value": 30,
+     "evidence": "diameter and length of the NRs were found to be ∼10 and ∼30 nm"
+    },
+    "spr_nm": {
+     "value": 729,
+     "evidence": "UV–Vis which showed two characteristic plasmons (transverse and longitudinal) peaks at 514 and 729 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed-mediated method with citrate and CTAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 20,
+     "concentration_mM": 2.5,
+     "evidence": "aqueous equimolar solution (2.5 × 10-4 M) containing HAuCl4 and trisodium citrate"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 100.0,
+     "evidence": "ice-cold 0.1 M NaBH4 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.05,
+     "concentration_mM": 100.0,
+     "evidence": "0.05 mL of 100 mM ascorbic acid"
+    },
+    {
+     "role": "stabilizer",
+     "name": "trisodium citrate",
+     "evidence": "aqueous equimolar solution (2.5 × 10-4 M) containing HAuCl4 and trisodium citrate"
+    },
+    {
+     "role": "shape_director",
+     "name": "CTAB",
+     "volume_mL": 9,
+     "concentration_mM": 75.0,
+     "evidence": "7.5 × 10-2 M CTAB"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": 0.05,
+     "concentration_mM": 100.0,
+     "evidence": "0.05 mL of 100 mM NaOH"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "stirring at 27–30 °C"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "suspension was turned into a deep purple in colour after 30 min of continuous stirring"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 100,
+     "evidence": "NPs of 100 to 200 nm in size"
+    },
+    "hydrodynamic_nm": {
+     "value": 200,
+     "evidence": "NPs of 100 to 200 nm in size"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "5-FU",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_efficiency_pct",
+   "definition_given": "EE(%)=AmountofdrugencapsulatedintheLyMssuspensionTotalamountofthedrugaddedinitiallyduringpreparationx100",
+   "value": null,
+   "particle_size_nm": 30,
+   "surface_chemistry": "AuNRs incorporated into LyMs shell",
+   "evidence": "The amount of drug encapsulated in the Ms was calculated by subtracting the amount present in the supernatant from the original amount of drug added for the encapsulation process."
+  },
+  {
+   "drug": "5-FU",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_efficiency_pct",
+   "definition_given": "EE(%)=AmountofdrugencapsulatedintheLyMssuspensionTotalamountofthedrugaddedinitiallyduringpreparationx100",
+   "value": null,
+   "particle_size_nm": 30,
+   "surface_chemistry": "AuNRs incorporated into LyMs shell",
+   "evidence": "The amount of drug encapsulated in the Ms was calculated by subtracting the amount present in the supernatant from the original amount of drug added for the encapsulation process."
+  }
+ ],
+ "notes": "The paper describes the synthesis of AuNRs and spherical AuNPs via seed-mediated methods. The AuNRs have a diameter of ~10 nm and length of ~30 nm, confirmed by TEM and UV-Vis SPR at 729 nm. The spherical AuNPs have a size range of 100-200 nm. The AuNRs were incorporated into LyMs during fabrication. Drug encapsulation of 5-FU was performed, but the exact loading efficiency value is not provided in the excerpt.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

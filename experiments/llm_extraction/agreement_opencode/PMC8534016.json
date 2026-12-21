@@ -1,0 +1,59 @@
+{
+  "doi": "10.3390/bios11100392",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of HAuCl4 in boiling water",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 50,
+          "concentration_mM": null,
+          "concentration_pct_wv": 0.01,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "50 mL of 0.01% HAuCl4 solution was heated until boiling"
+        },
+        {
+          "role": "reducer",
+          "name": "sodium citrate",
+          "volume_mL": 5,
+          "concentration_mM": 40,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "5 mL of 0.04 mol/L sodium citrate was quickly added to it under stirring"
+        }
+      ],
+      "temperature_C": {
+        "value": null,
+        "boiling_or_reflux": true,
+        "evidence": "50 mL of 0.01% HAuCl4 solution was heated until boiling"
+      },
+      "time_min": {
+        "value": 10,
+        "evidence": "After heating for 10 min, the mixture was cooled down to room temperature with constant stirring."
+      },
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": {
+          "value": -15.6,
+          "evidence": "The average ζ-potential for GNPs is −15.6 ± 1.4 mV"
+        },
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "polydopamine (PDA) coating of GNPs (1 mL GNPs, pH 7.5 with K2CO3, 5 μL 3% H2O2, 5 μL 10 mg/mL DA·HCl, 1 h); later conjugated with anti-CEA mAb"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Only the Turkevich GNP core synthesis is described; the GNP@PDA material is a PDA coating on the GNPs and its TEM diameter (~27.49 ± 7.6 nm, core–shell with ~2 nm PDA layer) is reported for the coated particle, so it is not entered as the core GNP diameter. GNP shape is not named in the text. The GNP-mAb and GNP@PDA-mAb conjugates are antibody conjugations, not gold syntheses. Sodium citrate 0.04 mol/L converted to 40 mM."
+}

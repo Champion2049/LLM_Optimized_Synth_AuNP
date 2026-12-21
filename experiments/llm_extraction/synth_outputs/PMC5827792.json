@@ -1,0 +1,84 @@
+{
+  "doi": "10.3762/bjnano.9.58",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/NaBH4 seed solution for nanorod growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 0.1, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a solution of HAuCl4·3H2O (0.1 mL, 0.01 М)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 3.0, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "cetyltrimethylammonium bromide (CTAB, 3.0 mL, 0.1 М)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.24, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "sodium borohydride (NaBH4, 0.24 mL, 0.01 M)"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 5, "evidence": "The seeding time was fixed at 5 min."},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB growth solution with Ag+ and ascorbic acid seeded with S1",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 7.2, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Volumes of 7.2 mL of 0.001 М HAuCl4 and 0.72 mL of 0.004 М AgNO3 solutions"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.72, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Volumes of 7.2 mL of 0.001 М HAuCl4 and 0.72 mL of 0.004 М AgNO3 solutions"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 14.4, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "mixed with 14.4 mL of a 0.2 М CTAB solution"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.15, "concentration_mM": 80, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "adding 0.15 mL of a 0.08 М ascorbic acid solution"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.078, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "78 μL of the seed solution was introduced"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "the growth solution was left for 3 h at 30 °С at rest"},
+      "time_min": {"value": 180, "evidence": "the growth solution was left for 3 h at 30 °С at rest"},
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 28.7, "sd": 5.0, "evidence": "measured by TEM for the initial hydrosol (28.7 ± 5.0 nm and 9.3 ± 1.3 nm)"},
+        "rod_width_nm": {"value": 9.3, "sd": 1.3, "evidence": "measured by TEM for the initial hydrosol (28.7 ± 5.0 nm and 9.3 ± 1.3 nm)"},
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "Phase transfer to organic solvents with PS-b-P2VP diblock copolymer in THF (length 31.5 ± 4.4 nm, diameter 9.1 ± 1.3 nm after transfer)"
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Brust-Schiffrin",
+      "route_reason": "HAuCl4 phase-transferred with TOAB in toluene and reduced with NaBH4, decanethiol capped",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 2.2, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "An aqueous solution of HAuCl4·3H2O (0.066 mol per 2.2 mL)"},
+        {"role": "surfactant", "name": "tetraoctylammonium bromide", "volume_mL": 36.7, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 1.32, "mass_mg": null, "evidence": "tetraoctylammonium bromide (TOAB) in toluene (1.32 mmol per 36.7 mL)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 1.8, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.733, "mass_mg": null, "evidence": "An aqueous solution of NaBH4 (0.733 mmol per 1.8 mL)"},
+        {"role": "stabilizer", "name": "decanethiol", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.612, "mass_mg": null, "evidence": "A volume of 0.612 mmol of decanethiol was then added"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 1440, "evidence": "which was stirred for 24 h"},
+      "pH": null,
+      "product": {"shape": "sphere", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S4",
+      "source": "described",
+      "route": "Brust-Schiffrin",
+      "route_reason": "same TOAB/NaBH4 two-phase method, stabilized with PS-b-P2VP instead of decanethiol",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "stabilizer", "name": "PS-b-P2VP", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "The polymer was taken in a 19-fold excess by mass with respect to Au nanoparticles."}
+      ],
+      "temperature_C": {"value": 40, "evidence": "The medium was stirred for 3 h at 40 °С, then evaporated to dryness"},
+      "time_min": {"value": 180, "evidence": "The medium was stirred for 3 h at 40 °С, then evaporated to dryness"},
+      "pH": null,
+      "product": {"shape": "sphere", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S3/S4 gold amount is written '0.066 mol per 2.2 mL' (likely mmol) so left null; the gold step of S4 is the same as S3. A 5 nm diameter for spherical particles is mentioned in the conclusions without a method, so omitted. Nanorod TEM size is for the initial CTAB hydrosol (S2)."
+}

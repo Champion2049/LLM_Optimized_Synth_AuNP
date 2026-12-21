@@ -1,0 +1,27 @@
+{
+  "doi": "10.1126/sciadv.adw4212",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other", "route_reason": "sodium citrate plus tannic acid reduction (Sloan-type kinetic growth) at 70 C",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "stabilizer", "name": "sodium citrate solution (0.7 mg/ml)", "volume_mL": 50, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "were added to 50 ml of freshly prepared SC reducing solution"},
+        {"role": "reducer", "name": "tannic acid solution (4.3 mg/ml)", "volume_mL": 0.04, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "40 μl of TA solution and 330 μl of HAuCl4·3H2O solution were added to 50 ml of freshly prepared SC reducing solution"},
+        {"role": "gold", "name": "HAuCl4·3H2O solution (10 mg/ml), first portion", "volume_mL": 0.33, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "40 μl of TA solution and 330 μl of HAuCl4·3H2O solution were added to 50 ml of freshly prepared SC reducing solution"},
+        {"role": "gold", "name": "HAuCl4·3H2O solution (10 mg/ml), second portion", "volume_mL": 0.325, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Then, 325 μl of HAuCl4·3H2O solution was rapidly injected"},
+        {"role": "other", "name": "K2CO3 solution (20.7 mg/ml)", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "K2CO3 (20.7 mg/ml)"}
+      ],
+      "temperature_C": {"value": 70, "evidence": "Stirring was continued at 70°C for an additional 10 min"},
+      "time_min": {"value": 10, "evidence": "Stirring was continued at 70°C for an additional 10 min"},
+      "pH": null,
+      "product": {"shape": "sphere",
+        "tem_diameter_nm": {"value": 5, "sd": null, "evidence": "the synthesized AuNPs had a spherical shape with an approximate diameter of 5 nm"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 6.7, "evidence": "maintained a consistent size of ~6.7 nm over a span of 7 days"},
+        "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "attached to Prochlorococcus-derived PCC cells (PCC@AuNP)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Reagent solutions are given in mg/ml, not molarity, so molar fields are null. Stock concentrations: TA 4.3 mg/ml, K2CO3 20.7 mg/ml, SC 0.7 mg/ml, HAuCl4·3H2O 10 mg/ml. K2CO3 volume not stated. Zeta (-20.0 mV) and 510 nm peak belong to PCC@AuNP, not recorded. 'PCC' identity not given in the excerpt."
+}

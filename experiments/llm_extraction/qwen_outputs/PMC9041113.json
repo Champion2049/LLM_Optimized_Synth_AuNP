@@ -1,0 +1,295 @@
+{
+ "doi": "10.1039/d1ra04834a",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of 0.25 mM chloroauric acid (HAuCl4) aqueous solution were boiled"
+    },
+    {
+     "role": "reducer",
+     "name": "Na3Ct",
+     "volume_mL": 4,
+     "concentration_mM": 40,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 mL of 40 mM sodium citrate (Na3Ct) solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "The solution was kept boiling for 30 min with stirring"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "The solution was kept boiling for 30 min with stirring"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 30,
+     "sd": null,
+     "evidence": "hydrodynamic average particle size of about 30 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 30,
+     "evidence": "hydrodynamic average particle size of about 30 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 525,
+     "evidence": "the peak at 520 nm to 525 nm in the UV-vis absorption spectra"
+    }
+   },
+   "post_synthesis_modification": "TADA coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "functionalization of citrate-AuNPs with TADA",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "TADA",
+     "volume_mL": 145,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "145 mL of 0.25 mM TADA solution"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": null,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The pH was adjusted to 7.41 with 0.5 mM NaOH solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 60,
+    "evidence": "The mixed solution was heated to 60 °C"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "incubated for 1 h with stirring"
+   },
+   "pH": {
+    "value": 7.41,
+    "evidence": "The pH was adjusted to 7.41 with 0.5 mM NaOH solution"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 30,
+     "sd": null,
+     "evidence": "hydrodynamic average particle size of about 30 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 30,
+     "evidence": "hydrodynamic average particle size of about 30 nm"
+    },
+    "zeta_mV": {
+     "value": -43.9,
+     "evidence": "zeta potential to be −43.9 mV in pH = 6.3"
+    },
+    "spr_nm": {
+     "value": 525,
+     "evidence": "the peak at 520 nm to 525 nm in the UV-vis absorption spectra"
+    }
+   },
+   "post_synthesis_modification": "TADA coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of 0.25 mM chloroauric acid (HAuCl4) aqueous solution were boiled"
+    },
+    {
+     "role": "reducer",
+     "name": "Na3Ct",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Na3Ct/HAuCl4 molar ratio of 0.8 : 1"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "The solution was kept boiling for 30 min with stirring"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "The solution was kept boiling for 30 min with stirring"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 56,
+     "sd": null,
+     "evidence": "average sizes of TADA–AuNPs decreased from 56 nm to 14 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 56,
+     "evidence": "average sizes of TADA–AuNPs decreased from 56 nm to 14 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "TADA coating"
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of 0.25 mM chloroauric acid (HAuCl4) aqueous solution were boiled"
+    },
+    {
+     "role": "reducer",
+     "name": "Na3Ct",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Na3Ct/HAuCl4 molar ratio of 1.6 : 1"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "The solution was kept boiling for 30 min with stirring"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "The solution was kept boiling for 30 min with stirring"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 38,
+     "sd": null,
+     "evidence": "average sizes of TADA–AuNPs decreased from 56 nm to 14 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 38,
+     "evidence": "average sizes of TADA–AuNPs decreased from 56 nm to 14 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "TADA coating"
+  },
+  {
+   "id": "S5",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of 0.25 mM chloroauric acid (HAuCl4) aqueous solution were boiled"
+    },
+    {
+     "role": "reducer",
+     "name": "Na3Ct",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Na3Ct/HAuCl4 molar ratio of 3.2 : 1"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "The solution was kept boiling for 30 min with stirring"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "The solution was kept boiling for 30 min with stirring"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 14,
+     "sd": null,
+     "evidence": "average sizes of TADA–AuNPs decreased from 56 nm to 14 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 14,
+     "evidence": "average sizes of TADA–AuNPs decreased from 56 nm to 14 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "TADA coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Multiple syntheses were performed with different Na3Ct/HAuCl4 molar ratios to obtain TADA–AuNPs with different particle sizes. The synthesis with a molar ratio of 6.4:1 was selected for further studies due to its lower detection limit. The TADA–AuNPs were characterized using TEM, DLS, UV-vis, and zeta potential measurements.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,83 @@
+{
+ "doi": "10.3390/molecules28134934",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "in situ reduction of HAuCl4 with PVP",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "c(HAuCl4), 0.25 mmol·L−1"
+    },
+    {
+     "role": "reducer",
+     "name": "PVP",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 5,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "c(PVP), 5–100 g·L−1"
+    },
+    {
+     "role": "stabilizer",
+     "name": "SDS",
+     "volume_mL": null,
+     "concentration_mM": 0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "c(SDS), 0–60 mmol·L−1"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": null,
+     "concentration_mM": 2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "c(NaOH), 2 mmol·L−1"
+    }
+   ],
+   "temperature_C": {
+    "value": 40,
+    "evidence": "shaken in a water bath at 40 °C for 30 min, followed by the addition of HAuCl4 and NaOH successively, and vortexed well. Then, the above mixture was shaken at 40 °C in the dark for another 60 min."
+   },
+   "time_min": {
+    "value": 90,
+    "evidence": "shaken in a water bath at 40 °C for 30 min, followed by the addition of HAuCl4 and NaOH successively, and vortexed well. Then, the above mixture was shaken at 40 °C in the dark for another 60 min."
+   },
+   "pH": null,
+   "product": {
+    "shape": "nanoflower",
+    "tem_diameter_nm": {
+     "value": 197,
+     "sd": null,
+     "evidence": "the average equivalent particle size is 197 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 576,
+     "evidence": "an obvious LSPR characteristic peak at 576 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves a seed-mediated growth method mentioned in the text, but the synthesis described in the paper is a direct in situ reduction method using PVP and SDS. The seed-mediated method is referenced but not described in detail in the provided text.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

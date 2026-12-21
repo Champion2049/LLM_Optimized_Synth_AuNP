@@ -1,0 +1,16 @@
+{"doi":"10.1007/s11671-009-9385-8","syntheses":[
+{"id":"S1","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB/HAuCl4 seed reduced by ice-cold NaBH4","uses_seed_from":null,"reagents":[
+{"role":"surfactant","name":"CTAB","volume_mL":5,"concentration_mM":200,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"mixing 5 mL of CTAB (0.2 M)"},
+{"role":"gold","name":"HAuCl4","volume_mL":5,"concentration_mM":0.5,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"5 mL of HAuCl4(0.5 mM)"},
+{"role":"reducer","name":"NaBH4","volume_mL":0.6,"concentration_mM":10,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"0.6 mL freshly prepared 10 mM ice-cold NaBH4"}],
+"temperature_C":null,"time_min":null,"pH":null,"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},"post_synthesis_modification":null},
+{"id":"S2","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB, AgNO3, ascorbic acid growth solution with seed","uses_seed_from":"S1","reagents":[
+{"role":"surfactant","name":"CTAB","volume_mL":75,"concentration_mM":200,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"75 mL of 0.2 M CTAB"},
+{"role":"shape_director","name":"AgNO3","volume_mL":1.5,"concentration_mM":4,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"1.5 mL of 4 mM silver nitrate"},
+{"role":"gold","name":"HAuCl4","volume_mL":75,"concentration_mM":1,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"75 mL of 1 mM HAuCl4"},
+{"role":"reducer","name":"Ascorbic acid","volume_mL":1.05,"concentration_mM":100,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"1.05 mL 0.10 M AA"},
+{"role":"seed","name":"seed solution","volume_mL":0.18,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"180 μL of the seed solution"}],
+"temperature_C":null,"time_min":{"value":1440,"evidence":"aged for 24 h to insure full growth"},"pH":null,
+"product":{"shape":"rod","tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":{"value":33.2,"evidence":"about +33.2 mV"},"spr_nm":{"value":691,"evidence":"LSPR peak at 691 nm"}},
+"post_synthesis_modification":"Coated with PSS then PDADMAC, then GOD adsorbed"}],
+"drug_loading":[],"notes":"Aspect ratio about 2.7 reported; no TEM length or width given."}

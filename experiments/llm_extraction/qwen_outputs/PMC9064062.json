@@ -1,0 +1,249 @@
+{
+ "doi": "10.2147/ijn.s354866",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated synthesis with CTAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 0.5,
+     "concentration_mM": 10,
+     "evidence": "HAuCl4·3H2O (10 mM, 500 μL)"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 9.5,
+     "concentration_mM": 100,
+     "evidence": "CTAB (100 mM, 9.5 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.055,
+     "concentration_mM": 100,
+     "evidence": "Freshly prepared ascorbic acid (100 mM, 55 μL)"
+    },
+    {
+     "role": "silver",
+     "name": "AgNO3",
+     "volume_mL": 0.1,
+     "concentration_mM": 10,
+     "evidence": "AgNO3 (10 mM, 100 μL)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "evidence": "ice-cold NaBH4 (10 mM, 600 μL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 37,
+    "evidence": "reacted for 24 h in a dry oven at 37 °C"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "reacted for 24 h in a dry oven at 37 °C"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_length_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_width_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 803,
+     "evidence": "the SPR 517 nm from the transverse band and 803 nm from the longitudinal band"
+    }
+   },
+   "post_synthesis_modification": "assembled with FA-CS"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "one-pot synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "silver",
+     "name": "AgNO3",
+     "volume_mL": null,
+     "concentration_mM": 0.1,
+     "evidence": "AgNO3 (final concentration of 0.1 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": 1.5,
+     "evidence": "sodium citrate (final concentration of 1.5 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "hydrogen peroxide",
+     "volume_mL": null,
+     "concentration_pct_wv": 0.072,
+     "evidence": "hydrogen peroxide (final concentration of 0.072%, v/v)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": 1,
+     "evidence": "ice-cold and freshly prepared NaBH4 (final concentration of 1 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PVP",
+     "volume_mL": null,
+     "concentration_pct_wv": 0.04,
+     "evidence": "PVP (final concentration of 0.04%, w/v)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "stirring at ambient temperature (900 rpm, 15 min)"
+   },
+   "product": {
+    "shape": "plate",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_length_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_width_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": null,
+     "evidence": null
+    }
+   },
+   "post_synthesis_modification": "assembled with FA-CS"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "docetaxel",
+   "carrier_synthesis_id": "S1",
+   "metric": "encapsulation_efficiency_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": null,
+   "surface_chemistry": null,
+   "evidence": null
+  },
+  {
+   "drug": "docetaxel",
+   "carrier_synthesis_id": "S2",
+   "metric": "encapsulation_efficiency_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": null,
+   "surface_chemistry": null,
+   "evidence": null
+  },
+  {
+   "drug": "paclitaxel",
+   "carrier_synthesis_id": "S1",
+   "metric": "encapsulation_efficiency_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": null,
+   "surface_chemistry": null,
+   "evidence": null
+  },
+  {
+   "drug": "paclitaxel",
+   "carrier_synthesis_id": "S2",
+   "metric": "encapsulation_efficiency_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": null,
+   "surface_chemistry": null,
+   "evidence": null
+  },
+  {
+   "drug": "DADS",
+   "carrier_synthesis_id": "S1",
+   "metric": "encapsulation_efficiency_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": null,
+   "surface_chemistry": null,
+   "evidence": null
+  },
+  {
+   "drug": "DADS",
+   "carrier_synthesis_id": "S2",
+   "metric": "encapsulation_efficiency_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": null,
+   "surface_chemistry": null,
+   "evidence": null
+  },
+  {
+   "drug": "SAC",
+   "carrier_synthesis_id": "S1",
+   "metric": "encapsulation_efficiency_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": null,
+   "surface_chemistry": null,
+   "evidence": null
+  },
+  {
+   "drug": "SAC",
+   "carrier_synthesis_id": "S2",
+   "metric": "encapsulation_efficiency_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": null,
+   "surface_chemistry": null,
+   "evidence": null
+  }
+ ],
+ "notes": "The paper describes the preparation of gold nanorods and triangular silver nanoplates, but does not provide specific size measurements (TEM diameter, rod length/width, hydrodynamic size) or zeta potential values for the final products. The drug loading efficiencies for the eight anticancer agent-encapsulated nanoparticle samples are not quantified in the provided text.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

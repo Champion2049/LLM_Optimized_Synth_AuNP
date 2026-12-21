@@ -1,0 +1,59 @@
+{
+  "doi": "10.1021/acsomega.5c00274",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "UV photoreduction of HAuCl4 in water/ethanol with dihydrolipoic acid ligand",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "1 mL of 0.5 mM HAuCl4 solution and 0.25 mL of 0.5 mM each ligand was added in a glass vial one by one"},
+        {"role": "stabilizer", "name": "dihydrolipoic acid (DHLA)", "volume_mL": 0.25, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "1 mL of 0.5 mM HAuCl4 solution and 0.25 mL of 0.5 mM each ligand was added in a glass vial one by one"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": {"value": 2.5, "evidence": "exposed to UV light at pH ≈ 2.5 for time-dependent periods"},
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 17, "sd": null, "evidence": "The STEM image showed that the DHLA@AuNPs are spherical and quite uniform with a diameter of 17 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 80, "evidence": "The hydrodynamic size and surface charge of the DHLA@AuNPs were determined to be 80 nm (PDI: 0.313)"},
+        "zeta_mV": {"value": -30.1, "evidence": "−30.1 mV in Figure 3C,D, respectively"},
+        "spr_nm": {"value": 535, "evidence": "LSPR absorption peak of DHLA@AuNPs formed in 8 min of UV irradiation at around 535 nm"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "UV photoreduction of HAuCl4 in water/ethanol with DHLA-aspartame ligand",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "1 mL of 0.5 mM HAuCl4 solution and 0.25 mL of 0.5 mM each ligand was added in a glass vial one by one"},
+        {"role": "stabilizer", "name": "dihydrolipoyl aspartame (DHLA-Asptm)", "volume_mL": 0.25, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "1 mL of 0.5 mM HAuCl4 solution and 0.25 mL of 0.5 mM each ligand was added in a glass vial one by one"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": {"value": 2.5, "evidence": "exposed to UV light at pH ≈ 2.5 for time-dependent periods"},
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 13, "sd": null, "evidence": "DHLA-Aspmt@AuNPs are somehow small around 13 nm compared to DHLA@AuNPs as seen in the STEM image"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 65, "evidence": "measured around 65 nm (PDI: 0.632)"},
+        "zeta_mV": {"value": -24.4, "evidence": "and −24.4 mV (Figure 3H)"},
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "UV irradiation (311 nm) time varied (8, 12, 16 min tested; first colour change at 10 and 20 min), so time_min left null; temperature room temperature in the base protocol, other temperatures (40-80 C) and pH values were varied in separate optimisation runs not recorded here."
+}

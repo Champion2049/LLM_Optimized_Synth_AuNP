@@ -1,0 +1,25 @@
+{
+  "doi": "10.1021/acsnano.3c03804",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich", "route_reason": "modified Turkevich with citrate and tannic acid at 90 C", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "80 mL of chloroauric acid solution (1 mL of 1% w/w HAuCl4 in 79 mL of ultrapure water)"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 4, "concentration_mM": null, "concentration_pct_wv": 4, "amount_mmol": null, "mass_mg": null, "evidence": "4 mL of 4% w/w trisodium citrate, 0.03 mL of 1% w/w tannic acid, and 0.05 mL of 50 mM potassium carbonate"},
+        {"role": "reducer", "name": "tannic acid", "volume_mL": 0.03, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "4 mL of 4% w/w trisodium citrate, 0.03 mL of 1% w/w tannic acid, and 0.05 mL of 50 mM potassium carbonate"},
+        {"role": "pH", "name": "potassium carbonate", "volume_mL": 0.05, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "4 mL of 4% w/w trisodium citrate, 0.03 mL of 1% w/w tannic acid, and 0.05 mL of 50 mM potassium carbonate"}
+      ],
+      "temperature_C": {"value": 90, "evidence": "0.05 mL of 50 mM potassium carbonate) at 90 °C under vigorous stirring"},
+      "time_min": {"value": 10, "evidence": "The solution was maintained at 90 °C for 10 min after turning into ruby red"},
+      "pH": null,
+      "product": {
+        "shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 13.2, "sd": 0.5, "evidence": "giving a value of 13.2 ± 0.5 nm from measurements on five different batches used in our experiments"},
+        "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": "transferred to oleylamine in toluene; ligand exchange to thiols in superlattices"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "13.2 nm is a DLS volume mean diameter of the citrate GNPs, recorded as hydrodynamic_nm."
+}

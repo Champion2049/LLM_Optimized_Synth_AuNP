@@ -1,0 +1,100 @@
+{
+ "doi": "10.3390/biomimetics5030039",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Other",
+   "route_reason": "ZnO nanowires obtained according to a cited method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "other",
+     "name": "ZnO nanowires",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 200,
+     "evidence": "ZnO nanowires (ZnO NWs) were obtained according the method described elsewhere [33]."
+    },
+    {
+     "role": "other",
+     "name": "ZnO nanoparticles",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 200,
+     "evidence": "Zinc oxide nanoparticles (ZnO NPs) were synthesized following the method used by Nejati et al. [34]."
+    },
+    {
+     "role": "other",
+     "name": "commercial ZnO",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 200,
+     "evidence": "The deposition of Au NPs and graphene on the surface of ZnO NWs, ZnO NPs, and the commercial ZnO (commercial ZnO) was based on the method described by Naldoni et al. [35], later modified by Wang et al. [15]."
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4•3H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4•3H2O (ACS Reagent, 49.0+% Au basis), ethanol (95%), and NaBH4 (+99.9%) were provided by Sigma Aldrich (Milwaukee, Wisconsin USA)."
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 2,
+     "evidence": "Subsequently, 2 mg of graphene was added, and the suspension was kept under stirring for 1 h."
+    },
+    {
+     "role": "surfactant",
+     "name": "graphene",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": 2,
+     "evidence": "In all cases, the amount of graphene was 1 wt.%."
+    }
+   ],
+   "temperature_C": {
+    "value": 60,
+    "evidence": "dried overnight to 60 °C."
+   },
+   "time_min": {
+    "value": 90,
+    "evidence": "the mixture was vigorously stirred for 30 min. Subsequently, 2 mg of graphene was added, and the suspension was kept under stirring for 1 h."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10,
+     "sd": null,
+     "evidence": "Homogeneous spherical gold nanoparticles, with diameters of less than ca. 10 nm, were distributed on the surface of the catalyst."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "graphene coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of ZnO NWs, ZnO NPs, and commercial ZnO is cited. The Au@ZnO–graphene composites are described as having spherical Au NPs with diameters <10 nm. The Scherrer formula estimates Au NP size at ~15 nm, and HRTEM confirms <20 nm. The synthesis involves Au NPs and graphene on ZnO surfaces, but the Au NPs themselves are not synthesized in the described process.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

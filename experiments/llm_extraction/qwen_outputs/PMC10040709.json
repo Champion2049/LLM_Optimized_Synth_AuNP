@@ -1,0 +1,66 @@
+{
+ "doi": "10.1016/j.heliyon.2023.e14668",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "aqueous extract of soft coral used as reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4.3H2O",
+     "volume_mL": 50,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 ml 10−3 M HAuCl4.3H2O solution was heated to 40–45 °C while being constantly stirred and the SCE (10 ml) was then added."
+    },
+    {
+     "role": "reducer",
+     "name": "SCE (soft coral extract)",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 ml 10−3 M HAuCl4.3H2O solution was heated to 40–45 °C while being constantly stirred and the SCE (10 ml) was then added."
+    }
+   ],
+   "temperature_C": {
+    "value": 42.5,
+    "evidence": "50 ml 10−3 M HAuCl4.3H2O solution was heated to 40–45 °C while being constantly stirred and the SCE (10 ml) was then added."
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "The emergence of colour changes qualified the production of AuNPs formed within 30 min of the reaction."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 30.83,
+     "sd": null,
+     "evidence": "The mean particle size of the synthesized SCE-AuNPs was found to be 30.83 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -22.129,
+     "evidence": "The zeta potential value of SCE-AuNPs was found to be −22.129 mV indicating negative surface charges on the nanoparticles (Fig. 3a)."
+    },
+    "spr_nm": {
+     "value": 540,
+     "evidence": "The production of gold nanoparticles was clearly indicated by a band in the UV–visible spectrum found at 540 nm corresponding to the surface plasmon resonance (Fig. 1a)."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The particle size histogram indicates a range of 5–50 nm, but the mean TEM diameter is reported as 30.83 nm. The zeta potential is within the range for stable colloidal dispersions. The synthesis uses a soft coral extract as a reducing agent, which is a biological method.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,157 @@
+{
+ "doi": "10.3390/nano13061024",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method with CTAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 0.012,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.25 mL of HAuCl4 (0.012 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.58,
+     "concentration_mM": 20,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.58 mL of ice-cold NaBH4 (20 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 9.17,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 364,
+     "evidence": "0.364 g of CTAB into 9.17 mL of deionized water"
+    }
+   ],
+   "temperature_C": {
+    "value": 27,
+    "evidence": "solution was maintained at 27 °C for 2 h"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "solution was maintained at 27 °C for 2 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method with CTAB",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 0.012,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3 mL of HAuCl4 (0.012 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 44,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1820,
+     "evidence": "1.82 g of CTAB into 44 mL of deionized water"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 1.04,
+     "concentration_mM": 5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.04 mL of AgNO3 (5 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 1.64,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.64 mL of ascorbic acid (50 mM)"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": 0.4,
+     "concentration_mM": null,
+     "concentration_pct_wv": 37,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.4 mL of HCl (37%)"
+    }
+   ],
+   "temperature_C": {
+    "value": 27,
+    "evidence": "solution was kept undisturbed at 27 °C for GNR growth for 12 h"
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "solution was kept undisturbed at 27 °C for GNR growth for 12 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 53.5,
+     "sd": null,
+     "evidence": "whole GNR (16 × 53.5 nm2)"
+    },
+    "rod_length_nm": {
+     "value": 53.5,
+     "evidence": "whole GNR (16 × 53.5 nm2)"
+    },
+    "rod_width_nm": {
+     "value": 16,
+     "evidence": "whole GNR (16 × 53.5 nm2)"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 907,
+     "evidence": "longitudinal plasmon resonance absorption peaks at 907 nm"
+    }
+   },
+   "post_synthesis_modification": "silica coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The silica coating is a post-synthesis modification of the gold nanorods. The TEM image provides the dimensions of the GNRs as 16 × 53.5 nm². The SPR is reported at 907 nm. The seed synthesis (S1) is a spherical gold nanoparticle, but no TEM diameter is given for it.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

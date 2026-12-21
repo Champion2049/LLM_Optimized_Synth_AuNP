@@ -1,0 +1,40 @@
+{
+  "doi": "10.1186/s11671-017-2122-9",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "sol-gel in situ formation of gold in cellulose-POSS-silica hybrid, reduced by formic acid",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 2, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "an equal amount of HAuCl4 (2 ml, 0.002 mM, and 0.004 mM) are added"},
+        {"role": "reducer", "name": "formic acid", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "followed by the addition of formic acid and distilled water (10 g)"}
+      ],
+      "temperature_C": {"value": 95, "evidence": "continuously stirred at 95 °C for 12 h"},
+      "time_min": {"value": 720, "evidence": "continuously stirred at 95 °C for 12 h"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "THPC/formic acid reduction of HAuCl4 in cellulose-POSS-silica hybrid with PVA",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 2, "concentration_mM": 0.004, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "along with 2 ml of HAuCl4 (2 ml, 0.004 mM)"},
+        {"role": "reducer", "name": "THPC", "volume_mL": 5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "The required 2 ml of TEOS and 5 ml THPC solution is added"},
+        {"role": "reducer", "name": "formic acid", "volume_mL": 5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "followed by the reduction of the formic acid 5 ml and stirring for 12 h"}
+      ],
+      "temperature_C": {"value": 95, "evidence": "for another 2 h at 95 °C until the homogeneous solution is achieved"},
+      "time_min": {"value": 720, "evidence": "followed by the reduction of the formic acid 5 ml and stirring for 12 h"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Gold forms inside a cellulose-POSS-silica composite; units 'mM' for HAuCl4 look odd. S1 HAuCl4 given as two concentrations (0.002 and 0.004 mM) so none recorded. S2 temperature 95 °C is that of the preceding steps of Method 2 (reaction stirring stage stated only as 12 h). TEM gold sizes (50 nm core in silica shell; 2–4 nm; 5–10 nm deposited colloid) refer to other particle types or are not tied to a method, so omitted."
+}

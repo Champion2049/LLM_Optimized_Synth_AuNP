@@ -1,0 +1,74 @@
+{
+ "doi": "10.3390/pharmaceutics14020233",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 28.82,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "evidence": "1.18 mL of 1% tetra chloroauric acid (HAuCl4) was brought to a boil in 28.82 mL of ddH2O"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate tribasic dihydrate",
+     "volume_mL": 1.2,
+     "concentration_pct_wv": 5,
+     "amount_mmol": null,
+     "evidence": "adding 1.2 mL of 5% sodium citrate tribasic dihydrate (HOC(COONa)(CH2COONa)2·2H2O)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "The solution was left to boil for another 5 min"
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "The solution was left to boil for another 5 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 11.3,
+     "sd": 2.1,
+     "evidence": "core diameter is 11.3 nm ± 2.1 nm based on measurements of over 100 NPs"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 517,
+     "evidence": "The UV–Vis spectrum of citrate-capped GNPs had a peak of 517 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG-thiol, then RGD peptide, then bleomycin sulfate"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "bleomycin sulfate",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 250,
+   "particle_size_nm": 12,
+   "surface_chemistry": "PEG-thiol, then RGD peptide",
+   "evidence": "GNP complexes were conjugated with bleomycin sulfate (BLM) at a ratio of 250 BLM: 1 GNPPEG-RGD"
+  }
+ ],
+ "notes": "The GNP synthesis is followed by multiple post-synthesis modifications (PEGylation, RGD conjugation, and BLM conjugation). The UV-Vis peak at 517 nm corresponds to ~11 nm diameter GNPs. The PEGylation and RGD conjugation slightly increased the diameter and altered the zeta potential. The drug loading is reported as a ratio (250 BLM:1 GNPPEG-RGD).",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

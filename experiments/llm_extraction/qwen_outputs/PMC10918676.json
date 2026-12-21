@@ -1,0 +1,70 @@
+{
+ "doi": "10.1021/acsomega.3c05966",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "in situ reduction of gold chloride by biopolymers",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 0.44,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "First, 5 mL of gold chloride solution with various concentrations was added into Duran bottles"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CS",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "FP was cut into a circle shape with a diameter of 6 mm by a paper hole puncher and immersed into CS (1 wt % in 1% acetic acid) for 1 h"
+    },
+    {
+     "role": "stabilizer",
+     "name": "ALG",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Then, the double-coated paper (ALG/CS/FP) was rinsed with deionized water and dried at room temperature"
+    }
+   ],
+   "temperature_C": {
+    "value": 80,
+    "evidence": "The reaction temperature was set at 80 °C"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "The reaction was stirred at 50 rpm and proceeded for 30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 34.38,
+     "sd": 5.61,
+     "evidence": "The result revealed the average size of 34.38 ± 5.61 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves in situ reduction of gold chloride by biopolymers (CS and ALG) on filter paper. The size of AuNPs was measured by SEM. The paper also discusses the effect of gold chloride concentration on AuNP formation and SERS performance, but no drug loading was reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

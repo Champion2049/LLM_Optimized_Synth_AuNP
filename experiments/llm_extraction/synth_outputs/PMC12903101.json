@@ -1,0 +1,52 @@
+{
+  "doi": "10.1021/acsami.5c24570",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "boiling HAuCl4 reduced with sodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 94, "concentration_mM": 0.318, "evidence": "94 mL of a 318 μM HAuCl4 aqueous solution was brought to boiling (100 °C)"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 0.667, "concentration_mM": 170, "evidence": "667 μL of 170 mM sodium citrate was quickly added"}
+      ],
+      "temperature_C": {"value": 100, "evidence": "94 mL of a 318 μM HAuCl4 aqueous solution was brought to boiling (100 °C)"},
+      "time_min": {"value": 30, "evidence": "The reaction was maintained at 100 °C for 30 min, after which the total volume was adjusted to 120 mL"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 15, "sd": 1, "evidence": "with diameters of 15 ± 1 nm and 55 ± 5 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 518, "evidence": "LSP resonance peaks at approximately 518 and 528 nm for diameters of 15 and 55 nm"}
+      },
+      "post_synthesis_modification": "PVP-10 solvent exchange into ethanol"
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "citrate reduction with AgNO3 premixing and Tris buffer injected into boiling water",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.085, "concentration_mM": 5.9, "evidence": "85 μL of 5.9 mM AgNO3 to 1.0 mL of 25.3 mM HAuCl4"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1.0, "concentration_mM": 25.3, "evidence": "85 μL of 5.9 mM AgNO3 to 1.0 mL of 25.3 mM HAuCl4"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 1.0, "concentration_mM": 33.9, "evidence": "1.0 mL of 33.9 mM sodium citrate was added to the mixture"},
+        {"role": "pH", "name": "Tris buffer", "volume_mL": 4.0, "concentration_mM": 100, "evidence": "4.0 mL of a 0.10 M Tris"},
+        {"role": "solvent", "name": "boiling water", "volume_mL": 93, "evidence": "injected into 93 mL of boiling water under vigorous stirring"}
+      ],
+      "temperature_C": {"value": 100, "evidence": "The reaction was maintained at 100 °C for 30 min. For solvent exchange"},
+      "time_min": {"value": 30, "evidence": "The reaction was maintained at 100 °C for 30 min. For solvent exchange"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 55, "sd": 5, "evidence": "with diameters of 15 ± 1 nm and 55 ± 5 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 528, "evidence": "LSP resonance peaks at approximately 518 and 528 nm for diameters of 15 and 55 nm"}
+      },
+      "post_synthesis_modification": "PVP-10 solvent exchange into ethanol"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Two particle sizes made by separate recipes. Premix solution is held 4 min without stirring, then Tris added, then injected after 1 min."
+}

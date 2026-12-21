@@ -1,0 +1,156 @@
+{
+ "doi": "10.3390/nano11102565",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "reduction of chloroauric acid with sodium citrate in boiling water",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.01% (w/v) tetrachloroauric acid (aqueous solution) in a 100 mL glass flask"
+    },
+    {
+     "role": "reducer",
+     "name": "Na3C6H5O7",
+     "volume_mL": 50,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1% (w/v) trisodium citrate aqueous solution with a 1:2 volume ratio (Na3C6H5O7:HAuCl4)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "heated until it boiled"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "the solution was then left to boil with continuous stirring for 20 min. Heating was turned off after 20 min and the mixture was stirred for further 10 min."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 94,
+     "sd": null,
+     "evidence": "slightly elongated spheroids with a diameter of 94 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 545,
+     "evidence": "AuNP have a single LLSPR peak at around 545 nm"
+    }
+   },
+   "post_synthesis_modification": "BSA coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "seedless, surfactant-free synthesis using ascorbic acid and silver nitrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mM HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "C6H8O6",
+     "volume_mL": null,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mM (C6H8O6) with a 1:6 v/v AgNO3:C6H8O6 ratio"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": null,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mM AgNO3"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "at ambient temperature"
+   },
+   "time_min": {
+    "value": 1.5,
+    "evidence": "The mixture was then stirred for another 30 sec"
+   },
+   "pH": null,
+   "product": {
+    "shape": "star",
+    "tem_diameter_nm": {
+     "value": 139,
+     "sd": 27,
+     "evidence": "The DLS data analysis shows the size distribution of the star-shaped particles to have been around 139 ± 27 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 777,
+     "evidence": "a more intense red-shifted peak at 777 nm"
+    }
+   },
+   "post_synthesis_modification": "BSA coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "BSA",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 94,
+   "surface_chemistry": "citrate-capped",
+   "evidence": "GNPs were incubated in a 4.5 mg/mL BSA (Sigma, Sydney, Australia, A9647, heat shock fraction) solution for 30 min at room temperature and under ambient light"
+  },
+  {
+   "drug": "BSA",
+   "carrier_synthesis_id": "S2",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 139,
+   "surface_chemistry": "ascorbate-capped",
+   "evidence": "GNPs were incubated in a 4.5 mg/mL BSA (Sigma, Sydney, Australia, A9647, heat shock fraction) solution for 30 min at room temperature and under ambient light"
+  }
+ ],
+ "notes": "The paper describes two syntheses: one for spheroidal GNPs (S1) and one for star-shaped GNPs (S2). Both were incubated with BSA. The DLS data for S2 is reported as 139 ± 27 nm, but TEM data shows a core size of 50 nm and branch length of 46 nm. The zeta potential is not explicitly reported for either synthesis. The post-synthesis modification for both is BSA coating. The drug_loading section includes BSA as a corona protein, not a drug.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

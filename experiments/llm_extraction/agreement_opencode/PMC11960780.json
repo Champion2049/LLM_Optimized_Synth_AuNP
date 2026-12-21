@@ -1,0 +1,183 @@
+{
+  "doi": "10.1039/d5na00082c",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "dextran reduction of HAuCl4 in alkaline water at room temperature",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 0.0138,
+          "concentration_mM": 1.0,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "the addition of HAuCl4 (1 mM, 13.8 μL)"
+        },
+        {
+          "role": "reducer",
+          "name": "dextran",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": 400,
+          "evidence": "dextran (400 mg) was dissolved in 20 mL of alkaline water"
+        },
+        {
+          "role": "stabilizer",
+          "name": "dextran",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "Dextran played a dual role in the synthesis, acting as both a reducing agent and a stabilizer"
+        },
+        {
+          "role": "pH",
+          "name": "NaOH",
+          "volume_mL": 0.3,
+          "concentration_mM": 1000.0,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "alkaline water (1 M NaOH, 300 μL)"
+        },
+        {
+          "role": "solvent",
+          "name": "water",
+          "volume_mL": 20,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "dextran (400 mg) was dissolved in 20 mL of alkaline water"
+        }
+      ],
+      "temperature_C": {
+        "value": 20,
+        "evidence": "The resulting mixture remained at room temp (20 °C) under stirring for 10 min"
+      },
+      "time_min": {
+        "value": 10,
+        "evidence": "under stirring for 10 min to prepare dAuNP colloidal solution"
+      },
+      "pH": {
+        "value": 8,
+        "evidence": "we used 2% dextran, maintained a basic pH (∼8)"
+      },
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {
+          "value": 5,
+          "sd": null,
+          "evidence": "a uniform distribution of spherical Au particles with a size of 5 nm"
+        },
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {
+          "value": 276,
+          "evidence": "the hydrodynamic size was measured to be 276 nm"
+        },
+        "zeta_mV": {
+          "value": -11.18,
+          "evidence": "The zeta potential of the Au species in solution was −11.18 mV"
+        },
+        "spr_nm": {
+          "value": 520,
+          "evidence": "The resonance absorption band of the dAuNP solution appeared at 520 nm"
+        }
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "dextran reduction of HAuCl4 under reflux in alkaline medium",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 0.01722,
+          "concentration_mM": 1.0,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "HAuCl4 (1 mM, 17.22 μL in 25 mL water)"
+        },
+        {
+          "role": "reducer",
+          "name": "dextran",
+          "volume_mL": 0.05,
+          "concentration_mM": null,
+          "concentration_pct_wv": 5,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "dextran solution (5%, 50 μL)"
+        },
+        {
+          "role": "stabilizer",
+          "name": "dextran",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": 0.01,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "Initially, 0.01% dextran was employed as both a reducing and capping agent in an alkaline medium"
+        },
+        {
+          "role": "pH",
+          "name": "NaOH",
+          "volume_mL": 0.05,
+          "concentration_mM": 1000.0,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "NaOH solution (1 M, 50 μL)"
+        },
+        {
+          "role": "solvent",
+          "name": "water",
+          "volume_mL": 25,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "HAuCl4 (1 mM, 17.22 μL in 25 mL water)"
+        }
+      ],
+      "temperature_C": {
+        "value": null,
+        "boiling_or_reflux": true,
+        "evidence": "the dAuNP solution was synthesized under reflux conditions"
+      },
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {
+          "value": 79.95,
+          "evidence": "has a zeta potential of −41.83 mV and a hydrodynamic diameter of 79.95 nm"
+        },
+        "zeta_mV": {
+          "value": -41.83,
+          "evidence": "The as-synthesized nanogold colloidal solution with 0.01% dextran has a zeta potential of −41.83 mV"
+        },
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "post-synthetic addition of dextran (497 mg) to reach 2% total dextran"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Two dextran-coated gold syntheses (direct and indirect tablet routes) in a uric acid/glucose sensing paper. No temperature or time is stated for the reflux synthesis (S2). After the post-synthetic addition of 1.99% dextran to S2, the reported values shift to −10.80 mV zeta potential and 292.30 nm hydrodynamic diameter; those values are recorded here only in this note, not as S2 product values. Dextran acts as both reductant and stabilizer. dAuNP concentration given as ∼261 nM. Tablets are made by drop-casting 100 μL of the colloidal solution."
+}

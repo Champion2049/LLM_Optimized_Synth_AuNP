@@ -1,0 +1,30 @@
+{
+  "doi": "10.1186/s11671-025-04425-1",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "green synthesis with Boerhavia diffusa leaf extract as reductant and cap",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 64, "concentration_mM": 1, "evidence": "16 mL B. diffusa L. extract was mixed with 64 mL HAuCl4 solution"},
+        {"role": "reducer", "name": "B. diffusa L. leaf extract", "volume_mL": 16, "evidence": "16 mL B. diffusa L. extract was mixed with 64 mL HAuCl4 solution"}
+      ],
+      "temperature_C": {"value": 60, "evidence": "the reaction mixture was stirred on a hot plate for 15 min at 60 °C"},
+      "time_min": {"value": 15, "evidence": "the reaction mixture was stirred on a hot plate for 15 min at 60 °C"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 53.17, "sd": 0.58, "evidence": "SEM micrographs demonstrated well-dispersed spherical particles with an average diameter of 53.17 ± 0.58 nm"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 65.4, "sd": 3.2, "evidence": "an average hydrodynamic diameter of 65.4 ± 3.2 nm"},
+        "zeta_mV": {"value": -70.0, "sd": 2.5, "evidence": "a negative surface charge of approximately − 70.0 ± 2.5 mV"},
+        "spr_nm": {"value": 551, "evidence": "absorption band centered around 551 nm"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Size measured by SEM. XRD Scherrer size about 27 nm not recorded. 1 mM HAuCl4 stated as 33.97 mg in 100 mL."
+}

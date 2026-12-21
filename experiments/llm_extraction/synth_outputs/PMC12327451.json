@@ -1,0 +1,24 @@
+{
+  "doi": "10.1126/sciadv.adx6438",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other",
+      "route_reason": "electrochemical deposition of Au NPs on carbon cloth from sulfite/EDTA HAuCl4 electrolyte",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4•3H2O", "volume_mL": null, "concentration_mM": 3, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Na2SO3 (1.27 M), and HAuCl4•3H2O (3 mM)"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 10, "evidence": "at a constant potential of −0.8 V for 10 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 300, "evidence": "Au NPs with a diameter of 300 nm were uniformly anchored onto the surface of the carbon fibers"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Electrolyte also contains EDTA (17 mM), K2HPO4 (170 mM), Na2SO3 (1.27 M). Diameter of 300 nm is presumably from electron microscopy (Fig. 2A,B) but the method is not named in the sentence. Other materials in the paper (Cu-NC, Pt) are not gold."
+}

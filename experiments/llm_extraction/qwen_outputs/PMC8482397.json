@@ -1,0 +1,167 @@
+{
+ "doi": "10.1021/acsomega.1c01506",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated synthesis under sunlight",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 0.01,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 0.01 M HAuCl4 aqueous solution"
+    },
+    {
+     "role": "reducer",
+     "name": "Vitex mollis extract",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 g of extract was weighed and dissolved at 50 mL of an ethanol and water mixture (1:1)"
+    },
+    {
+     "role": "solvent",
+     "name": "ethanol",
+     "volume_mL": 25,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 mL of an ethanol and water mixture (1:1)"
+    },
+    {
+     "role": "solvent",
+     "name": "water",
+     "volume_mL": 25,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 mL of an ethanol and water mixture (1:1)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The mixture was placed in the presence of sunlight for 1 h under magnetic agitation at 1000 rpm."
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "The mixture was placed in the presence of sunlight for 1 h under magnetic agitation at 1000 rpm."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 19.7,
+     "sd": 5.7,
+     "evidence": "The statistical average size obtained with 500 particles is 19.7 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 32.7,
+     "evidence": "The AuVmNP average size is 32.7 ± 4.2 nm"
+    },
+    "zeta_mV": {
+     "value": -40.3,
+     "evidence": "the zeta potential is −40.3 ± 6.6 mV."
+    },
+    "spr_nm": {
+     "value": 537,
+     "evidence": "the absorption spectrum of the gold nanoparticles for the system without the cleaning process (AuVmNPs-WCP) consists of a narrow band corresponding to localized surface plasmon resonance (LSPR) with a maximum at 537 nm."
+    }
+   },
+   "post_synthesis_modification": "cleaning process"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 150,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "150 mL of HAuCl4 (1 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 15,
+     "concentration_mM": 78.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "15 mL of a sodium citrate solution (78 mM)"
+    },
+    {
+     "role": "solvent",
+     "name": "water",
+     "volume_mL": 150,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "150 mL of HAuCl4 (1 mM) was warmed in a plate with magnetic stirring"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "150 mL of HAuCl4 (1 mM) was warmed in a plate with magnetic stirring, until it reached boiling"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "the solution in the beaker lost its color and to time transcurrent acquired an intense purple color after 10 min."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13.9,
+     "sd": 2.7,
+     "evidence": "size distribution obtained from 315 nanoparticles, shows a monomodal distribution with an average statistical size of 13.9 ± 2.7 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 50,
+     "evidence": "the average size determined by DLS is 50 ± 6.6 nm."
+    },
+    "zeta_mV": {
+     "value": -26,
+     "evidence": "CAuNPs show a zeta potential of around −26 ± 4 mV"
+    },
+    "spr_nm": {
+     "value": 523,
+     "evidence": "the UV–vis spectrum of CAuNPs shown in Figure S4 from 400 to 600 nm consists of a well-defined and centered band at 523 nm."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AuVmNPs were cleaned twice by centrifugation and resuspension in ultrapure water and ethanol. The TEM size (19.7 nm) and DLS size (32.7 nm) differ, indicating a hydrodynamic size increase. The zeta potential of AuVmNPs is more negative than CAuNPs, indicating better colloidal stability. The plant extract contains phenolic compounds that remain on the AuVmNPs surface, contributing to stability.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

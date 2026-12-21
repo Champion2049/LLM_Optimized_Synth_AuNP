@@ -1,0 +1,65 @@
+{
+  "doi": "10.1038/s41467-023-40016-3",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other", "route_reason": "CTAB/NaBH4 seed synthesis producing Au32 clusters", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.625, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.625 mL of 10 mM HAuCl4•3H2O solution and 6.25 mL of 0.2 M C16TAB solution are added to 16.63 mL H2O"},
+        {"role": "surfactant", "name": "C16TAB", "volume_mL": 6.25, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.625 mL of 10 mM HAuCl4•3H2O solution and 6.25 mL of 0.2 M C16TAB solution are added to 16.63 mL H2O"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 1.5, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1.5 mL of ice-cold 10 mM NaBH4 solution is quickly injected"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 2, "evidence": "quickly injected into the above solution under vigorous stirring and kept under stirring for 2 min"},
+      "pH": null,
+      "product": {"shape": "cluster", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Seed-Mediated (CTAB rods)", "route_reason": "traditional CTAB/NaBH4 seed solution", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5.0, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "First, 5.0 mL of 0.5 mM HAuCl4•3H2O solution and 5.0 mL of 0.2 M C16TAB solution."},
+        {"role": "surfactant", "name": "C16TAB", "volume_mL": 5.0, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "First, 5.0 mL of 0.5 mM HAuCl4•3H2O solution and 5.0 mL of 0.2 M C16TAB solution."},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Next, 0.60 mL of ice-cold 10 mM NaBH4 solution is quickly injected"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 2, "evidence": "under vigorous stirring and kept under stirring for 2 min"},
+      "pH": null,
+      "product": {
+        "shape": "cluster",
+        "tem_diameter_nm": {"value": 1, "sd": null, "evidence": "Flash-frozen seed solutions imaged under cryogenic conditions show numerous ≈1 nm metal particles"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3", "source": "described", "route": "Seed-Mediated (CTAB rods)", "route_reason": "CTAB/AgNO3/ascorbic acid nanorod growth seeded with traditional seed", "uses_seed_from": "S2",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.5, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.5 mL 10 mM HAuCl4 solution, 5 mL 200 mM C16TAB solution, 5 mL H2O, 90 μL 10 mM AgNO3 solution, and 57 μL 100 mM AA solution are mixed"},
+        {"role": "surfactant", "name": "C16TAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.5 mL 10 mM HAuCl4 solution, 5 mL 200 mM C16TAB solution, 5 mL H2O, 90 μL 10 mM AgNO3 solution, and 57 μL 100 mM AA solution are mixed"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.09, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.5 mL 10 mM HAuCl4 solution, 5 mL 200 mM C16TAB solution, 5 mL H2O, 90 μL 10 mM AgNO3 solution, and 57 μL 100 mM AA solution are mixed"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.057, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.5 mL 10 mM HAuCl4 solution, 5 mL 200 mM C16TAB solution, 5 mL H2O, 90 μL 10 mM AgNO3 solution, and 57 μL 100 mM AA solution are mixed"}
+      ],
+      "temperature_C": {"value": 28, "evidence": "The solution is kept still at 28 °C for 2 h to complete the growth of AuNRs."},
+      "time_min": {"value": 120, "evidence": "The solution is kept still at 28 °C for 2 h to complete the growth of AuNRs."},
+      "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S4", "source": "described", "route": "Seed-Mediated (CTAB rods)", "route_reason": "same nanorod growth seeded with Au32-enriched seed", "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.5, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.5 mL 10 mM HAuCl4 solution, 5 mL 200 mM C16TAB solution, 5 mL H2O, 90 μL 10 mM AgNO3 solution, and 57 μL 100 mM AA solution are mixed"},
+        {"role": "surfactant", "name": "C16TAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.5 mL 10 mM HAuCl4 solution, 5 mL 200 mM C16TAB solution, 5 mL H2O, 90 μL 10 mM AgNO3 solution, and 57 μL 100 mM AA solution are mixed"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.09, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.5 mL 10 mM HAuCl4 solution, 5 mL 200 mM C16TAB solution, 5 mL H2O, 90 μL 10 mM AgNO3 solution, and 57 μL 100 mM AA solution are mixed"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.057, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.5 mL 10 mM HAuCl4 solution, 5 mL 200 mM C16TAB solution, 5 mL H2O, 90 μL 10 mM AgNO3 solution, and 57 μL 100 mM AA solution are mixed"}
+      ],
+      "temperature_C": {"value": 28, "evidence": "The solution is kept still at 28 °C for 2 h to complete the growth of AuNRs."},
+      "time_min": {"value": 120, "evidence": "The solution is kept still at 28 °C for 2 h to complete the growth of AuNRs."},
+      "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Seed volumes of 50, 75, 100 or 200 uL were injected in the growth step. Cryo-EM 1 nm size attached to the traditional seed solution (S2); the text describes seed solutions generally. No rod sizes numerically given in the excerpt."
+}

@@ -1,0 +1,26 @@
+{
+  "doi": "10.1021/acsomega.3c02260",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other", "route_reason": "green synthesis with aqueous avocado seed extract as reductant", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "12.5 mg/mL AvoSE, pH 7, 80 °C and 1 mM HAuCl4 for 30 min"},
+        {"role": "reducer", "name": "avocado seed extract (AvoSE)", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "12.5 mg/mL AvoSE, pH 7, 80 °C and 1 mM HAuCl4 for 30 min"}
+      ],
+      "temperature_C": {"value": 80, "evidence": "12.5 mg/mL AvoSE, pH 7, 80 °C and 1 mM HAuCl4 for 30 min"},
+      "time_min": {"value": 30, "evidence": "12.5 mg/mL AvoSE, pH 7, 80 °C and 1 mM HAuCl4 for 30 min"},
+      "pH": {"value": 7, "evidence": "12.5 mg/mL AvoSE, pH 7, 80 °C and 1 mM HAuCl4 for 30 min"},
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 14, "sd": 3.7, "evidence": "The AvoSE–AuNPs had an average core size of 14 ± 3.7 nm"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 101.39, "sd": 1.4, "evidence": "average hydrodynamic size (101.39 ± 1.4 nm), PDI (0.295 ± 0.02)"},
+        "zeta_mV": {"value": -24.26, "sd": 0.99, "evidence": "ζ-potential (−24.26 ± 0.99 mV) of the optimized AvoSE–AuNPs"},
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Optimized conditions; AvoSE and HAuCl4 mixed at volume ratio 1:9. AvoSE concentration is in mg/mL (no field), so no numeric mass recorded. TEM described as 'anisotropic and predominantly spherical'."
+}

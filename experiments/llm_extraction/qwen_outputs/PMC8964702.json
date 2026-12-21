@@ -1,0 +1,65 @@
+{
+ "doi": "10.1038/s41598-022-09317-3",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "gold reduction on nanodiamond seeds",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.8,
+     "concentration_mM": 10.0,
+     "evidence": "800 µl of 10 mM HAuCl4 water solution were introduced"
+    },
+    {
+     "role": "reducer",
+     "name": "NH2OH*HCl",
+     "volume_mL": 0.5,
+     "concentration_mM": 500.0,
+     "evidence": "reducing agent hydroxylamine hydrochloride NH2OH*HCl (500 µl, 500 mM) was then added to the suspension"
+    },
+    {
+     "role": "stabilizer",
+     "name": "nanodiamonds",
+     "evidence": "ND@Au were synthesized by Immagina Biotechnology srl using a proprietary procedure. Briefly, 0.1 mg of the (SiV) nanodiamonds were dispersed in 10 ml water solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "the mixture was incubated for 2 min under stirring at room temperature"
+   },
+   "time_min": {
+    "value": 7,
+    "evidence": "the mixture was incubated for 2 min under stirring at room temperature. The reducing agent hydroxylamine hydrochloride NH2OH*HCl (500 µl, 500 mM) was then added to the suspension. After 5 min, the solution color changed from white to pale red."
+   },
+   "pH": {
+    "value": 12,
+    "evidence": "The pH of the suspension was increased by addition of NaOH solution (pH 12)"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 200,
+     "evidence": "The nanoparticle produced had a typical diameter of around 200 nm."
+    },
+    "hydrodynamic_nm": {
+     "value": 282.8,
+     "sd": 34.5,
+     "evidence": "The average ND@Au particle size measured using dynamic light scattering (DLS) in distilled water is 282.8 ± 34.5 nm"
+    },
+    "zeta_mV": {
+     "value": -29.5,
+     "evidence": "the ζ-potential is negative and equals to – 29.5±0.3 mV at pH ~ 7"
+    }
+   },
+   "post_synthesis_modification": "centrifugation and washing"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of SiV-doped nanodiamond is not a gold nanoparticle synthesis and is not included. The ND@Au synthesis is described as a proprietary procedure, but the key steps and reagents are provided. The particle size is reported via DLS and TEM. The post-synthesis modification includes centrifugation and washing.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

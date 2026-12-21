@@ -1,0 +1,122 @@
+{
+ "doi": "10.1016/j.isci.2026.115238",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "uses sodium citrate as reducing agent and HAuCl4 as gold source",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": 0.5,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 mL of 25 mM chloroauric acid was added."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 1.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.5 mL of 1% (w/v) sodium citrate solution was quickly added."
+    },
+    {
+     "role": "solvent",
+     "name": "ultrapure water",
+     "volume_mL": 48,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "48 mL of ultrapure water was heated to boiling (∼95 °C) and 0.5 mL of 25 mM chloroauric acid was added."
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "The solution was cooled to 90 °C and further heated for 10 min."
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "the reaction lasted for 30 minutes to obtain a stable colloidal solution of gold seeds."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 72.52,
+     "sd": 3.55,
+     "evidence": "the as-prepared grown AuNPs exhibit homogeneous morphology characteristics with uniform size distribution (72.52 ± 3.55 nm, Figure 1B)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 539,
+     "evidence": "A single resonance absorption peak of AuNPs was clearly observed at 539 nm, indicating that the AuNPs were spherical in structure"
+    }
+   },
+   "post_synthesis_modification": "CeO2 shell"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "core-shell synthesis with AuNPs as core and CeO2 as shell",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "EDTA-NH3",
+     "volume_mL": 110,
+     "concentration_mM": 0.01,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a total volume of 110 μL, 330 μL, 550 μL, and 770 μL of the mixed solution of Ce(NO3)3 and EDTA-NH3 was added"
+    },
+    {
+     "role": "shell",
+     "name": "cerium nitrate",
+     "volume_mL": 110,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a total volume of 110 μL, 330 μL, 550 μL, and 770 μL of the mixed solution of Ce(NO3)3 and EDTA-NH3 was added"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 105.54,
+     "sd": 5.08,
+     "evidence": "the AuNPs@CeO2 composites with a size of 105.54 ± 5.08 nm (Figure 1D)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 562,
+     "evidence": "the resonance absorption peaks were red-shifted by about 23 nm after the successful coating of the cerium dioxide layer on the surface"
+    }
+   },
+   "post_synthesis_modification": "CeO2 shell"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of AuNPs@CeO2 is described as a core-shell structure with AuNPs as the core and CeO2 as the shell. The AuNPs were synthesized using the citrate method, and the CeO2 shell was formed by adding cerium nitrate and EDTA-NH3. The paper describes the preparation of AuNPs@CeO2 with different shell thicknesses by varying the volume of the mixed solution of Ce(NO3)3 and EDTA-NH3. The TEM images and UV-vis absorption spectra confirm the successful preparation of the core-shell structure. The XRD, XPS, and Raman analysis further characterize the structure and properties of the AuNPs@CeO2 composites.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

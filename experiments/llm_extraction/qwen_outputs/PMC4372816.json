@@ -1,0 +1,51 @@
+{
+ "doi": "10.1038/ncomms7570",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction of HAuCl4 under boiling",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1000,
+     "concentration_mM": 0.25,
+     "evidence": "Gold nanoparticles were synthesized through addition of 7.5 mL 1% (w/v) sodium citrate to 1.0 L boiling 0.25 mM HAuCl4."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 7.5,
+     "concentration_pct_wv": 1,
+     "evidence": "Gold nanoparticles were synthesized through addition of 7.5 mL 1% (w/v) sodium citrate to 1.0 L boiling 0.25 mM HAuCl4."
+    }
+   ],
+   "temperature_C": {
+    "boiling_or_reflux": true,
+    "evidence": "Gold nanoparticles were synthesized through addition of 7.5 mL 1% (w/v) sodium citrate to 1.0 L boiling 0.25 mM HAuCl4."
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "The as-synthesized gold nanoparticles were concentrated by centrifugation (10 min, 7500 × g, 4 °C) and dialyzed overnight"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 60,
+     "evidence": "monomeric 60 nm spherical gold nanoparticles have an absorption maximum around 540 nm."
+    },
+    "spr_nm": {
+     "value": 540,
+     "evidence": "monomeric 60 nm spherical gold nanoparticles have an absorption maximum around 540 nm."
+    }
+   },
+   "post_synthesis_modification": "silica encapsulation"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of chalcogenopyrylium dyes and their use as SERRS reporters on gold nanoparticles. The gold nanoparticle synthesis is described in detail, but the dyes themselves are not considered gold nanoparticle syntheses. The silica encapsulation is noted as a post-synthesis modification.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

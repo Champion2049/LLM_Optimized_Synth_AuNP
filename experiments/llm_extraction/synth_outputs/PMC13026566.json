@@ -1,0 +1,26 @@
+{
+  "doi": "10.3390/ijms27062728",
+  "syntheses": [
+    {"id": "S1", "source": "described", "route": "Other", "route_reason": "in situ Au(III) reduction on PEI-coated GaN, no separate reducer named", "uses_seed_from": null,
+     "reagents": [
+      {"role": "stabilizer", "name": "bPEI", "volume_mL": 4, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "22 mg of GaN nanoparticles in 4 mL of bPEI solution (1% w/v)"},
+      {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 0.2, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "aqueous HAuCl4·3H2O (10 mM) was added to each tube (50, 100, 150, 200, 250, or 300 μL)"}
+     ],
+     "temperature_C": {"value": 80, "evidence": "When the dispersions reached approximately 80 °C"},
+     "time_min": null,
+     "pH": null,
+     "product": {"shape": "sphere", "tem_diameter_nm": {"value": 5, "evidence": "assigned to Au nanoparticles with a mean diameter of ~5 nm"}, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+     "post_synthesis_modification": null},
+    {"id": "S2", "source": "described", "route": "Other", "route_reason": "same recipe with 300 uL Au precursor", "uses_seed_from": null,
+     "reagents": [
+      {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 0.3, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "aqueous HAuCl4·3H2O (10 mM) was added to each tube (50, 100, 150, 200, 250, or 300 μL)"}
+     ],
+     "temperature_C": {"value": 80, "evidence": "When the dispersions reached approximately 80 °C"},
+     "time_min": null,
+     "pH": null,
+     "product": {"shape": "cluster", "tem_diameter_nm": {"value": 13, "evidence": "an increase in Au nanoparticle size to 13 nm"}, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+     "post_synthesis_modification": null}
+  ],
+  "drug_loading": [],
+  "notes": "Samples GaN-PEI-Au-50 to -300 differ only in HAuCl4 volume; S1 is the -200 sample (5 nm by STEM), S2 the -300 sample (13 nm). Reducer and heating duration not stated. 80 C is the temperature at precursor addition. GaN core (~100 nm) is not gold. GaN-PEI step is in section 3.3.1."
+}

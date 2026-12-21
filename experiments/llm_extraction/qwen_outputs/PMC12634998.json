@@ -1,0 +1,121 @@
+{
+ "doi": "10.1186/s13568-025-01953-y",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4.3H2O",
+     "volume_mL": 10,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 ml of 1 mM aqueous gold solution was prepared from of gold (III) chloride trihydrate (HAuCl4.3H2O) using de-ionized water"
+    },
+    {
+     "role": "reducer",
+     "name": "turmeric extract",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "add equal volume of the turmeric extract to the gold solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 40,
+    "evidence": "incubated in a stirring water bath at 600 rpm and 40 °C for 30 min"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "incubated in a stirring water bath at 600 rpm and 40 °C for 30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 18,
+     "sd": 11,
+     "evidence": "The image revealed very small circular particles with sizes ranging from around 7–29 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 575,
+     "evidence": "the UV–VIS spectrophotometer of biosynthesized TAuNPs using turmeric extract exhibited strong SPR absorption at 575 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "chitosan coating",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "chitosan",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": 2.0,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Chitosan solution (0.2% w/v) was prepared by dissolving chitosan (commercial grade, Showa, Japan) in 1% w/v acetic acid solution (Sigma Aldrich, USA), then ultrasonically dispersed and dropped into acetic acid solution to final concentration 2.0% (w/v) under vigorous stirring for 1 h at 30 °C"
+    },
+    {
+     "role": "crosslinker",
+     "name": "tripolyphosphate (TPP)",
+     "volume_mL": 1,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "dropwise 1 ml of 0.1% Tripolyphosphate (TPP) cross-linker for ionotropic gelation"
+    },
+    {
+     "role": "nanoparticle",
+     "name": "TAuNPs",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 10.0,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Biogenic TAuNPs were added in a concentration of 10% (w/v)"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "stirred continuously at 120 rpm for 8 h and 30 °C"
+   },
+   "time_min": {
+    "value": 480,
+    "evidence": "stirred continuously at 120 rpm for 8 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "chitosan coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper does not report drug loading or encapsulation efficiency. The synthesis of TAuNPs is described as a green synthesis using turmeric extract. The chitosan-coated TAuNPs are a post-synthesis modification. The TEM image shows spherical particles with a size range of 7–29 nm. The SPR peak is at 575 nm, indicating spherical AuNPs. The concentration of TAuNPs is reported as 35 µg/mL based on a standard curve.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

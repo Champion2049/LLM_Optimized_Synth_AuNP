@@ -1,0 +1,65 @@
+{
+  "doi": "10.1021/acsomega.5c00939",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich", "route_reason": "boiling sodium citrate with HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "stabilizer", "name": "sodium citrate", "volume_mL": 150, "concentration_mM": 2.2, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "150 mL of 2.2 mM sodium citrate was brought to boiling"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of 25 mM HAuCl4 was introduced into the solution"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "150 mL of 2.2 mM sodium citrate was brought to boiling"},
+      "time_min": null, "pH": null,
+      "product": {"shape": null,
+        "tem_diameter_nm": {"value": 11, "sd": 3.26, "evidence": "formation of AuNPs with an average diameter of 11 ± 3.26 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "fibrin protein corona (incubation 12 h)"
+    },
+    {
+      "id": "S2", "source": "described", "route": "Seed-Mediated (spheres)", "route_reason": "citrate/HAuCl4 growth addition on S1 particles at 90 C",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "stabilizer", "name": "sodium citrate", "volume_mL": 1, "concentration_mM": 60, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of sodium citrate 60 mM and 1 mL of HAuCl4 25 mM"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of sodium citrate 60 mM and 1 mL of HAuCl4 25 mM"}
+      ],
+      "temperature_C": {"value": 90, "evidence": "the temperature of the solution was decreased to 90 °C"},
+      "time_min": null, "pH": null,
+      "product": {"shape": null,
+        "tem_diameter_nm": {"value": 18, "sd": 3.15, "evidence": "increased average diameter sizes of 18 ± 3.15, 45 ± 12.8, and 50 ± 17.4 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "fibrin protein corona (incubation 12 h)"
+    },
+    {
+      "id": "S3", "source": "described", "route": "Seed-Mediated (spheres)", "route_reason": "second repeat of citrate/HAuCl4 addition",
+      "uses_seed_from": "S2",
+      "reagents": [
+        {"role": "stabilizer", "name": "sodium citrate", "volume_mL": 1, "concentration_mM": 60, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of sodium citrate 60 mM and 1 mL of HAuCl4 25 mM"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of sodium citrate 60 mM and 1 mL of HAuCl4 25 mM"}
+      ],
+      "temperature_C": {"value": 90, "evidence": "the temperature of the solution was decreased to 90 °C"},
+      "time_min": {"value": 30, "evidence": "repeated after every 30 min"},
+      "pH": null,
+      "product": {"shape": null,
+        "tem_diameter_nm": {"value": 45, "sd": 12.8, "evidence": "increased average diameter sizes of 18 ± 3.15, 45 ± 12.8, and 50 ± 17.4 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "fibrin protein corona (incubation 12 h)"
+    },
+    {
+      "id": "S4", "source": "described", "route": "Seed-Mediated (spheres)", "route_reason": "third repeat of citrate/HAuCl4 addition",
+      "uses_seed_from": "S3",
+      "reagents": [
+        {"role": "stabilizer", "name": "sodium citrate", "volume_mL": 1, "concentration_mM": 60, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of sodium citrate 60 mM and 1 mL of HAuCl4 25 mM"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of sodium citrate 60 mM and 1 mL of HAuCl4 25 mM"}
+      ],
+      "temperature_C": {"value": 90, "evidence": "the temperature of the solution was decreased to 90 °C"},
+      "time_min": {"value": 30, "evidence": "repeated after every 30 min"},
+      "pH": null,
+      "product": {"shape": null,
+        "tem_diameter_nm": {"value": 50, "sd": 17.4, "evidence": "increased average diameter sizes of 18 ± 3.15, 45 ± 12.8, and 50 ± 17.4 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "fibrin protein corona (incubation 12 h)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Sizes 18, 45, 50 nm are assigned to successive growth additions (S2-S4) in order; the text does not explicitly map them. Each growth addition is described once (1 mL citrate 60 mM + 1 mL HAuCl4 25 mM), repeated every 30 min. Silver nanoparticle syntheses ignored."
+}

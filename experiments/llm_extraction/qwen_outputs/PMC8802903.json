@@ -1,0 +1,80 @@
+{
+ "doi": "10.2147/ijn.s323802",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "reduction of AuIII with sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 100,
+     "concentration_mM": 0.34,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of 0.34 mM HAuCl4·3H2O solution"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 1.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.5 mL of a 1% sodium citrate solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "brought to 100 °C under stirring and refluxing"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "in 10 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 19,
+     "sd": 4,
+     "evidence": "average size of 19 ± 4 nm (N = 134)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 25.7,
+     "evidence": "hydrodynamic diameter of 25.7 ± 0.2 nm"
+    },
+    "zeta_mV": {
+     "value": -35,
+     "evidence": "ζ potential of −35 ± 4 mV"
+    },
+    "spr_nm": {
+     "value": 524,
+     "evidence": "single absorption band at 524 nm"
+    }
+   },
+   "post_synthesis_modification": "3-mercaptopropionic acid (3-MPA) coating, then HRP via EDC/NHS"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "HRP",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 376,
+   "surface_chemistry": "3-mercaptopropionic acid (3-MPA), then HRP via EDC/NHS",
+   "evidence": "HRP-AuNCs with a hydrodynamic diameter of 376 ± 29 nm"
+  }
+ ],
+ "notes": "The synthesis of HRP-AuNCs is a multi-step functionalization of the AuNPs. The final product is a conjugate with HRP enzyme. The zeta potential after HRP attachment is -15 ± 2 mV, but this is not included in the drug_loading section as it is a property of the modified particle, not a loading metric.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

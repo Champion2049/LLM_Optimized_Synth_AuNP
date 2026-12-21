@@ -1,0 +1,64 @@
+{
+ "doi": "10.3390/bios11120510",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "An amount of 10 mL of a 0.01% aqueous solution of HAuCl4 was heated to boiling with the subsequent addition of 0.1 mL of sodium citrate under vigorous stirring."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 0.1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "An amount of 10 mL of a 0.01% aqueous solution of HAuCl4 was heated to boiling with the subsequent addition of 0.1 mL of sodium citrate under vigorous stirring."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "An amount of 10 mL of a 0.01% aqueous solution of HAuCl4 was heated to boiling with the subsequent addition of 0.1 mL of sodium citrate under vigorous stirring."
+   },
+   "time_min": {
+    "value": 25,
+    "evidence": "After boiling for 25 min to complete the reduction reaction, the colloidal solution was cooled to room temperature."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 31.4,
+     "sd": 3.6,
+     "evidence": "The average diameter of AuNPs was 31.4 ± 3.6 nm with an ellipticity of 1.1 (Figure 2A)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 525,
+     "evidence": "Bare AuNPs demonstrate surface plasmon resonance at 525 nm."
+    }
+   },
+   "post_synthesis_modification": "MBA coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AuNPs were modified with MBA (1–10 µM) for SERS nanotag preparation. The optimal MBA concentration was found to be 1 µM. The MAb concentration in the SERS nanotag was optimized to 15 µg/mL. The CNPC membrane was selected for its higher protein binding capacity.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

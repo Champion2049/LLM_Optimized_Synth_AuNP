@@ -1,0 +1,23 @@
+{
+  "doi": "10.3390/molecules25092144",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich", "route_reason": "citrate added to boiling HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of 1% Na3C6H5O7 solution"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": 0.035, "amount_mmol": null, "mass_mg": null, "evidence": "10 mL of boiling 0.035% HAuCl4 solution"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "10 mL of boiling 0.035% HAuCl4 solution"},
+      "time_min": {"value": 5, "evidence": "heating and boiling was sustained until the solution turned wine-red for 5 min"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 18, "evidence": "with an average diameter of ~18 nm"},
+        "zeta_mV": null,
+        "spr_nm": {"value": 520, "evidence": "with maximum absorption peaks at 520 nm and 530 nm, respectively"}},
+      "post_synthesis_modification": "thiolated tetracycline aptamer labelling (aptamer-AuNPs)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "TEM result shown only in a figure, no number. ~18 nm is from DLS. 530 nm peak belongs to aptamer-AuNPs."
+}

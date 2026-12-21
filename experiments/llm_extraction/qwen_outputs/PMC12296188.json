@@ -1,0 +1,69 @@
+{
+ "doi": "10.3390/ijms26147022",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 100,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of Sweet Wormwood extract (extracted in ethanol at 30% or 50% v/v concentration, denoted as EETOH-SW) was mixed with 100 mL of 0.5 mM HAuCl4·3H2O solution (Sigma Aldrich, Darmstadt, Germany)."
+    },
+    {
+     "role": "reducer",
+     "name": "Sweet Wormwood extract",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of Sweet Wormwood extract (extracted in ethanol at 30% or 50% v/v concentration, denoted as EETOH-SW) was mixed with 100 mL of 0.5 mM HAuCl4·3H2O solution (Sigma Aldrich, Darmstadt, Germany)."
+    }
+   ],
+   "temperature_C": {
+    "value": 60,
+    "evidence": "The resulting mixture was incubated at 60 °C for 30 min under continuous shaking."
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "The resulting mixture was incubated at 60 °C for 30 min under continuous shaking."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": 15,
+     "evidence": "Electron microscopy (TEM/SEM), as shown in Figure 3a–h (TEM) and Figure S4a–g (SEM-Supplementary Materials), confirmed the presence of triangular gold nanoparticles in both plant extracts, with sizes ranging from 20 to 35 nm (Table 3)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 109.15,
+     "evidence": "Size estimations for AuNPs were calculated using the Haiss equation [38], yielding theoretical values of 109.15 nm for AuNPs EETOH-D and 109.81 nm for AuNPs Eaq-D."
+    },
+    "zeta_mV": {
+     "value": -53.29,
+     "evidence": "Sweet Wormwood-derived nanoparticles (SW-NPs) exhibited the highest TPC and TFC values, particularly AuNPsEETOH-SW (152.15 µg RE/mL), which correlates with their enhanced colloidal stability (Zeta potential: −53.29 mV, Table 2) and strong antibacterial action against Staphylococcus aureus (Figure 4b)."
+    },
+    "spr_nm": {
+     "value": 568,
+     "evidence": "The UV–Vis spectra of these samples exhibited identical SPR peaks at 568 nm, as illustrated in Figure 1c, indicating similar nanoparticle size and optical characteristics in both extract types."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of gold nanoparticles using Sweet Wormwood extract. The synthesis is categorized as 'Other' because it is plant extract-mediated and not a standard route like Turkevich or Seed-Mediated. The shape is inferred as 'sphere' from TEM/SEM images, but the text also mentions rod-like structures in Sweet Wormwood. The hydrodynamic diameter is derived from the Haiss equation, while the TEM diameter is from direct measurement. The zeta potential and SPR are reported with evidence from the text.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

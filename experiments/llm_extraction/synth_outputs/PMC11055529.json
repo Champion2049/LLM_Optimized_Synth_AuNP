@@ -1,0 +1,21 @@
+{"doi":"10.2147/ijn.s452085","syntheses":[
+{"id":"S1","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"seed solution for CTAB gold nanorods (Nikoobakht method)","uses_seed_from":null,
+"reagents":[
+{"role":"surfactant","name":"CTAB","volume_mL":5,"concentration_mM":200,"evidence":"CTAB (5 mL, 0.2 M), HAuCl4·3H2O (5 mL, 0.5 mM), and ice-cold NaBH4 (600 µL, 10 mM)"},
+{"role":"gold","name":"HAuCl4·3H2O","volume_mL":5,"concentration_mM":0.5,"evidence":"CTAB (5 mL, 0.2 M), HAuCl4·3H2O (5 mL, 0.5 mM), and ice-cold NaBH4 (600 µL, 10 mM)"},
+{"role":"reducer","name":"NaBH4","volume_mL":0.6,"concentration_mM":10,"evidence":"CTAB (5 mL, 0.2 M), HAuCl4·3H2O (5 mL, 0.5 mM), and ice-cold NaBH4 (600 µL, 10 mM)"}],
+"temperature_C":{"value":35,"evidence":"with vigorous stirring (800 rpm) at 35°C for 2 min"},"time_min":{"value":2,"evidence":"with vigorous stirring (800 rpm) at 35°C for 2 min"},"pH":null,
+"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":null},
+{"id":"S2","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB growth solution with AgNO3 and ascorbic acid plus seed","uses_seed_from":"S1",
+"reagents":[
+{"role":"surfactant","name":"CTAB","volume_mL":5,"concentration_mM":200,"evidence":"CTAB (5 mL, 0.2 M), HAuCl₄·3H2O (5 mL, 1.0 mM)"},
+{"role":"gold","name":"HAuCl4·3H2O","volume_mL":5,"concentration_mM":1.0,"evidence":"CTAB (5 mL, 0.2 M), HAuCl₄·3H2O (5 mL, 1.0 mM)"},
+{"role":"shape_director","name":"AgNO3","volume_mL":0.05,"concentration_mM":10,"evidence":"ice-cold AgNO₃ (50 µL, 10 mM)"},
+{"role":"reducer","name":"ascorbic acid","volume_mL":0.085,"concentration_mM":78.8,"evidence":"ascorbic acid (85 µL, 78.8 mM)"},
+{"role":"seed","name":"seed solution","volume_mL":0.012,"evidence":"and the seed solution (12 µL)"}],
+"temperature_C":null,"time_min":{"value":180,"evidence":"The growth solution was left undisturbed in the dark for 3 h."},"pH":null,
+"product":{"shape":"rod","tem_diameter_nm":null,"rod_length_nm":{"value":55.71,"sd":1.15,"evidence":"GNR had a mean length of 55.71 ± 1.15 nm, width of 23.70 ± 1.13 nm"},"rod_width_nm":{"value":23.70,"sd":1.13,"evidence":"GNR had a mean length of 55.71 ± 1.15 nm, width of 23.70 ± 1.13 nm"},"hydrodynamic_nm":null,"zeta_mV":{"value":27.33,"sd":1.94,"evidence":"The zeta potential value of GNR changed from +27.33 ± 1.94"},"spr_nm":{"value":655,"sd":0.58,"evidence":"longitudinal surface plasmon resonance (LSPR) at 655 ± 0.58 nm"}},
+"post_synthesis_modification":"alginate then PDADMAC polyelectrolyte coating"}],
+"drug_loading":[],
+"notes":"spr_nm is the longitudinal band; transverse band 515 nm."}

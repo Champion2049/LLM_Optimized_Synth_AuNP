@@ -1,0 +1,64 @@
+{
+ "doi": "10.1021/acsnano.7b03402",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom synthesis using HAuCl4 and thiol-ending conjugates",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 25.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a water solution of tetrachloroauric acid (HAuCl4, Strem Chemicals, 0.025 M, 1 equiv)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "thiol-ending conjugates",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a water solution of tetrachloroauric acid (HAuCl4, Strem Chemicals, 0.025 M, 1 equiv) was added to a 0.012 M (3 equiv) MeOH solution of the mixture of 10% thiol-ending conjugates and 90% of glucose-conjugate"
+    },
+    {
+     "role": "other",
+     "name": "glucose-conjugate",
+     "volume_mL": null,
+     "concentration_mM": 12.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a 0.012 M (3 equiv) MeOH solution of the mixture of 10% thiol-ending conjugates and 90% of glucose-conjugate"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 2.0,
+     "sd": null,
+     "evidence": "Transmission electron microscopy showed a mean gold core diameter of approximately 2 nm for all the prepared AuNPs."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "conjugated with thiol-ending conjugates (peptide and carbohydrates)"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves conjugation of thiol-ending conjugates (peptide and carbohydrates) to AuNPs. The particle size is reported as approximately 2 nm based on TEM.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

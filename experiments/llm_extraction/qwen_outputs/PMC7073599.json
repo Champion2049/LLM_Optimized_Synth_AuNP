@@ -1,0 +1,152 @@
+{
+ "doi": "10.2147/ijn.s236217",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "Seeded-growth method with citrate-stabilized gold seeds and growth steps",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "evidence": "HAuCl4 solution (1 mL, 25 mM) was quickly injected into the flask."
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 150,
+     "concentration_mM": 2.2,
+     "evidence": "sodium citrate aqueous solution (150 mL, 2.2 mM) was heated to boiling point."
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 1,
+     "concentration_mM": 60,
+     "evidence": "sodium citrate (1 mL, 60 mM) and HAuCl4 solution (1 mL, 25 mM) were injected into the above-mentioned seed solution."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "The reaction was conducted in a 250 mL three-necked round-bottomed flask which was connected to a condenser and placed in a hot oil bath."
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "After continuous heating for 15 min under vigorous stirring, HAuCl4 solution (1 mL, 25 mM) was quickly injected into the flask."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13.64,
+     "evidence": "TEM results clearly showed the monodisperse spherical Au-NPs with mean diameters of 13.64, 25.36, and 41.84 nm for samples denoted as 14 nm, 26 nm, and 42 nm, respectively."
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "Compared to the bare counterparts, the grafting of oligonucleotides on the surface of NPs resulted in a red shift of around 2, 1, and 2 nm for nanoparticles with sizes 14, 26, 42 nm, respectively."
+    }
+   }
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "Seeded-growth method with citrate-stabilized gold seeds and growth steps",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "evidence": "sodium citrate (1 mL, 60 mM) and HAuCl4 solution (1 mL, 25 mM) were injected into the above-mentioned seed solution."
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 1,
+     "concentration_mM": 60,
+     "evidence": "sodium citrate (1 mL, 60 mM) and HAuCl4 solution (1 mL, 25 mM) were injected into the above-mentioned seed solution."
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "After 30 min at 90°C, Au-NPs with ~26 nm diameter were obtained."
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "After 30 min at 90°C, Au-NPs with ~26 nm diameter were obtained."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 25.36,
+     "evidence": "TEM results clearly showed the monodisperse spherical Au-NPs with mean diameters of 13.64, 25.36, and 41.84 nm for samples denoted as 14 nm, 26 nm, and 42 nm, respectively."
+    },
+    "spr_nm": {
+     "value": 521,
+     "evidence": "Compared to the bare counterparts, the grafting of oligonucleotides on the surface of NPs resulted in a red shift of around 2, 1, and 2 nm for nanoparticles with sizes 14, 26, 42 nm, respectively."
+    }
+   }
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "Seeded-growth method with citrate-stabilized gold seeds and growth steps",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "evidence": "sodium citrate (1 mL, 60 mM) and HAuCl4 solution (1 mL, 25 mM) were injected into the above-mentioned seed solution."
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 1,
+     "concentration_mM": 60,
+     "evidence": "sodium citrate (1 mL, 60 mM) and HAuCl4 solution (1 mL, 25 mM) were injected into the above-mentioned seed solution."
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "Au-NPs with the size of ~42 nm were prepared by repeating the addition of sodium citrate (1 mL, 60 mM) and HAuCl4 solution (1 mL, 25 mM) to seed solution for three times, and continuing the heating for 30 min at 90°C."
+   },
+   "time_min": {
+    "value": 90,
+    "evidence": "Au-NPs with the size of ~42 nm were prepared by repeating the addition of sodium citrate (1 mL, 60 mM) and HAuCl4 solution (1 mL, 25 mM) to seed solution for three times, and continuing the heating for 30 min at 90°C."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 41.84,
+     "evidence": "TEM results clearly showed the monodisperse spherical Au-NPs with mean diameters of 13.64, 25.36, and 41.84 nm for samples denoted as 14 nm, 26 nm, and 42 nm, respectively."
+    },
+    "spr_nm": {
+     "value": 522,
+     "evidence": "Compared to the bare counterparts, the grafting of oligonucleotides on the surface of NPs resulted in a red shift of around 2, 1, and 2 nm for nanoparticles with sizes 14, 26, 42 nm, respectively."
+    }
+   }
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "DNAi",
+   "carrier_synthesis_id": "S3",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 84,
+   "particle_size_nm": 42,
+   "surface_chemistry": "citrate ions, then DNAi via thiol",
+   "evidence": "By considering the number of DNAi bound to the surface of each NP (Figure 4B), the working concentration of DNAi for 14, 26, and 42 nm conjugated NPs are 0.94, 14.5, and 84 nM, respectively."
+  }
+ ],
+ "notes": "The paper describes three syntheses (14 nm, 26 nm, and 42 nm Au-NPs) using a seed-mediated growth method. The 42 nm Au-NPs showed the highest DNAi conjugation and cytotoxicity. The drug loading metric is reported as the working concentration of DNAi per NP.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

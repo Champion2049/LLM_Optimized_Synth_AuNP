@@ -1,0 +1,218 @@
+{
+ "doi": "10.1039/c9ra05842g",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Peptide-mediated reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2,
+     "concentration_mM": 2.0,
+     "evidence": "2 mL HAuCl4 solution (2 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "GY-14",
+     "amount_mmol": 0.1,
+     "evidence": "The molar ratio of GY-14 to Au3+ was 1 : 1"
+    },
+    {
+     "role": "stabilizer",
+     "name": "GY-14",
+     "evidence": "the formed AuNPs were stabilized by the carboxyl groups of the GY-14 at pH 7"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "concentration_mM": 100,
+     "evidence": "0.1 mol L−1"
+    }
+   ],
+   "temperature_C": {
+    "value": 35,
+    "evidence": "the mixture solution was stirred at 35 °C for 4 h"
+   },
+   "time_min": {
+    "value": 240,
+    "evidence": "stirred at 35 °C for 4 h"
+   },
+   "pH": {
+    "value": 7,
+    "evidence": "the pH of the mixture was adjusted to 7"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 16.2,
+     "sd": 6.9,
+     "evidence": "spherical Au NPs with an average diameter of 16.2 ± 6.9 nm"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "a new peak immediately appeared around 520 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "evidence": "citrate stabilized Au NPs (cit@Au NPs) were synthesized by citrate reduction of HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "citrate",
+     "evidence": "citrate reduction of HAuCl4"
+    }
+   ],
+   "product": {
+    "spr_nm": {
+     "value": 520,
+     "evidence": "a new peak immediately appeared around 520 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Peptide-mediated reduction with citrate",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "cit@Au NPs",
+     "evidence": "GY-14 + cit@Au NPs were obtained by mixing the 500 μL as-prepared Au NP solution with 500 μL GY-14 solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "GY-14",
+     "evidence": "the formed AuNPs were stabilized by the carboxyl groups of the GY-14 at pH 7"
+    }
+   ],
+   "product": {
+    "spr_nm": {
+     "value": 520,
+     "evidence": "a new peak immediately appeared around 520 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Peptide-mediated reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "evidence": "the solution reacted at 40 °C for 2 h"
+    },
+    {
+     "role": "reducer",
+     "name": "citrate",
+     "concentration_pct_wv": 1.0,
+     "evidence": "1.0% citrate solution were added"
+    },
+    {
+     "role": "stabilizer",
+     "name": "GS-12",
+     "evidence": "the obtained Au NPs were donated as GS-12@Au NPs"
+    }
+   ],
+   "temperature_C": {
+    "value": 40,
+    "evidence": "the solution reacted at 40 °C for 2 h"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "the solution reacted at 40 °C for 2 h"
+   },
+   "product": {
+    "spr_nm": {
+     "value": 528,
+     "evidence": "the λmax shifted from 528 nm to 550 nm in the UV-Vis spectra"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S5",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Peptide-mediated reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "evidence": "the solution reacted at 40 °C for 2 h"
+    },
+    {
+     "role": "stabilizer",
+     "name": "GS-12",
+     "evidence": "the obtained Au NPs were donated as GS-12@Au NPs"
+    }
+   ],
+   "temperature_C": {
+    "value": 35,
+    "evidence": "the solution contained only GS-12 and HAuCl4, then citrate was added as the reducing agent"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "the solution contained only GS-12 and HAuCl4, then citrate was added as the reducing agent"
+   },
+   "product": {
+    "spr_nm": {
+     "value": 528,
+     "evidence": "the λmax shifted from 528 nm to 550 nm in the UV-Vis spectra"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S6",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Peptide-mediated reduction with citrate",
+   "uses_seed_from": "S4",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "cit@Au NPs",
+     "evidence": "GS-12 + cit@Au NPs were also made by mixing the solutions of GS-12 and cit@Au NPs"
+    },
+    {
+     "role": "stabilizer",
+     "name": "GS-12",
+     "evidence": "the obtained Au NPs were donated as GS-12@Au NPs"
+    }
+   ],
+   "product": {
+    "spr_nm": {
+     "value": 528,
+     "evidence": "the λmax shifted from 528 nm to 550 nm in the UV-Vis spectra"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Multiple syntheses for different peptides (GY-14, GY-8, GS-12) were described. Some syntheses failed without citrate (GS-12). The GY-14@Au NPs formed rods at low pH, but the TEM diameter refers to spherical particles. The hydrodynamic diameter from DLS is not included in the product size because it is a different measurement method.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

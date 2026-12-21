@@ -1,0 +1,66 @@
+{
+ "doi": "10.1038/s41598-023-48655-8",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of boiling HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 0.3,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an aqueous solution of 0.3 mM HAuCl4·3H2O was brought to a boil"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a 10 mM sodium citrate solution was added"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "an aqueous solution of 0.3 mM HAuCl4·3H2O was brought to a boil"
+   },
+   "time_min": {
+    "value": 7,
+    "evidence": "After boiling for 7 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 20,
+     "evidence": "20 nm AuNPs were also prepared following a standard protocol"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -39.7,
+     "sd": 2.1,
+     "evidence": "shifted from − 39.7 ± 2.1 mV to 15.6 ± 1.2 mV"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "an absorbance maximum at 520 nm were obtained"
+    }
+   },
+   "post_synthesis_modification": "mPEG350-SH and RGD peptide place exchange"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Reagent volumes not given. 20 nm is the stated size of the prepared AuNPs (method not specified). Hydrodynamic values are reported as radii (22.2 nm) so omitted. Zeta -39.7 mV is for citrate AuNPs before RGD."
+}

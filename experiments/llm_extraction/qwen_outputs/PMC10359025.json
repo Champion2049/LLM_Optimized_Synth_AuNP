@@ -1,0 +1,131 @@
+{
+ "doi": "10.1021/acs.jpcc.3c01345",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "reduction of MgBu2 with lithium naphthalenide",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "MgBu2",
+     "volume_mL": 1.75,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A total of 1.75 mL of MgBu2 in heptane was injected into lithium naphthalenide under vigorous stirring and left to react overnight at room temperature."
+    },
+    {
+     "role": "reducer",
+     "name": "lithium naphthalenide",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Lithium (0.028 g), naphthalene (0.530 g), and PVP (0.020 g) were mixed with 10.75 mL of anhydrous THF in a 25 mL Schlenk flask under an Ar atmosphere and sonicated for 1 h, producing a dark green LiNapht solution."
+    },
+    {
+     "role": "stabilizer",
+     "name": "PVP",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 20,
+     "evidence": "Lithium (0.028 g), naphthalene (0.530 g), and PVP (0.020 g) were mixed with 10.75 mL of anhydrous THF in a 25 mL Schlenk flask under an Ar atmosphere and sonicated for 1 h, producing a dark green LiNapht solution."
+    },
+    {
+     "role": "solvent",
+     "name": "THF",
+     "volume_mL": 10.75,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Lithium (0.028 g), naphthalene (0.530 g), and PVP (0.020 g) were mixed with 10.75 mL of anhydrous THF in a 25 mL Schlenk flask under an Ar atmosphere and sonicated for 1 h, producing a dark green LiNapht solution."
+    },
+    {
+     "role": "solvent",
+     "name": "IPA",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The reaction mixture was quenched with anhydrous IPA."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "left to react overnight at room temperature."
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "left to react overnight at room temperature."
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "partial galvanic replacement by HAuCl4",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "H3AuCl4",
+     "volume_mL": 3,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 0.36,
+     "evidence": "3 mL of H3AuCl4 solution (0.12 mg/mL) in anhydrous IPA"
+    },
+    {
+     "role": "solvent",
+     "name": "IPA",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3 mL of H3AuCl4 solution (0.12 mg/mL) in anhydrous IPA"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 60,
+    "evidence": "The mixture of Mg NPs with the Au precursor was left to react for 1 h in a sealed vial under stirring."
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper does not report measured sizes or other product characteristics for the MgNPs or Au-MgNPs. The synthesis of MgNPs is described as a colloidal reduction of an organometallic Mg precursor, followed by partial galvanic replacement by HAuCl4. The text mentions a thin ∼10 nm oxide layer but does not provide evidence for this in the synthesis section.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

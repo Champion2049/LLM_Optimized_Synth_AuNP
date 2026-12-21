@@ -1,0 +1,69 @@
+{
+ "doi": "10.3390/molecules21060731",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "biological synthesis using B. clausii culture supernatant",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "incubating 1 mM HAuCl4 solution with bacterial culture supernatant for 2 h at 40 °C."
+    },
+    {
+     "role": "reducer",
+     "name": "B. clausii culture supernatant",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "incubating 1 mM HAuCl4 solution with bacterial culture supernatant for 2 h at 40 °C."
+    }
+   ],
+   "temperature_C": {
+    "value": 40,
+    "evidence": "incubating 1 mM HAuCl4 solution with bacterial culture supernatant for 2 h at 40 °C."
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "incubating 1 mM HAuCl4 solution with bacterial culture supernatant for 2 h at 40 °C."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": null,
+     "evidence": "The TEM results clearly suggest that the particle size is 20 nm, with a narrow size distribution, and that all the particles are significantly spherical in shape (Figure 1F), which precisely matches the profile of B. flexus [32]."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 30,
+     "evidence": "DLS analysis showed that the prepared AuNPs had an average size of 30 nm, which was larger than the size measured by TEM due to Brownian motion."
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The ultraviolet-visible (UV-vis) spectrum shows maximum absorption at 520 nm, which is the typical surface plasmon resonance (SPR) band of AuNPs (Figure 1A)."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes a biological synthesis of AuNPs using B. clausii culture supernatant. The TEM and DLS sizes differ due to Brownian motion. The SPR band at 520 nm is consistent with spherical AuNPs. The route is categorized as 'Other' due to the biological method.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

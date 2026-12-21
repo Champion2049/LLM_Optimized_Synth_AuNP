@@ -1,0 +1,159 @@
+{
+ "doi": "10.3390/nano13131898",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "Two-step synthesis with seed and growth solutions using CTAB, HAuCl4, AgNO3, and ascorbic acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 200,
+     "evidence": "5 mL of CTAB at 0.2 M"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 5,
+     "concentration_mM": 0.5,
+     "evidence": "5 mL of HAuCl4 at 0.0005 M"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "evidence": "600 μL of NaBH4 at 0.01 M"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 10,
+     "concentration_mM": 200,
+     "evidence": "10 mL of CTAB at 0.2 M"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 10,
+     "concentration_mM": 1,
+     "evidence": "10 mL of HAuCl4 at 0.001 M"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.4,
+     "concentration_mM": 4,
+     "evidence": "400 μL of AgNO3 at 0.004 M"
+    },
+    {
+     "role": "reducer",
+     "name": "L-ascorbic acid",
+     "volume_mL": 0.07,
+     "concentration_mM": 78,
+     "evidence": "70 μL of AA at 0.078 M"
+    },
+    {
+     "role": "seed",
+     "name": "AuNR seed solution",
+     "volume_mL": 0.024,
+     "evidence": "24 μL of the seed solution"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The solution was left in agitation for 20 min"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "The solution was left in agitation for 20 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 11,
+     "sd": 2,
+     "evidence": "average sizes of 39 ± 5 nm and 11 ± 2 nm and the respective A.R. = 3.2"
+    },
+    "rod_length_nm": {
+     "value": 39,
+     "sd": 5,
+     "evidence": "average sizes of 39 ± 5 nm and 11 ± 2 nm and the respective A.R. = 3.2"
+    },
+    "rod_width_nm": {
+     "value": 11,
+     "sd": 2,
+     "evidence": "average sizes of 39 ± 5 nm and 11 ± 2 nm and the respective A.R. = 3.2"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The AuNR spectrum in water (Figure 1a) shows the two typical plasmon bands at 520–680 nm"
+    }
+   },
+   "post_synthesis_modification": "CTAB-functionalized"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Conjugation of 99Tc-sestaMIBI to AuNRs via simple contact",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "drug",
+     "name": "99Tc-sestaMIBI",
+     "volume_mL": 4,
+     "concentration_mM": 0.0165,
+     "evidence": "4 mL of the long-lived 99Tc-sestaMIBI solution (0.0165 mg/mL)"
+    },
+    {
+     "role": "carrier",
+     "name": "AuNRs",
+     "volume_mL": 1,
+     "concentration_mM": 1,
+     "evidence": "1 mL of the AuNR solution (1 mg/mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirring at room temperature"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "The solution was left in agitation for 24 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "99Tc-sestaMIBI",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_efficiency_pct",
+   "definition_given": "η (%) = 5 ± 2%",
+   "value": 5,
+   "particle_size_nm": 39,
+   "surface_chemistry": "CTAB-functionalized",
+   "evidence": "The obtained loading efficiency was η (%) = 5 ± 2%, which corresponds to 0.0033 mg of the drug for 1 mg of AuNRs"
+  }
+ ],
+ "notes": "The AuNRs were characterized using FESEM EDX, DLS, and Zeta-potential measurements. The DLS data showed high PDI values due to the non-spherical shape of the particles. The AuNRs-99Tc conjugate was stored at -20°C. The drug loading was evaluated using a calibration curve (y = 55.409x and R2 = 0.999).",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

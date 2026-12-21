@@ -1,0 +1,99 @@
+{
+ "doi": "10.3390/nano11061559",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "Improved Turkevich protocol with Ag(I) seeds",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "tetrachloroauric acid",
+     "volume_mL": 0.5,
+     "concentration_mM": 250,
+     "evidence": "500 µL of tetrachloroauric acid (250 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 1.6,
+     "concentration_mM": 510,
+     "evidence": "1.6 mL of sodium citrate (510 mM)"
+    },
+    {
+     "role": "surfactant",
+     "name": "silver nitrate",
+     "volume_mL": 0.25,
+     "concentration_mM": 10,
+     "evidence": "250 µL of silver nitrate (10 mM)"
+    }
+   ],
+   "temperature_C": {
+    "boiling_or_reflux": true,
+    "evidence": "heated under reflux for 1 h"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "heated under reflux for 1 h"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 9,
+     "evidence": "gold nanoparticles of 9–19 nm in diameter"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "AuNPs solutions with A520 = 0.8"
+    }
+   },
+   "post_synthesis_modification": "thiol 2 coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Thiol exchange on pre-coated AuNPs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "thiol 1",
+     "evidence": "thiol 1 was added using a 10% excess with respect to the calculated amount required to fully cover the surface"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "At 30 °C"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "18 h of exchange time"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 19,
+     "evidence": "gold nanoparticles of 9–19 nm in diameter"
+    }
+   },
+   "post_synthesis_modification": "thiol 1 coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "avidin",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 14,
+   "particle_size_nm": 19,
+   "surface_chemistry": "mixed monolayer of thiol 1 and thiol 2",
+   "evidence": "we never managed to obtain more than 14% of 1"
+  }
+ ],
+ "notes": "The paper describes a thiol exchange process on pre-coated AuNPs. The final biotinylated AuNPs have a mixed monolayer of thiols. The thiol exchange was not complete, with a maximum of 14% of thiol 1 achieved. The AuNPs were characterized by TEM and TGA. The SPR band was measured at 520 nm. The paper also discusses the protein corona formation and avidin binding.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

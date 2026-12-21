@@ -1,0 +1,130 @@
+{
+ "doi": "10.2147/ijn.s327045",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "green synthesis using WCS-GA as reducing and stabilizing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1.0,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4 (1.0 mM, 1 mL) was prepared in aqueous solution and the solution was added into WCS-GA-DBBN aqueous solution (0, 1, 2, 3, 4 mg/mL, 1 mL)."
+    },
+    {
+     "role": "reducer",
+     "name": "WCS-GA",
+     "volume_mL": 1.0,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.0,
+     "amount_mmol": null,
+     "mass_mg": 1.0,
+     "evidence": "HAuCl4 (1.0 mM, 1 mL) was prepared in aqueous solution and the solution was added into WCS-GA-DBBN aqueous solution (0, 1, 2, 3, 4 mg/mL, 1 mL)."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The mixture was then stirred for 0, 1, 2, 3, 4, 5, 6, 24, 48, 72 and 96 h at ambient temperature and atmosphere."
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "We observed that AuNPs were rapidly formed and almost reached the steady state at a short reaction time of 15 min."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 21,
+     "sd": 5,
+     "evidence": "Most of the AuNPs prepared in WCS-GA (Figure 4A(a)) and AuNPs-WCS-GA-DBBN (Figure 4A(b)) exhibited spherical and uniform shapes with the equivalent average sizes of 21±5 and 19±4 nm, respectively."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 45,
+     "evidence": "At the steady state of the completed AuNP formation (1 h), the DH of AuNP-WCS-GA and AuNPs-WCS-GA-DBBN were around 45±1 and, 51±1 nm, respectively."
+    },
+    "zeta_mV": {
+     "value": -5.21,
+     "evidence": "The zeta-potential shifting to more negative (-5.21 mV) values."
+    },
+    "spr_nm": {
+     "value": 530,
+     "evidence": "The representative UV-vis spectra of AuNPs prepared in WCS-GA and WCS at 6 h are shown in Figure 3A. At 6 h, the AuNPs prepared in WCS-GA exhibited the characteristic surface plasmon resonance (SPR) at 530 nm, indicating successful formation of AuNPs."
+    }
+   },
+   "post_synthesis_modification": "WCS-GA-DBBN corona"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "green synthesis using WCS as reducing and stabilizing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1.0,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4 (1.0 mM, 1 mL) was prepared in aqueous solution and the solution was added into WCS-GA-DBBN aqueous solution (0, 1, 2, 3, 4 mg/mL, 1 mL)."
+    },
+    {
+     "role": "reducer",
+     "name": "WCS",
+     "volume_mL": 1.0,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.0,
+     "amount_mmol": null,
+     "mass_mg": 1.0,
+     "evidence": "HAuCl4 (1.0 mM, 1 mL) was prepared in aqueous solution and the solution was added into WCS-GA-DBBN aqueous solution (0, 1, 2, 3, 4 mg/mL, 1 mL)."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The mixture was then stirred for 0, 1, 2, 3, 4, 5, 6, 24, 48, 72 and 96 h at ambient temperature and atmosphere."
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "it took a longer duration, of 24 h."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 21,
+     "sd": 5,
+     "evidence": "Most of the AuNPs prepared in WCS-GA (Figure 4A(a)) and AuNPs-WCS-GA-DBBN (Figure 4A(b)) exhibited spherical and uniform shapes with the equivalent average sizes of 21±5 and 19±4 nm, respectively."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 80,
+     "evidence": "Beyond 24 h, the DH of AuNPs-WCS-GA increased up to 80–100 nm."
+    },
+    "zeta_mV": {
+     "value": 1.21,
+     "evidence": "The zeta potential was observed to be +1.21 mV."
+    },
+    "spr_nm": {
+     "value": 530,
+     "evidence": "The representative UV-vis spectra of AuNPs prepared in WCS-GA and WCS at 6 h are shown in Figure 3A. At 6 h, the AuNPs prepared in WCS-GA exhibited the characteristic surface plasmon resonance (SPR) at 530 nm, indicating successful formation of AuNPs."
+    }
+   },
+   "post_synthesis_modification": "WCS corona"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes two syntheses: one using WCS-GA and one using WCS as the reducing and stabilizing agent. The synthesis using WCS-GA is faster and produces smaller AuNPs. The AuNPs are characterized by TEM, DLS, and UV-Vis. The paper also discusses the in vitro stability of the AuNPs in various biological media.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

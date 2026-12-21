@@ -1,0 +1,124 @@
+{
+ "doi": "10.22074/cellj.2022.559078.1097",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Citrate-NaBH4",
+   "route_reason": "sodium citrate used as reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.2,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A solution containing HAuCl4 (5 ml, 0.2% w/w) and deionized water (90 ml) was refluxed under constant and vigorous stirring."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate trihydrate",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "sodium citrate trihydrate (5 ml, 1% w/w) was rapidly infused into the HAuCl4 solution."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "A solution containing HAuCl4 (5 ml, 0.2% w/w) and deionized water (90 ml) was refluxed under constant and vigorous stirring."
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "After changing the color from pale yellow to red, the solution was remained for 15 minutes."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 19.49,
+     "sd": null,
+     "evidence": "SEM images of GNP and GNP@ICG and their size distribution histogram obtained by ImageJ software are shown in Figure 1C-F. It can be observed that the nanoparticles are spherical shape with average diameters of 19.49 and 24 nm, respectively."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 24.3,
+     "evidence": "The hydrodynamic diameter of GNP and GNP@ICG is 24.3 and 31.5 nm, respectively."
+    },
+    "zeta_mV": {
+     "value": -1.5,
+     "evidence": "The Zeta potential of GNP and GNP@ICG were -1.5 and -7.8 mV, which was engaged to validate the excellent reaction."
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "GNP shows characteristic surface absorption at 520 nm, confirming that the GNP are spherical."
+    }
+   },
+   "post_synthesis_modification": "ICG conjugation"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "conjugation of ICG to GNP",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "ICG",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 80,
+     "evidence": "an aqueous solution of ICG (10 ml, 80 mg/L) to the GNP preparation solution (10 ml, 100 mg/L)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "at room temperature"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "stirred for 3 hours"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 24,
+     "sd": null,
+     "evidence": "SEM images of GNP and GNP@ICG and their size distribution histogram obtained by ImageJ software are shown in Figure 1C-F. It can be observed that the nanoparticles are spherical shape with average diameters of 19.49 and 24 nm, respectively."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 31.5,
+     "evidence": "The hydrodynamic diameter of GNP and GNP@ICG is 24.3 and 31.5 nm, respectively."
+    },
+    "zeta_mV": {
+     "value": -7.8,
+     "evidence": "The Zeta potential of GNP and GNP@ICG were -1.5 and -7.8 mV, which was engaged to validate the excellent reaction."
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The GNP synthesis is cited from Anshup et al. (25). The GNP@ICG synthesis is described as a conjugation step. The particle sizes are reported by DLS and TEM/SEM. The zeta potential is reported for both GNP and GNP@ICG. The UV-Vis spectrum confirms spherical GNP with a SPR at 520 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

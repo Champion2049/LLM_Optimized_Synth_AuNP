@@ -1,0 +1,66 @@
+{
+ "doi": "10.1039/d0ra04394j",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of hydrogen tetrachloro aurate with sodium borohydride",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 25.0,
+     "concentration_mM": 2.0,
+     "evidence": "25.0 mL hydrogen tetrachloro aurate(iii) solution (2.0 × 10−3 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.25,
+     "concentration_mM": 2.0,
+     "evidence": "0.25 mL of NaBH4 (2.0 × 10−3 M) was added dropwise into the sample solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "4-((hydroxyimino) methyl)-1-(2-(octylamino)-2-oxoethyl) pyridin-1-iumbromide",
+     "volume_mL": 0.25,
+     "evidence": "0.25 mL of IL was added into a 25.0 mL hydrogen tetrachloro aurate(iii) solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "under vigorous stirring at room temperature"
+   },
+   "time_min": {
+    "value": 40,
+    "evidence": "After 15 min, 0.25 mL of NaBH4 (2.0 × 10−3 M) was added dropwise into the sample solution under vigorous stirring at room temperature. After 10 min, the color of solution mixture changes to wine red indicating the formation of IL–AuNPs. This solution was stirred for another half an hour to ensure that IL self assembles onto the surface of AuNPs."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 11.77,
+     "evidence": "the average diameter of the IL–AuNPs was ascertained to be 11.77 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 20,
+     "evidence": "the average size of IL–AuNPs was found to be 20 ± 2.5 nm"
+    },
+    "zeta_mV": {
+     "value": -14.2,
+     "evidence": "the zeta potential of −14.2 mV for IL–AuNPs"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "IL–AuNPs gives sharp spectrum at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "HSA interaction"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of IL–AuNPs is described in detail. The paper also discusses the interaction of IL–AuNPs with HSA and the sensing of glutamine. The sizes of the particles were measured using TEM and DLS. The zeta potential and SPR are reported. The post-synthesis modification is noted as HSA interaction.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,145 @@
+{
+ "doi": "10.1021/acsomega.2c05813",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "AAm solvent-based synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "solvent",
+     "name": "acrylamide",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 50,
+     "mass_mg": 3554,
+     "evidence": "AAm (50 mmol, 3.554 g) was liquified at 85 °C for use as the solvent."
+    },
+    {
+     "role": "solvent",
+     "name": "ethylene glycol",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0,
+     "mass_mg": null,
+     "evidence": "EG was combined with AAm as a low-volatile diluent at mole ratios of EG and AAm ranging from 0:5 to 5:0 (0:5, 1:4, 2:3, 3:2, 4:1, 5:0; 50 mmol in total)."
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.025,
+     "mass_mg": 9.8,
+     "evidence": "HAuCl4 (25 μmol, 0.0098 g; 1× HAuCl4) and SC (3.5 mmol, 1.029 g; 1× SC) were dissolved in the solvent, giving a yellow solution."
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate tribasic",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 3.5,
+     "mass_mg": 1029,
+     "evidence": "HAuCl4 (25 μmol, 0.0098 g; 1× HAuCl4) and SC (3.5 mmol, 1.029 g; 1× SC) were dissolved in the solvent, giving a yellow solution."
+    }
+   ],
+   "temperature_C": {
+    "value": 85,
+    "evidence": "AAm (50 mmol, 3.554 g) was liquified at 85 °C for use as the solvent."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "The solution was heated manually using a glass rod. As the synthesis proceeded, the viscosity of the solution gradually increased; the color of the solution changed from yellow to red, indicating the synthesis of AuNPs along with the polymerization of AAm."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": null,
+     "evidence": "The resulting uniformity of the spherical AuNPs, regardless of the mole ratio of EG and AAm, was further confirmed using transmission electron microscopy (TEM) (Figures 1e and S1, Supporting Information)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -7.5,
+     "evidence": "Furthermore, the larger negative ζ-potential (−7.5 mV) of the pAAm-AuNPs synthesized with SC implies the presence of SC on the surface in comparison with that of the pAAm-AuNPs synthesized without SC (−0.1 mV) (Figure 2g)."
+    },
+    "spr_nm": {
+     "value": 524,
+     "evidence": "Interestingly, the wavelength at which the maximum extinction is observed (λmax) remained almost the same at 524 nm, indicating that the size of the AuNPs was almost the same regardless of the mole ratio of EG to AAm, except EG/AAm = 5:0."
+    }
+   },
+   "post_synthesis_modification": "pAAm coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "Boiling water with citrate and HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 1,
+     "concentration_mM": 12.7,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The HAuCl4 (1 mL, 12.7 mM) and SC (0.94 mL, 38.8 mM) solutions were then rapidly injected into boiling water with stirring."
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate tribasic",
+     "volume_mL": 0.94,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The HAuCl4 (1 mL, 12.7 mM) and SC (0.94 mL, 38.8 mM) solutions were then rapidly injected into boiling water with stirring."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "49 mL of water was boiled in an Erlenmeyer flask."
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "After 5 min, the color of the aqueous solution changed from yellow to red, indicating the successful SC-AuNP synthesis."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": null,
+     "evidence": "As expected from the UV–vis spectrum, TEM analysis revealed that the diameter of the spherical AuNPs was approximately 20 nm (Figure 9b), similar to that of the AuNPs obtained from the small-batch synthesis (Figure 4)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -36.9,
+     "evidence": "In Figure 7b, the SC-AuNPs, after incubation with MUA, still exhibited a strong negative charge (−36.9 mV) and showed a sharper and more distinct zeta-potential distribution than that of the SC-AuNPs, indicating that unevenly distributed SC ligands on the SC-AuNPs were thoroughly exchanged with MUA."
+    },
+    "spr_nm": {
+     "value": 524,
+     "evidence": "Interestingly, the wavelength at which the maximum extinction is observed (λmax) remained almost the same at 524 nm, indicating that the size of the AuNPs was almost the same regardless of the mole ratio of EG to AAm, except EG/AAm = 5:0."
+    }
+   },
+   "post_synthesis_modification": "citrate coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes multiple variations of the synthesis with different mole ratios of EG and AAm, but only one representative synthesis is extracted here. The paper also describes the synthesis of Ag, Pd, and bimetallic nanoparticles, but these are not gold-only and are not included in the syntheses array. The pAAm-AuNPs are synthesized in a solvent of AAm and EG, and the SC-AuNPs are synthesized using the Turkevich method. The pAAm-AuNPs have a zeta potential of -7.5 mV and a diameter of 15 nm, while the SC-AuNPs have a zeta potential of -36.9 mV and a diameter of 20 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

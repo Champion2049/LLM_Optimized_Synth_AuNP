@@ -1,0 +1,33 @@
+{
+  "doi": "10.3390/molecules21050667",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "in situ gold formation in a TEOS silica sol-gel (GSM-23F film)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "other", "name": "TEOS", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "TEOS (1 mL) is added into a mixture of ethanol (8 mL), DI water (3 mL) and HCl (pH = 2, 2 mL)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Then 0.1 M HAuCl4 (5 mL) is added and the sol is stirred for another 3 h at room temperature."}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 510, "evidence": "gave a small broad peak at 510 nm indicating the formation of small gold nanoparticles within the system"}
+      },
+      "post_synthesis_modification": "spin coating, ageing and high temperature calcination into thin film on substrate"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "No gold particle diameter given for the main particles (TEM pore size 3.5 nm is a pore size; 20-60 nm particles are a minor agglomerated population). Stages: 0.5 h at 50-80 C for TEOS mixture, 3 h stir, 13 h ageing; time_min left null."
+}

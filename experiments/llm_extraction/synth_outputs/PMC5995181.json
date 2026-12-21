@@ -1,0 +1,44 @@
+{
+  "doi": "10.18632/oncotarget.25492",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/HAuCl4 seed reduced with ice-cold NaBH4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.25, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "250 μL of 10 mM HAuCl4"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 7.5, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "7.5 mL of 10 mM CTAB solution"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "600 μL of ice-cold NaBH4 (10 mM)"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "after 2 h at 30°C, 2- to 5-nm gold nanoparticles were formed"},
+      "time_min": {"value": 120, "evidence": "after 2 h at 30°C, 2- to 5-nm gold nanoparticles were formed"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB growth solution with AgNO3 and ascorbic acid seeded with S1",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 40, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "40 mL of CTAB (10 mM)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1.7, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1.7 mL of HAuCl4 (10 mM)"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.25, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "250 μL of AgNO3 (10 mM)"},
+        {"role": "reducer", "name": "L-ascorbic acid", "volume_mL": 0.27, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "270 μL of L-ascorbic acid (100 mM)"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.84, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "840 μL of seed solution was added into growth solution"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 30, "evidence": "added into growth solution for 30 min to form GNRs"},
+      "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 30, "evidence": "TEM revealed rod-like GNRs with lengths of ∼30 nm and diameters of ∼10 nm"},
+        "rod_width_nm": {"value": 10, "evidence": "TEM revealed rod-like GNRs with lengths of ∼30 nm and diameters of ∼10 nm"},
+        "hydrodynamic_nm": null,
+        "zeta_mV": {"value": 60, "evidence": "their zeta potential of 60 mV"},
+        "spr_nm": {"value": 760, "evidence": "another more prominent peak at ∼760 nm"}},
+      "post_synthesis_modification": "PEG-2K-SH/OPSS-PEG-anti-CAIX conjugation and PEG-5K-SH backfill"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Reaction stopped with 100 uL of 10 mM Na2S."
+}

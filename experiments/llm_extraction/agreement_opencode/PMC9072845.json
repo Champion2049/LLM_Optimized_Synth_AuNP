@@ -1,0 +1,153 @@
+{
+  "doi": "10.1039/c9ra08015e",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "commercial",
+      "route": "Other",
+      "route_reason": "purchased from Sigma-Aldrich; synthesis route not stated",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {
+          "value": 520,
+          "evidence": "Free AuNP show a maximum band at 520 nm for the three different AuNP."
+        }
+      },
+      "post_synthesis_modification": "functionalization with 1-amino-6-hexanethiol (500 coating molecules per AuNP) and grafting onto TYMV capsid"
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of boiling chloroauric acid",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 50,
+          "concentration_mM": 2.65,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "50 mL of a solution of chloroauric acid (HAuCl4) at 2.65 mM is diluted to 200 mL of boiling water"
+        },
+        {
+          "role": "solvent",
+          "name": "water",
+          "volume_mL": 200,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "is diluted to 200 mL of boiling water"
+        },
+        {
+          "role": "reducer",
+          "name": "trisodium citrate",
+          "volume_mL": 25,
+          "concentration_mM": 20,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "HAuCl4 is reduced by the addition of 25 mL of trisodium citrate at 20 mM"
+        }
+      ],
+      "temperature_C": {
+        "value": null,
+        "boiling_or_reflux": true,
+        "evidence": "The mixture was allowed to stir and boil during 20 min."
+      },
+      "time_min": {
+        "value": 20,
+        "evidence": "The mixture was allowed to stir and boil during 20 min."
+      },
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {
+          "value": 20,
+          "sd": null,
+          "evidence": "In this procedure, spherical AuNP of 20 nm are obtained with absorption maximum at 520 nm."
+        },
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {
+          "value": 520,
+          "evidence": "In this procedure, spherical AuNP of 20 nm are obtained with absorption maximum at 520 nm."
+        }
+      },
+      "post_synthesis_modification": "functionalization with 1-amino-6-hexanethiol (500 coating molecules per AuNP) and grafting onto TYMV capsid"
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of boiling chloroauric acid",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 150,
+          "concentration_mM": 1.11,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "Those of 10 nm were obtained by adding 15 mL of trisodium citrate at 69.36 mM to 150 mL of boiling solution HAuCl4 at 1.11 mM"
+        },
+        {
+          "role": "reducer",
+          "name": "trisodium citrate",
+          "volume_mL": 15,
+          "concentration_mM": 69.36,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "Those of 10 nm were obtained by adding 15 mL of trisodium citrate at 69.36 mM to 150 mL of boiling solution HAuCl4 at 1.11 mM"
+        }
+      ],
+      "temperature_C": {
+        "value": null,
+        "boiling_or_reflux": true,
+        "evidence": "and then let the mixture 15 min under stirring and boiling"
+      },
+      "time_min": {
+        "value": 15,
+        "evidence": "and then let the mixture 15 min under stirring and boiling"
+      },
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {
+          "value": 10,
+          "sd": null,
+          "evidence": "DLS and TEM measurements confirmed that we succeeded to synthetize, by the Turkevich route, spherical about 10 and 20 nm sized AuNP"
+        },
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {
+          "value": 520,
+          "evidence": "Free AuNP show a maximum band at 520 nm for the three different AuNP."
+        }
+      },
+      "post_synthesis_modification": "functionalization with 1-amino-6-hexanethiol (500 coating molecules per AuNP) and grafting onto TYMV capsid"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S1 is commercial AuNP nominally stated as 5 nm; no size measurement is reported for the purchased particles, so product sizes are null. The hydrodynamic diameters (33 ± 6; 50 ± 8 and 68 ± 15 nm for AuNP of 5; 10 and 20 nm) and the zeta-potential of −44.2 mV are reported for the AuNP-TYMV nano-bio-hybrid material, not for the bare AuNP, so they are not entered as product values of the AuNP syntheses. The 10 and 20 nm sizes are described as 'about' values without SD."
+}

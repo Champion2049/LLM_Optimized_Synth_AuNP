@@ -1,0 +1,207 @@
+{
+ "doi": "10.1002/advs.201800382",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "one-step seedless method with CTAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 mL HAuCl4 solution (1.0 × 10−3 m in distilled water)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": 85.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.85 mL AA (85.8 × 10−3 m)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.07,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "70 µL freshly prepared NaBH4 (0.01 m)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 50,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 mL CTAB solution (0.2 m in distilled water)"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 3,
+     "concentration_mM": 4.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3 mL AgNO3 (4.0 × 10−3 m)"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": 0.1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HCl (100 µL, 37%) was introduced into the solution to obtain a pH of 1"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "kept in water bath at 30 °C overnight"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "kept in water bath at 30 °C overnight"
+   },
+   "pH": {
+    "value": 1,
+    "evidence": "obtain a pH of 1"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 8,
+     "sd": 3,
+     "evidence": "The synthesized GNR had a mean length of 40 ± 5 nm and width of 8 ± 3 nm"
+    },
+    "rod_length_nm": {
+     "value": 40,
+     "sd": 5,
+     "evidence": "The synthesized GNR had a mean length of 40 ± 5 nm and width of 8 ± 3 nm"
+    },
+    "spr_nm": {
+     "value": 800,
+     "evidence": "GNR had a longitudinal plasmonic band at 800 nm"
+    }
+   },
+   "post_synthesis_modification": "HS-PEG-COOH coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "reverse phase evaporation method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "other",
+     "name": "DSPC",
+     "volume_mL": 3,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Three kinds of lipids, DSPC, mPEG2000-DSPE, and DOTAP were used in this procedure"
+    },
+    {
+     "role": "other",
+     "name": "mPEG2000-DSPE",
+     "volume_mL": 3,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Three kinds of lipids, DSPC, mPEG2000-DSPE, and DOTAP were used in this procedure"
+    },
+    {
+     "role": "other",
+     "name": "DOTAP",
+     "volume_mL": 3,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Three kinds of lipids, DSPC, mPEG2000-DSPE, and DOTAP were used in this procedure"
+    },
+    {
+     "role": "other",
+     "name": "GNR-IO",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 4,
+     "evidence": "4 mg GNR–IO"
+    },
+    {
+     "role": "other",
+     "name": "DOX",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 0.5,
+     "evidence": "0.5 mg DOX in water solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 40,
+    "evidence": "rotary evaporator at 40 °C"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "GI and DOX mixture were introduced into lipids sonicating for 30 min"
+   },
+   "product": {
+    "shape": null,
+    "hydrodynamic_nm": {
+     "value": 160,
+     "evidence": "Comparing with IO, the size distribution of LDGI shifted slightly to 160 ± 10 nm"
+    },
+    "zeta_mV": {
+     "value": 20,
+     "evidence": "The LDGI had a positive zeta potential at +20 mV"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 1.3,
+   "particle_size_nm": 160,
+   "surface_chemistry": "DOTAP, mPEG2000-DSPE, DSPC",
+   "evidence": "The DOX loading efficiency of LDGI was 1.3 ± 0.3% w/w"
+  },
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S2",
+   "metric": "encapsulation_efficiency_pct",
+   "definition_given": null,
+   "value": 18.7,
+   "particle_size_nm": 160,
+   "surface_chemistry": "DOTAP, mPEG2000-DSPE, DSPC",
+   "evidence": "the encapsulation efficacy of DOX in LDGI was 18.7 ± 2.1%"
+  }
+ ],
+ "notes": "The GNR synthesis is a seedless method with CTAB, ascorbic acid, and NaBH4. The LDGI synthesis is a liposomal encapsulation method with GNR-IO and DOX. The drug loading and encapsulation efficiencies are reported as w/w. The zeta potential and hydrodynamic size are reported for LDGI.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,140 @@
+{
+ "doi": "10.3390/bios12100791",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "500 µL of HAuCl4 (0.5 mM) were first dissolved in 100 mL of deionized water"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 5,
+     "concentration_mM": 500,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of a sodium citrate solution (0.5 M) were quickly and step-by-step (10 step for each 500 µL) added to the above solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated to the boiling point under reflux conditions"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "The magnetic stirring of the mixture was continued, until the wine-red color remained constant"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 16,
+     "sd": null,
+     "evidence": "the FE-SEM images showed that the AuNPs-DTT nanoparticles were in unique configurations with an average diameter of around 16 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 29,
+     "evidence": "the results obtained by dynamic light scattering (DLS) showed the average potential size of gold nanoparticles activated with DDT was about 29 nm"
+    },
+    "zeta_mV": {
+     "value": -66,
+     "evidence": "the AuNPs activated with DDT had a zeta potential of −66 mV"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "DDT coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate and sodium borohydride reduction in biphasic system",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 6,
+     "concentration_mM": 30,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an aqueous solution of HAuCl4 (6 mL, 30 mM) was mixed with tetraoctylammonium bromide in toluene"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "volume_mL": 5,
+     "concentration_mM": 0.4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "freshly, prepared aqueous sodium borohydride (5 mL, 0.4 mM) was added dropwise"
+    },
+    {
+     "role": "stabilizer",
+     "name": "1-dodecanethiol (DDT)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 34,
+     "evidence": "1-dodecanethiol (DDT) (34 mg) was added"
+    },
+    {
+     "role": "solvent",
+     "name": "toluene",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an aqueous solution of HAuCl4 (6 mL, 30 mM) was mixed with tetraoctylammonium bromide in toluene"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "the solution was continuously stirred over a period of 3 h"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "DDT coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Two syntheses of AuNPs with DDT coating are described. The first uses the Turkevich method with citrate reduction, and the second uses a biphasic system with sodium borohydride and DDT. The first synthesis is characterized with TEM and DLS, while the second is not characterized in the provided text.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

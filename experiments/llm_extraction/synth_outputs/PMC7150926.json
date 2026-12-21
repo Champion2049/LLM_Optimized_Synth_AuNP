@@ -1,0 +1,33 @@
+{
+  "doi": "10.3390/pharmaceutics12030261",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "HAuCl4 heated to 90 C and reduced with trisodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "HAuCl4 (1 mM) solution was heated to 90 °C, trisodium citrate solution (38.8 mM) was added"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": null, "concentration_mM": 38.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "HAuCl4 (1 mM) solution was heated to 90 °C, trisodium citrate solution (38.8 mM) was added"}
+      ],
+      "temperature_C": {"value": 90, "evidence": "HAuCl4 (1 mM) solution was heated to 90 °C, trisodium citrate solution (38.8 mM) was added"},
+      "time_min": {"value": 10, "evidence": "and the solution was stirred for 10 min to obtain AuNPs"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 25.55, "evidence": "compared to bare AuNP via dynamic light scattering (25.55 nm to 222.20 nm)"},
+        "zeta_mV": null,
+        "spr_nm": {"value": 520, "evidence": "plasmon resonance was observed at 520 nm for bare AuNP"}
+      },
+      "post_synthesis_modification": "disulfide initiator, SI-ATRP of poly(sulfoethyl methacrylate) (SEMA@AuNP), then PEI and siRNA layers"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Reagent volumes not given. Disulfide-initiator ATRP coating, PEI and siRNA layering are recorded as post-synthesis modification, not separate gold syntheses."
+}

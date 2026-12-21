@@ -1,0 +1,91 @@
+{
+ "doi": "10.1186/s12645-018-0041-9",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom synthesis using cobalt nanoparticles as sacrificial templates",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "reduction of chloroauric acid and subsequent deposition of metallic gold on their surfaces."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "chemical reduction method in the presence of sodium borohydride."
+    },
+    {
+     "role": "stabilizer",
+     "name": "sulfhydryl methoxy polyethylene glycol (MeO-PEG-SH, 5 kDa)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The obtained HGNPs nanoparticles were stabilized with sulfhydryl methoxy polyethylene glycol (MeO-PEG-SH, 5 kDa)."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "hollow sphere",
+    "tem_diameter_nm": {
+     "value": 43.9,
+     "sd": 1.2,
+     "evidence": "HRTEM illustrates that the typical Ac-EEC(Pt)-HGNPs had a diameter of ~ 43.9 ± 1.2 nm (n = 200), with a hollow core and a shell of ~ 3–4 nm in thickness, and was porous on the surface (Fig. 1a)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 45,
+     "evidence": "The size distribution of PEG-coated HGNPs was determined by dynamic light scattering; the hydrodynamic diameters of PEG-coated HGNPs varied from 20 to 65 nm peaking at ~ 45 nm (Fig. 1b)."
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 808,
+     "evidence": "The extinction spectra showed the plasmon resonance peak at 808 nm for both plain HGNPs and drug-loaded Ac-EEC(Pt)-HGNPs (Fig. 1c)."
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "cisplatin",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 43.9,
+   "surface_chemistry": "Ac-EEC peptide conjugated via PEG linker",
+   "evidence": "The product, Ac-EEC(Pt)-HGNPs, was washed 3 times with deionized water and collected for further characterization."
+  }
+ ],
+ "notes": "The drug payload (Pt to Au ratio) was calculated using ICP-MS, but the exact value is not provided in the excerpt. The synthesis of Ac-EEC(Pt)-HGNPs involves multiple steps including conjugation of Ac-EEC peptide and cisplatin. The PEG-Ac-EEC(Pt)-HGNPs and F-Ac-EEC(Pt)-HGNPs are variations with different surface chemistries.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,85 @@
+{
+  "doi": "10.1002/smll.202407735",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "CTAC/citric acid/NaBH4 fast reduction, then thermal ageing at 80 C of seeds for bipyramids",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAC", "volume_mL": 10, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "To an aqueous solution of CTAC (10 mL, 50 mM) was added a solution of HAuCl4 (0.05 mL, 50 mM)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.05, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "To an aqueous solution of CTAC (10 mL, 50 mM) was added a solution of HAuCl4 (0.05 mL, 50 mM)"},
+        {"role": "other", "name": "citric acid", "volume_mL": 0.05, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "citric acid (0.05 mL, 1 m) was added"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.25, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "freshly prepared NaBH4 (0.25 mL, 25 mM) under vigorous stirring at 20 °C"}
+      ],
+      "temperature_C": {"value": 80, "evidence": "heated at 80 °C for 90 min under stirring"},
+      "time_min": {"value": 90, "evidence": "heated at 80 °C for 90 min under stirring"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 6, "sd": null, "evidence": "CTAC‐stabilized and thermally‐aged seed nanocrystals of 6 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "seeded growth of pentatwinned bipyramids in CTAC/CTAB with AgNO3 and 8-hydroxyquinoline (sample with 30 uM Ag+, 5 mM CTAB, 12.5 uM seeds)",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAC", "volume_mL": 20, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "dissolved in an aqueous CTAC solution (20 mL, 100 mM) in a water bath at 35 °C"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": null, "concentration_mM": 5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "[Gold seeds] = 12.5 µM, [CTAC] = 100 mM, and [CTAB] = 5 mM"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.2, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4 solution (0.2 mL, 25 mM) was added"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.06, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "AgNO3 (0.06 mL, 10 mM) and 8‐HQL (0.2 mL, 0.4 m in ethanol) were added"},
+        {"role": "reducer", "name": "8-hydroxyquinoline", "volume_mL": 0.2, "concentration_mM": 400, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "AgNO3 (0.06 mL, 10 mM) and 8‐HQL (0.2 mL, 0.4 m in ethanol) were added"},
+        {"role": "seed", "name": "gold seeds", "volume_mL": null, "concentration_mM": 0.0125, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "[Gold seeds] = 12.5 µM, [CTAC] = 100 mM, and [CTAB] = 5 mM"}
+      ],
+      "temperature_C": {"value": 35, "evidence": "the mixture was kept at the indicated time in a water bath at 35 °C under stirring"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "other",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 48, "sd": null, "evidence": "The dimensions of AuBPs obtained at Ag+ = 30 µM are 48 by 16 nm"},
+        "rod_width_nm": {"value": 16, "sd": null, "evidence": "The dimensions of AuBPs obtained at Ag+ = 30 µM are 48 by 16 nm"},
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "same bipyramid growth with the highest seed concentration (25 uM) giving minibipyramids",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": null, "concentration_mM": 5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "seed concentration on the dimension of AuBPs at the constant CTAB concentration (5 mM)"},
+        {"role": "seed", "name": "gold seeds", "volume_mL": null, "concentration_mM": 0.025, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "for the highest seed concentration (25 µM)"}
+      ],
+      "temperature_C": {"value": 35, "evidence": "the mixture was kept at the indicated time in a water bath at 35 °C under stirring"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "other",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 32, "sd": 2, "evidence": "the dimensions of AuBPs were substantially reduced to 32 ± 2 by 14 ± 1 nm"},
+        "rod_width_nm": {"value": 14, "sd": 1, "evidence": "the dimensions of AuBPs were substantially reduced to 32 ± 2 by 14 ± 1 nm"},
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Gold bipyramids (shape other). Many samples were varied (CTAB 1-50 mM giving length 100 to 49 nm and width 17 to 29 nm, seeds 2.5-25 uM, Ag+ 0-100 uM); only two samples with explicit conditions and sizes are recorded as S2 and S3. Reagent volumes for S3 other than seed and CTAB concentrations are the base recipe of S2. 8-HQL concentration printed as 0.4 m, read as 0.4 M."
+}

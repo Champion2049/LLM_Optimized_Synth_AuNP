@@ -1,0 +1,111 @@
+{
+ "doi": "10.1021/acsomega.3c10123",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 mM HAuCl4 solutions."
+    },
+    {
+     "role": "reducer",
+     "name": "Na3Ct",
+     "volume_mL": null,
+     "concentration_mM": 34.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "34.0 mM Na3Ct and 0.5 mM HAuCl4 solutions."
+    }
+   ],
+   "temperature_C": {
+    "value": 95,
+    "evidence": "The HAuCl4 solution was placed in a water bath and heated to 95 °C with vigorous stirring."
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "typically within ∼5 min."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13.94,
+     "sd": 3.49,
+     "evidence": "The bare Ct-AuNP depicts spherical nanoparticles having an average size of 13.94 ± 3.49 nm with good size uniformity, as depicted in the histogram in Figure 1a."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 518,
+     "evidence": "The UV–vis spectral data portrayed a noticeable red shift coupled with an attenuated SPR intensity at 518 nm along with the emergence of a new ∼650 nm peak upon increasing histamine concentration which relates to the formation of clustered nanoparticles."
+    }
+   },
+   "post_synthesis_modification": "dopamine functionalization"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "post-synthesis dopamine functionalization",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "dopamine hydrochloride",
+     "volume_mL": 0.25,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.250 mL of 1 mM dopamine hydrochloride solution to synthesize DCt-AuNPs."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The mixture was stirred continuously for a duration of 4 h at room temperature."
+   },
+   "time_min": {
+    "value": 240,
+    "evidence": "The mixture was stirred continuously for a duration of 4 h at room temperature."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12.02,
+     "sd": 2.53,
+     "evidence": "Upon dopamine functionalization, DCt-AuNPs exhibit uniform spherical nanoparticles with a 12.02 ± 2.53 nm average size as shown in Figure 1b."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 15.04,
+     "evidence": "Increasing the concentration of histamine added to the DCt-AuNP solution, a drastic increase in the hydrodynamic diameter of nanoparticles and its distribution from 15.04 to 1689 nm was observed, which confirms the clustering or aggregation of DCt-AuNPs."
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 518,
+     "evidence": "The UV–vis spectral data portrayed a noticeable red shift coupled with an attenuated SPR intensity at 518 nm along with the emergence of a new ∼650 nm peak upon increasing histamine concentration which relates to the formation of clustered nanoparticles."
+    }
+   },
+   "post_synthesis_modification": "dopamine functionalization"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The dopamine functionalization is considered a post-synthesis modification of the citrate-reduced AuNPs. The dopamine-functionalized AuNPs (DCt-AuNPs) are used for histamine detection, but no drug loading is reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

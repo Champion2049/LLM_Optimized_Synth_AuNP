@@ -1,0 +1,158 @@
+{
+ "doi": "10.3390/ijms242316939",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Citrate reduction method for Au and Ag",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "precursor powder of HAuCl4 or AgNO3 was added into the mixture"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": 0.7,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "sodium citrate powder (0.7 mM) was added"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": 0.7,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "sodium citrate powder (0.7 mM) was added"
+    },
+    {
+     "role": "solvent",
+     "name": "deionized water",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "500 mg of commercial ZnO nanoparticles were dispersed in 100 mL of deionized water"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "at room temperature"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "maintained for 24 h under magnetic stirring"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 30,
+     "sd": null,
+     "evidence": "the AuNPs appeared to be polycrystalline and near-spherical in shape with diameters ranging from 5 to 35 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "the increase in optical absorption in the visible range compared to ZP1 may have occurred due to the surface plasmon resonance absorption of silver nanoparticles (between 400–500 nm) and gold nanoparticles (between 500–700 nm)"
+    }
+   },
+   "post_synthesis_modification": "citrate coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Citrate reduction method for Au and Ag",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "silver",
+     "name": "AgNO3",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "precursor powder of HAuCl4 or AgNO3 was added into the mixture"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": 0.7,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "sodium citrate powder (0.7 mM) was added"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": 0.7,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "sodium citrate powder (0.7 mM) was added"
+    },
+    {
+     "role": "solvent",
+     "name": "deionized water",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "500 mg of commercial ZnO nanoparticles were dispersed in 100 mL of deionized water"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "at room temperature"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "maintained for 24 h under magnetic stirring"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 24,
+     "sd": null,
+     "evidence": "the AgNPs were rounder in shape with sizes between 8 and 40 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 450,
+     "evidence": "the increase in optical absorption in the visible range compared to ZP1 may have occurred due to the surface plasmon resonance absorption of silver nanoparticles (between 400–500 nm) and gold nanoparticles (between 500–700 nm)"
+    }
+   },
+   "post_synthesis_modification": "citrate coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves ZnO nanoparticles as a substrate for Au and Ag nanoparticle growth. The Au and Ag nanoparticles are synthesized in the presence of citrate-functionalized ZnO. The paper does not provide specific details on the amount of HAuCl4 or AgNO3 used, only that they were added as precursor powders.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

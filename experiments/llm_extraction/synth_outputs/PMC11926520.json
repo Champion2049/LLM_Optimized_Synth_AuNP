@@ -1,0 +1,95 @@
+{
+  "doi": "10.1002/smtd.202400828",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "step 1 of a three-step CTAB/CTAC seeded growth: CTAB-capped NaBH4 seeds",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.05, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "50 µL of HAuCl4 25 mM was mixed into 4.7 mL of CTAB (100 mM)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 4.7, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "50 µL of HAuCl4 25 mM was mixed into 4.7 mL of CTAB (100 mM)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.3, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "300 µL of NaBH4 (10 mM) was added quickly under very fast stirring"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "These seeds were kept at 30 °C for 1 h before use"},
+      "time_min": {"value": 60, "evidence": "These seeds were kept at 30 °C for 1 h before use"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "step 2: CTAC/ascorbic acid growth on seeds from step 1",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 3.2, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "3.2 mL of HAuCl4 (25 mM) was added to 160 mL of CTAC (100 mM)"},
+        {"role": "surfactant", "name": "CTAC", "volume_mL": 160, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "3.2 mL of HAuCl4 (25 mM) was added to 160 mL of CTAC (100 mM)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 60, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "followed by 60 mL of ascorbic acid (100 mM) and 1 mL of the seeds from step 1"},
+        {"role": "seed", "name": "seeds from step 1", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "followed by 60 mL of ascorbic acid (100 mM) and 1 mL of the seeds from step 1"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 60, "evidence": "This mixture was kept for 1 h at room temperature"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 17.7, "sd": null, "evidence": "and a diameter of 17.7 nm measured by SAXS"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "step 3: syringe-pump HAuCl4 growth on step 2 spheres in CTAC",
+      "uses_seed_from": "S2",
+      "reagents": [
+        {"role": "seed", "name": "Au nanospheres from step 2", "volume_mL": 2.73, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "2730 µL of the Au nanospheres from step 2 were put into 50 mL of CTAC (100 mM)"},
+        {"role": "surfactant", "name": "CTAC", "volume_mL": 50, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "2730 µL of the Au nanospheres from step 2 were put into 50 mL of CTAC (100 mM)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.126, "concentration_mM": 500, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "and 126 µL of ascorbic acid (500 mM)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 9.67, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "9.67 mL of HAuCl4 (25 mM) was added in 1 h"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 60, "evidence": "9.67 mL of HAuCl4 (25 mM) was added in 1 h"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 22.6, "sd": null, "evidence": "gold nanospheres (D = 22.6 nm)"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 522, "evidence": "These AuNS showed a plasmon resonance at 522 nm"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Sizes (17.7 nm, 22.6 nm) are SAXS-based, not TEM. Step 1 seed solution uses CTAB; steps 2-3 use CTAC."
+}

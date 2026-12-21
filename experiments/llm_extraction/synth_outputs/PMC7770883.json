@@ -1,0 +1,31 @@
+{
+  "doi": "10.1007/s40820-019-0306-9",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "in situ microwave reduction of HAuCl4 by amine groups on silicon nanorods",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "100 μL of HAuCl4 aqueous solutions with different concentrations (5, 10, 15, or 20 mM)"},
+        {"role": "other", "name": "silicon nanorods (SiNRs) suspension", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "added into 10 mL SiNRs (5.5 mg mL−1) suspension"}
+      ],
+      "temperature_C": {"value": 120, "evidence": "microwave irradiation (MWI) (1.5 h, 120 °C)"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 6.5, "evidence": "Based on TEM images, the size of AuNPs was measured to be ~ 6.5 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "PEGylation and c(RGDyC) peptide conjugation (RGD-PEG-Au@SiNRs)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "AuNPs are grown on silicon nanorods (length ~140 nm, diameter ~20 nm, not gold). HAuCl4 concentration varied 5-20 mM, so left null. Heating has stages (40 min stirring then 1.5 h MWI), so time left null."
+}

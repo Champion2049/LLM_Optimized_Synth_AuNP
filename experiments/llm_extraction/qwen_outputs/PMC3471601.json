@@ -1,0 +1,185 @@
+{
+ "doi": "10.2147/ijn.s36516",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of 1 mM aqueous HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "T. decandra root extract",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of aqueous root extract"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": "incubated in the dark"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "Gold nanoparticles were synthesized within 3 hours of reaction with the root extract"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 33.7,
+     "sd": 65.6,
+     "evidence": "sizes ranging between 33.7 nm and 99.3 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 575,
+     "evidence": "strong (0.15 AU) absorption peaks at 575 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of 1 mM aqueous HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "T. decandra root extract",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of aqueous root extract"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": "incubated in the dark"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "Gold nanoparticles were synthesized within 3 hours of reaction with the root extract"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 47.0,
+     "sd": 47.3,
+     "evidence": "sizes ranging between 33.7 nm and 99.3 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 575,
+     "evidence": "moderate (0.08 AU) absorption peaks at 575 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of 1 mM aqueous HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "T. decandra root extract",
+     "volume_mL": 15,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "15 mL of aqueous root extract"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": "incubated in the dark"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "Gold nanoparticles were synthesized within 3 hours of reaction with the root extract"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 99.3,
+     "sd": 65.6,
+     "evidence": "sizes ranging between 33.7 nm and 99.3 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 575,
+     "evidence": "strong (0.15 AU) absorption peaks at 575 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Multiple syntheses with different volumes of root extract (5 mL, 10 mL, 15 mL) were described. Each volume was used to synthesize gold nanoparticles separately. The TEM diameters were reported as a range (33.7 nm to 99.3 nm), so the minimum and maximum values were used for each synthesis. The shape was inferred as 'sphere' based on the description of spherical, triangular, hexagonal, and cubic structures, but the dominant shape was spherical.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

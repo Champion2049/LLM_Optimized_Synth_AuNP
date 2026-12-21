@@ -1,0 +1,35 @@
+{
+  "doi": "10.1007/s12645-013-0036-5",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "NaBH4 reduction of HAuCl4 in the presence of PEG in phosphate buffer, no citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 20, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "HAuCl4 (20 mM) and PEG (10 mg/ml) were mixed with sterile phosphate buffer"},
+        {"role": "stabilizer", "name": "PEG", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "HAuCl4 (20 mM) and PEG (10 mg/ml) were mixed with sterile phosphate buffer"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": null, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Then 100 mM NaBH4 was added dropwise into the conical"}
+      ],
+      "temperature_C": {"value": 37, "evidence": "placed on magnetic stirrer at 37 °C for 1 h (pH 7.2)"},
+      "time_min": {"value": 60, "evidence": "placed on magnetic stirrer at 37 °C for 1 h (pH 7.2)"},
+      "pH": {"value": 7.2, "evidence": "placed on magnetic stirrer at 37 °C for 1 h (pH 7.2)"},
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 4, "evidence": "found in the range of 2–8 nm, with an average size of 4 nm (Fig. 2d)"},
+        "zeta_mV": null,
+        "spr_nm": {"value": 530, "evidence": "having plasmon resonance at 530 nm (Fig. 2a)"}
+      },
+      "post_synthesis_modification": "NKCT1 protein toxin conjugation"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "No TEM size given (AFM 4-25 nm and DLS only). Reagent volumes not given. Large particles pelleted and discarded after synthesis."
+}

@@ -1,0 +1,91 @@
+{
+ "doi": "10.1039/d6ra07147c",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Other",
+   "route_reason": "synthesised following a previous report",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Tetrachloroauric(III) acid trihydrate (HAuCl4·3H2O, 99.0%, M.W. 393.83 g mol−1)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "sodium borohydride (NaBH4, 99.99%, M.W. 37.83 g mol−1)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "3MPS",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "sodium 3-mercapto-1-propanesulfonate (HS(CH2)3SO3Na, 3MPS, 90%, M.W. 178.21 g mol−1)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "DEA",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2-(diethylamino)ethanethiol hydrochloride ((C2H5)2NCH2CH2SH·HCl, DEA, 95%, M.W. 169.72 g mol−1)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "AuNPs-3MPS-DEA colloidal dispersion (0.30 mg mL−1) shows an absorption peak centred at 516 nm"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 9,
+     "sd": 2,
+     "evidence": "Q2.4 hydrodynamic diameter <2RH> (DLS, H2O): (9 ± 2) nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "UV-Vis (H2O): λmax = 520 nm"
+    }
+   },
+   "post_synthesis_modification": "Trastuzumab (TZ) coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "Trastuzumab",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 9,
+   "surface_chemistry": "3MPS and DEA",
+   "evidence": "AuNPs-TZ spectrum completely loses the peaks associated with the TZ protein"
+  }
+ ],
+ "notes": "The synthesis is cited from a previous report by the same group. The drug loading is inferred from the loss of protein peaks in the IR spectra after irradiation. The hydrodynamic diameter and SPR are reported, but no TEM diameter is given.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,74 @@
+{
+ "doi": "10.1021/acsomega.3c07663",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "PEG 400 used as both reducing and stabilizing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A 5 mL aliquot of HAuCl4 solution was rapidly added"
+    },
+    {
+     "role": "reducer",
+     "name": "PEG 400",
+     "volume_mL": 0.34,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "340 μL of PEG 400 was prepared in doubly distilled MiliQ water"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": 1.2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.2 mL of 1% NaOH"
+    }
+   ],
+   "temperature_C": {
+    "value": 80,
+    "evidence": "The reaction temperature was raised to 80 °C"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "The solution was stirred continuously until the solution turned ruby red"
+   },
+   "pH": {
+    "value": 6.5,
+    "evidence": "The pegylated AuNPs produced by this method had a pH of 6.5"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 23,
+     "sd": null,
+     "evidence": "The average size from TEM was ∼23 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 526,
+     "evidence": "The UV–visible spectrum of synthesized AuNPs exhibited a narrow and well-defined absorption band with an absorption maximum at ∼526 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis uses PEG 400 as both reducing and stabilizing agent. The pH was adjusted with 1% NaOH. The reaction was stirred until the solution turned ruby red, indicating nanoparticle formation. The final pH of the colloidal solution was 6.5. The TEM image confirmed spherical particles with an average size of ~23 nm. The SPR peak was at ~526 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

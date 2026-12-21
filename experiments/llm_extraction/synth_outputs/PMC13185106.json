@@ -1,0 +1,32 @@
+{
+  "doi": "10.1021/jacs.5c21811",
+  "syntheses": [
+    {"id": "S1", "source": "described", "route": "Seed-Mediated (CTAB rods)", "route_reason": "CTAB/decanol, ascorbic acid and NaBH4 1-2 nm seeds", "uses_seed_from": null,
+     "reagents": [
+      {"role": "surfactant", "name": "CTAB/n-decanol solution", "volume_mL": 20, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "20 mL of the CTAB/n-decanol solution was transferred into a beaker"},
+      {"role": "gold", "name": "HAuCl4", "volume_mL": 0.2, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "200 μL of 50 mM HAuCl4"},
+      {"role": "reducer", "name": "L-ascorbic acid", "volume_mL": 0.1, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "100 μL of 0.1 M L-AA"},
+      {"role": "reducer", "name": "NaBH4", "volume_mL": 0.8, "concentration_mM": 20, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "800 μL of 20 mM NaBH4"}
+     ],
+     "temperature_C": {"value": 25, "evidence": "equilibrated at 25 °C"},
+     "time_min": null, "pH": null,
+     "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+     "post_synthesis_modification": null},
+    {"id": "S2", "source": "described", "route": "Seed-Mediated (CTAB rods)", "route_reason": "CTAB/decanol growth with AgNO3, HCl, ascorbic acid and seeds", "uses_seed_from": "S1",
+     "reagents": [
+      {"role": "surfactant", "name": "CTAB/n-decanol solution", "volume_mL": 300, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "300 mL of the 50 mM CTAB/13.5 mM decanol solution"},
+      {"role": "shape_director", "name": "AgNO3", "volume_mL": 2.4, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "2.4 mL of 10 mM AgNO3"},
+      {"role": "pH", "name": "HCl", "volume_mL": 21, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "21 mL of 1 M HCl"},
+      {"role": "gold", "name": "HAuCl4", "volume_mL": 3, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "3 mL of 50 mM HAuCl4"},
+      {"role": "reducer", "name": "L-ascorbic acid", "volume_mL": 3.9, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "3.9 mL of 0.1 M L-AA"},
+      {"role": "seed", "name": "1-2 nm seed solution", "volume_mL": 18, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "18 mL of the 1–2 nm seed solution"}
+     ],
+     "temperature_C": {"value": 25, "evidence": "Erlenmeyer flask at 25 °C"},
+     "time_min": {"value": 240, "evidence": "left undisturbed for 4 h"},
+     "pH": null,
+     "product": {"shape": "rod", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+     "post_synthesis_modification": "CTAB replaced by MABr (11-mercaptoundecyl trimethylammonium bromide) ligand exchange"}
+  ],
+  "drug_loading": [],
+  "notes": "No nanorod dimensions in the excerpt. CTAB/decanol stock: 9.111 g CTAB and 1.068 g decanol in 500 mL water at 35 C for 3 h. Carbon dot synthesis ignored (not gold)."
+}

@@ -1,0 +1,107 @@
+{
+ "doi": "10.1039/d2na00211f",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "Trisodium citrate acts as both reducing agent and capping agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 20,
+     "concentration_mM": 20000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.02 M of chloroauric acid (HAuCl4) was dissolved in 20 mL deionized (DI) water"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.15,
+     "amount_mmol": null,
+     "mass_mg": 30,
+     "evidence": "0.03 g of trisodium citrate was added to the aqueous solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "the obtained mixture was then heated at 100 °C for 15 min"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "heated at 100 °C for 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15.74,
+     "sd": null,
+     "evidence": "the average dimension of AuNP clusters varied from 15.74 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -87.7,
+     "evidence": "the average zeta potential of the bare AuNPs without surface modification was approximately −87.7 mV"
+    },
+    "spr_nm": {
+     "value": 525,
+     "evidence": "the maximum absorbance of surface-modified AuNP probes was centred at 525 nm"
+    }
+   },
+   "post_synthesis_modification": "ascorbic acid functionalization"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Surface modification with ascorbic acid",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "ascorbic acid",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": 200,
+     "evidence": "0.2 g ascorbic acid was gently added to 20 mL of DI water"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 30,
+    "evidence": "the as-prepared solutions were subsequently mixed with the same volume of a solution of dispersed AuNPs at room temperature under gentle magnetic stirring for 30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -58.2,
+     "evidence": "the average zeta potential of AuNPs treated with ascorbic acid shifted to −58.2 mV"
+    },
+    "spr_nm": {
+     "value": 690,
+     "evidence": "the absorption peak was red-shifted from approximately 600 nm (30 s) to 690 nm (600 s)"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes two syntheses: one for bare AuNPs using trisodium citrate as both reducing and capping agent, and a second surface modification step with ascorbic acid. The zeta potential and SPR values are reported for both. The TEM diameter of 15.74 nm is reported for the bare AuNPs. The paper also discusses the effect of Na+ ions on AuNP aggregation and zeta potential, but these are not part of the synthesis recipes.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

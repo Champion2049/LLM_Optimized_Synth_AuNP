@@ -1,0 +1,135 @@
+{
+ "doi": "10.1186/s12951-024-03035-w",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "in-situ growth on COF",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2,
+     "concentration_mM": 1.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of 1.5 mg mL− 1 HAuCl4 was added dropwise to the above solution under stirring."
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 2,
+     "concentration_mM": 2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of 2 mg mL− 1 NaBH4 was added rapidly and stirred for another 2 h at room temperature."
+    },
+    {
+     "role": "solvent",
+     "name": "acetonitrile",
+     "volume_mL": 24,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "12 mg of DMTP and 12 mg of TAPB were dissolved into 24 mL of acetonitrile and sonicated for 1 min."
+    },
+    {
+     "role": "solvent",
+     "name": "acetic acid",
+     "volume_mL": 0.6,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.6 mL of acetic acid was added under vigorous stirring and stirred for 24 h at room temperature."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirred for 24 h at room temperature."
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "stirred for 24 h at room temperature."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 8,
+     "sd": null,
+     "evidence": "AuNPs with a diameter of approximately 8 nm were uniformly dispersed on the sidewalls of the nanotubes, forming MWCNTs-PEI-AuNPs."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "exhibited an absorption peak near 520 nm after loading with AuNPs, which can be attributed to the absorption of the AuNPs."
+    }
+   },
+   "post_synthesis_modification": "immobilization of HER2 Ab and HRP"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "in-situ growth on MWCNTs-PEI",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 10 mg mL− 1 HAuCl4 was added to the above solution and stirred for 2 h at 70 °C."
+    },
+    {
+     "role": "solvent",
+     "name": "ultrapure water",
+     "volume_mL": 4,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mg of MWCNTs and 25 mg of PEI were dispersed in 4 mL of ultrapure water, followed by sonicating for 30 min."
+    }
+   ],
+   "temperature_C": {
+    "value": 70,
+    "evidence": "stirred for 2 h at 70 °C."
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "stirred for 2 h at 70 °C."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 8,
+     "sd": null,
+     "evidence": "AuNPs with a diameter of approximately 8 nm were uniformly dispersed on the sidewalls of the nanotubes, forming MWCNTs-PEI-AuNPs."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Two syntheses of AuNPs were identified: one on COF (S1) and one on MWCNTs-PEI (S2). The AuNPs@COF were further modified with HER2 Ab and HRP. The TEM diameter of 8 nm was reported for both syntheses. SPR peak at 520 nm was observed for AuNPs@COF.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,69 @@
+{
+  "doi": "10.3390/molecules28083286",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of chloroauric acid following the Frens method",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "chloroauric acid",
+          "volume_mL": 100,
+          "concentration_mM": null,
+          "concentration_pct_wv": 0.01,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "mix 0.01 g/100 mL of chloroauric acid solution with 1 g/100 mL of sodium citrate solution in a ratio of 25:1 (Chloroauric acid solution 100 mL, sodium citrate solution 4 mL)"
+        },
+        {
+          "role": "reducer",
+          "name": "sodium citrate",
+          "volume_mL": 4,
+          "concentration_mM": null,
+          "concentration_pct_wv": 1,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "mix 0.01 g/100 mL of chloroauric acid solution with 1 g/100 mL of sodium citrate solution in a ratio of 25:1 (Chloroauric acid solution 100 mL, sodium citrate solution 4 mL)"
+        },
+        {
+          "role": "pH",
+          "name": "K2CO3 and Na2CO3",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "adjust the pH of the solution to 7.0 with K2CO3 and Na2CO3"
+        }
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": {
+        "value": 7.0,
+        "evidence": "adjust the pH of the solution to 7.0 with K2CO3 and Na2CO3"
+      },
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {
+          "value": 15,
+          "sd": null,
+          "evidence": "it can be seen that the nanoparticles (GNPs) had an average particle size of about 15 nm, a regular spherical shape"
+        },
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {
+          "value": 519,
+          "evidence": "the maximum spectral absorption value of the prepared GNPs was 519 nm"
+        }
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Mixture was heated in a microwave oven at 'high temperature' with no numeric temperature or time stated, so temperature_C and time_min are null. Chloroauric acid and sodium citrate concentrations are given as g/100 mL (0.01 g/100 mL and 1 g/100 mL), recorded as concentration_pct_wv. The 15 nm particle size is reported from TEM (Figure 2B) and stated to be consistent with UV-Vis (519 nm absorption peak, average particle size 15 nm). Frens method is cited as [34] but the recipe is described. GNPs were later used in electrode/sensor assembly (chitosan film, HRP-GNP mixture, self-assembly on GCE), which is electrode modification rather than a particle coating, so post_synthesis_modification is null."
+}

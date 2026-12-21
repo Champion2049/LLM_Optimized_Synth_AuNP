@@ -1,0 +1,59 @@
+{
+ "doi": "10.1039/d4ra07801b",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction method of gold salt",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 100,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a solution of HAuCl4·3H2O (100 mL, 10 mM) was stirred at a rate of approximately 700 rpm while being heated to boiling."
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 10,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a trisodium citrate solution (10 mL, 38.8 mM) was rapidly added."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "being heated to boiling"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "The mixture was then boiled for an additional 20 minutes"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 55.9,
+     "evidence": "The TEM analysis revealed that the average diameter of the nanoparticles was approximately 55.9 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "DTSP coating, then BA via amide bond"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AuNPs@DTSP–BA nanocomposite was characterized using TEM, and the average diameter of the nanoparticles was reported as 55.9 nm. The synthesis of AuNPs@DTSP–BA involved two steps: first, DTSP was added to AuNPs, and then BA was attached via an amide bond. The post-synthesis modification was noted as DTSP coating followed by BA attachment.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

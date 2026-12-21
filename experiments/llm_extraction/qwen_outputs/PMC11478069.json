@@ -1,0 +1,90 @@
+{
+ "doi": "10.3390/nano14191589",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "In situ synthesis of thiolated-PDEVP and formation of PDEVP-coated gold nanoparticles",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "tetrachloroauric acid trihydrate",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.005,
+     "mass_mg": 2.1,
+     "evidence": "a methanol solution of tetrachloroauric acid trihydrate was added (2.1 mg, 0.005 mmol, dissolved in 5 mL of methanol)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "volume_mL": null,
+     "concentration_mM": 0.05,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.025,
+     "mass_mg": null,
+     "evidence": "a methanol solution of sodium borohydride (0.025 mmol, 0.05 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "thioacetylated poly(diethyl vinyl phosphonate)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.0103,
+     "mass_mg": 182,
+     "evidence": "thioacetylated poly(diethyl vinyl phosphonate) (0.182 g, 0.0103 mmol)"
+    },
+    {
+     "role": "pH",
+     "name": "sodium hydroxide",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.06,
+     "mass_mg": 2.4,
+     "evidence": "Sodium hydroxide (2.4 mg, 0.06 mmol) was added"
+    },
+    {
+     "role": "solvent",
+     "name": "methanol",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of methanol"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "left under stirring at room temperature overnight"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "left under stirring at room temperature overnight"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 110,
+     "sd": null,
+     "evidence": "the average size at 80 °C was ≈80 nm, with overall size ranging from 50 nm to 130 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PDEVP coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves a thiolated polymer acting as a stabilizer for gold nanoparticles. The size distribution of the colloids is broad and monomodal, ranging from 50–250 nm with an average of 110 nm. The size decreases with increasing temperature. The fluorescence of the pyridinic fluorophore is quenched due to FRET interaction with the gold nanoparticles.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

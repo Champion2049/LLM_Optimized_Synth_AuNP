@@ -1,0 +1,22 @@
+{
+  "doi": "10.1038/s41598-024-58145-0",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich", "route_reason": "boiling HAuCl4 reduced with sodium citrate (stated Turkevich method)", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 4.1, "concentration_mM": 25.4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "adding 4.1 mL of a 0.0254 M HAuCl4 solution and 10.0 mL of a 9.95 × 10–3 M sodium citrate solution to 400 mL of boiling water"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 10, "concentration_mM": 9.95, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "adding 4.1 mL of a 0.0254 M HAuCl4 solution and 10.0 mL of a 9.95 × 10–3 M sodium citrate solution to 400 mL of boiling water"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "to 400 mL of boiling water under magnetic stirring"},
+      "time_min": {"value": 15, "evidence": "ruby-red color was observed after approximately 15 min of reaction"},
+      "pH": null,
+      "product": {"shape": "sphere",
+        "tem_diameter_nm": {"value": 57, "sd": null, "evidence": "approximately 57 nm long quasispherical Au NPs in contact with the Fe3O4 component"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 535, "evidence": "is characterized by an LSPR centered at 535 nm"}},
+      "post_synthesis_modification": "used as seeds for Au-Fe3O4 hybrid nanostructures"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "57 nm size is taken from a description of the Au component in the hybrid nanostructures and the 57 nm DDA model, not a direct TEM statement for the bare Au NPs. Fe3O4 and Au-Fe3O4 syntheses are not gold syntheses and were not recorded separately."
+}

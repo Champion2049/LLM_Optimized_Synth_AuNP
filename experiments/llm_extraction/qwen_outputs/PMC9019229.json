@@ -1,0 +1,62 @@
+{
+ "doi": "10.3389/fchem.2022.858107",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "uses NaBH4 as reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 20,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 ml of 10 mM HAuCl4 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.2 M NaBH4 solution"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The solution was first ultrasonicated for 10 min and stirred vigorously for another 12 h."
+   },
+   "time_min": {
+    "value": 150,
+    "evidence": "stirred vigorously for another 12 h. Then, 0.2 M NaBH4 solution was quickly added and stirred for another 30 min."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "coated with ZIF-8"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of AuNPs is part of a composite with ZIF-8. The AuNPs are not synthesized in isolation but are deposited onto ZIF-8. The TEM image shows the AuNPs are uniformly distributed on the ZIF-8 surface, but no size is given for the AuNPs alone.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

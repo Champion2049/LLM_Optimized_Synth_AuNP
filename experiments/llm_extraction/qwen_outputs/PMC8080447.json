@@ -1,0 +1,564 @@
+{
+ "doi": "10.3389/fchem.2021.639090",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "NaCt-based reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.05,
+     "mass_mg": 20,
+     "evidence": "200 µL as-synthesized gold nanoparticle and adding to it 19.8 ml of 1% (w/v) trisodium citrate dihydrate solution to make final volume to 20 ml."
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": 19.8,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "adding to it 19.8 ml of 1% (w/v) trisodium citrate dihydrate solution to make final volume to 20 ml."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": "prepared by the NaCt-based reduction method"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "prepared by the NaCt-based reduction method"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "prepared by the NaCt-based reduction method"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 19,
+     "sd": 3,
+     "evidence": "AuNP seed (average size 19 ± 3 nm) solution with surface plasmon resonance (SPR) peak at 524 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 524,
+     "evidence": "AuNP seed (average size 19 ± 3 nm) solution with surface plasmon resonance (SPR) peak at 524 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "AuNP seed used in growth",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 200,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.05,
+     "mass_mg": 20,
+     "evidence": "Each solution contained 20 mg (0.05 mmol) HAuCl4 in 200 ml of Millipore water."
+    },
+    {
+     "role": "reducer",
+     "name": "zinc powder",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.3,
+     "mass_mg": 20,
+     "evidence": "20 mg zinc powder (0.3 mmol)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": 0.07,
+     "mass_mg": null,
+     "evidence": "2 ml 1% (w/v) solution of trisodium citrate dihydrate (0.07 mmol)"
+    },
+    {
+     "role": "seed",
+     "name": "AuNP seed",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "five different nanoparticles per mL (22.4 × 104, 45 × 104, 90 × 104, 180 × 104, and 900 × 104) as seed were added, respectively, to produce aZn1 to aZn5."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "All these reaction mixtures were stirred for 75 min at room temperature"
+   },
+   "time_min": {
+    "value": 75,
+    "evidence": "All these reaction mixtures were stirred for 75 min at room temperature"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "All these reaction mixtures were stirred for 75 min at room temperature"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "AuNP seed used in growth",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 200,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.05,
+     "mass_mg": 20,
+     "evidence": "Each solution contained 20 mg (0.05 mmol) HAuCl4 in 200 ml of Millipore water."
+    },
+    {
+     "role": "reducer",
+     "name": "zinc powder",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 3,
+     "mass_mg": 200,
+     "evidence": "200 mg (3 mmol) of zinc"
+    },
+    {
+     "role": "stabilizer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": 0.07,
+     "mass_mg": null,
+     "evidence": "2 ml 1% (w/v) solution of trisodium citrate dihydrate (0.07 mmol)"
+    },
+    {
+     "role": "seed",
+     "name": "AuNP seed",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "two different seeds, 900 × 104/ml and 22.4 × 104/ml (nanoparticle/ml), were added to produce aZn6 and aZn7, respectively."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The reaction mixtures were stirred at room temperature for 75 min"
+   },
+   "time_min": {
+    "value": 75,
+    "evidence": "The reaction mixtures were stirred at room temperature for 75 min"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "The reaction mixtures were stirred at room temperature for 75 min"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "AuNP seed used in growth",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 200,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.05,
+     "mass_mg": 20,
+     "evidence": "Each solution contained 20 mg (0.05 mmol) HAuCl4 in 200 ml of Millipore water."
+    },
+    {
+     "role": "reducer",
+     "name": "zinc powder",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.3,
+     "mass_mg": 20,
+     "evidence": "20 mg zinc powder (0.3 mmol)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": 0.2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": 0.021,
+     "mass_mg": null,
+     "evidence": "0.021 mmol of trisodium citrate dihydrate"
+    },
+    {
+     "role": "seed",
+     "name": "AuNP seed",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "seed (nanoparticle/ml) of 900 × 104/ml and 0.021 mmol of trisodium citrate dihydrate followed by addition of zinc (3.0 mmol) powder to obtain aZn8."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The reaction mixture was stirred at room temperature for 75 min"
+   },
+   "time_min": {
+    "value": 75,
+    "evidence": "The reaction mixture was stirred at room temperature for 75 min"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "The reaction mixture was stirred at room temperature for 75 min"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S5",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "AuNP seed used in growth",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 200,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.05,
+     "mass_mg": 20,
+     "evidence": "20 mg (0.05 mmol) HAuCl4 was added to 200 ml of Millipore water."
+    },
+    {
+     "role": "reducer",
+     "name": "zinc powder",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.3,
+     "mass_mg": 20,
+     "evidence": "20 mg zinc powder (0.3 mmol)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": 0.07,
+     "mass_mg": null,
+     "evidence": "2 ml 1% (w/v) solution of trisodium citrate dihydrate (0.07 mmol)"
+    },
+    {
+     "role": "seed",
+     "name": "AuNP seed",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "seed of 900 × 104/ml (nanoparticle/ml) was added during stirring followed by 2 ml 1% (w/v) solution of trisodium citrate dihydrate (0.07 mmol) and 20 mg zinc powder (0.3 mmol) to obtain cZn1."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "Reaction mixture was stirred for 150 min at room temperature"
+   },
+   "time_min": {
+    "value": 150,
+    "evidence": "Reaction mixture was stirred for 150 min at room temperature"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "Reaction mixture was stirred for 150 min at room temperature"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S6",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "AuNP seed used in growth",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 200,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.05,
+     "mass_mg": 20,
+     "evidence": "20 mg (0.05 mmol) HAuCl4 was added to 200 ml of Millipore water."
+    },
+    {
+     "role": "reducer",
+     "name": "zinc powder",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 3,
+     "mass_mg": 200,
+     "evidence": "200 mg (3 mmol) of zinc metal powder"
+    },
+    {
+     "role": "stabilizer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": 0.07,
+     "mass_mg": null,
+     "evidence": "2 ml 1% (w/v) solution of trisodium citrate dihydrate (0.07 mmol)"
+    },
+    {
+     "role": "seed",
+     "name": "AuNP seed",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "seed of 900 × 104/ml (nanoparticle/ml) was added followed by 2 ml 1% (w/v) solution of trisodium citrate dihydrate (0.07 mmol) and 200 mg (3 mmol) of zinc metal powder to obtain cZn2."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The reaction mixtures were stirred at room temperature for 150 min"
+   },
+   "time_min": {
+    "value": 150,
+    "evidence": "The reaction mixtures were stirred at room temperature for 150 min"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "The reaction mixtures were stirred at room temperature for 150 min"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S7",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "AuNP seed used in growth",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 200,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.05,
+     "mass_mg": 20,
+     "evidence": "20 mg (0.05 mmol) HAuCl4 was added to 200 ml of Millipore water."
+    },
+    {
+     "role": "reducer",
+     "name": "zinc powder",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 3,
+     "mass_mg": 200,
+     "evidence": "200 mg (3 mmol) of zinc metal powder"
+    },
+    {
+     "role": "stabilizer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": 0.07,
+     "mass_mg": null,
+     "evidence": "2 ml 1% (w/v) solution of trisodium citrate dihydrate (0.07 mmol)"
+    },
+    {
+     "role": "seed",
+     "name": "AuNP seed",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "seed of 22.4 × 104/ml (nanoparticle/ml) was added followed by 2 ml 1% (w/v) solution of trisodium citrate dihydrate (0.07 mmol) and 200 mg (3 mmol) of zinc metal powder to obtain cZn3."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The reaction mixtures were stirred at room temperature for 150 min"
+   },
+   "time_min": {
+    "value": 150,
+    "evidence": "The reaction mixtures were stirred at room temperature for 150 min"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "The reaction mixtures were stirred at room temperature for 150 min"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S8",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "AuNP seed used in growth",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 200,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.05,
+     "mass_mg": 20,
+     "evidence": "20 mg (0.05 mmol) HAuCl4 was added to 200 ml of Millipore water."
+    },
+    {
+     "role": "reducer",
+     "name": "zinc powder",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 3,
+     "mass_mg": 200,
+     "evidence": "200 mg (3 mmol) of zinc metal powder"
+    },
+    {
+     "role": "stabilizer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": 0.6,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": 0.021,
+     "mass_mg": null,
+     "evidence": "600 μL 1% (w/v) solution of trisodium citrate dihydrate (0.021 mmol)"
+    },
+    {
+     "role": "seed",
+     "name": "AuNP seed",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "seed of 900 × 104/ml (nanoparticle/ml) was added followed by 600 μL 1% (w/v) solution of trisodium citrate dihydrate (0.021 mmol) and 200 mg (3 mmol) of zinc metal powder to obtain cZn4."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The reaction mixtures were stirred at room temperature for 150 min"
+   },
+   "time_min": {
+    "value": 150,
+    "evidence": "The reaction mixtures were stirred at room temperature for 150 min"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "The reaction mixtures were stirred at room temperature for 150 min"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Multiple syntheses were performed with variations in seed concentration, citrate concentration, and zinc amount. The paper reports TEM diameters for the seed synthesis (S1) but not for the growth syntheses (S2-S8). The route for S1 is inferred as Citrate-NaBH4 based on the method name. The route for S2-S8 is inferred as Seed-Mediated (spheres) based on the use of AuNP seed. The shape for S1 is inferred as sphere based on the description of the seed. The shape for S2-S8 is assumed to be sphere as the growth is from spherical seeds and no other shape is mentioned.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

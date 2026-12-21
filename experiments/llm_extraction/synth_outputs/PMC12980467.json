@@ -1,0 +1,24 @@
+{
+  "doi": "10.1002/smll.202511543",
+  "syntheses": [
+    {"id": "S1", "source": "described", "route": "Turkevich", "route_reason": "modified Turkevich, citrate reduction in boiling water with Ag+", "uses_seed_from": null,
+     "reagents": [
+      {"role": "reducer", "name": "sodium citrate", "volume_mL": 1.6, "concentration_mM": 510, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1.6 mL of a solution of sodium citrate (510 mM)"},
+      {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.25, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "250 µL of a solution of AgNO3 (10 mM)"},
+      {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 0.5, "concentration_mM": 250, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "500 µL of a solution of HAuCl4·3H2O (250 mM)"},
+      {"role": "solvent", "name": "Milli-Q water (boiling)", "volume_mL": 117, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "poured into 117 mL of boiling Milli‐Q water"}
+     ],
+     "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "117 mL of boiling Milli‐Q water and heated under reflux for 1 h"},
+     "time_min": {"value": 60, "evidence": "heated under reflux for 1 h"},
+     "pH": null,
+     "product": {"shape": "sphere",
+      "tem_diameter_nm": {"value": 6.7, "sd": 1.8, "evidence": "average particle size of 6.7 ± 1.8 nm"},
+      "rod_length_nm": null, "rod_width_nm": null,
+      "hydrodynamic_nm": {"value": 8, "sd": 2, "evidence": "hydrodynamic diameter of the AuNPs was determined to be 8 ± 2 nm"},
+      "zeta_mV": {"value": -51, "sd": 4, "evidence": "ζ‐potential of –51 ± 4 mV"},
+      "spr_nm": {"value": 515, "evidence": "broad absorption band that peaks around 515 nm"}},
+     "post_synthesis_modification": "alpha-synuclein protein corona"}
+  ],
+  "drug_loading": [],
+  "notes": "Size from STEM. Shape quasi-spherical per methods. CaF2:Yb,Er UCNPs are not gold and were ignored."
+}

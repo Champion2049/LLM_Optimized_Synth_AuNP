@@ -1,0 +1,97 @@
+{
+ "doi": "10.3390/nano16040277",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.05,
+     "concentration_mM": 50,
+     "evidence": "50 μL of 50 mM HAuCl4 was added"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 1,
+     "concentration_mM": 0.1,
+     "evidence": "1 mL of 0.1 mM NaBH4 was added"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "mass_mg": 364.5,
+     "evidence": "0.3645 g of CTAB was dissolved in 10 mL of deionized water"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.8,
+     "concentration_mM": 0.01,
+     "evidence": "0.8 mL of 0.01 M AgNO3 was added"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "mass_mg": 700,
+     "evidence": "0.7000 g of CTAB and 0.1234 g of NaOL were dissolved in 50 mL of deionized water at 50 °C until the solution became transparent"
+    },
+    {
+     "role": "stabilizer",
+     "name": "NaOL",
+     "mass_mg": 123.4,
+     "evidence": "0.7000 g of CTAB and 0.1234 g of NaOL were dissolved in 50 mL of deionized water at 50 °C until the solution became transparent"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": 0.15,
+     "concentration_mM": 1,
+     "evidence": "0.15 mL of 1 M HCl was added to adjust the pH"
+    },
+    {
+     "role": "reducer",
+     "name": "AA",
+     "volume_mL": 0.125,
+     "concentration_mM": 10,
+     "evidence": "125 μL of 0.1 M AA solution was added"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "the solution was stirred at 30 °C"
+   },
+   "time_min": {
+    "value": 105,
+    "evidence": "the solution was stirred at 1400 rpm in a 30 °C water bath for 90 min. Afterward, 0.15 mL of 1 M HCl was added to adjust the pH, and the solution was stirred for an additional 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 15,
+     "evidence": "an average diameter of about 15 nm"
+    },
+    "rod_length_nm": {
+     "value": 80,
+     "evidence": "an average length of approximately 80 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 980,
+     "evidence": "gold nanorods with a longitudinal LSPR peak located around 980 nm in aqueous solution were obtained (green curve in Figure 2c)"
+    }
+   },
+   "post_synthesis_modification": "CTAB shell"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of gold nanorods is described in detail. The SEM and TEM images confirm the size and shape. The LSPR peak is reported at 980 nm. The CTAB shell is noted as a post-synthesis modification.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

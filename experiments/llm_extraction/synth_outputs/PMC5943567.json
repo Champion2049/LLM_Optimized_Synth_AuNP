@@ -1,0 +1,24 @@
+{
+  "doi": "10.3389/fphar.2018.00429",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich",
+      "route_reason": "boiling HAuCl4 reduced by trisodium citrate, stated as Turkevich procedure",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "solvent", "name": "deionized water", "volume_mL": 380, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "380 ml deionized water were heated to boiling"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1.44, "concentration_mM": null, "concentration_pct_wv": 4, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4 solution (a volume of 1.44 ml – 4% concentration)"},
+        {"role": "reducer", "name": "trisodium citrate dihydrate", "volume_mL": 18.6, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 175, "evidence": "18.6 ml of aqueous solution containing 175 mg of trisodium citrate dihydrate"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "380 ml deionized water were heated to boiling under vigorous stirring"},
+      "time_min": null, "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 50, "evidence": "around 50 nm in case of naked AuNP or betulin conjugated-AuNP"},
+        "zeta_mV": null,
+        "spr_nm": {"value": 526, "evidence": "526 nm for AuNP, 528 nm for AuNP + Bet"}},
+      "post_synthesis_modification": "optional HOOC-PEG-SH coating (10 mg per 100 ml, 30 min) and betulin conjugation in methanol"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Boiling time given as approximately 10-15 min (range), so time_min null. TEM core size only given as around 14-15 nm (range) for all samples; DLS ~70 nm for PEGylated. Betulin added at molar ratio 1:4 to gold; no loading percentage reported."
+}

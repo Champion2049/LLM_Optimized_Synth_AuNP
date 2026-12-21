@@ -1,0 +1,135 @@
+{
+ "doi": "10.3390/nano12020267",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "NaBH4 and trisodium citrate used as reducing and capping agents",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 20,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 mL of 1 mM HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 1,
+     "concentration_mM": 11.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 11.2 mM NaBH4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "trisodium citrate",
+     "volume_mL": 1.6,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.6 mL of 38.8 mM TC"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "under vigorous stirring"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "the sol is stable for about one month"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 11,
+     "sd": null,
+     "evidence": "the average size calculated by using Mie theory (11 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "the absorbance increment in the spectral region 450–600 nm"
+    }
+   },
+   "post_synthesis_modification": "NaMP coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Embedding of Au NPs into TiO2 via solvothermal treatment",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "solvent",
+     "name": "ethanol",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of ethanol"
+    },
+    {
+     "role": "gold",
+     "name": "Au@TiO2",
+     "volume_mL": 50,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 mL of the solution containing the NaMP-capped Au NPs"
+    },
+    {
+     "role": "precursor",
+     "name": "titanium tetrabutoxide",
+     "volume_mL": 0.08,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "80 μL of titanium tetrabutoxide"
+    }
+   ],
+   "temperature_C": {
+    "value": 80,
+    "evidence": "reflux for 45 min at 80 °C"
+   },
+   "time_min": {
+    "value": 45,
+    "evidence": "reflux for 45 min at 80 °C"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5,
+     "sd": null,
+     "evidence": "Most of the Au nanoparticles are below 5 nm in size"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "TiO2 embedding"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The Au@TiO2 nanoparticles are embedded into TiO2 via solvothermal treatment. The Au NPs are capped with NaMP. The final Au@TiO2 material is used in a TiO2 paste for DSSC applications. The Au NPs are below 5 nm in size as seen in TEM images. The SPR peak is in the 450–600 nm range.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

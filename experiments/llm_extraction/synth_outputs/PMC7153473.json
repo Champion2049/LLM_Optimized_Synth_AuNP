@@ -1,0 +1,63 @@
+{
+  "doi": "10.3390/nano10030450",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "CO reduces HAuCl4 in pH 5.2 acetate buffer (analytical nanogold generation)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "200 µL pH 5.2 HAc-NaAc buffer, 100 µL 0.2 mg/mL HAuCl4 and 120 µL 26.03 mg/L CO were added and mixed well"},
+        {"role": "reducer", "name": "CO", "volume_mL": 0.12, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "200 µL pH 5.2 HAc-NaAc buffer, 100 µL 0.2 mg/mL HAuCl4 and 120 µL 26.03 mg/L CO were added and mixed well"},
+        {"role": "pH", "name": "HAc-NaAc buffer", "volume_mL": 0.2, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "200 µL pH 5.2 HAc-NaAc buffer, 100 µL 0.2 mg/mL HAuCl4 and 120 µL 26.03 mg/L CO were added and mixed well"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 5, "evidence": "After 5 min, 57 µL 20 µmol/L VBB and 30 µL 1 mol/L NaCl solutions were added, shaken well"},
+      "pH": {"value": 5.2, "evidence": "200 µL pH 5.2 HAc-NaAc buffer, 100 µL 0.2 mg/mL HAuCl4 and 120 µL 26.03 mg/L CO were added and mixed well"},
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 10, "evidence": "it can be seen that the average particle size of the gold nanoparticles is about 10 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 548, "evidence": "It had a weak surface plasma resonance (SPR) absorption peak at 548 nm."}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "ethanol reduction of added HAuCl4 catalysed by the S1 gold nanoparticles (autocatalytic growth)",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "reducer", "name": "ethanol (99.7%)", "volume_mL": 0.2, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "a 200 µL 99.7% ethanol, 110 µL 0.01 mol/L HCl and 80 µL 1.0 mg/mL HAuCl4 were added"},
+        {"role": "pH", "name": "HCl", "volume_mL": 0.11, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "a 200 µL 99.7% ethanol, 110 µL 0.01 mol/L HCl and 80 µL 1.0 mg/mL HAuCl4 were added"},
+        {"role": "gold", "name": "HAuCl4 (second addition)", "volume_mL": 0.08, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "a 200 µL 99.7% ethanol, 110 µL 0.01 mol/L HCl and 80 µL 1.0 mg/mL HAuCl4 were added"}
+      ],
+      "temperature_C": {"value": 75, "evidence": "The tube was heated to 75 °C in a water bath for 20 min"},
+      "time_min": {"value": 20, "evidence": "The tube was heated to 75 °C in a water bath for 20 min"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 550, "evidence": "The CO-HAuCl4-En catalytic system exhibited a strong absorption peak at 550 nm"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S2 is the CO-HAuCl4-ethanol catalytic system; analogous glucose and citrate variants (also 75 C, 20 min) exist and are not recorded. HAuCl4 concentrations given in mg/mL or mg/L only, so no mM values. The ~10 nm TEM size is from the CO-HAuCl4 system (Figure 6a inset)."
+}

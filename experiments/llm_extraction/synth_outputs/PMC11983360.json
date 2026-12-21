@@ -1,0 +1,67 @@
+{
+  "doi": "10.1021/acs.analchem.4c04859",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "text says conventional Turkevich method, citrate added to hot HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 50, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "First, 50 mL of 1 mM HAuCl4 was heated to 100 °C under continuous stirring"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 3, "concentration_mM": 38, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Then, 3 mL of 38 mM NaCit was added"}
+      ],
+      "temperature_C": {"value": 100, "evidence": "First, 50 mL of 1 mM HAuCl4 was heated to 100 °C under continuous stirring"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 30, "sd": null, "evidence": "SEM images of AuNPs and AuNSts with mean diameters of 30 and 70 nm, respectively"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 520, "evidence": "The peak observed at 520 nm in Figure 6a corresponds to the presence of the AuNPs."}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "silver-assisted seeded growth of gold nanostars using ascorbic acid",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.025, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "25 μL of 100 mM HAuCl4 and 5 μL of 2 M HCl were added to 10 mL of dH2O under continuous stirring"},
+        {"role": "pH", "name": "HCl", "volume_mL": 0.005, "concentration_mM": 2000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "25 μL of 100 mM HAuCl4 and 5 μL of 2 M HCl were added to 10 mL of dH2O under continuous stirring"},
+        {"role": "seed", "name": "20 nm AuNPs", "volume_mL": 0.075, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Then, 75 μL of 20 nm AuNPs, 100 μL of 3 mM AgNO3, and 50 μL of 100 mM L-AA were added simultaneously"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.1, "concentration_mM": 3, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Then, 75 μL of 20 nm AuNPs, 100 μL of 3 mM AgNO3, and 50 μL of 100 mM L-AA were added simultaneously"},
+        {"role": "reducer", "name": "L-ascorbic acid", "volume_mL": 0.05, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Then, 75 μL of 20 nm AuNPs, 100 μL of 3 mM AgNO3, and 50 μL of 100 mM L-AA were added simultaneously"},
+        {"role": "stabilizer", "name": "sodium citrate", "volume_mL": 0.11, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "and 110 μL of 1 mM NaCit was added to stabilize the particles"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "star",
+        "tem_diameter_nm": {"value": 70, "sd": null, "evidence": "SEM images of AuNPs and AuNSts with mean diameters of 30 and 70 nm, respectively"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S1 is called 20 nm in the Methods but SEM mean diameters are given as 30 nm (AuNPs) and 70 nm (nanostars); SEM values used."
+}

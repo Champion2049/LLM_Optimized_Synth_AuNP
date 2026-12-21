@@ -1,0 +1,121 @@
+{
+ "doi": "10.1016/j.isci.2023.106823",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction of chloroauric acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 mL of 0.01% chloroauric acid"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of the 1% sodium citrate solution"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "heated to boiling"
+   },
+   "time_min": {
+    "value": 25,
+    "evidence": "vigorous stirring was continued during reflux for 10 min. Heat source was turned off mixture was stirred for another 15 min"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 30,
+     "sd": null,
+     "evidence": "the particle size distribution of AuNPs is mainly around 30 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -44,
+     "evidence": "The zeta potential of AuNPs (−44 mV)"
+    },
+    "spr_nm": {
+     "value": 535,
+     "evidence": "the absorption peak of AuNPs synthesized in this experiment was 535 nm"
+    }
+   },
+   "post_synthesis_modification": "11-mercaptoundecanoic acid coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "surface functionalization with 11-mercaptoundecanoic acid",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "11-mercaptoundecanoic acid",
+     "volume_mL": 25,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "11-mercaptoundecanoic acid (10 mM, 25 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 4,
+    "evidence": "placed at 4°C for 12 h"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "centrifuged at 8000 rpm for 1 h"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 30,
+     "sd": null,
+     "evidence": "the particle size distribution of AuNPs is mainly around 30 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -44,
+     "evidence": "The zeta potential of AuNPs (−44 mV)"
+    },
+    "spr_nm": {
+     "value": 535,
+     "evidence": "the absorption peak of AuNPs synthesized in this experiment was 535 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The second synthesis is a modification of the first one with 11-mercaptoundecanoic acid. The zeta potential and SPR values are reported for the first synthesis. The particle size is reported as 30 nm from TEM analysis.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,73 @@
+{
+ "doi": "10.1186/1556-276x-8-70",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "biomass-supported synthesis using HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.01 M HAuCl4 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.2,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 μL of freshly prepared NaBH4 (10−1 M)"
+    },
+    {
+     "role": "other",
+     "name": "4-NP",
+     "volume_mL": 0.03,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "30 μL (10−2 M) of 4-NP solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "dried for 24 h at 90°C"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "dried for 24 h at 90°C"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 50,
+     "sd": null,
+     "evidence": "TEM images (Figure 4a) confirmed the presence of discrete nanoparticles in the range of approximately 50 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -24.5,
+     "evidence": "confirmed by zeta potential analysis of the Au NP solution with a mean Z-pot of −24.5 ± 3.1 mV"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "biomass-supported"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves a biomass-supported Au catalyst, and the characterization includes UV–vis, AFM, TEM, and zeta potential. The size of the Au NPs is approximately 50 nm as confirmed by TEM and AFM. The zeta potential is reported as -24.5 ± 3.1 mV.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,112 @@
+{
+ "doi": "10.1039/c6fd00013d",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth based on a modified protocol",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "hydrogen tetrachloroaurate (HAuCl4, >99.9%)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "ascorbic acid (AA, C6H8O6, >99%)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Hexadecyltrimethylammonium bromide (CTAB, 99%)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAC",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Hexadecyltrimethylammonium chloride (CTAC, 99%)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "sodium borohydride (NaBH4, 99%)"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 M sodium hydroxide (NaOH) solutions"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 30.2,
+     "sd": 3.7,
+     "evidence": "mean dimensions of 161.0 ± 14.8 nm in length and 30.2 ± 3.7 nm in width"
+    },
+    "rod_length_nm": {
+     "value": 161.0,
+     "sd": 14.8,
+     "evidence": "mean dimensions of 161.0 ± 14.8 nm in length and 30.2 ± 3.7 nm in width"
+    },
+    "rod_width_nm": {
+     "value": 30.2,
+     "sd": 3.7,
+     "evidence": "mean dimensions of 161.0 ± 14.8 nm in length and 30.2 ± 3.7 nm in width"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "BSA coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of penta-twinned gold nanorods is described as a modified protocol by Pérez-Juste et al. with a supplemental purification step using depletion forces. The nanorods have a pentagonal cross-section and flat sides. The purification step removes spherical by-products and other morphologies. The nanorods are then coated with bovine serum albumin (BSA) for surface functionalization.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,67 @@
+{
+ "doi": "10.1002/open.201500109",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "Citrate-capped AuNPs synthesized by Turkevich reaction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Tetrachloroauric(III) acid trihydrate (HAuCl4⋅3 H2O) was prepared following published procedures."
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Citrate-capped AuNPs (diameter, Ø: 12 nm) were synthesized by using the Turkevich reaction."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": "No temperature specified for the Turkevich reaction."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "No time specified for the Turkevich reaction."
+   },
+   "pH": {
+    "value": null,
+    "evidence": "No pH specified for the Turkevich reaction."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12.1,
+     "sd": 1.6,
+     "evidence": "Analysis of the TEM images of the SG-gAuNPs (at least 200 particles were measured) revealed the particle sizes to be 12.1±1.6 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 523,
+     "evidence": "The absorption maximum of the SG-gAuNPs in the UV/Vis spectrum was at 523 nm"
+    }
+   },
+   "post_synthesis_modification": "SGP ligand exchange"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of citrate-capped AuNPs is described as a Turkevich reaction. The ligand exchange with disulfide 7 is a post-synthesis modification. The particle size and SPR are reported from TEM and UV/Vis data.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

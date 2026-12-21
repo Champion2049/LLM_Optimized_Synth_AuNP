@@ -1,0 +1,63 @@
+{
+ "doi": "10.1016/j.aca.2021.338330",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "reduction of HAuCl4 using trisodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 200,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an aqueous solution of HAuCl4 (0.01%, 200 ml) was heated to boiling"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 6,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "6 ml of trisodium citrate solution (1%) was added quickly into the boiling solution with vigorously stirring"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated to boiling"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "heated to boiling, after which 6 ml of trisodium citrate solution was added quickly into the boiling solution with vigorously stirring"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 17.7,
+     "sd": null,
+     "evidence": "the statistical result from TEM images indicates that AuNPs have an average diameter of 17.7 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "Citrate-stabilized AuNPs have an absorption peak at ∼520 nm"
+    }
+   },
+   "post_synthesis_modification": "Citrate-stabilized"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis is described in the 'Materials and methods' section under 'Materials and apparatus' and 'Other sentences reporting sizes, characterization or loading'. The AuNPs are used for RNA detection and are modified with DNA probes labeled with Cy3. The characterization includes TEM, UV-Vis, and Raman measurements.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

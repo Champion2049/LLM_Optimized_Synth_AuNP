@@ -1,0 +1,68 @@
+{
+  "doi": "10.1002/smll.202510159",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "CTAB-capped NaBH4 Wulff seeds",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 4.7, "concentration_mM": 100, "evidence": "an aqueous solution of CTAB (4.7 mL, 100 mM) containing HAuCl4 (1.25 µmol)"},
+        {"role": "gold", "name": "HAuCl4", "amount_mmol": 0.00125, "evidence": "containing HAuCl4 (1.25 µmol)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.3, "concentration_mM": 10, "evidence": "freshly prepared NaBH4 (300 µL, 10 mM)"}
+      ],
+      "temperature_C": {"value": 32, "evidence": "tempering an aqueous solution of CTAB (4.7 mL, 100 mM) containing HAuCl4 (1.25 µmol) at 32°C for at least 10 min"},
+      "time_min": {"value": 30, "evidence": "the seeds were stirred at 300 rpm for 30 min at 32°C"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "CTAC and ascorbic acid growth on Wulff seeds to 8 nm seeds",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAC", "volume_mL": 40, "concentration_mM": 200, "evidence": "CTAC (40 mL, 200 mM), ascorbic acid (30 mL, 100 mM), and the previously prepared Wulff‐seed solution (1 mL) were mixed"},
+        {"role": "other", "name": "ascorbic acid", "volume_mL": 30, "concentration_mM": 100, "evidence": "CTAC (40 mL, 200 mM), ascorbic acid (30 mL, 100 mM), and the previously prepared Wulff‐seed solution (1 mL) were mixed"},
+        {"role": "seed", "name": "Wulff seed solution", "volume_mL": 1, "evidence": "CTAC (40 mL, 200 mM), ascorbic acid (30 mL, 100 mM), and the previously prepared Wulff‐seed solution (1 mL) were mixed"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 40, "concentration_mM": 0.5, "evidence": "40 mL of a mixture of CTAC (200 mM) and HAuCl4 (0.5 mM) was added under modest stirring"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 15, "evidence": "After 15 min, the solution was centrifuged at 15000 rpm for 1 h"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 8, "evidence": "The resulting 8 nm seeds were then used in the next step in various amounts."},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "CTAC growth of 8 nm seeds by continuous HAuCl4 addition, giving gold nanospheres",
+      "uses_seed_from": "S2",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAC", "volume_mL": 200, "concentration_mM": 60, "evidence": "A solution containing CTAC (200 mL, 60 mM) and ascorbic acid (1.3 mM)"},
+        {"role": "other", "name": "ascorbic acid", "concentration_mM": 1.3, "evidence": "A solution containing CTAC (200 mL, 60 mM) and ascorbic acid (1.3 mM)"},
+        {"role": "seed", "name": "8 nm seeds", "volume_mL": 0.84, "evidence": "mixed with the 8 nm seeds (840 µL)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 180, "concentration_mM": 1, "evidence": "HAuCl4 solution (180 mL, 1 mM) was added continuously with a syringe pump system at a rate of 1.5 mL/min"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 15, "evidence": "After 15 min, the solution was centrifuged at an appropriate speed (2000 rcf) for 20 min"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 50, "evidence": "AuNPs of ∼50 nm diameter were assembled into single and double‐particle (dimer) chains"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": "Amine termination with HS-PEG(5k)-NH2 (AuNP-NH2)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "An extra 20 mL of the HAuCl4 solution was added in one shot after the 180 mL continuous addition in S3. The 50 nm size is stated in the template assembly section, not tied to a measurement method."
+}

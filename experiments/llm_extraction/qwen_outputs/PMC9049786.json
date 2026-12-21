@@ -1,0 +1,77 @@
+{
+ "doi": "10.1039/c9ra10487a",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate and NaBH4 used as reductants",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 5.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 5 mM HAuCl4 solution was dissolved in 9 mL of deionized water."
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 0.22,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.0,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "220 μL of 1 wt% sodium citrate was added dropwise in the solution."
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.11,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.08,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "110 μL of freshly prepared ice-cold 0.08% NaBH4 solution was added."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": "After another 10 minutes of stirring, the solution was subsequently cooled down to room temperature."
+   },
+   "time_min": {
+    "value": 11,
+    "evidence": "After 1 minute, 220 μL of 1 wt% sodium citrate was added dropwise in the solution. Finally, 110 μL of freshly prepared ice-cold 0.08% NaBH4 solution was added. After another 10 minutes of stirring, the solution was subsequently cooled down to room temperature."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 8.0,
+     "sd": null,
+     "evidence": "Furthermore, the TEM images showed spherical AuNPs with an average diameter of 8 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The characteristic plasmon absorption peak of the AuNPs was observed at 520 nm in the UV-Vis spectra."
+    }
+   },
+   "post_synthesis_modification": "coated with P4VP, then electrospun into TiO2 shell"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AuNPs were used as a core in a coaxial electrospinning process to create Au@TiO2 nanofibers. The AuNPs were not loaded with any drug, but were used as a catalytic component in the nanofibers. The post-synthesis modification includes coating with P4VP and electrospinning into a TiO2 shell.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,27 @@
+{
+  "doi": "10.3390/molecules30163406",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other",
+      "route_reason": "in situ reduction of HAuCl4 on ultrathin g-C3N4 in methanol/water with NaOH",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·4H2O", "volume_mL": 20, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "20 mL of 0.01 M of HAuCl4·4H2O were dissolved in a 100 mL methanol and water mixture solution"},
+        {"role": "other", "name": "ultrathin g-C3N4 support", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 400, "evidence": "0.4 g of ultrathin two-dimensional g-C3N4"},
+        {"role": "solvent", "name": "methanol/water (5:1)", "volume_mL": 100, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "100 mL methanol and water mixture solution (Vmethanol:VH2O = 5:1)"},
+        {"role": "pH", "name": "NaOH", "volume_mL": null, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a suitable amount of 1 M NaOH was added dropwise to the beaker"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 1440, "evidence": "20 min of sonication for 24 h at room temperature"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 10, "evidence": "significantly reduced Au particle sizes of approximately 10 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Other Au/UCN samples were made by varying HAuCl4 feed (5, 10, 15, 20, 30 mL) with the same technique; their sizes are not given. The reducing agent is not named explicitly in the excerpt."
+}

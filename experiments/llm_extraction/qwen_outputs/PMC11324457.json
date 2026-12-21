@@ -1,0 +1,147 @@
+{
+ "doi": "10.1016/j.bioactmat.2024.07.014",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom synthesis of AuNPs via sputter coating",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "solvent",
+     "name": "ethanol",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The as-prepared CeM NPs were dispersed in an ethanol solution, then dropped onto a hydrophilic silicon wafer to form a monolayer structure, and subsequently dried under vacuum."
+    },
+    {
+     "role": "gold",
+     "name": "Au",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A hemispheric gold layer was deposited on the upper half surface of the CeM using an ion sputtering instrument (JFC 1600, JEOL Ltd., Japan) through chemical vapor deposition."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "other",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 808,
+     "evidence": "AuNPs can significantly absorb NIR light at 808 nm"
+    }
+   },
+   "post_synthesis_modification": "fluorescence-functionalized with Cy3"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "AuNPs synthesized as seeds, then grown using ascorbic acid and HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.5,
+     "concentration_mM": 20,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 mL of HAuCl4 (20 mg/mL) was added to the mixture and stirred vigorously for 30 min."
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.04,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "40 μL of ascorbic acid (10 mM) were added with stirring for 15 min to reduce Au3+ to Au nanoparticle."
+    },
+    {
+     "role": "stabilizer",
+     "name": "PVP",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 10,
+     "evidence": "10 mg of PVP were added to 9.8 mL ddH2O with stirring."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The mixture was stirred at room temperature for 6 h."
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "40 μL of ascorbic acid (10 mM) were added with stirring for 15 min to reduce Au3+ to Au nanoparticle."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 808,
+     "evidence": "AuNPs can significantly absorb NIR light at 808 nm"
+    }
+   },
+   "post_synthesis_modification": "core-shell structure (CS-CeM@Au)"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of AuNPs via sputter coating and seed-mediated growth. The Janus structure (J-CeM@Au) is formed by sputter coating, while the core-shell structure (CS-CeM@Au) is formed via seed-mediated growth. The AuNPs are used for photothermal therapy and ROS scavenging. The AuNPs are not loaded with drugs but are used for antibacterial and anti-inflammatory purposes.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

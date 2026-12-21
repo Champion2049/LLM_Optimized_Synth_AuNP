@@ -1,0 +1,46 @@
+{
+  "doi": "10.7150/thno.18832",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "HAuCl4 reduced in situ by Pluronic-PLL micelles forming gold shell",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.4, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "adding 400 μL of HAuCl4 (28 mmol)"},
+        {"role": "stabilizer", "name": "Pluronic-PLL micelles", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "to a solution of Pluronic-PLL micelles with a final concentration of 2 mg/mL"}
+      ],
+      "temperature_C": {"value": 37, "evidence": "the mixture was incubated for 1 h in a 37 °C water bath"},
+      "time_min": {"value": 60, "evidence": "the mixture was incubated for 1 h in a 37 °C water bath"},
+      "pH": null,
+      "product": {
+        "shape": "shell",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 83, "evidence": "with an average particle size diameter of 83 nm and 85 nm at 20 °C"},
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "HAuCl4 reduced in situ on paclitaxel-loaded Pluronic-PLL micelles",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "by the addition of 100 μL of HAuCl4 and incubation for 1 h in a 37 °C water bath"}
+      ],
+      "temperature_C": {"value": 37, "evidence": "by the addition of 100 μL of HAuCl4 and incubation for 1 h in a 37 °C water bath"},
+      "time_min": {"value": 60, "evidence": "by the addition of 100 μL of HAuCl4 and incubation for 1 h in a 37 °C water bath"},
+      "pH": null,
+      "product": {"shape": "shell", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "'28 mmol' HAuCl4 as written is probably 28 mM but is not stated as a concentration, so not filled. Pluronic-PLL 2 mg/mL has no field. TEM sizes (60 to 80 nm spherical Pluronic-PLL@Au) are ranges; 83 nm is a Zetasizer (DLS) value. S2 is PTX-loaded variant; no numeric loading/encapsulation values appear in the excerpt."
+}

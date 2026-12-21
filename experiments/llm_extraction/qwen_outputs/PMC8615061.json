@@ -1,0 +1,132 @@
+{
+ "doi": "10.3390/biomedicines9111516",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "reduction of chloroauric acid with trisodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "colloidal gold was prepared as HAuCl4 (100 mL, 0.01% [w/v])"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "rapid addition of 5 mL of trisodium citrate (1% [w/v])"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated to boiling"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "heated for 30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": null,
+     "evidence": "SEM image analysis further showed that the GNPs exist at 15 nm in size"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 23.21,
+     "evidence": "GNPs, gold nanogel, and curcumin- and piperine-loaded gold nanogels were found to exhibit a zeta (ζ) potential in the range of 23.21–29.67 mV"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PEGylation or coating with Lignin-g-P(NIPAM-co-DMAEMA) nanogel"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "self-assembly of Lignin-g-P(NIPAM-co-DMAEMA) with GNPs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "Lignin-g-P(NIPAM-co-DMAEMA)",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.5,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Colloidal gold (1 mL) solution was adjusted to pH 1 and mixed with a 100 mL of polymer concentration of 0.5% w/w"
+    }
+   ],
+   "temperature_C": {
+    "value": 95,
+    "evidence": "mixed with a 100 mL of polymer concentration of 0.5% w/w at 95 °C"
+   },
+   "time_min": null,
+   "pH": {
+    "value": 1,
+    "evidence": "Colloidal gold (1 mL) solution was adjusted to pH 1"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 180,
+     "sd": null,
+     "evidence": "it was examined that most of the nanogels in the system have a size of 180 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 201,
+     "evidence": "the curcumin-loaded nanogel, piperine-loaded nanogel, and curcumin–piperine-loaded nanogel had the average hydrodynamic diameter, recorded at 201 nm, 198 nm, and 206 nm, respectively"
+    },
+    "zeta_mV": {
+     "value": 23.21,
+     "evidence": "GNPs, gold nanogel, and curcumin- and piperine-loaded gold nanogels were found to exhibit a zeta (ζ) potential in the range of 23.21–29.67 mV"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "loaded with curcumin and/or piperine"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "curcumin",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 0.37,
+   "particle_size_nm": 201,
+   "surface_chemistry": "Lignin-g-P(NIPAM-co-DMAEMA) with PDMAEMA corona",
+   "evidence": "the curcumin- and piperine-loaded nanogel synthesized in this study showed curcumin concentrations on average 0.37 mg/mL"
+  },
+  {
+   "drug": "piperine",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 0.29,
+   "particle_size_nm": 198,
+   "surface_chemistry": "Lignin-g-P(NIPAM-co-DMAEMA) with PDMAEMA corona",
+   "evidence": "the maximum piperine content of the curcumin and piperine-loaded gold nanogel was 0.29 mg/mL"
+  }
+ ],
+ "notes": "The synthesis of the gold nanogel involves two steps: first, the Turkevich method for GNPs, then self-assembly with Lignin-g-P(NIPAM-co-DMAEMA). Drug loading is reported as concentration in mg/mL, not as a percentage of the nanogel mass. The hydrodynamic diameter is higher than the TEM-measured diameter due to the corona layer.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

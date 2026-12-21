@@ -1,0 +1,119 @@
+{
+ "doi": "10.3390/nano12060937",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "silver ion-assisted, seed-mediated method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "cetyl trimethylammonium bromide (CTAB)",
+     "volume_mL": 5,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of cetyl trimethylammonium bromide (CTAB) solution (0.2 M)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of HAuCl4 (0.0005 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 600,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "600 mL of NaBH4 (0.01 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "cetyl trimethylammonium bromide (CTAB)",
+     "volume_mL": 5,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "CTAB (5 mL, 0.2 M)"
+    },
+    {
+     "role": "shape_director",
+     "name": "silver nitrate",
+     "volume_mL": 150,
+     "concentration_mM": 4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "150 mL of silver nitrate solution (0.004 M)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of HAuCl4 (0.001 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 70,
+     "concentration_mM": 78.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "70 mL of ascorbic acid (0.0788 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "The combined solution was maintained at 30 °C for 40 min"
+   },
+   "time_min": {
+    "value": 40,
+    "evidence": "The combined solution was maintained at 30 °C for 40 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 12,
+     "sd": null,
+     "evidence": "The average length and diameter for the majority of the nanorods were determined to be around 36.00 nm and 12.00 nm, respectively"
+    },
+    "rod_length_nm": {
+     "value": 36,
+     "sd": null,
+     "evidence": "The average length and diameter for the majority of the nanorods were determined to be around 36.00 nm and 12.00 nm, respectively"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -47.18,
+     "evidence": "The zeta-potential average (n = 3) value for the prepared nanorods was −47.18 ± 4.26 mV"
+    },
+    "spr_nm": {
+     "value": 680,
+     "evidence": "longitudinal plasmon resonance at around 680 nm"
+    }
+   },
+   "post_synthesis_modification": "CTAB was taken out by washing the prepared nanorods repeatedly with a 1:1 mixture of deionized (DI) water and absolute ethanol, using centrifugation at 1000 rpm for 30 min each time. Finally, the solution was decanted, and the nanorods were redispersed with the DI + EtOH mixture via bath sonication"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper does not report any drug loading data.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

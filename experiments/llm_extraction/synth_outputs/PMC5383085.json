@@ -1,0 +1,76 @@
+{
+  "doi": "10.2147/ijn.s124442",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of boiling HAuCl4 giving seeds",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.25, "concentration_mM": 20, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "250 μL of 20 mM HAuCl4 was added to 9.75 mL of Milli-Q water"},
+        {"role": "solvent", "name": "Milli-Q water", "volume_mL": 9.75, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "250 μL of 20 mM HAuCl4 was added to 9.75 mL of Milli-Q water"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 0.5, "concentration_mM": 38.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.5 mL of a 38.8-mM trisodium citrate solution was added and boiled for 20 min"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "then was brought to boil under continuous stirring"},
+      "time_min": {"value": 20, "evidence": "0.5 mL of a 38.8-mM trisodium citrate solution was added and boiled for 20 min"},
+      "pH": null,
+      "product": {"shape": "sphere", "tem_diameter_nm": {"value": 15.2, "sd": 1.2, "evidence": "citrate-stabilized spherical gold seeds were made using a protocol adapted from Park and Park46 and had a mean diameter of 15.2±1.2 nm"}, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "seeds grown with HAuCl4 and ascorbic acid into AuNSs",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.2, "concentration_mM": 20, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "adding 200 μL of 20 mM HAuCl4 to 8.5 mL Milli-Q water under continuous stirring"},
+        {"role": "solvent", "name": "Milli-Q water", "volume_mL": 8.5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "adding 200 μL of 20 mM HAuCl4 to 8.5 mL Milli-Q water under continuous stirring"},
+        {"role": "seed", "name": "AuNS seeds", "volume_mL": 0.75, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Then, 750 μL of AuNS seeds were added"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 1.5, "concentration_mM": 5.3, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1.5 mL of a 5.3 mM ascorbic acid solution was added at 30 μL/min"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": "sphere", "tem_diameter_nm": {"value": 33.3, "sd": 3.8, "evidence": "particles with a mean diameter of 33.3±3.8 nm"}, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": {"value": -4.52, "evidence": "−4.52±0.66 mV, −7.55±0.73 mV and −14.88±0.66 mV for the AuNSs, AuNFs and AuNSTs, respectively"}, "spr_nm": {"value": 525, "evidence": "The spectrum maximum occurred at 525 nm"}},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "HEPES-mediated one-pot synthesis of gold nanostars",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.1, "concentration_mM": 20, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "adding 100 μL of 20 mM HAuCl4 to 4 mL of 100 mM HEPES buffer (pH 7.4) and 6 mL of Milli-Q water"},
+        {"role": "shape_director", "name": "HEPES buffer", "volume_mL": 4, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "adding 100 μL of 20 mM HAuCl4 to 4 mL of 100 mM HEPES buffer (pH 7.4) and 6 mL of Milli-Q water"},
+        {"role": "solvent", "name": "Milli-Q water", "volume_mL": 6, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "adding 100 μL of 20 mM HAuCl4 to 4 mL of 100 mM HEPES buffer (pH 7.4) and 6 mL of Milli-Q water"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 30, "evidence": "The solution was stirred for 30 min until a clear turquoise solution was obtained."},
+      "pH": {"value": 7.4, "evidence": "4 mL of 100 mM HEPES buffer (pH 7.4)"},
+      "product": {"shape": "star", "tem_diameter_nm": {"value": 26.0, "sd": 2.6, "evidence": "The mean diameter of the AuNSTs was 26.0±2.6 nm."}, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": {"value": -14.88, "evidence": "−4.52±0.66 mV, −7.55±0.73 mV and −14.88±0.66 mV for the AuNSs, AuNFs and AuNSTs, respectively"}, "spr_nm": {"value": 630, "evidence": "The UV–VIS spectrum shows two clear peaks, at 338 nm and 630 nm"}},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S4",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "seeds with HEPES and slow HAuCl4 addition at 4 °C giving gold nanoflowers",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "seed", "name": "AuNS seeds", "volume_mL": 0.5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "adding 500 μL of AuNS seeds, prepared as described earlier, to 2.5 mL of a 100 mM HEPES buffer (pH7.4) and 2.5 mL of Milli-Q water"},
+        {"role": "shape_director", "name": "HEPES buffer", "volume_mL": 2.5, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "adding 500 μL of AuNS seeds, prepared as described earlier, to 2.5 mL of a 100 mM HEPES buffer (pH7.4) and 2.5 mL of Milli-Q water"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 4.17, "concentration_mM": 1.9, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "4.17 mL of 1.9 mM HAuCl4 was added at 0.5 mL/min"}
+      ],
+      "temperature_C": {"value": 4, "evidence": "This solution was placed in an ice bath (~4°C)"},
+      "time_min": null,
+      "pH": {"value": 7.4, "evidence": "2.5 mL of a 100 mM HEPES buffer (pH7.4)"},
+      "product": {"shape": "other", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": {"value": -7.55, "evidence": "−4.52±0.66 mV, −7.55±0.73 mV and −14.88±0.66 mV for the AuNSs, AuNFs and AuNSTs, respectively"}, "spr_nm": {"value": 563, "evidence": "The peak at 563 nm is the surface plasmon resonance peak of the AuNFs."}},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Zeta potentials measured in DMEM cell culture medium. S2 stirring at least 30 min after addition (no fixed time). AuNF (S4) diameter not given in text. AuNST core diameter ~18 nm mentioned elsewhere, overall 26.0 nm recorded."
+}

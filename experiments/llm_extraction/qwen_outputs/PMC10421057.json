@@ -1,0 +1,93 @@
+{
+ "doi": "10.3390/nano13152160",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "USP (Ultrasound Spray Pyrolysis) synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AuNPs were synthesised from an aqueous solution of gold chloride (hydrogen tetrachloroaurate (III) trihydrate, HAuCl4, Glentham Life Sciences, Corsham, UK) with a concentration of 1.0 g/L."
+    },
+    {
+     "role": "reducer",
+     "name": "H2",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "where H2 was introduced as a reducing gas, which enabled the reduction of the gold salt into elemental gold."
+    },
+    {
+     "role": "stabilizer",
+     "name": "PVP",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 2.5,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "deionized water with 2.5 g/L polyvinylpyrrolidone (PVP, average M.W. 40,000, Sigma-Aldrich, China), in order to prevent agglomeration."
+    },
+    {
+     "role": "stabilizer",
+     "name": "trisodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Surface modification of PVP-stabilised AuNPs was conducted immediately after USP synthesis with the addition of 1 g/L of trisodium citrate (Merck KGaA, Darmstadt, Germany),"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sucrose",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "while 1 g/L of sucrose (Merck KGaA, Darmstadt, Germany) was added to improve the stability during freeze drying."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The aerosol was formed in the generator and transported with N2 carrier gas through the evaporation zone (T = 200 °C) into the reaction zones (both with T = 400 °C),"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 50,
+     "sd": 10,
+     "evidence": "The USP synthesis of gold (III) chloride at a Au concentration of 1 g/L in a precursor results in the formation of round AuNPs with a size of 50 nm ± 10 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -3.2,
+     "evidence": "Due to the use of PBS (pH 7.5), the subsequent zeta potential measurements were performed at a pH of 7.5, where the addition of PVP only influenced the potential slightly, with a shift from −2.4 mV to −3.2 mV."
+    },
+    "spr_nm": {
+     "value": 532,
+     "evidence": "We detected a shift in the peak maximum of the absorption spectrum, as can be seen in Figure 6, from 532 nm for the AuNP suspension to 540 nm for the AuNPs conjugated with SARS-CoV-2 spike protein fragments."
+    }
+   },
+   "post_synthesis_modification": "PVP coating, trisodium citrate modification, sucrose addition"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis route is USP (Ultrasound Spray Pyrolysis), which is not a standard route and is categorized as 'Other'. The particle size is derived from a summary statement in the conclusions. The zeta potential and SPR values are also derived from summary statements.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

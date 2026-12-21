@@ -1,0 +1,174 @@
+{
+ "doi": "10.3390/nano10061018",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "magnetite hydrosol synthesis from iron (II) and iron (III) chloride",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "other",
+     "name": "iron (II) chloride tetrahydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "magnetite hydrosol was prepared in ultrasonically assisted synthesis from iron (II) chloride tetrahydrate and iron (III) chloride hexahydrate"
+    },
+    {
+     "role": "other",
+     "name": "iron (III) chloride hexahydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "magnetite hydrosol was prepared in ultrasonically assisted synthesis from iron (II) chloride tetrahydrate and iron (III) chloride hexahydrate"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "ultrasonically assisted synthesis"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "overnight on an orbital shaker"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10,
+     "sd": null,
+     "evidence": "the mass fraction of magnetite nanoparticles with average particle size 10 nm in the resulting sol was 2 wt.%"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "sodium citrate coating, PEG coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "synthesis from chloroauric acid and sodium borohydride",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Gold nanoparticles with different sizes (GNPs-15 and GNPs-30 with an average diameter of 15 nm and 30 nm, correspondingly) were synthesized from chloroauric acid"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "and an ice-cooled solution of sodium borohydride, which were added to the CTAB solution under vigorous stirring on a magnetic stirrer"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "added to the CTAB solution under vigorous stirring on a magnetic stirrer"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "ice-cooled solution"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "treated in an ultrasonic bath for 1 h to stabilize the system"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "washed with deionized water to neutral pH"
+   },
+   "product": {
+    "shape": "other",
+    "tem_diameter_nm": {
+     "value": 30,
+     "sd": null,
+     "evidence": "The resulting GNPs have octahedral form and size of 30 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "synthesis from acetic acid and sodium silicate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "other",
+     "name": "acetic acid",
+     "volume_mL": 3,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Silica nanoparticles (SNPs) were prepared by mixing 3 mL of acetic acid with 50 mL of deionized water"
+    },
+    {
+     "role": "other",
+     "name": "sodium silicate",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 25,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "and the subsequent addition of 2 mL of 25% sodium silicate"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes multiple nanoparticle syntheses (magnetite, gold, and silica), but only the gold synthesis is relevant for gold nanoparticles. The gold synthesis is described as octahedral, but the shape field is set to 'other' since it is not a standard shape like sphere or rod. The magnetite and silica syntheses are not gold nanoparticle syntheses and are excluded.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,31 @@
+{
+  "doi": "10.3390/cancers16234007",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "HAuCl4 mixed with dicarboxylic PEG at room temperature; reducer not stated in the excerpt",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 20, "concentration_mM": 2, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "20 mL of chloroauric acid (HAuCl4) aqueous solution (2 mM)"},
+        {"role": "stabilizer", "name": "dicarboxylic PEG", "volume_mL": 0.25, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "was added to 0.25 mL of dicarboxylic PEG and mixed by magnetic stirring for 10 min at room temperature"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 4.6, "sd": 1.0, "evidence": "shows spheric gold nanoparticles, decorated by a layer of PEG with a nominal particle size of approximately 4.6 ± 1.0 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 520, "evidence": "a red shift of the plasmon peak from 520 nm (PEG-AuNPs)"}
+      },
+      "post_synthesis_modification": "PEG coating (later P3 peptide conjugation by electrostatic adsorption)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Only a fragment of the synthesis (HAuCl4 plus PEG mixing) is in the excerpt; reducer and later steps absent. AuNP-P3 (8.9 nm) is the peptide-conjugated particle and was not recorded as a separate synthesis."
+}

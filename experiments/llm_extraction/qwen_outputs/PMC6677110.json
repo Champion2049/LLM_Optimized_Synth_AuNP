@@ -1,0 +1,67 @@
+{
+ "doi": "10.1039/c9sc02301a",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "sodium citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AuNPs were prepared by sodium citrate reduction of HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AuNPs were prepared by sodium citrate reduction of HAuCl4"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13.0,
+     "sd": 2.0,
+     "evidence": "TEM images indicated particle sizes of 13 ± 2 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 524,
+     "evidence": "the extinction at 524 nm"
+    }
+   },
+   "post_synthesis_modification": "oligonucleotide grafting"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis is described as being prepared by sodium citrate reduction of HAuCl4, consistent with the Turkevich method. The particle size is reported as 13 ± 2 nm by TEM. The SPR is at 524 nm. Post-synthesis modification includes oligonucleotide grafting.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

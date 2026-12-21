@@ -1,0 +1,139 @@
+{
+ "doi": "10.1038/s41598-024-51695-3",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "AuNP seeds were grown into larger AuNPs using a seed-mediated growth method",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "An aliquot (0.6 mL) of 1 wt% gold salt solution was added to 30 mL of a preheated CTAB solution (100 mM, 0.036 g/mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "L-ascorbic acid",
+     "volume_mL": 0.6,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "L-ascorbic acid (0.6 mL of 100 mM) was then introduced to the mixture"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 30,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "An aliquot (0.6 mL) of 1 wt% gold salt solution was added to 30 mL of a preheated CTAB solution (100 mM, 0.036 g/mL)"
+    },
+    {
+     "role": "seed",
+     "name": "AuNP seed-PNIPAM particles",
+     "volume_mL": 0.025,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "After adding various amounts of the AuNP seed-PNIPAM particles (0.025–1.75 mL) to the several clear solutions"
+    }
+   ],
+   "temperature_C": {
+    "value": 32,
+    "evidence": "An aliquot (0.6 mL) of 1 wt% gold salt solution was added to 30 mL of a preheated CTAB solution (100 mM, 0.036 g/mL) over 32 °C"
+   },
+   "time_min": {
+    "value": 40,
+    "evidence": "the centrifuge tubes were placed under a solar-simulated light for 40 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 44,
+     "sd": null,
+     "evidence": "the final size of the incorporated AuNPs (from ~ 44 nm to ~ 87 nm in diameter shown in the TEM images)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 536,
+     "evidence": "the grown AuNPs possessed the following SPR peak positions: ~ 44 nm AuNPs at 536 nm"
+    }
+   },
+   "post_synthesis_modification": "PNIPAM"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "trisodium citrate was used as a reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 0.2,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of the PNIPAM solution was mixed with an aliquot of 1 wt% gold salt solution (0.2 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 1.0,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "After adding an aliquot of 1 wt% trisodium citrate (1.0 mL) to the mixture"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": "The mixture was stirred for at least 30 min to completely disperse gold ions across the PNIPAM particles"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "a solar-simulated light equipped with a continuous Xe arc lamp and air mass filter (provides ~ 100 mW/cm2, Newport Corporation) was illuminated for 3 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 4,
+     "sd": null,
+     "evidence": "The integrated sub-10 nm AuNPs (Fig. 2a) were used as seeds"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "the AuNP-seed PNIPAM particles displayed an almost identical absorption pattern except for the appearance of a detectable SPR peak at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "PNIPAM"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes a seed-mediated growth method where AuNP seeds are grown into larger AuNPs. The seed synthesis uses trisodium citrate as a reducing agent, and the growth step uses L-ascorbic acid. The sizes of the AuNPs were controlled by varying the amount of seed solution. The final AuNPs were integrated into PNIPAM particles. The SPR peaks and TEM diameters were reported for different sizes.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

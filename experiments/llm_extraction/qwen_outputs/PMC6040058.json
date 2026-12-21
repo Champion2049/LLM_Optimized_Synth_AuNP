@@ -1,0 +1,83 @@
+{
+ "doi": "10.1186/s12951-018-0383-9",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Other",
+   "route_reason": "synthesis described in previous works",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Gold(III) chloride hydrate (HAuCl4) and sodium citrate (C6H5Na3O7·2H2O) were purchased from Sinopharm group Co. Ld."
+    },
+    {
+     "role": "stabilizer",
+     "name": "l-PAV",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "for the modification of AuNPs with PAV, AuNPs were mixed with excess l-PAV or d-PAV or a mixture of l-PAV and d-PAV with equal quantities."
+    },
+    {
+     "role": "stabilizer",
+     "name": "d-PAV",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "for the modification of AuNPs with PAV, AuNPs were mixed with excess l-PAV or d-PAV or a mixture of l-PAV and d-PAV with equal quantities."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": null,
+     "evidence": "Characterization by transmission electron microscope (TEM) analysis showed that PAV-AuNPs were approximately spherical in shape and had an average-diameter of 15 nm (Fig. 1b), regardless of surface chirality."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 20,
+     "evidence": "The DLS results showed that l-PAV-AuNPs, d-PAV-AuNPs and l/d-PAV-AuNPs had a similar size of 20 nm (Fig. 1d)."
+    },
+    "zeta_mV": {
+     "value": -29,
+     "evidence": "The zeta potential consequence suggested that L-PAV-AuNPs, d-PAV-AuNPs and l/d-PAV-AuNPs had a similar negative surface charge in water (~ − 29 mV) (Table 1)."
+    },
+    "spr_nm": {
+     "value": 521,
+     "evidence": "The UV–Vis-NIR spectra exhibited that PAV-AuNPs had a surface plasmon resonance (SPR) peak of 521 nm (Fig. 1c)."
+    }
+   },
+   "post_synthesis_modification": "PAV coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of PAV-AuNPs is described as being based on previous works and not detailed in the current text. The characterization data (TEM, DLS, zeta potential, SPR) is reported for the final product.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

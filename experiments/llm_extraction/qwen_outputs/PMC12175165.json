@@ -1,0 +1,61 @@
+{
+ "doi": "10.1021/acsabm.5c00534",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "PEI is used as a stabilizer and reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 25.0,
+     "concentration_mM": 1.4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.90 mL of 1.0% w/v PEI solution (approximately pH 7.0) was introduced to 25.0 mL of 1.40 mM HAuCl4."
+    },
+    {
+     "role": "reducer",
+     "name": "PEI",
+     "volume_mL": 0.9,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.0,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.90 mL of 1.0% w/v PEI solution (approximately pH 7.0) was introduced to 25.0 mL of 1.40 mM HAuCl4."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirred at 800 rpm under dark conditions at room temperature (∼25 °C) for 16 h."
+   },
+   "time_min": {
+    "value": 960,
+    "evidence": "stirred at 800 rpm under dark conditions at room temperature (∼25 °C) for 16 h."
+   },
+   "pH": {
+    "value": 7.0,
+    "evidence": "approximately pH 7.0"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13.42,
+     "sd": 6.16,
+     "evidence": "The average diameter of spherical PEI-AuNPs used for this study is 13.42 ± 6.16 nm (TEM, Figure S2a-c)."
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PEI coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of PEI-AuNPs is described in detail. The PEI acts as both a stabilizer and a reducing agent. The resulting nanoparticles are spherical with an average diameter of 13.42 nm. The paper also describes the preparation of a nanocomposite with GO and 2D MoWS2, but this is not a separate synthesis of gold nanoparticles.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

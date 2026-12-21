@@ -1,0 +1,96 @@
+{
+ "doi": "10.3389/fmicb.2022.813511",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Biosynthesis by vascular cells",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2,
+     "concentration_mM": 1.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of a 10 mM PBS solution containing 1.5 mM HAuCl4 and 1% v/v FBS with 1 mM CaCl2 and MgSO4 was then added to each cell line."
+    },
+    {
+     "role": "solvent",
+     "name": "PBS",
+     "volume_mL": 2,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of a 10 mM PBS solution containing 1.5 mM HAuCl4 and 1% v/v FBS with 1 mM CaCl2 and MgSO4 was then added to each cell line."
+    },
+    {
+     "role": "other",
+     "name": "FBS",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of a 10 mM PBS solution containing 1.5 mM HAuCl4 and 1% v/v FBS with 1 mM CaCl2 and MgSO4 was then added to each cell line."
+    },
+    {
+     "role": "other",
+     "name": "CaCl2",
+     "volume_mL": null,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of a 10 mM PBS solution containing 1.5 mM HAuCl4 and 1% v/v FBS with 1 mM CaCl2 and MgSO4 was then added to each cell line."
+    },
+    {
+     "role": "other",
+     "name": "MgSO4",
+     "volume_mL": null,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of a 10 mM PBS solution containing 1.5 mM HAuCl4 and 1% v/v FBS with 1 mM CaCl2 and MgSO4 was then added to each cell line."
+    }
+   ],
+   "temperature_C": {
+    "value": 37,
+    "evidence": "Cells were incubated for 48 h at 37°C and 5% CO2."
+   },
+   "time_min": {
+    "value": 2880,
+    "evidence": "Cells were incubated for 48 h at 37°C and 5% CO2."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 23,
+     "sd": null,
+     "evidence": "TEM imaging of AuNPs produced by BAECs and BASMCS show they are spherical with mean diameters of ∼23 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 74,
+     "evidence": "Dynamic light scattering (DLS) analysis revealed that AuNPs have a larger hydrodynamic size than the core particle size, as determined by TEM analysis (∼74 nm)."
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 530,
+     "evidence": "AuNPs produced by BAECs and BASMCs shows a strong SPR peak at 530 nm, which is characteristic of AuNPs of ∼30 nm in diameter (Agarwal et al., 2015)."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis is a biosynthesis process using vascular cells (BAECs and BASMCs) to reduce HAuCl4. The particle size distribution is broad (5-60 nm), and the hydrodynamic size is larger than the TEM-measured size due to protein capping. The optimal HAuCl4 concentration was determined to be 1.5 mM, as higher concentrations led to reduced SPR peak height due to cytotoxicity.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

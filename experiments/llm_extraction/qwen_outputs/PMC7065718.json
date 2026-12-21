@@ -1,0 +1,129 @@
+{
+ "doi": "10.2147/ijn.s240551",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction in boiling HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 mL boiling chloroauric acid (HAuCl4) solution (10−2% by weight)"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 0.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 mL trisodium citrate (1% by weight) solution"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "boiling chloroauric acid (HAuCl4) solution"
+   },
+   "time_min": {
+    "value": 5.83,
+    "evidence": "Boiling was conducted for 25 s, and the mixture was light blue. The solution suddenly turned from blue to bright red after approximately 70 s, indicating the formation of monodisperse spherical particles. Boiling was then continued for an additional 5 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13,
+     "sd": null,
+     "evidence": "AuNPs (13 nm) were synthesized based on published methods"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 20,
+     "evidence": "a hydrodynamic diameter of approximately 20 nm (as determined by DLS)"
+    },
+    "zeta_mV": {
+     "value": -18.6,
+     "evidence": "a negative surface charge of −18.6 ± 1.5 mV"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "a characteristic surface plasmon resonance peak of 520 nm"
+    }
+   },
+   "post_synthesis_modification": "mPEG-d-PEI coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "covalent modification with mPEG-d-PEI",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "mPEG-d-PEI",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "mPEG-d-PEI (3.4-kDa PEG and 25-kDa PEI; Ruixi Biological Technology Co., Ltd, Xi’an, China)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 0.5,
+    "evidence": "the AuNPs were modified by the mPEG-d-PEI for 30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13,
+     "sd": null,
+     "evidence": "Au@PP still exhibited a typical spherical morphology based on TEM images"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 30,
+     "evidence": "The hydrodynamic diameter of Au@PP was approximately 30 nm"
+    },
+    "zeta_mV": {
+     "value": 7.5,
+     "evidence": "the surface charge was reversed from a negative charge to 7.5 ± 0.4 mV"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "a characteristic UV absorption peak at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "PEGylation with mPEG-d-PEI"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "poly(I:C)",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_efficiency_pct",
+   "definition_given": null,
+   "value": 100,
+   "particle_size_nm": 20,
+   "surface_chemistry": "mPEG-d-PEI, then poly(I:C) via electrostatic interaction",
+   "evidence": "almost all poly(I:C) combined with Au@PP to form Au@PP/poly(I:C) complexes"
+  }
+ ],
+ "notes": "Au@PP/poly(I:C) complex has a hydrodynamic diameter of 20 nm, same as Au@PP. Surface charge changes from positive to negative due to poly(I:C).",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

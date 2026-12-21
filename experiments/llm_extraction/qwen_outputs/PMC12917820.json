@@ -1,0 +1,183 @@
+{
+ "doi": "10.1021/acsomega.5c10824",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "miniemulsion-solvent evaporation method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "polymer",
+     "name": "PLGA",
+     "volume_mL": 2.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 50,
+     "evidence": "50 mg of PLGA in 2.5 mL of chloroform"
+    },
+    {
+     "role": "surfactant",
+     "name": "PVA",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 75,
+     "evidence": "75 mg of poly(vinyl alcohol) (PVA) in 10 mL of Milli-Q water"
+    },
+    {
+     "role": "solvent",
+     "name": "chloroform",
+     "volume_mL": 2.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 mg of PLGA in 2.5 mL of chloroform"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "ambient temperature (25 °C)"
+   },
+   "time_min": {
+    "value": 1740,
+    "evidence": "stirring the emulsion at 300 rpm for 16 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 174,
+     "sd": 17,
+     "evidence": "dry-state diameters of 174 ± 17 nm (PLGA NP)"
+    },
+    "hydrodynamic_nm": {
+     "value": 220,
+     "evidence": "hydrodynamic diameter of the nanoparticles was determined as 220 nm"
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth technique",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 0.01,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.01 M hydrogen tetrachloroaurate (HAuCl4·3H2O)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": 0.01,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.01 M ice-cold sodium borohydride (NaBH4)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.1 M cetyltrimethylammonium bromide (CTAB)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 0.01,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.01 M HAuCl4 was combined with 0.1 M CTAB"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": null,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.1 M silver nitrate (AgNO3)"
+    },
+    {
+     "role": "reducer",
+     "name": "Ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.1 M L-(+)-Ascorbic acid"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "incubated at 30 °C in a water bath"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "maintained for 3 h in a 30 °C water bath"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 117,
+     "sd": 3,
+     "evidence": "dry-state diameters of 117 ± 3 nm (PLGA–Au NP)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 34.8,
+     "evidence": "CTAB-AuNRs (+34.8 ± 2.2 mV)"
+    },
+    "spr_nm": {
+     "value": 808,
+     "evidence": "808 nm wavelength was selected for its strong absorption by AuNRs"
+    }
+   },
+   "post_synthesis_modification": "CTAB coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 48,
+   "particle_size_nm": 241,
+   "surface_chemistry": "PLGA matrix",
+   "evidence": "total amount of encapsulated pure gold in PLGA-Au-DOX was 0.66 mg with an encapsulation efficiency of 48% relative to the initial 1.37 mg pure gold introduced"
+  }
+ ],
+ "notes": "The paper describes the synthesis of PLGA nanoparticles and AuNRs, and their encapsulation into PLGA. The AuNRs are synthesized using a seed-mediated growth method. The drug loading of doxorubicin is reported with an encapsulation efficiency of 48%. The PLGA nanoparticles have a hydrodynamic diameter of 220 nm and the AuNRs have a dry-state diameter of 117 nm. The AuNRs are CTAB-coated and show a zeta potential of +34.8 mV. The drug loading is reported in the context of PLGA-Au-DOX nanoparticles.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

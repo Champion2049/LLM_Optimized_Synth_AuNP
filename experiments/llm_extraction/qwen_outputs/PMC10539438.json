@@ -1,0 +1,79 @@
+{
+ "doi": "10.1186/s12645-023-00228-0",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1.18,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.18 mL of 1% tetrachloroauric acid (HAuCl4) solution"
+    },
+    {
+     "role": "reducer",
+     "name": "tribasic sodium citrate",
+     "volume_mL": 1.2,
+     "concentration_pct_wv": 5,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.2 mL of 5% tribasic sodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "The solution was then left to boil for another 5 min while being stirred."
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "The solution was then left to boil for another 5 min while being stirred."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 11.32,
+     "sd": 2.1,
+     "evidence": "the core diameter was ~ 11.32 nm ± 2.1 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 16.9,
+     "evidence": "The citrate-capped GNPs had a hydrodynamic diameter of 16.9 ± 0.4 nm"
+    },
+    "zeta_mV": {
+     "value": -39.2,
+     "evidence": "The measured zeta potential of the citrate-stabilized GNPs was −39.2 ± 2.8 mV"
+    },
+    "spr_nm": {
+     "value": 519,
+     "evidence": "UV–Vis spectra peaks red shifted from 519 to 521 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "docetaxel",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 29.2,
+   "surface_chemistry": "PEG-thiol, then RGD peptide via thiol bond",
+   "evidence": "The GNPs used in this study were functionalized using polyethylene glycol thiol (PEG), MW of 2000 Da, and a peptide containing the integrin-binding domain RGD (CKKKKKKGGRGDMFG), MW of 1600 Da."
+  }
+ ],
+ "notes": "The PEG and RGD functionalization steps are considered post-synthesis modifications. The hydrodynamic diameter increased to 29.2 nm after RGD conjugation. The zeta potential increased to -1.1 mV after PEG and RGD conjugation. The UV-Vis peak redshifted to 521 nm after functionalization. The drug loading data is not quantified in the paper.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

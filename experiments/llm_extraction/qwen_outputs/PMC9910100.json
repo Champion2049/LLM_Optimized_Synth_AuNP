@@ -1,0 +1,59 @@
+{
+ "doi": "10.1021/acsomega.2c08055",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Electrodeposition using CV technique",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.04,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A HAuCl4 solution containing 0.04% (w/v) gold(III) chloride, used for coating the AuNPs on the GCE surface, was prepared in distilled water."
+    },
+    {
+     "role": "solvent",
+     "name": "H2SO4",
+     "volume_mL": 2.5,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The GCE surface was coated with AuNPs by electrodeposition using 0.04% (w/v) HAuCl4 (2.5 mL) + 0.1 mol/L H2SO4 (2.5 mL) solutions."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The GCE surface was coated with AuNPs by electrodeposition using 0.04% (w/v) HAuCl4 (2.5 mL) + 0.1 mol/L H2SO4 (2.5 mL) solutions."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "30 cycles of the coating were performed with the CV technique at a scan rate of 50 mV/s in the range (−0.4 to +0.4 V)."
+   },
+   "pH": {
+    "value": null,
+    "evidence": "The GCE surface was coated with AuNPs by electrodeposition using 0.04% (w/v) HAuCl4 (2.5 mL) + 0.1 mol/L H2SO4 (2.5 mL) solutions."
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "MWCNT-Nafion coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves electrodeposition of AuNPs on a GCE surface using HAuCl4 and H2SO4. The MWCNT-Nafion is applied as a post-synthesis modification. No size measurements or zeta potential are reported for the AuNPs.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

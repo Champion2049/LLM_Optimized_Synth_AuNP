@@ -1,0 +1,17 @@
+{"doi":"10.1364/oe.18.008867","syntheses":[
+{"id":"S1","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB/HAuCl4 seed reduced with ice-cold NaBH4","uses_seed_from":null,"reagents":[
+{"role":"surfactant","name":"CTAB","volume_mL":5,"concentration_mM":200,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"5 mL of CTAB(aq) solution (0.20 M)"},
+{"role":"gold","name":"HAuCl4","volume_mL":5,"concentration_mM":0.5,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"5 mL of HAuCl4(aq) solution (0.5 mM)"},
+{"role":"reducer","name":"NaBH4","volume_mL":0.6,"concentration_mM":10,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"0.60 mL of ice-cold NaBH4(aq) solution (0.01 M)"}],
+"temperature_C":{"value":25,"evidence":"vigorously stirred for 2 min at 25°C"},"time_min":{"value":2,"evidence":"vigorously stirred for 2 min at 25°C"},"pH":null,
+"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},"post_synthesis_modification":null},
+{"id":"S2","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB, AgNO3, ascorbic acid growth solution seeded","uses_seed_from":"S1","reagents":[
+{"role":"surfactant","name":"CTAB","volume_mL":5,"concentration_mM":200,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"5 mL of CTAB(aq) (0.20 M) solution"},
+{"role":"shape_director","name":"AgNO3","volume_mL":null,"concentration_mM":4,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"0.15–0.2 mL AgNO3(aq) (4 mM)"},
+{"role":"gold","name":"HAuCl4","volume_mL":5,"concentration_mM":1,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"5 mL of HAuCl4(aq) (1 mM)"},
+{"role":"reducer","name":"ascorbic acid","volume_mL":0.07,"concentration_mM":78.8,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"70 μL of ascorbic acid (0.0788 M)"},
+{"role":"seed","name":"seed solution","volume_mL":0.012,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"12 μL of the seed solution"}],
+"temperature_C":null,"time_min":{"value":720,"evidence":"aged for another 12 hours at 27–30 °C"},"pH":null,
+"product":{"shape":"rod","tem_diameter_nm":null,"rod_length_nm":{"value":34,"sd":null,"evidence":"nanorod length of 34 nm and a diameter of 9 nm"},"rod_width_nm":{"value":9,"sd":null,"evidence":"nanorod length of 34 nm and a diameter of 9 nm"},"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":"Ligand exchange with mPEG-thiol, then Stober silica shell of 6-20 nm"}],
+"drug_loading":[],"notes":"Growth temperature 27-30 C (range, left null); AgNO3 volume is a range 0.15-0.2 mL. Rod 34 x 9 nm is the size said to be very close to the experimental TEM size, taken from the simulation sentence."}

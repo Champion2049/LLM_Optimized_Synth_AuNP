@@ -1,0 +1,61 @@
+{
+ "doi": "10.1007/s00604-026-08100-9",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "Classic Turkevich synthesis method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_mM": 1.0,
+     "evidence": "50 mL of a 1 mM HAuCl₄ solution was prepared"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 5,
+     "concentration_mM": 38.8,
+     "evidence": "5 mL of a 38.8 mM sodium citrate solution was added"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "brought to a boil with minimal stirring"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "the mixture was boiled for 15 min"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 14,
+     "sd": 3,
+     "evidence": "TEM revealed the formation of quasi-spherical nanoparticles with an average core diameter of 14 ± 3 nm"
+    },
+    "spr_nm": {
+     "value": 521,
+     "evidence": "UV–vis spectroscopy displayed a well-defined surface plasmon resonance band centered at 521 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 36,
+     "evidence": "DLS measurements yielded a larger hydrodynamic diameter of 36 ± 1 nm"
+    },
+    "zeta_mV": {
+     "value": -39,
+     "evidence": "The ζ-potential of the pristine AuNPs was − 39 ± 3 mV"
+    }
+   },
+   "post_synthesis_modification": "citrate-stabilized"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis was used to modify the working electrode of ePADs. The AuNPs were drop-cast onto the electrode surface. The paper also mentions characterization methods (TEM, UV-vis, DLS) and the use of AuNPs for anchoring thiolated aptamers.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,121 @@
+{
+ "doi": "10.1098/rsos.201266",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 3.0,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "To a 3.0 ml of 1 mM Au(III) solution, 1.6 ml (optimized value obtained) of the 0.1% green tea extract was added"
+    },
+    {
+     "role": "reducer",
+     "name": "green tea extract",
+     "volume_mL": 1.6,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.6 ml (optimized value obtained) of the 0.1% green tea extract was added"
+    }
+   ],
+   "temperature_C": {
+    "value": 40,
+    "evidence": "To a 3.0 ml of 1 mM Au(III) solution, 1.6 ml (optimized value obtained) of the 0.1% green tea extract was added and stirred vigorously (800 r.p.m.) at 40°C."
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "At the end of 15 min the obtained red wine colour solution was centrifuged"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 18,
+     "sd": 3.5,
+     "evidence": "Particle sizes of GtAu NPs and OpAu NPs range from 18 ± 3.5 nm to 11.88 ± 6.77 nm, respectively."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 527,
+     "evidence": "the presence of the characteristic plasmon resonance band [56,57] centred at λmax of 527 nm for the GtAu NPs"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2.0,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.0 ml was added in to 2.0 ml of Au (III) solution kept at 40°C."
+    },
+    {
+     "role": "reducer",
+     "name": "orange peel extract",
+     "volume_mL": 1.0,
+     "concentration_mM": null,
+     "concentration_pct_wv": 10,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10% (w/v) orange peel extract"
+    }
+   ],
+   "temperature_C": {
+    "value": 40,
+    "evidence": "1.0 ml was added in to 2.0 ml of Au (III) solution kept at 40°C."
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "the stirring was continued at 1100 r.p.m. for 15 min."
+   },
+   "pH": {
+    "value": 7,
+    "evidence": "the pH was adjusted to 7."
+   },
+   "product": {
+    "shape": "other",
+    "tem_diameter_nm": {
+     "value": 11.88,
+     "sd": 6.77,
+     "evidence": "Particle sizes of GtAu NPs and OpAu NPs range from 18 ± 3.5 nm to 11.88 ± 6.77 nm, respectively."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 529,
+     "evidence": "the presence of the characteristic plasmon resonance band [56,57] centred at λmax of 529 nm for the OpAu NPs"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes two syntheses of Au NPs using green tea extract and orange peel extract. The TEM diameters are reported with standard deviations. The shape of OpAu NPs is described as possibly star or ellipsoidal due to clustering. The SPR peaks are reported for both syntheses. The paper also mentions Au NPs incorporated into electrospun nanofibres, but no drug loading data is provided.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

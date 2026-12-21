@@ -1,0 +1,179 @@
+{
+ "doi": "10.3390/ijms24044122",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "HAuCl4.4H2O solution reduced and stabilized by NaCt",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4.4H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "using a HAuCl4.4H2O solution reduced and stabilized by NaCt"
+    },
+    {
+     "role": "reducer",
+     "name": "NaCt",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "using a HAuCl4.4H2O solution reduced and stabilized by NaCt"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 48.2,
+     "sd": 12.8,
+     "evidence": "According to TEM analysis, the diameters for AuNPsp-PEG, AuNPst-PEG, and AuNPr-PEG were 48.20 ± 12.8 nm, 77.72 ± 16.05 nm and 36.10 ± 3.96 nm × 1.41 ± 1.48 nm (length × width), respectively."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 146.73,
+     "evidence": "DLS analysis was used to determine the diameters of AuNPsp-PEG, AuNPst-PEG, and AuNPr-PEG, which were 146.73 ± 4.24 nm, 109.61 ± 1.27 nm, and 54.58 ± 0.34 nm × 8.47 ± 0.22 nm (length × width), respectively."
+    },
+    "zeta_mV": {
+     "value": -5.7,
+     "evidence": "The zeta potentials were −5.7 ± 7.6 mV, 33.1 ± 12.0 mV and 11.0 ± 18.9 mV, respectively, for AuNPsp-PEG, AuNPst-PEG, and AuNPr-PEG (Figure 1J–L and Table 1)."
+    },
+    "spr_nm": {
+     "value": 533.2,
+     "evidence": "After linking AuNPs with PEG, the samples of AuNPs were characterized using a UV-visible spectrum, revealing characteristic surface plasmon resonance (SPR) absorption bands at approximately 533.2 nm, 909.8 nm, and 741.9 × 512.1 nm for AuNPsp-PEG, AuNPst-PEG, and AuNPr-PEG, respectively (Figure 1A–F)."
+    }
+   },
+   "post_synthesis_modification": "PEGylation"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "growing a seed solution with AgNO3 and L-ascorbic acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4.4H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AuNPst were obtained according to the protocol reported by Tian et al. using a principle of growing a seed solution with AgNO3 and L-ascorbic acid"
+    },
+    {
+     "role": "reducer",
+     "name": "L-ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AuNPst were obtained according to the protocol reported by Tian et al. using a principle of growing a seed solution with AgNO3 and L-ascorbic acid"
+    },
+    {
+     "role": "other",
+     "name": "AgNO3",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AuNPst were obtained according to the protocol reported by Tian et al. using a principle of growing a seed solution with AgNO3 and L-ascorbic acid"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 77.72,
+     "sd": 16.05,
+     "evidence": "According to TEM analysis, the diameters for AuNPsp-PEG, AuNPst-PEG, and AuNPr-PEG were 48.20 ± 12.8 nm, 77.72 ± 16.05 nm and 36.10 ± 3.96 nm × 1.41 ± 1.48 nm (length × width), respectively."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 109.61,
+     "evidence": "DLS analysis was used to determine the diameters of AuNPsp-PEG, AuNPst-PEG, and AuNPr-PEG, which were 146.73 ± 4.24 nm, 109.61 ± 1.27 nm, and 54.58 ± 0.34 nm × 8.47 ± 0.22 nm (length × width), respectively."
+    },
+    "zeta_mV": {
+     "value": 33.1,
+     "evidence": "The zeta potentials were −5.7 ± 7.6 mV, 33.1 ± 12.0 mV and 11.0 ± 18.9 mV, respectively, for AuNPsp-PEG, AuNPst-PEG, and AuNPr-PEG (Figure 1J–L and Table 1)."
+    },
+    "spr_nm": {
+     "value": 909.8,
+     "evidence": "After linking AuNPs with PEG, the samples of AuNPs were characterized using a UV-visible spectrum, revealing characteristic surface plasmon resonance (SPR) absorption bands at approximately 533.2 nm, 909.8 nm, and 741.9 × 512.1 nm for AuNPsp-PEG, AuNPst-PEG, and AuNPr-PEG, respectively (Figure 1A–F)."
+    }
+   },
+   "post_synthesis_modification": "PEGylation"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed growth solution based on the work of Scarabelli et al.",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4.4H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Similarly, AuNPr were produced using a seed growth solution based on the work of Scarabelli et al."
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 36.1,
+     "sd": 3.96,
+     "evidence": "According to TEM analysis, the diameters for AuNPsp-PEG, AuNPst-PEG, and AuNPr-PEG were 48.20 ± 12.8 nm, 77.72 ± 16.05 nm and 36.10 ± 3.96 nm × 1.41 ± 1.48 nm (length × width), respectively."
+    },
+    "rod_length_nm": {
+     "value": 36.1,
+     "evidence": "According to TEM analysis, the diameters for AuNPsp-PEG, AuNPst-PEG, and AuNPr-PEG were 48.20 ± 12.8 nm, 77.72 ± 16.05 nm and 36.10 ± 3.96 nm × 1.41 ± 1.48 nm (length × width), respectively."
+    },
+    "rod_width_nm": {
+     "value": 1.41,
+     "evidence": "According to TEM analysis, the diameters for AuNPsp-PEG, AuNPst-PEG, and AuNPr-PEG were 48.20 ± 12.8 nm, 77.72 ± 16.05 nm and 36.10 ± 3.96 nm × 1.41 ± 1.48 nm (length × width), respectively."
+    },
+    "hydrodynamic_nm": {
+     "value": 54.58,
+     "evidence": "DLS analysis was used to determine the diameters of AuNPsp-PEG, AuNPst-PEG, and AuNPr-PEG, which were 146.73 ± 4.24 nm, 109.61 ± 1.27 nm, and 54.58 ± 0.34 nm × 8.47 ± 0.22 nm (length × width), respectively."
+    },
+    "zeta_mV": {
+     "value": 11.0,
+     "evidence": "The zeta potentials were −5.7 ± 7.6 mV, 33.1 ± 12.0 mV and 11.0 ± 18.9 mV, respectively, for AuNPsp-PEG, AuNPst-PEG, and AuNPr-PEG (Figure 1J–L and Table 1)."
+    },
+    "spr_nm": {
+     "value": 741.9,
+     "evidence": "After linking AuNPs with PEG, the samples of AuNPs were characterized using a UV-visible spectrum, revealing characteristic surface plasmon resonance (SPR) absorption bands at approximately 533.2 nm, 909.8 nm, and 741.9 × 512.1 nm for AuNPsp-PEG, AuNPst-PEG, and AuNPr-PEG, respectively (Figure 1A–F)."
+    }
+   },
+   "post_synthesis_modification": "PEGylation"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper mentions AuNPsp (~12 nm), AuNPsp (~20 nm), and AuNPr-PEG (16.7 nm × 43.8 nm) in the context of cellular uptake and ROS production, but these are not synthesized in the described methods. The sizes of AuNPsp-PEG, AuNPst-PEG, and AuNPr-PEG are reported after PEGylation. The PEGylation process is described as adding SH-PEG-NH2 to the AuNPs solution and stirring for 24 h.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

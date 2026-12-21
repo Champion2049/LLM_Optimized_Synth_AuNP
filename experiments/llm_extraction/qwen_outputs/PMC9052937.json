@@ -1,0 +1,106 @@
+{
+ "doi": "10.1039/d0ra01783c",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of HAuCl4 under boiling",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "aqueous HAuCl4 (100 mL; 1 mM) solution was heated to reflux in an oil bath under vigorous stirring"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 10,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL tri-sodium citrate solution (38.8 mM) was added"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "aqueous HAuCl4 (100 mL; 1 mM) solution was heated to reflux in an oil bath under vigorous stirring"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "the solution was kept boiling for 20 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13,
+     "sd": null,
+     "evidence": "the TEM image indicates that the AuNPs are spherical and uniformly dispersed, and the average diameter was about 13 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "apt15 conjugation"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "aptamer conjugation to AuNPs via TCEP reduction",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "reducer",
+     "name": "TCEP",
+     "volume_mL": null,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mM TCEP were mixed and incubated at room temperature for 1 h to reduce the disulfide bond"
+    },
+    {
+     "role": "stabilizer",
+     "name": "apt15",
+     "volume_mL": null,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 μM apt15 and 10 mM TCEP were mixed and incubated at room temperature for 1 h to reduce the disulfide bond"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 960,
+    "evidence": "AuNPs (2.5 nM) was added and shaken gently for 16 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "TAPA conjugation"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of TAPA is described in the ESI but not in the main text. The apt15–AuNPs–TAPA complex is used for thrombin detection, but no drug loading is reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

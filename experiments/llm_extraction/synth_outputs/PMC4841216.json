@@ -1,0 +1,58 @@
+{
+  "doi": "10.1039/c4nr07481e",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "ascorbic acid reduction of HAuCl4-CTAB onto Pt nanodendrite seeds forming Pt-Au dimers",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.0352, "concentration_mM": 143, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "35.2 μL of 0.143 M HAuCl4 in water is added to 20 mL of an aqueous solution of 15 mM CTAB"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 20, "concentration_mM": 15, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "35.2 μL of 0.143 M HAuCl4 in water is added to 20 mL of an aqueous solution of 15 mM CTAB"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.1, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "followed by addition of 100 μL of 0.1 M ascorbic acid in water"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 5, "evidence": "After 5 min of reaction at room temperature"},
+      "pH": null,
+      "product": {
+        "shape": "other",
+        "tem_diameter_nm": {"value": 20, "sd": null, "evidence": "with an average Au particle size of ∼20 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": {"value": 50, "evidence": "high positive ζ-potential (+50 mV)"},
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "ascorbic acid reduction of HAuCl4 with KBr and PVP onto Pt nanodendrites giving core-satellite structures",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.01, "concentration_mM": 143, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 μL of an aqueous solution of 0.143 M HAuCl4 is quickly added"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.262, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "262 μL of ascorbic acid (0.1 M in water)"},
+        {"role": "other", "name": "KBr", "volume_mL": 0.03, "concentration_mM": 6.72, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "30 μL of 6.72 mM KBr (in water)"},
+        {"role": "stabilizer", "name": "PVP", "volume_mL": 0.18, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "180 μL of 0.1 M PVP (in water"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 2, "evidence": "The reaction is then maintained under stirring for 2 min"},
+      "pH": null,
+      "product": {
+        "shape": "cluster",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": {"value": -35, "evidence": "negative ζ-potential (ca. –35 mV)"},
+        "spr_nm": {"value": 580, "evidence": "centered at ∼580 nm"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Seeds are Pt nanodendrites (not gold), so no uses_seed_from link. Sizes in S2 refer to whole Pt@Au particles (47, 57, 61 nm) with Au satellite sizes (13, 17.5, 20 nm) for different Pt amounts; the amounts of Pt per sample are not given, so no tem size recorded. Room temperature for both syntheses is not a numeric value."
+}

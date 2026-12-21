@@ -1,0 +1,132 @@
+{
+ "doi": "10.1016/j.heliyon.2021.e07392",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of HAuCl4 under reflux",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4.3H2O",
+     "volume_mL": 50,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.05,
+     "mass_mg": null,
+     "evidence": "50 μmol of HAuCl4.3H2O were added"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 5,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.194,
+     "mass_mg": null,
+     "evidence": "5 mL of 38.8 mM sodium citrate solution was quickly added"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "heated to reflux"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "boiling and agitation are maintained for additional 15 min"
+   },
+   "pH": {
+    "value": 5.4,
+    "evidence": "in agreement with the ionic state of adsorbed citrate molecules at pH 5.4"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13,
+     "sd": 4,
+     "evidence": "mean diameter of 13 ± 4 nm (n = 510)"
+    },
+    "hydrodynamic_nm": {
+     "value": 16,
+     "evidence": "main population with dh of 16 ± 2 nm"
+    },
+    "zeta_mV": {
+     "value": -36,
+     "evidence": "ζ-potential of -36 ± 7 mV (n = 6)"
+    },
+    "spr_nm": {
+     "value": 522,
+     "evidence": "UV/VIS extinction spectra displays a LSPR band maximum at 522 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "ligand exchange from citrate to MUA",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "AuNP-cit",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of the as-synthesized AuNP-cit (10 nM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "MUA",
+     "volume_mL": 0.02,
+     "concentration_mM": 500,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.01,
+     "mass_mg": null,
+     "evidence": "20 μL of 500 mM MUA solution was added"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "incubated at room temperature for 24 h"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "incubated at room temperature for 24 h"
+   },
+   "pH": {
+    "value": 5.6,
+    "evidence": "pH of the solution after the reaction remained around a value of 5.6"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13,
+     "evidence": "AuNP-cit of 13 nm if carefully done"
+    },
+    "hydrodynamic_nm": {
+     "value": 27,
+     "evidence": "average hydrodynamic diameters of 27 ± 2 nm (number)"
+    },
+    "zeta_mV": {
+     "value": -23,
+     "evidence": "measured ζ-potential of -23 ± 3 mV (n = 6)"
+    },
+    "spr_nm": {
+     "value": 525,
+     "evidence": "red shift in the LSPR band from 522 to 525 nm"
+    }
+   },
+   "post_synthesis_modification": "MUA coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "AuNP-MUA synthesis is a post-synthesis modification of AuNP-cit. The AuNP-cit synthesis is based on the Turkevich method. The AuNP-MUA synthesis involves ligand exchange from citrate to MUA. The AuNP-cit has a mean diameter of 13 ± 4 nm by TEM and 16 ± 2 nm by DLS. The AuNP-MUA has a mean diameter of 27 ± 2 nm by DLS. The LSPR band of AuNP-cit is at 522 nm and shifts to 525 nm for AuNP-MUA. The zeta potential of AuNP-cit is -36 ± 7 mV and -23 ± 3 mV for AuNP-MUA. The pH of the AuNP-cit solution is 5.4 and 5.6 for AuNP-MUA.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

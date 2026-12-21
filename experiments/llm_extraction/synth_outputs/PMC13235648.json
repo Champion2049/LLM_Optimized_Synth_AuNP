@@ -1,0 +1,70 @@
+{
+  "doi": "10.1021/acsnano.5c22519",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "NaBH4-reduced ultrasmall CTAB/n-decanol gold seeds",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.2, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4 (0.05 M, 200 μL)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.1, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "ascorbic acid (0.1 M, 100 μL)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.8, "concentration_mM": 20, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "NaBH4 (0.02 M, 800 μL, freshly prepared)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 20, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "CTAB (50 mM, 20 mL)"},
+        {"role": "shape_director", "name": "n-decanol", "volume_mL": null, "concentration_mM": 13.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "n-decanol (13.5 mM)"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 60, "evidence": "The mixture was aged for 60 min at 25–27 °C"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "growth of small anisotropic seeds from 1-2 nm seeds in CTAB/n-decanol with HCl",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "pH", "name": "HCl", "volume_mL": 21, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HCl (1 M, 21 mL)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 3, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4 (0.05 M, 3000 μL)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 3.9, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "ascorbic acid (0.1 M, 3900 μL)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 300, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "CTAB (50 mM, 300 mL)"},
+        {"role": "seed", "name": "1-2 nm gold seeds", "volume_mL": 18, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Aged 1–2 nm gold seeds (18 mL)"}
+      ],
+      "temperature_C": {"value": 25, "evidence": "under gentle stirring at exactly 25 °C"},
+      "time_min": {"value": 240, "evidence": "The reaction mixture was left undisturbed at 25 °C for 4 h"},
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 21, "evidence": "small anisotropic Au-Seeds (21 × 7.5 nm)"},
+        "rod_width_nm": {"value": 7.5, "evidence": "small anisotropic Au-Seeds (21 × 7.5 nm)"},
+        "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "Ag+/ascorbic acid growth of AuNRs from small anisotropic rod seeds",
+      "uses_seed_from": "S2",
+      "reagents": [
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.2, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "AgNO3 (0.01 M, 200 μL)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.1, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4 (0.05 M, 100 μL)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.08, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "ascorbic acid (0.1 M, 80 μL)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 10, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "CTAB (50 mM, 10 mL)"},
+        {"role": "seed", "name": "small anisotropic seeds", "volume_mL": 0.05, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "small anisotropic seeds created in step 2 (50 μL"}
+      ],
+      "temperature_C": {"value": 28, "evidence": "n-decanol (11 mM) at 28 °C"},
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "silica coating (TEOS/TMOS) and m-PEG-silane"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Four AuNR populations (AuNR1-4, length ~54 to 82 nm, width ~22 to 17 nm, LSPR 665-910 nm) differ in HCl volume and seed volume given only in a table not in the text; so no per-sample values recorded."
+}

@@ -1,0 +1,100 @@
+{
+ "doi": "10.1021/acsomega.2c00563",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Gold reduction by thiol-modified M13 virus",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 0.67,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4 was added to the mixture after deacetylation to approach a concentration of 670 μM."
+    },
+    {
+     "role": "reducer",
+     "name": "M13-SH",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the reacting mixture after deacetylation of M13-SATA can be directly used for gold reduction without any further purification"
+    },
+    {
+     "role": "solvent",
+     "name": "phosphate buffer",
+     "volume_mL": null,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the solution for deacetylation was mixed with M13-SATA in the same phosphate buffer in a volume ratio of 1: 10"
+    },
+    {
+     "role": "other",
+     "name": "EDTA",
+     "volume_mL": null,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The solutions for deacetylation consisted of 0.5 M hydroxylamine·HCl and 25 mM EDTA in phosphate buffer (100 mM, pH 7.4)."
+    }
+   ],
+   "temperature_C": {
+    "value": 37,
+    "evidence": "the mixture for gold reduction was prepared and shaken at 37 °C"
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "Aliquots of samples were taken at an interval of each hour"
+   },
+   "pH": {
+    "value": 7.4,
+    "evidence": "the solution for deacetylation was mixed with M13-SATA in the same phosphate buffer in a volume ratio of 1: 10"
+   },
+   "product": {
+    "shape": "irregular",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": "TEM revealed the filamentous morphology of M13-SATA with a length of 900 nm and a diameter of 6.6 nm"
+    },
+    "rod_length_nm": {
+     "value": 900,
+     "sd": null,
+     "evidence": "With a diameter of ca. 6.6 nm and a length of ca. 900 nm, the M13 virus comprises a circular single-stranded DNA encapsulated in a filamentous proteinous capsid that consists of ca. 2700 major p8 coat proteins arranged in a helical way."
+    },
+    "rod_width_nm": {
+     "value": 6.6,
+     "sd": null,
+     "evidence": "With a diameter of ca. 6.6 nm and a length of ca. 900 nm, the M13 virus comprises a circular single-stranded DNA encapsulated in a filamentous proteinous capsid that consists of ca. 2700 major p8 coat proteins arranged in a helical way."
+    },
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 560,
+     "evidence": "the final mixtures have a broad absorption in the range of 500 to 700 nm, with an asymmetric peak centering at ca. 560 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves the use of thiol-modified M13 viruses for gold reduction. The gold particles formed are described as interconnected linear aggregates with an irregular shape. The M13 virus itself is a filamentous structure with a length of 900 nm and a diameter of 6.6 nm. The gold reduction process was monitored using UV–vis spectroscopy and TEM. The TEM images showed enhanced contrast of the virus, suggesting effective adsorption of gold ions along the virus surface.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

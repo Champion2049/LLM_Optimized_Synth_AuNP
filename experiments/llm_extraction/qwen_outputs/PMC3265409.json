@@ -1,0 +1,184 @@
+{
+ "doi": "10.1186/1477-3155-10-3",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Co-precipitation method for Fe3O4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "iron",
+     "name": "FeCl3·6H2O",
+     "volume_mL": 4,
+     "concentration_mM": 2000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "solutions of FeCl3·6H2O (4 ml, 2 M) and FeCl2·4H2O (2 ml, 2 M) were prepared in 250 ml flasks"
+    },
+    {
+     "role": "iron",
+     "name": "FeCl2·4H2O",
+     "volume_mL": 2,
+     "concentration_mM": 2000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "solutions of FeCl3·6H2O (4 ml, 2 M) and FeCl2·4H2O (2 ml, 2 M) were prepared in 250 ml flasks"
+    },
+    {
+     "role": "pH",
+     "name": "aqueous ammonia",
+     "volume_mL": 100,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an aqueous ammonia solution (100 ml, 1 M) was added by droplet under the cover of N2 gas and the pH of the solution was carefully adjusted up to 10"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "stirred at 30°C for 45 min"
+   },
+   "time_min": {
+    "value": 105,
+    "evidence": "stirred at 30°C for 45 min. The Fe(III)/Fe(II) ratio was kept 2 throughout. Then, an aqueous ammonia solution (100 ml, 1 M) was added by droplet under the cover of N2 gas and the pH of the solution was carefully adjusted up to 10. The solution was stirred for about 1 h until stable, black Fe3O4 particles appeared"
+   },
+   "pH": {
+    "value": 10,
+    "evidence": "the pH of the solution was carefully adjusted up to 10"
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 9.8,
+     "sd": null,
+     "evidence": "Gold magnetite nanoparticles have an Fe3O4 core with an average size of 9.8 nm in diameter"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Gold coating on Fe3O4 using glucose as a reducing agent",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·4H2O",
+     "volume_mL": null,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Fe3O4 nanoparticles were dispersed in a 0.1 M HAuCl4·4H2O solution in a flat bottom beaker for 20 minutes using sonication"
+    },
+    {
+     "role": "reducer",
+     "name": "glucose",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Glucose was then added to the system as a reducing agent and the mixture was incubated at room temperature in a shaking incubator (200 rpm)"
+    }
+   ],
+   "temperature_C": {
+    "value": 38,
+    "evidence": "slowly mixed in a shaking incubator at 38°C to allow the adsorption of Au3+ into the Fe3O4 surface"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "incubated at room temperature in a shaking incubator (200 rpm)"
+   },
+   "pH": {
+    "value": 7,
+    "evidence": "The core-shell nanoparticles that formed were then washed with pure water until the pH reached 7"
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": null,
+     "evidence": "The XRD spectra of the Fe3O4-gold nanoparticles showed that they have an average diameter size of 15 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 25,
+     "sd": 5,
+     "evidence": "The average diameter of nanoparticles was found to be about 25 ± 5 nm using dynamic light scattering (DLS) measurements (Figure 9)"
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Chitosan coating on Fe3O4-gold nanoparticles",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "chitosan",
+     "volume_mL": 14,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": 200,
+     "evidence": "Chitosan (200 mg) was added to 14 ml of acetic acid (1%, v/v) solution and stirred for 10 minutes at room temperature until it became a homogeneous viscous solution"
+    },
+    {
+     "role": "crosslinker",
+     "name": "formaldehyde",
+     "volume_mL": 2,
+     "concentration_mM": 5000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "various concentrations of formaldehyde (2-10 ml, 5 M) were used to improve the gelation properties of the formed hydrogel"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "incubated at room temperare with shaking in a shaking incubator (200 rpm) for 1.5 h leading to synthesis of the core-shell structure of Fe3O4-gold-Chitosan"
+   },
+   "time_min": {
+    "value": 90,
+    "evidence": "incubated at room temperare with shaking in a shaking incubator (200 rpm) for 1.5 h leading to synthesis of the core-shell structure of Fe3O4-gold-Chitosan"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": null,
+     "evidence": "In this study, the use of the biopolymer chitosan as a template for the preparation of stable magnetite-gold core-shell monodisperse nanoparticles with a mean diameter of 15 nm was developed under mild temperature conditions"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "chitosan coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper does not report drug loading data. The Fe3O4 synthesis is not a gold nanoparticle synthesis and is excluded from drug_loading. The Fe3O4-gold and Fe3O4-gold-chitosan syntheses are included as they involve gold nanoparticles.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

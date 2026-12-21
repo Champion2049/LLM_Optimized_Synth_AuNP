@@ -1,0 +1,80 @@
+{
+ "doi": "10.3390/pharmaceutics13060900",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "HAuCl4 and trisodium citrate used with heating and color change",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.1,
+     "concentration_mM": 30,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4 (0.03 M, 0.1 mL) was dissolved in 25 mL of 18 MOhm water"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "slow addition of 1 mL of 1% trisodium citrate (Na3C6H5O7)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated for 15 min until boiling"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "heated for 15 min until boiling"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 65,
+     "evidence": "hydrodynamic diameters from NTA ranging from 65 nm to 128 nm"
+    },
+    "zeta_mV": {
+     "value": 20.9,
+     "evidence": "ζ potentials ranged from 20.9 mV to 87.2 mV for the NPs"
+    },
+    "spr_nm": {
+     "value": 536,
+     "evidence": "The absorption band at 536 nm confirmed the formation of AuNPs"
+    }
+   },
+   "post_synthesis_modification": "conjugated to G5D and FA"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "FLuc-mRNA",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": 0.05,
+   "particle_size_nm": 101,
+   "surface_chemistry": "Au:G5D and Au:G5D:FA",
+   "evidence": "Nanocomplexes for mRNA binding, cell viability, and transfection studies contained a constant amount of FLuc-mRNA (0.05 µg) together with increasing amounts of G5D, Au:G5D, G5D:FA, and Au:G5D:FA NPs"
+  }
+ ],
+ "notes": "The AuNPs were synthesized using the Turkevich method and later conjugated to G5D and FA. The hydrodynamic diameter and zeta potential were measured by NTA. The SPR peak at 536 nm confirmed AuNP formation. The nanocomplexes were prepared with FLuc-mRNA for transfection studies.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

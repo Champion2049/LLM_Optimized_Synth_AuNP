@@ -1,0 +1,135 @@
+{
+ "doi": "10.1038/s41598-023-41918-4",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of boiling HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 ml of boiling 1 mM Hydrogen tetrachloroaurate (III) trihydrate"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 ml of 1% sodium citrate tribasic dihydrate"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "10 ml of boiling 1 mM Hydrogen tetrachloroaurate (III) trihydrate"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 13,
+     "sd": 1,
+     "evidence": "citrate-GNPs were 13 ± 1 nm in diameter"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 17,
+     "evidence": "size distribution of citrate-GNPs exhibits a peak at approximately 17 nm"
+    },
+    "zeta_mV": {
+     "value": -38.3,
+     "evidence": "peak of -38.3 mV for citrate-GNPs"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "citrate-GNP showed an absorption maximum at 520 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction with PVP capping",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 ml of 1 mM Hydrogen tetrachloroaurate (III) trihydrate"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 30,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "30 ml of boiling 1% sodium citrate dihydrate"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PVP",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 500,
+     "evidence": "0.5 g PVP"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "30 ml of boiling 1% sodium citrate dihydrate"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": 3,
+     "evidence": "while the PVP-GNPs were 15 ± 3"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 21,
+     "evidence": "exhibit a peak at approximately 21 nm"
+    },
+    "zeta_mV": {
+     "value": -8.5,
+     "evidence": "-8.5 mV for PVP-GNPs"
+    },
+    "spr_nm": {
+     "value": 517,
+     "evidence": "PVP-GNPs showed an absorption maximum at 517 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Heating time not given. Oligonucleotide-conjugated biosensor sizes omitted."
+}

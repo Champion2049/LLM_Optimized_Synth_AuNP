@@ -1,0 +1,67 @@
+{
+  "doi": "10.1021/acs.jpcc.5b03155",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB-capped HAuCl4 reduced with NaBH4 to make seeds",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "5 mL of an aqueous 0.5 mM HAuCl4 solution was added to 5 mL of an aqueous 0.2 M CTAB solution"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "5 mL of an aqueous 0.5 mM HAuCl4 solution was added to 5 mL of an aqueous 0.2 M CTAB solution"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "600 μL of a freshly prepared 0.01 M NaBH4 solution was added quickly"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 2, "evidence": "The solution was stirred for 2 min and aged for another 30 min."},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/AgNO3 growth with hydroquinone as reducer, seeded with S1",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 250, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "to 250 mL of an aqueous 0.1 M CTAB solution 1250 μL of a 0.1 M HAuCl4 stock solution was added to yield a final concentration of 0.5 mM"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1.25, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "to 250 mL of an aqueous 0.1 M CTAB solution 1250 μL of a 0.1 M HAuCl4 stock solution was added to yield a final concentration of 0.5 mM"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 1.25, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "1250 μL of an aqueous 0.1 M AgNO3 solution was added, followed by the addition of 12.5 mL of an aqueous 0.1 M HQ solution"},
+        {"role": "reducer", "name": "hydroquinone (HQ)", "volume_mL": 12.5, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "1250 μL of an aqueous 0.1 M AgNO3 solution was added, followed by the addition of 12.5 mL of an aqueous 0.1 M HQ solution"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 6, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "To induce nanorod growth, 6 mL of the as-prepared seed solution was added followed by vigorous shaking."}
+      ],
+      "temperature_C": {"value": 32, "evidence": "The solution was stirred at 600 rpm at 32 °C, yielding a colorless solution."},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 82, "sd": 8, "evidence": "Nanorod dimensions were determined from TEM measurements to be 82 ± 8 nm in length and 15 ± 1 nm in diameter"},
+        "rod_width_nm": {"value": 15, "sd": 1, "evidence": "Nanorod dimensions were determined from TEM measurements to be 82 ± 8 nm in length and 15 ± 1 nm in diameter"},
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 988, "evidence": "The nanorods display a near-infrared longitudinal mode of 988 nm and a transversal mode of 510 nm"}
+      },
+      "post_synthesis_modification": "CTAB exchange for CTAC or BDAC, then Ag overgrowth to Au@Ag cuboids (95 ± 8 x 45 ± 3 nm with CTAC; 92 ± 8 x 39 ± 2 nm with BDAC)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Reaction time for S2 given as 'overnight' so time_min is null. Silver overgrowth to Au@Ag cuboids is recorded as post-synthesis modification of S2, not as a separate gold synthesis."
+}

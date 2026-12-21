@@ -1,0 +1,75 @@
+{
+ "doi": "10.1021/acsnano.5c00177",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "prepared as previously described and following the Turkevich–Frens method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.1,
+     "concentration_mM": 250,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.1 mL of 0.25 M HAuCl4 solution in water"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate tribasic",
+     "volume_mL": 1,
+     "concentration_mM": 30000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL solution of sodium citrate tribasic (30 mg/mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "The solution was boiled, and a 1 mL solution of sodium citrate tribasic (30 mg/mL) was swiftly injected into the flask and refluxed for 10 min."
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "refluxed for 10 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": null,
+     "evidence": "Spherical gold nanoparticles (AuNPs) with a diameter of 15 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "measuring the peak absorbance (∼520 nm)"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "ATTO647N-DNA",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 1,
+   "particle_size_nm": 15,
+   "surface_chemistry": "thiolated DNA (monothiol-T30, monothiol-psT30, and dithiol-psT30) added in 300-fold molar excess",
+   "evidence": "thiolated DNA (monothiol-T30, monothiol-psT30, and dithiol-psT30) was added in 300-fold molar excess to 15 nm AuNPs"
+  }
+ ],
+ "notes": "The drug loading metric is inferred as a 1:1 ratio from the UV–vis spectroscopy data (A647:A260), but the paper does not explicitly define the metric as loading content or efficiency. The '1:1' ratio is interpreted as a loading content of 100% for the dye on the DNA, but the JSON field 'value' is set to 1 to reflect the 1:1 ratio.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

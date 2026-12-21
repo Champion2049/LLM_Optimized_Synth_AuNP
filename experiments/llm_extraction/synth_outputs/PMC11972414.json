@@ -1,0 +1,93 @@
+{
+  "doi": "10.1038/s41467-025-58636-2",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "text says modified Turkevich, citrate reduction of HAuCl4 at 120 C",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1.8, "concentration_mM": 5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Initially, 1.8 mL of 5 mM HAuCl4 was dissolved in 28.5 mL of ultrapure water and heated to 120 °C in an oil bath"},
+        {"role": "reducer", "name": "sodium citrate dihydrate", "volume_mL": 1.22, "concentration_mM": 38.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Meanwhile, 1.22 mL of 38.8 mM sodium citrate bihydrate was freshly prepared in cold ultrapure water"}
+      ],
+      "temperature_C": {"value": 120, "evidence": "Initially, 1.8 mL of 5 mM HAuCl4 was dissolved in 28.5 mL of ultrapure water and heated to 120 °C in an oil bath"},
+      "time_min": {"value": 10, "evidence": "the solution was stirred for an additional 10 min and then allowed to cool to room temperature"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 15, "sd": null, "evidence": "The resulting 15 nm Au NPs, serving as the Au NP seeds, were harvested and stored at 4 °C"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "citrate/hydroquinone seeded growth from 15 nm seeds, 750 uL seeds for 70 nm",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.5, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.5 mL of 50 mM HAuCl4 was added to 100.5 mL of deionized water at room temperature"},
+        {"role": "seed", "name": "15 nm Au seeds", "volume_mL": 0.75, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "the appropriate volume of 15 nm Au seeds (750 μL for 70 nm, 300 μL for 100 nm) was added to the solution"},
+        {"role": "stabilizer", "name": "sodium citrate dihydrate", "volume_mL": 0.22, "concentration_mM": 34, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "220 μL of 34 mM sodium citrate bihydrate was added to the solution"},
+        {"role": "reducer", "name": "hydroquinone", "volume_mL": 1, "concentration_mM": 30, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "followed immediately by the addition of 1 mL of 0.03 M hydroquinone"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 180, "evidence": "The solution was allowed to stir at room temperature for three hours"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 70, "sd": null, "evidence": "Au NPs with an average size of 70 nm were synthesized using a modified Turkevich method"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "coated with Shewanella membrane-integrated liposomes (Au@MIL)"
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "same seeded growth with 300 uL seeds for 100 nm",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.5, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.5 mL of 50 mM HAuCl4 was added to 100.5 mL of deionized water at room temperature"},
+        {"role": "seed", "name": "15 nm Au seeds", "volume_mL": 0.3, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "the appropriate volume of 15 nm Au seeds (750 μL for 70 nm, 300 μL for 100 nm) was added to the solution"},
+        {"role": "stabilizer", "name": "sodium citrate dihydrate", "volume_mL": 0.22, "concentration_mM": 34, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "220 μL of 34 mM sodium citrate bihydrate was added to the solution"},
+        {"role": "reducer", "name": "hydroquinone", "volume_mL": 1, "concentration_mM": 30, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "followed immediately by the addition of 1 mL of 0.03 M hydroquinone"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 180, "evidence": "The solution was allowed to stir at room temperature for three hours"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 100, "sd": null, "evidence": "Finally, the synthesized Au NPs (70 nm and 100 nm) were obtained by centrifugation for 10 min"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Sizes are nominal values from the text; measurement method not stated in the excerpt. Silica-insulated Au NP and membrane coating steps are modifications and not separate syntheses."
+}

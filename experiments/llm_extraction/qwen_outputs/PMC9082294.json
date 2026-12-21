@@ -1,0 +1,110 @@
+{
+ "doi": "10.1039/c8ra04332a",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a certain volume of gold ion solution (HAuCl4·3H2O; 10 mM) was added to freshly prepared and pH-maintained CAS extract in 1 : 5 volumetric ratio"
+    },
+    {
+     "role": "reducer",
+     "name": "Coffea arabica seed extract",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a certain volume of gold ion solution (HAuCl4·3H2O; 10 mM) was added to freshly prepared and pH-maintained CAS extract in 1 : 5 volumetric ratio"
+    }
+   ],
+   "temperature_C": {
+    "value": 23,
+    "evidence": "the NPs produced through CAS mediated process were grown at room temperature (23 °C)"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "kept under magnetic agitation for about 60 min"
+   },
+   "pH": {
+    "value": 6.3,
+    "evidence": "the natural pH of the obtained CAS extract was measured to be ∼6.3"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 28,
+     "sd": null,
+     "evidence": "the GAuNPs (of 28 nm average size) fabricated at pH 10.5"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "sodium citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 50,
+     "concentration_mM": 0.789,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 19.725,
+     "evidence": "an aqueous gold ion solution was prepared by dissolving 19.725 mg of HAuCl4·3H2O in 50 mL double distilled water"
+    },
+    {
+     "role": "reducer",
+     "name": "Na3C6H5O7",
+     "volume_mL": 5,
+     "concentration_mM": 11.4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 57.0,
+     "evidence": "a sodium citrate solution (57.0 mg dispersed into 5.0 mL of water)"
+    }
+   ],
+   "temperature_C": {
+    "value": 97,
+    "evidence": "the solution was heated up to its boiling temperature (around 97 °C)"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "within about 15 min, the color of the solution changed from light yellow to violet"
+   },
+   "pH": {
+    "value": 7,
+    "evidence": "the pH of the reaction mixture (pH 5, 7, 9 and 11) by buffer solutions"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes two syntheses: one using Coffea arabica seed extract (S1) and one using the Turkevich method (S2). The pH of the CAS extract was measured as ~6.3, and the GAuNPs were fabricated at pH 10.5. The CAuNPs were fabricated at pH 5, 7, 9, and 11. The GAuNPs had an average size of 28 nm as determined by TEM. The CAuNPs size was not explicitly stated in the text.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

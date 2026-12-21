@@ -1,0 +1,236 @@
+{
+ "doi": "10.7150/ijbs.111224",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "HEPES REDOX method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·xH2O",
+     "volume_mL": 1,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "An aqueous solution of tetra chloroauric acid (HAuCl4·xH2O, 1 mL, 10 mM)"
+    },
+    {
+     "role": "solvent",
+     "name": "HEPES buffer",
+     "volume_mL": 9,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "mixed with 9 mL HEPES buffer (pH 7.4, 50 mM)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 10,
+    "evidence": "After 10 min of magnetic stirring"
+   },
+   "pH": {
+    "value": 7.4,
+    "evidence": "HEPES buffer (pH 7.4, 50 mM)"
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 540,
+     "evidence": "The peaks of AuNP-p-CPS62 and AuNP-CPS62 curves at approximately 280 nm and 540 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Au-peptide conjugation",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "Cy5.5 fluorescein-labeled p-CPS62 or CPS62 peptides",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 2,
+     "evidence": "2 mg of Cy5.5 fluorescein-labeled p-CPS62 or CPS62 peptides were added to the Au core solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "polyethylene glycol (PEG)",
+     "volume_mL": 0.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "successively mixed with 500 µL polyethylene glycol (PEG) buffer"
+    },
+    {
+     "role": "stabilizer",
+     "name": "polyallylamine hydrochloride (PAH)",
+     "volume_mL": 0.05,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 µL polyallylamine hydrochloride (PAH buffer) was added"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 30,
+    "evidence": "After 30 min of stirring"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 115.1,
+     "sd": 4.66,
+     "evidence": "the particle size of AuNP-Ctr was 115.1 ± 4.66 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Au-peptide conjugation",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "Cy5.5 fluorescein-labeled p-CPS62 or CPS62 peptides",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 2,
+     "evidence": "2 mg of Cy5.5 fluorescein-labeled p-CPS62 or CPS62 peptides were added to the Au core solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "polyethylene glycol (PEG)",
+     "volume_mL": 0.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "successively mixed with 500 µL polyethylene glycol (PEG) buffer"
+    },
+    {
+     "role": "stabilizer",
+     "name": "polyallylamine hydrochloride (PAH)",
+     "volume_mL": 0.05,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 µL polyallylamine hydrochloride (PAH buffer) was added"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 30,
+    "evidence": "After 30 min of stirring"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 85.9,
+     "sd": 2.81,
+     "evidence": "AuNP-p-CPS62 was 85.9 ± 2.81 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Au-peptide conjugation",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "Cy5.5 fluorescein-labeled p-CPS62 or CPS62 peptides",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 2,
+     "evidence": "2 mg of Cy5.5 fluorescein-labeled p-CPS62 or CPS62 peptides were added to the Au core solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "polyethylene glycol (PEG)",
+     "volume_mL": 0.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "successively mixed with 500 µL polyethylene glycol (PEG) buffer"
+    },
+    {
+     "role": "stabilizer",
+     "name": "polyallylamine hydrochloride (PAH)",
+     "volume_mL": 0.05,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 µL polyallylamine hydrochloride (PAH buffer) was added"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 30,
+    "evidence": "After 30 min of stirring"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 106.68,
+     "sd": 2.23,
+     "evidence": "AuNP-CPS62 was 106.68 ± 2.23 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Multiple nanoparticle variants (AuNP-p-CPS62, AuNP-CPS62, AuNP-Ctr) were synthesized from the same Au core (S1). Each variant is considered a separate synthesis (S2, S3, S4) due to distinct peptide conjugation and characterization. The TEM diameters are reported for each variant.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

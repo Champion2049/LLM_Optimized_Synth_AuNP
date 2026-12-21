@@ -1,0 +1,69 @@
+{
+ "doi": "10.1039/c9ra08233f",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "green synthesis using avocado seed extract",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "certain volume of gold ion solution (HAuCl4·3H2O; 1 mM) was added to freshly prepared avocado extract in 1 : 2 volumetric ratio"
+    },
+    {
+     "role": "reducer",
+     "name": "avocado seed extract",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 g of its finely grinded powder was taken in a beaker containing 100 mL of distilled water"
+    }
+   ],
+   "temperature_C": {
+    "value": 70,
+    "evidence": "kept in temperature-controlled heating mantle at 70 °C for 40 min"
+   },
+   "time_min": {
+    "value": 40,
+    "evidence": "kept in temperature-controlled heating mantle at 70 °C for 40 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12,
+     "sd": null,
+     "evidence": "The crystallinity and average grain sizes of Av-AuNPs were estimated using Debye–Scherer's relationship D = 0.9λ/β cos θ (where D is the average grain size, θ is the diffraction angle, and β is the full width at half maximum in radian) on the most intense (111) reflection of the NPs (D ≈ 12 nm)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 519,
+     "evidence": "The principal absorption band of as-prepared Av-AuNPs (around 519 nm) at ambient conditions, was monitored for the absorbance based optical detection of Hg(ii) and Fe(iii)."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of AuNPs using avocado seed extract under various pH conditions. The TEM diameter is derived from XRD analysis using Debye-Scherer's formula. The SPR peak is reported at 519 nm. The hydrodynamic size is not explicitly reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

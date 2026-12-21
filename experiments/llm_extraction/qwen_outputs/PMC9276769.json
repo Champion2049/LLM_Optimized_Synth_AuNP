@@ -1,0 +1,92 @@
+{
+ "doi": "10.1038/s41598-022-15660-2",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seedless mediated method with CTAB and ascorbic acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 1.0,
+     "evidence": "5 ml of 1 mM HAuCl4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 200,
+     "evidence": "5 ml CTAB (0.2 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "L-ascorbic acid",
+     "volume_mL": 0.07,
+     "concentration_mM": 78.8,
+     "evidence": "70 µl of ascorbic acid (78.8 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.015,
+     "concentration_mM": 10,
+     "evidence": "15 µl of NaBH4 (0.01 M)"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.25,
+     "concentration_mM": 4,
+     "evidence": "250 µl AgNO3 (4 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "the solution was incubated at 25 °C for 6 h"
+   },
+   "time_min": {
+    "value": 360,
+    "evidence": "the solution was incubated at 25 °C for 6 h"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "Using 37% HCl (8 µl), the acidity pH of the solution was set"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 7.7,
+     "sd": 1.0,
+     "evidence": "the mean length and diameter of GNRs reached approximately 32.1 ± 4.6 and 7.7 ± 1.0 nm, respectively"
+    },
+    "rod_length_nm": {
+     "value": 32.1,
+     "sd": 4.6,
+     "evidence": "the mean length and diameter of GNRs reached approximately 32.1 ± 4.6 and 7.7 ± 1.0 nm, respectively"
+    },
+    "hydrodynamic_nm": {
+     "value": 77,
+     "sd": 11.6,
+     "evidence": "DLS displayed a mean hydrodynamic size of 77 ± 11.6 nm"
+    },
+    "zeta_mV": {
+     "value": 34.6,
+     "sd": 4.8,
+     "evidence": "zeta potential value of + 34.6 ± 4.8 mV"
+    },
+    "spr_nm": {
+     "value": 819,
+     "evidence": "the maximum localized surface plasmon resonance (LSPR) was exhibited at 819 nm"
+    }
+   },
+   "post_synthesis_modification": "BSA coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "BSA coating is described as a post-synthesis modification. The BSA-GNRs have a zeta potential of -9.2 mV and a redshift in LSPR. The CTAB-GNRs are described as having a positive surface charge. The paper also mentions that the GNRs were centrifuged to remove excess CTAB.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

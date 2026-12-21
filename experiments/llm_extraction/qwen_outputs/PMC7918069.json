@@ -1,0 +1,68 @@
+{
+ "doi": "10.3390/nano11020470",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seeds grown to desired size",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "tetrachloroauric (III) acid trihydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Tetrachloroauric (III) acid trihydrate (99.9% purity), sodium citrate tribasic dihydrate (≥99%), and polyvinylpyrrolidone (55 KDa) were purchased from Sigma-Aldrich (Madrid, Spain)."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate tribasic dihydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AuNPs were synthesized using a sodium citrate aqueous solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "polyvinylpyrrolidone (55 KDa)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AuNPs were further coated with PVP"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 28.7,
+     "sd": 3.2,
+     "evidence": "AuNPs had a gold core of 28.7 ± 3.2 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 58.3,
+     "evidence": "a PVP (55 KDa) coating leading to a final hydrodynamic diameter of 58.3 ± 0.16 nm"
+    },
+    "zeta_mV": {
+     "value": -4.1,
+     "evidence": "PVP-AuNPs ζ-potential in ASW was −4.1 ± 0.6 mV"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PVP coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis is cited from Bastús et al. (2011). The PVP-AuNPs were synthesized using a sodium citrate aqueous solution and coated with PVP. The gold core size was measured by STEM, and the hydrodynamic diameter by DLS. The ζ-potential was measured in ASW. Commercial PS-NH2 and PS-COOH nanoparticles were also characterized but not synthesized in this study.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,24 @@
+{
+  "doi": "10.1039/c6sc03444f",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "standard citrate reduction of HAuCl4 in boiling water",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 2, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "2 mL of 50 mM HAuCl4 was added into 98 mL of boiling DI water"},
+        {"role": "solvent", "name": "DI water", "volume_mL": 98, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "2 mL of 50 mM HAuCl4 was added into 98 mL of boiling DI water"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 10, "concentration_mM": 38.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 mL of 38.8 mM sodium citrate was added"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "98 mL of boiling DI water in an Erlenmeyer flask"},
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": {"value": 13, "sd": null, "evidence": "The ∼13 nm sized AuNPs were functionalized"}, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "thiolated DNA capture probe functionalization"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Stirred until color turned wine-red (no time). The ~13 nm size is stated without naming the method. DLS 16.9 nm belongs to the DNA-functionalized probe and is omitted."
+}

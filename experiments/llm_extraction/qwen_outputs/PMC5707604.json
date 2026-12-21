@@ -1,0 +1,175 @@
+{
+ "doi": "10.3390/nano7110387",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Au NPs of different sizes were first prepared via citrate reduction following an established protocol [25]."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Au NPs of different sizes were first prepared via citrate reduction following an established protocol [25]."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": null,
+     "evidence": "The Au NPs core had a uniform size of 20 nm, which is consistent with the size of citrate-reducing Au NPs (Figure S2A)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 38,
+     "evidence": "PMAA-b-PNIPAm-@-Au20 NPs and PIC-@-Au20 NPs showed a significantly increased average Dh from 20 nm to 38 nm and 50 nm."
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 521,
+     "evidence": "Consistent with this, upon conjugation with PNIPAm-b-PMAA, the characteristic surface plasmon resonance (SPR) band of Au20 NPs shifted from 521 nm to 523 nm (Figure 2A)."
+    }
+   },
+   "post_synthesis_modification": "PMAA-b-PNIPAm coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "PIC formation on Au20 NPs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "SH-PNIPAm40-b-PMAA60",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 5,
+     "evidence": "SH-PNIPAm40-b-PMAA60 (5 mg) was added to a 20 nm Au NPs (Au20 NPs) solution (10 mL, 0.01 wt %) and stirred overnight."
+    }
+   ],
+   "temperature_C": {
+    "value": 60,
+    "evidence": "The solid phase of PMAA-b-PNIPAm-capped Au20 NPs (PMAA60-b-PNIPAm40-@-Au20 NPs) was obtained by vacuum drying at 60 °C and was then further characterized by thermogravimetric analysis for determining the content of PMAA-b-PNIPAm."
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "SH-PNIPAm40-b-PMAA60 (5 mg) was added to a 20 nm Au NPs (Au20 NPs) solution (10 mL, 0.01 wt %) and stirred overnight."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": null,
+     "evidence": "The Au NPs core had a uniform size of 20 nm, which is consistent with the size of citrate-reducing Au NPs (Figure S2A)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 50,
+     "evidence": "PMAA-b-PNIPAm-@-Au20 NPs and PIC-@-Au20 NPs showed a significantly increased average Dh from 20 nm to 38 nm and 50 nm."
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 529,
+     "evidence": "Moreover, as PICs formed on the surface of Au NPs, the characteristic SPR band showed a further red shift of 8 nm (to 529 nm), due to an increase of refractive index [26]."
+    }
+   },
+   "post_synthesis_modification": "PIC coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Au core etching with KCN",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "reducer",
+     "name": "KCN",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 μL of a stock KCN solution (0.1 g/mL) was added to 10 mL of the PICs-@-Au20 NPs solution while stirring."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "hollow sphere",
+    "tem_diameter_nm": {
+     "value": 45,
+     "sd": null,
+     "evidence": "The smaller size of the nanoparticles, at approximately 45 nm, is due to the collapsed polymer chain in dry conditions."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 52,
+     "evidence": "The detected average Dh of 52 nm (Figure 3B) revealed the presence of nanoparticles."
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": null,
+     "evidence": null
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the preparation of asymmetric PICsomes using Au NPs of different sizes (10, 20, 43, and 58 nm) as templates. However, the detailed synthesis steps for these different-sized Au NPs are not provided, and only the 20 nm Au NPs are described in detail. The drug loading section is not discussed in the provided text.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

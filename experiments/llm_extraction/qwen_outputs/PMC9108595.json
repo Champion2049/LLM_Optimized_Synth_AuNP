@@ -1,0 +1,122 @@
+{
+ "doi": "10.1002/advs.202105223",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of chloroauric acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4 3H2O",
+     "volume_mL": 50,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 mL of freshly prepared chloroauric acid (0.01%) solution"
+    },
+    {
+     "role": "reducer",
+     "name": "Na3C6H5O7 2H2O",
+     "volume_mL": 4,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "added 4 mL of sodium citrate with a mass fraction of 1%"
+    }
+   ],
+   "temperature_C": {
+    "value": 60,
+    "evidence": "heated at 60 °C"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "stir for 5 min, then added 4 mL of sodium citrate... continued to stir and react for 10 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 50,
+     "sd": null,
+     "evidence": "spherical Au NPs with a diameter of 50 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -9.8,
+     "evidence": "the zeta potentials of PHMB and Au NPs are +22.0 and −9.8 mV, respectively"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "Au NPs and PHMB and Au NPs have a peak at 230 and 520 nm in the UV–vis–NIR spectrum"
+    }
+   },
+   "post_synthesis_modification": "PHMB coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "coating of Au NPs with PHMB",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "PHMB",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 100,
+     "evidence": "10 mL PHMB (10 mg mL−1) was added to 10 mL of the above Au NPs"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 120,
+    "evidence": "the mixture was slightly stirred for 2 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 50,
+     "sd": null,
+     "evidence": "both Au NPs and PHMB@Au NPs are spherical and have a diameter of about 50 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 15.0,
+     "evidence": "the zeta potential increased to +15.0 mV"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "Au NPs and PHMB and Au NPs have a peak at 230 and 520 nm in the UV–vis–NIR spectrum"
+    }
+   },
+   "post_synthesis_modification": "PHMB coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "PHMB",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 4.3,
+   "particle_size_nm": 50,
+   "surface_chemistry": "citrate replaced by PHMB",
+   "evidence": "the PHMB content of PHMB@Au NPs loaded with PHMB was 4.3 µg mL−1"
+  }
+ ],
+ "notes": "The synthesis of Au NPs is described as a citrate reduction method (Turkevich). The PHMB@Au NPs are a modification of the Au NPs with PHMB. The zeta potential of the Au NPs is negative, and it increases after PHMB coating. The SPR peak of the Au NPs is at 520 nm. The PHMB content is quantified as 4.3 µg mL−1.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

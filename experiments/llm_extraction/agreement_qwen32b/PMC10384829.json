@@ -1,0 +1,219 @@
+{
+ "doi": "10.3390/s23146352",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": 23.5,
+     "amount_mmol": null,
+     "mass_mg": 47.5,
+     "evidence": "47.5 mg of the solution containing 23.5 w% of gold was added to 100 mL of MiliQ water"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 7.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "7.5 mL of 1 w% solution of sodium citrate was rapidly injected into the flask"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "boiled in a round-bottom flask"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "In 30 min, the solution turned from pale yellow to dark red"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13,
+     "sd": null,
+     "evidence": "the absorbance spectra of the seed gold nanoparticles reveal a peak at 519 nm, indicating a mean diameter of 13 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 17,
+     "evidence": "DLS analysis revealed a significant increase in the mean particle diameter from 17 nm to 44 nm"
+    },
+    "zeta_mV": {
+     "value": -39,
+     "evidence": "both types of gold nanoparticles exhibited a zeta potential of approximately −39 mV"
+    },
+    "spr_nm": {
+     "value": 519,
+     "evidence": "the absorbance spectra of the seed gold nanoparticles reveal a peak at 519 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed-mediated growth method",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 170,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 75,
+     "evidence": "75 mg HAuCl4 solution and 0.4 mL 10 mM AgNO3 were added in a round-bottom flask with 170 mL of deionized water"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 30,
+     "concentration_mM": 5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "30 mL of 5 mM solution of ascorbic acid was added dropwise at the rate of 0.5 mL min−1"
+    },
+    {
+     "role": "other",
+     "name": "AgNO3",
+     "volume_mL": 0.4,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "75 mg HAuCl4 solution and 0.4 mL 10 mM AgNO3 were added in a round-bottom flask with 170 mL of deionized water"
+    },
+    {
+     "role": "seed",
+     "name": "gold nanoparticles",
+     "volume_mL": 15,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "15 mL of seed nanoparticles was added"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 28,
+     "sd": null,
+     "evidence": "with the process of seed-mediated growth, a red shift in the absorbance peak is observed, reaching 524 nm, corresponding to an enlargement of the particles to 28 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 44,
+     "evidence": "DLS analysis revealed a significant increase in the mean particle diameter from 17 nm to 44 nm"
+    },
+    "zeta_mV": {
+     "value": -39,
+     "evidence": "both types of gold nanoparticles exhibited a zeta potential of approximately −39 mV"
+    },
+    "spr_nm": {
+     "value": 524,
+     "evidence": "with the process of seed-mediated growth, a red shift in the absorbance peak is observed, reaching 524 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "APTES-mediated silica coating",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "APTES",
+     "volume_mL": 0.4,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.4 mL of 1 mM APTES solution was added"
+    },
+    {
+     "role": "shell",
+     "name": "sodium silicate",
+     "volume_mL": 3.2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.5,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3.2 mL of 0.5 w% sodium silicate solution was added"
+    },
+    {
+     "role": "gold",
+     "name": "gold nanoparticles",
+     "volume_mL": 30,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "30 mL of gold nanoparticles was mixed with 0.4 mL of 1 mM APTES solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "the beaker was moved to an oil bath conditioned at 90 °C"
+   },
+   "time_min": {
+    "value": 90,
+    "evidence": "left for 1.5 h to complete the reaction"
+   },
+   "pH": {
+    "value": 10.8,
+    "evidence": "3.2 mL of 0.5 w% sodium silicate solution with pH = 10.8 was added"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 50,
+     "sd": 5,
+     "evidence": "SEM images were acquired, and the diameter of several particles was measured, yielding an average of 50 ± 5 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 52,
+     "evidence": "the subsequent addition of the silica shell resulted in a comparatively smaller increase of only 8 nm in the mean diameter"
+    },
+    "zeta_mV": {
+     "value": -43,
+     "evidence": "the addition of a silica shell shifted the zeta potential to −43 mV"
+    },
+    "spr_nm": {
+     "value": 526,
+     "evidence": "the growth of the SiO2 shell on the gold core causes a further 2 nm red shift"
+    }
+   },
+   "post_synthesis_modification": "SiO2 shell"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of gold nanoparticles was based on the Turkevich method with a citrate reduction approach. The seed-mediated growth method was used to grow the nanoparticles further. A silica shell was deposited on the gold nanoparticles using an APTES-mediated procedure. The characterization methods included UV–vis spectroscopy, DLS, zeta potential, SEM, TEM, and TXRF. The silica shell thickness was estimated using multiple methods, including TXRF, UV–vis, DLS, and TEM. The final core–shell particles had a relatively thin silica shell.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,160 @@
+{
+ "doi": "10.3390/pharmaceutics14102206",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated method with CTAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.085,
+     "concentration_mM": 29.4,
+     "evidence": "85 μL of HAuCl4 (29.4 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.46,
+     "concentration_mM": 10,
+     "evidence": "460 μL of NaBH4/NaOH solution was added (10 mM/0.01 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 4.915,
+     "concentration_mM": 100,
+     "evidence": "4.915 mL of CTAB (0.1 M)"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 1,
+     "concentration_mM": 10,
+     "evidence": "1000 μL of AgNO3 (10 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "hydroquinone",
+     "volume_mL": 0.5,
+     "concentration_mM": 100,
+     "evidence": "500 μL of hydroquinone (100 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 9.83,
+     "concentration_mM": 100,
+     "evidence": "9.83 mL of a CTAB solution (0.1 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 27,
+    "evidence": "The synthesis was carried out at 27 °C on a water bath to prevent the CTAB from crystallizing."
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "left to rest overnight"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 8.6,
+     "evidence": "their average sizes were 55 nm and 8.6 nm, respectively"
+    },
+    "rod_length_nm": {
+     "value": 55,
+     "evidence": "their average sizes were 55 nm and 8.6 nm, respectively"
+    },
+    "hydrodynamic_nm": {
+     "value": 84.7,
+     "evidence": "The Dh was 9.02 ± 4.1 nm and 84.7 ± 46.7 nm"
+    },
+    "zeta_mV": {
+     "value": -30,
+     "evidence": "the ζ-potential was estimated to be −30 ± 3.9 mV"
+    },
+    "spr_nm": {
+     "value": 1070,
+     "evidence": "showing a maximum absorbance for the longitudinal plasmon at 1070 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "cross-linked β-CD with DPC",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "other",
+     "name": "β-cyclodextrin",
+     "mass_mg": 1500,
+     "evidence": "Anhydrous β-CD (1.5 g)"
+    },
+    {
+     "role": "other",
+     "name": "diphenyl carbonate",
+     "mass_mg": 856,
+     "evidence": "DPC (0.856 g)"
+    }
+   ],
+   "temperature_C": {
+    "value": 95,
+    "evidence": "heated from 90 to 100 °C under constant stirring for 5 h"
+   },
+   "time_min": {
+    "value": 300,
+    "evidence": "heated from 90 to 100 °C under constant stirring for 5 h"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 90,
+     "evidence": "NSs have a spherical nature, with an average size of 90 nm"
+    }
+   }
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "melphalan",
+   "carrier_synthesis_id": "S2",
+   "metric": "encapsulation_efficiency_pct",
+   "definition_given": "the concentration of the complexed drug over the initial concentration of the drug",
+   "value": 70,
+   "evidence": "70% (EE%) and 61% (LC) for β–CD–MPH"
+  },
+  {
+   "drug": "melphalan",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": "Drug weight in NSsWeight of NSs×100%",
+   "value": 61,
+   "evidence": "70% (EE%) and 61% (LC) for β–CD–MPH"
+  },
+  {
+   "drug": "curcumin",
+   "carrier_synthesis_id": "S2",
+   "metric": "encapsulation_efficiency_pct",
+   "definition_given": "the concentration of the complexed drug over the initial concentration of the drug",
+   "value": 30,
+   "evidence": "30% (EE%) and 20% (LC%) for β-CD–CUR"
+  },
+  {
+   "drug": "curcumin",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": "Drug weight in NSsWeight of NSs×100%",
+   "value": 20,
+   "evidence": "30% (EE%) and 20% (LC%) for β-CD–CUR"
+  }
+ ],
+ "notes": "AuNRs were synthesized using a modified seed-mediated method with CTAB. NSs were synthesized by cross-linking β-CD with DPC. Drug loading of melphalan and curcumin into NSs was performed. The NSs–MPH and NSs–CUR complexes showed increased size compared to native NSs. The AuNRs were coated with PEG to remove CTAB. The NSs–drug complexes were used to stabilize AuNRs for photothermal drug release studies.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

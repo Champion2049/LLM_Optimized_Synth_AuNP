@@ -1,0 +1,135 @@
+{
+ "doi": "10.3390/biomedicines5020019",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "uses sodium borohydride as reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "Gold (III) chloride hydrate",
+     "volume_mL": 20,
+     "concentration_mM": 0.588,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A total of 588 µM of gold (III) chloride hydrate was mixed with 1mM of PVP in 20 mL of Milli-Q water"
+    },
+    {
+     "role": "reducer",
+     "name": "Sodium borohydride",
+     "volume_mL": 0.6,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The Au3+ ions in the composite were reduced by using sodium borohydride solution (1 mM, 600 µL)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "Polyvinyl pyrrolidone K-30",
+     "volume_mL": 20,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Polyvinyl pyrrolidone is used as the capping or stabilizing agent"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": null
+   },
+   "time_min": {
+    "value": 40,
+    "evidence": "The solution was stirred for 40 min to obtain a stable gold nanoparticle solution"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 120.7,
+     "sd": null,
+     "evidence": "Particle size analysis was done by dynamic light scattering which gave a peak maxima at 120.7 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 120.7,
+     "evidence": "Particle size analysis was done by dynamic light scattering which gave a peak maxima at 120.7 nm"
+    },
+    "zeta_mV": {
+     "value": -7.32,
+     "evidence": "The zeta potential value of −7.32 indicates that the nanoparticle is slightly negatively charged"
+    },
+    "spr_nm": {
+     "value": 539,
+     "evidence": "UV-Vis Spectroscopy of PVP-AuNps showed heavy absorbance at 539 nm"
+    }
+   },
+   "post_synthesis_modification": "PVP coating"
+  },
+  {
+   "id": "S2",
+   "source": "cited",
+   "route": "Turkevich",
+   "route_reason": "uses citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "Gold (III) chloride",
+     "volume_mL": 50,
+     "concentration_pct_wv": 1.0,
+     "concentration_mM": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "For this, 200 µL of 1% gold chloride was added to 50 mL boiling distilled water"
+    },
+    {
+     "role": "reducer",
+     "name": "Tri-sodium citrate",
+     "volume_mL": 1,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "It was followed by the addition of 1 mL 0.05 M tri-sodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "kept at constant stirring"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "After 15 to 20 min, a deep ruby red colour appeared"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The PVP-AuNps synthesis is described in detail, while the bare AuNps (bAuNps) are cited as using the Turkevich method. The PVP-AuNps are characterized with DLS, TEM, and zeta potential. The PVP-AuNps are used to inhibit HEWL amyloidogenesis, but no drug loading is reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

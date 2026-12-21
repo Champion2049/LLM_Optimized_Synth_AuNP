@@ -1,0 +1,141 @@
+{
+ "doi": "10.3390/pharmaceutics12030204",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "GRs synthesized using CTAB, HAuCl4, AgNO3, and ascorbic acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AgNO3, HAuCl4, and ascorbic acid were added to CTAB to produce Au seeds."
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AgNO3, HAuCl4, and ascorbic acid were added to CTAB to produce Au seeds."
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AgNO3, HAuCl4, and ascorbic acid were added to CTAB to produce Au seeds."
+    }
+   ],
+   "temperature_C": {
+    "value": 27,
+    "evidence": "After reacting at 27 °C for 24 h, the supernatant was removed using centrifugation at 13,000× g for 15 min."
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "After reacting at 27 °C for 24 h, the supernatant was removed using centrifugation at 13,000× g for 15 min."
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 14.2,
+     "sd": 0.8,
+     "evidence": "The synthesized GRs had a long axis of 53.2 ± 2.1 nm and a short axis of 14.2 ± 0.8 nm, with a consistent shape."
+    },
+    "rod_length_nm": {
+     "value": 53.2,
+     "sd": 2.1,
+     "evidence": "The synthesized GRs had a long axis of 53.2 ± 2.1 nm and a short axis of 14.2 ± 0.8 nm, with a consistent shape."
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 26.8,
+     "evidence": "The GRs had a positive charge of 26.8 mV due to the presence of CTAB."
+    },
+    "spr_nm": {
+     "value": 759,
+     "evidence": "The UV–vis spectra presented in Figure A3 show that the synthesized GRs had a surface plasmon resonance wavelength of 759 nm"
+    }
+   },
+   "post_synthesis_modification": "PNIPAM-SH coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "PNIPAM-SH grafted to GRs via 'grafting-to' method",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "PNIPAM-SH",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 10,
+     "evidence": "10 mg of PNIPAM-SH were mixed, and then DI water was added so that the total volume of the solution was 5 mL."
+    }
+   ],
+   "temperature_C": {
+    "value": 4,
+    "evidence": "This solution was reacted in the dark for 42 h at 260 RPM at 4 °C."
+   },
+   "time_min": {
+    "value": 2520,
+    "evidence": "This solution was reacted in the dark for 42 h at 260 RPM at 4 °C."
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 14.2,
+     "sd": 0.8,
+     "evidence": "The synthesized GRs had a long axis of 53.2 ± 2.1 nm and a short axis of 14.2 ± 0.8 nm, with a consistent shape."
+    },
+    "rod_length_nm": {
+     "value": 53.2,
+     "sd": 2.1,
+     "evidence": "The synthesized GRs had a long axis of 53.2 ± 2.1 nm and a short axis of 14.2 ± 0.8 nm, with a consistent shape."
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -30.3,
+     "evidence": "The zeta potential was −30.3 mV due to the PNIPAM on the GR surface"
+    },
+    "spr_nm": {
+     "value": 786,
+     "evidence": "The UV–vis spectra presented in Figure A3 show that the synthesized GRs had a surface plasmon resonance wavelength of 759 nm, while the PNIPAM/GR-DOX had a wavelength of 786 nm"
+    }
+   },
+   "post_synthesis_modification": "DOX conjugation"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_efficiency_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": null,
+   "surface_chemistry": "electrostatic interactions",
+   "evidence": "The amount of bound DOX was calculated by comparing the absorbance with the standard DOX curve, and the drug-loading efficiency was calculated using the following Equation (1):(1)Doxorubicin loading efficacy (%)=Initial DOX Conc. − unbound DOX Conc.Initial DOX Conc.×100"
+  }
+ ],
+ "notes": "The drug-loading efficiency value is not provided in the text. The PNIPAM-SH synthesis is described but not classified as a gold synthesis. The PNIPAM/GR-DOX is a drug-loaded form of the PNIPAM/GR complex. The definition of loading efficiency is not verbatim in the input and is therefore set to null.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

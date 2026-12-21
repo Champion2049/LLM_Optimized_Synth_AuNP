@@ -1,0 +1,464 @@
+{
+ "doi": "10.1021/acsomega.5c09136",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "NaBH4 used as reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 500,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 0.5 mM HAuCl4 were added."
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 200 mM CTAB and 5 mL of 0.5 mM HAuCl4 were added."
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.3,
+     "concentration_mM": 10000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "300 μL of freshly prepared 10 mM NaBH4 was added rapidly."
+    }
+   ],
+   "temperature_C": {
+    "value": 27,
+    "evidence": "The synthesis of the gold seed particles was performed in an oil bath at 27 °C."
+   },
+   "time_min": {
+    "value": 35,
+    "evidence": "The mixture was slowly stirred for 5 min... stirred at 1400 rpm for 30 min."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13.2,
+     "sd": 1.1,
+     "evidence": "The size was calculated to be around 100 nm, double the value reported in the present study (∼47 nm)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "Seed-mediated growth using CTAB",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 20,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "49 mL of 50 mM CTAB along with 20 mL of 1 mM HAuCl4 were added."
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 99,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "440 mg of hydroquinone and 50 mL of 50 mM CTAB were added to a round-bottom flask... 49 mL of 50 mM CTAB..."
+    },
+    {
+     "role": "reducer",
+     "name": "hydroquinone",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 440,
+     "evidence": "440 mg of hydroquinone and 50 mL of 50 mM CTAB were added to a round-bottom flask."
+    },
+    {
+     "role": "reducer",
+     "name": "AgNO3",
+     "volume_mL": 2,
+     "concentration_mM": 10000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "120 μL of seed solution, 2 mL of 10 mM AgNO3, and 30 mL of 1 mM HAuCl4 were introduced."
+    },
+    {
+     "role": "seed",
+     "name": "gold seed solution",
+     "volume_mL": 0.12,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "120 μL of seed solution, 2 mL of 10 mM AgNO3, and 30 mL of 1 mM HAuCl4 were introduced."
+    }
+   ],
+   "temperature_C": {
+    "value": 40,
+    "evidence": "The synthesis was carried out in an oil bath at 40 °C."
+   },
+   "time_min": {
+    "value": 65,
+    "evidence": "The mixture was stirred at 400 rpm for 5 min... stirred at 800 rpm for 1 h."
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 27,
+     "sd": null,
+     "evidence": "For samples 1 and 2, the sizes were calculated to be 27 and 51 nm, respectively."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 82.6,
+     "evidence": "Sample 2 (HQ 1/2n) displayed an unusual inversion, with dΗ (82.6 nm) significantly smaller than dTEM (51 nm)."
+    },
+    "zeta_mV": {
+     "value": 30,
+     "evidence": "High zeta potentials in HQ-based samples (>30 mV) indicate good electrostatic stabilization."
+    },
+    "spr_nm": {
+     "value": 780,
+     "evidence": "Sample 2 displays a strong, red-shifted longitudinal band centered ∼ 780 nm."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "Seed-mediated growth using CTAB",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 20,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "49 mL of 50 mM CTAB along with 20 mL of 1 mM HAuCl4 were added."
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 99,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "440 mg of hydroquinone and 50 mL of 50 mM CTAB were added to a round-bottom flask... 49 mL of 50 mM CTAB..."
+    },
+    {
+     "role": "reducer",
+     "name": "hydroquinone",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 220,
+     "evidence": "For sample 3, (HQ-AA), 220 mg of hydroquinone was used."
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 5,
+     "concentration_mM": 1050,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an additional reducing agent—5 μL of ΑΑ (1.05 M)—was introduced."
+    },
+    {
+     "role": "reducer",
+     "name": "AgNO3",
+     "volume_mL": 2,
+     "concentration_mM": 10000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "120 μL of seed solution, 2 mL of 10 mM AgNO3, and 30 mL of 1 mM HAuCl4 were introduced."
+    },
+    {
+     "role": "seed",
+     "name": "gold seed solution",
+     "volume_mL": 0.12,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "120 μL of seed solution, 2 mL of 10 mM AgNO3, and 30 mL of 1 mM HAuCl4 were introduced."
+    }
+   ],
+   "temperature_C": {
+    "value": 40,
+    "evidence": "The synthesis was carried out in an oil bath at 40 °C."
+   },
+   "time_min": {
+    "value": 65,
+    "evidence": "The mixture was stirred at 400 rpm for 5 min... stirred at 800 rpm for 1 h."
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 47,
+     "sd": null,
+     "evidence": "the size was calculated to be around 100 nm, double the value reported in the present study (∼47 nm)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 82.6,
+     "evidence": "Sample 2 (HQ 1/2n) displayed an unusual inversion, with dΗ (82.6 nm) significantly smaller than dTEM (51 nm)."
+    },
+    "zeta_mV": {
+     "value": 30,
+     "evidence": "High zeta potentials in HQ-based samples (>30 mV) indicate good electrostatic stabilization."
+    },
+    "spr_nm": {
+     "value": 780,
+     "evidence": "Sample 2 displays a strong, red-shifted longitudinal band centered ∼ 780 nm."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "Seed-mediated growth using CTAB",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 20,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "49 mL of 50 mM CTAB along with 20 mL of 1 mM HAuCl4 were added."
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 99,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "440 mg of hydroquinone and 50 mL of 50 mM CTAB were added to a round-bottom flask... 49 mL of 50 mM CTAB..."
+    },
+    {
+     "role": "reducer",
+     "name": "hydrazine",
+     "volume_mL": 22,
+     "concentration_mM": 702,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "hydroquinone was replaced with hydrazine (0.702 Μ), using 22 and 11 μL, respectively."
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 5,
+     "concentration_mM": 1050,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an additional reducing agent—5 μL of ΑΑ (1.05 M)—was introduced."
+    },
+    {
+     "role": "reducer",
+     "name": "AgNO3",
+     "volume_mL": 2,
+     "concentration_mM": 10000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "120 μL of seed solution, 2 mL of 10 mM AgNO3, and 30 mL of 1 mM HAuCl4 were introduced."
+    },
+    {
+     "role": "seed",
+     "name": "gold seed solution",
+     "volume_mL": 0.12,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "120 μL of seed solution, 2 mL of 10 mM AgNO3, and 30 mL of 1 mM HAuCl4 were introduced."
+    }
+   ],
+   "temperature_C": {
+    "value": 40,
+    "evidence": "The synthesis was carried out in an oil bath at 40 °C."
+   },
+   "time_min": {
+    "value": 65,
+    "evidence": "The mixture was stirred at 400 rpm for 5 min... stirred at 800 rpm for 1 h."
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 17.5,
+     "sd": null,
+     "evidence": "Samples 4 and 5 (Hz-AA 2n and Hz-AA 1/2n) both exhibited extremely large dΗ values (∼628 nm) despite small dTEM (∼17.5 nm)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 628,
+     "evidence": "Samples 4 and 5 (Hz-AA 2n and Hz-AA 1/2n) both exhibited extremely large dΗ values (∼628 nm)."
+    },
+    "zeta_mV": {
+     "value": 3.4,
+     "evidence": "Samples 4 and 5 (Hz-AA 2n and Hz-AA 1/2n) both exhibited extremely large dΗ values (∼628 nm)... zeta potential (3.4 mV and 1.5 mV respectively)."
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "Sample 4 (green) shows a dominant transverse peak (∼520 nm)."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S5",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "Seed-mediated growth using CTAB",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 20,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "49 mL of 50 mM CTAB along with 20 mL of 1 mM HAuCl4 were added."
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 99,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "440 mg of hydroquinone and 50 mL of 50 mM CTAB were added to a round-bottom flask... 49 mL of 50 mM CTAB..."
+    },
+    {
+     "role": "reducer",
+     "name": "hydrazine",
+     "volume_mL": 11,
+     "concentration_mM": 702,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "hydroquinone was replaced with hydrazine (0.702 Μ), using 22 and 11 μL, respectively."
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 5,
+     "concentration_mM": 1050,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an additional reducing agent—5 μL of ΑΑ (1.05 M)—was introduced."
+    },
+    {
+     "role": "reducer",
+     "name": "AgNO3",
+     "volume_mL": 2,
+     "concentration_mM": 10000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "120 μL of seed solution, 2 mL of 10 mM AgNO3, and 30 mL of 1 mM HAuCl4 were introduced."
+    },
+    {
+     "role": "seed",
+     "name": "gold seed solution",
+     "volume_mL": 0.12,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "120 μL of seed solution, 2 mL of 10 mM AgNO3, and 30 mL of 1 mM HAuCl4 were introduced."
+    }
+   ],
+   "temperature_C": {
+    "value": 40,
+    "evidence": "The synthesis was carried out in an oil bath at 40 °C."
+   },
+   "time_min": {
+    "value": 65,
+    "evidence": "The mixture was stirred at 400 rpm for 5 min... stirred at 800 rpm for 1 h."
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 17.5,
+     "sd": null,
+     "evidence": "Samples 4 and 5 (Hz-AA 2n and Hz-AA 1/2n) both exhibited extremely large dΗ values (∼628 nm) despite small dTEM (∼17.5 nm)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 628,
+     "evidence": "Samples 4 and 5 (Hz-AA 2n and Hz-AA 1/2n) both exhibited extremely large dΗ values (∼628 nm)."
+    },
+    "zeta_mV": {
+     "value": 1.5,
+     "evidence": "Samples 4 and 5 (Hz-AA 2n and Hz-AA 1/2n) both exhibited extremely large dΗ values (∼628 nm)... zeta potential (3.4 mV and 1.5 mV respectively)."
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "Sample 4 (green) shows a dominant transverse peak (∼520 nm)."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Multiple samples were synthesized with different reducing agents and concentrations. Each sample was treated as a separate synthesis. The text mentions a 'novel' synthetic route for samples 4 and 5, but no specific details are provided beyond the reagent types and amounts.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

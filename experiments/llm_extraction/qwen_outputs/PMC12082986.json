@@ -1,0 +1,59 @@
+{
+ "doi": "10.1186/s13065-025-01498-y",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of boiling HAuCl4 (0.01%) solution"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of sodium citrate (1%) solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "boiling HAuCl4"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "kept at 4 °C in dark condition for the next uses"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "FeMOF synthesis is not a gold nanoparticle synthesis and is omitted. AuNPs synthesis is described as 'citrate reduction method' and is attributed to Chaichi et al. [37]. The AuNPs were stored at 4 °C, but no specific time is given for the synthesis step. No size data is directly reported for AuNPs in the synthesis section.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

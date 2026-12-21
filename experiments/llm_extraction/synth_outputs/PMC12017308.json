@@ -1,0 +1,76 @@
+{
+  "doi": "10.1126/sciadv.adw7032",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "in situ NaBH4 reduction of Au(I)-thiolate complexes (CD and c(RGDfC) ligands) giving ultrasmall AuNPs",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "stabilizer", "name": "mercapto-beta-cyclodextrin (CD)", "volume_mL": 3, "concentration_mM": 1.0, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "CD (1.0 mM), c(RGDfC) (1.0 mM), and HAuCl4 (1.0 mM) were added to a 5-ml centrifuge tube with a total volume of 3 ml under stirring for 30 min"},
+        {"role": "stabilizer", "name": "c(RGDfC)", "volume_mL": 3, "concentration_mM": 1.0, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "CD (1.0 mM), c(RGDfC) (1.0 mM), and HAuCl4 (1.0 mM) were added to a 5-ml centrifuge tube with a total volume of 3 ml under stirring for 30 min"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 3, "concentration_mM": 1.0, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "CD (1.0 mM), c(RGDfC) (1.0 mM), and HAuCl4 (1.0 mM) were added to a 5-ml centrifuge tube with a total volume of 3 ml under stirring for 30 min"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": null, "concentration_mM": 2.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Then, NaBH4 (2.5 mM) was rapidly added to the solution, and the pH of the solution was maintained at 8.5"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 2880, "evidence": "After 2 days, the excess ligands of the solution were purified by dialysis"},
+      "pH": {"value": 8.5, "evidence": "the pH of the solution was maintained at 8.5"},
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 1.4, "sd": 0.3, "evidence": "AuNP-1 and AuNP-2 exhibited identical ultrasmall core sizes of 1.4 ± 0.3 and 1.7 ± 0.3 nm, respectively"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "in situ NaBH4 reduction with SH-MH and SH-PEG-Ad ligands, then DOX conjugated via hydrazone",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "stabilizer", "name": "SH-MH (3-mercaptopropanehydrazide)", "volume_mL": 3, "concentration_mM": 1.0, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "3 ml of SH-MH (1.0 mM), SH-PEG-Ad (1.0 mM), and HAuCl4 (1.0 mM) were added to a 5-ml centrifugation tube under stirring for 30 min"},
+        {"role": "stabilizer", "name": "SH-PEG-Ad", "volume_mL": 3, "concentration_mM": 1.0, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "3 ml of SH-MH (1.0 mM), SH-PEG-Ad (1.0 mM), and HAuCl4 (1.0 mM) were added to a 5-ml centrifugation tube under stirring for 30 min"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 3, "concentration_mM": 1.0, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "3 ml of SH-MH (1.0 mM), SH-PEG-Ad (1.0 mM), and HAuCl4 (1.0 mM) were added to a 5-ml centrifugation tube under stirring for 30 min"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": null, "concentration_mM": 2.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "NaBH4 (2.5 mM) was rapidly added to the solution, and the reaction time was 2 days"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 2880, "evidence": "NaBH4 (2.5 mM) was rapidly added to the solution, and the reaction time was 2 days"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 1.7, "sd": 0.3, "evidence": "AuNP-1 and AuNP-2 exhibited identical ultrasmall core sizes of 1.4 ± 0.3 and 1.7 ± 0.3 nm, respectively"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "DOX conjugated through pH-responsive hydrazone bond (DOX 0.46 mg/ml, triethylamine, 48 h)"
+    }
+  ],
+  "drug_loading": [
+    {"drug": "doxorubicin",
+     "carrier_synthesis_id": "S2",
+     "metric": "other",
+     "definition_given": null,
+     "value": 11.9,
+     "particle_size_nm": 1.7,
+     "surface_chemistry": "SH-MH and SH-PEG-Ad ligands, DOX via hydrazone bond",
+     "evidence": "the loading efficiency was determined to be approximately 11.9 μM of DOX per 1 μM of AuNP-2"}
+  ],
+  "notes": "Drug loading is a molar ratio (uM DOX per uM AuNP-2), not a percentage. AuNP-0 (SH-PEG instead of c(RGDfC)) and controls AuNP-3/4 have no separate numeric recipes. Core sizes are described as high-resolution TEM results. Time of 2 days for S1 comes from the purification step wording."
+}

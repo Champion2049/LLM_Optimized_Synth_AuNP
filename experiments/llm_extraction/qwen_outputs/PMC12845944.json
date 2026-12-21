@@ -1,0 +1,122 @@
+{
+ "doi": "10.3390/toxics14010002",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Other",
+   "route_reason": "synthesized as described in [38]",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "iron",
+     "name": "FeCl2",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 3420,
+     "evidence": "A total of 3.42 g FeCl2, 9.19 g FeCl3, and 100 mL of 2 M HCl was added to 20 mL of water."
+    },
+    {
+     "role": "iron",
+     "name": "FeCl3",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 9190,
+     "evidence": "A total of 3.42 g FeCl2, 9.19 g FeCl3, and 100 mL of 2 M HCl was added to 20 mL of water."
+    },
+    {
+     "role": "acid",
+     "name": "HCl",
+     "volume_mL": 100,
+     "concentration_mM": 2000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A total of 3.42 g FeCl2, 9.19 g FeCl3, and 100 mL of 2 M HCl was added to 20 mL of water."
+    },
+    {
+     "role": "base",
+     "name": "NaOH",
+     "volume_mL": 300,
+     "concentration_mM": 2000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Then, 300 mL of 2 M NaOH was added under vigorous stirring (860 rpm) using an Ekros-8300 overhead stirrer (Ekros, St. Petersburg, Russia)."
+    },
+    {
+     "role": "stabilizer",
+     "name": "TMACl",
+     "volume_mL": 50,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The magnetite nanoparticles were mixed with 50 mL 0.1 M TMACl."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The reaction mixture was stirred for 30 min."
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "The reaction mixture was stirred for 30 min."
+   },
+   "pH": {
+    "value": null,
+    "evidence": "The reaction mixture was stirred for 30 min."
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 100,
+     "sd": 12,
+     "evidence": "TEM micrographs of the synthesized MNPs indicate the formation of aggregates with an average diameter of 100 ± 12 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 920,
+     "sd": 68,
+     "evidence": "The values of the hydrodynamic diameter determined by DLS were 920 ± 68 nm (Figure 3b)."
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "cited",
+   "route": "Other",
+   "route_reason": "synthesized as described in [39]",
+   "uses_seed_from": null,
+   "reagents": [],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 31.5,
+     "sd": 9.3,
+     "evidence": "The average diameter of the synthesized GNPs was 31.5 ± 9.3 nm (n = 171, the minimum value was 16.8 nm, and the maximum value was 65.2 nm) with a degree of ellipticity of 1.25 ± 0.07 (Figure 3c,d)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of GNPs is cited from [39], but no details are provided in the text. The MNPs are described as forming aggregates with an average diameter of 100 ± 12 nm by TEM and 920 ± 68 nm by DLS. The GNPs have an average diameter of 31.5 ± 9.3 nm by TEM.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

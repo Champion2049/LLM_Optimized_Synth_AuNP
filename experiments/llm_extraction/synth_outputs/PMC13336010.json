@@ -1,0 +1,46 @@
+{
+  "doi": "10.1002/advs.75804",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "one-pot ascorbic acid reduction of HAuCl4 at 80 C",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 0.25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "into preheated HAuCl4 (0.25 mm, 80°C)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": null, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Rapid injection (10 mL/s) of AA (100 mm)"}
+      ],
+      "temperature_C": {"value": 80, "evidence": "into preheated HAuCl4 (0.25 mm, 80°C)"},
+      "time_min": {"value": 10, "evidence": "yielded a burgundy colloid within 10 min"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 23.2, "sd": 3.8, "evidence": "spherical particles with an average diameter of 23.2 ± 3.8 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null,
+        "zeta_mV": {"value": -21.0, "evidence": "and −21.0 ± 5.5 mV for AA"},
+        "spr_nm": {"value": 521.0, "evidence": "band centered at 521.0 nm"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "cited",
+      "route": "Turkevich",
+      "route_reason": "citrate-stabilized control AuNPs prepared by a typical protocol",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null,
+        "zeta_mV": {"value": -39.3, "evidence": "which yielded values of −39.3 ± 7.0 mV for Cit"},
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Volumes of the AA-AuNP synthesis not given in the excerpt."
+}

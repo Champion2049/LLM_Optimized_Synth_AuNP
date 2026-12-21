@@ -1,0 +1,180 @@
+{
+ "doi": "10.34172/bi.2022.23682",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "synthesis of Fe3O4 NPs according to literature",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "iron",
+     "name": "FeCl3-6H2O",
+     "volume_mL": 4,
+     "concentration_mM": 1000,
+     "evidence": "4 mL of ferric chloride solution (1 M)"
+    },
+    {
+     "role": "iron",
+     "name": "FeCl2-4H2O",
+     "volume_mL": 1,
+     "concentration_mM": 2000,
+     "evidence": "1 mL of ferrous chloride solution (2 M, in 2N hydrochloride)"
+    },
+    {
+     "role": "pH",
+     "name": "ammonia solution",
+     "volume_mL": 50,
+     "concentration_mM": 700,
+     "evidence": "50 mL of ammonia solution (0.7 M)"
+    },
+    {
+     "role": "acid",
+     "name": "HClO4",
+     "volume_mL": 50,
+     "concentration_mM": 2000,
+     "evidence": "50 mL of diluted HClO4 (2 M)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 30,
+    "evidence": "After stirring the solution for 30 minutes"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of HAuCl4 with sodium citrate in the presence of Fe3O4 NPs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_pct_wv": 0.6,
+     "evidence": "HAuCl4 aqueous solution (5 mL, 3 mg/mL)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate dehydrate",
+     "volume_mL": 2,
+     "concentration_mM": 40,
+     "evidence": "sodium citrate (2 mL, 40 mM)"
+    },
+    {
+     "role": "seed",
+     "name": "Fe3O4 NPs",
+     "volume_mL": 2,
+     "evidence": "2 mL of as-prepared Fe3O4 NPs"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "was heated until boiling"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 25,
+     "evidence": "The average diameter was about 25–30 nm for the Fe3O4@AuNPs."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 40,
+     "evidence": "Particle-size analysis showed that the Fe3O4@AuNPs had an average diameter of 30-40 nm"
+    },
+    "zeta_mV": {
+     "value": -23.2,
+     "evidence": "As seen in Table 1, the binding of PEG to Fe3O4@AuNPs increased the zeta potential from -23.2 mV to -3.4 mV."
+    },
+    "spr_nm": {
+     "value": 525,
+     "evidence": "Characteristic surface plasmon resonance (SPR) bond of Fe3O4@AuNPs was observed close to 525 nm."
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "conjugation of TZ-PEG-OPSS to PEG-Fe3O4@AuNPs",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "PEG-SH",
+     "volume_mL": 0.04,
+     "concentration_mM": 250,
+     "evidence": "40 µL of 250 µM PEG-SH"
+    },
+    {
+     "role": "other",
+     "name": "TZ-PEG-OPSS",
+     "mass_mg": 0.2,
+     "evidence": "200 µg TZ-PEG-OPSS"
+    }
+   ],
+   "temperature_C": {
+    "value": 4,
+    "evidence": "allowed to proceed for 1 hour at 4°C"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "allowed to proceed for 1 hour at 4°C"
+   },
+   "pH": {
+    "value": 7.5,
+    "evidence": "in PBS, pH 7.5"
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 70,
+     "evidence": "After conjugation of TZ to the NPs, there was a slight increase in particle size to 60-70 nm"
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "TZ conjugation"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "TZ",
+   "carrier_synthesis_id": "S3",
+   "metric": "loading_efficiency_pct",
+   "definition_given": null,
+   "value": 73,
+   "particle_size_nm": 70,
+   "surface_chemistry": "PEG-SH, then TZ via OPSS",
+   "evidence": "The conjugation percentage of TZ-PEG-OPSS on the surface of Fe3O4@AuNPs was found to be 73 %."
+  }
+ ],
+ "notes": "The Fe3O4@AuNPs were synthesized using a citrate reduction method in the presence of Fe3O4 NPs. The Fe3O4 NPs were synthesized according to literature. The Fe3O4@AuNPs were then PEGylated and conjugated with TZ-PEG-OPSS. The conjugation efficiency was reported as 73%. The particle size increased from 30-40 nm to 60-70 nm after conjugation.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

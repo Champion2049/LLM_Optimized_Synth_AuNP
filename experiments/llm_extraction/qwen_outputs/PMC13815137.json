@@ -1,0 +1,132 @@
+{
+ "doi": "10.1186/s11671-026-05158-5",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "uses sodium citrate as reducing and stabilizing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "hydrogen tetrachloroaurate",
+     "volume_mL": 20,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 mL of 1 mM hydrogen tetrachloroaurate solution was prepared with deionized water"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.0,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of 1% sodium citrate solution prepared with deionized water"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "brought to a boil on a heated stirrer plate"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "The reaction between hydrogen tetrachloroaurate and sodium citrate required approximately 10 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 19.81,
+     "sd": 0.6,
+     "evidence": "The mean size of AuNPs following synthesis was 19.81 ± 0.60 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 63.67,
+     "evidence": "Mean sizes were 63.67 ± 0.80 nm (week 1)"
+    },
+    "zeta_mV": {
+     "value": -41.9,
+     "evidence": "AuNPs displayed a zeta potential of -41.9 ± 3.3 mV at synthesis"
+    },
+    "spr_nm": {
+     "value": 523,
+     "evidence": "For AuNPs, UV-vis spectroscopy showed a characteristic absorbance peak of 0.5322 a.u. at 523 nm"
+    }
+   },
+   "post_synthesis_modification": "centrifugation and resuspension in deionized water"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "green synthesis using quercetin as reducing and capping agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "hydrogen tetrachloroaurate",
+     "volume_mL": 20,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 mL of 1 mM hydrogen tetrachloroaurate solution was prepared with deionized water"
+    },
+    {
+     "role": "reducer",
+     "name": "quercetin",
+     "volume_mL": 0.1,
+     "concentration_mM": 85.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.1 mL of 85 mM quercetin solution prepared with dimethyl sulfoxide (DMSO)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "brought to a boil on a heated stirrer plate"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "The reaction between hydrogen tetrachloroaurate and quercetin required approximately 30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 63.67,
+     "sd": 0.8,
+     "evidence": "Mean sizes were 63.67 ± 0.80 nm (week 1)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 63.67,
+     "evidence": "Mean sizes were 63.67 ± 0.80 nm (week 1)"
+    },
+    "zeta_mV": {
+     "value": -36.8,
+     "evidence": "For Q-AuNPs, the initial zeta potential was ​-36.8 ± 0.5 mV"
+    },
+    "spr_nm": {
+     "value": 540,
+     "evidence": "For Q-AuNPs, spectra showed an absorbance peak of 0.4189 a.u. at 540 nm"
+    }
+   },
+   "post_synthesis_modification": "centrifugation, oven-drying, and resuspension in deionized water"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes two syntheses: one using sodium citrate (Turkevich method) and another using quercetin as a green synthesis method. The characterization data includes DLS and zeta potential measurements, but no drug loading data is reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

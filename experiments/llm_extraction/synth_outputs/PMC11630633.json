@@ -1,0 +1,31 @@
+{
+  "doi": "10.1016/j.ajps.2024.100944",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "boiling HAuCl4 reduced by trisodium citrate (Frens method)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 100, "concentration_mM": 0.243, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4 aqueous solution (100 ml, 2.43 × 10−4 M) was boiled under vigorous agitation"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "trisodium citrate solution (1 ml, 1 %) was introduced"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "HAuCl4 aqueous solution (100 ml, 2.43 × 10−4 M) was boiled under vigorous agitation"},
+      "time_min": {"value": 15, "evidence": "The mixture continued to boil for 15 min."},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 38.7, "evidence": "with a hydrodynamic diameter of 38.7 nm"},
+        "zeta_mV": {"value": -8.4, "evidence": "a negative surface charge of −8.4 mV"},
+        "spr_nm": {"value": 533, "evidence": "a characteristic plasmon resonance peak at 533 nm"}
+      },
+      "post_synthesis_modification": "SH-PEG-COOH, PEI, NHS-PEG-Mal and TAT peptide (AuPPT)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "TEM size of 36.5 nm belongs to the final AuPPT particles, not the bare citrate AuNPs, so not recorded. Retinoic-acid-type loading content has a formula but no value in the excerpt."
+}

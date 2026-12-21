@@ -1,0 +1,76 @@
+{
+ "doi": "10.1039/d2ra01858f",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of HAuCl4 with NaBH4 in the presence of cysteamine",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "hydrogen tetrachloroaurate(iii) trihydrate",
+     "volume_mL": 39.6,
+     "concentration_mM": 1.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an aqueous solution of hydrogen tetrachloroaurate(iii) trihydrate (1.5 mM, 39.6 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "volume_mL": 0.01,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "freshly prepared sodium borohydride (10 mM, 10 μL)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "cysteamine hydrochloride",
+     "volume_mL": 0.4,
+     "concentration_mM": 213,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an aqueous solution of cysteamine hydrochloride (213 mM, 400 μL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirred vigorously for 20 min at room temperature in the dark"
+   },
+   "time_min": {
+    "value": 80,
+    "evidence": "stirred vigorously for 20 min ... stirred for a further 60 min"
+   },
+   "pH": {
+    "value": 7,
+    "evidence": "phosphate buffer at pH 7.0 was used"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 33.8,
+     "sd": 3.5,
+     "evidence": "an average diameter of 33.8 ± 3.5 nm"
+    },
+    "spr_nm": {
+     "value": 525,
+     "evidence": "a characteristic absorption peak at 525 nm"
+    },
+    "zeta_mV": {
+     "value": 13.9,
+     "evidence": "a surface potential of 13.9 ± 0.5 mV"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis was described in two sections. The first section gives the reagent volumes and concentrations, while the second section confirms the characterization data. The particle size was reported as 33.8 ± 3.5 nm in one section and 32.65 ± 5.36 nm in another; the first value was used as it was explicitly stated in the synthesis section.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

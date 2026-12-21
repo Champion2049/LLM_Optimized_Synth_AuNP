@@ -1,0 +1,149 @@
+{
+ "doi": "10.3390/nano10091717",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Citrate-NaBH4",
+   "route_reason": "synthesized according to Duff et al. using citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "hydrogen tetrachloroaurate(III) hydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "using tetrakis(hydroxymethyl)phosphonium chloride (Sigma–Aldrich, St. Louis, MO, USA, 404861) and hydrogen tetrachloroaurate(III) hydrate (Sigma–Aldrich, St. Louis, MO, USA, 254169)."
+    },
+    {
+     "role": "reducer",
+     "name": "tetrakis(hydroxymethyl)phosphonium chloride",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "using tetrakis(hydroxymethyl)phosphonium chloride (Sigma–Aldrich, St. Louis, MO, USA, 404861) and hydrogen tetrachloroaurate(III) hydrate (Sigma–Aldrich, St. Louis, MO, USA, 254169)."
+    },
+    {
+     "role": "stabilizer",
+     "name": "citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Citrate stabilizes the particles, minimizing aggregation."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "Particles were also observed and measured on a Bruker Multimode Atomic Force Microscope (AFM) to yield a size of approximately 3.86 ± 1.27 nm."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "Z-potential values of −55.6 ± 13.5 mV were obtained, which confirm the presence of a layer of absorbed citrate anions."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 3.86,
+     "sd": 1.27,
+     "evidence": "Particles were also observed and measured on a Bruker Multimode Atomic Force Microscope (AFM) to yield a size of approximately 3.86 ± 1.27 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -55.6,
+     "evidence": "Z-potential values of −55.6 ± 13.5 mV were obtained, which confirm the presence of a layer of absorbed citrate anions."
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "synthesized using citric acid and gold (III) chloride",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "gold (III) chloride",
+     "volume_mL": 7,
+     "concentration_mM": 0.033,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Finally, after about one minute, 7 mL of 0.033 M gold (III) chloride was rapidly added to the boiling solution and left on the hot plate for four minutes until the observed color change was complete."
+    },
+    {
+     "role": "reducer",
+     "name": "citric acid",
+     "volume_mL": 4.8,
+     "concentration_mM": 0.039,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "After 30 s of refluxing, 4.8 mL of 0.039 M aqueous citrate was added to the flask."
+    },
+    {
+     "role": "stabilizer",
+     "name": "citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Citrate stabilizes the particles, minimizing aggregation."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "600 μL of MilliQ was added to an Erlenmeyer flask and placed on a hot plate until vigorous boiling."
+   },
+   "time_min": {
+    "value": 4,
+    "evidence": "Finally, after about one minute, 7 mL of 0.033 M gold (III) chloride was rapidly added to the boiling solution and left on the hot plate for four minutes until the observed color change was complete."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 37.39,
+     "sd": 5.52,
+     "evidence": "Particles were also observed and measured on a FEI Nova NanoSEM 230 (FEI Co., Hillsboro, Oregon, USA) and a JEOL 1230 High Contrast TEM (JEOL, Peabody, MA, USA), yielding an average particle diameter of 37.39 ± 5.52 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -40.0,
+     "evidence": "The solutions yield Z-potentials of −40.0 ± 6.0 mV (5 replicates in 10 mM KCl solution where the result is reported as mean ± SD)."
+    },
+    "spr_nm": {
+     "value": 534,
+     "evidence": "The larger particle size resulted in a shift in the absorbance maximum to a higher wavelength at 534 nm, while the peak from the smaller particles was observed at 519 nm."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper mentions other particle sizes (e.g., 92 nm, 8 nm, 30 nm, 50 nm, 90 nm) but does not provide synthesis details for them. The 'small GNPs' and 'big GNPs' are synthesized with different citrate and gold chloride concentrations. The Z-potential and size measurements are from different instruments (AFM, TEM, DLS).",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

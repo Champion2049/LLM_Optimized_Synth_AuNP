@@ -1,0 +1,76 @@
+{
+  "doi": "10.1186/s11671-016-1461-2",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of boiling HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 50, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "A solution of HAuCl4 (1 mM, final concentration) in MilliQ water (50 mL)"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 5, "concentration_mM": 38.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "trisodium citrate solution (5 mL, 38.8 mM)"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "After boiling had commenced, trisodium citrate solution (5 mL, 38.8 mM) was added quickly"},
+      "time_min": {"value": 15, "evidence": "the solution was kept stirring for additional 15 min and then slowly cooled down to room temperature"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 13.19, "evidence": "ca. 13.19 nm (indicated as 13 nm in our text)"},
+        "zeta_mV": {"value": -33.76, "evidence": "−33.76 ± 0.58 mV for 13 nm AuNPs"},
+        "spr_nm": {"value": 520, "evidence": "The surface plasmon resonance peak of 3, 13, and 45 nm AuNPs appeared around 523, 520, and 535 nm"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of boiling HAuCl4 with changed citrate to gold ratio",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 50, "concentration_mM": 0.29, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "aqueous solution of HAuCl4 (50 mL, 0.29 mM)"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 4, "concentration_mM": 34, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "trisodium citrate solution (4 mL, 34 mM)"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "trisodium citrate solution (4 mL, 34 mM) was added quickly after boiling had commenced"},
+      "time_min": {"value": 15, "evidence": "we stopped boiling and kept stirring for additional 15 min to cool it to room temperature"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 2.94, "evidence": "ca. 2.94 nm (indicated as 3 nm in our text)"},
+        "zeta_mV": {"value": -22.9, "evidence": "−22.9 ± 0.3 mV for 3 nm AuNPs"},
+        "spr_nm": {"value": 523, "evidence": "The surface plasmon resonance peak of 3, 13, and 45 nm AuNPs appeared around 523, 520, and 535 nm"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "commercial",
+      "route": "Other",
+      "route_reason": "purchased from British BioCell International",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 44.74, "evidence": "ca. 44.74 nm (indicated as 45 nm in our text)"},
+        "zeta_mV": {"value": -31.93, "evidence": "−31.93 ± 0.41 mV for 45 nm AuNPs"},
+        "spr_nm": {"value": 535, "evidence": "The surface plasmon resonance peak of 3, 13, and 45 nm AuNPs appeared around 523, 520, and 535 nm"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Sizes (3, 13, 45 nm) are from DLS only, so tem_diameter_nm left null. Excerpt ends mid-sentence."
+}

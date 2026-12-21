@@ -1,0 +1,64 @@
+{
+ "doi": "10.1039/d0ra06890j",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "photodeposition and electrodeposition",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 0.5,
+     "evidence": "The GOx@Au–PANI–TiONTA electrodes were prepared by immersing the PANI–TiONTA composite in 50 mL of HAuCl4 (0.01 mg mL−1) in a quartz beaker."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "The mixture was deoxidized with N2 gas for 30 min and illuminated by UV lamps (20 W) a few times."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5,
+     "sd": null,
+     "evidence": "The TEM image also demonstrated that the average particle size of AuNPs was approximately 5 nm (inset in Fig. 1D)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PANI coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "glucose oxidase",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": null,
+   "surface_chemistry": null,
+   "evidence": "GOx was loaded onto the electrode by transferring 20 mL of 1.0 mg mL−1 GOx on the one side of the Au–PANI–TiONTA electrode and dried in air at 4 °C."
+  }
+ ],
+ "notes": "The synthesis involves photodeposition and electrodeposition methods. The AuNPs are deposited on a PANI–TiONTA composite, and the particle size is derived from a TEM image. The drug loading refers to the immobilization of glucose oxidase on the Au–PANI–TiONTA electrode.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

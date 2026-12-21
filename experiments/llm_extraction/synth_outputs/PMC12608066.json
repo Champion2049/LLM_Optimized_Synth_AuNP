@@ -1,0 +1,28 @@
+{
+  "doi": "10.1039/d5ra04284d",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other", "route_reason": "UV-photochemical synthesis of AuNRs with CTAB, AgNO3, acetone, cyclohexane and ascorbic acid",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 7.2, "concentration_mM": 0.00054, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "7.2 mL of CTAB solution (2.4 × 10−4 g L−1 or 0.54 µM)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 2.0, "concentration_mM": 7.6, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "2.0 mL of HAuCl4 (3 g L−1 or 7.6 mM)"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.178, "concentration_mM": 11.7, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "178 µL of AgNO3, (2 g L−1 or 11.7 mM)"},
+        {"role": "other", "name": "acetone", "volume_mL": 0.195, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "195 µL of acetone and 135 µL of cyclohexane"},
+        {"role": "other", "name": "cyclohexane", "volume_mL": 0.135, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "195 µL of acetone and 135 µL of cyclohexane"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.08, "concentration_mM": 0.57, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "80 µL of AA (0.1 g L−1 or 0.57 mM) were added"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 30, "evidence": "submitted to UV irradiation for 30 min under room temperature"},
+      "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 76.3, "sd": 2.11, "evidence": "mean values were determined by the log-normal fitting as 76.3 ± 2.11 nm and 44.32 ± 5.34 nm, respectively"},
+        "rod_width_nm": {"value": 44.32, "sd": 5.34, "evidence": "mean values were determined by the log-normal fitting as 76.3 ± 2.11 nm and 44.32 ± 5.34 nm, respectively"},
+        "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 617, "evidence": "one at 524 nm and other at 617 nm, which are ascribed to the transversal and longitudinal LSPR modes in AuNRs"}},
+      "post_synthesis_modification": "washing/centrifugation cycles to remove CTAB (NR1-NR4)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "CTAB concentration is given in the text as 2.4 x 10-4 g/L or 0.54 uM (very low for CTAB, likely a typo in the source); recorded as stated (0.00054 mM). SPR and rod size are for the NR3 sample (3 washing cycles); NR1-NR4 are washing variants of the same synthesis. Hydrodynamic size (45.5-37.2 nm) and zeta (+39.5 to +30.6 mV) given only as ranges across NR1-NR4."
+}

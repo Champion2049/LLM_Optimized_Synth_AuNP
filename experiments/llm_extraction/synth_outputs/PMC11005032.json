@@ -1,0 +1,20 @@
+{"doi":"10.3389/fchem.2024.1348423","syntheses":[
+{"id":"S1","source":"described","route":"Seed-Mediated (spheres)","route_reason":"CTAC-stabilised seeds made with NaBH4","uses_seed_from":null,
+"reagents":[
+{"role":"gold","name":"HAuCl4","volume_mL":0.2,"concentration_mM":25,"evidence":"0.2 mL of a 25 mM HAuCl4 solution was added to 10 mL of a 0.1 M CTAC solution"},
+{"role":"surfactant","name":"CTAC","volume_mL":10,"concentration_mM":100,"evidence":"0.2 mL of a 25 mM HAuCl4 solution was added to 10 mL of a 0.1 M CTAC solution"},
+{"role":"reducer","name":"NaBH4","volume_mL":0.4,"concentration_mM":20,"evidence":"0.4 mL of a 20 mM NaBH4 solution was quickly injected"}],
+"temperature_C":null,"time_min":null,"pH":null,
+"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":null},
+{"id":"S2","source":"described","route":"Seed-Mediated (spheres)","route_reason":"CTAC seed solution grown with HAuCl4 and ascorbic acid","uses_seed_from":"S1",
+"reagents":[
+{"role":"seed","name":"Au seeds solution","volume_mL":3.6,"evidence":"3.6 mL of Au seeds solution was added to 40 mL of 25 mM CTAC solution"},
+{"role":"surfactant","name":"CTAC","volume_mL":40,"concentration_mM":25,"evidence":"3.6 mL of Au seeds solution was added to 40 mL of 25 mM CTAC solution"},
+{"role":"reducer","name":"ascorbic acid","volume_mL":0.16,"concentration_mM":100,"evidence":"0.16 mL of a 0.1 M AA solution was added"},
+{"role":"gold","name":"HAuCl4","volume_mL":0.4,"concentration_mM":25,"evidence":"0.4 mL of 25 mM HAuCl4 was quickly injected into the mixture"}],
+"temperature_C":null,"time_min":null,"pH":null,
+"product":{"shape":"sphere","tem_diameter_nm":{"value":48.3,"sd":3.6,"evidence":"average diameters about 48.3 ± 3.6 nm and 48.7 ± 1.7 nm"},"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":"4-MBN functionalisation and Ag shell growth (Au@4-MBN@Ag)"}],
+"drug_loading":[],
+"notes":"Steps after growth (1 h standing, NaClO/HAuCl4 addition, 12 h standing) not combined into one time. First size of the pair is plain Au NPs, second is Au@4-MBN."}

@@ -1,0 +1,152 @@
+{
+ "doi": "10.3390/nano9030396",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction with trisodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 1.25,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mM solution of HAuCl4·3H2O and 1.0 wt % of TSC were prepared using deionized (DI) water."
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate (TSC)",
+     "volume_mL": 0.85,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.0,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.0 wt % of TSC were prepared using deionized (DI) water."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "the obtained solution was brought to boiling temperature in a two-neck round-bottom flask fitted with a reflux condenser while being stirred."
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "Boiling and stirring were continued for another 30 min after the final color change to wine red, indicating the formation of C-GNPs."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 25,
+     "sd": null,
+     "evidence": "TEM analysis showed that both the nanoparticles were spherical in shape and ~25 nm in diameter (Figure 1A,D)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 41.7,
+     "evidence": "hydrodynamic diameters of C-GNPs and E-GNPs were 41.7 and 90.3 nm, and their zeta potentials were −81.16 and –72.57 mV, respectively."
+    },
+    "zeta_mV": {
+     "value": -81.16,
+     "evidence": "their zeta potentials were −81.16 and –72.57 mV, respectively."
+    },
+    "spr_nm": {
+     "value": 530,
+     "evidence": "UV-visible absorption spectra analysis showed that both the nanoparticles (C-GNPs and E-GNPs) had λmax at 530 nm (Figure 1B,E), indicating that the nanoparticles were of similar size [33]."
+    }
+   },
+   "post_synthesis_modification": "citrate coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "reduction with EGCG",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 25,
+     "concentration_mM": 2.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "25 mL of 2 mM HAuCl4·3H2O was added dropwise at room temperature under continuous magnetic stirring."
+    },
+    {
+     "role": "reducer",
+     "name": "epigallocatechin gallate (EGCG)",
+     "volume_mL": 25,
+     "concentration_mM": 1.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.5 mM EGCG solution was prepared by dissolving a sufficient amount of EGCG in 25 mL deionized water under magnetic stirring."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "at room temperature under continuous magnetic stirring"
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "Stirring was continued for another five minutes, and particles were washed twice with DI water by centrifugation at 5000 rpm for 2 h."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 25,
+     "sd": null,
+     "evidence": "TEM analysis showed that both the nanoparticles were spherical in shape and ~25 nm in diameter (Figure 1A,D)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 90.3,
+     "evidence": "hydrodynamic diameters of C-GNPs and E-GNPs were 41.7 and 90.3 nm, and their zeta potentials were −81.16 and –72.57 mV, respectively."
+    },
+    "zeta_mV": {
+     "value": -72.57,
+     "evidence": "their zeta potentials were −81.16 and –72.57 mV, respectively."
+    },
+    "spr_nm": {
+     "value": 530,
+     "evidence": "UV-visible absorption spectra analysis showed that both the nanoparticles (C-GNPs and E-GNPs) had λmax at 530 nm (Figure 1B,E), indicating that the nanoparticles were of similar size [33]."
+    }
+   },
+   "post_synthesis_modification": "EGCG coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "epigallocatechin gallate (EGCG)",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 2.35,
+   "particle_size_nm": 25,
+   "surface_chemistry": "EGCG coating",
+   "evidence": "We observed that 1.2 µg of citrate and 2.35 µg of EGCG were loaded per 1 mg of C-GNPs and E-GNPs, respectively (supplementary materials, Figure S1)."
+  },
+  {
+   "drug": "trisodium citrate (TSC)",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 1.2,
+   "particle_size_nm": 25,
+   "surface_chemistry": "citrate coating",
+   "evidence": "We observed that 1.2 µg of citrate and 2.35 µg of EGCG were loaded per 1 mg of C-GNPs and E-GNPs, respectively (supplementary materials, Figure S1)."
+  }
+ ],
+ "notes": "Two syntheses: C-GNPs (citrate-coated) and E-GNPs (EGCG-coated). Both are spherical with similar TEM diameters (~25 nm) but different hydrodynamic diameters (41.7 nm and 90.3 nm). Citrate and EGCG loading were quantified indirectly by measuring the amount of unbound citrate/EGCG. The route for E-GNPs is marked as 'Other' because it uses EGCG as a reducing agent, which is not a standard route.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

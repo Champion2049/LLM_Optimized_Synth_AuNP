@@ -1,0 +1,257 @@
+{
+ "doi": "10.2147/ijn.s295809",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated procedure with CTAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4*3H2O",
+     "volume_mL": 5,
+     "concentration_mM": 0.5,
+     "evidence": "5 mL of aqueous HAuCl4 solution (0.5 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 1.2,
+     "concentration_mM": 8,
+     "evidence": "1.2 mL of ice-cold 8 mM NaBH4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 100,
+     "evidence": "5 mL of CTAB solution (0.1 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "kept at 298 K"
+   },
+   "time_min": {
+    "value": 240,
+    "evidence": "kept at 298 K without agitation for 4hrs"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null
+   }
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated procedure with CTAB",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4*3H2O",
+     "volume_mL": 5,
+     "concentration_mM": 1,
+     "evidence": "5 mL of an aqueous solution of HAuCl4 (1 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 2.5,
+     "concentration_mM": 100,
+     "evidence": "2.5 mL of CTAB (0.1 M)"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.25,
+     "concentration_mM": 7.06,
+     "evidence": "250 µL of AgNO3 (7.06 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.63,
+     "concentration_mM": 15,
+     "evidence": "630 µL of ascorbic acid (15 mM)"
+    },
+    {
+     "role": "other",
+     "name": "PEG-600 diacid",
+     "volume_mL": 0.25,
+     "concentration_mM": 1,
+     "evidence": "250 µL of diacid polyethylene glycol 600 (PEG) (1 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "kept covered for 30 min without agitation"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "kept covered for 30 min without agitation"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 50,
+     "evidence": "TEM images showed a characteristic rod shape for Gd-AuNRs (Figure 1B, panel 1) with a diameter of about 50 nm"
+    },
+    "spr_nm": {
+     "value": 868,
+     "evidence": "localized surface plasmon resonance (LSPR) bands of Gd-AuNRs with a strong resonance band at around 868 nm"
+    }
+   }
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated procedure with CTAB",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4*3H2O",
+     "volume_mL": 5,
+     "concentration_mM": 0.5,
+     "evidence": "5 mL of aqueous HAuCl4 solution (0.5 mM)"
+    },
+    {
+     "role": "other",
+     "name": "DOX",
+     "volume_mL": 1,
+     "concentration_mM": 1.7,
+     "evidence": "1 mL of DOX (1.7 mM) solution"
+    },
+    {
+     "role": "other",
+     "name": "Gd3+",
+     "volume_mL": 5,
+     "concentration_mM": 40,
+     "evidence": "5 mL of Gd3+ solution (40 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 100,
+     "evidence": "5 mL of CTAB (0.1 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 1.2,
+     "concentration_mM": 8,
+     "evidence": "1.2 mL of ice-cold 8mM NaBH4"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "kept at 298 K"
+   },
+   "time_min": {
+    "value": 240,
+    "evidence": "kept at 298 K without agitation for 4hrs"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null
+   }
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated procedure with CTAB",
+   "uses_seed_from": "S3",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4*3H2O",
+     "volume_mL": 5,
+     "concentration_mM": 1,
+     "evidence": "5 mL of an aqueous solution of HAuCl4 (1 mM)"
+    },
+    {
+     "role": "other",
+     "name": "DOX",
+     "volume_mL": 1,
+     "concentration_mM": 1.7,
+     "evidence": "1 mL of DOX (1.7 mM) solution"
+    },
+    {
+     "role": "other",
+     "name": "Gd3+",
+     "volume_mL": 5,
+     "concentration_mM": 40,
+     "evidence": "5 mL of Gd3+ (40 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 2.5,
+     "concentration_mM": 100,
+     "evidence": "2.5 mL of an aqueous solution of surfactant CTAB (0.1 M)"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.25,
+     "concentration_mM": 7.06,
+     "evidence": "250 µL of AgNO3 (7.06 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.63,
+     "concentration_mM": 15,
+     "evidence": "630 µL of ascorbic acid (15 mM)"
+    },
+    {
+     "role": "other",
+     "name": "PEG-600 diacid",
+     "volume_mL": 0.25,
+     "concentration_mM": 1,
+     "evidence": "250 µL of diacid polyethylene glycol 600 (PEG) (1 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "kept covered for 30 min without agitation"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "kept covered for 30 min without agitation"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 50,
+     "evidence": "TEM images showed a characteristic rod shape for Gd-AuNRs (Figure 1B, panel 1) with a diameter of about 50 nm"
+    },
+    "spr_nm": {
+     "value": 868,
+     "evidence": "localized surface plasmon resonance (LSPR) bands of Gd-AuNRs with a strong resonance band at around 868 nm"
+    }
+   }
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S4",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 50,
+   "surface_chemistry": "CTAB and PEG",
+   "evidence": "DOX was incorporated during the synthesis of Gd-AuNRs by complexation with Au(III) and CTAB"
+  }
+ ],
+ "notes": "The paper describes the synthesis of AuNRs, Gd-AuNRs, and DOX IN-Gd-AuNRs. The seed and growth steps for AuNRs and Gd-AuNRs are described in detail. The DOX IN-Gd-AuNRs synthesis is also described, with DOX incorporated during the seed and growth steps. The TEM diameter of Gd-AuNRs is reported as 50 nm. The SPR of Gd-AuNRs is reported as 868 nm. The drug loading of DOX is not quantified but is incorporated during synthesis.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

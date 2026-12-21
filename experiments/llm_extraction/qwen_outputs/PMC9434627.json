@@ -1,0 +1,148 @@
+{
+ "doi": "10.1021/acsomega.2c03616",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "trisodium citrate reduction of chloroauric acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": 25,
+     "concentration_mM": 0.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.5 mL of trisodium citrate (1%) was added to 25 mL of boiling chloroauric acid solution (0.8 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 1.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.5 mL of trisodium citrate (1%) was added to 25 mL of boiling chloroauric acid solution (0.8 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "boiling chloroauric acid solution"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "The reaction was completed within 15 min."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13,
+     "sd": null,
+     "evidence": "The size of the NPs was characterized by means of TEM around ∼13 nm for C-G"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 23.4,
+     "evidence": "DLS (Figure 1b) and ζ potential results of C-G were ∼23.4 nm"
+    },
+    "zeta_mV": {
+     "value": -25.59,
+     "evidence": "ζ potential results of C-G were ∼23.4 nm and −25.59 ± 2.02 mV"
+    },
+    "spr_nm": {
+     "value": 522,
+     "evidence": "A surface plasmon band at 522 nm was detected that indicated stable C-G formation."
+    }
+   },
+   "post_synthesis_modification": "covalent conjugation with BA via EDC/NHS"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "photochemical synthesis using UV light",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 3,
+     "concentration_mM": 3,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3 mL of HAuCl4 solution (3 mM)"
+    },
+    {
+     "role": "surfactant",
+     "name": "TX-100",
+     "volume_mL": null,
+     "concentration_mM": 5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "TX-100 (5 mM)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 10,
+    "evidence": "After 10 min of irradiation, the solution turned red."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 24,
+     "sd": null,
+     "evidence": "The size of the NPs was characterized by means of TEM around ∼24 nm for the U-G"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 48.2,
+     "evidence": "DLS and ζ potential results of U-G were ∼48.2 nm and +8.16 ± 0.86 mV"
+    },
+    "zeta_mV": {
+     "value": 8.16,
+     "evidence": "DLS and ζ potential results of U-G were ∼48.2 nm and +8.16 ± 0.86 mV"
+    },
+    "spr_nm": {
+     "value": 530,
+     "evidence": "A surface plasmon band at 530 nm for physically prepared U-G"
+    }
+   },
+   "post_synthesis_modification": "noncovalent conjugation with BA via electrostatic interactions"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "boswellic acid",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 0.02,
+   "particle_size_nm": 27.4,
+   "surface_chemistry": "cysteamine-GNPs with EDC/NHS cross-linking",
+   "evidence": "DL was calculated as 0.020 and 0.026 for the C-G-BA and U-G-BA, respectively."
+  },
+  {
+   "drug": "boswellic acid",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 0.026,
+   "particle_size_nm": 55.5,
+   "surface_chemistry": "physically prepared GNPs with electrostatic interactions",
+   "evidence": "DL was calculated as 0.020 and 0.026 for the C-G-BA and U-G-BA, respectively."
+  }
+ ],
+ "notes": "The paper describes two distinct methods for GNP synthesis: a chemical method (Turkevich) and a physical method (photochemical). Both methods were used to conjugate boswellic acid (BA) to GNPs, either covalently or noncovalently. The characterization data (UV-vis, DLS, zeta potential, TEM) is reported for both types of GNP-BA conjugates. The drug loading content was calculated for both conjugates.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

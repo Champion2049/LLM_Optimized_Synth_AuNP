@@ -1,0 +1,106 @@
+{
+ "doi": "10.3390/nano4020355",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of HAuCl4 with NaBH4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·xH2O",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.074,
+     "mass_mg": 25,
+     "evidence": "HAuCl4·xH2O (0.025 g, 0.074 mmol) and reduced GSH (0.045 g, 0.147 mmol) were dissolved in 10 mL of H2O"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.735,
+     "mass_mg": 28,
+     "evidence": "freshly prepared aqueous solution of NaBH4 (0.028 g, 0.735 mmol in 5 mL of H2O) was added"
+    },
+    {
+     "role": "stabilizer",
+     "name": "GSH",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.147,
+     "mass_mg": 45,
+     "evidence": "reduced GSH (0.045 g, 0.147 mmol) were dissolved in 10 mL of H2O"
+    },
+    {
+     "role": "other",
+     "name": "EDC",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.438,
+     "mass_mg": 84,
+     "evidence": "EDC (0.084 g, 0.438 mmol) was added"
+    },
+    {
+     "role": "other",
+     "name": "NHS",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.441,
+     "mass_mg": 51,
+     "evidence": "NHS (0.051 g, 0.441 mmol) were added"
+    },
+    {
+     "role": "other",
+     "name": "Trp",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.294,
+     "mass_mg": 60,
+     "evidence": "0.294 mmol terminal amino acid (Trp = 0.060 g, His = 0.046 g, or Met = 0.050 g) were added"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirred overnight at 25 °C"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "stirred overnight at 25 °C"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 7,
+     "sd": 1,
+     "evidence": "All the NPs examined by TEM are spherical with core diameters ranging from 6 to 8 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 51,
+     "evidence": "unconjugated Au-GSH NPs (51 nm) had the largest hydrodynamic diameter"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 522,
+     "evidence": "the UV-Vis absorbance spectrum of the conjugated Au-GSH NPs showed a surface plasmon resonance (SPR) at λmax at 522 nm"
+    }
+   },
+   "post_synthesis_modification": "amino acid conjugation"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis includes multiple purification steps (U2 and U3) but these are not part of the synthesis recipe itself. The amino acid conjugation is considered a post-synthesis modification. The TEM diameter is an average from a range (6-8 nm) and the hydrodynamic diameter is reported for the unconjugated Au-GSH NPs.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

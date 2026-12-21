@@ -1,0 +1,33 @@
+{
+  "doi": "10.1038/s41598-019-46602-0",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "biosynthesis by Fusarium oxysporum culture supernatant",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.1, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "100 μl of 1M HAuCl4 (SigmaAldrich, USA) solution was added to 100 ml of the fungal culture supernatant"},
+        {"role": "reducer", "name": "Fusarium oxysporum culture supernatant", "volume_mL": 100, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "100 μl of 1M HAuCl4 (SigmaAldrich, USA) solution was added to 100 ml of the fungal culture supernatant"}
+      ],
+      "temperature_C": {"value": 40, "evidence": "The flasks were incubated at 40 °C, 200 rpm, for 24 h."},
+      "time_min": {"value": 1440, "evidence": "The flasks were incubated at 40 °C, 200 rpm, for 24 h."},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 54.27, "evidence": "DLS results revealed that the Z-Average of the monodisperse nanoparticles was 54.27 ± 3.1 (Table 1)."},
+        "zeta_mV": {"value": -46, "evidence": "The zeta potential of the GNPs was −46 ± 0.4 mV."},
+        "spr_nm": {"value": 524, "evidence": "Visible spectral analysis result showed that the GNPs sample had maximum absorbance peak around 524 nm."}
+      },
+      "post_synthesis_modification": "Conjugated with capecitabine, tamoxifen or paclitaxel (drug-loaded GNPs, 72 h stirring at room temperature)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "TEM reported only as 'spherical and hexagonal shapes with the average sizes less than 20 nm' (no single value). Text says the final gold ion concentration was '1 mmol'; the stated volumes (100 μl of 1 M in 100 ml) were recorded instead. No drug loading percentages are given."
+}

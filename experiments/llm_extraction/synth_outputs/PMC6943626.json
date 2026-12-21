@@ -1,0 +1,35 @@
+{
+  "doi": "10.3390/molecules24244508",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "photochemical reduction of HAuCl4 by sodium deoxycholate under UV light",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.237, "concentration_mM": 25.4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "237 µL of HAuCl4 solution (25.4 mM) was added to 10 mL of sodium deoxycholate (24 mM)"},
+        {"role": "stabilizer", "name": "sodium deoxycholate (NaDC)", "volume_mL": 10, "concentration_mM": 24, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "237 µL of HAuCl4 solution (25.4 mM) was added to 10 mL of sodium deoxycholate (24 mM)"},
+        {"role": "pH", "name": "NaOH", "volume_mL": 0.2, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "200 µL of NaOH solution (1 M) was added into the mixed solution of HAuCl4 and NaDC"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 180, "evidence": "followed by UV light irradiation for 3 h at room temperature"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 10.5, "sd": 2.5, "evidence": "formation of Au NPs with a diameter of 10.5 ± 2.5 nm after UV light irradiation"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 536, "evidence": "an intense absorption peak appeared at ~536 nm"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Typical synthesis at 24 mM NaDC (shape given as 'nearly spherical' at high NaDC). Lower NaDC (3-12 mM) gave irregular ~17.5 nm particles but exact recipe per sample not given, so not recorded separately. Room temperature, no numeric value."
+}

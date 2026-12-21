@@ -1,0 +1,93 @@
+{
+ "doi": "10.3390/pharmaceutics13030416",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed-mediated growth chemical method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4 (30% w/w solution in 1 M HCl)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "reduced with NaBH4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PVP",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "growth of a star-shaped shell was conducted by a second reduction step using PVP and DMF"
+    },
+    {
+     "role": "solvent",
+     "name": "DMF",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "growth of a star-shaped shell was conducted by a second reduction step using PVP and DMF"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 142,
+     "sd": 26,
+     "evidence": "TEM analysis of the particle size distribution indicated an average size of 142 ± 26 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 164,
+     "evidence": "Their hydrodynamic diameter measured by DLS was 164 ± 44 nm"
+    },
+    "zeta_mV": {
+     "value": -4.89,
+     "evidence": "slightly negative ζ-potential value of −4.89 mV"
+    },
+    "spr_nm": {
+     "value": 700,
+     "evidence": "the extinction spectrum of the Fe@Au in aqueous solution showed a strong absorption band peaked in the 700–800 nm range"
+    }
+   },
+   "post_synthesis_modification": "Fe3O4@Au core-shell"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis is cited from Quaresma et al. [54]. The shape is inferred as 'sphere' from 'spheroid shape' in TEM data. The hydrodynamic diameter is from DLS. The zeta potential is from the text. The SPR is from the extinction spectrum. The post-synthesis modification is inferred from 'core-shell arrangement' and 'Fe@Au NPs'.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

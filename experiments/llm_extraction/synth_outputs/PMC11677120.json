@@ -1,0 +1,32 @@
+{
+  "doi": "10.3390/ijms252413599",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "boiling HAuCl4 reduced by trisodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.5, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "0.5 mL 1% HAuCl4 was added into a conical flask containing 49 mL of ultrapure water"},
+        {"role": "solvent", "name": "ultrapure water", "volume_mL": 49, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.5 mL 1% HAuCl4 was added into a conical flask containing 49 mL of ultrapure water"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 1.125, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "1.125 mL 1% trisodium citrate was injected to the flask while continuing to heat and stir"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "The solution was stirred and heated to boiling."},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 20, "sd": null, "evidence": "The inset shows a TEM image of the AuNPs, with the size of AuNPs being approximately 20 nm."},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 520, "evidence": "AuNPs exhibited an absorption maximum at around 520 nm"}
+      },
+      "post_synthesis_modification": "conjugated with thiolated DNA (SH) probes"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Heating time after citrate addition not stated (until magenta)."
+}

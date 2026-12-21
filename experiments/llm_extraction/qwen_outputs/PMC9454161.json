@@ -1,0 +1,128 @@
+{
+ "doi": "10.1186/s13065-022-00859-1",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "chemical reduction of HAuCl4 using trisodium citrate as reducing and capping agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "boiling HAuCl4 solution (1 mM, 100 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "Trisodium citrate",
+     "volume_mL": 10,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Trisodium citrate (38.8 mM, 10 mL) was added to a boiling HAuCl4 solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "boiling HAuCl4 solution"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "The yellow-colored solution of gold chloride turned the wine red in color"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 14,
+     "sd": 4,
+     "evidence": "the particles are spherical with approximate size (14 ± 4 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 105,
+     "evidence": "the results particle size and zeta potential of AuNPs were 105 nm and − 18 mV respectively"
+    },
+    "zeta_mV": {
+     "value": -18,
+     "evidence": "the results particle size and zeta potential of AuNPs were 105 nm and − 18 mV respectively"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "the prepared AuNPs show absorption in the visible range due to Surface Plasmon Resonance (SPR) at 520 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "surface modification of AuNPs with Dox",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "Doxorubicin (Dox)",
+     "volume_mL": 1,
+     "concentration_mM": 0.01,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 ml of different concentrations of Dox (10, 20, 30, 40 μM) were mixed drop-wise with 1 ml of 0.125 mM of AuNPs"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 10,
+    "evidence": "sonicate for 10 min until deep red becomes blue"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 16,
+     "sd": 2,
+     "evidence": "the nanocomposite possessed a regularly spherical shape and smooth surface with slight increases in the particle size to 16 ± 2 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 54,
+     "evidence": "after loading Dox on AuNPs the particle size and zeta potential were shifted to Size 54 nm,44.4 mV"
+    },
+    "zeta_mV": {
+     "value": 44.4,
+     "evidence": "after loading Dox on AuNPs the particle size and zeta potential were shifted to Size 54 nm,44.4 mV"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "Dox surface modification"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S2",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 16,
+   "surface_chemistry": "Dox surface modification",
+   "evidence": "the aggregation of AuNPs might be caused by the replacement of citrate molecules with Dox leading to the formation of the Dox@AuNPs complex"
+  }
+ ],
+ "notes": "The AuNPs were synthesized using the Turkevich method with trisodium citrate as both reducing and capping agent. The Dox@AuNPs nanocomposite was prepared by surface modification of AuNPs with Dox. The particle size and zeta potential were measured by TEM, DLS, and zeta potential analysis. The SPR of AuNPs was observed at 520 nm. The Dox@AuNPs showed a slight increase in particle size and a significant change in zeta potential.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

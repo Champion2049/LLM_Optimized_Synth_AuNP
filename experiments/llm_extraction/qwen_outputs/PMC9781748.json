@@ -1,0 +1,86 @@
+{
+ "doi": "10.3390/nano12244450",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Turkevich",
+   "route_reason": "citrate-stabilized AuNPs",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Tetrachloroauric acid trihydrate (HAuCl4·3H2O) was purchased from Aurat (Moscow, Russia)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate dihydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "sodium citrate dihydrate (Na3C6H5O7·2H2O) from Fluka (Buchs, Switzerland)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12,
+     "sd": 1,
+     "evidence": "The resulting AuNPs were 12 ± 1 nm in size (according to transmission electron microscopy [TEM] data)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 17.3,
+     "sd": 2.1,
+     "evidence": "17.3 ± 2.1 nm (according to dynamic light scattering [DLS] analysis)"
+    },
+    "zeta_mV": {
+     "value": -33.6,
+     "sd": 2.0,
+     "evidence": "had a zeta potential of −33.6 ± 2.0 mV (data of DLS analysis)"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "the core nanoparticles had a surface plasmon resonance maximum at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "noncovalently coated with siRNA"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "siRNA",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": "the number of siRNA molecules per one AuNP",
+   "value": null,
+   "particle_size_nm": null,
+   "surface_chemistry": "noncovalently coated",
+   "evidence": "To evaluate siRNA loading capacity (the number of siRNA molecules per one AuNP) on the basis of radioactivity, the following Equation (1) was employed: n = [siRNAb]/[AuNP0](1) where n is siRNA loading capacity, [siRNAb] is the concentration of siRNA adsorbed on AuNPs, and [AuNP0] is the total concentration of AuNPs."
+  }
+ ],
+ "notes": "The synthesis of AuNPs is cited from ref. [26]. The core nanoparticles are AuNPs noncovalently coated with siRNA. The siRNA loading capacity is defined as the number of siRNA molecules per one AuNP.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

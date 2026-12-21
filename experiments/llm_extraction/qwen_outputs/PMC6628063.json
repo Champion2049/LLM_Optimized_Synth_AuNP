@@ -1,0 +1,88 @@
+{
+ "doi": "10.3390/cancers11060870",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of gold chloride in aqueous solution as described by Turkevich",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 0.254,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of a 254 µM HAuCl4 solution in double distilled H2O"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 2,
+     "concentration_mM": 34,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of a 1% w/v (34 µM) sodium citrate solution"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 1,
+     "concentration_mM": 34,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of a 1% w/v (34 µM) sodium citrate solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated to boiling under stirring"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "boiled for 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 48.29,
+     "sd": 5.58,
+     "evidence": "Transmission electron micrograph (TEM) analysis of the synthesized Cit-AuNPs displayed a mean diameter of 48.29 ± 5.58 nm showing a narrow size distribution and uniform spherical morphology"
+    },
+    "hydrodynamic_nm": {
+     "value": 60.62,
+     "evidence": "The mean hydrodynamic diameter obtained by DLS was 60.62 ± 0.19 nm (Z-average) with a polydispersity index (PDI) of 0.29"
+    },
+    "zeta_mV": {
+     "value": -34.6,
+     "evidence": "Citrate-capped AuNPs displayed a mean ζ of -34.60 ± 0.91 mV, consistent with a negatively charged surface due to the negatively charged OH- groups of the citrate moiety"
+    },
+    "spr_nm": {
+     "value": 530.5,
+     "evidence": "The SPR absorption band of the AuNPs had an absorption maximum (λ max) at 530.5 nm, consistent with the expected λ max for ~50 nm gold nanoparticles according to previously reported determinations of SPR bands of spherical AuNPs"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "MMAE",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 2.91,
+   "particle_size_nm": 50,
+   "surface_chemistry": "Tmab-PEG-SH",
+   "evidence": "An average drug-to-antibody ratio (DAR) of 2.91 was obtained from analysis of the UV-Vis spectrum of the ADC"
+  }
+ ],
+ "notes": "The drug loading is reported as a drug-to-antibody ratio (DAR) of 2.91, which is an average value. The drug is conjugated to Trastuzumab (Tmab) via a vcMMAE linker, and the conjugate is then PEGylated and attached to gold nanoparticles. The gold nanoparticles are synthesized as spherical citrate-capped particles with a mean diameter of 48.29 nm and a hydrodynamic diameter of 60.62 nm. The zeta potential of the citrate-capped AuNPs is -34.60 mV. The SPR absorption band is at 530.5 nm. The PEGylation and conjugation with Tmab-vcMMAE alter the hydrodynamic diameter and zeta potential of the nanoparticles.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

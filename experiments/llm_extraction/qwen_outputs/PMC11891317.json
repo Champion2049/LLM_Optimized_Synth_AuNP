@@ -1,0 +1,113 @@
+{
+ "doi": "10.1038/s41598-025-92926-5",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated colloidal approach with CTAB and ascorbic acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 125,
+     "concentration_mM": 10,
+     "evidence": "125 mL of a 10 mM HAuCl4 solution is mixed with 3.75 mL of 100 mM CTAB and 0.3 mL of ice-cold 10 mM NaBH4."
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.3,
+     "concentration_mM": 10,
+     "evidence": "0.3 mL of ice-cold 10 mM NaBH4."
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 3.75,
+     "concentration_mM": 100,
+     "evidence": "3.75 mL of 100 mM CTAB."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "under high-speed stirring at room temperature"
+   },
+   "time_min": {
+    "value": 135,
+    "evidence": "incubated in the dark for 2 h to stabilize the nanoparticles... Additional stirring for 15 min"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 40,
+     "evidence": "small semi-spherical gold nanoparticles (~ 40 nm in diameter)"
+    }
+   }
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated colloidal approach with CTAB and ascorbic acid",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.2,
+     "concentration_mM": 10,
+     "evidence": "0.2 mL of 10 mM HAuCl4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 4.75,
+     "concentration_mM": 100,
+     "evidence": "4.75 mL of 100 mM CTAB"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.032,
+     "concentration_mM": 100,
+     "evidence": "32 µL of 100 mM ascorbic acid"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.03,
+     "concentration_mM": 10,
+     "evidence": "30 µL of 10 mM AgNO3"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "at room temperature"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "nanorods are allowed to grow undisturbed for 2 h at room temperature"
+   },
+   "product": {
+    "shape": "rod",
+    "rod_length_nm": {
+     "value": 700,
+     "evidence": "GNRs are more pronounced and elongated, reaching lengths up to 700 nm"
+    },
+    "rod_width_nm": {
+     "value": 40,
+     "evidence": "diameters of approximately 40 nm"
+    },
+    "spr_nm": {
+     "value": 750,
+     "evidence": "a longitudinal mode around 750 nm"
+    }
+   }
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper discusses electrochemical synthesis of gold nanorods on FTO substrates, but no drug loading or encapsulation data was reported. The synthesis of gold seeds (S1) and nanorods (S2) is described in detail. The TEM image in the inset of Fig. 2b confirms the rod-like structure of the nanorods. The paper also discusses the effect of CTAB concentration and seed layer thickness on the morphology of the nanorods.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

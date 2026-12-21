@@ -1,0 +1,94 @@
+{
+ "doi": "10.3390/nano12091486",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate-reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 17,
+     "evidence": "17 mg of HAuCl4 were dissolved in 100 mL of deionized water (DI) and heated to boiling point."
+    },
+    {
+     "role": "stabilizer",
+     "name": "MPA-Na",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 80,
+     "evidence": "0.1 M sodium 3-mercaptopropionate (MPA-Na) was prepared by mixing 175 µL of MPA with 80 mg of NaOH in 20 mL of DI water."
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": 3.87,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 µL of the latter was added to 3.87 mL of 1% trisodium citrate dihydrate."
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": null,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.1 M sodium 3-mercaptopropionate (MPA-Na) was prepared by mixing 175 µL of MPA with 80 mg of NaOH in 20 mL of DI water."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated to boiling point"
+   },
+   "time_min": {
+    "value": 33,
+    "evidence": "stirred for 3 min, upon which the mixture was left to stir for 30 min at room temperature"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 19.1,
+     "sd": 2.9,
+     "evidence": "NPs were spherical in shape, and their average diameter was 19.1 ± 2.9 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 522,
+     "evidence": "the SPR occurred at 522 while the FWHM was 56 nm."
+    }
+   },
+   "post_synthesis_modification": "MPA coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "Rhodamine B",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": null,
+   "surface_chemistry": null,
+   "evidence": "Authors also tested the adequacy of the developed pH-responsive gold nanovesicles for drug release applications by loading the NPs with Rhodamine B (RhB), which has a fluorescence emission at around 575 nm, and monitoring the release of RhB as the pH was varied."
+  }
+ ],
+ "notes": "The synthesis includes a post-synthesis modification with MPA. The drug loading is reported but no specific metric (e.g., loading efficiency) is given. The particle size and SPR are reported for the colloidal state. The pH responsiveness is discussed but not included in the drug loading section.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

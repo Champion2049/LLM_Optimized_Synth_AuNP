@@ -1,0 +1,33 @@
+{
+  "doi": "10.2147/ijn.s149536",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "citrate reduction of HAuCl4 catalyzed by graphene oxide nanoribbons (GONR) at 60 °C",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "trisodium citrate (TCA)", "volume_mL": 0.075, "concentration_mM": 3.4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "75 μL of 3.4 mmol/L TCA"},
+        {"role": "pH", "name": "HCl", "volume_mL": 0.15, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "150 μL of 0.01 mol/L HCl"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.1, "concentration_mM": 0.084, "concentration_pct_wv": 0.1, "amount_mmol": null, "mass_mg": null, "evidence": "100 μL of 0.1% (84 μmol/L) HAuCl4"},
+        {"role": "other", "name": "GONR catalyst", "volume_mL": 0.48, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "480 μL of 1 μg/mL GONR was added"}
+      ],
+      "temperature_C": {"value": 60, "evidence": "incubated at 60°C in a water bath for ~12 min"},
+      "time_min": {"value": 12, "evidence": "incubated at 60°C in a water bath for ~12 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 80, "sd": null, "evidence": "the TEM (Figure 4A) was recorded with particle average size of 80 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 550, "evidence": "with a SPR Abs peak at 550 nm"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Analytical (sensing) protocol in which AuNPs form in situ; the procedure includes hCG and HP (omitted from reagents). The 80 nm TEM size is for the blank without hCG; with hCG the sizes were 60 and 50 nm."
+}

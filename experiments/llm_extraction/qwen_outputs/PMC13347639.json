@@ -1,0 +1,73 @@
+{
+ "doi": "10.1021/acsomega.6c05341",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "sodium citrate used to reduce HAuCl4 and as stabilizer",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": 25.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "25.0 mmol L–1 of HAuCl4 was suddenly added"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": 2.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2.2 mmol L–1 of sodium citrate was heated at 70 °C"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": 2.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "sodium citrate was used to reduce gold chloride trihydrate solution (HAuCl4·3H2O) and as a stabilizing agent for the nanoparticles"
+    }
+   ],
+   "temperature_C": {
+    "value": 70,
+    "evidence": "2.2 mmol L–1 of sodium citrate was heated at 70 °C"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "vigorously stirred under constant conditions for 30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12,
+     "sd": 1,
+     "evidence": "the particle size histogram indicated an average diameter of 12 ± 1 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 529,
+     "evidence": "the UV–vis spectrum of the AuNPs exhibited a maximum absorbance peak at 529 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AuNPs were used in a biosensor fabrication process but no drug loading was reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

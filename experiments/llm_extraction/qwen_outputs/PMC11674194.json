@@ -1,0 +1,212 @@
+{
+ "doi": "10.3390/bios14120598",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "reduction of HAuCl4 with sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1.0,
+     "concentration_mM": 10,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.0 mL of 1% HAuCl4 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 1.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.5 mL of 1% sodium citrate solution"
+    },
+    {
+     "role": "solvent",
+     "name": "deionized water",
+     "volume_mL": 97.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "97.5 mL of deionized water"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated to boiling"
+   },
+   "time_min": {
+    "value": 25,
+    "evidence": "stirred while boiling for another 25 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12.1,
+     "sd": 3.2,
+     "evidence": "an average diameter of 12.1 ± 3.2 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 30,
+     "evidence": "small AuNPs (which were utilized to obtain Au@Ag NPs) was ~30 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "peaks typical of gold (at 520 nm)"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "reduction of HAuCl4 with sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1.0,
+     "concentration_mM": 10,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.0 mL of 1% HAuCl4 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 3.0,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3 mL of 1% sodium citrate solution"
+    },
+    {
+     "role": "solvent",
+     "name": "deionized water",
+     "volume_mL": 96.0,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "96 mL of deionized water"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated to boiling"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "stirred while boiling for another 20 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 32.5,
+     "sd": 5.3,
+     "evidence": "an average diameter of 32.5 ± 5.3 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 70,
+     "evidence": "of Au@Ag NPs was ~70 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "peaks typical of gold (at 520 nm)"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "reduction of AgNO3 with sodium ascorbate on AuNPs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "AuNPs",
+     "volume_mL": 8.0,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AuNPs (8 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium ascorbate",
+     "volume_mL": 0.25,
+     "concentration_mM": 70,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "70 mM sodium ascorbate solution (250 µL)"
+    },
+    {
+     "role": "metal",
+     "name": "AgNO3",
+     "volume_mL": 0.75,
+     "concentration_mM": 1.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.2 mM AgNO3 solution (750 µL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "incubated for 3 min at RT"
+   },
+   "time_min": {
+    "value": 35,
+    "evidence": "intensively stirred for 30 s... reduction of silver nitrate was performed for another 20 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 14.4,
+     "sd": 1.2,
+     "evidence": "an average diameter of 14.4 ± 1.2 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 70,
+     "evidence": "of Au@Ag NPs was ~70 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 400,
+     "evidence": "peaks typical of silver (400 nm)"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The Au@Ag NPs were synthesized using smaller AuNPs (S1) as seeds. The AuNPs used for Au@Ag NPs were described as 'small AuNPs' with an average diameter of ~30 nm, which corresponds to the TEM-measured 12.1 nm AuNPs (S1) but is likely a DLS-measured value. The Au@Ag NPs were characterized by both TEM and DLS, with TEM showing 14.4 nm and DLS showing ~70 nm. The Ag shell thickness was estimated to be ≤2 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

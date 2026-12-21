@@ -1,0 +1,37 @@
+{
+  "doi": "10.3390/molecules30020423",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "beta-cyclodextrin used as reducing and stabilizing agent, added to boiling gold salt in phosphate buffer",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 0.2, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.1 M of HAuCl4·3H2O (0.2 mL in DI water)"},
+        {"role": "reducer", "name": "beta-cyclodextrin", "volume_mL": 20, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "10 mM of a β-cyclodextrin (20 mL in DI water) aqueous solution was rapidly added"},
+        {"role": "pH", "name": "sodium phosphate buffer", "volume_mL": 10, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "a phosphate buffer (10 mL, 0.1 M, pH 7.0)"},
+        {"role": "solvent", "name": "DI water", "volume_mL": 70, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "DI water (70 mL) was mixed with a phosphate buffer"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "Once the solution changed to red, it was kept boiling for another 15 min"},
+      "time_min": {"value": 15, "evidence": "Once the solution changed to red, it was kept boiling for another 15 min"},
+      "pH": {"value": 7.0, "evidence": "a phosphate buffer (10 mL, 0.1 M, pH 7.0)"},
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 34.9, "sd": 2.9, "evidence": "The size of the AuNPs is 34.9 ± 2.9 nm with a very narrow distribution"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 524, "evidence": "with a sharp SPR band at 524 nm"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Time 15 min is the boiling period after the solution turned red (red within 5 min of beta-CD addition). Other text mentions ~20 nm for beta-CD-AuNPs and ~13 nm for citrate AuNPs in a comparison; not used."
+}

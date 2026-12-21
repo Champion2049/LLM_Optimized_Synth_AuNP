@@ -1,0 +1,100 @@
+{
+  "doi": "10.1186/s12989-016-0157-1",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "commercial",
+      "route": "Other",
+      "route_reason": "20 nm citrate-buffer suspension bought from Sigma-Aldrich (CO20)",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "commercial",
+      "route": "Other",
+      "route_reason": "40 nm citrate-buffer suspension bought from Sigma-Aldrich (CO40)",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "commercial",
+      "route": "Other",
+      "route_reason": "80 nm citrate-buffer suspension bought from Sigma-Aldrich (CO80)",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S4",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "microwave-heated citrate reduction of HAuCl4 (HM15)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 5, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 ml of tetrachloroauric acid trihydrate 0.01 M (HAuCl4 · 3H2O) (Sigma-Aldrich) was dissolved in 95 ml of water"},
+        {"role": "reducer", "name": "trisodium citrate dihydrate", "volume_mL": 2.5, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "2.5 ml of trisodium citrate dihydrate 0.1 M (Sigma-Aldrich) was added to the solution"}
+      ],
+      "temperature_C": {"value": 100, "evidence": "was added to the solution and kept at 100 °C for further 20 min"},
+      "time_min": {"value": 20, "evidence": "was added to the solution and kept at 100 °C for further 20 min"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S5",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "citrate regrowth of smaller gold NPs at 60 C (HM35)",
+      "uses_seed_from": "S4",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 2.24, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "2.24 ml of HAuCl4 · 3H2O 10 mM and 2.6 ml of 12 nm gold NPs were added to the solution"},
+        {"role": "seed", "name": "gold NPs (12 nm per text)", "volume_mL": 2.6, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "2.24 ml of HAuCl4 · 3H2O 10 mM and 2.6 ml of 12 nm gold NPs were added to the solution"},
+        {"role": "reducer", "name": "sodium citrate dihydrate", "volume_mL": 2.8, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "2.8 ml of sodium citrate dihydrate (0.1 M)"},
+        {"role": "pH", "name": "NaOH", "volume_mL": 0.42, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.42 ml of 200 mM of sodium hydroxide (Sigma-Aldrich)"},
+        {"role": "solvent", "name": "MilliQ water", "volume_mL": 95, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "95 ml of MilliQ water were left to stir at 60 °C"}
+      ],
+      "temperature_C": {"value": 60, "evidence": "The solution was left to react for 48 h at 60 °C."},
+      "time_min": {"value": 2880, "evidence": "The solution was left to react for 48 h at 60 °C."},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S6",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "citrate regrowth of 40 nm gold NPs at 60 C (HM75)",
+      "uses_seed_from": "S2",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 1.25, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1.25 ml of HAuCl4 · 3H2O 10 mM and 25 ml of 40 nm Au NPs were added to the solution"},
+        {"role": "seed", "name": "40 nm Au NPs", "volume_mL": 25, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1.25 ml of HAuCl4 · 3H2O 10 mM and 25 ml of 40 nm Au NPs were added to the solution"},
+        {"role": "reducer", "name": "sodium citrate dihydrate", "volume_mL": 2.8, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "2.8 ml of sodium citrate dihydrate (0.1 M)"},
+        {"role": "pH", "name": "NaOH", "volume_mL": 0.42, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.42 ml of 200 mM of sodium hydroxide (Sigma-Aldrich)"},
+        {"role": "solvent", "name": "MilliQ water", "volume_mL": 70, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "70 ml of MilliQ water were left to stir at 60 °C"}
+      ],
+      "temperature_C": {"value": 60, "evidence": "The reaction time was 48 h at 60 °C."},
+      "time_min": {"value": 2880, "evidence": "The reaction time was 48 h at 60 °C."},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Core sizes are in Table 1 (not in the excerpt); sample names only nominal (CO20/40/80, HM15/35/75). The text says HM35 was regrown from '15 nm' NPs but the recipe lists 12 nm gold NPs; seed linked to S4 (HM15). HM75 is regrown from 40 nm NPs; linked to commercial S2 as the nearest match but the text does not say which 40 nm particles were used. S3 time for HM15 microwave heating: 5 min at 97 C before citrate, 20 min at 100 C after."
+}

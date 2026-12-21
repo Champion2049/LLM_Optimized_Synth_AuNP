@@ -1,0 +1,35 @@
+{
+  "doi": "10.1002/cctc.201701760",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other",
+      "route_reason": "PVP-stabilized Au colloid by NaBH4 reduction in methanol",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 10, "evidence": "10 mg of HAuCl4⋅3 H2O in 20 mL methanol"},
+        {"role": "stabilizer", "name": "PVP", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 28, "evidence": "28 mg of PVP"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 10, "evidence": "NaBH4 (10 mg) in 5 mL of methanol"},
+        {"role": "solvent", "name": "methanol", "volume_mL": 20, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 mg of HAuCl4⋅3 H2O in 20 mL methanol"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 60, "evidence": "The resulting red solution was stirred for 1 hour."},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "immobilized on TiO2 (Au/TiO2); later PVP removal treatments"
+    },
+    {
+      "id": "S2", "source": "described", "route": "Other",
+      "route_reason": "incipient wetness impregnation of HAuCl4 on TiO2, calcined",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "TiO2 support was impregnated with the solution of HAuCl4⋅3 H2O"}
+      ],
+      "temperature_C": {"value": 300, "evidence": "the catalyst was calcined at 300 °C under static air"},
+      "time_min": null, "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Colloid size given only as a 2-3 nm range; the 2.4±0.6 nm value is not clearly attributed to a single synthesis, so no size recorded. Temperature for S1 is room temperature (no number)."
+}

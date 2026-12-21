@@ -1,0 +1,55 @@
+{
+  "doi": "10.2147/ijn.s519668",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/NaBH4 seed solution for gold nanorod growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 0.25, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.25 mL of a 0.01 M HAuCl4·3H2O solution was added into 9.75 mL of a 0.1 M CTAB solution"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 9.75, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.25 mL of a 0.01 M HAuCl4·3H2O solution was added into 9.75 mL of a 0.1 M CTAB solution"},
+        {"role": "reducer", "name": "NaBH4 (ice-cold)", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.6 mL of an ice-cold 0.01 M NaBH4 solution was added"}
+      ],
+      "temperature_C": {"value": 27, "evidence": "The resulting solution was maintained at 27 °C for 1.5 h to obtain the seed solution"},
+      "time_min": {"value": 90, "evidence": "The resulting solution was maintained at 27 °C for 1.5 h to obtain the seed solution"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "growth solution with CTAB, AgNO3, HCl, ascorbic acid and seed",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 0.5, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.5 mL of a 0.01 M HAuCl4·3H2O solution was mixed with 8 mL of a 0.1 M CTAB solution"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 8, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.5 mL of a 0.01 M HAuCl4·3H2O solution was mixed with 8 mL of a 0.1 M CTAB solution"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.1, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.1 mL of a 0.01 M AgNO3 solution"},
+        {"role": "pH", "name": "HCl", "volume_mL": 0.2, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.2 mL of a 1.0 M HCl solution"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.08, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "80 μL of a 0.1 M ascorbic acid solution"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 2, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "and 2 mL of the seed solution"}
+      ],
+      "temperature_C": {"value": 27, "evidence": "allowed to stand at 27 °C for 20 h"},
+      "time_min": {"value": 1200, "evidence": "allowed to stand at 27 °C for 20 h"},
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 132.2, "sd": 1.7, "evidence": "The hydrodynamic sizes of Au-NRs and Au@SiO2 were 132.2 ± 1.7 nm"},
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "Silica (TEOS) shell, APTES amination, CPBA conjugation and hyaluronic acid coating (Au@SiO2-HA), then DOX loading"
+    }
+  ],
+  "drug_loading": [
+    {"drug": "doxorubicin", "carrier_synthesis_id": "S2", "metric": "loading_efficiency_pct", "definition_given": null, "value": 52.3, "particle_size_nm": 151.5, "surface_chemistry": "unmodified Au@SiO2 (silica-coated gold nanorods)", "evidence": "the loading efficiency of unmodified Au@SiO2 for DOX was 52.3% ± 3.5%"},
+    {"drug": "doxorubicin", "carrier_synthesis_id": "S2", "metric": "loading_efficiency_pct", "definition_given": null, "value": 65.9, "particle_size_nm": 202.6, "surface_chemistry": "Au@SiO2 with CPBA and hyaluronic acid (Au@SiO2-HA)", "evidence": "while that of Au@SiO2-HA increased to 65.9% ± 2.7%"}
+  ],
+  "notes": "Particle sizes for drug loading are hydrodynamic (DLS). The text also calls the metric encapsulation efficiency (EE) in methods but reports 'loading efficiency' in results."
+}

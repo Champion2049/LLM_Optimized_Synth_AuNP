@@ -1,0 +1,200 @@
+{
+ "doi": "10.3389/fchem.2024.1482102",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Biosynthesis using ginger root extract",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 1,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A solution of 1 mM of the gold salt was prepared in deionized water."
+    },
+    {
+     "role": "reducer",
+     "name": "Zingiber officinale extract",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of the ginger extract was added to the boiling solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "the mixture was kept boiling"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "the mixture was kept boiling and stirring at 600 rpm until the solution turned purple"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": null,
+     "evidence": "TEM images show spherical and oval-shaped gold nanoparticles produced with ginger extract, with an average size of 20 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 16.83,
+     "evidence": "Biosynthesized AuNPs with ginger extract are characterized by a sharp peak with an average particle size of 16.83 nm"
+    },
+    "zeta_mV": {
+     "value": -31.7,
+     "evidence": "green-synthesized AuNPs with ginger extract exhibited a surface charge of −31.7 mV"
+    },
+    "spr_nm": {
+     "value": 530,
+     "evidence": "confirmed by UV-Vis spectroscopy with a strong absorbance peak at approximately 530 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Biosynthesis using curcumin",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 1,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 1 mM HAuCl4 was added to 8 mL of water"
+    },
+    {
+     "role": "reducer",
+     "name": "curcumin",
+     "volume_mL": 1,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 3.68,
+     "evidence": "3.68 mg of Curcumin with a purity of 95% from Turmeric rhizome was dissolved in 2 mL of 10 mM aqueous NaOH solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": null
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "stirring in 600 rpm for 20 min"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10,
+     "sd": null,
+     "evidence": "TEM images reveal spherical biosynthesized curcumin gold nanoparticles with an average size of 10 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 51.78,
+     "evidence": "curcumin gold nanoparticles show a sharp peak with an average size of 51.78 nm"
+    },
+    "zeta_mV": {
+     "value": -36.3,
+     "evidence": "the surface charge of curcumin AuNPs was −36.3 mV"
+    },
+    "spr_nm": {
+     "value": 540,
+     "evidence": "an absorbance peak around 540 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "Reduction of HAuCl4 with sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 1,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 1 mM HAuCl4 was mixed with 10 mL of deionized water"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 1,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL sodium citrate 38.8 mM"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "the mixture was boiled under stirring"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "stirring was continued for 20 min after boiling"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10,
+     "sd": null,
+     "evidence": "TEM images present spherical chemically produced gold nanoparticles with an average size of 10 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 56.25,
+     "evidence": "chemically synthesized gold nanoparticles exhibit two broad peaks: one with a diameter of 56.25 nm"
+    },
+    "zeta_mV": {
+     "value": -40.4,
+     "evidence": "chemically synthesized AuNPs showed a surface charge of −40.4 mV"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "a peak around 520 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes three distinct syntheses: biosynthesis using ginger root extract, biosynthesis using curcumin, and chemical synthesis using sodium citrate. Each synthesis is described with specific reagents and conditions. The TEM and DLS sizes are reported separately for each method. The zeta potential values are also reported for each method. The route for the biosyntheses is labeled as 'Other' since they do not fit into the standard categories like Turkevich or Seed-Mediated. The chemical synthesis is labeled as 'Citrate-NaBH4' as it uses sodium citrate as a reducing agent.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

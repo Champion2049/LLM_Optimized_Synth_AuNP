@@ -1,0 +1,182 @@
+{
+ "doi": "10.1038/s41598-017-08903-0",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom method with NaBH4 reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "chloroauric acid (HAuCl4)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "synthesized through the previously reported NaBH4 reduction method"
+    },
+    {
+     "role": "solvent",
+     "name": "PBS",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mM phosphate buffer solution (PBS, pH = 7.3)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": 7.3,
+    "evidence": "PBS, pH = 7.3"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 3.9,
+     "sd": null,
+     "evidence": "satellite Au NPs were synthesized through the previously reported NaBH4 reduction method... ~3.9 nm satellite Au NPs"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom method with literature modification",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "core Au NPs with the average diameter of approximately 18.7 nm were prepared according to the literature"
+    },
+    {
+     "role": "solvent",
+     "name": "PBS",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mM phosphate buffer solution (PBS, pH = 7.3)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": 7.3,
+    "evidence": "PBS, pH = 7.3"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 18.7,
+     "sd": 1.3,
+     "evidence": "core Au NPs with the average diameter of approximately 18.7 nm... average diameter of core nanoparticles was 18.7 ± 1.3 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "self-assembly of core and satellite Au NPs with ssDNA",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "other",
+     "name": "ssDNA",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "conjugated with two complementary ssDNA (i.e., ssDNA and ssDNAc)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "other",
+    "tem_diameter_nm": {
+     "value": 47.0,
+     "sd": null,
+     "evidence": "After conjugation, the hydrodynamic size of the CSAuNAs increased from 47.0 to 66.0 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 66.0,
+     "evidence": "After conjugation, the hydrodynamic size of the CSAuNAs increased from 47.0 to 66.0 nm"
+    },
+    "zeta_mV": {
+     "value": -27,
+     "evidence": "the zeta potential of the CSAuNAs changed from around -27 to around -1.2 mV"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PEG modification"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper discusses drug loading potential and advantages of Au NAs over Au NPs but does not provide specific drug loading data or metrics.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

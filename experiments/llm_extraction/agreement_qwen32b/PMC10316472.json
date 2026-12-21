@@ -1,0 +1,63 @@
+{
+ "doi": "10.1111/srt.13334",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "reduction with trisodium citrate and boiling",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 300,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 mM hydrogen tetrachloroaurate dissolved in 300 mL distilled water"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 30,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "30 mL of 38.8 mM trisodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "boiling for 10 min"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "boiling for 10 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 18.71,
+     "sd": null,
+     "evidence": "The particle size measured by the Zeta-sizer averaged 18.71 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 18.71,
+     "evidence": "The particle size measured by the Zeta-sizer averaged 18.71 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The particle size is reported as 18.71 nm by Zeta-sizer and TEM. The shape is not explicitly stated, so it is left as null.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,62 @@
+{
+ "doi": "10.1021/acsomega.8b02804",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Photochemical reduction using citrate and UV light",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "AuCl4-",
+     "volume_mL": 2,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "sequential addition of 5.0 mM citric acid–sodium citrate buffer pH 3.5 and 1.0 mM AuCl4– into an aliquot of the sample to prepare a solution with a final volume of 2 mL."
+    },
+    {
+     "role": "stabilizer",
+     "name": "citric acid–sodium citrate buffer",
+     "volume_mL": 2,
+     "concentration_mM": 5.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "sequential addition of 5.0 mM citric acid–sodium citrate buffer pH 3.5 and 1.0 mM AuCl4– into an aliquot of the sample to prepare a solution with a final volume of 2 mL."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "All the reactions take place at room temperature with no heat detected through feel when the solutions are removed from the irradiation source."
+   },
+   "time_min": {
+    "value": 1.5,
+    "evidence": "We measured the absorbance of the blank and sample solutions at 525 nm after exposure for 1.5 min under UV light (254 nm, 40 W) and incubation in the dark at room temperature for various time intervals."
+   },
+   "pH": {
+    "value": 3.5,
+    "evidence": "sequential addition of 5.0 mM citric acid–sodium citrate buffer pH 3.5 and 1.0 mM AuCl4– into an aliquot of the sample to prepare a solution with a final volume of 2 mL."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 525,
+     "evidence": "We measured the absorbance of the blank and sample solutions at 525 nm after exposure for 1.5 min under UV light (254 nm, 40 W) and incubation in the dark at room temperature for various time intervals."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis is photochemical and uses citrate as a stabilizer and photosensitizer. The AuNPs are formed under UV light and characterized by absorbance at 525 nm. No drug loading or encapsulation data is reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

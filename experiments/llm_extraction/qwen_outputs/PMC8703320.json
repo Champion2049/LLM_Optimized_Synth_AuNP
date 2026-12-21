@@ -1,0 +1,60 @@
+{
+ "doi": "10.3390/ph14121335",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Polyol",
+   "route_reason": "synthesis in triethylene glycol with heating",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 25,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.038,
+     "mass_mg": null,
+     "evidence": "25 mL of triethylene glycol suspension containing 0.038 mmol of HAuCl4·3H2O"
+    },
+    {
+     "role": "surfactant",
+     "name": "PVP",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a given quantity of PVP were heated at 150 °C for 30 min under shaking"
+    }
+   ],
+   "temperature_C": {
+    "value": 150,
+    "evidence": "heated at 150 °C for 30 min under shaking"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "heated at 150 °C for 30 min under shaking"
+   },
+   "pH": null,
+   "product": {
+    "shape": "other",
+    "tem_diameter_nm": {
+     "value": 150,
+     "sd": null,
+     "evidence": "AuNPs were characterized using TEM (Figure 1a) that shows equilateral triangular prisms with an average edge length of 150 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The shape is reported as equilateral triangular prisms, which is not a standard shape option in the schema, so it is labeled as 'other'.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,123 @@
+{
+ "doi": "10.1021/acsanm.6c01115",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "In situ synthesis of AuNPs within liposomes using ascorbic acid as a reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4 was prepared at 50 mM in ultrapure water"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid (AA)",
+     "volume_mL": null,
+     "concentration_mM": 3,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AA content was calculated to be on average ∼2.9 mM"
+    },
+    {
+     "role": "stabilizer",
+     "name": "DPPC",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "DPPC:Cholesterol:PEGylated DSPE (62:33:5 molar ratio)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "cholesterol",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "DPPC:Cholesterol:PEGylated DSPE (62:33:5 molar ratio)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "DSPE-PEG-OCH3",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "DPPC:Cholesterol:PEGylated DSPE (62:33:5 molar ratio)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "DSPE-PEG-COOH",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "DPPC:Cholesterol:PEGylated DSPE (62:33:5 molar ratio)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "AuNPs were synthesized by adding the metal precursor HAuCl4 to the liposome suspension at room temperature"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "After each addition, nanoparticles were immediately vortexed for 10 s"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": null,
+     "evidence": "Lipo-Gold images, with (Figure e) or without UAR staining (Figure f), showed AuNPs with diameters of ∼20 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 160,
+     "evidence": "Both Lipo and Lipo-Gold exhibited hydrodynamic diameters ranging from 130 to 160 nm"
+    },
+    "zeta_mV": {
+     "value": -25,
+     "evidence": "surface charges of approximately −25 mV"
+    },
+    "spr_nm": {
+     "value": 530,
+     "evidence": "a small peak was detectable at 530–560 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "ascorbic acid",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 2.9,
+   "particle_size_nm": 160,
+   "surface_chemistry": "DPPC:Cholesterol:PEGylated DSPE (62:33:5 molar ratio)",
+   "evidence": "AA content was calculated to be on average ∼2.9 mM"
+  }
+ ],
+ "notes": "The synthesis involves in situ formation of AuNPs within liposomes using ascorbic acid as a reducing agent. The route is classified as 'Other' because it does not fit into the standard categories. The HAuCl4 was added stepwise up to 2 mM, and the AA was encapsulated in the liposomes. The TEM diameter refers to the AuNPs, while the hydrodynamic diameter refers to the liposomes. The zeta potential and SPR are reported based on the UV/vis and DLS data.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,145 @@
+{
+ "doi": "10.1038/s41467-024-55727-4",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "in situ reduction using thiol-conjugated hyaluronic acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·X H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 2,
+     "evidence": "dropwise adding HAuCl4·X H2O (2 mg)"
+    },
+    {
+     "role": "reducer",
+     "name": "HS",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 12,
+     "evidence": "purified HS (12 mg) was redissolved in water"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated to 100 °C"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "solution was cooled, centrifuged (15800 g for 15 min)"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "hyaluronic acid coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "sodium citrate reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·X H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 5,
+     "evidence": "water solution of HAuCl4·X H2O (5 mg)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 0.5,
+     "evidence": "added with sodium citrate (0.5 mg)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "boiled"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "reacted for 10 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "ligand exchange with HS"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "SP141",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 0.95,
+   "particle_size_nm": 165,
+   "surface_chemistry": "hyaluronic acid coating",
+   "evidence": "The drug loading capacity (LC) and encapsulation efficiency (EE) of SP141 in the co-delivery system were 0.95% and 96.6%, respectively"
+  },
+  {
+   "drug": "p53",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 165,
+   "surface_chemistry": "hyaluronic acid coating",
+   "evidence": null
+  }
+ ],
+ "notes": "The paper describes two syntheses for HS@Au: an in situ method and a traditional ligand exchange method. The in situ method is described in detail and is used in the hybrid lipoplex. The drug loading data for SP141 is provided, but p53 loading is not quantified. The particle size of the hybrid lipoplex is reported as ~160.1 nm and ~165 nm in different contexts.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

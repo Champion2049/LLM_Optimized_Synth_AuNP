@@ -1,0 +1,67 @@
+{
+ "doi": "10.3390/ijms272311066",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate used as reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "gold(III) chloride",
+     "volume_mL": 1.0,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.0 mL of 1% gold chloride"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 3,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3 mL of 1% sodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "heated to boiling"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "boiling and stirring continued for 20 min to complete colloid formation"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 41.4,
+     "sd": 6.2,
+     "evidence": "average particle diameter of 41.4 ± 6.2 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 50,
+     "evidence": "mean hydrodynamic diameter of approximately 50 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 530,
+     "evidence": "distinct plasmon resonance maximum at 530 nm"
+    }
+   },
+   "post_synthesis_modification": "GAMI coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AuNPs were used as optical reporters in an immunoassay, but no drug loading was reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

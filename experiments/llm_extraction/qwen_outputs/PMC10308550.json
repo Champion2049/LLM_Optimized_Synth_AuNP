@@ -1,0 +1,126 @@
+{
+ "doi": "10.1021/acsomega.3c00771",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom method with peptide as stabilizer",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "gold(III)chloride trihydrate",
+     "volume_mL": null,
+     "concentration_mM": 5,
+     "concentration_pct_wv": 0.2,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mM (0.2% w/w) aqueous Au-salt solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "(NH2)CCYGGTFKGGGGGGR(COOH)",
+     "volume_mL": null,
+     "concentration_mM": 0.538,
+     "concentration_pct_wv": 0.074,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.538 mM (0.074% w/w) aqueous peptide solution"
+    },
+    {
+     "role": "pH",
+     "name": "sodium hydroxide",
+     "volume_mL": null,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.0 M NaOH solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 37,
+    "evidence": "operated at 37 °C"
+   },
+   "time_min": {
+    "value": 106560,
+    "evidence": "1776 h (74 days)"
+   },
+   "pH": {
+    "value": 8.5,
+    "evidence": "slightly alkalic (∼8.5–9) final pH"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10,
+     "sd": 3,
+     "evidence": "GNPs with the relatively larger dimension of 10 ± 3 nm"
+    },
+    "spr_nm": {
+     "value": 527,
+     "evidence": "plasmonic peak of the GNPs at 527 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom method with 10-fold peptide concentration",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "gold(III)chloride trihydrate",
+     "volume_mL": null,
+     "concentration_mM": 5,
+     "concentration_pct_wv": 0.2,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mM (0.2% w/w) aqueous Au-salt solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "(NH2)CCYGGTFKGGGGGGR(COOH)",
+     "volume_mL": null,
+     "concentration_mM": 5.38,
+     "concentration_pct_wv": 0.74,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10-fold peptide concentration"
+    }
+   ],
+   "temperature_C": {
+    "value": 37,
+    "evidence": "operated at 37 °C"
+   },
+   "time_min": {
+    "value": 106560,
+    "evidence": "1776 h (74 days)"
+   },
+   "pH": {
+    "value": 8.5,
+    "evidence": "slightly alkalic (∼8.5–9) final pH"
+   },
+   "product": {
+    "shape": "cluster",
+    "tem_diameter_nm": {
+     "value": 1,
+     "sd": 0.5,
+     "evidence": "gold clusters (subnano particles) with a small size less than 1.0 ± 0.5 nm"
+    },
+    "spr_nm": {
+     "value": null,
+     "evidence": "lacked the LSPR peak"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes two different syntheses (pGNP1 and pGNP10) with different peptide concentrations leading to different particle sizes and properties. The pGNP10 sample is described as gold clusters with subnano size, while pGNP1 is described as GNPs with 10 ± 3 nm diameter. The route is labeled as 'Other' because the method is a custom method with a peptide as stabilizer, not fitting into the standard categories.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,31 @@
+{
+  "doi": "10.3390/s16111871",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of boiling HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 2, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "a HAuCl4 solution (2 mL 1% HAuCl4) was rapidly added to 100 mL of boiling ddH2O"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 4, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "4 mL of a 1% sodium citrate solution was rapidly added to the solution"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "a HAuCl4 solution (2 mL 1% HAuCl4) was rapidly added to 100 mL of boiling ddH2O"},
+      "time_min": {"value": 10, "evidence": "The solution was boiled for 10 min, during which its color changed from pale yellow to wine red"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 16, "sd": null, "evidence": "The TEM images revealed that the morphology of the AuNPs (~16 nm)"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 520, "evidence": "The dispersed AuNPs displayed a surface plasmon peak at 520 nm."}
+      },
+      "post_synthesis_modification": "aptamer (Hg2+-binding DNA) probe formation"
+    }
+  ],
+  "drug_loading": [],
+  "notes": ""
+}

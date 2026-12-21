@@ -1,0 +1,335 @@
+{
+ "doi": "10.2147/ijn.s184192",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom synthesis using block copolymer and CTAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "solvent",
+     "name": "THF",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mg PS131-b-PAA16 was first dissolved in 10 mL of THF."
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 40,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 100,
+     "evidence": "40 mL water, 100 mg CTAB"
+    },
+    {
+     "role": "pH",
+     "name": "ammonia",
+     "volume_mL": 0.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 mL ammonia"
+    },
+    {
+     "role": "solvent",
+     "name": "ethanol",
+     "volume_mL": 80,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "80 mL ethanol containing 323 µL TEOS"
+    },
+    {
+     "role": "other",
+     "name": "TEOS",
+     "volume_mL": 0.323,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "323 µL TEOS"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "allowed to sit at room temperature for 18 hours"
+   },
+   "time_min": {
+    "value": 1080,
+    "evidence": "allowed to sit at room temperature for 18 hours"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 21.7,
+     "sd": null,
+     "evidence": "DMSSs possess large mesopores of 21.7 nm in the core"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "CTAB removal"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of HAuCl4 with NaBH4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.25,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.25 mL HAuCl4 (0.01 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.6 mL ice-cold NaBH4 aqueous solution (0.01 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 7.5,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "7.5 mL CTAB (0.1 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "after which the color gradually changed from yellow to red"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "After aging for 2 hours"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 2.5,
+     "sd": null,
+     "evidence": "Au seeds@DMSSs have a typical absorption peak at 518 nm, which could be attributed to the formation of spherical Au seeds after the reduction process"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 518,
+     "evidence": "Au seeds@DMSSs have a typical absorption peak at 518 nm"
+    }
+   },
+   "post_synthesis_modification": "CTAB removal"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth using CTAB",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 4,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 mL HAuCl4 (0.01 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.64,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.64 mL ascorbic acid (0.1 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 80,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "80 mL CTAB (0.1 M)"
+    },
+    {
+     "role": "other",
+     "name": "AgNO3",
+     "volume_mL": 0.64,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.64 mL AgNO3 (0.01 M)"
+    },
+    {
+     "role": "other",
+     "name": "H2SO4",
+     "volume_mL": 1.6,
+     "concentration_mM": 500,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.6 mL H2SO4 (0.5 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "Growth was initiated by adding 1 mL Au seeds@DMSSs and stopped after 20 hours"
+   },
+   "time_min": {
+    "value": 1200,
+    "evidence": "stopped after 20 hours"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 3.75,
+     "sd": null,
+     "evidence": "multiple GNRs with an average aspect ratio of 3.75 were encapsulated in the large pore channels of the DMSSs"
+    },
+    "rod_length_nm": {
+     "value": 787,
+     "sd": null,
+     "evidence": "the maximum NIR absorption wavelength of MGNRs@DMSSs red-shifted from 730 to 787 nm"
+    },
+    "rod_width_nm": {
+     "value": 208,
+     "sd": null,
+     "evidence": "average aspect ratio of 3.75"
+    },
+    "hydrodynamic_nm": {
+     "value": 340,
+     "evidence": "The average hydrodynamic diameter of PEGylated MGNRs@DMSSs as measured by dynamic light scattering (Figure 3E) in water iŝ340 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 725,
+     "evidence": "two notable absorption peaks centered at 530 and 725 nm are observed"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth using CTAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.25,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "250 µL HAuCl4 (0.01 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.6 mL ice-cold NaBH4 aqueous solution (0.01 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 7.5,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "7.5 mL CTAB (0.1 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "Au seeds were formed immediately and were used within 2 hours"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "used within 2 hours"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 4,
+     "sd": null,
+     "evidence": "CTAB-coated GNRs with a slightly larger average aspect ratio (4) were obtained in the absence of DMSSs (Figure S5A and B), demonstrating the confinement effect of the large pores in DMSSs"
+    },
+    "rod_length_nm": {
+     "value": 761,
+     "sd": null,
+     "evidence": "CTAB-coated GNRs with a slightly larger average aspect ratio (4) were obtained in the absence of DMSSs (Figure S5A and B), demonstrating the confinement effect of the large pores in DMSSs"
+    },
+    "rod_width_nm": {
+     "value": 190,
+     "sd": null,
+     "evidence": "CTAB-coated GNRs with a slightly larger average aspect ratio (4) were obtained in the absence of DMSSs (Figure S5A and B), demonstrating the confinement effect of the large pores in DMSSs"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 761,
+     "evidence": "CTAB-coated GNRs with a slightly larger average aspect ratio (4) were obtained in the absence of DMSSs (Figure S5A and B), demonstrating the confinement effect of the large pores in DMSSs"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "FITC",
+   "carrier_synthesis_id": "S3",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 340,
+   "surface_chemistry": "PEG-silane, then FITC-APTES",
+   "evidence": "50 mg FITC was reacted with 500 µL (3-aminopropyl) triethoxysilane (APTES) in 5 mL ethanol for 24 hours in the dark"
+  }
+ ],
+ "notes": "Multiple GNRs were encapsulated in the large pore channels of DMSSs. The PEGylation process was performed using mPEG-silane. The final Au concentration of PEGylated MGNRs@DMSSs was determined to be 5.3 mg/mL using ICP-AES analysis.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

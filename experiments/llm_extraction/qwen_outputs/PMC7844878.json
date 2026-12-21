@@ -1,0 +1,83 @@
+{
+ "doi": "10.1021/acsnano.0c09322",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "uses NaBH4 as reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 4.4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of a 4.4 mM aqueous solution of HAuCl4 was added"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PAMAM G7-NH2",
+     "volume_mL": 2,
+     "concentration_mM": 2.89,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 μL of PAMAM G7-NH2 (5 wt % in MeOH, ∼2 mg) was evaporated under reduced pressure and afterward dissolved in 2 mL of distilled water"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.044,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "44 μL of a 1 M NaBH4 solution in 0.3 M NaOH was added"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The pH was adjusted to ∼3 with 1 M HCl"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The solution was stirred overnight"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "The solution was stirred overnight"
+   },
+   "pH": {
+    "value": 3,
+    "evidence": "The pH was adjusted to ∼3 with 1 M HCl"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 1.5,
+     "sd": 0.5,
+     "evidence": "The G7-Au256 DENs were characterized with UV–vis and TEM and had a size of 1.5 ± 0.5 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of G7-Au256 DENs is described as a dendrimer-encapsulated nanoparticle synthesis using PAMAM G7-NH2 and HAuCl4 with NaBH4 as the reducing agent. The size of the resulting nanoparticles was measured by TEM as 1.5 ± 0.5 nm. The paper also discusses the formation of dendrimicelles and dendroids, but these are not gold nanoparticle syntheses per se. The DLS measurements refer to the hydrodynamic size of the dendrimicelles and dendroids, which are larger structures containing the gold nanoparticles.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

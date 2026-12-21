@@ -1,0 +1,136 @@
+{
+ "doi": "10.1155/omcl/4421985",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 9.5,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "To create the Au and Ag solutions, HAuCl4·3H2O (Merck, Germany) and AgNO3 (Merck, Germany) crystals were separately dissolved in distilled water to make 1 and 0.5 mM stock solutions, respectively."
+    },
+    {
+     "role": "reducer",
+     "name": "Echinophora platyloba extract",
+     "volume_mL": 0.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 20,
+     "evidence": "The E. platyloba stock solution was made by dissolving 20 mg of E. platyloba in 10 mL of distilled water."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The mixture was then incubated at room temperature for 90 min"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "Within 2 h, the yellowish Au solution became purple"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 31.42,
+     "sd": 8.126,
+     "evidence": "TEM imaging revealed that the average size of synthesized Au NPs (Au concentration of 0.5 mM) and Ag NPs (Ag concentration of 0.5 mM), using hydroalcoholic extracts of E. platyloba, was 31.42 ± 8.126 and 19.53 ± 0.914 nm, respectively."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 44.1,
+     "evidence": "DLS measurements revealed that the mean size of synthesized Au NPs at an Au concentration of 1 mM, using hydroalcoholic, boiled, and aqueous extracts of E. platyloba, was 44.1 ± 7, 74.4 ± 14.5, and 66.7 ± 12.1 nm, respectively."
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "Having an absorption peak in the range of 520–530 nm reveals the formation of Au NPs in the extract."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "AgNO3",
+     "volume_mL": 9.5,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "To create the Au and Ag solutions, HAuCl4·3H2O (Merck, Germany) and AgNO3 (Merck, Germany) crystals were separately dissolved in distilled water to make 1 and 0.5 mM stock solutions, respectively."
+    },
+    {
+     "role": "reducer",
+     "name": "Echinophora platyloba extract",
+     "volume_mL": 0.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 20,
+     "evidence": "The E. platyloba stock solution was made by dissolving 20 mg of E. platyloba in 10 mL of distilled water."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The mixture was then incubated at room temperature for 90 min"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "Within 2 h, the yellowish Au solution became purple, and the colorless Ag solution became dark yellow."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 19.53,
+     "sd": 0.914,
+     "evidence": "TEM imaging revealed that the average size of synthesized Au NPs (Au concentration of 0.5 mM) and Ag NPs (Ag concentration of 0.5 mM), using hydroalcoholic extracts of E. platyloba, was 31.42 ± 8.126 and 19.53 ± 0.914 nm, respectively."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 435,
+     "evidence": "The presence of an absorption peak in the range of 435–445 nm reveals the formation of Ag NPs in the extract."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of Au and Ag NPs using Echinophora platyloba extract. The synthesis is plant extract-mediated and categorized as 'Other' since it does not fit into the standard routes. The paper reports multiple particle sizes for different extract types and concentrations, but only the hydroalcoholic extract at 0.5 mM is included in the synthesis records. The other extract types and concentrations are not explicitly described as separate syntheses.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

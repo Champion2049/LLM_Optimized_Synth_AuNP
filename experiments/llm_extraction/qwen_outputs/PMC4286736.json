@@ -1,0 +1,120 @@
+{
+ "doi": "10.1038/srep07686",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Polyol",
+   "route_reason": "prepared by a facile polyol route",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The final concentration of AuCl4− ions, PDDA, and HCl in the initial gold precursor was 0.5 mM, 25 mM, and 5 mM, respectively."
+    },
+    {
+     "role": "surfactant",
+     "name": "PDDA",
+     "volume_mL": null,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The final concentration of AuCl4− ions, PDDA, and HCl in the initial gold precursor was 0.5 mM, 25 mM, and 5 mM, respectively."
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": null,
+     "concentration_mM": 5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The final concentration of AuCl4− ions, PDDA, and HCl in the initial gold precursor was 0.5 mM, 25 mM, and 5 mM, respectively."
+    },
+    {
+     "role": "solvent",
+     "name": "ethylene glycol",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a given amount of chloroauric acid (HAuCl4, Aldrich) as gold source, poly(diallyldimethylammonium) chloride (PDDA, Mw = 100,000 ~ 200,000, 20 wt % in H2O, Aldrich) as surfactant, and HCl solution (Aldrich) were introduced into an ethylene glycol solution in a glass vial under vigorous stir."
+    }
+   ],
+   "temperature_C": {
+    "value": 195,
+    "evidence": "The mixture solution was heated at 195°C for 30 min in an oil bath without stir."
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "The mixture solution was heated at 195°C for 30 min in an oil bath without stir."
+   },
+   "pH": null,
+   "product": {
+    "shape": "other",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 578,
+     "evidence": "The optical spectra of Au nanospheres and pristine Au nanooctahedra dispersed in water display absorption peaks centered at 542 nm and 578 nm respectively, which originates from the surface plasmon resonances (SPR)37."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "laser irradiation of Au colloidal solution",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "Nd: YAG laser",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A non-focused Nd: YAG laser operated at 20 Hz with a wavelength of 532 nm and pulse duration of 10 ns vertically irradiated into the Au colloidal solution in weighing bottle."
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 60,
+    "evidence": "These nanoparticles were placed under a non-focused nanosecond pulsed laser with wavelength of 532 nm for irradiation using gentle laser fluence at 3.84 mJ cm−2 for 60 seconds."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 50,
+     "evidence": "The ultra-spherical and monodisperse Au NPs with 50 nm in diameter can be obtained by laser irradiation at 3.97 mJ cm−2 in laser fluence and 90 s in irradiation times (Fig."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 542,
+     "evidence": "The optical spectra of Au nanospheres and pristine Au nanooctahedra dispersed in water display absorption peaks centered at 542 nm and 578 nm respectively, which originates from the surface plasmon resonances (SPR)37."
+    }
+   },
+   "post_synthesis_modification": "dodecanethiol capping"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes a two-step synthesis: first, Au octahedral nanocrystals are synthesized via a polyol method, and then they are irradiated with a laser to form Au nanospheres. The laser irradiation is considered a separate synthesis step (S2) that uses the product of S1 as a seed. The post-synthesis modification of S2 includes capping with dodecanethiol. The paper also discusses the effect of laser fluence and irradiation time on the morphology and optical properties of the Au nanoparticles.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

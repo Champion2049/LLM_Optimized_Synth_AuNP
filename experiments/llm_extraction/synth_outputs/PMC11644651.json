@@ -1,0 +1,59 @@
+{
+  "doi": "10.3390/polym16233416",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "boiling HAuCl4 reduced by sodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4 × 3H2O", "volume_mL": 200, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "The solution of HAuCl4 × 3H2O (1 × 10−3 mol/dm3, 200 mL) was stirred and heated in a round-bottomed flask fitted with a reflux condenser."},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 20, "concentration_mM": 38.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Na3C6H5O7 (38.8 × 10−3 mol/dm3, 20 mL) was rapidly added"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "After the solution reached the boiling point, Na3C6H5O7 (38.8 × 10−3 mol/dm3, 20 mL) was rapidly added"},
+      "time_min": {"value": 15, "evidence": "The colloidal dispersion was boiled and stirred for an additional 15 min"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/NaBH4 seed solution for gold nanorods",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "To a mixture of CTAB (0.2 mol/dm3, 5 mL) and HAuCl4 × 3H2O (0.5 mol/dm3, 5 mL)"},
+        {"role": "gold", "name": "HAuCl4 × 3H2O", "volume_mL": 5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "To a mixture of CTAB (0.2 mol/dm3, 5 mL) and HAuCl4 × 3H2O (0.5 mol/dm3, 5 mL)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "an ice-cooled aqueous solution of NaBH4 (0.01 mol/dm3, 0.6 mL) was added"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 120, "evidence": "kept at room temperature at least for 2 h before use"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB growth solution with AgNO3, ascorbic acid and seed",
+      "uses_seed_from": "S2",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 0.5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "CTAB solution (0.2 mol/dm3, 0.5 mL) was mixed with AgNO3"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.25, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "AgNO3 (4 × 10−3 mol/dm3, 0.25 mL)"},
+        {"role": "gold", "name": "HAuCl4 × 3H2O", "volume_mL": 5, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4 × 3H2O (1 × 10−3 mol/dm3, 5 mL) solutions"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 70, "concentration_mM": 0.778, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "ascorbic acid (0.778 × 10−3 mol/dm3, 70 mL)"},
+        {"role": "seed", "name": "Au seed", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "and 10 mL of Au seed was added"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 20, "evidence": "Within 20 min, the color of the reaction mixture gradually changed from light to dark pink"},
+      "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "excess CTAB removed with 25 mM NaBH4 and centrifugation"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "The seed HAuCl4 concentration is printed as 0.5 mol/dm3 (probably a typo), so left null. Nanocomposite hydrogel preparations (Method I radiolytic, Method II) not recorded as separate gold syntheses. No particle sizes in the excerpt."
+}

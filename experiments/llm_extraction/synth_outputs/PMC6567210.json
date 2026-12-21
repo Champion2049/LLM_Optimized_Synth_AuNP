@@ -1,0 +1,52 @@
+{
+  "doi": "10.3390/nano9050772",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Brust-Schiffrin",
+      "route_reason": "NaBH4 reduction of HAuCl4 in presence of thiol (3MPS) in water; thiol-stabilised",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 20, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.5, "mass_mg": 200,
+         "evidence": "starting with 200 mg (5 × 10−4 mol) of HAuCl4 × 3H2O in 20 mL of deionized water"},
+        {"role": "stabilizer", "name": "sodium 3-mercapto-1-propanesulfonate (3MPS)", "volume_mL": 20, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "a solution of 3MPS in 20 mL of deionized water was added under vigorous stirring (Au/S = 1/4 molar ratios)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "a water solution of NaBH4, Au/NaBH4 molar ratio = 1/10"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 120, "evidence": "Two hours after the addition of the reduction agent"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 12, "evidence": "DLS (<2RH> (nm), H2O): 12 ± 3 nm"},
+        "zeta_mV": {"value": -35, "evidence": "Z potential: –35 ± 3 mV"},
+        "spr_nm": {"value": 523, "evidence": "UV–Vis (λmax (nm), H2O) 523 nm"}
+      },
+      "post_synthesis_modification": "Loaded with Cu(I) complexes A and B by physical adsorption (AuNPs-A, AuNPs-B)"
+    }
+  ],
+  "drug_loading": [
+    {"drug": "Cu(I) complex A ([Cu(PTA)4]+ [BF4]−)",
+     "carrier_synthesis_id": "S1",
+     "metric": "loading_efficiency_pct",
+     "definition_given": "η (%) = (mloaded drug/mdrug) 100, where mloaded drug is the mass of the loaded drug (A or B), calculated from UV–Vis quantitative data and mdrug is the mass of the drug (A or B) used in the experimental procedure",
+     "value": 90,
+     "particle_size_nm": null,
+     "surface_chemistry": "3MPS-stabilised AuNPs, Cu(I) complex A physically adsorbed in water (Au/A = 5/1 w/w)",
+     "evidence": "AuNPs-A with η = 90 ± 4% and AuNPs-B with η (%) = 65 ± 10%"},
+    {"drug": "Cu(I) complex B ([HB(pz)3Cu(PCN)])",
+     "carrier_synthesis_id": "S1",
+     "metric": "loading_efficiency_pct",
+     "definition_given": "η (%) = (mloaded drug/mdrug) 100, where mloaded drug is the mass of the loaded drug (A or B), calculated from UV–Vis quantitative data and mdrug is the mass of the drug (A or B) used in the experimental procedure",
+     "value": 65,
+     "particle_size_nm": null,
+     "surface_chemistry": "3MPS-stabilised AuNPs, Cu(I) complex B physically adsorbed in MeOH (Au/B = 5/1 w/w)",
+     "evidence": "AuNPs-A with η = 90 ± 4% and AuNPs-B with η (%) = 65 ± 10%"}
+  ],
+  "notes": "FESEM size of bare AuNPs given only as a range (8-10 nm) so no TEM/SEM value recorded. Input text is truncated at the end."
+}

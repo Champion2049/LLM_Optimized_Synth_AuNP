@@ -1,0 +1,42 @@
+{
+  "doi": "10.3390/nano13131898",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Seed-Mediated (CTAB rods)", "route_reason": "CTAB/NaBH4 seed", "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 mL of CTAB at 0.2 M and 5 mL of HAuCl4 at 0.0005 M were added"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 mL of CTAB at 0.2 M and 5 mL of HAuCl4 at 0.0005 M were added"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "then 600 μL of NaBH4 at 0.01 M was added"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 5, "evidence": "the solution was left in agitation for 5 min"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Seed-Mediated (CTAB rods)", "route_reason": "CTAB growth solution with AgNO3 and ascorbic acid", "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 10, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 mL of CTAB at 0.2 M, 10 mL of HAuCl4 at 0.001 M, and 400 μL of AgNO3 at 0.004 M"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 10, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 mL of CTAB at 0.2 M, 10 mL of HAuCl4 at 0.001 M, and 400 μL of AgNO3 at 0.004 M"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.4, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 mL of CTAB at 0.2 M, 10 mL of HAuCl4 at 0.001 M, and 400 μL of AgNO3 at 0.004 M"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.07, "concentration_mM": 78, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "then 70 μL of AA at 0.078 M and 24 μL of the seed solution were added"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.024, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "then 70 μL of AA at 0.078 M and 24 μL of the seed solution were added"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 20, "evidence": "The solution was left in agitation for 20 min."},
+      "pH": null,
+      "product": {
+        "shape": "rod", "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 39, "sd": 5, "evidence": "average sizes of 39 ± 5 nm and 11 ± 2 nm and the respective A.R. = 3.2 were observed"},
+        "rod_width_nm": {"value": 11, "sd": 2, "evidence": "average sizes of 39 ± 5 nm and 11 ± 2 nm and the respective A.R. = 3.2 were observed"},
+        "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": "loaded with 99Tc-sestaMIBI"
+    }
+  ],
+  "drug_loading": [
+    {"drug": "99Tc-sestaMIBI", "carrier_synthesis_id": "S2", "metric": "loading_efficiency_pct", "definition_given": null, "value": 5, "particle_size_nm": null, "surface_chemistry": "CTAB-capped AuNRs, drug adsorbed by contact for 24 h", "evidence": "The obtained loading efficiency was η (%) = 5 ± 2%"}
+  ],
+  "notes": "Rod sizes measured by FESEM-EDX. Plasmon bands given as a range only."
+}

@@ -1,0 +1,69 @@
+{
+ "doi": "10.1007/s13205-016-0432-8",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant-mediated synthesis using D. regia leaf extract",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 800,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "800 mL of 1 × 10−3 M HAuCl4·3H2O solution"
+    },
+    {
+     "role": "reducer",
+     "name": "D. regia leaf extract",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of aqueous D. regia leaf extract"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "kept at room temperature in a sealed flask"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "kept at room temperature in a sealed flask, for 10 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10.74,
+     "sd": 5.23,
+     "evidence": "Histogram indicated the average size (µ) of the prepared Au-NPs with the standard deviation (σ) (10.74 ± 5.23 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 39,
+     "evidence": "DLS data represented the distribution of NPs in the range of 12–55 nm (average size 39 nm)"
+    },
+    "zeta_mV": {
+     "value": -15,
+     "evidence": "In overall, the results of ζ potential value for Au-NPs obtained from colloidal solution were −15 mV"
+    },
+    "spr_nm": {
+     "value": 542,
+     "evidence": "It was observed that the gold SPR peak observed at 542 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis uses D. regia leaf extract as a reducing and stabilizing agent. The particle size was measured by TEM (4–24 nm, average 10.74 ± 5.23 nm) and DLS (39 nm). The zeta potential was measured as -15 mV. The SPR peak was observed at 542 nm. The paper also discusses catalytic activity and recyclability of the nanoparticles.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

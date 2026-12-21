@@ -1,0 +1,33 @@
+{
+  "doi": "10.3390/ijms19102896",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of refluxing HAuCl4 (Turkevich method)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 25.5, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "An aqueous solution of HAuCl4 (1 mM, 25.5 mL) was brought to boil"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 2.54, "concentration_mM": 39, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "an aqueous solution of sodium citrate (39 mM, 2.54 mL) was added quickly"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "An aqueous solution of HAuCl4 (1 mM, 25.5 mL) was brought to boil"},
+      "time_min": {"value": 30, "evidence": "The suspension was allowed to heat for additional 30 min with vigorous stirring."},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 16, "sd": 0.5, "evidence": "with an average diameter of 16 ± 0.5 nm, as assessed by the size distribution histogram"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 522, "evidence": "Citrate-stabilized AuNPs showed the characteristic Surface Plasmon Resonance (SPR) band with a maximum at 522 nm"}
+      },
+      "post_synthesis_modification": "ligand exchange of citrate with MIMO@LA (lipoic acid-modified artificial enzyme) mixed with LA at pH 11; conjugate core diameter 28 +/- 0.5 nm incl. protein shell"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "MIMO@LA@AuNPs conjugate is a ligand exchange of S1, not a separate synthesis. File text ends mid-sentence."
+}

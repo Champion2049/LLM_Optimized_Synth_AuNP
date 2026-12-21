@@ -1,0 +1,266 @@
+{
+ "doi": "10.1186/s12951-018-0348-z",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed growth method using CTAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Gold (III) chloride hydrate (HAuCl4) was acquired from Sinopharm Group Co. Ltd. (Shanghai, China)."
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The gold nanorods (GNRs) were synthesized by seed growth approach using a surfactant of CTAB"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 21,
+     "sd": 1,
+     "evidence": "Transmission electron microscopy (TEM) analysis exhibited that GNRs had an uniform morphology and size with an average length of 68 ± 2 nm and diameter of 21 ± 1 nm"
+    },
+    "rod_length_nm": {
+     "value": 68,
+     "sd": 2,
+     "evidence": "Transmission electron microscopy (TEM) analysis exhibited that GNRs had an uniform morphology and size with an average length of 68 ± 2 nm and diameter of 21 ± 1 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 40.1,
+     "evidence": "The surface charge of CTAB protected GNRs was measured by zeta potential measurement, and its zeta potential was 40.1 mV"
+    },
+    "spr_nm": {
+     "value": 800,
+     "evidence": "The local surface plasmon resonance (LSPR) peak of GNRs was evaluated by UV–vis-NIR spectroscopy, and the longitudinal and transverse LSPR peaks at about 800 nm and 510 nm were observed from the UV–Vis-NIR spectra of GNRs, respectively"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "coating with dopamine",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "dopamine hydrochloride",
+     "volume_mL": 20,
+     "concentration_mM": 0.4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "GNRs (1.5 mg) was added in 20 mL of dopamine solution (0.4 µM) buffered to pH 8.5 using 10 mM Tris–HCl buffer."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "The mixture was sonicated for 30 min"
+   },
+   "pH": {
+    "value": 8.5,
+    "evidence": "GNRs (1.5 mg) was added in 20 mL of dopamine solution (0.4 µM) buffered to pH 8.5 using 10 mM Tris–HCl buffer."
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 21,
+     "sd": 1,
+     "evidence": "Compared with the TEM image of PDA@GNRs, the average length and diameter had no obvious change after being modified with GCS"
+    },
+    "rod_length_nm": {
+     "value": 68,
+     "sd": 2,
+     "evidence": "Compared with the TEM image of PDA@GNRs, the average length and diameter had no obvious change after being modified with GCS"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 28.5,
+     "evidence": "The zeta potential of GNRs showed a decrease (28.5 mV) after the PDA coating"
+    },
+    "spr_nm": {
+     "value": 810,
+     "evidence": "Compared with the LSPR peak of GNRs, the transverse LSPR peak of the PDA@GNRs had no obvious change but its transverse LSPR peak showed a slight red-shift phenomenon (~ 10 nm"
+    }
+   },
+   "post_synthesis_modification": "PDA coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "coating with glycol chitosan",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "glycol chitosan",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 50,
+     "evidence": "GCS (50 mg) was firstly dissolved in 10 mL of HCl solution (0.1 mol L−1)."
+    },
+    {
+     "role": "other",
+     "name": "NHS",
+     "volume_mL": null,
+     "concentration_mM": 1.74,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Then 50 mg of GCS and 1.74 mM of NHS were slowly added into the above concentrated PDA@GNRs solution."
+    },
+    {
+     "role": "other",
+     "name": "EDC",
+     "volume_mL": null,
+     "concentration_mM": 5.22,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "After 2 h stirring, 5.22 mM of EDC was added in mixture under stirring for overnight."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "After 2 h stirring, 5.22 mM of EDC was added in mixture under stirring for overnight."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 21,
+     "sd": 1,
+     "evidence": "Compared with the TEM image of PDA@GNRs, the average length and diameter had no obvious change after being modified with GCS"
+    },
+    "rod_length_nm": {
+     "value": 68,
+     "sd": 2,
+     "evidence": "Compared with the TEM image of PDA@GNRs, the average length and diameter had no obvious change after being modified with GCS"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -6.7,
+     "evidence": "Additional file 1: Figure S2B plotted a predictable phenomenon that the zeta potential of GCS-PDA@GNRs increased gradually from a negative charge (-6.7 mV) at pH 8.0 to a positive charge (13.7 mV) at pH 6.0."
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "GCS coating"
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "loading with Ag+",
+   "uses_seed_from": "S3",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "AgNO3",
+     "volume_mL": null,
+     "concentration_mM": 0.59,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Briefly, 0.59 mM of AgNO3 solution was added into GCS-PDA@GNRs solution."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": 360,
+    "evidence": "After 6 h of stirring, the mixture was centrifuged at 7000 rpm for 10 min."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 21,
+     "sd": 1,
+     "evidence": "Figure 1a (a4) showed the high-magnification TEM images of Ag+-GCS-PDA@GNRs, which exhibited that no significant variation of the average length and diameter occurred after being loaded with silver ions as well as no AgNPs was observed in the high-magnification TEM image of Ag+-GCS-PDA@GNRs."
+    },
+    "rod_length_nm": {
+     "value": 68,
+     "sd": 2,
+     "evidence": "Figure 1a (a4) showed the high-magnification TEM images of Ag+-GCS-PDA@GNRs, which exhibited that no significant variation of the average length and diameter occurred after being loaded with silver ions as well as no AgNPs was observed in the high-magnification TEM image of Ag+-GCS-PDA@GNRs."
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -4.9,
+     "evidence": "It was observed that a gradual change of the zeta potential of Ag+-GCS-PDA@GNRs from a negative charge (− 4.9 mV) at pH 8.0 to a net-positive one (14.7 mV) as pH values were decreased"
+    },
+    "spr_nm": {
+     "value": 810,
+     "evidence": "Since the longitudinal LSPR peak of Ag+-GCS-PDA@GNRs was 810 nm"
+    }
+   },
+   "post_synthesis_modification": "Ag+ loading"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "Ag+",
+   "carrier_synthesis_id": "S4",
+   "metric": "loading_efficiency_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 68,
+   "surface_chemistry": "PDA@GNRs with GCS coating",
+   "evidence": "As we expected, the PDA@GNRs had a high loading efficiency of Ag+ ions through our preparation method."
+  }
+ ],
+ "notes": "The paper describes a multi-step synthesis involving GNRs, PDA coating, GCS modification, and Ag+ loading. Each step is treated as a separate synthesis. The final Ag+-GCS-PDA@GNRs is a composite with multiple layers. The drug loading refers to Ag+ ions, but no specific efficiency percentage is given.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

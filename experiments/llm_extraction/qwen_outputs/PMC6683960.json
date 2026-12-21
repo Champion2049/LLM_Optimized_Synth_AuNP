@@ -1,0 +1,60 @@
+{
+ "doi": "10.2147/ijn.s213889",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Deposition-precipitation method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4•3H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4•3H2O were dissolved in deionized water at a pH of 9 by adding 0.1 M NaOH."
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": null,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "by adding 0.1 M NaOH."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "After stirring and heating, the product was washed, lyophilized, and calcined."
+   },
+   "time_min": null,
+   "pH": {
+    "value": 9,
+    "evidence": "HAuCl4•3H2O were dissolved in deionized water at a pH of 9 by adding 0.1 M NaOH."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 4.7,
+     "sd": 0.7,
+     "evidence": "the Au nanospheres, with average diameters of 4.7±0.7 nm (Figure 1C), were uniformly distributed in the HA nanoparticles."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "loaded onto HA nanorods"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The HA-Au nanoparticles are labeled as HA-Au1 and HA-Au2, indicating different Au content levels, but the exact concentrations of HAuCl4•3H2O are not provided in the text. The HA nanoparticles themselves are synthesized via a hydrothermal method, but this is not described in detail and is not considered a gold nanoparticle synthesis.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

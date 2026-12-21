@@ -1,0 +1,179 @@
+{
+ "doi": "10.3390/molecules28093780",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method using CTAB/NaOL",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 0.5,
+     "evidence": "5 mL of HAuCl4 (0.5 mM) mixed with 5 mL CTAB (0.2 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 1,
+     "concentration_mM": 10,
+     "evidence": "an aqueous solution (1 mL) of 0.01 M NaBH4 was injected"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 200,
+     "evidence": "5 mL CTAB (0.2 M)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 250,
+     "concentration_mM": 1,
+     "evidence": "250 mL of HAuCl4 (1 mM) was added"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "mass_mg": 7000,
+     "evidence": "7.0 g CTAB"
+    },
+    {
+     "role": "shape_director",
+     "name": "NaOL",
+     "mass_mg": 1234,
+     "evidence": "1.234 g NaOL"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 1.25,
+     "concentration_mM": 64,
+     "evidence": "1.25 mL ascorbic acid (0.064 M) was added under vigorous stirring"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.4,
+     "evidence": "400 μL of seed solution was added"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "left undisturbed at 30 °C overnight"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "left undisturbed at 30 °C overnight"
+   },
+   "pH": {
+    "value": 1.6,
+    "evidence": "3 mL HCl (12.1 M) were used to adjust the pH value close to 1.6"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 90.0,
+     "sd": 8.0,
+     "evidence": "length of 90.0 ± 8.0 nm"
+    },
+    "rod_width_nm": {
+     "value": 15.3,
+     "sd": 3.4,
+     "evidence": "width of 15.3 ± 3.4 nm"
+    },
+    "spr_nm": {
+     "value": 1025,
+     "evidence": "absorption peaks at ca. 517 nm (transverse SPR, t-SPR) and at ~1025 nm (longitudinal SPR, l-SPR)"
+    },
+    "zeta_mV": {
+     "value": 36.7,
+     "evidence": "ζ-potential from high positive values of 36.7 mV (CTAB-covered AuNR s)"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "PEGylation of AuNRs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "mPEG-SH",
+     "mass_mg": 30,
+     "evidence": "An amount of 30 mg of mPEG-SH was added"
+    }
+   ],
+   "temperature_C": {
+    "value": 29,
+    "evidence": "kept at 29 °C to avoid CTAB crystallization"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "stirred for 24 h"
+   },
+   "product": {
+    "zeta_mV": {
+     "value": 0.6,
+     "evidence": "almost close to zero values (~0.6 mV) for AuNRs@PEG"
+    },
+    "spr_nm": {
+     "value": 1037,
+     "evidence": "red shift (12 nm) of the l-SPR band"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "loading of NAP on AuNRs@PEG",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "NAP",
+     "mass_mg": 4,
+     "evidence": "4 mg of NAP in 2 mL of chloroform"
+    }
+   ],
+   "temperature_C": {
+    "value": 29,
+    "evidence": "left undisturbed to cool at room temperature"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "treated in the ultrasound water bath for about 20 min"
+   },
+   "product": {
+    "spr_nm": {
+     "value": 530,
+     "evidence": "band I at 530 nm"
+    }
+   },
+   "post_synthesis_modification": "NAP loading"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "NAP",
+   "carrier_synthesis_id": "S3",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 112.5,
+   "particle_size_nm": null,
+   "surface_chemistry": "PEG-thiol, then NAP via ultrasound",
+   "evidence": "percentage of the drug loading from the calibration curve of the emission intensity of naproxen at 357 nm and it was found to be 112.5 mg/g"
+  }
+ ],
+ "notes": "The drug loading is reported as 112.5 mg/g, which is a loading content. The PEGylation is confirmed by FT-IR and zeta potential. The AuNRs@PEG@NAP is a post-synthesis modification of the AuNRs@PEG. The AuNRs@PEG is a post-synthesis modification of the AuNRs. The AuNRs are synthesized via a seed-mediated growth method using CTAB and NaOL. The PEGylation is done using mPEG-SH. The drug loading is done using NAP in chloroform.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

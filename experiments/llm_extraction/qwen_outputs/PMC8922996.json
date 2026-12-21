@@ -1,0 +1,67 @@
+{
+ "doi": "10.1039/d1na00737h",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 500,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a 500 mL stirred aqueous solution of 1 mM HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "TSC",
+     "volume_mL": 4,
+     "concentration_mM": 500,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 mL of 500 mM TSC has been added"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "heated up in a 1 L 2 neck round bottom flask to a rolling boil under reflux in an oil bath"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "the solution has been kept boiling for 20 more minutes"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 8.7,
+     "sd": 1.7,
+     "evidence": "The diameter of the AuNPs determined from SEM images is 8.7 ± 1.7 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 518,
+     "evidence": "the maximum of the SPR is located at λ = 518 nm"
+    }
+   },
+   "post_synthesis_modification": "NTP or NBM coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The post-synthesis modification (NTP or NBM coating) is described but not quantified. The XPS measurements refer to AuNPs with an average diameter of 10 nm, but the synthesis details for these are not provided in the excerpt.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

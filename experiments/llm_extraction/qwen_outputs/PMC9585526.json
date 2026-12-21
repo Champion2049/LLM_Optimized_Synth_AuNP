@@ -1,0 +1,80 @@
+{
+ "doi": "10.1039/d2nr02824g",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom synthesis using oleylamine and tBAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 392,
+     "evidence": "392 mg of hydrogen tetrachloroaurate trihydrate (HAuCl4·3H2O) were dissolved in 32 mL of oleylamine and 40 mL of n-octane"
+    },
+    {
+     "role": "reducer",
+     "name": "tBAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 170,
+     "evidence": "170 mg of tert-butylamine-borane complex (tBAB) in 8 mL of oleylamine"
+    },
+    {
+     "role": "solvent",
+     "name": "oleylamine",
+     "volume_mL": 32,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "32 mL of oleylamine"
+    },
+    {
+     "role": "solvent",
+     "name": "n-octane",
+     "volume_mL": 40,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "40 mL of n-octane"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "stirred at room temperature"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "The reaction was stirred from one to two hours"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 2,
+     "sd": null,
+     "evidence": "The core of the NPs (diameter of ∼2 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "ligand exchange by a desired mixture of thiols"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes a synthesis of oleylamine-coated gold nanoparticles followed by ligand exchange. The core diameter is reported as ~2 nm from TEM. The particle size distribution was obtained via TEM. The paper also includes MD simulations and cryo-ET characterization of NP dispersions, but no drug loading data.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

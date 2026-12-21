@@ -1,0 +1,24 @@
+{
+  "doi": "10.1016/j.isci.2023.107348",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other", "route_reason": "NaBH4 reduction of HAuCl4 on thiol-functionalized COF at pH 12", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.05, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.05 mL of 10 mM HAuCl4 solution was added dropwise to 1 mL of TPE-s COF dispersion"},
+        {"role": "stabilizer", "name": "TPE-s COF dispersion", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.05 mL of 10 mM HAuCl4 solution was added dropwise to 1 mL of TPE-s COF dispersion"},
+        {"role": "pH", "name": "NaOH", "volume_mL": null, "concentration_mM": 500, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Then, 0.5M NaOH solution was added with slow stirring to adjust the pH to 12."},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Finally, NaBH4 was slowly added dropwise to change the solution from initial yellow to reddish-brown"}
+      ],
+      "temperature_C": null, "time_min": null,
+      "pH": {"value": 12, "evidence": "Then, 0.5M NaOH solution was added with slow stirring to adjust the pH to 12."},
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 8, "sd": null, "evidence": "Au NPs are uniformly distributed on TPE-s COF with an average size of 8 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": "cisplatin loaded; later coated with HepG2 shock cell membrane"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Drug loading capacity defined as mass of drug in NP/mass of NP x 100% but no value appears in the excerpt (cisplatin 4 mg added to 2 mg carrier). Au NPs are grown on the COF."
+}

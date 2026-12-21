@@ -1,0 +1,67 @@
+{
+  "doi": "10.1021/acsnano.5c09672",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "in situ AuNR growth in microfluidic channel: NaBH4 seeding then CTAB/AgNO3/ascorbic acid growth solution",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "NaBH4 (channel seeding)", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "A NaBH4 solution (10 mM–1 M) was flowed through the microfluidic channel at 500 μL/min for 2 min"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 10, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "CTAB (10 mL, 100 mM), HAuCl4 (100 μL, 50 mM), AgNO3 (120 μL, 10 mM), and HCl (190 μL, 1 M)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.1, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "CTAB (10 mL, 100 mM), HAuCl4 (100 μL, 50 mM), AgNO3 (120 μL, 10 mM), and HCl (190 μL, 1 M)"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.12, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "CTAB (10 mL, 100 mM), HAuCl4 (100 μL, 50 mM), AgNO3 (120 μL, 10 mM), and HCl (190 μL, 1 M)"},
+        {"role": "pH", "name": "HCl", "volume_mL": 0.19, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "CTAB (10 mL, 100 mM), HAuCl4 (100 μL, 50 mM), AgNO3 (120 μL, 10 mM), and HCl (190 μL, 1 M)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.1, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "adding 100 μL of an aqueous solution of AA 100 mM"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "to a solution prepared at 30 °C containing CTAB"},
+      "time_min": {"value": 60, "evidence": "flowed through the microfluidic channels at 5 μL/min for 1 h"},
+      "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Other",
+      "route_reason": "in situ gold nanostar growth in microfluidic channel with Triton X-100",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "NaBH4 (channel seeding)", "volume_mL": null, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "A NaBH4 solution (10 mM) was flowed through the microfluidic channel at 500 μL/min for 2 min"},
+        {"role": "shape_director", "name": "Triton X-100", "volume_mL": 10, "concentration_mM": 150, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Triton X-100 (10 mL, 150 mM), HAuCl4 (100 μL, 50 mM), AgNO3 (100 μL, 10 mM) and HCl (350 μL, 1 M)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.1, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Triton X-100 (10 mL, 150 mM), HAuCl4 (100 μL, 50 mM), AgNO3 (100 μL, 10 mM) and HCl (350 μL, 1 M)"},
+        {"role": "other", "name": "AgNO3", "volume_mL": 0.1, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Triton X-100 (10 mL, 150 mM), HAuCl4 (100 μL, 50 mM), AgNO3 (100 μL, 10 mM) and HCl (350 μL, 1 M)"},
+        {"role": "pH", "name": "HCl", "volume_mL": 0.35, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Triton X-100 (10 mL, 150 mM), HAuCl4 (100 μL, 50 mM), AgNO3 (100 μL, 10 mM) and HCl (350 μL, 1 M)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.16, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "by adding 160 μL of an aqueous solution of AA 100 mM"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 5, "evidence": "flowed through the microfluidic channels at 300 μL/min for 5 min"},
+      "pH": null,
+      "product": {"shape": "star", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3", "source": "cited", "route": "Other",
+      "route_reason": "CTAC-coated seeds prepared according to previously reported methods",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "Attached to APTMS-coated glass microchannel"
+    },
+    {
+      "id": "S4", "source": "described", "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "hybrid approach: AuNR growth on surface-bound CTAC seeds using the colloidal AuNR growth solution",
+      "uses_seed_from": "S3",
+      "reagents": [],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 31.4, "sd": 4.9, "evidence": "length: 31.4 ± 4.9 nm"},
+        "rod_width_nm": {"value": 6.2, "sd": 1.4, "evidence": "width: 6.2 ± 1.4 nm"},
+        "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S4 growth solution is described as 'based on previously reported AuNR colloidal synthesis' and is presumably the same as S1's growth solution, but this is not stated explicitly, so reagents left empty. Rod dimensions were measured by SEM on the substrate. AuNSt sizes from CTAC and Triton seeds (hybrid approach) not recorded as separate syntheses."
+}

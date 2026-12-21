@@ -1,0 +1,147 @@
+{
+ "doi": "10.3762/bjnano.12.24",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method with CTAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 250,
+     "concentration_mM": 10,
+     "evidence": "250 μL of 10 mM HAuCl4·3H2O to 10 mL of 0.1 M CTAB"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 600,
+     "concentration_mM": 10,
+     "evidence": "600 μL of freshly prepared, ice-cold NaBH4 solution (10 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 10,
+     "concentration_mM": 100,
+     "evidence": "10 mL of 0.1 M CTAB"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 2.5,
+     "concentration_mM": 10,
+     "evidence": "50 mL of 0.1 M CTAB was added to 2.5 mL of 10 mM HAuCl4·3H2O"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 500,
+     "concentration_mM": 10,
+     "evidence": "500 µL AgNO3 (10 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "C6H8O6",
+     "volume_mL": 400,
+     "concentration_mM": 10,
+     "evidence": "400 μL ʟ-ascorbic acid (10 mM)"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": 400,
+     "concentration_mM": 1000,
+     "evidence": "400 μL HCl (1 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 28,
+    "evidence": "temperature (T = 28 °C) constant"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "GNRs were purified by centrifugation after 24 h of incubation"
+   },
+   "pH": {
+    "value": 3,
+    "evidence": "pH value (pH 3) and temperature (T = 28 °C) constant"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 26,
+     "sd": 2,
+     "evidence": "26 ± 2 nm in length and 6 ± 3 nm in width"
+    },
+    "rod_length_nm": {
+     "value": 26,
+     "sd": 2,
+     "evidence": "26 ± 2 nm in length and 6 ± 3 nm in width"
+    },
+    "rod_width_nm": {
+     "value": 6,
+     "sd": 3,
+     "evidence": "26 ± 2 nm in length and 6 ± 3 nm in width"
+    },
+    "spr_nm": {
+     "value": 780,
+     "evidence": "The longitudinal localized plasmon resonance (LSPR) and the transverse plasmon resonance (TSPR) of the prepared GNRs were found to be 780 and 526 nm, respectively."
+    }
+   },
+   "post_synthesis_modification": "PSS coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method with CTAB",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "PSS",
+     "evidence": "Biocompatible GNRs were prepared through coating their surface with PSS."
+    }
+   ],
+   "product": {
+    "spr_nm": {
+     "value": 783,
+     "evidence": "The LSPR peak of the PSS-coated GNRs was slightly redshifted to 783 nm"
+    },
+    "zeta_mV": {
+     "value": -30,
+     "evidence": "A negative zeta potential of −30 ± 0.3 mV was measured after successful coating of the GNR surfaces with PSS."
+    }
+   },
+   "post_synthesis_modification": "DOX conjugation"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 3.2,
+   "particle_size_nm": null,
+   "surface_chemistry": "PSS-GNRs, then DOX via electrostatic interaction",
+   "evidence": "The drug loading capacity of PSS-GNRs was about 76% with a drug loading content of 3.2 µg DOX/mL of GNRs."
+  },
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_efficiency_pct",
+   "definition_given": null,
+   "value": 76,
+   "particle_size_nm": null,
+   "surface_chemistry": "PSS-GNRs, then DOX via electrostatic interaction",
+   "evidence": "The drug loading capacity of PSS-GNRs was about 76% with a drug loading content of 3.2 µg DOX/mL of GNRs."
+  }
+ ],
+ "notes": "The drug loading efficiency was calculated using a standard curve of DOX absorption at 490 nm. The DOX-PSS-GNRs had a zeta potential of 40.3 ± 0.6 mV, indicating successful conjugation. The percentage yield of DOX-PSS-GNRs was 81.2 ± 0.21 wt %.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

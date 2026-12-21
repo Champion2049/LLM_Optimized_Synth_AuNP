@@ -1,0 +1,63 @@
+{
+ "doi": "10.1039/d3ra06947h",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "electrochemical deposition",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a 1% (w/w) chloroauric acid solution containing 0.1 mol per L Na2SO4 was also prepared to deposit Au NPs"
+    },
+    {
+     "role": "solvent",
+     "name": "Na2SO4",
+     "volume_mL": null,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a 1% (w/w) chloroauric acid solution containing 0.1 mol per L Na2SO4 was also prepared to deposit Au NPs"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": 3.33,
+    "evidence": "The LIG/PEDOT/Au electrode was obtained after 200 s of deposition at a potential of −0.6 V"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": null,
+     "evidence": "Fig. 4C depicts a uniform distribution of granular material with a size of around 20 nm adhering to the electrode surface"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of Au NPs is part of a composite electrode fabrication process. The Au NPs are deposited electrochemically onto a LIG/PEDOT electrode. The size of the Au NPs is reported as around 20 nm based on TEM characterization.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,73 @@
+{
+ "doi": "10.1038/s41598-026-41084-3",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "In situ chemical reduction on MoS2",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.5,
+     "concentration_mM": 4.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "500 µL of 3.5 mg/mL of MoS2 nanosheet dispersions were treated at 90 °C for 5 min with 100 µL of 4.8 mM HAuCl4 precursor"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium trihydrate citrate",
+     "volume_mL": 0.5,
+     "concentration_mM": 7,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "7 mM sodium trihydrate citrate added at a 1:1 volume ratio"
+    },
+    {
+     "role": "solvent",
+     "name": "DPEC-treated water",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "DPEC-treated water was purchased from ThermoFisher Scientific"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "500 µL of 3.5 mg/mL of MoS2 nanosheet dispersions were treated at 90 °C for 5 min"
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "500 µL of 3.5 mg/mL of MoS2 nanosheet dispersions were treated at 90 °C for 5 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 55.42,
+     "sd": 11.7,
+     "evidence": "The abundance of spherically shaped Au particles (~ 202) was quantified from SEM micrographs using ImageJ software, yielding a spherical diameter of 55.42 ± 11.70 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 536,
+     "evidence": "UV–Vis assignments indicated the emergence of a broadening Au plasmonic peak around ~ 536 nm to ~ 589 nm"
+    }
+   },
+   "post_synthesis_modification": "LNA-miRNA probe functionalization"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves heterogeneous growth of Au nanoparticles on MoS2 nanosheets. The shape is inferred as 'sphere' from the TEM diameter measurement. The 'spr_nm' value is an approximate range from the UV-Vis spectrum. The post-synthesis modification is inferred from the functionalization of LNA-miRNA probes.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

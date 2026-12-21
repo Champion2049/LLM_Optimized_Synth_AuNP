@@ -1,0 +1,105 @@
+{
+ "doi": "10.1186/s12951-024-02379-7",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "classic seed-mediated method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "evidence": "1 mL of HAuCl4 (25 mM) solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate dihydrate",
+     "volume_mL": 150,
+     "concentration_mM": 2.2,
+     "evidence": "150 mL of sodium citrate (2.2 mM) solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate dihydrate",
+     "volume_mL": 2,
+     "concentration_mM": 60,
+     "evidence": "2 mL of sodium citrate (60 mM) solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "under vigorous stirring at 100 °C"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "After 30 min"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 45,
+     "evidence": "45-nm spherical AuNPs were synthesized via seed-mediated growth with citrate"
+    }
+   }
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "seedless method with Good’s buffers",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.2,
+     "concentration_mM": 10,
+     "evidence": "0.2 mL of HAuCl4 (10 mM) was added"
+    },
+    {
+     "role": "stabilizer",
+     "name": "HEPES",
+     "volume_mL": 0.75,
+     "concentration_mM": 1000,
+     "evidence": "0.75 mL of HEPES (1 M, pH 7.4)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "EPPS",
+     "volume_mL": 1.5,
+     "concentration_mM": 1000,
+     "evidence": "1.5 mL of EPPS (1 M, pH 7.3)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "MOPS",
+     "volume_mL": 2,
+     "concentration_mM": 1000,
+     "evidence": "2 mL of MOPS (1 M, pH 7.0)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The solutions were vigorously stirred for 30 s and left without disturbing for 2 h"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "left without disturbing for 2 h"
+   },
+   "product": {
+    "shape": "star",
+    "tem_diameter_nm": {
+     "value": 45,
+     "evidence": "To better compare the three different types of AuNS, the chemical conditions were tuned to produce AuNS with similar sizes (Feret diameters around 45 nm)"
+    }
+   }
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AuNS synthesis is described as a seedless method using Good’s buffers. The AuNPs are synthesized via a classic seed-mediated method with citrate. The TEM diameters are reported as 45 nm for both AuNPs and AuNS. The LSP bands for AuNS are centered at 720–750 nm. The post-synthesis characterization includes PEGylation, chitosan, and melanin coatings, but these are not included in the 'post_synthesis_modification' field as they are described in supplementary material and not in the main synthesis section.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,122 @@
+{
+ "doi": "10.1080/15384047.2020.1861923",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Citrate-NaBH4",
+   "route_reason": "uses sodium citrate and sodium borohydride",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4 · 3H2O",
+     "volume_mL": null,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.25 ×10−3 M HAuCl4 · 3H2O"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 7.5,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "7.5 mL ice cold 0.1 M NaBH4 solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "trisodium citrate",
+     "volume_mL": null,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.25 ×10−3 M tri-sodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "at room temperature"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "30 min of stirring"
+   },
+   "pH": {
+    "value": 11,
+    "evidence": "pH was adjusted to 11"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 4,
+     "evidence": "MSA coated AuNP with diameter of 4 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "MSA coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "heating HAuCl4 and adding citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4 · 3H2O",
+     "volume_mL": null,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.25 ×10−3 M HAuCl4 · 3H2O"
+    },
+    {
+     "role": "stabilizer",
+     "name": "trisodium citrate",
+     "volume_mL": 15,
+     "concentration_mM": 5.83,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 87.5,
+     "evidence": "87.5 mg of trisodium citrate dissolved in 15 mL deionized water"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated to boil"
+   },
+   "time_min": {
+    "value": 25,
+    "evidence": "heating was continued for 25 min"
+   },
+   "pH": {
+    "value": 11,
+    "evidence": "pH was adjusted to 11"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 14,
+     "evidence": "MSA-coated AuNP with diameter of 14 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "MSA coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Two syntheses described for 4 nm and 14 nm AuNPs. Both use MSA coating. The 4 nm synthesis is described as a Citrate-NaBH4 method, while the 14 nm is described as a Turkevich method. Both syntheses include pH adjustment to 11 and ligand exchange with MSA. The 14 nm AuNPs were found in the nucleus, while the 4 nm AuNPs were not. The 14 nm AuNPs showed better therapeutic effects and less toxicity.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

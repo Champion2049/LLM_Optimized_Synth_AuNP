@@ -1,0 +1,70 @@
+{
+ "doi": "10.1016/j.heliyon.2023.e23722",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Photodeposition using UV irradiation",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "TiO2 NPs-N2",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 150,
+     "evidence": "150 mg The catalyst support TiO2 NPs –N2 was mixed with 10 mM H[AuCl4] and 0.3 M isopropanol in a glass beaker"
+    },
+    {
+     "role": "gold",
+     "name": "H[AuCl4]",
+     "volume_mL": null,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "150 mg The catalyst support TiO2 NPs –N2 was mixed with 10 mM H[AuCl4] and 0.3 M isopropanol in a glass beaker"
+    },
+    {
+     "role": "reducer",
+     "name": "isopropanol",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.3,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "150 mg The catalyst support TiO2 NPs –N2 was mixed with 10 mM H[AuCl4] and 0.3 M isopropanol in a glass beaker"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "utilizing a 2-electrode polypropylene electrochemical cell that operates at room temperature"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "irradiated using a UV lamp (400 W) for 2h under magnetic stirring"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 23.18,
+     "sd": 4.39,
+     "evidence": "The mean size of the Au Nanoparticles in the TEM image is (23.18 ± 4.39 nm) Fig. 3c"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "Nafion coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of TiO2 NPs-N2 is described but not considered a gold nanoparticle synthesis. The Au NPs are synthesized via photodeposition on TiO2 NPs-N2. The TEM image indicates spherical Au NPs with a mean size of 23.18 ± 4.39 nm. The post-synthesis modification is a Nafion coating for electrochemical experiments.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

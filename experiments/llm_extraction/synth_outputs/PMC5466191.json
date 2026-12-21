@@ -1,0 +1,23 @@
+{
+  "doi": "10.1016/j.btre.2014.11.001",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "laccase enzyme reduces HAuCl4 (biosynthesis)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "laccase enzyme", "volume_mL": 3, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "to 3 ml of laccase enzyme, containing 417 IU/mg"},
+        {"role": "gold", "name": "tetrachloroauric acid", "volume_mL": 0.1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.1 ml of tetrachloroauric acid with concentration of (10 mg/1 ml) was added"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 90, "evidence": "within 90 min the yellow colored solution started changing to pink then violet"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": {"value": 550, "evidence": "observed absorption peak at 550 nm due to excitation of surface plasmon vibration"}},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "HAuCl4 given as 10 mg/ml stock (mass concentration, not recorded). Optimisation: best HAuCl4 volume 0.3 ml, best radiation 5 kGy, higher temperature gave more GNPs. Size reported only as a 22–39 nm range (DLS and TEM), so no single value recorded. Reaction at room temperature."
+}

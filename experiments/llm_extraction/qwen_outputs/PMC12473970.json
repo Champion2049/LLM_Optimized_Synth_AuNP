@@ -1,0 +1,73 @@
+{
+ "doi": "10.3390/pharmaceutics17091213",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "GUPS used as both reducing and stabilizing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Add 10 mL of a 0.01% HAuCl4 solution to the flask."
+    },
+    {
+     "role": "reducer",
+     "name": "GUPS",
+     "volume_mL": 50,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 50,
+     "evidence": "Add 50 mL of a 1 mg/mL GUPS solution, ensuring the GUPS-to-0.01% HAuCl4 ratio is maintained at 5:1."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "Heat the flask in a boiling water bath for 5 min"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "Continue stirring the mixture at boiling temperature for 15 min"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 9.45,
+     "sd": 1.67,
+     "evidence": "The transmission electron microscopy results showed that the particle sizes of these four GUPS-AuNP samples ranged between 9.45 ± 1.67 nm and 10.69 ± 1.41 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 120.77,
+     "evidence": "DLS analysis revealed that GUPS-AuNP had a particle size of 120.77 ± 3.13 nm"
+    },
+    "zeta_mV": {
+     "value": -11.9,
+     "evidence": "a zeta potential of −11.9 ± 2.1 mV"
+    },
+    "spr_nm": {
+     "value": 538,
+     "evidence": "UV–Vis spectroscopy displayed characteristic absorption peaks at 538 nm for AuNPs. The synthesized GUPS-AuNP exhibited absorption peaks at both 257 nm and 538 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Multiple GUPS-AuNP samples were synthesized with varying ratios, but only the 5:1 ratio (GUPS-AuNP-III) is described in detail in the synthesis section. The characterization data includes both TEM and DLS sizes, with the TEM size used for 'tem_diameter_nm' and the DLS size for 'hydrodynamic_nm'.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -19,3 +19,16 @@ experiments/fulltext_synth/
 
 # trained artifacts for the Streamlit app (regenerate with train_deployment_model.py)
 deployment_model/model.keras
+
+# paper sources and builds are kept locally, not in the repository
+paper/
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Keras Tuner search checkpoints (the chosen models are saved separately in saved_models/)
+saved_models/aunp_dl_tuning/
+
+# second-pass check inputs: carry ~1,800 characters of each paper's text (regenerate with build_judge_candidates.py)
+experiments/llm_extraction/judge_candidates.jsonl

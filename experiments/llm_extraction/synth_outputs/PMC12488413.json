@@ -1,0 +1,25 @@
+{
+  "doi": "10.3389/fnut.2025.1666919",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other", "route_reason": "green synthesis with Pulsatilla koreana root extract at ambient conditions",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 0.1, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "resulting in a final concentration of 1 mmol/L HAuCl4•3H2O in the reaction mixture"},
+        {"role": "reducer", "name": "Pulsatilla koreana root extract (10% v/v)", "volume_mL": 99.9, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "99.9 mL of an aqueous solution containing 10% (v/v) P. koreana extract"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 0.5, "evidence": "following a 30-s incubation period, the UV–Vis spectrum of Pk-AuNPs exhibited a maximum absorption peak at 540 nm"},
+      "pH": null,
+      "product": {"shape": "sphere",
+        "tem_diameter_nm": {"value": 11.11, "sd": 3.5, "evidence": "average nanoparticle size: 11.11 ± 3.5 nm"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 244.8, "evidence": "Z-average value of 244.8 nm for Pk-AuNps"},
+        "zeta_mV": null,
+        "spr_nm": {"value": 540, "evidence": "UV–vis spectral analysis revealed a distinct SPR peak at 540 nm"}},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Shape 'quasi-spherical' per text, recorded as sphere. Temperature stated only as ambient/room temperature (20-80 C range studied). TEM range 5-20 nm vs 10-20 nm stated in different places."
+}

@@ -1,0 +1,67 @@
+{
+ "doi": "10.3390/molecules29235722",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of HAuCl4 with boiling",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1.65,
+     "concentration_mM": 20,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Add 1.65 mL of 2% chloroauric acid into a conical flask"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 12.8,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "add 12.8 mL of 38.8 × 10−3 mol/L trisodium citrate solution immediately"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "place the conical flask in an oil bath to avoid light reflux, and stir with magnetic force at the same time. When the solution boils"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "maintain boiling for 15 min"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 30,
+     "sd": 20,
+     "evidence": "the sizes were approximately 10~50 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 525,
+     "evidence": "The UV–vis showed that the maximum absorption wavelength of the prepared Au NPs was 525 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The particle size range is reported as 10~50 nm, so the mean is estimated as 30 nm with a standard deviation of 20 nm for the tem_diameter_nm field.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

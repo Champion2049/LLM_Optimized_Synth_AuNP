@@ -1,0 +1,84 @@
+{
+ "doi": "10.1039/c9ra07858d",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "uses NaBH4 as reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 17,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mM of chloroauric acid (HAuCl4) and 10 mM of cetyltrimethyl ammonium bromide (CTAB) (Sigma-Aldrich) were mixed in a 17 mL solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 17,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mM of chloroauric acid (HAuCl4) and 10 mM of cetyltrimethyl ammonium bromide (CTAB) (Sigma-Aldrich) were mixed in a 17 mL solution"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 2,
+     "concentration_mM": 100.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mM sodium borohydride (NaBH4) (Sigma-Aldrich) in 2 mL was added drop by drop with stirring"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The mixture was stirred for another 8 min until there was a permanent color change to a reddish-purple solution"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "The mixture was allowed to stirred in a shaker for 15 minutes. Then, 100 mM sodium borohydride (NaBH4) (Sigma-Aldrich) in 2 mL was added drop by drop with stirring. The mixture was stirred for another 8 min"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10.0,
+     "sd": 1.5,
+     "evidence": "Size and shape of (+)AuNPs after synthesis were characterized under transmission electron microscopy (TEM), showing spherical gold nanoparticles with estimated average size of 10 ± 1.5 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 29.0,
+     "sd": 3.4,
+     "evidence": "Dynamic light scattering (DLS) revealed size distribution of nanoparticles with hydrodynamic diameter of 29 ± 3.4 nm"
+    },
+    "zeta_mV": {
+     "value": 34.5,
+     "sd": 2.5,
+     "evidence": "Zeta potential analysis of the gold nanoparticles confirmed positive nature (+34.5 ± 2.5 mV) of particles"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "Absorbance at 520 nm was measured after 30 min"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis is based on Li's approach, but the exact reference is not provided in the text. The zeta potential and hydrodynamic diameter are reported after post-synthesis incubation with LAMP components, but these are not included in the product as they pertain to modified particles.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

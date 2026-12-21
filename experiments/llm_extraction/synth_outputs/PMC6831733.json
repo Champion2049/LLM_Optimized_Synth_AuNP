@@ -1,0 +1,29 @@
+{"doi":"10.1016/j.fochx.2019.100052","syntheses":[
+{"id":"S1","source":"described","route":"Other","route_reason":"cysteamine-capped NaBH4 reduction of HAuCl4","uses_seed_from":null,
+"reagents":[
+{"role":"stabilizer","name":"cysteamine (Cys)","volume_mL":0.5,"concentration_mM":213,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"500 µL of Cys (213 mM) aqueous solution was added quickly to pre-cooled HAuCl4 (50 mL, 1.42 mM)"},
+{"role":"gold","name":"HAuCl4","volume_mL":50,"concentration_mM":1.42,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"500 µL of Cys (213 mM) aqueous solution was added quickly to pre-cooled HAuCl4 (50 mL, 1.42 mM)"},
+{"role":"reducer","name":"NaBH4","volume_mL":0.0125,"concentration_mM":10,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"Then 12.5 µL of ice-cold NaBH4 (10 mM) was added dropwise to the resulting mixture"}],
+"temperature_C":null,"time_min":null,"pH":null,
+"product":{"shape":"sphere","tem_diameter_nm":{"value":26.4,"sd":null,"evidence":"uniform and spherical shape was observed with average diameter of 26.4 nm (AuNPs@Cys) and 38.7 nm (AuNPs@CTAB)"},"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":null},
+{"id":"S2","source":"described","route":"Citrate-NaBH4","route_reason":"citrate/NaBH4 seeds","uses_seed_from":null,
+"reagents":[
+{"role":"gold","name":"HAuCl4","volume_mL":10,"concentration_mM":0.5,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"the pre-cooled HAuCl4 (0.5 mM) and trisodium citrate (0.5 mM) with the same volume (10 mL) were mixed and rapidly stirred for 10 min"},
+{"role":"stabilizer","name":"trisodium citrate","volume_mL":10,"concentration_mM":0.5,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"the pre-cooled HAuCl4 (0.5 mM) and trisodium citrate (0.5 mM) with the same volume (10 mL) were mixed and rapidly stirred for 10 min"},
+{"role":"reducer","name":"NaBH4","volume_mL":0.6,"concentration_mM":100,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"slow dropwise addition of 0.1 M NaBH4 (0.6 mL, ice cold)"}],
+"temperature_C":null,"time_min":null,"pH":null,
+"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":null},
+{"id":"S3","source":"described","route":"Seed-Mediated (spheres)","route_reason":"CTAB growth solution, ascorbic acid, seeds added (AuNPs@CTAB)","uses_seed_from":"S2",
+"reagents":[
+{"role":"surfactant","name":"CTAB","volume_mL":null,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":3000,"evidence":"3 g CTAB solid powder was dissolved into 0.5 mM HAuCl4 (200 mL) aqueous solution"},
+{"role":"gold","name":"HAuCl4","volume_mL":200,"concentration_mM":0.5,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"3 g CTAB solid powder was dissolved into 0.5 mM HAuCl4 (200 mL) aqueous solution"},
+{"role":"reducer","name":"ascorbic acid","volume_mL":0.1,"concentration_mM":100,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"0.1 mL of ascorbic acid (0.1 M) was combined in growth solution (18 mL)"},
+{"role":"seed","name":"Au seeds","volume_mL":2,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"followed by addition of 2 mL Au seeds and reacting for 15 min"}],
+"temperature_C":{"value":50,"evidence":"Then the mixture was heated to 50 °C and stirred thoroughly until a stable transparent solution was obtained"},
+"time_min":null,"pH":null,
+"product":{"shape":"sphere","tem_diameter_nm":{"value":38.7,"sd":null,"evidence":"uniform and spherical shape was observed with average diameter of 26.4 nm (AuNPs@Cys) and 38.7 nm (AuNPs@CTAB)"},"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":null}],
+"drug_loading":[],
+"notes":"S1 stages: 30 min stirring, 10 min NaBH4, 90 min standing, so no total time. S3 stages: 15 min reaction then 30 min incubation, total not stated. S3 growth portion is 18 mL of the 200 mL growth solution. Temperature of S1 and S2 not given."}

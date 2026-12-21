@@ -1,0 +1,111 @@
+{
+ "doi": "10.1186/s12951-023-01935-x",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "photo-initiated one-pot polymerization",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A metal ion solution (10 mM HAuCl4) was added to the mixture in a 1:9 volume ratio."
+    },
+    {
+     "role": "reducer",
+     "name": "Darocur® 1173",
+     "volume_mL": 0.03,
+     "concentration_mM": null,
+     "concentration_pct_wv": 10,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "30 µL of Darocur® 1174 (10% v/v ethanol) was added to 1 mL of the reaction mixture"
+    },
+    {
+     "role": "monomer",
+     "name": "NIPAM",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1% (w/v) NIPAM was mixed with 0.1% (w/v) linker molecules."
+    },
+    {
+     "role": "linker",
+     "name": "MBA",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1% (w/v) NIPAM was mixed with 0.1% (w/v) linker molecules."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": "irradiated with UV light at 365 nm for 10 min."
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "irradiated with UV light at 365 nm for 10 min."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 80,
+     "sd": null,
+     "evidence": "the M-PHNs reached 80 nm within the same reaction time."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 80,
+     "evidence": "the M-PHNs reached 80 nm within the same reaction time."
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 700,
+     "evidence": "A-PHN exhibited the highest scattering peak at approximately 700 nm"
+    }
+   },
+   "post_synthesis_modification": "alginate-linked PNIPAM network"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "paclitaxel",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 80,
+   "surface_chemistry": null,
+   "evidence": "Based on these results, A-PHN was selected for further characterization and drug delivery applications."
+  },
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 80,
+   "surface_chemistry": null,
+   "evidence": "Based on these results, A-PHN was selected for further characterization and drug delivery applications."
+  }
+ ],
+ "notes": "The synthesis involves a one-pot method where GNPs are formed and integrated into the polymeric network simultaneously. The size of GNPs is less than 10 nm. The PHNs are composed of PNIPAM and GNPs with alginate as a linker. The particle size of PHNs is 80 nm. The SPR peak of A-PHN is at 700 nm. The molecular weight of A-PHN is 1.04 × 10^7 Da.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

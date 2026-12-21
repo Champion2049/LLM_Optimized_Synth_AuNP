@@ -1,0 +1,92 @@
+{
+ "doi": "10.7150/thno.54930",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "fast sodium borohydride reduction chemistry",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·4H2O",
+     "volume_mL": 0.687,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 20.61,
+     "evidence": "HAuCl4·4H2O (687 μL, 30 mg/mL in water)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 5.67,
+     "evidence": "NaBH4 (5.67 mg, in 1 mL cold water)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "G5.NH2-PS20",
+     "volume_mL": 50,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 50,
+     "evidence": "G5.NH2 water solution (50 mg, 50 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": "under an ice bath condition"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "stirring for 3 h"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 1.6,
+     "sd": null,
+     "evidence": "the Au core NPs show a spherical or semi-spherical shape with an average size of 1.6 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 427.4,
+     "evidence": "the measured hydrodynamic size of the Au DENPs is about 427.4 nm"
+    },
+    "zeta_mV": {
+     "value": 24.5,
+     "evidence": "levels off at an N/P ratio of 20 (+ 24.5 mV)"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "a typical shoulder band at around 520 nm can be assigned to the surface plasmon resonance band of Au NPs"
+    }
+   },
+   "post_synthesis_modification": "dialysis and lyophilization"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "si-HIF-1α",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": "the molar ratio of primary amines of the dendrimers to phosphates in the siRNA backbone",
+   "value": 2,
+   "particle_size_nm": 175.7,
+   "surface_chemistry": "N/P ratio of 2 or above",
+   "evidence": "At the N/P ratio of 2 or above, si-HIF-1α can be completely compacted"
+  }
+ ],
+ "notes": "The hydrodynamic size of the polyplexes is smaller than that of the Au DENPs without siRNA complexed. The Au DENPs have a greater tendency to aggregate in aqueous solution than the Au DENPs/si-HIF-1α polyplexes.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

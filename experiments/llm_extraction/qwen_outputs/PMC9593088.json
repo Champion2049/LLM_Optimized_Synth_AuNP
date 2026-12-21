@@ -1,0 +1,106 @@
+{
+ "doi": "10.3389/fmolb.2022.997471",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "GM peel extract used as reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2,
+     "concentration_mM": 10,
+     "evidence": "2 ml of 10 mM HAuCl4 was mixed with 20 ml of GM crude peels extract that was heated at 45°C with pH 4."
+    },
+    {
+     "role": "reducer",
+     "name": "GM crude peels extract",
+     "volume_mL": 20,
+     "evidence": "2 ml of 10 mM HAuCl4 was mixed with 20 ml of GM crude peels extract that was heated at 45°C with pH 4."
+    }
+   ],
+   "temperature_C": {
+    "value": 45,
+    "evidence": "2 ml of 10 mM HAuCl4 was mixed with 20 ml of GM crude peels extract that was heated at 45°C with pH 4."
+   },
+   "time_min": null,
+   "pH": {
+    "value": 4,
+    "evidence": "2 ml of 10 mM HAuCl4 was mixed with 20 ml of GM crude peels extract that was heated at 45°C with pH 4."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 17.95,
+     "evidence": "The average size of the Au-AgNPs was 27.24 nm, which was bigger than the AuNPs (17.95 nm in size after optimisation)."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "AuNPs used as seeds for Ag shell growth",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "AuNPs",
+     "evidence": "Au nanoseed was synthesized firstly and mixed with silver nitrate (AgNO3) to form core-shell NPs."
+    },
+    {
+     "role": "silver",
+     "name": "AgNO3",
+     "volume_mL": 10,
+     "concentration_mM": 7.5,
+     "evidence": "A series of mixture (10 ml) was prepared by mixing different ratio of the AuNPs seeds solution with 7.5 mM AgNO3 aqueous solution."
+    },
+    {
+     "role": "reducer",
+     "name": "GM crude extract",
+     "volume_mL": 10,
+     "concentration_pct_wv": 25,
+     "evidence": "10 ml of 25 mg/ml GM crude extract was added immediately into the mixture."
+    }
+   ],
+   "temperature_C": {
+    "value": 45,
+    "evidence": "The reaction system was stirred continuously with 500 rpm for 5 h. Temperature of the reaction system was kept constant at 45°C in a water bath."
+   },
+   "time_min": {
+    "value": 300,
+    "evidence": "The reaction system was stirred continuously with 500 rpm for 5 h."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 38.22,
+     "evidence": "The size of Au-AgNPs increased to 38.22 nm as shown in Figure 1E."
+    },
+    "spr_nm": {
+     "value": 434,
+     "evidence": "A sharp plasmon band at 434 nm was recorded and the Au plasmon at 544 nm disappeared."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "protocatechuic acid",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 21.26,
+   "particle_size_nm": 275.4,
+   "surface_chemistry": "COOH groups",
+   "evidence": "The drug loading capacity of Au-AgNPs was lower (21.26%), this is because AuNPs were fully coated by AgNPs, hence reducing the loading property of the Au-AgNPs."
+  }
+ ],
+ "notes": "The Au-AgNPs synthesis (S2) uses a seed-mediated method with AuNPs (S1) as seeds. The drug loading is reported as 21.26% based on TGA findings. The hydrodynamic radius of Au-AgNPs is 275.4 nm, while the TEM diameter is 38.22 nm. The zeta potential of Au-AgNPs is -25.8 mV. The post-synthesis modification is not explicitly stated but GM extract is implied to act as a stabilizer.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

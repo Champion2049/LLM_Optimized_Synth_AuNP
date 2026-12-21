@@ -1,0 +1,205 @@
+{
+ "doi": "10.1039/d5ra07564e",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "green synthesis using plant extract and sunlight",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·xH2O",
+     "volume_mL": 2,
+     "concentration_mM": 0.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of 0.8 mM HAuCl4·xH2O was mixed with 2% (v/v) of aqueous extract of C. bonplandianum (AEC) dose for synthesis"
+    },
+    {
+     "role": "reducer",
+     "name": "aqueous extract of C. bonplandianum",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 2,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of 0.8 mM HAuCl4·xH2O was mixed with 2% (v/v) of aqueous extract of C. bonplandianum (AEC) dose for synthesis"
+    }
+   ],
+   "temperature_C": {
+    "value": 39,
+    "evidence": "the ambient temperature was 39 °C when the sun was directly above"
+   },
+   "time_min": {
+    "value": 16,
+    "evidence": "In only 16 minutes, the reaction mixtures left in the sun became a deep purple and formed a sharp peak"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 8.6,
+     "sd": null,
+     "evidence": "the size distribution histogram corresponding to the TEM images revealed an average particle size of 8.6 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -11,
+     "evidence": "the typical surface plasmon resonance of AuNPs, with a λmax in the 500–600 nm range, was apparent in the UV-visible spectra at 534 nm with zeta potential −11 mV"
+    },
+    "spr_nm": {
+     "value": 534,
+     "evidence": "the typical surface plasmon resonance of AuNPs, with a λmax in the 500–600 nm range, was apparent in the UV-visible spectra at 534 nm"
+    }
+   },
+   "post_synthesis_modification": "centrifugation and washing to remove water-soluble compounds"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "reduction of GO with hydrazine and ammonia",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "other",
+     "name": "graphite powder",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 3000,
+     "evidence": "3 g of graphite powder to the 360 : 40 mL concentrated H2SO4/H3PO4 mixture"
+    },
+    {
+     "role": "other",
+     "name": "KMnO4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 15000,
+     "evidence": "15 g of KMnO4 was added to the above reaction mixture"
+    },
+    {
+     "role": "other",
+     "name": "H2O2",
+     "volume_mL": 3,
+     "concentration_mM": null,
+     "concentration_pct_wv": 30,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3 mL H2O2 of 30% was mixed while continuously stirring for two hours"
+    },
+    {
+     "role": "other",
+     "name": "HCl",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 5,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the final product was collected and washed with 5% HCl many times"
+    },
+    {
+     "role": "reducer",
+     "name": "NH2NH2",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "N2H4 was added and agitated for 10 minutes"
+    },
+    {
+     "role": "pH",
+     "name": "NH3",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "ammonia was added to the solution to keep its pH in the basic range of 10"
+    }
+   ],
+   "temperature_C": {
+    "value": 200,
+    "evidence": "the suspension was kept in a Teflon-lined autoclave and heated to 200 °C for five hours"
+   },
+   "time_min": {
+    "value": 300,
+    "evidence": "the suspension was kept in a Teflon-lined autoclave and heated to 200 °C for five hours"
+   },
+   "pH": {
+    "value": 10,
+    "evidence": "ammonia was added to the solution to keep its pH in the basic range of 10"
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "combination of AuNPs and rGO",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "other",
+     "name": "rGO",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 mL of a 0.25 mg mL−1 rGO solution was mixed with 2 mL of the AuNPs solution"
+    },
+    {
+     "role": "other",
+     "name": "AuNPs",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 mL of a 0.25 mg mL−1 rGO solution was mixed with 2 mL of the AuNPs solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 60,
+    "evidence": "the resulting AuNPs@rGO nanocomposite was dried at 60 °C"
+   },
+   "time_min": {
+    "value": 300,
+    "evidence": "20 mL of a 0.25 mg mL−1 rGO solution was mixed with 2 mL of the AuNPs solution and agitated continuously for 5 hours"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "centrifugation and washing to remove residual impurities"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AuNPs@rGO nanocomposite was not characterized for size or zeta potential. The GO and rGO syntheses are not gold nanoparticle syntheses and are excluded from the syntheses array. The NC-AuNPs synthesis is the only gold nanoparticle synthesis described in detail.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

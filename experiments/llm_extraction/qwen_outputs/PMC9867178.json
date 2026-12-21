@@ -1,0 +1,136 @@
+{
+ "doi": "10.3390/ph16010048",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Biosynthesis using Salix alba extract",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4 × 3 H2O",
+     "volume_mL": null,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.1 mM HauCl4x3H20."
+    },
+    {
+     "role": "reducer",
+     "name": "Salix alba extract",
+     "volume_mL": 25,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "25 mL of extract was added to the 80 mL of 0.5 mM silver nitrate and 0.1 mM gold (III) chloride trihydrate, respectively."
+    }
+   ],
+   "temperature_C": {
+    "value": 60,
+    "evidence": "When the temperature of the two solutions reached 60 °C, the willow extract from the burette started dripping at a rate of 4–5 drops per 30 seconds."
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "At each color change, approximately 2 mL of the solution was sampled into one of the vials."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 19.5,
+     "sd": 0.7,
+     "evidence": "spherical gold/silver nanoparticles with an average size distribution of 8–25 nm (average size, 19.5 ± 0.7 nm) observed for SAuNPs-WT"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 71,
+     "evidence": "dh values of 71 nm were obtained for SAuNPs-WT"
+    },
+    "zeta_mV": {
+     "value": -4,
+     "evidence": "SAuNPs-WT had low values of negative potential at −4 mV"
+    },
+    "spr_nm": {
+     "value": 535,
+     "evidence": "The reaction was rapid, with a wide band of maximum absorption formed at 535 nm in the first 5 min"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Biosynthesis using Salix alba extract",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "AgNO3",
+     "volume_mL": 80,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Two 80 mL solutions: one of 0.5 mM silver nitrate and one of 0.1 mM gold (III) chloride trihydrate"
+    },
+    {
+     "role": "reducer",
+     "name": "Salix alba extract",
+     "volume_mL": 25,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "25 mL of extract was added to the 80 mL of 0.5 mM silver nitrate and 0.1 mM gold (III) chloride trihydrate, respectively."
+    }
+   ],
+   "temperature_C": {
+    "value": 60,
+    "evidence": "When the temperature of the two solutions reached 60 °C, the willow extract from the burette started dripping at a rate of 4–5 drops per 30 seconds."
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "At each color change, approximately 2 mL of the solution was sampled into one of the vials."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 21.5,
+     "sd": 0.7,
+     "evidence": "those for AgNPs-WT were larger at 10–38 nm (average size, 21.5 ± 0.7 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 106.9,
+     "evidence": "values of 106.9 nm were observed, as can be seen in Figure 4c,f."
+    },
+    "zeta_mV": {
+     "value": -84.45,
+     "evidence": "SAgNPs-WT presenting a higher negative potential (−84.45 mV)"
+    },
+    "spr_nm": {
+     "value": 434,
+     "evidence": "the absorption maximum bands stabilize at 434 nm (curves 5–8)"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes two syntheses: one for silver nanoparticles (SAgNPs-WT) and one for gold nanoparticles (SAuNPs-WT), both using Salix alba extract as a reducing and stabilizing agent. The gold synthesis is part of a combined silver/gold synthesis. The paper also describes formulations of these nanoparticles in ointments and hydrogels, but no drug loading data is provided.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

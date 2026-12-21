@@ -1,0 +1,59 @@
+{
+  "doi": "10.3390/ijms27125299",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "commercial",
+      "route": "Turkevich",
+      "route_reason": "commercially sourced citrate-stabilized AuNPs",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 5, "sd": null, "evidence": "Citrate-stabilized gold nanoparticles (5 nm diameter, AuNP) were commercially sourced"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate-mediated reduction of HAuCl4 in boiling trisodium citrate under reflux",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4.3H2O", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "A 1% tetrachloroauric acid (HAuCl4.3H2O) solution was subsequently introduced"},
+        {"role": "reducer", "name": "trisodium citrate dihydrate", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a boiling trisodium citrate dihydrate solution was prepared under reflux"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "a boiling trisodium citrate dihydrate solution was prepared under reflux"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 522, "evidence": "confirming the characteristic plasmon resonance band at 522 nm"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "NaBH4 reduction of HAuCl4 in methanol at room temperature",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 20, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 50, "evidence": "50 mg of HAuCl4·3H2O was first dissolved in 20 mL of methanol"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 3, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 48, "evidence": "prepared by dissolving 48 mg of the reagent in 3 mL of water"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Review paper; syntheses are brief summaries of cited studies. Volume 20 mL for S3 is the methanol volume; core sizes 2-3 nm are given as a range so not recorded. Gold nanocubes (galvanic replacement) and 20/30 nm AuNPs omitted for lack of recipe."
+}

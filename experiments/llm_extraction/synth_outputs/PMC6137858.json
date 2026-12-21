@@ -1,0 +1,24 @@
+{
+  "doi": "10.1016/j.ijvsm.2017.02.003",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich",
+      "route_reason": "boiling HAuCl4 reduced with sodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 50, "concentration_mM": 0.03, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Fifty mL (0.03 mM) HAuCl4, in 250 mL beaker"},
+        {"role": "reducer", "name": "sodium citrate tribasic dihydrate", "volume_mL": 0.5, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "Sodium citrate tribasic dihydrate (0.5 mL) 1% solution was added at once"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "was brought to boil under stirring for 5 min"},
+      "time_min": null, "pH": null,
+      "product": {"shape": "sphere",
+        "tem_diameter_nm": {"value": 25, "sd": 5, "evidence": "HR-TEM electrograph showed well uniformed spheres with average size of 25 ± 5 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null,
+        "zeta_mV": {"value": -39, "evidence": "zeta potential, was (−39 mV)"},
+        "spr_nm": {"value": 524, "evidence": "Surface Plasmon Resonance (SPR) absorption peak at 524 nm"}},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "HAuCl4 boiled 5 min before citrate addition; reaction time after citrate not given."
+}

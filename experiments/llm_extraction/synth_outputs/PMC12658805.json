@@ -1,0 +1,25 @@
+{
+  "doi": "10.1021/acsomega.5c06657",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich", "route_reason": "boiling HAuCl4 reduced with trisodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O (TCAT)", "volume_mL": 100, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "A 100 mL volume of the TCAT solution was then added to a 500 mL round-bottom flask and heated to boiling with stirring."},
+        {"role": "reducer", "name": "trisodium citrate dihydrate (TSCD)", "volume_mL": 1.2, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Subsequently, 1.2 mL of the TSCD solution was rapidly introduced into the boiling TCAT solution."}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "A 100 mL volume of the TCAT solution was then added to a 500 mL round-bottom flask and heated to boiling with stirring."},
+      "time_min": {"value": 15, "evidence": "After 15 min, GNPs were obtained and collected once the solution cooled to room temperature."},
+      "pH": null,
+      "product": {"shape": "sphere",
+        "tem_diameter_nm": {"value": 10.0, "sd": null, "evidence": "The quantum dots exhibited a near-spherical shape with an average diameter of approximately 10.0 nm."},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 10.7, "sd": 1.5, "evidence": "The average size based on number was 10.7 ± 1.5 nm (Figure D)"},
+        "zeta_mV": {"value": -20.3, "sd": 2.6, "evidence": "The zeta potential of the GNPs in distilled water was measured at −20.3 ± 2.6 mV (Figure I)"},
+        "spr_nm": {"value": 520, "evidence": "a clear SPR absorption peak appeared around 520 nm"}},
+      "post_synthesis_modification": "polymer (MEO2MA-co-OEGMA) modification for wettability"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Stock solutions given in mg/mL (TSCD 50 mg/mL, TCAT 0.15 mg/mL), so molar fields are null. Text calls the particles 'quantum dots' and also reports fluorescence at 480 nm."
+}

@@ -1,0 +1,67 @@
+{
+ "doi": "10.1039/c9na00763f",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.035,
+     "concentration_mM": 2.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "35 μL of 2 mM HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "tri-sodium citrate",
+     "volume_mL": 0.3,
+     "concentration_mM": 100.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "300 μL of 100 mM tri-sodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "the solution was boiled for 15 min until the color changed to pink"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "the solution was boiled for 15 min until the color changed to pink"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 39.0,
+     "sd": 0.5,
+     "evidence": "the particle size distribution was calculated in Fig. 2(B) to be in the range of 30–50 nm with the average particle size of 39 ± 0.5 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 27.4,
+     "evidence": "the bare CdSeTeS QDs and AuNPs showed a hydrodynamic size of 7.5 ± 0.5 nm and 27.4 ± 1.5 nm, respectively"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 540,
+     "evidence": "the signature absorption hump of at 540 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of CdSeTeS QDs is cited and not described in detail. The AuNPs are synthesized via the citrate reduction method. TEM and DLS measurements are reported for AuNPs and CdSeTeS QDs. The AuNPs are used in a nanocomposite with CdSeTeS QDs and ssDNA, but this is not considered a separate synthesis.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

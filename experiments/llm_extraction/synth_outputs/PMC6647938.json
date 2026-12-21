@@ -1,0 +1,127 @@
+{
+  "doi": "10.1021/acsomega.8b02820",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Citrate-NaBH4",
+      "route_reason": "CTAB-capped NaBH4 seeds for nanorod growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "NaBH4 (ice-cold)", "volume_mL": 0.6, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "The Au seed was prepared by adding 0.6 mL of ice-cold NaBH4 into 10 mL of solution containing 0.1 M CTAB and 0.25 mM HAuCl4 while continuously stirring at 25 °C."},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 10, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "The Au seed was prepared by adding 0.6 mL of ice-cold NaBH4 into 10 mL of solution containing 0.1 M CTAB and 0.25 mM HAuCl4 while continuously stirring at 25 °C."},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 10, "concentration_mM": 0.25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "The Au seed was prepared by adding 0.6 mL of ice-cold NaBH4 into 10 mL of solution containing 0.1 M CTAB and 0.25 mM HAuCl4 while continuously stirring at 25 °C."}
+      ],
+      "temperature_C": {"value": 25, "evidence": "The Au seed was prepared by adding 0.6 mL of ice-cold NaBH4 into 10 mL of solution containing 0.1 M CTAB and 0.25 mM HAuCl4 while continuously stirring at 25 °C."},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 4, "sd": null, "evidence": "indicating the formation of seed crystals of ∼4 nm with maximum absorption at 475 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 475, "evidence": "indicating the formation of seed crystals of ∼4 nm with maximum absorption at 475 nm"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB growth solution with AgNO3 and ascorbic acid",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.012, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "they were grown into NRs by mixing 12 μL of seed into a 10 mL solution of 0.1 M CTAB and 0.5 mM HAuCl4 with 200 μL of AgNO3 and 70 μL of AA"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 10, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "they were grown into NRs by mixing 12 μL of seed into a 10 mL solution of 0.1 M CTAB and 0.5 mM HAuCl4 with 200 μL of AgNO3 and 70 μL of AA"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 10, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "they were grown into NRs by mixing 12 μL of seed into a 10 mL solution of 0.1 M CTAB and 0.5 mM HAuCl4 with 200 μL of AgNO3 and 70 μL of AA"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.2, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "they were grown into NRs by mixing 12 μL of seed into a 10 mL solution of 0.1 M CTAB and 0.5 mM HAuCl4 with 200 μL of AgNO3 and 70 μL of AA"},
+        {"role": "reducer", "name": "ascorbic acid (AA)", "volume_mL": 0.07, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "they were grown into NRs by mixing 12 μL of seed into a 10 mL solution of 0.1 M CTAB and 0.5 mM HAuCl4 with 200 μL of AgNO3 and 70 μL of AA"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 30, "sd": 2, "evidence": "The diameter and length of NRs were about 8 ± 1 and 30 ± 2 nm, respectively"},
+        "rod_width_nm": {"value": 8, "sd": 1, "evidence": "The diameter and length of NRs were about 8 ± 1 and 30 ± 2 nm, respectively"},
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 673, "evidence": "AuNR spectrum showed two new peaks at 513 and 673 nm, which correspond to transverse and longitudinal bands of NRs"}
+      },
+      "post_synthesis_modification": "Encapsulated in PAH/DS polyelectrolyte microreactor capsules via CaCO3 template"
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Citrate-NaBH4",
+      "route_reason": "citrate-capped NaBH4 seeds for bipyramid growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "NaBH4 (ice-cold)", "volume_mL": 0.6, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "adding 0.6 mL of ice-cold solution of NaBH4 into a mixture of 0.2 mL of 2.5 mM trisodium citrate and 19.8 mL of 0.25 mM HAuCl4"},
+        {"role": "stabilizer", "name": "trisodium citrate", "volume_mL": 0.2, "concentration_mM": 2.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "adding 0.6 mL of ice-cold solution of NaBH4 into a mixture of 0.2 mL of 2.5 mM trisodium citrate and 19.8 mL of 0.25 mM HAuCl4"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 19.8, "concentration_mM": 0.25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "adding 0.6 mL of ice-cold solution of NaBH4 into a mixture of 0.2 mL of 2.5 mM trisodium citrate and 19.8 mL of 0.25 mM HAuCl4"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 515, "evidence": "seed crystals showed a characteristic absorption band at 515 nm"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S4",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "two-step CTAB growth (solutions A and B) giving bipyramids",
+      "uses_seed_from": "S3",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 9, "concentration_mM": 0.25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "two solutions A and B containing 9 mL of a solution of 0.25 mM HAuCl4 and 0.1 M CTAB were prepared for the stepwise growth of AuBPs"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 9, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "two solutions A and B containing 9 mL of a solution of 0.25 mM HAuCl4 and 0.1 M CTAB were prepared for the stepwise growth of AuBPs"},
+        {"role": "shape_director", "name": "AgNO3 (solution B only)", "volume_mL": 0.1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "AgNO3 (100 μL) was added only to B, while 50 μL of AA was added to both A and B."},
+        {"role": "reducer", "name": "ascorbic acid (AA)", "volume_mL": 0.05, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "AgNO3 (100 μL) was added only to B, while 50 μL of AA was added to both A and B."},
+        {"role": "seed", "name": "seed solution", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Thereafter, 1 mL of seed solution was added to A for 10 s under stirring and 1 mL of this solution was immediately transferred to B."}
+      ],
+      "temperature_C": {"value": 30, "evidence": "Violet color was observed after incubation of solution B at 30 °C for 12 h"},
+      "time_min": {"value": 720, "evidence": "Violet color was observed after incubation of solution B at 30 °C for 12 h"},
+      "pH": null,
+      "product": {
+        "shape": "other",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 25, "sd": null, "evidence": "the average length of the BPs was about 25 nm"},
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 680, "evidence": "The bands formed at 530 and 680 nm were corresponding to transverse and longitudinal bands of BPs."}
+      },
+      "post_synthesis_modification": "Encapsulated in PAH/DS polyelectrolyte microreactor capsules via CaCO3 template"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S2 AgNO3 and ascorbic acid concentrations are not given (only volumes). rod_length_nm for S4 holds the bipyramid length (shape 'other' = bipyramid). Aspect ratio of rods varied by changing AgNO3 (100/150/300 μL); only the 200 μL recipe has stated sizes. Seed size (~4 nm) stated without naming the technique."
+}

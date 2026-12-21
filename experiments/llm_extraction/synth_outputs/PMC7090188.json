@@ -1,0 +1,67 @@
+{
+  "doi": "10.2147/ijn.s237820",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/NaBH4 seed solution for gold nanorod growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "a seed solution was prepared by reduction of 0.01 M HAuCl4 in a solution of 0.1 M CTAB with 0.01 M sodium borohydride"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": null, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "a seed solution was prepared by reduction of 0.01 M HAuCl4 in a solution of 0.1 M CTAB with 0.01 M sodium borohydride"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": null, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "a seed solution was prepared by reduction of 0.01 M HAuCl4 in a solution of 0.1 M CTAB with 0.01 M sodium borohydride"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB growth solution with AgNO3, ascorbic acid and HCl seeded with S1",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": null, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Next, 0.1 M ascorbic acid was added to a growth solution with 0.01 M AgNO3, 0.1 M CTAB, and 0.01 M HAuCl4."},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": null, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Next, 0.1 M ascorbic acid was added to a growth solution with 0.01 M AgNO3, 0.1 M CTAB, and 0.01 M HAuCl4."},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": null, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Next, 0.1 M ascorbic acid was added to a growth solution with 0.01 M AgNO3, 0.1 M CTAB, and 0.01 M HAuCl4."},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Next, 0.1 M ascorbic acid was added to a growth solution with 0.01 M AgNO3, 0.1 M CTAB, and 0.01 M HAuCl4."},
+        {"role": "pH", "name": "HCl", "volume_mL": null, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Then, 0.1 M HCl and the seed solution were added to the growth solution."}
+      ],
+      "temperature_C": {"value": 27, "evidence": "The mixture was allowed to react for 10 min at 27 °C before centrifugation"},
+      "time_min": {"value": 10, "evidence": "The mixture was allowed to react for 10 min at 27 °C before centrifugation"},
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 780, "evidence": "compared to the unconjugated GNR, which was centered at 780 nm"}
+      },
+      "post_synthesis_modification": "CTAB replaced by thiol peptides (CLPFFD, CArg7, Arg7CLPFFD) via chemisorption"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "No volumes given. TEM sizes in the excerpt (lengths 49 ± 1.8 and 43 ± 0.7 nm, widths 12 nm) belong to peptide-conjugated GNRs, not the bare rods, so not recorded. Zeta potentials lack stated units in the text. Peptide loading per GNR is mentioned but no values."
+}

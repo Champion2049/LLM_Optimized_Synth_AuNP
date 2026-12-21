@@ -1,0 +1,66 @@
+{
+  "doi": "10.3390/ijms26157534",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other",
+      "route_reason": "yeast biomass reduces HAuCl4 (biosynthesis screening)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "chloroauric acid solution (HAuCl4) at a concentration of 5 mM at 30 °C"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "chloroauric acid solution (HAuCl4) at a concentration of 5 mM at 30 °C, with orbital shaking (130 rpm) at a pH of 3.0 for 24–48 h"},
+      "time_min": null,
+      "pH": {"value": 3.0, "evidence": "with orbital shaking (130 rpm) at a pH of 3.0 for 24–48 h"},
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Other",
+      "route_reason": "C. utilis biomass with gold salt, reaction II condition",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": {"value": 50, "evidence": "Reaction II (50 °C, 130 rpm, 48 h)"},
+      "time_min": {"value": 2880, "evidence": "Reaction II (50 °C, 130 rpm, 48 h)"},
+      "pH": {"value": 3.5, "evidence": "The pH of the reaction medium was controlled at 3.5"},
+      "product": {
+        "shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 530, "evidence": "A defined peak was observed at 530 nm in reactions II, III, and IV"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3", "source": "described", "route": "Other",
+      "route_reason": "C. utilis biomass with gold salt, reaction III condition",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": {"value": 50, "evidence": "Reaction III (50 °C, without agitation, 24 h)"},
+      "time_min": {"value": 1440, "evidence": "Reaction III (50 °C, without agitation, 24 h)"},
+      "pH": {"value": 3.5, "evidence": "The pH of the reaction medium was controlled at 3.5"},
+      "product": {
+        "shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 530, "evidence": "A defined peak was observed at 530 nm in reactions II, III, and IV"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S4", "source": "described", "route": "Other",
+      "route_reason": "C. utilis biomass with gold salt, reaction IV condition",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": {"value": 70, "evidence": "Reaction IV (70 °C, without agitation, 6 h)"},
+      "time_min": {"value": 360, "evidence": "Reaction IV (70 °C, without agitation, 6 h)"},
+      "pH": {"value": 3.5, "evidence": "The pH of the reaction medium was controlled at 3.5"},
+      "product": {
+        "shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 530, "evidence": "A defined peak was observed at 530 nm in reactions II, III, and IV"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S2-S4 are three of four reaction-condition tests (reaction I gave no peak and its conditions are not stated in the excerpt). Gold salt concentration for S2-S4 not stated. TEM sizes reported only as ranges per yeast strain (e.g. 40-120 nm, 30-140 nm, 20-150 nm overall), so no single TEM value."
+}

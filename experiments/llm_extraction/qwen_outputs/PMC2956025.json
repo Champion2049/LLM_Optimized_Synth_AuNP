@@ -1,0 +1,145 @@
+{
+ "doi": "10.1007/s11671-010-9691-1",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth approach",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 0.0022,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "An aqueous solution containing 0.62 mM CTAB and 2.2 × 10−3 mM HAuCl4 was prepared in a conical flask."
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": 0.05,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Next, 5 × 10−2 mM of ice-cold NaBH4 solution was added to the solution while stirring."
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": 0.62,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "An aqueous solution containing 0.62 mM CTAB and 2.2 × 10−3 mM HAuCl4 was prepared in a conical flask."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The temperature of the growth medium was kept constant at 25° in all the experiments."
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13,
+     "sd": null,
+     "evidence": "The average diameter of these particles estimated from the TEM image is about 13 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 526,
+     "evidence": "The absorption peak at λ = 526 nm shows no changes following the concentration of glucose increases."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth approach",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 0.00672,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "To this solution, 6.72 × 10−3 mM HAuCl4 was added, and after gentle mixing of the solution, 1 × 10−2 mM ascorbic acid was added."
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": 0.01,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "To this solution, 6.72 × 10−3 mM HAuCl4 was added, and after gentle mixing of the solution, 1 × 10−2 mM ascorbic acid was added."
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": 0.95,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "An aqueous solution containing 0.6 mM AgNO3 was added to 0.95 mM CTAB solution."
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": null,
+     "concentration_mM": 0.6,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "An aqueous solution containing 0.6 mM AgNO3 was added to 0.95 mM CTAB solution."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The temperature of the growth medium was kept constant at 25° in all the experiments."
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": null,
+     "evidence": "The average diameter of nanorods is 15 nm, and the average length is 43 nm."
+    },
+    "rod_length_nm": {
+     "value": 43,
+     "sd": null,
+     "evidence": "The average diameter of nanorods is 15 nm, and the average length is 43 nm."
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 696,
+     "evidence": "These nanorods have two absorption maxima at 523 and 696 nm corresponding to the transverse and longitudinal mode, respectively."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the preparation of gold nanorods (GNRs) and gold nanospheres using a seed-mediated growth approach. The nanorods have a transverse SPR at 522-523 nm and a longitudinal SPR at 667-696 nm. The nanospheres have a SPR at 526 nm. The nanorods have an average diameter of 15 nm and length of 43 nm, while the nanospheres have an average diameter of 13 nm. The paper also mentions the interaction of GNRs with glucose, but no drug loading data is provided.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,141 @@
+{
+  "doi": "nan",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "NaBH4 reduction (R = 10) of HAuCl4 in 100 atom % D D2O, no separate stabilizer",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 0.25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "AuNPs were prepared with a [Au] of 0.25 mM within varying v/v quantities of D2O/H2O"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": null, "concentration_mM": 2.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "In 10 mL of 0.25 mM HAuCl4·3H2O and 2.5 mM NaBH4"},
+        {"role": "solvent", "name": "D2O (100 atom % D)", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "For the 100 at. % D colloid"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 7.4, "sd": 2.5, "evidence": "Imaging by TEM reveals an average AuNP size of 7.4 ± 2.5 nm for BH4"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "NaBH4 reduction (R = 10) of HAuCl4 in ordinary water (0 atom % D)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 0.25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "AuNPs were prepared with a [Au] of 0.25 mM within varying v/v quantities of D2O/H2O"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": null, "concentration_mM": 2.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "In 10 mL of 0.25 mM HAuCl4·3H2O and 2.5 mM NaBH4"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 3.1, "sd": 0.9, "evidence": "the 3.1 ± 0.9 nm size observed for similarly prepared 0 atom % D"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "ascorbic acid reduction (R = 3.4) of HAuCl4 in water, no citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 0.25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "AuNPs were prepared with a [Au] of 0.25 mM within varying v/v quantities of D2O/H2O"},
+        {"role": "reducer", "name": "ascorbic acid (R = 3.4)", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "ascorbic acid17−19 (AA; R value of 3.4) reduction"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 31.8, "sd": 11.5, "evidence": "possess an average size of 31.8 ± 11.5 nm (Figure S4"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S4",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "ascorbic acid reduction (R = 3.4) in 90 atom % D solvent",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 0.25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "AuNPs were prepared with a [Au] of 0.25 mM within varying v/v quantities of D2O/H2O"},
+        {"role": "reducer", "name": "ascorbic acid (R = 3.4)", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "ascorbic acid17−19 (AA; R value of 3.4) reduction"},
+        {"role": "solvent", "name": "D2O/H2O 90:10 (90 atom % D)", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "a 90 atom % D solution comprises a 90:10, v/v mixture of D2O and H2O"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 17.2, "sd": 3.9, "evidence": "TEM images suggest that the quasi-spherical population of AuNPs in 90 and 100 atom % D is smaller in size (17.2 ± 3.9 and 15.5 ± 5.0 nm, respectively)"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S5",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "ascorbic acid reduction (R = 3.4) in 100 atom % D solvent",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 0.25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "AuNPs were prepared with a [Au] of 0.25 mM within varying v/v quantities of D2O/H2O"},
+        {"role": "reducer", "name": "ascorbic acid (R = 3.4)", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "ascorbic acid17−19 (AA; R value of 3.4) reduction"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 15.5, "sd": 5.0, "evidence": "TEM images suggest that the quasi-spherical population of AuNPs in 90 and 100 atom % D is smaller in size (17.2 ± 3.9 and 15.5 ± 5.0 nm, respectively)"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Input DOI line reads 'nan'. Exact procedures are in the SI, not given. NaBH4 syntheses: the 100 atom % D (7.4 nm) and 0 atom % D (3.1 nm) samples. The 90/100 atom % D AA samples also contain large anisotropic particles (rods, hexagons, plates); sizes are for the quasi-spherical population. Another passage gives 7.1 vs 2.8 nm for D2O vs water NaBH4 particles (not used)."
+}

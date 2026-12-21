@@ -1,0 +1,21 @@
+{"doi":"10.3390/ma12183012","syntheses":[
+{"id":"S1","source":"described","route":"Turkevich","route_reason":"citrate added to boiling HAuCl4","uses_seed_from":null,
+"reagents":[
+{"role":"gold","name":"HAuCl4","volume_mL":20,"concentration_mM":0.25,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"15 nm (30 nm) Au-NP@citrate colloidal solutions were produced by adding 1 mL (0.8 mL) of an aqueous solution of trisodium citrate (34 mM, 1 wt %) to 20 mL of a stirred boiling aqueous solution of HAuCl4 of concentration 0.25 mM (1 mM)"},
+{"role":"reducer","name":"trisodium citrate","volume_mL":1,"concentration_mM":34,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"15 nm (30 nm) Au-NP@citrate colloidal solutions were produced by adding 1 mL (0.8 mL) of an aqueous solution of trisodium citrate (34 mM, 1 wt %) to 20 mL of a stirred boiling aqueous solution of HAuCl4 of concentration 0.25 mM (1 mM)"}],
+"temperature_C":{"value":null,"boiling_or_reflux":true,"evidence":"An aqueous solution of HAuCl4 was heated to the boiling point in an Erlenmeyer flask"},
+"time_min":{"value":10,"evidence":"This solution was heated for about 10 min, and the red solution obtained was left to cool."},
+"pH":null,
+"product":{"shape":"sphere","tem_diameter_nm":{"value":15,"sd":null,"evidence":"TEM images of the synthesized and used Au-NPs@citrate with two different main diameters of 15 and 30 nm"},"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":{"value":515,"evidence":"The maximum of the LSPR band is located at 515 and 525 nm for the solutions containing Au-NPs"}},
+"post_synthesis_modification":"citrate replaced by para-nitrothiophenol (pNTP) for some catalysis experiments"},
+{"id":"S2","source":"described","route":"Turkevich","route_reason":"citrate added to boiling HAuCl4, 30 nm variant","uses_seed_from":null,
+"reagents":[
+{"role":"gold","name":"HAuCl4","volume_mL":20,"concentration_mM":1,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"15 nm (30 nm) Au-NP@citrate colloidal solutions were produced by adding 1 mL (0.8 mL) of an aqueous solution of trisodium citrate (34 mM, 1 wt %) to 20 mL of a stirred boiling aqueous solution of HAuCl4 of concentration 0.25 mM (1 mM)"},
+{"role":"reducer","name":"trisodium citrate","volume_mL":0.8,"concentration_mM":34,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"15 nm (30 nm) Au-NP@citrate colloidal solutions were produced by adding 1 mL (0.8 mL) of an aqueous solution of trisodium citrate (34 mM, 1 wt %) to 20 mL of a stirred boiling aqueous solution of HAuCl4 of concentration 0.25 mM (1 mM)"}],
+"temperature_C":{"value":null,"boiling_or_reflux":true,"evidence":"An aqueous solution of HAuCl4 was heated to the boiling point in an Erlenmeyer flask"},
+"time_min":{"value":10,"evidence":"This solution was heated for about 10 min, and the red solution obtained was left to cool."},
+"pH":null,
+"product":{"shape":"sphere","tem_diameter_nm":{"value":30,"sd":null,"evidence":"TEM images of the synthesized and used Au-NPs@citrate with two different main diameters of 15 and 30 nm"},"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":{"value":525,"evidence":"The maximum of the LSPR band is located at 515 and 525 nm for the solutions containing Au-NPs"}},
+"post_synthesis_modification":"diluted fourfold to match Au atom concentration of the 15 nm solution"}],
+"drug_loading":[],
+"notes":"S1 (15 nm) and S2 (30 nm) differ in HAuCl4 and citrate volumes; the paper states mean diameters 15 and 30 nm with TEM shown in Figure 1 and states citrate:gold ratios 6.8 and 1.4."}

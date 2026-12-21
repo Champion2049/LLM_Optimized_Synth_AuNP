@@ -1,0 +1,35 @@
+{
+  "doi": "10.1021/acs.chemrestox.3c00368",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich", "route_reason": "boiling HAuCl4 reduced by sodium citrate (seed)", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 23.8, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "brought to boil 23.8 mL of HAuCl4·3H2O (0.5 mM)"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 0.7, "concentration_mM": 34, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.7 mL of sodium citrate (34 mM) was injected in the flask"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "brought to boil 23.8 mL of HAuCl4·3H2O (0.5 mM)"},
+      "time_min": {"value": 15, "evidence": "The solution was left to stir for 15 min"},
+      "pH": null,
+      "product": {"shape": "sphere",
+        "tem_diameter_nm": {"value": 29, "sd": 4, "evidence": "The obtained nanoparticles had a spherical shape with a mean diameter of 29 ± 4 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Seed-Mediated (spheres)", "route_reason": "two citrate seeded growth steps at 90 C (Bastus method)", "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "seed", "name": "seed solution", "volume_mL": 7, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "were added 7 mL of seed solution, 3 mL of Milli-Q water, and 1 mL of sodium citrate (15 mM)"},
+        {"role": "stabilizer", "name": "sodium citrate", "volume_mL": 1, "concentration_mM": 15, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "and 1 mL of sodium citrate (15 mM)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 2.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of HAuCl4 (2.5 mM) was injected into the vessel"}
+      ],
+      "temperature_C": {"value": 90, "evidence": "The solution was placed in an oil bath at 90 °C under stirring"},
+      "time_min": null, "pH": null,
+      "product": {"shape": "sphere",
+        "tem_diameter_nm": {"value": 52, "sd": 5, "evidence": "shows the spherical shape of the nanoparticles with a narrow size distribution of 52 ± 5 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S2: a second 1 mL of 2.5 mM HAuCl4 added after 30 min, growth step complete after another 30 min, then repeated with product as new seed; time not summed. The 52 +/- 5 nm size came from an SEM image."
+}

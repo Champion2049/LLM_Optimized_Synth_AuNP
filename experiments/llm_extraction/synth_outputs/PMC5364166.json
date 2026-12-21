@@ -1,0 +1,23 @@
+{
+  "doi": "10.3389/fmicb.2017.00492",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "biosurfactant from B. subtilis reduces HAuCl4 at 90 °C",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 2, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "GNP synthesis also increased with increase in HAuCl4 concentration till 2 mM"},
+        {"role": "reducer", "name": "biosurfactant", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Maximum GNP synthesis was observed at 1 mg/ml"}
+      ],
+      "temperature_C": {"value": 90, "evidence": "were incubated at 90°C in micro-titer plate (96-well)"},
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": "other", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": {"value": 540, "evidence": "with absorption maxima at 540 nm"}},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Biosurfactant optimum 1 mg/ml (mass concentration, not a schema field). Shapes spherical, triangular and mostly hexagonal; TEM size reported only as a 40–60 nm range, so no single tem value recorded. HAuCl4 2 mM is the concentration up to which synthesis increased. Silver nanoparticle work ignored."
+}

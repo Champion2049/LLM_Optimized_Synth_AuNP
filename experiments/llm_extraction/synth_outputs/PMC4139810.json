@@ -1,0 +1,37 @@
+{
+  "doi": "10.3390/ijms150711730",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Citrate-NaBH4",
+      "route_reason": "HAuCl4 with trisodium citrate then ice cold NaBH4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.5, "concentration_mM": 40, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.5 mL of 4.0 × 10−2 M HAuCl4 was added to 100 mL of distilled water"},
+        {"role": "stabilizer", "name": "trisodium citrate", "volume_mL": 1, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "1 mL of 5.0 × 10−2 M Trisodium citrate"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.6 mL of ice cold 0.1 M NaBH4 was added to this solution"},
+        {"role": "solvent", "name": "distilled water", "volume_mL": 100, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "was added to 100 mL of distilled water"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 10, "evidence": "this solution was then vigorously stirred for 10 min by the Stirring Hotplates"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 520, "evidence": "compare to the maximum wavelength of Au NPs in the visible region (approximately 520 nm)"}
+      },
+      "post_synthesis_modification": "electrostatic assembly onto PGA/SPI micro-tubes"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Au NP size is only given as a range (2-5 nm), so tem_diameter_nm is null. Fe3O4 nanoparticle synthesis ignored (not gold)."
+}

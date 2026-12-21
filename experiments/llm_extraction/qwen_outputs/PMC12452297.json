@@ -1,0 +1,77 @@
+{
+ "doi": "10.3390/ncrna11050066",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "biological synthesis by F. oxysporum",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": 1.0,
+     "mass_mg": null,
+     "evidence": "in the presence of a final concentration of 1 mmol HAuCl4·3H2O"
+    }
+   ],
+   "temperature_C": {
+    "value": 80,
+    "evidence": "heating the supernatant at 80 °C for 5 min"
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "heating the supernatant at 80 °C for 5 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 13.04,
+     "sd": 1.33,
+     "evidence": "The size of the AuNPs measured with DLS/Zetasizer was 13.04 nm ± 1.33"
+    },
+    "zeta_mV": {
+     "value": -35.8,
+     "evidence": "the zeta potential was −35.8 mV ± 1.17"
+    },
+    "spr_nm": {
+     "value": 528,
+     "evidence": "The AuNPs had a maximum absorbance peak at 528 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "antimiR 135b",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_efficiency_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 13.04,
+   "surface_chemistry": "phosphorothioate bonds",
+   "evidence": "200 µL of the washed and sterilized AuNPs (1.89 ± 0.08 mg/mL, according to our previous graphite furnace atomic absorption spectrometry (GF-AAS) data [3]) was added to 100 µL of antimiR 135b (100 µmol)"
+  },
+  {
+   "drug": "antimiR 135b",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_efficiency_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 13.04,
+   "surface_chemistry": "phosphorothioate bonds, transferrin (Tf)",
+   "evidence": "AuNP-antimiR 135b-Tf was prepared in the same manner with the following amounts: 200 µL of AuNPs with 100 µL of antimiR 135b (100 µmol) and 5.4 µL of Tf (5 mg/mL)"
+  }
+ ],
+ "notes": "The AuNPs were synthesized biologically by F. oxysporum. The conjugation of antimiR 135b and Tf was performed, but no specific loading efficiency percentage was reported. The hydrodynamic diameter was measured by DLS. TEM confirmed the size distribution between 10 and 16 nm. The zeta potential remained below -30 mV, indicating stability. The conjugates showed a slight shift in SPR peak. The internalization of the conjugates was studied using TEM and qPCR.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

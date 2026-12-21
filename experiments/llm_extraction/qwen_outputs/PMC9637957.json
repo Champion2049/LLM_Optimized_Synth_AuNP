@@ -1,0 +1,62 @@
+{
+ "doi": "10.3389/fnut.2022.1036826",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "uses sodium citrate as a reductant for HAuCl4.3H2O",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4.3H2O",
+     "volume_mL": 0.7,
+     "concentration_mM": null,
+     "concentration_pct_wv": 10,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10% HAuCl4.3H2O (700 μl) aqueous solution was added."
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1% trisodium citrate solution was added"
+    }
+   ],
+   "temperature_C": {
+    "value": 38,
+    "evidence": "heated to 380C"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "stirred for 15-20 min"
+   },
+   "pH": {
+    "value": 9.0,
+    "evidence": "Potassium carbonate (K2CO3) solution was used to adjust the pH to 9.0."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 35,
+     "sd": 2.93,
+     "evidence": "average diameter of 35 nm ± 2.93"
+    },
+    "spr_nm": {
+     "value": 526.7,
+     "evidence": "absorption spectra peak at 526.7 nm"
+    }
+   },
+   "post_synthesis_modification": "ENR-Ab conjugated"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of AuNPs is described in detail, including the use of trisodium citrate as a reductant and the final pH adjustment. The AuNPs are used for fabricating LFIA strips and conjugated with ENR-Ab. The size and morphology are confirmed by FE-TEM and UV-vis spectroscopy.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

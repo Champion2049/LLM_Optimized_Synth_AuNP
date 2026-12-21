@@ -1,0 +1,68 @@
+{
+ "doi": "10.1021/acsomega.3c07669",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "Turkevich-Frens citrate reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "solvent",
+     "name": "water",
+     "volume_mL": 49,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "49 mL of water was heated to 100 °C"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 12.7,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4 (1 mL, 12.7 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 0.94,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "sodium citrate (0.94 mL, 38.8 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "49 mL of water was heated to 100 °C"
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "After 5 min, the solution changed from yellow to red"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 15,
+     "evidence": "citrate-capped AuNPs (15 nm in diameter)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "thiolated DNA functionalization"
+  }
+ ],
+ "drug_loading": [],
+ "notes": ""
+}

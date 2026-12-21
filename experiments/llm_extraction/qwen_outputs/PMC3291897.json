@@ -1,0 +1,145 @@
+{
+ "doi": "10.3390/s90604034",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Enzyme-induced growth of AuNPs without gold nano-seeds",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 0.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.02 % HAuCl4"
+    },
+    {
+     "role": "other",
+     "name": "acetyl thiocholine chloride",
+     "volume_mL": null,
+     "concentration_mM": 3,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3 × 10-3 M acetyl thiocholine chloride"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 10,
+    "evidence": "incubation time and decreased after 10 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "CdS NPs capped with cysteamine and mercaptoethane sulfonic acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "other",
+     "name": "CdS NPs",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "CdS NPs of 3 nm diameter"
+    },
+    {
+     "role": "stabilizer",
+     "name": "cysteamine",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "capped with a protecting monolayer of cysteamine and mercaptoethane sulfonic acid"
+    },
+    {
+     "role": "stabilizer",
+     "name": "mercaptoethane sulfonic acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "capped with a protecting monolayer of cysteamine and mercaptoethane sulfonic acid"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 3,
+     "sd": null,
+     "evidence": "CdS NPs of 3 nm diameter"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "QCdS-PVP particles synthesized and characterized",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "other",
+     "name": "QCdS-PVP",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "QCdS-PVP particles are homogeneously distributed and they possess an average size of 2 – 4 nm"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 3,
+     "sd": 1,
+     "evidence": "QCdS-PVP particles are homogeneously distributed and they possess an average size of 2 – 4 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper discusses various nanomaterials and their applications in AChE biosensors but does not provide detailed synthesis recipes for most materials. Only three syntheses (AuNPs via enzyme-induced growth, CdS NPs with capping agents, and QCdS-PVP) are described with enough detail to extract reagents and conditions.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

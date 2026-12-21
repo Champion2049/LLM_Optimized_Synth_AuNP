@@ -1,0 +1,133 @@
+{
+ "doi": "10.1016/j.sjbs.2023.103559",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "chemical reduction of HAuCl4 by sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 200,
+     "concentration_mM": 2.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 ml of 2 mM HAuCl4 were heated to boiling for 20 min."
+    },
+    {
+     "role": "reducer",
+     "name": "Na3C6H5O7",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 ml of 1 % (w/v) Na3C6H5O7 were gradually added"
+    }
+   ],
+   "temperature_C": {
+    "boiling_or_reflux": true,
+    "evidence": "200 ml of 2 mM HAuCl4 were heated to boiling for 20 min."
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "20 min. To this solution, 10 ml of 1 % (w/v) Na3C6H5O7 were gradually added (1 ml/min) with vigorous stirring and heating for 10 min. The obtained red wine solution of gold nanoparticles was stirred for extra 20 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10,
+     "sd": null,
+     "evidence": "DLS analysis showed size distribution of AuNPs ranged from 8 to 14 nm, with a main peak at 10 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 10,
+     "evidence": "DLS analysis showed size distribution of AuNPs ranged from 8 to 14 nm, with a main peak at 10 nm."
+    },
+    "zeta_mV": {
+     "value": -22.37,
+     "evidence": "The zeta potential for AuNPs and Au-Ns were –22.37 ± 1.02 and −13.42 ± 1.12 mV, respectively"
+    },
+    "spr_nm": {
+     "value": 519,
+     "evidence": "The synthesized AuNPs and Au-Ns showed a typical peak of red-wine gold nanoparticles at 519 nm and 520 nm"
+    }
+   },
+   "post_synthesis_modification": "oligonucleotide conjugation"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "conjugation of thiol-modified oligonucleotides to AuNPs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "thiol modified oligonucleotide",
+     "volume_mL": 20,
+     "concentration_mM": 0.001,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 μl of 1 μM of the thiol modified oligonucleotide"
+    },
+    {
+     "role": "other",
+     "name": "DTT",
+     "volume_mL": 100,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 μl of DTT (0.1 M) in PBS 100 mM, pH 7.5"
+    }
+   ],
+   "temperature_C": {
+    "value": 45,
+    "evidence": "incubation at 45 °C for 2 h"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "incubation at 45 °C for 2 h"
+   },
+   "pH": {
+    "value": 7.5,
+    "evidence": "in PBS 100 mM, pH 7.5"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 17,
+     "sd": null,
+     "evidence": "the Au-Ns showed particle size distribution ranging from 11 to 20 nm with a main peak at 17 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 17,
+     "evidence": "the Au-Ns showed particle size distribution ranging from 11 to 20 nm with a main peak at 17 nm"
+    },
+    "zeta_mV": {
+     "value": -13.42,
+     "evidence": "The zeta potential for AuNPs and Au-Ns were –22.37 ± 1.02 and −13.42 ± 1.12 mV, respectively"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The synthesized AuNPs and Au-Ns showed a typical peak of red-wine gold nanoparticles at 519 nm and 520 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The Au-Ns synthesis uses AuNPs from S1 as a base. The Au-Ns are modified with thiol-modified oligonucleotides. The TEM and DLS sizes for AuNPs and Au-Ns are reported separately. The zeta potential and SPR values are also reported for both. The Au-Ns are stored for up to 30 days before turning purple and becoming unusable.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

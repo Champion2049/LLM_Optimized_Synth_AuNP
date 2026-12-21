@@ -1,0 +1,102 @@
+{
+ "doi": "10.1021/acssensors.4c03428",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A 50 mL solution of 1 mM HAuCl4 was brought to a rolling boil."
+    },
+    {
+     "role": "reducer",
+     "name": "citrate",
+     "volume_mL": 20,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The reduction reaction was initiated by rapidly adding 20 mL of 38.8 mM citrate solution while stirring vigorously."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "The reduction reaction was initiated by rapidly adding 20 mL of 38.8 mM citrate solution while stirring vigorously."
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "The mixture was left to reflux for approximately 15 min and cooled to room temperature."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13,
+     "sd": null,
+     "evidence": "AuNPs with an average diameter of ca. 13 nm were synthesized by citrate reduction of HAuCl4 (Turkevich-method)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "UV–vis spectra of BC functionalized with AuNPs showed distinct and well-defined localized surface plasmon resonance (LSPR) band with maxima at 520 and 531 nm for 13 and 50 nm AuNPs, respectively."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "commercial",
+   "route": null,
+   "route_reason": null,
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "AuNPs (ø 50 nm)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AuNPs (ø 50 nm) were purchased from BBI Solutions (Crumlin, UK)."
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 50,
+     "sd": null,
+     "evidence": "AuNPs (ø 50 nm) were purchased from BBI Solutions (Crumlin, UK)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 531,
+     "evidence": "UV–vis spectra of BC functionalized with AuNPs showed distinct and well-defined localized surface plasmon resonance (LSPR) band with maxima at 520 and 531 nm for 13 and 50 nm AuNPs, respectively."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of 13 nm AuNPs using the Turkevich method and the use of 50 nm AuNPs as commercial. The 50 nm AuNPs are not synthesized in the paper. The 13 nm AuNPs are characterized by TEM and UV-vis. The 50 nm AuNPs are used in BC-AuNP dressings but are not synthesized in the paper.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

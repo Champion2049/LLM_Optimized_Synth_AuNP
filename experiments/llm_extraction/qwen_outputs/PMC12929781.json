@@ -1,0 +1,83 @@
+{
+ "doi": "10.1038/s41598-026-38677-3",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "algal extract used as reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 3,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 240,
+     "evidence": "A 0.1 M chloroauric acid (HAuCl4.3H2O) solution was prepared by dissolving 240 mg HAuCl4.3H2O in 6 mL of deionized water under magnetic stirring (Medpip, Iran) at room temperature."
+    },
+    {
+     "role": "reducer",
+     "name": "algal extract",
+     "volume_mL": 7,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Three different concentrations of algal extract and 0.1 M gold chloride solution were prepared in covered beakers under continuous stirring at room temperature. The volume ratios of algal extract to HAuCl4.3H2O were as follows: 7:3 (7 ml extract + 3 ml gold solution), 8:2 (8 ml of extract + 2 ml gold solution), and 9:1 (9 ml of extract + 1 ml gold solution)."
+    },
+    {
+     "role": "reducer",
+     "name": "algal extract",
+     "volume_mL": 8,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Three different concentrations of algal extract and 0.1 M gold chloride solution were prepared in covered beakers under continuous stirring at room temperature. The volume ratios of algal extract to HAuCl4.3H2O were as follows: 7:3 (7 ml extract + 3 ml gold solution), 8:2 (8 ml of extract + 2 ml gold solution), and 9:1 (9 ml of extract + 1 ml gold solution)."
+    },
+    {
+     "role": "reducer",
+     "name": "algal extract",
+     "volume_mL": 9,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Three different concentrations of algal extract and 0.1 M gold chloride solution were prepared in covered beakers under continuous stirring at room temperature. The volume ratios of algal extract to HAuCl4.3H2O were as follows: 7:3 (7 ml extract + 3 ml gold solution), 8:2 (8 ml of extract + 2 ml gold solution), and 9:1 (9 ml of extract + 1 ml gold solution)."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "Three different concentrations of algal extract and 0.1 M gold chloride solution were prepared in covered beakers under continuous stirring at room temperature."
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10.49,
+     "sd": null,
+     "evidence": "The mean particle size (Fig. 3D) was approximately 10.49 nm, demonstrating a uniform size distribution."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -18.6,
+     "evidence": "The GG-AuNPs had a negative zeta-potential values in the mean of − 18.6 mV (Fig. 3E)."
+    },
+    "spr_nm": {
+     "value": 518,
+     "evidence": "Absorbance was measured at 518 nm, and the antioxidant activity was expressed as a percentage of radical scavenging."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Multiple volume ratios of algal extract to HAuCl4 were tested, but only the 7:3 ratio is fully described in the reagents section. The TEM diameter is reported as 10.49 nm, and the zeta potential is -18.6 mV. The SPR is at 518 nm. The paper also mentions other sizes (e.g., ~39.5 nm) but these are likely from other characterization methods (e.g., crystalline size) and not the TEM-measured particle size.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

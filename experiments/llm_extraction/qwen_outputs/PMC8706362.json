@@ -1,0 +1,231 @@
+{
+ "doi": "10.3390/ph14121295",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated method with CTAB and silver nitrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·H2O",
+     "volume_mL": null,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.0025,
+     "mass_mg": null,
+     "evidence": "0.250 mL of HAuCl4·H2O (0.010 M) and 9.5 mL of CTAB (0.10 M) was prepared."
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.006,
+     "mass_mg": null,
+     "evidence": "0.6 mL of freshly prepared ice-cold 0.010 M NaBH4 (prepared in NaOH (0.010 M)) was added"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": 100.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.95,
+     "mass_mg": null,
+     "evidence": "9.5 mL of CTAB (0.10 M) was prepared."
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": null,
+     "concentration_mM": 100.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.004,
+     "mass_mg": null,
+     "evidence": "0.04 mL of freshly prepared AgNO3 (0.10 M)"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": null,
+     "concentration_mM": 1000.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": 2.55,
+     "mass_mg": null,
+     "evidence": "addition of HCl (1.0 M) to obtain a pH of 2.55"
+    },
+    {
+     "role": "reducer",
+     "name": "hydroquinone",
+     "volume_mL": null,
+     "concentration_mM": 100.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.5,
+     "mass_mg": null,
+     "evidence": "0.50 mL of 0.10 M hydroquinone was added"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "the solution was left unstirred for 20 h at room temperature"
+   },
+   "time_min": {
+    "value": 1200,
+    "evidence": "the solution was left unstirred for 20 h at room temperature"
+   },
+   "pH": {
+    "value": 2.55,
+    "evidence": "addition of HCl (1.0 M) to obtain a pH of 2.55"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 5.96,
+     "sd": null,
+     "evidence": "TEM image shows AuNRs with an average length of 36.60 nm and width of 5.96 nm"
+    },
+    "rod_length_nm": {
+     "value": 36.6,
+     "sd": null,
+     "evidence": "TEM image shows AuNRs with an average length of 36.60 nm and width of 5.96 nm"
+    },
+    "spr_nm": {
+     "value": 850,
+     "evidence": "UV-Vis-NIR spectrum showed two unique peaks at 512 nm and 850 nm"
+    }
+   },
+   "post_synthesis_modification": "CTAB capping agent"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "modified Hummers’ method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "graphene",
+     "name": "graphite flakes",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 3010,
+     "evidence": "3.01 g of graphite flakes"
+    },
+    {
+     "role": "oxidizing agent",
+     "name": "NaNO3",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1510,
+     "evidence": "1.51 g of NaNO3"
+    },
+    {
+     "role": "acid",
+     "name": "H2SO4",
+     "volume_mL": 69,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "69 mL of ice-cold concentrated H2SO4"
+    },
+    {
+     "role": "oxidizing agent",
+     "name": "KMnO4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 10000,
+     "evidence": "KMnO4 (~10 g)"
+    },
+    {
+     "role": "reducing agent",
+     "name": "H2O2",
+     "volume_mL": 30,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "30 mL of H2O2"
+    }
+   ],
+   "temperature_C": {
+    "value": 95,
+    "evidence": "the temperature was increased to 95 °C and stirred for 30 min"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "the temperature was increased to 95 °C and stirred for 30 min"
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PVP coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "fabrication of GO@AuNRs nanocomposite",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "PVP",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 16,
+     "evidence": "PVP (16 mg) was added to GO dispersion"
+    },
+    {
+     "role": "nanoparticle",
+     "name": "AuNRs",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of AuNRs dispersion was added to the PVP-stabilized GO solution under vigorous stirring for 24 h at room temperature"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "2 mL of AuNRs dispersion was added to the PVP-stabilized GO solution under vigorous stirring for 24 h at room temperature"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "2 mL of AuNRs dispersion was added to the PVP-stabilized GO solution under vigorous stirring for 24 h at room temperature"
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PVP coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of AuNRs using a seed-mediated method with CTAB and silver nitrate. The AuNRs were then incorporated onto PVP-modified GO to form a nanocomposite. The GO was synthesized using a modified Hummers’ method and modified with PVP. The AuNRs have an average length of 36.60 nm and width of 5.96 nm. The GO@AuNRs nanocomposite was fabricated by adding PVP to GO dispersion and then adding AuNRs dispersion. The paper also mentions the toxicity of CTAB capping agent used during the synthesis of AuNRs.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

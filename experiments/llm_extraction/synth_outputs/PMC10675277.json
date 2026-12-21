@@ -1,0 +1,143 @@
+{
+ "doi": "10.3390/pharmaceutics15112571",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB/NaBH4 seed",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.5,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 mL of ice-cold NaBH4 (10 mM)"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5.0 mL of an aqueous solution of CTAB (0.1 M)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 0.48,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "CTAB (0.1 M) and HAuCl4 (0.48 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 28,
+    "evidence": "kept undisturbed at 28 °C for 30 min"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "kept undisturbed at 28 °C for 30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB/AgNO3 rod growth",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 100,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "final concentrations of 0.1 M, 0.5 mM, 0.085 mM, 0.08 M"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "final concentrations of 0.1 M, 0.5 mM, 0.085 mM, 0.08 M"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": null,
+     "concentration_mM": 0.085,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "final concentrations of 0.1 M, 0.5 mM, 0.085 mM, 0.08 M"
+    },
+    {
+     "role": "seed",
+     "name": "Au seeds solution",
+     "volume_mL": 0.1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 μL of Au seeds solution were added to the growth solution"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 180,
+    "evidence": "slowly changed to wine-red color over a period of 3 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": {
+     "value": 60,
+     "evidence": "average length of 60 nm and a width of 15 nm"
+    },
+    "rod_width_nm": {
+     "value": 15,
+     "evidence": "average length of 60 nm and a width of 15 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 14,
+     "sd": 1.8,
+     "evidence": "showed a ζ potential of 14 ± 1.8 mV"
+    },
+    "spr_nm": {
+     "value": 780,
+     "evidence": "located at around 780 nm corresponding to the LSPR"
+    }
+   },
+   "post_synthesis_modification": "thiolated pectin (SH-PEC) coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Four final concentrations listed for five reagents (CTAB, HAuCl4, AgNO3, HCl, ascorbic acid); HCl and ascorbic acid values not assigned. Growth temperature not stated. Rod size from TEM."
+}

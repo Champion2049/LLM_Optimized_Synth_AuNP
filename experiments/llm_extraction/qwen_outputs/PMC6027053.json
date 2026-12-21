@@ -1,0 +1,66 @@
+{
+ "doi": "10.3390/nano8060396",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "luteolin used as reducing and stabilizing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "incubating 20 μM luteolin in 100 mL of water containing 1 mM HAuCl4 at 40 °C for 2 h."
+    },
+    {
+     "role": "reducer",
+     "name": "luteolin",
+     "volume_mL": null,
+     "concentration_mM": 20,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "incubating 20 μM luteolin in 100 mL of water containing 1 mM HAuCl4 at 40 °C for 2 h."
+    }
+   ],
+   "temperature_C": {
+    "value": 40,
+    "evidence": "incubating 20 μM luteolin in 100 mL of water containing 1 mM HAuCl4 at 40 °C for 2 h."
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "incubating 20 μM luteolin in 100 mL of water containing 1 mM HAuCl4 at 40 °C for 2 h."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 18,
+     "sd": 1.5,
+     "evidence": "TEM analysis also revealed the significantly uniform size and spherical shape of the luteolin-capped AuNPs (Figure 1E). A histogram plot of the size distribution estimated from TEM images revealed a range from 10–24 nm (average 18 nm; Figure 1F). The size distribution was narrow (±1.5 nm)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 18,
+     "evidence": "DLS analysis revealed that the prepared AuNPs had an average size of 18 nm (Figure 1D), which exactly matched the size measured by TEM."
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 530,
+     "evidence": "Biomolecule-assisted AuNPs display a peak at 530 nm, which is the typical surface PR (SPR) band of AuNPs (Figure 1A)."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper mentions various AuNP sizes in other contexts, but only the 18 nm AuNPs synthesized using luteolin are described in detail and characterized. Other sizes are referenced in toxicity studies and are not part of the synthesis described.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

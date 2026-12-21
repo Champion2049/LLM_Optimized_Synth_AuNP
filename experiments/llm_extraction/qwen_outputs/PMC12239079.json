@@ -1,0 +1,88 @@
+{
+ "doi": "10.1021/acs.molpharmaceut.5c00288",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "not a standard synthesis method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "gold­(III) chloride trihydrate (HAuCl4·3H2O)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "OPSS-PEG-NHS",
+     "volume_mL": null,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "25-molar excess of OPSS-PEG-NHS (5 kDa) in sodium carbonate buffer (pH ∼8.90, 100 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "HS-PEG-COOH",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 15000,
+     "mass_mg": null,
+     "evidence": "15000-molar excess of HS-PEG-COOH (5 kDa)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "Synthesis was carried out overnight at room temperature."
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "Synthesis was carried out overnight at room temperature."
+   },
+   "pH": {
+    "value": 8.9,
+    "evidence": "in sodium carbonate buffer (pH ∼8.90, 100 mM)"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 30,
+     "sd": null,
+     "evidence": "HR-TEM images proved the sphericity of the nanoparticles and their size of 30 nm."
+    },
+    "hydrodynamic_nm": {
+     "value": 34.72,
+     "evidence": "The hydrodynamic diameter values increased after each stage, confirming the surface modification of AuNPs. The attachment of T-DM1 increased the size from 34.72 nm ± 0.22 to 57.75 nm ± 0.61, as shown in the table."
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "OPSS-PEG-NHS and HS-PEG-COOH coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "T-DM1",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 30,
+   "surface_chemistry": "OPSS-PEG-NHS, then T-DM1 via NHS ester, then HS-PEG-COOH",
+   "evidence": "The conjugate OPSS-PEG-NH-T-DM1 was synthesized by attaching OPSS-PEG-NHS to the amino group of the lysine in trastuzumab. This compound was then conjugated to 198AuNPs through a strong gold−thiol bond. Next, the nanoparticles were centrifuged, and additional HS-PEG-COOH was added to prevent agglomeration."
+  }
+ ],
+ "notes": "The synthesis of AuNPs is described as 'as described' but the method is detailed in the text. The drug loading is not quantified but described as a conjugation process. The '30 nm AuNPs' are confirmed by HR-TEM. The '198AuNPs' are a radioactive variant but not a separate synthesis.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

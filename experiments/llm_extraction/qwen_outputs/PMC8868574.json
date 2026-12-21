@@ -1,0 +1,74 @@
+{
+ "doi": "10.3390/bioengineering9020061",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "sodium citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 0.1 mM sodium tricitrate solution was added to a 100 mL boiling solution of 0.5 mM HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium tricitrate",
+     "volume_mL": 5,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 0.1 mM sodium tricitrate solution was added to a 100 mL boiling solution of 0.5 mM HAuCl4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "polyvinylpyrrolidone (PVP)",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of polyvinylpyrrolidone (PVP) aqueous solution (60 PVP molecules per nm2 of nanoparticle) was added to the sodium citrate nanoparticles"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "100 mL boiling solution of 0.5 mM HAuCl4"
+   },
+   "time_min": {
+    "value": 150,
+    "evidence": "the reaction was allowed to react for 30 min under continuous stirring"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": null,
+     "evidence": "TEM images and dynamic light scattering (DLS) confirmed the presence of spherical 15 nm AuNPs"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PVP coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis includes a ligand replacement step with PVP. The paper also mentions AuNP aggregate clusters appearing post ligand replacement, but these are not considered a separate synthesis. The TEM size distribution is mentioned but not quantified in the main text.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

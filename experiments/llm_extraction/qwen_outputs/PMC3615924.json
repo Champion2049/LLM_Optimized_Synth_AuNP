@@ -1,0 +1,63 @@
+{
+ "doi": "10.2147/ijn.s36670",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Biological reduction using plant extract",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": 10,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of 1 mM aqueous silver nitrate and chloroauric acid solution"
+    },
+    {
+     "role": "reducer",
+     "name": "M. umbellatum leaf extract",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5, 10, and 15 mL of the aqueous leaf extract were carefully added to 10 mL of 1 mM aqueous silver nitrate and chloroauric acid solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "kept under continuous dark conditions at 30°C"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "Thirty minutes after reaction"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": 5,
+     "evidence": "Analysis of the bioreduced chloroauric acid and silver nitrate solutions... showed that biologically synthesized gold nanoparticles... had a mean diameter of 15–20 nm after 24 hours"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 540,
+     "evidence": "Ultraviolet-visible spectra recorded at different time intervals... showed appearance of a surface plasmon resonance band at about 540 nm after two minutes of reaction"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes a green synthesis of both silver and gold nanoparticles, but only the gold nanoparticle synthesis is included here. The size distribution is given as a range (15–20 nm), and the SPR is at 540 nm. The shape is described as spherical based on TEM observations.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

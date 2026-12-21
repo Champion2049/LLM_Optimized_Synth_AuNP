@@ -1,0 +1,66 @@
+{
+ "doi": "10.1186/s12951-021-00836-1",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Biogenic synthesis using plant extract",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 4 mM HAuCl4 precursor solution was mixed with 3 mL of ASCE"
+    },
+    {
+     "role": "reducer",
+     "name": "Almond seed coat extract (ASCE)",
+     "volume_mL": 3,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 4 mM HAuCl4 precursor solution was mixed with 3 mL of ASCE"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "incubated at 90 °C for 10 min"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "incubated at 90 °C for 10 min"
+   },
+   "pH": {
+    "value": 6,
+    "evidence": "pH of the reaction mixture was measured before embarking into reaction, it was found to be 6"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10,
+     "sd": 5,
+     "evidence": "imaging the morphologies and size by TEM indicated the spherical and oval shape of AuNPs with an average size in the range of 5–15 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 530,
+     "evidence": "ASCE mediated AuNPs exhibited a strong SPR peak at 530 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis was optimized by varying parameters such as incubation time, temperature, pH, precursor concentration, and extract to precursor ratio. The optimal conditions were found to be 8 min of reaction, 90 °C, pH 6, 4 mM of HAuCl4, and 4:1 ratio of ASCE:HAuCl4. The TEM analysis showed spherical and oval shapes with an average size range of 5–15 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

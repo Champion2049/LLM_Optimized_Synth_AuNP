@@ -1,0 +1,86 @@
+{
+ "doi": "10.3762/bjnano.15.99",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "In situ synthesis using glucosamine as reductant and stabilizer",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "AuCl3",
+     "volume_mL": 13,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.0061,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "aqueous AuCl3 solution (13 mL, 0.0061–0.0554 mg·mL−1)"
+    },
+    {
+     "role": "reducer",
+     "name": "GluN",
+     "volume_mL": 12,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.6,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "aqueous solution of GluN (12.0 mL; 1.6 mg·mL−1)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium alginate",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": 7.0,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "sodium alginate aqueous solution (20 mL; 7.0 mg·mL−1)"
+    },
+    {
+     "role": "solvent",
+     "name": "distilled water",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "distilled water was used throughout the experimentation."
+    }
+   ],
+   "temperature_C": {
+    "value": 70,
+    "evidence": "heating at 70 °C for 100 min"
+   },
+   "time_min": {
+    "value": 100,
+    "evidence": "heating at 70 °C for 100 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10.0,
+     "sd": null,
+     "evidence": "revealing crystalline gold nanoparticles with an average diameter of 10.0 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -35,
+     "evidence": "Figure 3A shows that both the blank and AuNPs@GluN/Alg nanocomposites exhibit negative zeta potentials of −22 and −35 mV, respectively."
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "UV–vis spectroscopy within the range of 300 to 600 nm was employed to monitor this process."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis conditions were optimized with a Au3+ ions-to-gel ratio of 7% and heating at 70 °C for 100 min. The particle size distribution was reported as 3–27 nm with the highest frequency at 10 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

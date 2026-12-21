@@ -1,0 +1,128 @@
+{
+ "doi": "10.1038/s41598-022-17219-7",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "modified Turkevich method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_mM": 1.0,
+     "evidence": "50 mL 1 mM gold hydrochlorate"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": 5,
+     "concentration_mM": 38.8,
+     "evidence": "5 mL 38.8 mM trisodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated to boiling"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "After 10 min, heat was removed and the mixture stirred for another 20 min"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 11,
+     "evidence": "The TEM analysis also confirmed that the particle size of the GNPs ranged from 10 to 12 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 18,
+     "evidence": "By DLS, the hydrodynamic size data showed a Z-Average of 18 nm"
+    },
+    "zeta_mV": {
+     "value": -41.6,
+     "evidence": "the zeta-potential (ζ-potential) value was − 41.6 mV"
+    },
+    "spr_nm": {
+     "value": 519,
+     "evidence": "the UV–Vis spectrum showed a localized surface plasmon resonance (LSPR) band with an absorbance maximum at 519 nm"
+    }
+   },
+   "post_synthesis_modification": "SH-PEG5000-COOH coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "PEGylation of GNPs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "SH-PEG5000-COOH",
+     "volume_mL": 0.011,
+     "concentration_mM": 0.1,
+     "evidence": "11 µL 0.1 mM SH-PEG5000-COOH"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "incubated for 12 h at RT"
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "incubated for 12 h at RT"
+   },
+   "product": {
+    "shape": "sphere",
+    "hydrodynamic_nm": {
+     "value": 35,
+     "evidence": "the distribution of the hydrodynamic diameter increased to a mean of 35 nm"
+    },
+    "zeta_mV": {
+     "value": -6.8,
+     "evidence": "the ζ-potential changed from − 41.6 mV for GNP alone, covered by citrate ions, to − 6.8 mV for GNP-PEG"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "the absorbance maximum shifted to 520 nm"
+    }
+   },
+   "post_synthesis_modification": "protein G conjugation"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "protein conjugation",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "protein G",
+     "evidence": "conjugation of protein G into the GNP"
+    }
+   ],
+   "product": {
+    "shape": "sphere",
+    "hydrodynamic_nm": {
+     "value": 37,
+     "evidence": "the GNP-protein G had a bimodal distribution with a greater fraction of larger particles with a mean hydrodynamic diameter/size of 37 nm"
+    },
+    "zeta_mV": {
+     "value": -24.75,
+     "evidence": "a zeta-potential value of − 24.75 mV"
+    },
+    "spr_nm": {
+     "value": 522,
+     "evidence": "Conjugation of protein G into the GNP caused another 2 nm shift in UV–Vis absorbance maximum peak from 520 to 522 nm"
+    }
+   }
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes a multi-step functionalization process of GNPs with PEG and protein G. The synthesis of GNPs follows a modified Turkevich method. The PEGylation and protein conjugation steps are considered as separate syntheses. The sizes and zeta potentials are reported for each step. The final product is a GNP-protein G conjugate used in a biosensor application.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

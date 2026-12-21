@@ -1,0 +1,69 @@
+{
+  "doi": "10.34133/bmr.0195",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB-capped NaBH4 seed solution for rod growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 9.75, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "CTAB solution (9.75 ml, 0.1 M) was added into HAuCl4 solution (0.25 ml, 10 mM) under stirring for 5 min at room temperature"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.25, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "CTAB solution (9.75 ml, 0.1 M) was added into HAuCl4 solution (0.25 ml, 10 mM) under stirring for 5 min at room temperature"},
+        {"role": "reducer", "name": "NaBH4 (ice-cold)", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "ice-cold NaBH4 solution (0.6 ml, 10 mM) was quickly added into the mixture under vigorous stirring for 10 min"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 10, "evidence": "ice-cold NaBH4 solution (0.6 ml, 10 mM) was quickly added into the mixture under vigorous stirring for 10 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB, AgNO3, ascorbic acid growth solution with seeds",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "HAuCl4 solution (1 ml, 10 mM), CTAB solution (20 ml, 0.1 M), ascorbic acid solution (1.6 ml, 0.1 M), AgNO3 solution (0.3 ml, 10 mM), HCl solution (0.2 ml, 0.1 M), and 48 μl of seed solution"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 20, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "HAuCl4 solution (1 ml, 10 mM), CTAB solution (20 ml, 0.1 M), ascorbic acid solution (1.6 ml, 0.1 M), AgNO3 solution (0.3 ml, 10 mM), HCl solution (0.2 ml, 0.1 M), and 48 μl of seed solution"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 1.6, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "HAuCl4 solution (1 ml, 10 mM), CTAB solution (20 ml, 0.1 M), ascorbic acid solution (1.6 ml, 0.1 M), AgNO3 solution (0.3 ml, 10 mM), HCl solution (0.2 ml, 0.1 M), and 48 μl of seed solution"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.3, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "HAuCl4 solution (1 ml, 10 mM), CTAB solution (20 ml, 0.1 M), ascorbic acid solution (1.6 ml, 0.1 M), AgNO3 solution (0.3 ml, 10 mM), HCl solution (0.2 ml, 0.1 M), and 48 μl of seed solution"},
+        {"role": "pH", "name": "HCl", "volume_mL": 0.2, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "HAuCl4 solution (1 ml, 10 mM), CTAB solution (20 ml, 0.1 M), ascorbic acid solution (1.6 ml, 0.1 M), AgNO3 solution (0.3 ml, 10 mM), HCl solution (0.2 ml, 0.1 M), and 48 μl of seed solution"},
+        {"role": "seed", "name": "Au seed solution", "volume_mL": 0.048, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "HAuCl4 solution (1 ml, 10 mM), CTAB solution (20 ml, 0.1 M), ascorbic acid solution (1.6 ml, 0.1 M), AgNO3 solution (0.3 ml, 10 mM), HCl solution (0.2 ml, 0.1 M), and 48 μl of seed solution"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 720, "evidence": "Then, the whole mixture was left in the dark for 12 h"},
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 37.56, "sd": 6.75, "evidence": "the core AuNRs display a rod-like morphology with an average length of 37.56 ± 6.75 nm"},
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": {"value": 27.5, "evidence": "the zeta potential of the core AuNRs after conjugation of the thiol (SH)-T30 sequence decreases from 27.5 mV"},
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "thiolated T30 DNA shell by butanol extraction (NAF AuNRs)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Core AuNR width not given in the excerpt. The 520 nm absorption peak refers to NAF AuNRs and is not recorded."
+}

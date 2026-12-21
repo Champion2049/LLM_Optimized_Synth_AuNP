@@ -1,0 +1,67 @@
+{
+ "doi": "10.1021/acsami.6c05739",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed-mediated growth on patterned substrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.3,
+     "concentration_mM": 0.02,
+     "evidence": "Approximately 300 μL (sufficient to cover the entire substrate) of an aqueous HAuCl4 solution (0.02 mM) was drop-cast onto the PNE/PDA substrates and allowed to react for 5 min."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "evidence": "Upon exposure to NaBH4, the surface-bound gold species were rapidly reduced, leading to the formation of nanometric seeds."
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "evidence": "12 μL of a 50 mM aqueous HAuCl4 solution was added to 1 mL of 25 mM CTAB (capping ligand/surfactant) and sonicated."
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 1,
+     "concentration_mM": 100,
+     "evidence": "Subsequently, 12 μL of a 0.1 M aqueous solution of ascorbic acid was added under rapid stirring."
+    },
+    {
+     "role": "pH",
+     "name": "hydrochloric acid",
+     "concentration_mM": 20,
+     "evidence": "By adding hydrochloric acid to a final concentration of 20 mM, the particle diameter was successfully reduced from 60 ± 10 nm to 19 ± 8 nm."
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 5,
+    "evidence": "Approximately 300 μL (sufficient to cover the entire substrate) of an aqueous HAuCl4 solution (0.02 mM) was drop-cast onto the PNE/PDA substrates and allowed to react for 5 min."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 60,
+     "sd": 10,
+     "evidence": "Morphological analysis of the SEM images revealed an average diameter of the gold nanoparticles of 60 ± 10 nm."
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves a two-step seed-mediated growth process on patterned PNE/PDA substrates. The seeding step uses HAuCl4 and NaBH4, while the growth step uses CTAB, HAuCl4, and ascorbic acid. The particle size is controlled by adjusting the patch size and the concentration of Au3+ during the seeding stage. The final particle size is reported as 60 ± 10 nm, with a smaller size of 19 ± 8 nm achieved by adding HCl.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

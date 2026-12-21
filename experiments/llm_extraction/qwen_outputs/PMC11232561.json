@@ -1,0 +1,65 @@
+{
+ "doi": "10.1039/d4na00390j",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "reduction of tetrachloroauric acid (HAuCl4) with trisodium citrate (Na3Ct)",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 1.25,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Aqueous 100 mM HAuCl4 stock solution"
+    },
+    {
+     "role": "reducer",
+     "name": "Na3C6H5O7·2H2O",
+     "volume_mL": 12.5,
+     "concentration_mM": 34,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Aqueous Na3Ct (12.5 mL, 34 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "The solution is then brought to a boil in 14.5 min using a hotplate temperature of 350 °C."
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "The reaction is allowed to proceed under boiling conditions for 10 min"
+   },
+   "pH": {
+    "value": 6.0,
+    "evidence": "a pH of 6.0"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 15.2,
+     "evidence": "a mean hydrodynamic diameter of 15.2 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 517,
+     "evidence": "a sharp plasmon resonance at 517 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The core synthesis involves dewetting of Au films and is not a colloidal synthesis. The Turkevich synthesis is described in detail for satellite production. The paper also discusses core-satellite assembly but no drug loading is reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

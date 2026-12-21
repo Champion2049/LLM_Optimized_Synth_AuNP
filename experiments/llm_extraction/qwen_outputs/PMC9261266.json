@@ -1,0 +1,63 @@
+{
+ "doi": "10.1021/acs.est.2c00937",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "gold chloride heated to boiling, sodium citrate added at boiling point",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "gold(III) chloride",
+     "volume_mL": 5,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of a 1 mM solution of gold(III) chloride was heated to boiling under magnetic stirring."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 5,
+     "concentration_mM": 38800,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of a 38.8 M sodium citrate solution was added at the boiling point and the mixture was heated at reflux for 15 min."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "5 mL of a 1 mM solution of gold(III) chloride was heated to boiling under magnetic stirring."
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "the mixture was heated at reflux for 15 min."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 27.31,
+     "sd": 6.5,
+     "evidence": "The STEM image shows very homogeneous spherical nanoparticles with an average diameter of around 27.31 ± 6.5 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The concentration of the stock solution (10.7 nM) was calculated from the UV–vis band at 520 nm using the Lambert–Beer law."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis is described as following a previously described procedure, but the details are provided in the text. The AuNPs are used as a SERS substrate for graphene oxide detection, but no drug loading is mentioned.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

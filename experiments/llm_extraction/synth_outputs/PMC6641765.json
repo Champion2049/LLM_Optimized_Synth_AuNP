@@ -1,0 +1,37 @@
+{
+  "doi": "10.1021/acsomega.7b00682",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Brust-Schiffrin",
+      "route_reason": "modified Brust–Schiffrin two-phase synthesis with TOAB, alkanethiol and NaBH4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "tetraoctylammonium bromide in toluene", "volume_mL": 80, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "a toluene solution of tetraoctylammonium bromide (0.05 M, 80 mL) was added to an aqueous solution of HAuCl4·3H2O (0.03 M, 30 mL)"},
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 30, "concentration_mM": 30, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "a toluene solution of tetraoctylammonium bromide (0.05 M, 80 mL) was added to an aqueous solution of HAuCl4·3H2O (0.03 M, 30 mL)"},
+        {"role": "stabilizer", "name": "thiol (dodecanethiol or tetradecanethiol)", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.84, "mass_mg": null,
+         "evidence": "The desired thiol (0.84 mmol) was added, and the solution was stirred 2–4 h."},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 25, "concentration_mM": 400, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "a fresh aqueous solution of NaBH4 (0.4 M, 25 mL) was added dropwise at a rate of 2–3 drops/s"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 2.5, "sd": 0.4, "evidence": "determined to have an average core diameter of 2.5 nm, with standard deviation of 0.4 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Same recipe used with dodecanethiol (C12) or tetradecanethiol (C14); a single core diameter is reported for the preparation. Core size imaged by scanning transmission electron microscopy. Multi-stage stirring times (2-4 h, 2-3 h), so time_min null."
+}

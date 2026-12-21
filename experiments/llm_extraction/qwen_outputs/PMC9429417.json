@@ -1,0 +1,172 @@
+{
+ "doi": "10.1186/s12951-022-01607-2",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "ROP of BLG-NCA with n-hexylamine",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 15,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an aqueous solution containing HAuCl4 (15 ml, 1 mM) was added"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 22.5,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "freshly prepared ice-cold aqueous solution of NaBH4 (22.5 µL, 0.1 M) was added"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 15,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "CTAB (0.2 M, 1.092 g) was poured in round-bottom flask, 100 ml and dissolved in 15 ml of deionized water"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.9,
+     "concentration_mM": 4.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AgNO3 (900 µL, 4.0 mM), HCl (36 µL, 37%) and ascorbic acid (225 µL, 85.8 mM) were added respectively"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "kept overnight without stirring at constant temperature (30 °C)"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "kept overnight without stirring at constant temperature (30 °C)"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "ligand exchange with MDA"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "EDC/NHS coupling of PBLG-NH2 and Mal-PEG-COOH",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "other",
+     "name": "PBLG-NH2",
+     "volume_mL": null,
+     "concentration_mM": 0.02,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 290,
+     "evidence": "addition of 0.02 mM of PBLG (0.29 g) was performed to the prior solution"
+    },
+    {
+     "role": "other",
+     "name": "Mal-PEG-COOH",
+     "volume_mL": 5,
+     "concentration_mM": 0.02,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 100,
+     "evidence": "5 mg of Mal-PEG-COOH (5 kDa MW) was dissolved in 5 ml of dry DMF"
+    },
+    {
+     "role": "other",
+     "name": "EDC",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "EDC (PEG:EDC molar ratio of 1:8) and NHS (PEG:NHS molar ratio of 1:8) were added to the above solution"
+    },
+    {
+     "role": "other",
+     "name": "NHS",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "EDC (PEG:EDC molar ratio of 1:8) and NHS (PEG:NHS molar ratio of 1:8) were added to the above solution"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 1440,
+    "evidence": "stirred overnight"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": null,
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 1.68,
+   "particle_size_nm": 200,
+   "surface_chemistry": "PEG-PBLG",
+   "evidence": "Encapsulation efficiency (EE) and loading content (LC) of DOX in peptosomes were calculated to be 42 ± 3.6 and 1.68 ± 3.6, respectively."
+  },
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": null,
+   "metric": "encapsulation_efficiency_pct",
+   "definition_given": null,
+   "value": 42,
+   "particle_size_nm": 200,
+   "surface_chemistry": "PEG-PBLG",
+   "evidence": "Encapsulation efficiency (EE) and loading content (LC) of DOX in peptosomes were calculated to be 42 ± 3.6 and 1.68 ± 3.6, respectively."
+  },
+  {
+   "drug": "MUA-GNR",
+   "carrier_synthesis_id": null,
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 0.33,
+   "particle_size_nm": 200,
+   "surface_chemistry": "PEG-PBLG",
+   "evidence": "the amount of MUA-GNR (Au content) encapsulated in peptosomes measured by inductively coupled plasma/optical electron microscopy (ICP-OES) was 0.33 wt%."
+  }
+ ],
+ "notes": "The paper describes the synthesis of PBLG and Mal-PEG-PBLG, and the preparation of peptosomes loaded with DOX and MUA-GNR. The GNR synthesis is described in detail, but no specific size measurements are provided for the GNR. The drug loading data is reported for DOX and MUA-GNR in peptosomes.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

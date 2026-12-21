@@ -1,0 +1,66 @@
+{
+ "doi": "10.3390/nano11123181",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "sodium citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1.1,
+     "concentration_mM": 17.3,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.1 mL of 17.3-mM HAuCl4 was added to 43.6 mL of Milli-Q water"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": 0.3,
+     "concentration_mM": null,
+     "concentration_pct_wv": 7.2,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "300 μL of 72 mg/mL of trisodium citrate dihydrate was added rapidly"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "The reaction was maintained at the boiling point for 30 min"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "The reaction was maintained at the boiling point for 30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13,
+     "sd": 1,
+     "evidence": "The TEM in Figure S1 revealed a size distribution of the resulting nanoparticles of 13 ± 1 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 15,
+     "evidence": "the DLS measurements showed that the particles have an average diameter of 15 ± 6 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 518,
+     "evidence": "exhibited a maximum absorption at 518 nm"
+    }
+   },
+   "post_synthesis_modification": "NTA and TOEG3-mixed SAM"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The post-synthesis modification involves ligand exchange with NTA and TOEG3. The functionalization was confirmed by DLS, UV-Vis, and gel electrophoresis. The hydrodynamic diameter increased after functionalization. The paper also mentions agglutination of AuNPs upon binding to Trastuzumab, but this is not a drug loading process.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

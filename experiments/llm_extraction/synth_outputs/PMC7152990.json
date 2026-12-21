@@ -1,0 +1,69 @@
+{
+  "doi": "10.3390/nano10030444",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/NaBH4 seed solution for Au nanorod growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 0.01, "concentration_mM": 125, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "the 10 μL of HAuCl4·3H2O (0.125 M) was mixed with 4.7 mL of 0.1 M CTAB"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 4.7, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "the 10 μL of HAuCl4·3H2O (0.125 M) was mixed with 4.7 mL of 0.1 M CTAB"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.3, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.3 mL of fresh-prepared ice-cold aqueous NaBH4 solution (0.01 M) was rapidly injected into the mixture"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "Fresh seed solution was incubated in a water bath at 30 °C at about 3 h"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/AgNO3/ascorbic acid growth solution seeded with S1",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 0.4, "concentration_mM": 125, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "growth solution was prepared by adding 0.4 mL of 0.125 M HAuCl4·3H2O, 0.1 mL of 1 M HCl, and 0.12 mL of AgNO3 into 100 mL of 0.1 M CTAB solution"},
+        {"role": "pH", "name": "HCl", "volume_mL": 0.1, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "growth solution was prepared by adding 0.4 mL of 0.125 M HAuCl4·3H2O, 0.1 mL of 1 M HCl, and 0.12 mL of AgNO3 into 100 mL of 0.1 M CTAB solution"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.12, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "growth solution was prepared by adding 0.4 mL of 0.125 M HAuCl4·3H2O, 0.1 mL of 1 M HCl, and 0.12 mL of AgNO3 into 100 mL of 0.1 M CTAB solution"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 100, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "growth solution was prepared by adding 0.4 mL of 0.125 M HAuCl4·3H2O, 0.1 mL of 1 M HCl, and 0.12 mL of AgNO3 into 100 mL of 0.1 M CTAB solution"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.8, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Next, 0.8 mL of 0.1 M AA was added"},
+        {"role": "seed", "name": "seed solution (S1)", "volume_mL": 0.24, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Lastly, 0.24 mL of seed solution was rapidly injected into the growth solution"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "the resultant solution was left undisturbed in a 30 ℃ water bath overnight"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 74, "sd": 2, "evidence": "with the length of 74 ± 2 nm and the diameter of 35 ± 2 nm"},
+        "rod_width_nm": {"value": 35, "sd": 2, "evidence": "with the length of 74 ± 2 nm and the diameter of 35 ± 2 nm"},
+        "hydrodynamic_nm": null,
+        "zeta_mV": {"value": 35.3, "evidence": "a clear decrease of the zeta-potential from +35.3 mV to +21.2 mV after the modification of cysteamine"},
+        "spr_nm": {"value": 744, "evidence": "Au NRs (λLSPR of 744 nm)"}
+      },
+      "post_synthesis_modification": "cysteamine amination, EDC/NHS coupling of CdSeTe quantum dots, then aptamer or antibody attachment via glutaraldehyde"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Rod length/diameter (74 ± 2 nm, 35 ± 2 nm) are reported from TEM of the Au NR-QD assemblies, assumed here to be the rod dimensions. Zeta +35.3 mV is the CTAB rod before cysteamine modification. Growth time stated only as stirring 5 min then 'overnight' at 30 C. AgNO3 concentration not given."
+}

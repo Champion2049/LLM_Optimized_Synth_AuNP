@@ -1,0 +1,111 @@
+{
+ "doi": "10.1186/s11671-023-03826-4",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "uses trisodium citrate as reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "chitosan",
+     "volume_mL": 1,
+     "concentration_pct_wv": 1,
+     "evidence": "1% (w/v) chitosan solution was prepared using 1% acetic acid (v/v) at room temperature."
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4.3H2O",
+     "volume_mL": 1,
+     "concentration_mM": 20,
+     "evidence": "1 mL of 20 mM HAuCl4.3H2O."
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 2.5,
+     "concentration_mM": 56,
+     "evidence": "2.5 mL of tri sodium citrate (TSC) solution (56 mM) was added"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "heated until boiling"
+   },
+   "time_min": {
+    "value": 7,
+    "evidence": "After 7 min, the color of the solution turned ruby red"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10.15,
+     "sd": 3.5,
+     "evidence": "The particle size of CHI-AuNP-TSC ranges from 6 to 25 nm, with the highest particle count for a diameter of 10–13 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 537,
+     "evidence": "The maximum absorption peak of the CHI-AuNP-TSC (Fig. 7a) emerged at 537 nm due to the localized surface plasmon resonance of AuNPs."
+    }
+   },
+   "post_synthesis_modification": "chitosan coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "uses chitosan as stabilizer and boiling",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "chitosan",
+     "volume_mL": 1,
+     "concentration_pct_wv": 1,
+     "evidence": "1% chitosan was prepared in 1% acetic acid."
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4.3H2O",
+     "volume_mL": 1,
+     "concentration_mM": 20,
+     "evidence": "1 mL of 20 mM HAuCl4.3H2O."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "boiled under constant stirring"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "After boiling for 15 min, the color of the solution changed from yellow to ruby red."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20.5,
+     "sd": 14.5,
+     "evidence": "The particle size distribution ranges from 10 to 60 nm, with the highest particle count for the diameter of 21–30 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 500,
+     "evidence": "The CHI-AuNP in Fig. 7b shows an absorption spectrum with a plateau that starts at a wavelength of 500 nm and continues to a higher wavelength."
+    }
+   },
+   "post_synthesis_modification": "chitosan coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Two syntheses were extracted: CHI-AuNP-TSC and CHI-AuNP. The particle sizes were derived from TEM and SEM data. The SPR values were taken from the absorption peaks. The route for S1 was assigned as Citrate-NaBH4 due to the use of trisodium citrate as a reducing agent. The route for S2 was assigned as Turkevich due to the use of chitosan as a stabilizer and boiling.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

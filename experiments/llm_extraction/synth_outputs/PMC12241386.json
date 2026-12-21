@@ -1,0 +1,27 @@
+{
+  "doi": "10.1016/j.mtbio.2025.102001",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other",
+      "route_reason": "in situ ascorbic acid reduction of HAuCl4 on Bi2S3 support under hydrothermal conditions",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "chloroauric acid", "volume_mL": 6, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 0.98, "evidence": "6 mL of aqueous solution containing 0.98 mg of chloroauric acid and 40 mg of AOT cellulose"},
+        {"role": "stabilizer", "name": "AOT cellulose", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 40, "evidence": "6 mL of aqueous solution containing 0.98 mg of chloroauric acid and 40 mg of AOT cellulose"},
+        {"role": "reducer", "name": "L-ascorbic acid", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 200, "evidence": "0.2 g of L-ascorbic acid was added"},
+        {"role": "other", "name": "Bi2S3 support", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 20, "evidence": "20 mg of Bi2S3 was dispersed in a mixed solution of 27 ml of ethanol and 9 ml of water"}
+      ],
+      "temperature_C": {"value": 80, "evidence": "12 h hydrothermal reaction at a temperature of 80 °C"},
+      "time_min": {"value": 720, "evidence": "subjected to a 12 h hydrothermal reaction at a temperature of 80 °C"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 10, "evidence": "which showed that the diameter of Au is approximately 10 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": "Heated 80 C for 3 h in tube furnace; LA-PEG (5k) surface modification to give Au@Bi2S3-PEG"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Au nanoparticles grown in situ on pea-like Bi2S3 (hydrothermally made from bismuth nitrate and thioacetamide, not gold). Time and temperature are for the Au growth hydrothermal step; there was also 12 h stirring after ascorbic acid addition."
+}

@@ -1,0 +1,73 @@
+{
+ "doi": "10.3390/bios11110465",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Hydrothermal method with ZnO and HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 10−3 mol/L HAuCl4 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of 1% trisodium citrate"
+    },
+    {
+     "role": "solvent",
+     "name": "ultrapure water",
+     "volume_mL": 25,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "prepared ZnO of about 0.015 g was dissolved in 25 mL ultrapure water"
+    }
+   ],
+   "temperature_C": {
+    "value": 120,
+    "evidence": "The reaction temperature and time were set at 120 °C and 20 h, respectively."
+   },
+   "time_min": {
+    "value": 1200,
+    "evidence": "The reaction temperature and time were set at 120 °C and 20 h, respectively."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": null,
+     "evidence": "the diameters of AuNPs are estimated at about 71.5, 43 and 15 nm, respectively."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "the surface plasmon resonance bands from AuNPs are clearly visible in the region from 500 to 600 nm."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of ZnO/Au involves a hydrothermal method for ZnO and a subsequent reduction of HAuCl4 with trisodium citrate. The AuNPs are characterized with TEM diameters of 15 nm, 43 nm, and 71.5 nm depending on the volume of trisodium citrate used. The SPR band is in the 500–600 nm range. The paper does not describe a separate synthesis for the ZnO, only its preparation.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

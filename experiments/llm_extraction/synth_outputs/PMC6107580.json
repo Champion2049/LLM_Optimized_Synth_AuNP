@@ -1,0 +1,33 @@
+{
+  "doi": "10.1038/s41467-018-05906-x",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich",
+      "route_reason": "boiling HAuCl4 reduced with trisodium citrate, then capped with MUA",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 2, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "1% HAuCl4·3H2O (2 mL) was diluted to 200 mL"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 5, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "1% trisodium citrate (5 mL) was added quickly"},
+        {"role": "stabilizer", "name": "11-mercaptoundecanoic acid", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "11-MUA to a final concentration of 0.1 mg/mL"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "heated under reflux until boiling"},
+      "time_min": {"value": 10, "evidence": "After boiling for 10 min"},
+      "pH": {"value": 11, "evidence": "The pH of the solution was then adjusted to 11"},
+      "product": {"shape": "sphere",
+        "tem_diameter_nm": {"value": 15, "sd": null, "evidence": "typical spherical morphology with a diameter of 15 nm"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 19.3, "evidence": "with a hydrodynamic diameter of 19.3 ± 1.2 nm"},
+        "zeta_mV": {"value": -35.7, "evidence": "a negative surface charge of -35.7 ± 1.7 mV"},
+        "spr_nm": {"value": 520, "evidence": "surface plasmon resonance peak at 520 nm"}},
+      "post_synthesis_modification": "MUA capping; coated with mPEG-d-PEI (Au@PP), loaded with ATRA and siRNA"
+    }
+  ],
+  "drug_loading": [
+    {"drug": "all-trans retinoic acid (ATRA)", "carrier_synthesis_id": "S1", "metric": "encapsulation_efficiency_pct",
+     "definition_given": "Loading efficiency (%) = (amount of ATRA in the nanoparticles/feeding amount of ATRA) × 100.",
+     "value": 65.9, "particle_size_nm": 47.7,
+     "surface_chemistry": "AuNP-MUA coated with mPEG-d-PEI (Au@PP), ATRA by electrostatic interaction at ATRA/Au weight ratio 0.5",
+     "evidence": "good dispersity (PDI = 0.25) and high encapsulation efficiency (65.9 ± 4.2%)"}
+  ],
+  "notes": "Particle size 47.7 nm is hydrodynamic (Au@PP/RA). Polymer synthesis (mPEG-CHO, mPEG-d-PEI) is not gold synthesis and omitted."
+}

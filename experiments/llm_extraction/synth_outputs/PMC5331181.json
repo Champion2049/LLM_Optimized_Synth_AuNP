@@ -1,0 +1,37 @@
+{
+  "doi": "10.3762/bjnano.8.39",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/NaBH4 seeds",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "mixing HAuCl4 (5 mL, 0.5 mM) with (5 mL, 0.2 M) CTAB for 1 min"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "mixing HAuCl4 (5 mL, 0.5 mM) with (5 mL, 0.2 M) CTAB for 1 min"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "(0.6 mL, 10 mM) fresh, ice-cold sodium borohydride"}
+      ],
+      "temperature_C": {"value": 25, "evidence": "incubated at 25–27 °C for at least 2 h"},
+      "time_min": {"value": 120, "evidence": "incubated at 25–27 °C for at least 2 h"},
+      "pH": null,
+      "product": {"shape": "sphere", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "seed added to growth media, rod growth overnight",
+      "uses_seed_from": "S1",
+      "reagents": [],
+      "temperature_C": {"value": 27, "evidence": "kept at 27 °C overnight to complete rod growth"},
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": {"value": 728, "evidence": "the longitudinal SPR peak wavelengths were 728 nm and 930 nm, respectively"}},
+      "post_synthesis_modification": "thiolated anti-IgG antibody functionalization (ligand exchange of CTAB)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Growth media composition not given. Two GNR sizes (AR 3.5, LSPR 728 nm; AR 5.0, 930 nm); only the first recorded as S2. Seed size 5–10 nm stated without TEM attribution. Longer-wavelength GNRs used CTAB/NaOL, not described."
+}

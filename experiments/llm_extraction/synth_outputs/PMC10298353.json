@@ -1,0 +1,50 @@
+{
+  "doi": "10.3390/ijms241210032",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other", "route_reason": "NaBH4 reduction of HAuCl4 in presence of TADOTAGA chelator ligand (ID10)", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 20, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.122, "mass_mg": 50, "evidence": "50 mg (1.22 × 10–4 mol) of HAuCl4•3H2O dissolved in 20 mL of methanol"},
+        {"role": "stabilizer", "name": "TADOTAGA", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.122, "mass_mg": 94, "evidence": "94, 115, or 153 mg (1.22 × 10–4 mol) of TADOTAGA, TAPEG4DOTAGA, or TAPEG11DOTAGA, respectively, in 10 mL of water"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 3, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 48, "evidence": "48 mg of NaBH4 dissolved in 3 mL of water was added to the mixture under vigorous stirring"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 60, "evidence": "The stirring was maintained for 1 h."},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Other", "route_reason": "NaBH4 reduction of HAuCl4 in presence of TAPEG4DOTAGA ligand (ID11)", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 20, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.122, "mass_mg": 50, "evidence": "50 mg (1.22 × 10–4 mol) of HAuCl4•3H2O dissolved in 20 mL of methanol"},
+        {"role": "stabilizer", "name": "TAPEG4DOTAGA", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.122, "mass_mg": 115, "evidence": "94, 115, or 153 mg (1.22 × 10–4 mol) of TADOTAGA, TAPEG4DOTAGA, or TAPEG11DOTAGA, respectively, in 10 mL of water"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 3, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 48, "evidence": "48 mg of NaBH4 dissolved in 3 mL of water was added to the mixture under vigorous stirring"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 60, "evidence": "The stirring was maintained for 1 h."},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3", "source": "described", "route": "Other", "route_reason": "NaBH4 reduction of HAuCl4 in presence of TAPEG11DOTAGA ligand (ID12)", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 20, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.122, "mass_mg": 50, "evidence": "50 mg (1.22 × 10–4 mol) of HAuCl4•3H2O dissolved in 20 mL of methanol"},
+        {"role": "stabilizer", "name": "TAPEG11DOTAGA", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.122, "mass_mg": 153, "evidence": "94, 115, or 153 mg (1.22 × 10–4 mol) of TADOTAGA, TAPEG4DOTAGA, or TAPEG11DOTAGA, respectively, in 10 mL of water"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 3, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 48, "evidence": "48 mg of NaBH4 dissolved in 3 mL of water was added to the mixture under vigorous stirring"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 60, "evidence": "The stirring was maintained for 1 h."},
+      "pH": null,
+      "product": {
+        "shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 8.3, "evidence": "but larger diameters for ID12 (8.3 ± 1.7 nm) (Table A1)"},
+        "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Three samples (ID10, ID11, ID12) differ in ligand; reaction at room temperature. Core size stated only as a 2-3 nm range for all; ID10/ID11 hydrodynamic sizes ambiguous in text, omitted."
+}

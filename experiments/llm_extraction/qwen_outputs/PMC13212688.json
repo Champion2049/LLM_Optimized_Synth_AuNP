@@ -1,0 +1,168 @@
+{
+ "doi": "10.1038/s41467-026-70456-6",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction followed by CTAB modification",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "gold(III) chloride trihydrate",
+     "volume_mL": 300,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an aqueous solution of gold(III) chloride trihydrate (0.25 mM, 300 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 6.0,
+     "concentration_mM": 40,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an aqueous solution of trisodium citrate (40 mM, 6.0 mL)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 2.0,
+     "concentration_mM": 20,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an aqueous solution of CTAB (20 mM, 2.0 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "an aqueous solution of gold(III) chloride trihydrate (0.25 mM, 300 mL) was heated to 90 °C"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "After 10 min of reaction"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 17,
+     "sd": null,
+     "evidence": "AuNPs (diameter: ~17 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 52,
+     "evidence": "zeta potentials were measured to be +52 mV for AuNPs"
+    },
+    "spr_nm": {
+     "value": 525,
+     "evidence": "an aqueous dispersion of AuNPs alone displayed a plasmonic absorption peak at 525 nm"
+    }
+   },
+   "post_synthesis_modification": "CTAB coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth in CTAB solution",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "gold(III) chloride trihydrate",
+     "volume_mL": 10,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an aqueous solution of gold(III) chloride trihydrate (0.25 mM) and CTAB (100 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "volume_mL": 1.0,
+     "concentration_mM": 6.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an aqueous solution of sodium borohydride (6.0 mM, 1.0 mL)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 250,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "9.0 g of CTAB and 1.1 g of sodium 3-methylsalicylate were dissolved in 250 mL of hot water"
+    },
+    {
+     "role": "shape_director",
+     "name": "silver(I) nitrate",
+     "volume_mL": 6.0,
+     "concentration_mM": 4.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an aqueous solution of silver(I) nitrate (4.0 mM, 6.0 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 1.0,
+     "concentration_mM": 64,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an aqueous solution of ascorbic acid (64 mM, 1.0 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "the mixture was left undisturbed at 30 °C for at least 12 h"
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "the mixture was left undisturbed at 30 °C for at least 12 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "rod_length_nm": {
+     "value": 38,
+     "sd": null,
+     "evidence": "AuNRs (short axis: ~21 nm, long axis: ~38 nm)"
+    },
+    "rod_width_nm": {
+     "value": 21,
+     "sd": null,
+     "evidence": "AuNRs (short axis: ~21 nm, long axis: ~38 nm)"
+    },
+    "tem_diameter_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 55,
+     "evidence": "zeta potentials were measured to be +55 mV for AuNRs"
+    },
+    "spr_nm": {
+     "value": 615,
+     "evidence": "plasmonic absorption peaks: 520 and 615 nm"
+    }
+   },
+   "post_synthesis_modification": "CTAB coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of AuNPs and AuNRs for use in hybrid nanosheets. The AuNPs and AuNRs are then electrostatically attached to TiNSs to form hybrid nanosheets. The AuNPs and AuNRs are positively charged due to CTAB modification. The TiNSs are negatively charged. The synthesis of AuNPs and AuNRs is described in detail, but the hybrid nanosheet synthesis is a separate process and not a gold nanoparticle synthesis per se.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

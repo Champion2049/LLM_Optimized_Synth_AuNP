@@ -1,0 +1,71 @@
+{
+ "doi": "10.1038/s41598-023-41567-7",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "not a standard synthesis method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 100,
+     "concentration_mM": 1000.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 µL of 1 molar solution of HAuCl4·3H2O"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "cultivation in Sabouraud Dextrose Broth (SDB, Sigma Aldrich, Prague, Czech Republic) at 30 °C and 150 rpm for 4 days"
+   },
+   "time_min": {
+    "value": 5760,
+    "evidence": "after cultivation in Sabouraud Dextrose Broth (SDB, Sigma Aldrich, Prague, Czech Republic) at 30 °C and 150 rpm for 4 days"
+   },
+   "pH": {
+    "value": 7,
+    "evidence": "its pH was adjusted to 7"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 25,
+     "sd": null,
+     "evidence": "the average size of the AuNP was 25 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 39,
+     "evidence": "the zetasizer/DLS showed 39 nm particles"
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 533,
+     "evidence": "the maximum absorption peak of the AuNP was at 533 nm"
+    }
+   },
+   "post_synthesis_modification": "conjugation with ssRNA"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "antimiR-135b",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": 10,
+   "particle_size_nm": 39,
+   "surface_chemistry": "PEI conjugation",
+   "evidence": "20 µL of antimiR (100 µmol) was mixed with the AuNP-PEI and incubated overnight"
+  }
+ ],
+ "notes": "The synthesis of AuNP is described as being prepared in Sabouraud Dextrose Broth with HAuCl4·3H2O. The particle size measured by TEM is 25 nm, while the hydrodynamic size measured by DLS is 39 nm. The SPR peak is at 533 nm. The drug loading of antimiR-135b is described as 10 µmol.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

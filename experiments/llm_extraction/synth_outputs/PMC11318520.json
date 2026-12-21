@@ -1,0 +1,20 @@
+{"doi":"10.1039/d4ra04893h","syntheses":[
+{"id":"S1","source":"described","route":"Turkevich","route_reason":"Frens citrate reduction of boiling HAuCl4","uses_seed_from":null,
+"reagents":[
+{"role":"gold","name":"HAuCl4","volume_mL":100,"concentration_mM":null,"concentration_pct_wv":0.01,"amount_mmol":null,"mass_mg":null,"evidence":"100 mL 0.01 wt% HAuCl4 aqueous solution was heated to boiling conditions"},
+{"role":"reducer","name":"Na3C6H5O7","volume_mL":2,"concentration_mM":null,"concentration_pct_wv":1,"amount_mmol":null,"mass_mg":null,"evidence":"2 mL 1 wt% of Na3C6H5O7 aqueous solution was added immediately"}],
+"temperature_C":{"value":null,"boiling_or_reflux":true,"evidence":"100 mL 0.01 wt% HAuCl4 aqueous solution was heated to boiling conditions"},"time_min":null,"pH":null,
+"product":{"shape":null,"tem_diameter_nm":{"value":13,"evidence":"The obtained AuNPs with an average diameter of 13 nm served as Au seeds"},"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":null},
+{"id":"S2","source":"described","route":"Seed-Mediated (spheres)","route_reason":"seed growth with PVP, citrate and hydroxylamine","uses_seed_from":"S1",
+"reagents":[
+{"role":"seed","name":"Au seeds (13 nm)","volume_mL":25,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"25 mL Au NP seed (13 nm) solution"},
+{"role":"stabilizer","name":"PVP","volume_mL":1,"concentration_mM":null,"concentration_pct_wv":1,"amount_mmol":null,"mass_mg":null,"evidence":"1 mL 1 wt% polyvinylpyrrolidone (PVP) solution"},
+{"role":"stabilizer","name":"Na3C6H5O7","volume_mL":1,"concentration_mM":null,"concentration_pct_wv":1,"amount_mmol":null,"mass_mg":null,"evidence":"1 mL 1 wt% Na3C6H5O7"},
+{"role":"reducer","name":"NH2OH-HCl","volume_mL":25,"concentration_mM":25,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"25 mL NH2OH–HCl (25 mM) solution"},
+{"role":"gold","name":"HAuCl4","volume_mL":25,"concentration_mM":null,"concentration_pct_wv":0.1,"amount_mmol":null,"mass_mg":null,"evidence":"25 mL of HAuCl4 (0.1 wt%) solution was added to the above solution drop by drop within 25 min"}],
+"temperature_C":{"value":25,"evidence":"combined at room temperature (25 °C)"},"time_min":null,"pH":null,
+"product":{"shape":null,"tem_diameter_nm":{"value":36,"sd":11,"evidence":"mean and median diameters of the Au nanoparticles are 36 nm and 34 nm, respectively (excluding large clusters) (Fig. 1b), while the standard deviation is 11 nm"},"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":null}],
+"drug_loading":[],
+"notes":"Text is inconsistent: seeds called 15 nm and 13 nm; product called 25 nm and 35 nm in the recipe; HRTEM gives mean 36 nm. Heating time of seeds (10 min then 20 min more) and S2 times (25 min addition, 20 min stirring) are staged, so time_min is null."}

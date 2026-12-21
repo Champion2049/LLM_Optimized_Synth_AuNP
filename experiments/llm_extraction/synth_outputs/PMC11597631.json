@@ -1,0 +1,75 @@
+{
+  "doi": "10.3390/ph17111453",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "HAuCl4 refluxed and reduced with sodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "An aqueous solution of HAuCl4 was brought to reflux"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": null, "concentration_mM": 38.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "an aqueous solution of sodium citrate (38.8 mM) heated between 50 and 60 °C was added"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "An aqueous solution of HAuCl4 was brought to reflux"},
+      "time_min": {"value": 30, "evidence": "The system was refluxed in a round-bottom flask for 30 min until a dark red solution was obtained."},
+      "pH": {"value": 7, "evidence": "the pH was adjusted to 7–8 using a diluted NaOH solution"},
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 16, "sd": null, "evidence": "revealing an average diameter of approximately 16 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 27, "evidence": "the hydrodynamic diameter measurement yielded a value of 27 ± 1.2 nm"},
+        "zeta_mV": {"value": -48, "evidence": "the observed Zeta potential was −48 ± 3mV"},
+        "spr_nm": {"value": 532, "evidence": "plasmon resonance peak of AuNSs at 532 nm"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/NaBH4 seed solution for gold nanorods",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.085, "concentration_mM": 29.4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "85 µL of a solution of HAuCl4 (29.4 mM)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 4.915, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "4.915 mL of Cetyl Trimethyl Ammonium Bromide (CTAB)"},
+        {"role": "reducer", "name": "NaBH4/NaOH", "volume_mL": 0.3, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "300 µL of a cold solution of NaBH4/NaOH (10 mM/0.01 M)"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 30, "evidence": "was added to reduce the gold and was left stirring for 30 min"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB growth solution with AgNO3, hydroquinone and seed",
+      "uses_seed_from": "S2",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.17, "concentration_mM": 29.4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "170 µL of HAuCl4 gold solution (29.4 mM)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 9.83, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "9.83 mL of CTAB (0.1 M)"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 1, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of AgNO3 (10 mM) was added to the mixture"},
+        {"role": "reducer", "name": "hydroquinone", "volume_mL": 0.5, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "500 µL of hydroquinone (100 mM) was added"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.16, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "160 µL of the seed was mixed with the growth solution"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": {"value": 32, "evidence": "the Z potential exhibited a value of 32 ± 0.3 mV"},
+        "spr_nm": {"value": 1064, "evidence": "the first one at 1064 nm, attributed to the longitudinal plasmon"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Nanorod STEM 'average diameter of approximately 71 nm' is ambiguous (length vs width) so not recorded; DLS gave transversal 10 and longitudinal 60 nm but paper says electron microscopy values were used. Rods left overnight (no minutes). HAuCl4 concentration for spheres not given. Niclosamide loading is in printed matrices, not in AuNPs."
+}

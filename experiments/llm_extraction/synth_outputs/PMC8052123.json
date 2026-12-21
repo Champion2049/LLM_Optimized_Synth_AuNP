@@ -1,0 +1,240 @@
+{
+ "doi": "10.2147/ijn.s299515",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB/NaBH4 seed for rod growth",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·4H2O",
+     "volume_mL": 0.1,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Freshly prepared 0.1 mL HAuCl4·4H2O (0.25 mM) solution was added to 10 mL CTAB (10 mM) aqueous solution."
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 10,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Freshly prepared 0.1 mL HAuCl4·4H2O (0.25 mM) solution was added to 10 mL CTAB (10 mM) aqueous solution."
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The newly configured NaBH4 was added to the above mixture with agitation for 2 min"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed growth in CTAB with AgNO3 and ascorbic acid",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 1,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL AgNO3 aqueous solution (10 mM)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL HAuCl4 aqueous solution (1 wt%)"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": 0.8,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.8 mL HCl aqueous solution (1 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "l-ascorbic acid",
+     "volume_mL": 0.55,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.55 mL l-AA aqueous solution (0.1M)"
+    },
+    {
+     "role": "seed",
+     "name": "seed solution",
+     "volume_mL": 0.18,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "After 1 min, 180 μL seeds were added"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "incubated overnight in a 25 °C water bath"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": {
+     "value": 86.68,
+     "sd": 9.24,
+     "evidence": "86.68±9.24 (94.62±6.63), 76.78±6.28 (77.18±7.84), and 52.45±4.15 (53.77±5.04) nm for CTAB-NRI"
+    },
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 62.3,
+     "evidence": "62.3 mV for CTAB-NRI"
+    },
+    "spr_nm": {
+     "value": 1176,
+     "evidence": "absorption peaks were located at 1176 nm, 973 nm, and 784 nm"
+    }
+   },
+   "post_synthesis_modification": "PSS replacement then sodium citrate coating (Cit-NRI)"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "end-selective oxidative etching of CTAB-NRI with HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.07,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The amount of HAuCl4 during the preparation of CTAB-NRII and CTAB-NRIII was 70 and 140 μL, respectively."
+    }
+   ],
+   "temperature_C": {
+    "value": 60,
+    "evidence": "15 mL GNRs solution with an optical density (OD) = 2 at 60 °C for 15 min"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "15 mL GNRs solution with an optical density (OD) = 2 at 60 °C for 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": {
+     "value": 76.78,
+     "sd": 6.28,
+     "evidence": "86.68±9.24 (94.62±6.63), 76.78±6.28 (77.18±7.84), and 52.45±4.15 (53.77±5.04) nm for CTAB-NRI"
+    },
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 40.2,
+     "evidence": "40.2 mV, for CTAB-NRII"
+    },
+    "spr_nm": {
+     "value": 973,
+     "evidence": "absorption peaks were located at 1176 nm, 973 nm, and 784 nm"
+    }
+   },
+   "post_synthesis_modification": "PSS replacement then sodium citrate coating (Cit-NRII)"
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "end-selective oxidative etching of CTAB-NRI with HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.14,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The amount of HAuCl4 during the preparation of CTAB-NRII and CTAB-NRIII was 70 and 140 μL, respectively."
+    }
+   ],
+   "temperature_C": {
+    "value": 60,
+    "evidence": "15 mL GNRs solution with an optical density (OD) = 2 at 60 °C for 15 min"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "15 mL GNRs solution with an optical density (OD) = 2 at 60 °C for 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": {
+     "value": 52.45,
+     "sd": 4.15,
+     "evidence": "86.68±9.24 (94.62±6.63), 76.78±6.28 (77.18±7.84), and 52.45±4.15 (53.77±5.04) nm for CTAB-NRI"
+    },
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 33.9,
+     "evidence": "33.9 mV for CTAB-NRIII"
+    },
+    "spr_nm": {
+     "value": 784,
+     "evidence": "absorption peaks were located at 1176 nm, 973 nm, and 784 nm"
+    }
+   },
+   "post_synthesis_modification": "PSS replacement then sodium citrate coating (Cit-NRIII)"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "TEM sizes reported as 'sizes' (86.68, 76.78, 52.45 nm), taken as rod length since width was said to be unchanged; stored in rod_length_nm. Etching HAuCl4 volumes 70 and 140 uL are per batch of 15 mL rods. Citrate-coated rods are post-synthesis modifications."
+}

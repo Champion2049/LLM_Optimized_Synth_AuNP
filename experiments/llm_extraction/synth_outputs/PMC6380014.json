@@ -1,0 +1,35 @@
+{
+  "doi": "10.1186/s12951-019-0462-6",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "HAuCl4 reduced by cold NaBH4 inside a PEI-based dendrimer template",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 80, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "HAuCl4 solution (0.01 M, 80 mL) was reacted with the PEI.NH2-HPAO-FI-(PEG-CTX)-mPEG (768.5 mg, 20 mL)"},
+        {"role": "stabilizer", "name": "PEI.NH2-HPAO-FI-(PEG-CTX)-mPEG", "volume_mL": 20, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 768.5,
+         "evidence": "HAuCl4 solution (0.01 M, 80 mL) was reacted with the PEI.NH2-HPAO-FI-(PEG-CTX)-mPEG (768.5 mg, 20 mL)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 9.1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "After the addition of cold NaBH4 solution (10.0 mg/mL, 9.1 mL) over 2 h"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 4.4, "sd": 1.3, "evidence": "The Au core size of the Au PENPs-CTX observed by TEM was 4.4 ± 1.3 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 151.0, "evidence": "the Au PENPs-CTX and Au PENPs had a hydrodynamic diameter of 151.0 ± 25.4 and 147.1 ± 9.0 nm"},
+        "zeta_mV": {"value": 5.09, "evidence": "The zeta potentials of the Au PENPs-CTX and Au PENPs were calculated to be 5.09 ± 0.05 and 11.67 ± 0.23 mV"},
+        "spr_nm": {"value": 540, "evidence": "an apparent absorption feature is present at 540 nm due to the particle-induced light scattering effect"}
+      },
+      "post_synthesis_modification": "acetylation with Ac2O/TEA, then 131I labeling via HPAO"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Reagent mixing for 0.5 h before NaBH4, NaBH4 added over 2 h then 24 h acetylation, so time_min left null. Molar ratio Au:PEI = 200:1. Au PENPs without CTX made by the same method (no separate sizes). Shape from 'spherical shape' of Au PENPs-CTX."
+}

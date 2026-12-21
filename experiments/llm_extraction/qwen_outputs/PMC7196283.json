@@ -1,0 +1,76 @@
+{
+ "doi": "10.7150/thno.45017",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "modified citrate-tannic acid method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL HAuCl4 (25 mM) solution was added"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 5,
+     "concentration_mM": 66,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL sodium citrate solution (66 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "tannic acid",
+     "volume_mL": 0.1,
+     "concentration_mM": 2.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.1 mL tannic acid solution (2.5 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 70,
+    "evidence": "heated to 70 oC"
+   },
+   "time_min": {
+    "value": 9,
+    "evidence": "kept at 70 oC for about 9 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 3.5,
+     "sd": null,
+     "evidence": "average diameters of 3.5 nm in dry state"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 3.9,
+     "evidence": "3.9 nm in aqueous solution"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 505,
+     "evidence": "peaking around 505 nm"
+    }
+   },
+   "post_synthesis_modification": "peptide coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis is based on a previously reported method with slight modification. The post-synthesis modification involves ligand exchange with peptides. The hydrodynamic diameter increased to 4.9 nm after peptide coating. The zeta potential became more neutral after modification. The Au@Tat-R-EK NPs showed slight changes in LSPR and zeta potential after treatment with cathepsin B, but no significant change in hydrodynamic diameter.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,241 @@
+{
+ "doi": "10.3390/ijms232314877",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "sodium citrate gold reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 500,
+     "concentration_mM": 0.24,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "500 mL of a chloroauric acid (HAuCl4) solution 0.24 mM"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 50,
+     "concentration_mM": 40,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 mL of a warm (~60 °C) solution of sodium citrate, 40 mM"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "brought to a vigorous boil for 5–10 min"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "stirring for 15–20 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 25.86,
+     "sd": 3.5,
+     "evidence": "mean of 25.86 ± 3.50 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 28.91,
+     "evidence": "hydrodynamic radius of 28.91 ± 0.43 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 524.95,
+     "evidence": "single maximum extinction peak at 524.95 ± 0.04 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "pH reduction method",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "citrate buffer",
+     "volume_mL": 0.138,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "138 µL of citrate buffer, 10 mM, pH 3"
+    },
+    {
+     "role": "other",
+     "name": "DNA2",
+     "volume_mL": 0.01,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 µL of DNA2, 100 µM"
+    },
+    {
+     "role": "gold",
+     "name": "AuNPs",
+     "volume_mL": 0.013,
+     "concentration_mM": 0.347,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "13 µL of 347 nM AuNPs"
+    }
+   ],
+   "temperature_C": {
+    "value": 22,
+    "evidence": "incubated in a thermomixer in a horizontal position at 22 °C"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "incubated for 2 h"
+   },
+   "pH": {
+    "value": 3,
+    "evidence": "citrate buffer, 10 mM, pH 3"
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 30.12,
+     "evidence": "hydrodynamic radius of 30.12 ± 0.72 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 527.5,
+     "evidence": "maximum peak absorbance at 527.5 nm"
+    }
+   },
+   "post_synthesis_modification": "DNA2 coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "salt-aging method",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "PB",
+     "volume_mL": 0.01,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 μL of PB (10 mM, pH 7)"
+    },
+    {
+     "role": "surfactant",
+     "name": "SDS",
+     "volume_mL": 0.001,
+     "concentration_pct_wv": 10,
+     "concentration_mM": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 μL of SDS (10%)"
+    },
+    {
+     "role": "other",
+     "name": "DNA1",
+     "volume_mL": 0.044,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "44 μL of DNA1 (100 μM)"
+    },
+    {
+     "role": "gold",
+     "name": "AuNPs",
+     "volume_mL": 0.005,
+     "concentration_mM": 0.217,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 μL of concentrated AuNPs (217 nM)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaCl",
+     "volume_mL": 0.001,
+     "concentration_mM": 2000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 µL increments until reached a final concentration of 0.18 M NaCl"
+    }
+   ],
+   "temperature_C": {
+    "value": 22,
+    "evidence": "incubated at 22 °C"
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "incubated overnight (12 h)"
+   },
+   "pH": {
+    "value": 7,
+    "evidence": "PB (10 mM, pH 7)"
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 30.12,
+     "evidence": "hydrodynamic radius of 30.12 ± 0.72 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 527.5,
+     "evidence": "maximum peak extinction at 527.5 nm"
+    }
+   },
+   "post_synthesis_modification": "DNA1 coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "DNA1",
+   "carrier_synthesis_id": "S3",
+   "metric": "loading_efficiency_pct",
+   "definition_given": null,
+   "value": 5,
+   "particle_size_nm": 25.86,
+   "surface_chemistry": "DNA1 coating",
+   "evidence": "only 5% in the case of 50 nm nanoparticles"
+  },
+  {
+   "drug": "DNA2",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_efficiency_pct",
+   "definition_given": null,
+   "value": 30,
+   "particle_size_nm": 25.86,
+   "surface_chemistry": "DNA2 coating",
+   "evidence": "only 30% of the DNA added binds to 13 nm nanoparticles"
+  }
+ ],
+ "notes": "The paper describes two methods for DNA loading onto AuNPs: pH-assisted and salt-aging. The pH-assisted method was more effective for DNA2, while the salt-aging method was more effective for DNA1. The drug loading efficiencies were estimated based on general statements in the text.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

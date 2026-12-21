@@ -1,0 +1,89 @@
+{
+ "doi": "10.1038/s41598-017-10872-3",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "reduction of chloroauric acid with sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": 75,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 33.75,
+     "evidence": "75 mL of chloroauric acid solution containing 45 μg/ml gold"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 1% sodium citrate was added to the boiling solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "the boiling solution"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "it was boiled for another 15 minutes"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 32,
+     "sd": null,
+     "evidence": "The average diameter of the colloidal AuNPs was calculated to be 32 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "commercial",
+   "route": null,
+   "route_reason": null,
+   "uses_seed_from": null,
+   "reagents": [],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 60,
+     "sd": null,
+     "evidence": "Further analysis of IAuPs using X-ray diffraction revealed that the size of crystallites within the IAuPs is approximately 60 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 4711.7,
+     "evidence": "DLS analysis revealed that IAuPs have a broad range in size with a mean diameter of 4711.7 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "IAuPs are large irregular-shaped particles formed from 60 nm crystallites. The AuNPs are spherical and may vary in size up to 100–200 nm. IAuPs are not toxic to HeLa or HFF-1 cells.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

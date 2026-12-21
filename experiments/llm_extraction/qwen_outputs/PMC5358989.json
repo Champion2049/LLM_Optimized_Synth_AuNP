@@ -1,0 +1,210 @@
+{
+ "doi": "10.2147/ijn.s124295",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of tetrachloroauric acid at elevated temperatures in an aqueous solution",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "tetrachloroauric acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "reduction of tetrachloroauric acid at elevated temperatures in an aqueous solution."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "reduction of tetrachloroauric acid at elevated temperatures in an aqueous solution."
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "citrate-functionalized"
+  },
+  {
+   "id": "S2",
+   "source": "cited",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed-mediated growth procedure according to a protocol established by Ziegler and Eychmüller",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "tetrachloroauric acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Larger-sized gold NPs (50 nm) were obtained by a seed-mediated growth procedure according to a protocol established by Ziegler and Eychmüller."
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 50,
+     "sd": null,
+     "evidence": "Larger-sized gold NPs (50 nm) were obtained by a seed-mediated growth procedure according to a protocol established by Ziegler and Eychmüller."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "citrate-functionalized"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "functionalization with TA-dPGS-10 kDa and TA-PGOH-10 kDa",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "TA-dPGS-10 kDa",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The functionalization of the gold NPs with TA-dPGS-10 kDa and TA-PGOH-10 kDa, respectively, was performed according to an own established salt aging procedure to maximize the ligand packing on the NPs."
+    },
+    {
+     "role": "stabilizer",
+     "name": "TA-PGOH-10 kDa",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The functionalization of the gold NPs with TA-dPGS-10 kDa and TA-PGOH-10 kDa, respectively, was performed according to an own established salt aging procedure to maximize the ligand packing on the NPs."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The particles were incubated for 1 h under rapid stirring with 2 s sonification every 20 min."
+   },
+   "time_min": {
+    "value": 90,
+    "evidence": "The particles were incubated for 1 h under rapid stirring with 2 s sonification every 20 min."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 25,
+     "sd": null,
+     "evidence": "For dPGS-Au50, the increase in hydrodynamic radius in CCM accounts for 25 nm, which is consistent with the reported changes that occurred because of the formation of a protein corona of −50 nm NPs as reviewed in Walkey and Chan."
+    },
+    "zeta_mV": {
+     "value": -25.7,
+     "evidence": "the zeta potential in 10 mM NaCl in MQ water was also determined for dPGS (−25.7 mV) and dPGOH (+12.1 mV) particles."
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "TA-dPGS-10 kDa and TA-PGOH-10 kDa"
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "synthesis of dPGS-Au20",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "TA-dPGS-10 kDa",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The dPGS-Au was synthesized in two different sizes, using 20 and 50 nm gold cores, herein referred to as dPGS-Au20 and dPGS-Au50, respectively."
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": null,
+     "evidence": "The dPGS-Au was synthesized in two different sizes, using 20 and 50 nm gold cores, herein referred to as dPGS-Au20 and dPGS-Au50, respectively."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "TA-dPGS-10 kDa"
+  },
+  {
+   "id": "S5",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "synthesis of dPGOH-Au50",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "TA-PGOH-10 kDa",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "In the case of dPGOH-Au, a 50 nm gold core was used for the synthesis, resulting in dPGOH-Au50."
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 50,
+     "sd": null,
+     "evidence": "In the case of dPGOH-Au, a 50 nm gold core was used for the synthesis, resulting in dPGOH-Au50."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 12.1,
+     "evidence": "the zeta potential in 10 mM NaCl in MQ water was also determined for dPGS (−25.7 mV) and dPGOH (+12.1 mV) particles."
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "TA-PGOH-10 kDa"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper cites external sources for some synthesis details. The functionalization with TA-dPGS-10 kDa and TA-PGOH-10 kDa is described as a salt-aging procedure. The hydrodynamic size of dPGS-Au50 is reported as 25 nm in CCM. Zeta potentials are reported for dPGS and dPGOH particles. The paper does not report drug loading data.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

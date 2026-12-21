@@ -1,0 +1,154 @@
+{
+ "doi": "10.1016/j.tranon.2022.101584",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated method for AuR",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.0125,
+     "concentration_mM": 250,
+     "evidence": "12.5 µL of 0.25 mM HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.3,
+     "concentration_mM": 20,
+     "evidence": "0.3 mL of cold 0.02 M NaBH4"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 100,
+     "evidence": "CTAB solution (5 mL, 0.1 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 20,
+    "evidence": "stirred for 20 min"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "stirring of seed solution was continued for 20 min"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_length_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_width_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": null,
+     "evidence": null
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated method for AuR",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.5,
+     "concentration_mM": 10000,
+     "evidence": "0.5 mL of 10 mM HAuCl4"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 10,
+     "concentration_mM": 100,
+     "evidence": "CTAB solution (10 mL, 0.1 M)"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.024,
+     "concentration_mM": 50000,
+     "evidence": "24 µL of 50 mM AgNO3"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.08,
+     "concentration_mM": 800,
+     "evidence": "80 µL of 0.8 mM ascorbic acid"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": 0.186,
+     "concentration_mM": 500,
+     "evidence": "0.186 mL of 0.5 mM HCl"
+    }
+   ],
+   "temperature_C": {
+    "value": 20,
+    "evidence": "under vigorous stirring"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_length_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_width_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": null,
+     "evidence": null
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of Au nanorods (AuR) using a seed-mediated method. Two steps were performed: first, the synthesis of gold seeds (S1), and then the growth of AuR (S2) with varying amounts of seed. The paper also describes the synthesis of a hybrid material (LiGa5O8:Cr3+@SiO2-AuR), but this is not a gold nanoparticle synthesis and is not included in the syntheses array. The paper does not describe any drug loading or encapsulation of drugs into the nanoparticles.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

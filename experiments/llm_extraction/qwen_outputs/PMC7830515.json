@@ -1,0 +1,66 @@
+{
+ "doi": "10.3390/nano11010201",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "uses trisodium citrate as both reducing agent and capping agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "gold (III) chloride dihydrate",
+     "volume_mL": 0.02,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 μL of 1 M gold (III) chloride dihydrate solution were diluted in 20 mL of ultrapure MilliQ water in a 50 mL glass beaker at the final concentration of 1 mM."
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": 2,
+     "concentration_mM": 30.8,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of 1% (w/v) trisodium citrate dihydrate solution were quickly added to the final concentration of 3.08 mM citrate"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "The solution was brought at the boiling point on a hot plate"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "As soon as the color turned from yellow to deep red, AuNPs were formed and the beaker was removed from the hot plate."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 14,
+     "sd": null,
+     "evidence": "Such a synthetic method produces about 14 nm diameter particles"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 35,
+     "evidence": "the measured hydrodynamic size for uncoated AuNPs is 35 ± 5 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "the plasmonic peak centered at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "centrifugation with MOPS buffer"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AuNP/ANG hybrids are post-synthesis modifications of the original AuNPs. The DLS and AFM measurements refer to these modified systems, not the original synthesis. The hydrodynamic diameter of 35 nm is for uncoated AuNPs, while the TEM diameter is 14 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

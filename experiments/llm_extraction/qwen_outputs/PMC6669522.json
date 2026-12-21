@@ -1,0 +1,124 @@
+{
+ "doi": "10.3390/md17070402",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "uses sodium citrate and NaOH to reduce HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 1.0,
+     "evidence": "1 mL of 1 mmol L−1 HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 900,
+     "concentration_mM": 25.0,
+     "evidence": "900 μL of 25 mmol L−1 tri-sodium citrate"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": 0.2,
+     "concentration_mM": 100.0,
+     "evidence": "200 μL of 0.1 mol L−1 NaOH"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The reaction was allowed to proceed until the color became deep purple"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "The reaction was allowed to proceed until the color became deep purple"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "200 μL of 0.1 mol L−1 NaOH"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "hydrodynamic_nm": {
+     "value": 80,
+     "evidence": "DLS identified a polydisperse system of purple and blue AuNPs with particle sizes range of 80 ± 30 and 129 ± 40 nm in diameter, respectively."
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 535,
+     "evidence": "Figure 1 shows the surface plasmon resonance peaks (SPR) of the resultant purple and blue AuNPs that appeared at 535 and 525 nm, respectively."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "uses AuNP seed solution to grow nanoparticles",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2,
+     "concentration_mM": 1.0,
+     "evidence": "2 mL of 1 mmol L−1 HAuCl4"
+    },
+    {
+     "role": "seed",
+     "name": "AuNP seed solution",
+     "volume_mL": 1,
+     "evidence": "one ml of AuNP seed solution"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "hydrodynamic_nm": {
+     "value": 129,
+     "evidence": "DLS identified a polydisperse system of purple and blue AuNPs with particle sizes range of 80 ± 30 and 129 ± 40 nm in diameter, respectively."
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 525,
+     "evidence": "Figure 1 shows the surface plasmon resonance peaks (SPR) of the resultant purple and blue AuNPs that appeared at 535 and 525 nm, respectively."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes two AuNP syntheses: one for purple AuNPs (S1) and one for blue AuNPs (S2) using seed-mediated growth. The sizes are reported via DLS and SPR. The paper also mentions other AuNPs from different cyanobacteria, but these are not described in detail enough to extract a synthesis.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

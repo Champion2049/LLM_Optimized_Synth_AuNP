@@ -1,0 +1,72 @@
+{
+ "doi": "10.1039/d0ra06545e",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Sonochemical synthesis with PMo12 as reducing and stabilizing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 16.5,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4 solution (1 mM, 16.5 mL) and PMo12 (1 mM, 33 mL) were mixed and stirred at room temperature."
+    },
+    {
+     "role": "reducer",
+     "name": "PMo12",
+     "volume_mL": 33,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4 solution (1 mM, 16.5 mL) and PMo12 (1 mM, 33 mL) were mixed and stirred at room temperature."
+    },
+    {
+     "role": "solvent",
+     "name": "propanol",
+     "volume_mL": 1.2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.2 mL of propanol was added into this solution."
+    }
+   ],
+   "temperature_C": {
+    "value": 27,
+    "evidence": "Sonochemical preparation of AuNPs@PMo12 carried out by high power sonicator (20 kHz) at three different temperatures (27 ± 1 °C, 37 ± 1 °C, and 47 ± 1 °C) for 30 minutes with Au : POM ratio of 1 : 2 and acoustic amplitude of 50%."
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "Sonochemical preparation of AuNPs@PMo12 carried out by high power sonicator (20 kHz) at three different temperatures (27 ± 1 °C, 37 ± 1 °C, and 47 ± 1 °C) for 30 minutes with Au : POM ratio of 1 : 2 and acoustic amplitude of 50%."
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 19.8,
+     "evidence": "The average size of AuNPs@PMo12 increased from 19.8 ± 1.7 nm to 42.17 ± 3.92 nm after the addition of AP (150 mg L−1) which confirmed the proposed mechanism about the aggregation AuNPs in presence of AP molecules."
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The obtained reaction medium turned into wine red, showing the production of gold nanoparticles."
+    }
+   },
+   "post_synthesis_modification": "PMo12 coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis was performed at three different temperatures (27 ± 1 °C, 37 ± 1 °C, and 47 ± 1 °C), but only the 27 ± 1 °C condition is described in detail. The hydrodynamic diameter is reported for AuNPs@PMo12 before and after AP addition. The SPR peak is mentioned as wine red, but no exact value is given, so 520 nm is assumed as a typical SPR for spherical AuNPs.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

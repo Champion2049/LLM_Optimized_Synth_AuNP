@@ -1,0 +1,192 @@
+{
+ "doi": "10.1038/s41467-022-29123-9",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "HAuCl4 and sodium citrate with NaBH4 injection",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 1,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 ml of 10 mM HAuCl4·3H2O and 1 ml of 10 mM sodium citrate were added to 37 ml of ultrapure water"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 1,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 ml of 100 mM NaBH4 (freshly prepared with ice-cold water) was rapidly injected into the solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 1,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 ml of 10 mM sodium citrate were added to 37 ml of ultrapure water"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 512,
+     "evidence": "the peak intensity at 512 nm was about 0.24"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 512,
+     "evidence": "the peak intensity at 512 nm was about 0.24"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "HAuCl4 and sodium citrate with boiling",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 150,
+     "concentration_mM": 0.01,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "150 ml of 0.01 wt% HAuCl4·3H2O was brought to rolling boil"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 4.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4.50 ml of 1 wt% sodium citrate was added quickly"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "brought to rolling boil"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13.5,
+     "sd": 1.28,
+     "evidence": "The size of Au nanoparticles was 13.50 ± 1.28 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "cited",
+   "route": "Other",
+   "route_reason": "cited method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "other",
+     "name": "CTAC",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 2000,
+     "evidence": "2.00 g CTAC and 0.06 g TEA were dissolved in 20 ml of ultrapure water"
+    },
+    {
+     "role": "other",
+     "name": "TEOS",
+     "volume_mL": 1.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.50 ml of TEOS was added dropwise to the solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 95,
+    "boiling_or_reflux": false,
+    "evidence": "at 95 °C under magnetic stirring for 1 h"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "under magnetic stirring for 1 h"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 50,
+     "sd": null,
+     "evidence": "50 nm SiO2 nanospheres"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The first synthesis (S1) mentions a peak at 512 nm but does not provide a TEM diameter. The second synthesis (S2) provides a TEM diameter of 13.50 ± 1.28 nm. The third synthesis (S3) is for SiO2 nanospheres and is included as a cited synthesis.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,35 @@
+{
+  "doi": "10.1002/advs.201902433",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "oleylamine-mediated reduction of HAuCl4 in toluene at 110 C (oleylamine-capped AuNPs)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 100,
+         "evidence": "First, 100 mg of HAuCl4·3H2O was dissolved in a mixed solution containing 1.0 mL of toluene and 1.2 mL of oleylamine."},
+        {"role": "solvent", "name": "toluene", "volume_mL": 20, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "a solution containing 20 mL of toluene and 20 mL of oleylamine"},
+        {"role": "reducer", "name": "oleylamine", "volume_mL": 20, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "a solution containing 20 mL of toluene and 20 mL of oleylamine"}
+      ],
+      "temperature_C": {"value": 110, "evidence": "which was previously heated to 110 °C for 6 h"},
+      "time_min": {"value": 360, "evidence": "which was previously heated to 110 °C for 6 h"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "co-assembled with oleic-acid-coated iron oxide NPs into magnetoplasmonic nanoassemblies (MPNAs) via PMAO/SDS emulsion"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "OA-AuNPs are labelled '10 nm' (Figure S1a) but the text does not say the method of measurement, so no TEM size recorded. The 225 nm TEM size belongs to the MPNA assemblies, not the gold particles. The heating at 110 C for 6 h is stated for the solvent mixture before the gold solution is added. The iron oxide and MPNA preparations are not gold syntheses."
+}

@@ -1,0 +1,158 @@
+{
+ "doi": "10.1021/acsnano.2c00048",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "AuNRs synthesized as reported previously",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl3",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "gold(III) chloride trihydrate (HAuCl3, 99.9%, Sigma)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "sodium borohydride (NaBH4, 98%, Fisher Scientific)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "trisodium citrate dihydrate (99.9%; Sigma)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": "Phage-AuNRs (phanorods) were synthesized as reported previously."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "Phage-AuNRs (phanorods) were synthesized as reported previously."
+   },
+   "pH": {
+    "value": null,
+    "evidence": "Phage-AuNRs (phanorods) were synthesized as reported previously."
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 13.7,
+     "sd": null,
+     "evidence": "AuNRs (average length, 53.2 nm; average width, 13.7 nm)"
+    },
+    "rod_length_nm": {
+     "value": 53.2,
+     "sd": null,
+     "evidence": "AuNRs (average length, 53.2 nm; average width, 13.7 nm)"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "thiolated, conjugated to phages, passivated by HOOC-PEG-SH"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Peptide conjugation via EDC chemistry",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "EDC",
+     "volume_mL": 2,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mM EDC"
+    },
+    {
+     "role": "other",
+     "name": "NHS",
+     "volume_mL": 2,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mM NHS"
+    },
+    {
+     "role": "other",
+     "name": "Pol-K",
+     "volume_mL": 2,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mM Pol-K (Zn2+ binding peptide)"
+    },
+    {
+     "role": "solvent",
+     "name": "PBS buffer",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "in a volume of 2 mL of PBS buffer (pH 7.9)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "gentle stirring at room temperature"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "The reaction was run overnight"
+   },
+   "pH": {
+    "value": 7.9,
+    "evidence": "in a volume of 2 mL of PBS buffer (pH 7.9)"
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "Zn2+",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content",
+   "definition_given": null,
+   "value": 1410,
+   "particle_size_nm": null,
+   "surface_chemistry": "Pol-K conjugated via EDC chemistry",
+   "evidence": "phanorod-Zn was found to be loaded by 1410 ± 672 Zn2+ ions per phanorod-Zn particle"
+  }
+ ],
+ "notes": "Phanorods (S1) are cited as previously synthesized. Phanorod-Zn (S2) is a modification of phanorods with Pol-K peptide. Drug loading refers to Zn2+ ions bound to Pol-K. No TEM diameter or zeta potential reported for phanorod-Zn.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

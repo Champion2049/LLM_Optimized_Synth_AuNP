@@ -1,0 +1,54 @@
+{
+  "doi": "10.2147/ijn.s487683",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/NaBH4 seed solution for gold nanorods",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.25, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4 (0.25 mL, 0.01 mol/L) was added to CTAB (9.75 mL, 0.1 mol/L)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 9.75, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4 (0.25 mL, 0.01 mol/L) was added to CTAB (9.75 mL, 0.1 mol/L)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "NaBH4 (600 μL, 0.01 mol/L) in ice water was rapidly added"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 180, "evidence": "the gold seeds were obtained after standing at room temperature for 3 h"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB growth solution with AgNO3, H2SO4, ascorbic acid and seed",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.5, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4 solution (0.5 mL, 0.01 mol/L)"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.1, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "silver nitrate (AgNO3) (0.1 mL, 0.01 mol/L)"},
+        {"role": "pH", "name": "H2SO4", "volume_mL": 0.2, "concentration_mM": 500, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "H2SO4 (0.2 mL, 0.5 mol/L)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 9, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "were added to CTAB (9 mL, 0.1 mol/L)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.08, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "ascorbic acid (AA) solution (0.08 mL, 0.1 mol/L)"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "seed solution (1 mL) was quickly added"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 218, "evidence": "the particle size of GNR@PEG was approximately 218 nm"},
+        "zeta_mV": null,
+        "spr_nm": {"value": 1060, "evidence": "the characteristic absorption peaks of GNR@PEG are at 1060nm and 530nm"}
+      },
+      "post_synthesis_modification": "SH-PEG5K-COOH coating, then quercetin loaded by electrostatic adsorption"
+    }
+  ],
+  "drug_loading": [
+    {"drug": "quercetin", "carrier_synthesis_id": "S2", "metric": "loading_content_pct", "definition_given": null, "value": 60.7, "particle_size_nm": null, "surface_chemistry": "SH-PEG5K-COOH, quercetin by electrostatic adsorption", "evidence": "the drug loading capacity of GNR@PEG-Qu was calculated to be 60.7%"}
+  ],
+  "notes": "Reaction was left at room temperature overnight (no minutes). TEM size 'rod-like morphology at approximately 200 nm' and DLS sizes refer to PEGylated/drug-loaded rods; only the GNR@PEG DLS size recorded. Drug loading definition not given."
+}

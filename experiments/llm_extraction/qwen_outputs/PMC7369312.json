@@ -1,0 +1,178 @@
+{
+ "doi": "10.2147/ijn.s252027",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "standard citrate method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.0181,
+     "amount_mmol": null,
+     "mass_mg": 95400,
+     "evidence": "chloroauric acid aqueous solution (95.4 g, 1.81·10-2% wt.)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": 4600,
+     "evidence": "a solution of sodium citrate (4.6 g, 1% wt.)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "heated under reflux with vigorous stirring to the boiling point"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "the mixture was heated for additional 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13,
+     "sd": null,
+     "evidence": "AuNPs with the size of about 13 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed-mediated growth of AgNPs on AuNPs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "seed",
+     "name": "AuNPs",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 10300,
+     "evidence": "10.3 g of AuNPs seed solution"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": 6000,
+     "evidence": "6 g sodium citrate solution (1%)"
+    },
+    {
+     "role": "gold",
+     "name": "AgNO3",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.13,
+     "amount_mmol": null,
+     "mass_mg": 6000,
+     "evidence": "6 g of silver nitrate aqueous solution (0.13%)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "heated to the boiling point under reflux"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "the mixture was heated for additional 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 30,
+     "sd": null,
+     "evidence": "Au@AgNPs, sized 30 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 33,
+     "evidence": "The mean hydrodynamic size of citrate Au@AgNPs is equal to 33 nm."
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "polyphenol coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "gallic acid",
+   "carrier_synthesis_id": "S2",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 30,
+   "surface_chemistry": "polyphenol coating",
+   "evidence": "Au@AgNPs were functionalized with different polyphenols and characterized by DLS technique."
+  },
+  {
+   "drug": "resveratrol",
+   "carrier_synthesis_id": "S2",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 30,
+   "surface_chemistry": "polyphenol coating",
+   "evidence": "Au@AgNPs were functionalized with different polyphenols and characterized by DLS technique."
+  },
+  {
+   "drug": "epigallocatechin gallate",
+   "carrier_synthesis_id": "S2",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 30,
+   "surface_chemistry": "polyphenol coating",
+   "evidence": "Au@AgNPs were functionalized with different polyphenols and characterized by DLS technique."
+  },
+  {
+   "drug": "procyanidin B2",
+   "carrier_synthesis_id": "S2",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 30,
+   "surface_chemistry": "polyphenol coating",
+   "evidence": "Au@AgNPs were functionalized with different polyphenols and characterized by DLS technique."
+  },
+  {
+   "drug": "tannic acid",
+   "carrier_synthesis_id": "S2",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 30,
+   "surface_chemistry": "polyphenol coating",
+   "evidence": "Au@AgNPs were functionalized with different polyphenols and characterized by DLS technique."
+  }
+ ],
+ "notes": "The paper describes the synthesis of Au@AgNPs using a seed-mediated method. The AuNPs were synthesized via the citrate method. The Au@AgNPs were then functionalized with various polyphenols. The hydrodynamic size increased after functionalization, but the exact loading efficiencies or definitions were not provided.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

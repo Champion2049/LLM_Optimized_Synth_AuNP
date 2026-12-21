@@ -1,0 +1,59 @@
+{
+ "doi": "10.1155/2021/8839895",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "gold colloid prepared by sodium citrate reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 200,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 1% (wt. %) sodium citrate into 200 mL of 0.01% (wt. %) HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 1% (wt. %) sodium citrate into 200 mL of 0.01% (wt. %) HAuCl4"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "which had been heated to boil beforehand"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "stirring was continued for 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "evidence": "with an average diameter of approximately 15 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "immobilized on Fe3O4@C nanocomposite"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The Au colloid was immobilized on Fe3O4@C nanocomposite via electrostatic attraction. The Fe3O4@C nanocomposite was prepared by a separate method (Wang's method) and is not considered a gold synthesis.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

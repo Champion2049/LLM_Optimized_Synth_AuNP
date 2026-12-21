@@ -1,0 +1,47 @@
+{
+  "doi": "10.3389/fimmu.2023.1128582",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other", "route_reason": "tannic acid/citrate/K2CO3 reduction at 70 C (Piella) for 5 nm particles", "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 150, "concentration_mM": 2.2, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a 150 mL of freshly prepared reducing solution of sodium citrate (SC, 2.2 mM)"},
+        {"role": "reducer", "name": "tannic acid", "volume_mL": 0.1, "concentration_mM": 2.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "containing 0.1 mL of tannic acid (TA, 2.5 mM) and 1 mL of potassium carbonate (K2CO3, 150 mM)"},
+        {"role": "pH", "name": "K2CO3", "volume_mL": 1, "concentration_mM": 150, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "containing 0.1 mL of tannic acid (TA, 2.5 mM) and 1 mL of potassium carbonate (K2CO3, 150 mM)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "When the temperature reached 70°C, 1 mL of tetrachloroauric acid (HAuCl4, 25 mM) was injected."}
+      ],
+      "temperature_C": {"value": 70, "evidence": "When the temperature reached 70°C, 1 mL of tetrachloroauric acid (HAuCl4, 25 mM) was injected."},
+      "time_min": {"value": 5, "evidence": "The solution was kept at 70°C for 5 min more to ensure complete reaction of the gold precursor."},
+      "pH": null,
+      "product": {"shape": "sphere", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "AUT or PEI functionalization, then mRNA loading"
+    },
+    {
+      "id": "S2", "source": "described", "route": "Turkevich", "route_reason": "boiling citrate reduction of HAuCl4 (Bastus seeds)", "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 150, "concentration_mM": 2.2, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a solution of 2.2 mM sodium citrate (SC) in Milli-Q water (150 mL) was heated"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "After boiling had commenced, 1 mL of HAuCl4 (25 mM) was injected."}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "After boiling had commenced, 1 mL of HAuCl4 (25 mM) was injected."},
+      "time_min": null, "pH": null,
+      "product": {"shape": "sphere", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3", "source": "described", "route": "Seed-Mediated (spheres)", "route_reason": "seeded growth with HAuCl4 at 90 C for 20 and 50 nm particles", "uses_seed_from": "S2",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Then, 1 mL of a HAuCl4 solution (25 mM) was injected. After 30 min, the reaction was finished."},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 2, "concentration_mM": 60, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "adding 53 mL of Mili-Q water and 2 mL of 60 mM sodium citrate"}
+      ],
+      "temperature_C": {"value": 90, "evidence": "the reaction was cooled until the temperature of the solution reached 90°C"},
+      "time_min": {"value": 30, "evidence": "Then, 1 mL of a HAuCl4 solution (25 mM) was injected. After 30 min, the reaction was finished."},
+      "pH": null,
+      "product": {"shape": "sphere", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "AUT or PEI functionalization, then mRNA loading"
+    }
+  ],
+  "drug_loading": [
+    {"drug": "mRNA/oligonucleotide", "carrier_synthesis_id": "S3", "metric": "other", "definition_given": null, "value": 48, "particle_size_nm": 50, "surface_chemistry": "11-amino-1-undecanethiol (AUT)", "evidence": "a loading of 48% (9.3 ng/µl) for NPs-AUT and 45% (8.7 ng/µl) for NPs-PEI for 50 nm Au NPs"},
+    {"drug": "mRNA/oligonucleotide", "carrier_synthesis_id": "S3", "metric": "other", "definition_given": null, "value": 45, "particle_size_nm": 50, "surface_chemistry": "polyethyleneimine 2kDa (PEI)", "evidence": "a loading of 48% (9.3 ng/µl) for NPs-AUT and 45% (8.7 ng/µl) for NPs-PEI for 50 nm Au NPs"}
+  ],
+  "notes": "Particles named 5, 20 and 50 nm are nominal sizes; no measured TEM values with numbers given in excerpt, so tem_diameter_nm left null. 20 nm and 50 nm share the Bastus recipe with repeated growth until desired size; S3 gives one growth cycle. Quasi-spherical morphology stated for all."
+}

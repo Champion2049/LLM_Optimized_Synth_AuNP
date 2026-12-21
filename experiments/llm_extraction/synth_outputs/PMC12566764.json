@@ -1,0 +1,38 @@
+{
+  "doi": "10.3390/nano15201583",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich", "route_reason": "modified Turkevich citrate reduction of boiling HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 0.22, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a small volume of concentrated HAuCl4 solution (1–2 M) was introduced to achieve a final gold ion concentration of ~0.22 mM"},
+        {"role": "solvent", "name": "deionized water", "volume_mL": 200, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "200 mL of deionized water was added to a 500 mL Erlenmeyer flask under vigorous stirring"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 3, "concentration_mM": 34, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "3 mL of 34 mM trisodium citrate (filtered through an Amicon®Ultra Centrifugal Filter, 3 kDa MWCO) was quickly added"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "Once the solution reached boiling (~2 min), 3 mL of 34 mM trisodium citrate"},
+      "time_min": null, "pH": null,
+      "product": {"shape": "sphere",
+        "tem_diameter_nm": {"value": 15, "sd": 2, "evidence": "The particle sizes, determined by AFM, were 15 ± 2 nm and 25 ± 3 nm."},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "DNA dumbbell conjugation (thiolated dsDNA)"
+    },
+    {
+      "id": "S2", "source": "described", "route": "Seed-Mediated (spheres)", "route_reason": "15 nm citrate AuNP seeds enlarged in boiling HAuCl4 with citrate",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 0.22, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a small volume of concentrated HAuCl4 solution (1–2 M) was introduced to achieve a final gold ion concentration of ~0.22 mM"},
+        {"role": "solvent", "name": "deionized water", "volume_mL": 200, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "200 mL of deionized water was added to a 500 mL Erlenmeyer flask, and a small volume of concentrated HAuCl4"},
+        {"role": "stabilizer", "name": "Na3-citrate (added to seeds)", "volume_mL": 0.04, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "adding 40 μL of 1 M Na3-citrate (filtered through a 3 kDa Amicon® Ultra centrifugal filter) dropwise to 50 mL of freshly prepared 15 nm AuNP seeds"},
+        {"role": "seed", "name": "15 nm AuNP seeds (S1)", "volume_mL": 50, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "50 mL of freshly prepared 15 nm AuNP seeds (optical density at 520 nm ~0.8)"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "Once the solution reached boiling (~2 min), the seed solution was rapidly added under continuous stirring."},
+      "time_min": null, "pH": null,
+      "product": {"shape": "sphere",
+        "tem_diameter_nm": {"value": 25, "sd": 3, "evidence": "The particle sizes, determined by AFM, were 15 ± 2 nm and 25 ± 3 nm."},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "DNA dumbbell conjugation (thiolated dsDNA)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Sizes 15 and 25 nm are AFM-determined (no TEM size given in the excerpt); recorded in tem_diameter_nm as particle diameter. The 'spherical' wording is given for the 15 nm batch only; 25 nm batch shape assumed from same context, recorded as sphere (weak). Final HAuCl4 volume added not given. The excerpt is truncated at the end. Sizes in the paper's title and text (15 nm and 25 nm) map in order to S1 and S2."
+}

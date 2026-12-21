@@ -1,0 +1,17 @@
+{"doi":"10.22038/ijbms.2024.74226.16127","syntheses":[
+{"id":"S1","source":"described","route":"Turkevich","route_reason":"citrate reduction of boiling HAuCl4","uses_seed_from":null,
+"reagents":[
+{"role":"gold","name":"HAuCl4","mass_mg":10,"evidence":"0.01 g of HAuCl4 gold salt was added to 5 ml of deionized water"},
+{"role":"reducer","name":"sodium citrate","evidence":"The solution was boiled and sodium citrate rapidly added"}],
+"temperature_C":{"value":null,"boiling_or_reflux":true,"evidence":"The solution was boiled and sodium citrate rapidly added"},
+"time_min":{"value":15,"evidence":"it was refluxed for another 15 min"},"pH":null,
+"product":{"shape":null,"tem_diameter_nm":{"value":5.202,"evidence":"exhibiting an average diameter of 5.202 nm"},"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":{"value":39.0,"evidence":"the hydrodynamic diameter of the gold nanoparticles is 39.0 nanometers"},"zeta_mV":{"value":-10.9,"evidence":"The measured zeta potential of the gold nanoparticles is -10.9."},"spr_nm":{"value":528.0,"evidence":"The characteristic peak observed at 528.0 nm in the spectrum of the synthesized solution"}},
+"post_synthesis_modification":null},
+{"id":"S2","source":"described","route":"Turkevich","route_reason":"citrate-synthesised gold coated with PEG","uses_seed_from":"S1",
+"reagents":[
+{"role":"stabilizer","name":"polyethylene glycol","volume_mL":0.1,"concentration_pct_wv":3,"evidence":"0.1 ml of a 3% solution by weight of polyethylene glycol (PEG) was added to 10 ml of an aqueous solution of gold nanoparticles"}],
+"temperature_C":null,"time_min":{"value":240,"evidence":"placed on a magnetic stirrer for 4 hr at room temperature"},"pH":null,
+"product":{"shape":"sphere","tem_diameter_nm":{"value":10.823,"evidence":"single-scattered spherical entities with an average diameter of 10.823 nm"},"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":{"value":90.1,"evidence":"the hydrodynamic diameter of the PEG-coated nanoparticles is 90.1 nanometers"},"zeta_mV":{"value":-4.5,"evidence":"The calculated zeta potential for the PEG-coated gold nanoparticles is -4.5."},"spr_nm":{"value":530.0,"evidence":"resulting in a shift to a wavelength of 530.0 nm"}},
+"post_synthesis_modification":"PEG coating"}],
+"drug_loading":[],
+"notes":"Citrate amount not stated. S2 is the PEG-coated version of S1; the 'seed' link means the S1 particles were coated, not regrown."}

@@ -1,0 +1,24 @@
+{
+  "doi": "10.3390/ma10030258",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "NaBH4 reduction of HAuCl4 in presence of 3-mercaptopropane sulfonate thiol, in water with sPEEK membrane",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 100, "evidence": "HAuCl4 (100 mg in 10 mL of deionized water) was added"},
+        {"role": "stabilizer", "name": "3-mercapto propane sulfonate (3MPS)", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 169, "evidence": "3MPS (169 mg in 10 mL of deionized water)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 94.5, "evidence": "a solution of the reducing agent NaBH4 (94.5 mg in 5 mL was added)"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 120, "evidence": "after 2 h of continuous stirring, the brown membranes were accurately rinsed"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": {"value": 14, "evidence": "AuNPs have a narrow size distribution with an average size of about 14 ± 3 nm"}, "zeta_mV": null, "spr_nm": {"value": 540, "evidence": "The characteristic absorption peak was observed at 540 nm"}},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Reaction at room temperature; Au/3MPS molar ratio 1/4. Particles recovered from solution (not in membrane) were sized by DLS (14 ± 3 nm). AFM height ~5 nm of NPs on membrane is not TEM/SEM and is omitted."
+}

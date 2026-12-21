@@ -1,0 +1,31 @@
+{
+  "doi": "10.1038/srep40493",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of boiling HAuCl4, stated as Turkevich protocol",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 100, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "100 mL of HAuCl4 (1 mM) in water was boiled under stirring"},
+        {"role": "reducer", "name": "sodium citrate trihydrate", "volume_mL": 10, "concentration_mM": 38.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 mL of sodium citrate trihydrate solution (38.8 mM) was added rapidly to the chloride solution"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "100 mL of HAuCl4 (1 mM) in water was boiled under stirring"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 12.2, "sd": 1.0, "evidence": "12.2 ± 1.0 nm by transmission electron microscopy and 11.8 ± 2.3 nm by dynamic light scattering"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 11.8, "evidence": "12.2 ± 1.0 nm by transmission electron microscopy and 11.8 ± 2.3 nm by dynamic light scattering"},
+        "zeta_mV": null,
+        "spr_nm": {"value": 518, "evidence": "surface plasmon resonance peak (SPR) at 518 nm (in ultrapure water)"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Zeta potential only given as a change from -30 mV to -10 mV in serum, not recorded."
+}

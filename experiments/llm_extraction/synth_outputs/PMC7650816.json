@@ -1,0 +1,66 @@
+{
+ "doi": "10.3390/nano10102040",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate added to boiling HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 5,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the solution of Na3C6H5O7⋅3H2O (5 mL, 38.8 mM)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 45,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the boiled solution of HAuCl4⋅3H2O (45 mL, 1 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "added under stirring to the boiled solution of HAuCl4"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "The mixture was intensively stirred for 20 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12.0,
+     "sd": 0.1,
+     "evidence": "spherical naked particles of high electron density (d = 12.0 ± 0.1 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 17.4,
+     "evidence": "Values of hydrodynamic diameter were 17.4 ± 0.4; 35.9 ± 0.5 and 125.9 ± 2.8 nm for AuNPs"
+    },
+    "zeta_mV": {
+     "value": -33.6,
+     "evidence": "Z-potential (net charge) values were −33.6 ± 2.0"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "BSA coating (AuBSA-NPs) or layer-by-layer ON/MUA/PEI coating (AuPEI-NPs)"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Hydrodynamic and zeta values are for bare AuNPs (first in each list)."
+}

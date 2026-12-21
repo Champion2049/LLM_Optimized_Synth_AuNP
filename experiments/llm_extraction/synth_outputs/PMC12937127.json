@@ -1,0 +1,30 @@
+{
+  "doi": "10.1039/d5na01015b",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "boiling HAuCl4 with trisodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 950, "mass_mg": 197, "evidence": "197 mg of hydrogen tetrachloroaurate(iii) trihydrate is added to 950 ml of double distilled water"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 50, "concentration_pct_wv": 1, "evidence": "50 ml of a 1% w/w% trisodium citrate aqueous solution is injected in one shot"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "brought to boiling. 50 ml of a 1% w/w% trisodium citrate"},
+      "time_min": {"value": 20, "evidence": "the reaction is run for 20 minutes on the hot plate"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 16.3, "sd": 1.4, "evidence": "The GNPs are spherical in shape with a particle size distribution of 16.3(±1.4) nm"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 18.3, "sd": 0.1, "evidence": "the Au NP hydrodynamic diameter is 18.3(±0.1) nm"},
+        "zeta_mV": null,
+        "spr_nm": {"value": 519, "evidence": "exhibit a plasmon resonance at 519 nm"}
+      },
+      "post_synthesis_modification": "Hydrothermal sugar-derived carbon coating (Au@C), 165-170 C for 12 h"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Carbon coating of the citrate AuNPs is recorded as a modification. Another sentence calls 18.3 nm a hydrodynamic radius; the diameter statement was used."
+}

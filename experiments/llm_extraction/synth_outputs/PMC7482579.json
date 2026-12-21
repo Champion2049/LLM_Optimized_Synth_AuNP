@@ -1,0 +1,140 @@
+{
+ "doi": "10.1021/acsnano.0c05975",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate/NaBH4 seed",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.125,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "125 μL (1.25 × 10–5 mol) of a 100 mM tetrachloroauric(III) acid (HAuCl4·3H2O) aqueous stock solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 0.125,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "125 μL (2.5 × 10–5 mol) of 200 mM sodium citrate stock solution"
+    },
+    {
+     "role": "solvent",
+     "name": "water",
+     "volume_mL": 50,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "were dissolved in 50 mL of deionized H2O"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.125,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A 125 μL (1.0 × 10–4 mol) amount of 1 M sodium borohydride (NaBH4) stock solution"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 5,
+    "evidence": "the mixture was then stirred at room temperature for 5 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seeded growth with ascorbic acid and citrate",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.1,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 μL (1.00 × 10–5 mol) of a 100 mM tetrachloroauric(III) acid (HAuCl4·3H2O) aqueous stock solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 0.1,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 μL (2.0 × 10–5 mol) of a 200 mM sodium citrate stock solution"
+    },
+    {
+     "role": "solvent",
+     "name": "water",
+     "volume_mL": 50,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "dissolved in 50 mL of deionized H2O"
+    },
+    {
+     "role": "reducer",
+     "name": "L-ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": 2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "l-ascorbic acid (2 mM final concentration)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 5.6,
+     "evidence": "the size was 5.6 nm as measured by TEM"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "AuNP exhibited a surface resonance peak at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "ligand exchange with NTA-modified thioctic acid"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Seed size 3.2 nm only in text of method name, not TEM-measured, so omitted. Growth: 30 min stirring then 24 h unstirred, time left null. QD syntheses ignored."
+}

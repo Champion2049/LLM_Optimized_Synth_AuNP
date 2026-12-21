@@ -1,0 +1,84 @@
+{
+ "doi": "10.3390/bios13110955",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "citrate/tannic acid reduction at 60 C",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of HAuCl4 (W/V = 1%) was diluted with 79 mL of ultrapure water"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 4,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 mL of sodium citrate solution (W/V = 1%)"
+    },
+    {
+     "role": "reducer",
+     "name": "tannic acid",
+     "volume_mL": 0.1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.1 mL of tannic acid (W/V = 1%)"
+    },
+    {
+     "role": "pH",
+     "name": "K2CO3",
+     "volume_mL": 0.1,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.1 mL of K2CO3 solution (2.5 × 10−2 mol L−1)"
+    }
+   ],
+   "temperature_C": {
+    "value": 60,
+    "evidence": "heated at 60 °C for approximately 10 min until the color of the solution turned wine red"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "heated at 60 °C for approximately 10 min until the color of the solution turned wine red"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 10,
+     "evidence": "the average diameter of the prepared AuNPs was 10 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -18.89,
+     "evidence": "change in the zeta potential from −18.89 to −1.93 mV"
+    },
+    "spr_nm": {
+     "value": 518,
+     "evidence": "AuNP solution exhibited a strong absorption peak at 518 nm"
+    }
+   },
+   "post_synthesis_modification": "HRP and thiolated OTA aptamer conjugation"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Solutions A and B each pre-heated at 60 C for 30 min before mixing. Zeta -18.89 mV is the naked AuNP value (before HRP)."
+}

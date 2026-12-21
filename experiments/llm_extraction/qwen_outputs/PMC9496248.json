@@ -1,0 +1,70 @@
+{
+ "doi": "10.3390/bios12090746",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 20,
+     "concentration_mM": 0.88,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A boiled aqueous solution of HAuCl4 (0.88 mM, 20 mL) under a reflux system was mixed with an aqueous solution of 1% citrate (2.4 mL)."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 2.4,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A boiled aqueous solution of HAuCl4 (0.88 mM, 20 mL) under a reflux system was mixed with an aqueous solution of 1% citrate (2.4 mL)."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "A boiled aqueous solution of HAuCl4 (0.88 mM, 20 mL) under a reflux system was mixed with an aqueous solution of 1% citrate (2.4 mL)."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13.9,
+     "sd": 1.1,
+     "evidence": "As shown by the TEM image in Figure 3C, the mean particle size of AuNPs was 13.9 ± 1.1 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 16.2,
+     "evidence": "As shown in curve a of Figure 3D, the mean hydrodynamic diameter of citrate-capped AuNPs was 16.2 ± 5.0 nm."
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "By UV-vis spectroscopy, as shown in curve a of Figure 3B, the AuNP solution showed a peak wavelength at 520 nm, a full width at the half maximum of 84 nm, and a peak absorbance of about 2.1 a.u. due to the particle plasmon resonance of AuNPs."
+    }
+   },
+   "post_synthesis_modification": "citrate coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AuNP@AbD conjugate is a post-synthesis modification of the AuNPs. The AuNP@AbD has a hydrodynamic diameter of 61.3 ± 24.1 nm after antibody conjugation. The AuNP@AbD is used in the biosensing application but is not a drug-loading scenario.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

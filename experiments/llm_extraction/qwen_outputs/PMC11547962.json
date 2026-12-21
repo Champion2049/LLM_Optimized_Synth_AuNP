@@ -1,0 +1,107 @@
+{
+ "doi": "10.1016/j.fochx.2024.101903",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "chlorauric acid and sodium citrate in boiling water",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chlorauric acid",
+     "volume_mL": 1,
+     "concentration_pct_wv": 1,
+     "evidence": "1 mL of 1 % chlorauric acid solution"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 2,
+     "concentration_pct_wv": 1,
+     "evidence": "2 mL of 1 % sodium citrate solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "the mixture was heated to boil"
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "the red obtained solution was heated for an additional 5 min"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "evidence": "the mean diameter of 20 nm"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "the maximum characteristic absorption peak of AuNPs and AuNP-anti BPA mAbs were measured to be 520 nm and 525 nm, respectively."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "AuNPs used as seeds for AuNFs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chlorauric acid",
+     "volume_mL": 750,
+     "concentration_pct_wv": 1,
+     "evidence": "750 μL 1 % chlorauric acid solution"
+    },
+    {
+     "role": "seed",
+     "name": "AuNPs",
+     "volume_mL": 500,
+     "evidence": "500 μL newly as-prepared AuNPs seeds"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 300,
+     "concentration_pct_wv": 1,
+     "evidence": "300 μL 1 % sodium citrate"
+    },
+    {
+     "role": "reducer",
+     "name": "hydroquinone",
+     "volume_mL": 1,
+     "concentration_mM": 30,
+     "evidence": "1 mL 0.03 M hydroquinone"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "the mixture was heated to boil"
+   },
+   "time_min": {
+    "value": 0.5,
+    "evidence": "reaction for 30 s"
+   },
+   "product": {
+    "shape": "other",
+    "tem_diameter_nm": {
+     "value": 50,
+     "evidence": "the prepared AuNFs particles were approximately 50 nm in diameter"
+    },
+    "spr_nm": {
+     "value": 640,
+     "evidence": "the characteristic absorption peak of AuNFs solution (640 nm)"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "AuNP and AuNF probes were prepared by conjugating anti-BPA mAb and BSA, but these are post-synthesis modifications and not considered drug loading. The AuNP and AuNF particles were characterized by TEM and UV-Vis spectroscopy. The AuNFs are described as 'multi-branched' but shape is not explicitly named, so 'other' is used.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

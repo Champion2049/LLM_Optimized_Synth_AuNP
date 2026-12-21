@@ -1,0 +1,33 @@
+{
+  "doi": "10.3390/nano9020302",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of refluxing HAuCl4 (Turkevich method)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 100, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "an aqueous solution of HAuCl4 (100 mL, 1 mM) was heated to reflux"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 10, "concentration_mM": 38.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "aqueous trisodium citrate (10 mL, 38.8 mM) was added and the resulting solution was boiled for ca. 30 min"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "an aqueous solution of HAuCl4 (100 mL, 1 mM) was heated to reflux"},
+      "time_min": {"value": 30, "evidence": "aqueous trisodium citrate (10 mL, 38.8 mM) was added and the resulting solution was boiled for ca. 30 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 17, "sd": null, "evidence": "TEM images showed the presence of monodisperse nanoparticles with an average size of 17 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 525, "evidence": "showed the typical SPR band in the UV-vis spectrum at 525 nm"}
+      },
+      "post_synthesis_modification": "ligand exchange of citrate with lipoic acid and resorcinol-lipoic acid derivative 1 (AuNP-1 probe)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "TEM size and SPR band reported for the functionalized probe AuNP-1 (after ligand exchange), attributed to the core synthesis."
+}

@@ -1,0 +1,119 @@
+{
+ "doi": "10.3390/nano8030168",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate-stabilized AuNPs synthesized by boiling HAuCl4 with sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_mM": 0.4,
+     "evidence": "a solution of HAuCl4 (0.4 mM, 50 mL) was heated to boiling."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 2,
+     "concentration_pct_wv": 1,
+     "evidence": "A solution of sodium citrate (1 wt %, 2 mL) was then quickly injected into the above solution under vigorous stirring."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "a solution of HAuCl4 (0.4 mM, 50 mL) was heated to boiling."
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "The mixture was kept boiling for 10 min until the color changed to red."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": 2,
+     "evidence": "The resulting citrate-stabilized gold nanospheres (cit-AuNPs) presented a diameter of 15 ± 2 nm, as determined from TEM images."
+    }
+   },
+   "post_synthesis_modification": "IgenS coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "AuNPs synthesized via seed-mediated growth using CTAC and ascorbic acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 0.25,
+     "evidence": "a freshly prepared aqueous solution of NaBH4 (600 µL, 10 mM) was quickly added to 10 mL of an aqueous solution of CTAB (100 mM) and HAuCl4 (0.25 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "evidence": "a freshly prepared aqueous solution of NaBH4 (600 µL, 10 mM) was quickly added to 10 mL of an aqueous solution of CTAB (100 mM) and HAuCl4 (0.25 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 10,
+     "concentration_mM": 100,
+     "evidence": "a freshly prepared aqueous solution of NaBH4 (600 µL, 10 mM) was quickly added to 10 mL of an aqueous solution of CTAB (100 mM) and HAuCl4 (0.25 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 1.5,
+     "concentration_mM": 100,
+     "evidence": "2 mL of an aqueous solution of HAuCl4 (0.5 mM) was rapidly added to 22 mL of an aqueous solution of CTAC (18.8 mM) containing 1.5 mL of ascorbic acid (100 mM) and 50 µL of the freshly prepared cluster solution under magnetic stirring"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 40,
+     "concentration_mM": 5,
+     "evidence": "an aqueous HAuCl4 solution (40 mL, 5 mM) was slowly injected (20 mL/h) into an aqueous CTAC solution (200 mM) containing 3.24 mL of an ascorbic acid solution (100 mM) and 150 µL of the as-prepared AuNP colloid (ca. 10 nM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAC",
+     "volume_mL": 200,
+     "concentration_mM": 200,
+     "evidence": "an aqueous HAuCl4 solution (40 mL, 5 mM) was slowly injected (20 mL/h) into an aqueous CTAC solution (200 mM) containing 3.24 mL of an ascorbic acid solution (100 mM) and 150 µL of the as-prepared AuNP colloid (ca. 10 nM)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 3.24,
+     "concentration_mM": 100,
+     "evidence": "an aqueous HAuCl4 solution (40 mL, 5 mM) was slowly injected (20 mL/h) into an aqueous CTAC solution (200 mM) containing 3.24 mL of an ascorbic acid solution (100 mM) and 150 µL of the as-prepared AuNP colloid (ca. 10 nM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The whole synthesis process was performed at room temperature."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 55,
+     "sd": 5,
+     "evidence": "to increase the size of the previously synthesized AuNPs to 55 ± 5 nm"
+    }
+   },
+   "post_synthesis_modification": "PEGnSH coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of gold nanoparticles and their functionalization with IgenS and PEGnSH ligands. The citrate-stabilized AuNPs are synthesized using the Turkevich method, while the CTAC-stabilized AuNPs are synthesized via a seed-mediated growth process. The IgenS and PEGnSH ligands are used to replace the original stabilizers. The paper also reports on the self-assembly of AuNPs into ordered arrays, but no drug loading data is provided.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,76 @@
+{
+ "doi": "10.3390/molecules31152649",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "synthesis using shilajit as a reducing and stabilizing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "KAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 500,
+     "evidence": "0.5 g of KAuCl4 or Na2SeO3 was added in one portion to the solution to produce AuNPs or SeNPs, respectively."
+    },
+    {
+     "role": "stabilizer",
+     "name": "shilajit",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 500,
+     "evidence": "0.5 g of shilajit sample 1 was dissolved in 20 mL of distilled water"
+    },
+    {
+     "role": "solvent",
+     "name": "distilled water",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 g of shilajit sample 1 was dissolved in 20 mL of distilled water"
+    }
+   ],
+   "temperature_C": {
+    "value": 50,
+    "evidence": "the solution was heated to 50 °C"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "After 3 h, the reaction mixture was cooled to room temperature"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 100,
+     "sd": null,
+     "evidence": "SEM analysis showed that both AuNPs and SeNPs predominantly exhibited spherical morphology with particle sizes predominantly in the 80–300 nm range and an average around 100 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 100,
+     "evidence": "The maximum distribution of both types (AuNPs and SeNPs) of particles was located at about 100 nm"
+    },
+    "zeta_mV": {
+     "value": -2.2,
+     "evidence": "The measured zeta potential values were −2.2 mV for AuNPs and −4.8 mV for SeNPs, respectively"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of AuNPs and SeNPs is described using shilajit as a reducing and stabilizing agent. The particle size range is reported as 80–300 nm with an average around 100 nm. Zeta potential values are reported as -2.2 mV for AuNPs and -4.8 mV for SeNPs. The zeta potential values indicate moderate electrostatic stabilization and a tendency toward agglomeration. The particles are described as spherical in morphology.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

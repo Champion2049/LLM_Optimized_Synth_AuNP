@@ -1,0 +1,135 @@
+{
+ "doi": "10.3390/ph19081242",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "green reduction of HAuCl4 by flavonoid NG in alkaline medium",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mM was selected for further studies in AuNPs-NG synthesis"
+    },
+    {
+     "role": "reducer",
+     "name": "NG",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "stock solutions of NG and NGN were prepared at a concentration of 1 mg/mL"
+    }
+   ],
+   "temperature_C": {
+    "value": 40,
+    "evidence": "40 °C was identified as the optimal temperature for the NG-mediated reaction"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "The intensity of this SPR peak increased progressively with stirring time up to 120 min, after which no significant changes in absorbance were observed"
+   },
+   "pH": {
+    "value": 10,
+    "evidence": "pH 10 was selected as the optimal parameter for subsequent experiments"
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 54.64,
+     "sd": 13.15,
+     "evidence": "yielded an average particle diameter of 54.64 ± 13.15 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 120.7,
+     "evidence": "For AuNPs-NG, the average hydrodynamic diameter was determined to be 120.7 nm"
+    },
+    "zeta_mV": {
+     "value": -30.21,
+     "evidence": "The zeta potential for this colloidal dispersion was recorded at −30.21 mV"
+    },
+    "spr_nm": {
+     "value": 536,
+     "evidence": "well-defined SPR band with λmax = 536 nm (AuNPs-NG) and λmax = 540 nm (AuNPs-NGN)"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "green reduction of HAuCl4 by flavonoid NGN in alkaline medium",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 3,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3 mM was identified as the optimal concentration for subsequent experiments"
+    },
+    {
+     "role": "reducer",
+     "name": "NGN",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "stock solutions of NG and NGN were prepared at a concentration of 1 mg/mL"
+    }
+   ],
+   "temperature_C": {
+    "value": 20,
+    "evidence": "20 °C was selected for the ongoing synthesis of AuNPs involving NGN"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "the spectral profile stabilized after 120 min"
+   },
+   "pH": {
+    "value": 10,
+    "evidence": "pH 10 was selected as the optimal parameter for subsequent experiments"
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 135.52,
+     "sd": 23.85,
+     "evidence": "revealed a larger average particle diameter of 135.52 ± 23.85 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 167.3,
+     "evidence": "AuNPs-NGN exhibited a larger average hydrodynamic diameter of 167.3 nm"
+    },
+    "zeta_mV": {
+     "value": -33.75,
+     "evidence": "The zeta potential of AuNPs-NGN was measured at −33.75 mV"
+    },
+    "spr_nm": {
+     "value": 540,
+     "evidence": "well-defined SPR band with λmax = 536 nm (AuNPs-NG) and λmax = 540 nm (AuNPs-NGN)"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Optimized conditions (S1 AuNPs-NG, S2 AuNPs-NGN) read from the optimization text; summary Table 1 is not in the excerpt. Reducer stock 1 mg/mL not converted. HAuCl4:flavonoid volume ratio 1:9 (stated as 'higher proportion of the gold precursors'); no volumes. Stirring time of 120 min is the point after which the spectrum stopped changing (screened up to 180 min)."
+}

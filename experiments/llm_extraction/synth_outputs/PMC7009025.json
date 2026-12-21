@@ -1,0 +1,69 @@
+{
+  "doi": "10.1021/acsabm.9b00343",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/NaBH4 seed solution for nanorod growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "mixing 5 mL of an aqueous solution of 0.5 mM HAuCl4 with 5 mL of 0.2 M CTAB"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "mixing 5 mL of an aqueous solution of 0.5 mM HAuCl4 with 5 mL of 0.2 M CTAB"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "reduced with 0.6 mL of an ice cold 10 mM NaBH4 solution"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 60, "evidence": "the solution was left to incubate for 1 h to allow the Ostwald ripening"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB, AgNO3, ascorbic acid growth solution seeded with S1",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 1.4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "later adding 5 mL of 1.4 mM HAuCl4"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "to a 5 mL of a solution 0.2 M of CTAB"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.075, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "adding 75 μL of 10 mM AgNO3"},
+        {"role": "other", "name": "NaBr", "volume_mL": 0.25, "concentration_mM": 1250, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "followed by 0.25 mL of 1.25 M NaBr"},
+        {"role": "reducer", "name": "L-ascorbic acid", "volume_mL": 0.105, "concentration_mM": 79, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "reduced with 105 μL of 79 mM l-ascorbic acid"},
+        {"role": "seed", "name": "seed solution (S1)", "volume_mL": 0.06, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "60 μL of seeds solution was added to trigger the formation of the rods"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "The solution was left incubating for 12 h at 30 °C to complete the growth process"},
+      "time_min": {"value": 720, "evidence": "The solution was left incubating for 12 h at 30 °C to complete the growth process"},
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 650, "evidence": "AuNRs with an intense longitudinal LSPR peak at 650 nm"}
+      },
+      "post_synthesis_modification": "CTAB removed, exchanged via PSSNa to sodium citrate or thiol-PEG-carboxylic acid"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "TEM size given only as ranges (20 to 30 nm length, 7 to 14 nm diameter, aspect ratio 2.1 ± 0.3), so no single values recorded. Crystal violet loaded onto PU film, not a drug-loading metric."
+}

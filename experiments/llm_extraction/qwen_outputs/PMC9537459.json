@@ -1,0 +1,409 @@
+{
+ "doi": "10.3389/fbioe.2022.1007151",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "seed preparation using sodium citrate and NaBH4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 20,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A 20 ml solution containing 0.25 mM HAuCl4 and 0.25 mM sodium citrate was prepared"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "ice-cold NaBH4 (0.60 ml, 0.10 M) solution was added to the solution to get seeds"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 20,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A 20 ml solution containing 0.25 mM HAuCl4 and 0.25 mM sodium citrate was prepared"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The seeds can be used after storing at 25°C for 2 h–5 h"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "The seeds can be used after storing at 25°C for 2 h–5 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 11,
+     "sd": null,
+     "evidence": "stirred for 10 min to get 11 nm AuNSs"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "growth of AuNSs using seeds",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.6,
+     "concentration_mM": 15,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Growth solution was the mixture of CTAB (0.3645 g in 8.2 ml H2O), HAuCl4 (0.60 ml, 15 mM), ascorbic acid (0.20 ml, 0.10 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 8.2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 364.5,
+     "evidence": "Growth solution was the mixture of CTAB (0.3645 g in 8.2 ml H2O), HAuCl4 (0.60 ml, 15 mM), ascorbic acid (0.20 ml, 0.10 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.2,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Growth solution was the mixture of CTAB (0.3645 g in 8.2 ml H2O), HAuCl4 (0.60 ml, 15 mM), ascorbic acid (0.20 ml, 0.10 M)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 10,
+    "evidence": "The 1.0 ml of seed was added into growth solution and stirred for 10 min to get 11 nm AuNSs"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 31.55,
+     "sd": 0.44,
+     "evidence": "The CTAB capped gold nanospheres (AuNSs) with average diameter of 31.55 nm ± 0.44 nm were synthesized"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth of AuNRs using CTAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.12,
+     "concentration_mM": 15,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The solution was stirred for 2 min and stored at 25.5°C for 0.5 h–2 h to get seeds"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 3.5,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AuNRs were prepared by mixing CTAB (3.5 ml, 0.10 M), HAuCl4 (0.12 ml, 15 mM), and ice-cold NaBH4 solution (0.50 ml, 10 mM) at 25.5°C"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.5,
+     "concentration_mM": 10000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AuNRs were prepared by mixing CTAB (3.5 ml, 0.10 M), HAuCl4 (0.12 ml, 15 mM), and ice-cold NaBH4 solution (0.50 ml, 10 mM) at 25.5°C"
+    }
+   ],
+   "temperature_C": {
+    "value": 25.5,
+    "evidence": "AuNRs were prepared by mixing CTAB (3.5 ml, 0.10 M), HAuCl4 (0.12 ml, 15 mM), and ice-cold NaBH4 solution (0.50 ml, 10 mM) at 25.5°C"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "The solution was stirred for 2 min and stored at 25.5°C for 0.5 h–2 h to get seeds"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 8.57,
+     "sd": 1.27,
+     "evidence": "The gold nanorods (AuNRs) with an average length of 32.14 nm ± 0.77 nm and diameter of 8.57 nm ± 1.27 nm were prepared"
+    },
+    "rod_length_nm": {
+     "value": 32.14,
+     "sd": 0.77,
+     "evidence": "The gold nanorods (AuNRs) with an average length of 32.14 nm ± 0.77 nm and diameter of 8.57 nm ± 1.27 nm were prepared"
+    },
+    "rod_width_nm": {
+     "value": 8.57,
+     "sd": 1.27,
+     "evidence": "The gold nanorods (AuNRs) with an average length of 32.14 nm ± 0.77 nm and diameter of 8.57 nm ± 1.27 nm were prepared"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "growth of AuNRs using CTAB and seeds",
+   "uses_seed_from": "S3",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.5,
+     "concentration_mM": 15,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The solutions of HAuCl4 (0.50 ml, 15 mM), AgNO3 (0.40 ml, 4.0 mM), and ascorbic acid (0.124 ml 0.079 M) were added into CTAB solution (0.3645 g in 8.86 ml H2O)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 8.86,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 364.5,
+     "evidence": "The solutions of HAuCl4 (0.50 ml, 15 mM), AgNO3 (0.40 ml, 4.0 mM), and ascorbic acid (0.124 ml 0.079 M) were added into CTAB solution (0.3645 g in 8.86 ml H2O)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.124,
+     "concentration_mM": 79,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The solutions of HAuCl4 (0.50 ml, 15 mM), AgNO3 (0.40 ml, 4.0 mM), and ascorbic acid (0.124 ml 0.079 M) were added into CTAB solution (0.3645 g in 8.86 ml H2O)"
+    },
+    {
+     "role": "other",
+     "name": "AgNO3",
+     "volume_mL": 0.4,
+     "concentration_mM": 4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The solutions of HAuCl4 (0.50 ml, 15 mM), AgNO3 (0.40 ml, 4.0 mM), and ascorbic acid (0.124 ml 0.079 M) were added into CTAB solution (0.3645 g in 8.86 ml H2O)"
+    }
+   ],
+   "temperature_C": {
+    "value": 27,
+    "evidence": "The mixture was incubated at 27.0°C for 12 h to obtain AuNRs"
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "The mixture was incubated at 27.0°C for 12 h to obtain AuNRs"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 8.57,
+     "sd": 1.27,
+     "evidence": "The gold nanorods (AuNRs) with an average length of 32.14 nm ± 0.77 nm and diameter of 8.57 nm ± 1.27 nm were prepared"
+    },
+    "rod_length_nm": {
+     "value": 32.14,
+     "sd": 0.77,
+     "evidence": "The gold nanorods (AuNRs) with an average length of 32.14 nm ± 0.77 nm and diameter of 8.57 nm ± 1.27 nm were prepared"
+    },
+    "rod_width_nm": {
+     "value": 8.57,
+     "sd": 1.27,
+     "evidence": "The gold nanorods (AuNRs) with an average length of 32.14 nm ± 0.77 nm and diameter of 8.57 nm ± 1.27 nm were prepared"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S5",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "PEGylation and dye conjugation",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "Amine-PEG-thiol",
+     "volume_mL": 1,
+     "concentration_mM": 0.12,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "After addition of 1 ml Amine-PEG-thiol (MW 5,000, 0.12 mM) mixture to 5 ml of AuNSs or AuNRs (the concentration of AuNSs or AuNRs was concentrated to 15.0 nM), the mixture was stirred for 2 h at 24°C to allow complete conjugation via an Au-S bond"
+    },
+    {
+     "role": "other",
+     "name": "Cy5-NHS",
+     "volume_mL": 1,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The pellet was resuspended in 1 ml of Cy5-NHS or AF488-NHS (10 μM) in PB solution (pH 7.4)"
+    },
+    {
+     "role": "other",
+     "name": "AF488-NHS",
+     "volume_mL": 1,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The pellet was resuspended in 1 ml of Cy5-NHS or AF488-NHS (10 μM) in PB solution (pH 7.4)"
+    }
+   ],
+   "temperature_C": {
+    "value": 24,
+    "evidence": "the mixture was stirred for 2 h at 24°C to allow complete conjugation via an Au-S bond"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "the mixture was stirred for 2 h at 24°C to allow complete conjugation via an Au-S bond"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 77.74,
+     "sd": null,
+     "evidence": "And the size of Amine-PEG-thiol modified AuNSs and AuNRs was 77.74 nm and 87.78 nm, respectively"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 8.39,
+     "evidence": "The Zeta potential of Amine-PEG-thiol modified AuNSs and AuNRs was +8.39 mV and +5.95 mV, respectively"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S6",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "PEGylation and dye conjugation",
+   "uses_seed_from": "S4",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "Amine-PEG-thiol",
+     "volume_mL": 1,
+     "concentration_mM": 0.12,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "After addition of 1 ml Amine-PEG-thiol (MW 5,000, 0.12 mM) mixture to 5 ml of AuNSs or AuNRs (the concentration of AuNSs or AuNRs was concentrated to 15.0 nM), the mixture was stirred for 2 h at 24°C to allow complete conjugation via an Au-S bond"
+    },
+    {
+     "role": "other",
+     "name": "Cy5-NHS",
+     "volume_mL": 1,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The pellet was resuspended in 1 ml of Cy5-NHS or AF488-NHS (10 μM) in PB solution (pH 7.4)"
+    },
+    {
+     "role": "other",
+     "name": "AF488-NHS",
+     "volume_mL": 1,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The pellet was resuspended in 1 ml of Cy5-NHS or AF488-NHS (10 μM) in PB solution (pH 7.4)"
+    }
+   ],
+   "temperature_C": {
+    "value": 24,
+    "evidence": "the mixture was stirred for 2 h at 24°C to allow complete conjugation via an Au-S bond"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "the mixture was stirred for 2 h at 24°C to allow complete conjugation via an Au-S bond"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 87.78,
+     "sd": null,
+     "evidence": "And the size of Amine-PEG-thiol modified AuNSs and AuNRs was 77.74 nm and 87.78 nm, respectively"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 5.95,
+     "evidence": "The Zeta potential of Amine-PEG-thiol modified AuNSs and AuNRs was +8.39 mV and +5.95 mV, respectively"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes multiple syntheses for AuNSs and AuNRs, including seed preparation, growth, and post-synthesis modification with PEG and fluorescent dyes. The PEGylation and dye conjugation steps are treated as separate syntheses with 'Other' route. The TEM diameters and zeta potentials are reported for the PEGylated particles.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

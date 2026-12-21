@@ -1,0 +1,283 @@
+{
+ "doi": "10.1039/d1ra04764g",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate used as reducing and stabilizing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.5,
+     "concentration_mM": 500,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "500 μL of 0.5 mM HAuCl4 was magnetically dissolved in 100 mL of deionized water"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 5,
+     "concentration_mM": 500,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of sodium citrate (0.5 M) solution was added to the above solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CysA",
+     "volume_mL": 0.02,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 μL of CysA (10−4 M) aqueous solution was added to 10 mL of above mixture"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated until boiling point"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "the created color remained the same, 20 μL of CysA (10−4 M) aqueous solution was added to 10 mL of above mixture slowly"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 98,
+     "sd": null,
+     "evidence": "AuNP–CysA with 98 nm in size showed a maximum absorption wavelength at around 520 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 430,
+     "evidence": "the size of nanoparticles has increased to 430 nm"
+    },
+    "zeta_mV": {
+     "value": -25,
+     "evidence": "The zeta potential is negative (−25 mV)"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "AuNP–CysA with 98 nm in size showed a maximum absorption wavelength at around 520 nm"
+    }
+   },
+   "post_synthesis_modification": "CysA coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "HEPES buffer and potassium carbonate used to control pH and morphology",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_mM": 50000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 mL of HAuCl4 (50 mM) was mixed with 10 mL of distilled water"
+    },
+    {
+     "role": "pH",
+     "name": "HEPES",
+     "volume_mL": null,
+     "concentration_mM": 5000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "stirring HEPES solution (5 mM, pH = 6.15) was added to the above solution"
+    },
+    {
+     "role": "other",
+     "name": "potassium carbonate",
+     "volume_mL": 0.1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 microliters of potassium carbonate was immediately added to the above mixture"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "stirred at 30 °C to obtain a clear solution"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "stirring was continued for 10 minutes"
+   },
+   "pH": {
+    "value": 6.15,
+    "evidence": "HEPES solution (5 mM, pH = 6.15)"
+   },
+   "product": {
+    "shape": "flower",
+    "tem_diameter_nm": {
+     "value": 100,
+     "sd": null,
+     "evidence": "the average size of AuNFs was 100 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 23.9,
+     "evidence": "the zeta potential of AuNFs at pH 6.15 was 23.9 mV"
+    },
+    "spr_nm": {
+     "value": 550,
+     "evidence": "For AuNFs made at pH = 6.15 and 4.19, there are two peaks at 550 and 540 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "silver seeds used in growth process",
+   "uses_seed_from": "S4",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.1,
+     "concentration_mM": 50000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 μL of 50 mM HAuCl4 solution and 100 μL of 0.08 M ascorbic acid solution added at intervals of 1 minute"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.1,
+     "concentration_mM": 80000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 μL of 50 mM HAuCl4 solution and 100 μL of 0.08 M ascorbic acid solution added at intervals of 1 minute"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 364,
+     "evidence": "0.364 g of CTAB was added to deionized water"
+    },
+    {
+     "role": "seed",
+     "name": "Ag-seeds",
+     "volume_mL": 0.05,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 μL of silver seeds synthesized in the previous step added"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "temperature turned off and 60 μL of AgNO3, 100 μL of 50 mM HAuCl4 solution and 100 μL of 0.08 M ascorbic acid solution added at intervals of 1 minute"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "After 20 seconds of stirring, 50 μL of silver seeds synthesized in the previous step added"
+   },
+   "pH": null,
+   "product": {
+    "shape": "star",
+    "tem_diameter_nm": {
+     "value": 100,
+     "sd": null,
+     "evidence": "FE-SEM images of star-shaped AuNPs that have an average size of 100 to 60 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 42.6,
+     "evidence": "The zeta potential obtained is 42.6 mV"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Brust-Schiffrin",
+   "route_reason": "uses NaBH4 to reduce silver nitrate in cold solution",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "AgNO3",
+     "volume_mL": 0.156,
+     "concentration_mM": 16300,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "156 μL of AgNO3 (0.0163 M) and 250 μL of 0.005 sodium citrate (Na3C6H5O7) were added in 10 ccs of deionized water, respectively."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 0.25,
+     "concentration_mM": 5000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "156 μL of AgNO3 (0.0163 M) and 250 μL of 0.005 sodium citrate (Na3C6H5O7) were added in 10 ccs of deionized water, respectively."
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.4,
+     "concentration_mM": 40000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "400 μL of cold NaBH4 (0.04 M) added to the solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 4,
+    "evidence": "cold NaBH4 (0.04 M) added to the solution"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "This solution kept in a dark place for 2 hours"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Multiple syntheses of AuNPs with different morphologies (spheres, flowers, stars) and characterization methods (DLS, TEM, FE-SEM). The AuNFs synthesis was repeated at different pH values (6.15 and 4.19) with different sizes and zeta potentials. The AuNPs–CysA synthesis was characterized by DLS and UV-Vis. The AuNFs and AuNPs–CysA were tested with uric acid, leading to significant size increases. The Ag-seeds synthesis was used in the AuNFs growth step.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

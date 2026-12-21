@@ -1,0 +1,64 @@
+{
+  "doi": "10.1186/s12951-025-03099-2",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/NaBH4 seed solution for gold nanorods",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.25, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.25 mL of 10 mM HAuCl4 was added to 9.75 mL of 0.1 M CTAB solution at 30 °C"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 9.75, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.25 mL of 10 mM HAuCl4 was added to 9.75 mL of 0.1 M CTAB solution at 30 °C"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Then, 0.6 mL of 10 mM NaBH4 was added to the above solution"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "The “seed” solution was kept at 30 °C for another two hours."},
+      "time_min": {"value": 120, "evidence": "The “seed” solution was kept at 30 °C for another two hours."},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB growth solution with 0.2 mL AgNO3 (Au NR600)",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 2, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "2 mL of 10 mM HauCl4 solution was added into 40 mL of 0.1 M CTAB solution"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 40, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "2 mL of 10 mM HauCl4 solution was added into 40 mL of 0.1 M CTAB solution"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.2, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "different amounts of 10 mM AgNO3 solution were added to control the aspect ratio of Au NRs, 0.2 mL AgNO3 for Au NR600"},
+        {"role": "pH", "name": "HCl", "volume_mL": 0.8, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.8 mL of 1 M HCl was then added to the above solution"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.32, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.32 mL of 0.1 M ascorbic acid was added"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.096, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "96 µL of the “seed” solution was added to the “growth” solution"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "The growth of Au NRs was kept at 30 °C overnight."},
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "CTAB replaced by heparin, then PPy-PDA coating"
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB growth solution with 0.44 mL AgNO3 (Au NR800)",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 2, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "2 mL of 10 mM HauCl4 solution was added into 40 mL of 0.1 M CTAB solution"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 40, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "2 mL of 10 mM HauCl4 solution was added into 40 mL of 0.1 M CTAB solution"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.44, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.2 mL AgNO3 for Au NR600 and 0.44 mL AgNO3 for Au NR800"},
+        {"role": "pH", "name": "HCl", "volume_mL": 0.8, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.8 mL of 1 M HCl was then added to the above solution"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.32, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.32 mL of 0.1 M ascorbic acid was added"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.096, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "96 µL of the “seed” solution was added to the “growth” solution"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "The growth of Au NRs was kept at 30 °C overnight."},
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "CTAB replaced by heparin, then PPy-PDA coating"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Reported hydrodynamic sizes (30.4 x 255.0 nm; 190.1 nm) belong to the heparin/PPy-PDA coated agents, not bare rods, so not recorded."
+}

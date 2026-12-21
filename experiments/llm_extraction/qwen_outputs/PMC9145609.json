@@ -1,0 +1,139 @@
+{
+ "doi": "10.3390/pharmaceutics14051110",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "uses CTAB, AgNO3, HCl, and NaBH4 for rod growth",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.4,
+     "concentration_mM": 10.0,
+     "evidence": "0.4 mL of HAuCl4(aq) (10 mM)"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 10,
+     "concentration_mM": 100.0,
+     "evidence": "10 mL of CTAB (aq) (0.1 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.04,
+     "concentration_mM": null,
+     "evidence": "10–40 μL of the freshly prepared iced NaBH4 (aq) solution was injected into the growth solution by using a micropipette gun"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.0225,
+     "concentration_mM": 100.0,
+     "evidence": "22.5 μL of AgNO3(aq) (100 mM)"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": 0.01,
+     "concentration_mM": 1000.0,
+     "evidence": "10–30 μL of HCl (1 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "hydroquinone",
+     "volume_mL": 0.525,
+     "concentration_mM": 1000.0,
+     "evidence": "525 μL of hydroquinone (1 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirred at room temperature for 15 s and then placed at room temperature to rest for 16 h"
+   },
+   "time_min": {
+    "value": 960,
+    "evidence": "placed at room temperature to rest for 16 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 60,
+     "sd": 5,
+     "evidence": "the average length of GNR is 60 ± 5 nm"
+    },
+    "rod_length_nm": {
+     "value": 60,
+     "sd": 5,
+     "evidence": "the average length of GNR is 60 ± 5 nm"
+    },
+    "rod_width_nm": {
+     "value": 8,
+     "sd": 2,
+     "evidence": "the average width is 8 ± 2 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 1050,
+     "evidence": "the position of the maximum absorption peak of GNR is 1050 nm"
+    }
+   },
+   "post_synthesis_modification": "CTA coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "ligand exchange with CTA-SH",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "post_synthesis_modification",
+     "name": "CTA-SH",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "evidence": "fully mixed CTA-SH with GNR"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "left to rest for 2 h to fully react"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "left to rest for 2 h to fully react"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "CTA coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": "the conversion of DOX loading capacity is mainly through comparing the change of DOX concentration in buffer solution and supernatant",
+   "value": null,
+   "particle_size_nm": 60,
+   "surface_chemistry": "CTA-SH",
+   "evidence": "the conversion of DOX loading capacity is mainly through comparing the change of DOX concentration in buffer solution and supernatant"
+  }
+ ],
+ "notes": "The drug loading value is not explicitly stated in the text, only the method of measurement is described.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

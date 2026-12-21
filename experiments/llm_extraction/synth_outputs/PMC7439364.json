@@ -1,0 +1,145 @@
+{
+ "doi": "10.1021/acsomega.0c01939",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB seed with NaBH4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.12,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "120 μL of 25 mM HAuCl4 in 10 mL of 100 mM CTAB solution"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 10,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "120 μL of 25 mM HAuCl4 in 10 mL of 100 mM CTAB solution"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.06,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "ice-cold NaBH4 (60 μL, 10 mM)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB/AgNO3/ascorbic acid growth on seed",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 100,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of CTAB 100 mM"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1.5,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.5 mL of HAuCl4 25 mM"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.45,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "450 μL of AgNO3 25 mM"
+    },
+    {
+     "role": "reducer",
+     "name": "l-ascorbic acid",
+     "volume_mL": 0.27,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "270 μL of l-ascorbic acid 100 mM"
+    },
+    {
+     "role": "seed",
+     "name": "seed solution",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1000 μL of the seed solution"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 120,
+    "evidence": "After 2 h of reaction"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": {
+     "value": 39.2,
+     "sd": 6.2,
+     "evidence": "The TEM images indicate that the average length and width are 39.2 ± 6.2 and 10.7±1.7 nm, respectively"
+    },
+    "rod_width_nm": {
+     "value": 10.7,
+     "sd": 1.7,
+     "evidence": "The TEM images indicate that the average length and width are 39.2 ± 6.2 and 10.7±1.7 nm, respectively"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 820,
+     "evidence": "longitudinal (∼820 nm)"
+    }
+   },
+   "post_synthesis_modification": "mesoporous silica shell ~15 nm, then DOX adsorption"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "No drug loading numbers in text."
+}

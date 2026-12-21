@@ -1,0 +1,28 @@
+{
+  "doi": "10.1016/j.saa.2021.120237",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "HAuCl4 reduced by ascorbic acid in presence of porous graphene oxide at 100 C",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "mixed with 50 mM of HAuCl4 (1 mmol L−1) aqueous solution"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.5, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.5 mL of 1 M ascorbic acid"},
+        {"role": "other", "name": "porous graphene oxide (PGO)", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Typically, 1 mL of PGO (1 mg/mL) was mixed with 50 mM of HAuCl4"}
+      ],
+      "temperature_C": {"value": 100, "evidence": "0.5 mL of 1 M ascorbic acid and then heated at 100 °C for 1 h"},
+      "time_min": {"value": 60, "evidence": "0.5 mL of 1 M ascorbic acid and then heated at 100 °C for 1 h"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 100, "evidence": "formation of spherical Au NPs with a diameter of about 100 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Gold precursor concentration is stated inconsistently (50 mM vs 1 mmol L−1), so left null. Size is from SEM."
+}

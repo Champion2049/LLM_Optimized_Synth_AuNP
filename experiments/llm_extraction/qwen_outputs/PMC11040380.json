@@ -1,0 +1,212 @@
+{
+ "doi": "10.1002/advs.202307683",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth approach with CTAB as ligands",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4, CTAB and polystyrene sulfonate (PSS), sodium citrate, 1‐ethyl‐3‐(3‐dimethylaminopropyl) carbodiimide (EDC), N‐hydroxysuccinimide (NHS) were purchased from Sigma‐Aldrich Co. Ltd."
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "CTAB‐AuNRs were prepared utilizing a seed‐mediated growth approach, as previously detailed using CTAB as ligands to facilitate stabilization and regulate the synthesis process."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The resulting mixture was subjected to incubation at room temperature for 1 h."
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "The resulting mixture was subjected to incubation at room temperature for 1 h."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 109.1,
+     "sd": 7.7,
+     "evidence": "The average sizes, determined from TEM images, were found to be 109.1±7.7 nm for CTAB‐AuNRs"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 36.89,
+     "evidence": "CTAB‐AuNRs exhibited a positive ζ potential of 36.89 mV"
+    },
+    "spr_nm": {
+     "value": 819,
+     "evidence": "the absorption peak was observed at 819 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "PSS-assisted ligand exchange from CTAB-AuNRs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "PSS",
+     "volume_mL": 3,
+     "concentration_mM": null,
+     "concentration_pct_wv": 10,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a solution containing 3 ml of PSS, with a concentration of 10 g L−1 within a 5 mM NaCl solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 30,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the pellet was reconstituted in 30 ml sodium citrate solution (0.1 wt%)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The resulting mixture was subjected to incubation at room temperature for 1 h."
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "the pellet was reconstituted in 30 ml sodium citrate solution (0.1 wt%) and incubated for 12 h."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 109.6,
+     "sd": 9.1,
+     "evidence": "The average sizes, determined from TEM images, were found to be 109.6±9.1 nm for Cit‐AuNRs"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -19.59,
+     "evidence": "Cit‐AuNRs displayed a negative ζ potential, measured at −19.59 mV"
+    },
+    "spr_nm": {
+     "value": 808,
+     "evidence": "the UV‐vis spectra of Cit‐AuNRs exhibited a noticeable blue shift to 808 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "amide condensation reaction with Anti-TRPV1",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "EDC",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 191,
+     "evidence": "191 µg of EDC and 115 µg of NHS were introduced"
+    },
+    {
+     "role": "other",
+     "name": "NHS",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 115,
+     "evidence": "191 µg of EDC and 115 µg of NHS were introduced"
+    },
+    {
+     "role": "other",
+     "name": "Anti-TRPV1",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 10,
+     "evidence": "10 µg of the TRPV1 antibody was added"
+    }
+   ],
+   "temperature_C": {
+    "value": 4,
+    "evidence": "the mixture was allowed to react at 4 °C for 12 h."
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "the mixture was allowed to react at 4 °C for 12 h."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 110.5,
+     "sd": 6.2,
+     "evidence": "The average sizes, determined from TEM images, were found to be 110.5±6.2 nm for Cit‐AuNRs@Anti‐TRPV1"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -26.45,
+     "evidence": "Cit‐AuNRs@Anti‐TRPV1 exhibited a significant red‐shift in the absorption peak to 815 nm, which could be attributed to the conjugation of Anti‐TRPV1"
+    },
+    "spr_nm": {
+     "value": 815,
+     "evidence": "Cit‐AuNRs@Anti‐TRPV1 exhibited a significant red‐shift in the absorption peak to 815 nm"
+    }
+   },
+   "post_synthesis_modification": "conjugation with Anti-TRPV1"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "Anti-TRPV1",
+   "carrier_synthesis_id": "S3",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 110.5,
+   "surface_chemistry": "Citrate-functionalized AuNRs with amide bond conjugation to Anti-TRPV1",
+   "evidence": "Cit‐AuNRs@Anti‐TRPV1 were synthesized using condensation reaction involving the coupling of amino groups of TRPV1 antibody with the carboxyl groups on the surface of Cit‐AuNRs."
+  }
+ ],
+ "notes": "The Cit-AuNRs@Anti-TRPV1 synthesis is a post-synthesis modification of Cit-AuNRs. The zeta potential and SPR values for Cit-AuNRs@Anti-TRPV1 are inferred from the text but not explicitly stated as numerical values. The drug loading is not quantified but described as a conjugation process.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

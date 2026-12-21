@@ -1,0 +1,77 @@
+{
+ "doi": "10.1016/j.heliyon.2020.e05105",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction with trisodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid (HAuCl4)",
+     "volume_mL": null,
+     "concentration_mM": 250,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "An aqueous solution of 250 μM chloroauric acid (hydrated HAuCl4) was brought nearly to the boiling temp at 100 °C and stirred continuously with a cleaned and metal ion free stirrer."
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": null,
+     "concentration_mM": 600,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "For the reduction, 600 μM freshly prepared trisodium citrate solution was added quickly at once, resulting in a change in reaction mixture color from pale yellow to deep red to orange in the case of smaller size nanoparticles."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "An aqueous solution of 250 μM chloroauric acid (hydrated HAuCl4) was brought nearly to the boiling temp at 100 °C and stirred continuously with a cleaned and metal ion free stirrer."
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "After generating the persistent color, temperature was brought down to 25 °C, and colloidal GNPs solution was stirred for an additional 15 min."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": 5,
+     "evidence": "TEM confirmed nanorange of fabricated nanoparticles with sizes between 15-20 nm (Figure 1c)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 20,
+     "evidence": "surface modified GNPs are in the size range of 20 nm in hydrodynamic diameter."
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "This was further verified by UV visible spectroscopy with absorption maxima at 520, 528 and 535 nm respectively for the synthesized nanomaterials (Figure 1b)."
+    }
+   },
+   "post_synthesis_modification": "Bevacizumab conjugation"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "Bevacizumab",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 11.11,
+   "particle_size_nm": 15,
+   "surface_chemistry": "Citrate-stabilized GNPs with Bevacizumab conjugated",
+   "evidence": "250 μl of GNPs@Bevacizumab solution 11.11 mg/ml was added into hydrogel solution before adding of EDC."
+  }
+ ],
+ "notes": "The paper describes a synthesis of GNPs followed by conjugation of Bevacizumab. The drug loading is reported as 11.11 mg/ml, which is likely the concentration of Bevacizumab on the GNPs. The particle size is reported as 15-20 nm by TEM and 20 nm by DLS. The SPR is reported at 520 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

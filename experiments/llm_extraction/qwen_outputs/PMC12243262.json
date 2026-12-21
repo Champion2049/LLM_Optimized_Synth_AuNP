@@ -1,0 +1,97 @@
+{
+ "doi": "10.1063/5.0279643",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "synthesized via a seed-mediated growth method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "gold nanorods (AuNRs), which were synthesized via a seed-mediated growth method"
+    },
+    {
+     "role": "shape_director",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "gold nanorods (AuNRs), which were synthesized via a seed-mediated growth method"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": "gold nanorods (AuNRs), which were synthesized via a seed-mediated growth method"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "gold nanorods (AuNRs), which were synthesized via a seed-mediated growth method"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "gold nanorods (AuNRs), which were synthesized via a seed-mediated growth method"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 22,
+     "sd": 2,
+     "evidence": "the AuNRs had dimensions of 88 ± 6 nm in length and 22 ± 2 nm in width"
+    },
+    "rod_length_nm": {
+     "value": 88,
+     "sd": 6,
+     "evidence": "the AuNRs had dimensions of 88 ± 6 nm in length and 22 ± 2 nm in width"
+    },
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 808,
+     "evidence": "the characteristic absorption peaks within the NIR-I window, occurring at approximately 680 nm for Ce6 and 808 nm for AuNRs"
+    }
+   },
+   "post_synthesis_modification": "silica coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "Ce6",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_efficiency_pct",
+   "definition_given": null,
+   "value": 81,
+   "particle_size_nm": 500,
+   "surface_chemistry": null,
+   "evidence": "The successful recruitment of Ce6 and AuNRs, each separately, into the CMs was confirmed through fluorescence microscopy and TEM, respectively, with distinct fluorescence observed for Ce6 and electron-dense structures for AuNRs within the CMs [Figs. 1(e) and 1(f)]. The recruitment efficiency was further quantified by measuring the concentration of PT materials in the supernatant of the samples with and without GW26 peptide after centrifugation. This analysis revealed that Ce6 and AuNRs were recruited with efficiencies of 81% and 95%, respectively"
+  },
+  {
+   "drug": "AuNRs",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_efficiency_pct",
+   "definition_given": null,
+   "value": 95,
+   "particle_size_nm": 500,
+   "surface_chemistry": null,
+   "evidence": "The successful recruitment of Ce6 and AuNRs, each separately, into the CMs was confirmed through fluorescence microscopy and TEM, respectively, with distinct fluorescence observed for Ce6 and electron-dense structures for AuNRs within the CMs [Figs. 1(e) and 1(f)]. The recruitment efficiency was further quantified by measuring the concentration of PT materials in the supernatant of the samples with and without GW26 peptide after centrifugation. This analysis revealed that Ce6 and AuNRs were recruited with efficiencies of 81% and 95%, respectively"
+  }
+ ],
+ "notes": "The synthesis of AuNRs is described as being via a seed-mediated growth method, but no specific reagent amounts or conditions are provided in the excerpt. The particle size of 500 nm is from the CMs, not the AuNRs themselves.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,70 @@
+{
+ "doi": "10.1021/acsomega.3c02260",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Aqueous AvoSE was added to HAuCl4 and the bio-reduction reaction was indicated by a visible color change (Scheme 1). The AvoSE, which exhibited an orange color, was mixed with the pale yellow HAuCl4 aqueous solution (1 mM) and a rapid color change from pale yellow to purple occurred, indicating the formation of AuNPs from the Au3+ precursor."
+    },
+    {
+     "role": "reducer",
+     "name": "AvoSE",
+     "volume_mL": 0.2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 10.0,
+     "amount_mmol": null,
+     "mass_mg": 12.5,
+     "evidence": "The optimized parameters for the synthesis of AvoSE–AuNPs were 12.5 mg/mL AvoSE, pH 7, 80 °C, 1 mM HAuCl4 and 30 min synthesis time."
+    }
+   ],
+   "temperature_C": {
+    "value": 80,
+    "evidence": "The optimized parameters for the synthesis of AvoSE–AuNPs were 12.5 mg/mL AvoSE, pH 7, 80 °C, 1 mM HAuCl4 and 30 min synthesis time."
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "The optimized parameters for the synthesis of AvoSE–AuNPs were 12.5 mg/mL AvoSE, pH 7, 80 °C, 1 mM HAuCl4 and 30 min synthesis time."
+   },
+   "pH": {
+    "value": 7,
+    "evidence": "The optimized parameters for the synthesis of AvoSE–AuNPs were 12.5 mg/mL AvoSE, pH 7, 80 °C, 1 mM HAuCl4 and 30 min synthesis time."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 14,
+     "sd": 3.7,
+     "evidence": "Transmission electron microscopy (TEM) images revealed that the AvoSE–AuNPs were anisotropic and predominantly spherical in shape (Figure 5c). The AvoSE–AuNPs had an average core size of 14 ± 3.7 nm (Figure 5d), which is significantly smaller than that measured by DLS (101.39 ± 1.4 nm)."
+    },
+    "hydrodynamic_nm": {
+     "value": 101.39,
+     "evidence": "Figure 5a,b shows the average hydrodynamic size (101.39 ± 1.4 nm), PDI (0.295 ± 0.02), and ζ-potential (−24.26 ± 0.99 mV) of the optimized AvoSE–AuNPs."
+    },
+    "zeta_mV": {
+     "value": -24.26,
+     "evidence": "Figure 5a,b shows the average hydrodynamic size (101.39 ± 1.4 nm), PDI (0.295 ± 0.02), and ζ-potential (−24.26 ± 0.99 mV) of the optimized AvoSE–AuNPs."
+    },
+    "spr_nm": {
+     "value": 530,
+     "evidence": "The presence of a peak at ∼530 nm (Figure S2) showed that the AuNPs have not been transformed in the reaction and were still intact, thus indicating that they can be used in another cycle."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis uses avocado seed extract (AvoSE) as a reducing and stabilizing agent. The extract was prepared from dried avocado seeds. The optimized parameters for the synthesis were 12.5 mg/mL AvoSE, pH 7, 80 °C, 1 mM HAuCl4, and 30 min. The product was characterized by TEM, DLS, and zeta potential measurements. The SPR peak was observed at ~530 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

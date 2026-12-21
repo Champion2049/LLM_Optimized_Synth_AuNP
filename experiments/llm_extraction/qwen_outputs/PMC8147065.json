@@ -1,0 +1,100 @@
+{
+ "doi": "10.3390/nano11051113",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Reduction of Au(III) by tryptophan in the presence of pre-formed magnetite",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "CAu varied from 1 × 10−4 to 3 × 10−4 M"
+    },
+    {
+     "role": "reducer",
+     "name": "tryptophan",
+     "volume_mL": null,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "CTrp = 2 × 10−4 M"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "final Fe3O4/Au suspensions were dissolved at CAu = 3 × 10−3 M in polymer pluronic F68 and sodium citrate for further application."
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": null,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "initial alkaline medium (pH = 10) reached by a 1 N solution of sodium hydroxide"
+    },
+    {
+     "role": "other",
+     "name": "Fe3O4",
+     "volume_mL": null,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "C Fe3O4 = 5 × 10−5 M"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "chemical reduction of Au ions by tryptophan proceeded at boiling temperature"
+   },
+   "time_min": {
+    "value": 300,
+    "evidence": "photochemical process occurred at room temperature under UV light irradiation during 5 h using a light emission diode UV-C LED (LGInnotek) with a wavelength of λ = 278 nm and an output optical power density of P = 3.0 ± 0.1 mW/cm2 as a light source in the 40 mL quartz glass."
+   },
+   "pH": {
+    "value": 10,
+    "evidence": "initial alkaline medium (pH = 10)"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 9.1,
+     "sd": 1.2,
+     "evidence": "average sizes of gold NPs in the non-magnetic component were of d = 9.1 ± 1.2 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 55,
+     "evidence": "average hydrodynamic diameter of magnetite alone was around 45 nm, while Fe3O4/Au nanocomposites with gold content of 1 × 10−4–2 × 10−4 M were 10–20 nm larger"
+    },
+    "zeta_mV": {
+     "value": -22.2,
+     "evidence": "zeta potential values for chemically and photochemically prepared Fe3O4/Au samples (CAu = 2.5 × 10−4 M) were found to be −22.2 mV and −31.2 mV, correspondingly"
+    },
+    "spr_nm": {
+     "value": 524,
+     "evidence": "the intensity of the plasmon absorption band of nanosized gold increased with an increase in metal content from 1 × 10−4 to 2 × 10−4 M, which was accompanied with a shift of the LSPR peak from 524 to 532 nm"
+    }
+   },
+   "post_synthesis_modification": "pluronic F68 and sodium citrate"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves both chemical and photochemical methods. The chemical method is described in detail, while the photochemical method is also mentioned but not as thoroughly. The Fe3O4 nanoparticles are pre-synthesized via coprecipitation. The gold content varies across multiple samples, and the paper reports multiple sizes and optical properties for different concentrations. The zeta potential and hydrodynamic diameter are reported for CAu = 2.5 × 10−4 M. The shape is inferred from TEM data as spherical.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

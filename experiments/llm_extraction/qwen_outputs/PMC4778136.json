@@ -1,0 +1,135 @@
+{
+ "doi": "10.1038/srep22650",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "polydopamine synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "dopamine hydrochloride",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": 5,
+     "amount_mmol": null,
+     "mass_mg": 500,
+     "evidence": "An aqueous solution of dopamine hydrochloride (0.5 g/10 mL) was slowly injected dropwise into the above-mentioned mixture solution."
+    },
+    {
+     "role": "solvent",
+     "name": "ethanol",
+     "volume_mL": 40,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "An ammonia solution (NH4OH, 0.4 mL) was added to a mixture solution of EtOH (40 mL) and D.I. water (90 mL) under mild stirring at room temperature for 1 hour."
+    },
+    {
+     "role": "solvent",
+     "name": "DI water",
+     "volume_mL": 90,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "An ammonia solution (NH4OH, 0.4 mL) was added to a mixture solution of EtOH (40 mL) and D.I. water (90 mL) under mild stirring at room temperature for 1 hour."
+    },
+    {
+     "role": "pH",
+     "name": "NH4OH",
+     "volume_mL": 0.4,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "An ammonia solution (NH4OH, 0.4 mL) was added to a mixture solution of EtOH (40 mL) and D.I. water (90 mL) under mild stirring at room temperature for 1 hour."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "under mild stirring at room temperature for 1 hour."
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "The resulting solution was reacted for 30 hours."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of Au(III) with NaBH4",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "An aqueous solution of HAuCl4 (10 mM) was added to a suspension of the resulting PdopPs."
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": 5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The AuNPs were synthesized within the PdopPs by treatment with a NaBH4 (5 mM) solution for 30 minutes."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The dispersion was agitated vigorously on a shaking apparatus for 4 h to allow adsorption of the Au ions on the PdopPs."
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "The AuNPs were synthesized within the PdopPs by treatment with a NaBH4 (5 mM) solution for 30 minutes."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5,
+     "sd": 40,
+     "evidence": "The size of the released AuNPs was approximately 5–45 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 530,
+     "evidence": "A strong absorbance peak near 530 nm appeared due to the surface plasmon resonance (SPR) of AuNPs, confirming the release of the AuNPs from PdopP-Au3."
+    }
+   },
+   "post_synthesis_modification": "organic shell"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The PdopP-Au3 synthesis is a growth step using PdopPs as a template. The AuNPs are synthesized within the PdopPs and released later. The size of the released AuNPs is reported as 5–45 nm, but no specific average is given. The organic shell thickness is mentioned as 5 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

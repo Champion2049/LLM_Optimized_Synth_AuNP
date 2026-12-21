@@ -1,0 +1,67 @@
+{
+ "doi": "10.3390/nano12132146",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "synthesis of spherical AuNPs",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·4H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Hydrogen tetrachloroaurate (III) (HAuCl4·4H2O, ≥99.9% trace metals basis)"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 2,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2% MPTMS was prepared in toluene"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "The slide glass was soaked in the AuNPs solution for 30 min"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 18.09,
+     "sd": 2.35,
+     "evidence": "The AuNPs in the FESEM image were used for particle size analysis. The result shows that the mean particle size was 18.09 ± 2.35 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 525,
+     "evidence": "The absorption peak demonstrated a maximum at 525 ± 0.6 nm"
+    }
+   },
+   "post_synthesis_modification": "MPTMS coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of AuNPs is described as similar to a previous study, but the specific details of the synthesis are not provided in the excerpt. The modification process is detailed, including MPTMS coating and AuNP functionalization.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

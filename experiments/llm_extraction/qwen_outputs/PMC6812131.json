@@ -1,0 +1,69 @@
+{
+ "doi": "10.1021/acsomega.9b02389",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate-mediated reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an aqueous solution of 1 mM HAuCl4 was heated in a flask fitted with condenser"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 10,
+     "concentration_mM": 77.6,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of 77.6 mM trisodium citrate solution was added to the above system instantly"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "When the solution was boiled"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "the mixed solution was heated for another 10 min under vigorous stirring"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12.5,
+     "sd": null,
+     "evidence": "The TEM image from the final solution proved the spherical shape and mean size of citrate-GNPs (∼12.5 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 11.9,
+     "evidence": "The average diameter was 11.9 nm with a PDI value of 0.730"
+    },
+    "zeta_mV": {
+     "value": -34.4,
+     "evidence": "The zeta potential data revealed the information about the charge on the surface of GNPs, which was negative here (−34.4 mV)"
+    },
+    "spr_nm": {
+     "value": 525,
+     "evidence": "The synthesis of citrate-GNPs was confirmed by observing the LSPR absorbance peak at λmax = 525 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper does not report drug loading data. The synthesis is described as a one-step method with citrate as both reducer and stabilizer. The TEM and DLS sizes are both reported, with TEM at 12.5 nm and DLS at 11.9 nm. The zeta potential is reported as -34.4 mV. The LSPR peak is at 525 nm. The paper focuses on the use of citrate-GNPs for colorimetric detection of Metformin.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

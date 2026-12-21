@@ -1,0 +1,42 @@
+{
+  "doi": "10.1038/s41598-025-88862-z",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of boiling chloroauric acid",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "chloroauric acid", "volume_mL": 10, "concentration_mM": 0.10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "A 0.10 mM chloroauric acid solution (10 mL) was heated under reflux to its boiling point"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 0.7, "concentration_mM": 38.80, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "then 0.7 mL of 38.80 mM trisodium citrate solution was added dropwise"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "A 0.10 mM chloroauric acid solution (10 mL) was heated under reflux to its boiling point"},
+      "time_min": {"value": 30, "evidence": "added dropwise while being vigorously stirred mechanically for 30 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 9, "sd": null, "evidence": "Transmission electron microscopy (TEM) revealed that the resulting nanoparticles had an average size of approximately 9 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 203.1, "evidence": "with a hydrodynamic diameter of 203.1 nm"},
+        "zeta_mV": {"value": -11.84, "evidence": "was − 11.84 mV (Fig. 5)"},
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "loaded with [99mTc]Tc-compound 3 (benzenesulfonamide derivative)"
+    }
+  ],
+  "drug_loading": [
+    {"drug": "[99mTc]Tc-compound 3",
+     "carrier_synthesis_id": "S1",
+     "metric": "loading_efficiency_pct",
+     "definition_given": "The loading efficiency was calculated by dividing the radioactivity of the precipitate by the total radioactivity (precipitate plus supernatant).",
+     "value": 83.2,
+     "particle_size_nm": 9,
+     "surface_chemistry": "citrate-stabilized AuNPs, radiolabeled compound 3 added dropwise under ultrasonication 1:1",
+     "evidence": "A high loading capacity of 83.2% was achieved after 1 h."}
+  ],
+  "notes": "Text calls 83.2% a loading capacity but defines it as loading efficiency. Hydrodynamic and zeta values may refer to the citrate-AuNPs as described in this paragraph."
+}

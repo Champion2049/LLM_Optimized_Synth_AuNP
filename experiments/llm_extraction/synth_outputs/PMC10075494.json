@@ -1,0 +1,70 @@
+{
+  "doi": "10.1007/s00604-023-05748-5",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "sodium citrate reduction of HAuCl4 in boiling water",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "HAuCl4·4H2O",
+          "volume_mL": 1,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "1 mL of HAuCl4·4H2O (10 mg/mL) was added into 99 mL of deionized water"
+        },
+        {
+          "role": "solvent",
+          "name": "deionized water",
+          "volume_mL": 99,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "1 mL of HAuCl4·4H2O (10 mg/mL) was added into 99 mL of deionized water"
+        },
+        {
+          "role": "reducer",
+          "name": "sodium citrate",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": 2,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "Then a solution of 2% (w/V) sodium citrate was quickly added, and the solution immediately turned black and then slowly turned fuchsia."
+        }
+      ],
+      "temperature_C": {
+        "value": null,
+        "boiling_or_reflux": true,
+        "evidence": "The mixture was heated and stirred until boiling."
+      },
+      "time_min": {
+        "value": 15,
+        "evidence": "The mixture was heated and refluxed for 15 min, then cooled to room temperature."
+      },
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {
+          "value": 16,
+          "sd": null,
+          "evidence": "S3, the diameter of the AuNPs synthesized was about 16 nm, while that of the AuNPs modified with MB was about 33 nm."
+        },
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "attachment of sulfhydryl-modified MB (AuNP/MB), giving a DLS size of about 33 nm"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "The citrate reduction is stated to follow the authors' previous work [23] but the full recipe is given here, so it is recorded as described. The HAuCl4·4H2O stock is 10 mg/mL (mg/mL not converted to mM) and 1 mL was used; the volume of the 2% (w/V) sodium citrate solution added is not stated. No particle shape is named in the excerpt, so shape is null. The 16 nm diameter is quoted from Fig. S3 next to the TEM description, so it is treated as a TEM size, but the excerpt also says particle sizes were measured with a Zeta/nanosizer (DLS), so the assignment is ambiguous; the 33 nm value refers to the MB-modified particles (AuNP/MB) and is not attached to the AuNP synthesis. The MB attachment (3 μL of 100 μM MB reduced with 5 mM TECP, then 100 μL AuNPs, overnight at −4 °C, centrifuged 3× at 4 °C, 12000 rpm, 30 min) is treated as post-synthesis modification, not a separate gold synthesis. No drug loading metric is reported."
+}

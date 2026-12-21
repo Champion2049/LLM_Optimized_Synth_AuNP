@@ -1,0 +1,136 @@
+{
+ "doi": "10.1016/j.ultsonch.2022.105940",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Citrus peel extract used as reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 7.85,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4·3H2O stock solution (1%, w/v; 7.85 mL) was mixed with different volume of CPE"
+    },
+    {
+     "role": "reducer",
+     "name": "Citrus peel extract (CPE)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4·3H2O stock solution (1%, w/v; 7.85 mL) was mixed with different volume of CPE"
+    }
+   ],
+   "temperature_C": {
+    "value": 50,
+    "evidence": "ultrasonic temperature (50, 57.5, 65, 72.5, 80 ℃)"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "ultrasonic time (10, 15, 20, 25, 30 min)"
+   },
+   "pH": {
+    "value": 6,
+    "evidence": "pH (6, 7, 8, 9, 10)"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13.65,
+     "sd": 3.9,
+     "evidence": "TEM image (Fig. 4D) confirmed that the synthesized AuNPs were mostly spherical and the particle size of AuNPs-U (13.65 ± 3.90 nm) was significantly smaller than that of AuNPs-NU (16.80 ± 4.41 nm)"
+    },
+    "hydrodynamic_nm": {
+     "value": 52.44,
+     "sd": 5.04,
+     "evidence": "the MPS of AuNPs-U was 52.44 ± 5.04 nm that was significantly lower than that of AuNPs-NU (81.34 ± 4.93 nm)"
+    },
+    "zeta_mV": {
+     "value": -38.76,
+     "sd": 4.73,
+     "evidence": "The zeta potential values of AuNPs-U and AuNPs-NU were −38.76 ± 4.73 mV and −42.02 ± 3.77 mV, respectively"
+    },
+    "spr_nm": {
+     "value": 551,
+     "evidence": "a characteristic absorbance peak of AuNPs was found at 551 nm (AuNPs-U)"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Citrus peel extract used as reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 7.85,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4·3H2O stock solution (1%, w/v; 7.85 mL) was mixed with different volume of CPE"
+    },
+    {
+     "role": "reducer",
+     "name": "Citrus peel extract (CPE)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4·3H2O stock solution (1%, w/v; 7.85 mL) was mixed with different volume of CPE"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "AuNPs were also synthesized without ultrasound treatment to compare the differences of AuNPs prepared with or without ultrasonication, namely, AuNPs-U and AuNPs-NU, respectively"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "AuNPs were also synthesized without ultrasound treatment to compare the differences of AuNPs prepared with or without ultrasonication, namely, AuNPs-U and AuNPs-NU, respectively"
+   },
+   "pH": {
+    "value": 6,
+    "evidence": "pH (6, 7, 8, 9, 10)"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 16.8,
+     "sd": 4.41,
+     "evidence": "TEM image (Fig. 4D) confirmed that the synthesized AuNPs were mostly spherical and the particle size of AuNPs-U (13.65 ± 3.90 nm) was significantly smaller than that of AuNPs-NU (16.80 ± 4.41 nm)"
+    },
+    "hydrodynamic_nm": {
+     "value": 81.34,
+     "sd": 4.93,
+     "evidence": "the MPS of AuNPs-U was 52.44 ± 5.04 nm that was significantly lower than that of AuNPs-NU (81.34 ± 4.93 nm)"
+    },
+    "zeta_mV": {
+     "value": -42.02,
+     "sd": 3.77,
+     "evidence": "The zeta potential values of AuNPs-U and AuNPs-NU were −38.76 ± 4.73 mV and −42.02 ± 3.77 mV, respectively"
+    },
+    "spr_nm": {
+     "value": null,
+     "evidence": null
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes two syntheses: AuNPs-U (with ultrasound) and AuNPs-NU (without ultrasound). The synthesis conditions for both are varied (temperature, pH, time, power, etc.), but the optimal conditions are not explicitly stated in the excerpt. The characterization data for both syntheses is included.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

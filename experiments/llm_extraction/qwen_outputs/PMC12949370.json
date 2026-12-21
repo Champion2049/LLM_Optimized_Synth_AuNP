@@ -1,0 +1,66 @@
+{
+ "doi": "10.1002/mp.70372",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4 ⋅ H2O",
+     "volume_mL": 1.18,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.18 mL of 1% HAuCl4 ⋅ H2O"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate tribasic dihydrate",
+     "volume_mL": 1.2,
+     "concentration_pct_wv": 5,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.2 mL of 5% sodium citrate tribasic dihydrate"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "brought to a boil"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "left to boil for another 10 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13.6,
+     "sd": 1.21,
+     "evidence": "TEM images of citrate‐capped GNPs confirm the core diameter at 13.6 nm ± 1.21 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 18.2,
+     "evidence": "the functionalization of the GNPs with both PEG and RGD increased the nanoparticle's hydrodynamic diameter from 18.2 nm ± 0.3 nm"
+    },
+    "zeta_mV": {
+     "value": -33.1,
+     "evidence": "Citrate‐capped GNPs exhibit strong negatively charged surface potential due to the citrate molecules. Upon functionalization with neutral PEG and RGD, the zeta potential is shifted from −33.1 mV for bare GNPs"
+    },
+    "spr_nm": {
+     "value": 521.8,
+     "evidence": "For citrate‐capped GNPs, the spectral absorbance peaked at 521.8 nm"
+    }
+   },
+   "post_synthesis_modification": "PEGylation with PEG 2000 Da and RGD peptide 1600 Da at 2:1 ratio"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper reports a TEM diameter of 13.6 nm and a DLS hydrodynamic diameter of 18.2 nm for the bare GNPs. The UV-VIS method estimates the diameter as 11 nm with an error of 18%. The PEGylation and RGD functionalization increased the hydrodynamic diameter to 30.7 nm. The zeta potential shifted from -33.1 mV to 0.27 mV after functionalization. The post-synthesis modification is described as PEGylation with PEG 2000 Da and RGD peptide 1600 Da at a 2:1 ratio.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

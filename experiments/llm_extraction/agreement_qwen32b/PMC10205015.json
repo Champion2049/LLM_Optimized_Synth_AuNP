@@ -1,0 +1,188 @@
+{
+ "doi": "10.3389/fimmu.2023.1128582",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seeded growth approach",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "evidence": "1 mL of HAuCl4 (25 mM) was injected."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 150,
+     "concentration_mM": 2.2,
+     "evidence": "a 150 mL of freshly prepared reducing solution of sodium citrate (SC, 2.2 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 150,
+     "concentration_mM": 2.2,
+     "evidence": "a 150 mL of freshly prepared reducing solution of sodium citrate (SC, 2.2 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "tannic acid",
+     "volume_mL": 0.1,
+     "concentration_mM": 2.5,
+     "evidence": "0.1 mL of tannic acid (TA, 2.5 mM)"
+    },
+    {
+     "role": "pH",
+     "name": "K2CO3",
+     "volume_mL": 1,
+     "concentration_mM": 150,
+     "evidence": "1 mL of potassium carbonate (K2CO3, 150 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 70,
+    "evidence": "The solution was kept at 70°C for 5 min more to ensure complete reaction of the gold precursor."
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "The solution was kept at 70°C for 5 min more to ensure complete reaction of the gold precursor."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5,
+     "evidence": "5 nm citrate-stabilized Au NPs were producted following Piella et al."
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "Citrate-stabilized Au NPs display a well-defined surface plasmon resonance (SPR) peak."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seeded growth approach",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "evidence": "1 mL of HAuCl4 (25 mM) was injected."
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 150,
+     "concentration_mM": 2.2,
+     "evidence": "a solution of 2.2 mM sodium citrate (SC) in Milli-Q water (150 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "The reaction was cooled until the temperature of the solution reached 90°C."
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "After 30 min, the reaction was finished."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "evidence": "20nm and 50nm citrate-stabilized Au NPs were produced following Bastus et al."
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "Citrate-stabilized Au NPs display a well-defined surface plasmon resonance (SPR) peak."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seeded growth approach",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "evidence": "1 mL of HAuCl4 (25 mM) was injected."
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 55,
+     "concentration_mM": 2.2,
+     "evidence": "55 mL of SC (2.2 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "The reaction was cooled until the temperature of the solution reached 90°C."
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "After 30 min, the reaction was finished."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 50,
+     "evidence": "20nm and 50nm citrate-stabilized Au NPs were produced following Bastus et al."
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "Citrate-stabilized Au NPs display a well-defined surface plasmon resonance (SPR) peak."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "mRNA",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 48,
+   "particle_size_nm": 50,
+   "surface_chemistry": "AUT",
+   "evidence": "Spectrophotometric results reveal a loading of 48% (9.3 ng/µl) for NPs-AUT and 45% (8.7 ng/µl) for NPs-PEI for 50 nm Au NPs."
+  },
+  {
+   "drug": "mRNA",
+   "carrier_synthesis_id": "S3",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 45,
+   "particle_size_nm": 50,
+   "surface_chemistry": "PEI",
+   "evidence": "Spectrophotometric results reveal a loading of 48% (9.3 ng/µl) for NPs-AUT and 45% (8.7 ng/µl) for NPs-PEI for 50 nm Au NPs."
+  }
+ ],
+ "notes": "The paper describes the synthesis of 5, 20, and 50 nm citrate-stabilized Au NPs using a seeded growth method. The 5 nm NPs were synthesized using a method involving tannic acid and potassium carbonate, while the 20 and 50 nm NPs were synthesized using a method involving repeated growth steps. The NPs were then functionalized with cationic molecules (AUT and PEI) and loaded with mRNA. The drug loading was measured using spectrophotometry.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

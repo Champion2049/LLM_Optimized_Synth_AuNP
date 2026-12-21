@@ -1,0 +1,135 @@
+{
+ "doi": "10.3390/s20082229",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "HAuCl4 and TSC used with boiling",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.1,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 µL of 25 mM HAuCl4 was mixed with 10 mL of DI water"
+    },
+    {
+     "role": "reducer",
+     "name": "TSC",
+     "volume_mL": 0.3,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "300 µL of 1% TSC was then added to the solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "the obtained solution was boiled at 100 °C"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "the solution was kept in dark for 30 min for seeding crystallization of Au nanoseeds"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 18.27,
+     "sd": 0.08,
+     "evidence": "the average diameter of 18.27 ± 0.08 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 521,
+     "evidence": "the spectra of Au nanoseeds exhibited a characteristic peak at 521 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "uses Au nanoseeds and EDTA as protective agent",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.1,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 µL of 25 mM HAuCl4 were firstly added into 100 mL of DI water"
+    },
+    {
+     "role": "reducer",
+     "name": "TSC",
+     "volume_mL": 0.02,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 µL of 1% TSC and 100 µL of 0.1 M EDTA were added to the mixture"
+    },
+    {
+     "role": "stabilizer",
+     "name": "EDTA",
+     "volume_mL": 0.1,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 µL of 1% TSC and 100 µL of 0.1 M EDTA were added to the mixture"
+    },
+    {
+     "role": "seed",
+     "name": "Au nanoseeds",
+     "volume_mL": 0.05,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 µL of the Au nanoseed solution and 100 µL of 25 mM HAuCl4 were firstly added into 100 mL of DI water"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 30,
+    "evidence": "the solution was kept in the dark for 30 min for stabilization"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 53.52,
+     "sd": 0.36,
+     "evidence": "monodisperse spherical nanostructures with the average diameter of 53.52 ± 0.36 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 560,
+     "evidence": "the resonance peak of AuNSps located at 560 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "AuNSps refers to Au nanospheres. The synthesis of AuNSps is a seed-mediated growth method using Au nanoseeds from the Turkevich method. The XRD and EDX data confirm the composition and crystallinity of the AuNSps.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

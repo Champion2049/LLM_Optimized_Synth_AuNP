@@ -1,0 +1,78 @@
+{
+ "doi": "10.3390/pharmaceutics13060822",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "reduction of auric salt with sodium citrate under heat",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of tetra chloroauric acid solution (HAuCl4, 1 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate dihydrate",
+     "volume_mL": null,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a solution of sodium citrate dihydrate (38.8 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "heated at constant reflux for about 5 to 10 min"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "maintaining reflux for exactly 30 min from the time the citrate was added"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12,
+     "sd": 1,
+     "evidence": "they have an average size of 12 ± 1 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 12.4,
+     "evidence": "the average size of the AuNS is 12.4 ± 1.7 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 519,
+     "evidence": "an absorption maximum at 519 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "Ang-(1-9)",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 150,
+   "surface_chemistry": null,
+   "evidence": "when comparing the size of the empty pNPs with those containing the peptide, it was observed that the EE/Alg/Ang-(1-9) pNPs in which the polyanion predominates present up to <55 nm of difference for the same charge ratios versus empty EE/Alg pNPs."
+  }
+ ],
+ "notes": "The synthesis of EE/Alg pNPs is described but not detailed in terms of reagents and conditions. The AuNS are synthesized separately and then incorporated into the hybrid pNPs. The drug loading is inferred from DLS size differences but no specific loading percentage is given.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

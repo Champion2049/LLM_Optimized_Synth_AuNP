@@ -1,0 +1,47 @@
+{
+  "doi": "10.1021/acsomega.4c06968",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "boiling HAuCl4 reduced by trisodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 50, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "50 mL of 1 mM aqueous HAuCl4 solution was heated to boiling under vigorous magnetic stirring"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 1.65, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "trisodium citrate solution (0.1 M, 1.65 mL) was added to the boiling mixture"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "50 mL of 1 mM aqueous HAuCl4 solution was heated to boiling under vigorous magnetic stirring"},
+      "time_min": {"value": 5, "evidence": "After 5 min, the heater was turned off."},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 19.8, "sd": null, "evidence": "with particle size in the range 15–26 nm and an average size of 19.8 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 519, "evidence": "resultant absorption maxima at 519 nm"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "in situ reduction of HAuCl4 by polydopamine shell on Fe3O4@PDA (low HAuCl4, 20 uL)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.02, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "mixed with different amounts of chloroauric acid solution at a fixed concentration (1 mM)"},
+        {"role": "other", "name": "Fe3O4@PDA", "volume_mL": 2, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 2, "evidence": "a fixed amount (2 mg in 2 mL of DI water) of Fe3O4@PDA nanosuspension"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 180, "evidence": "after 3 h of interaction time"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "supported on Fe3O4@PDA (sample Fe3O4@PDA@HAuCl4-l, 20 uL of HAuCl4; the -m and -h samples use 40 and 100 uL)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S2 stands for the family of Fe3O4@PDA@HAuCl4 samples (20, 40, 100 uL of 1 mM HAuCl4); only the 20 uL case is recorded. Individual AuNP sizes on the supports are not given in the excerpt (Scherrer crystallite size 9.6 nm is XRD, not recorded). Fe3O4 polyol synthesis ignored."
+}

@@ -1,0 +1,91 @@
+{
+ "doi": "10.1186/s12938-023-01131-w",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated synthesis of AuNRs with CTAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.25,
+     "concentration_mM": 10.0,
+     "evidence": "A solution of 0.25 ml gold salt (10 mM) was mixed with a 7.5 ml CTAB solution (100 mM) in a 25-ml round bottom balloon under stirring"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10.0,
+     "evidence": "ice-cold NaBH4 solution (0.6 mL, 10 mM) was added"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 7.5,
+     "concentration_mM": 100.0,
+     "evidence": "mixed with a 7.5 ml CTAB solution (100 mM) in a 25-ml round bottom balloon under stirring"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_mM": 10.0,
+     "evidence": "growth solution was prepared by adding CTAB (1 l, 100 mM), chloroauric acid (HAuCl4, 50 ml, 10 mM), silver nitrate (AgNO3, 9 ml, 10 mM), and sulfuric acid (20 ml, 0.5 mM) to 2000-mL round bottom flask"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 9,
+     "concentration_mM": 10.0,
+     "evidence": "silver nitrate (AgNO3, 9 ml, 10 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 8,
+     "concentration_mM": 100.0,
+     "evidence": "ascorbic acid (8 ml, 100 mM) was added under a strong stirring"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 1,
+     "concentration_mM": 100.0,
+     "evidence": "CTAB (1 l, 100 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "incubated at 30 °C for 6 h"
+   },
+   "time_min": {
+    "value": 360,
+    "evidence": "incubated at 30 °C for 6 h"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 54.2,
+     "sd": 9.1,
+     "evidence": "Based on TEM measurements, the length of AuNRs was 54.2 ± 9.1 nm"
+    },
+    "spr_nm": {
+     "value": 800,
+     "evidence": "The formation of AuNRs was confirmed using UV–visible spectroscopy, which showed two notable plasmon peaks, one at 510 nm and the other at 800 nm"
+    },
+    "zeta_mV": {
+     "value": 41.3,
+     "evidence": "The zeta potential measurements of AuNRs@BSA, AuNRs@cetyltrimethylammonium bromide (CTAB), Fe3O4@CMD, and nanohybrids were − 31.3 ± 4.7 mV, 41.3 ± 5.6 mV, − 15.3 ± 1.5 mV, and − 23.3 ± 3.0 mV, respectively"
+    }
+   },
+   "post_synthesis_modification": "CTAB replaced with BSA"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of AuNRs@BSA-Fe3O4@CMD is described as a three-step process, but only the AuNRs@BSA synthesis is detailed in the provided text. The Fe3O4@CMD and conjugation steps are not described in sufficient detail for extraction.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,72 @@
+{
+ "doi": "10.3390/nano13192697",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "sodium citrate reduction of boiling HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 6,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "6 mL of HAuCl4 10 mM were added to 112 mL of boiling water"
+    },
+    {
+     "role": "solvent",
+     "name": "water",
+     "volume_mL": 112,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "6 mL of HAuCl4 10 mM were added to 112 mL of boiling water"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 2,
+     "concentration_mM": 60,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of a 60 mM freshly prepared sodium citrate solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 150,
+    "evidence": "under reflux in an oil bath at 150 °C"
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "Five minutes after the citrate solution was added"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 16.0,
+     "sd": 0.8,
+     "evidence": "AuNPs@SC system of 16.0 ± 0.8 nm in diameter"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 33,
+     "evidence": "the Dh changed from 33 nm to 60 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "POM ligand exchange then thiol-PEG (OMe and COOH) coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Oil bath temperature is 150 C (boiling water). Dh 33 nm assumed to be the citrate AuNP value in the 33 to 60 nm sentence."
+}

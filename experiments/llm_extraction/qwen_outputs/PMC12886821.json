@@ -1,0 +1,135 @@
+{
+ "doi": "10.1038/s42004-025-01878-4",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "in situ reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4.3H2O",
+     "volume_mL": null,
+     "concentration_mM": 2.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 µL of 20 mM ascorbic acid was added to 1:1 mixture of CaO2 NPs and HAuCL4.3H2O"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.2,
+     "concentration_mM": 20.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 µL of 20 mM ascorbic acid was added to 1:1 mixture of CaO2 NPs and HAuCL4.3H2O"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 75.0,
+     "sd": 5.0,
+     "evidence": "TEM images revealed uniform nanoparticles of 70-80 nm size"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 650.0,
+     "evidence": "The developed CPAu NPs exhibited a broad absorbance in the 600–800 nm range"
+    }
+   },
+   "post_synthesis_modification": "sorafenib coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "in situ reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 2.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 µL was taken and mixed with 200 µL of 2 mM HAuCL4 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.1,
+     "concentration_mM": 20.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "in situ reduction was then performed by adding 100 µL of 20 mM ascorbic acid"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15.0,
+     "sd": 5.0,
+     "evidence": "These particles appear as small spherical nanoparticles (10–20 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 650.0,
+     "evidence": "The developed CPAu NPs exhibited a broad absorbance in the 600–800 nm range"
+    }
+   },
+   "post_synthesis_modification": "liposomal encapsulation with sorafenib"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "sorafenib",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 40.0,
+   "particle_size_nm": 75,
+   "surface_chemistry": "liposomal encapsulation",
+   "evidence": "observed that 40% of the drug was released within 5 min of NIR exposure"
+  }
+ ],
+ "notes": "The synthesis of CPAu NPs involves coating gold on calcium peroxide nanoparticles. The drug loading is reported as 40% release under NIR irradiation. The second synthesis (S2) refers to GNPs without CaO2 core, used for comparison. The route is labeled as 'Other' because the method is described as 'in situ reduction' but does not match standard routes like Turkevich or Seed-Mediated.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

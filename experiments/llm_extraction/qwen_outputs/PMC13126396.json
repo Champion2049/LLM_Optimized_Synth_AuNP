@@ -1,0 +1,151 @@
+{
+ "doi": "10.1021/cbmi.5c00141",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Hydrothermal synthesis of carbon dots used to reduce HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of 10 mM HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "carbon dots (CDs)",
+     "volume_mL": 0.609,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.609 mL of CD solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "carbon dots (CDs)",
+     "volume_mL": 0.609,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.609 mL of CD solution"
+    },
+    {
+     "role": "other",
+     "name": "tannic acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 510.4,
+     "evidence": "0.5104 g of tannic acid"
+    },
+    {
+     "role": "solvent",
+     "name": "water",
+     "volume_mL": 40,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "40 mL of water"
+    },
+    {
+     "role": "solvent",
+     "name": "concentrated hydrochloric acid",
+     "volume_mL": 1.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.5 mL of concentrated hydrochloric acid"
+    }
+   ],
+   "temperature_C": {
+    "value": 180,
+    "evidence": "reacted at 180 °C for 6 h"
+   },
+   "time_min": {
+    "value": 360,
+    "evidence": "reacted at 180 °C for 6 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "core-shell",
+    "tem_diameter_nm": {
+     "value": 50,
+     "sd": null,
+     "evidence": "predominantly maintained sizes around 50 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 550,
+     "evidence": "Au@CDs exhibits an absorption peak around 550 nm"
+    }
+   },
+   "post_synthesis_modification": "TPP coating via electrostatic adsorption"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "TPP modification via electrostatic adsorption",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "trioctylphosphine oxide (TPP)",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 μL of this solution was added to 1 mL of the freshly prepared Au@CDs suspension"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 120,
+    "evidence": "incubated on an orbital shaker at room temperature for 2 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "core-shell",
+    "tem_diameter_nm": {
+     "value": 50,
+     "sd": null,
+     "evidence": "predominantly maintained sizes around 50 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 550,
+     "evidence": "Au@CDs exhibits an absorption peak around 550 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of CDs is described but not explicitly labeled as a separate step. The Au@CDs and Au@CDs-TPP are considered as two distinct syntheses. The CDs are used as both reductant and stabilizer in the Au@CDs synthesis.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

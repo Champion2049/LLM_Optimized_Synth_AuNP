@@ -1,0 +1,66 @@
+{
+ "doi": "10.3390/cancers11091322",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "uses trisodium citrate as both reducing and capping agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 20,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Gold(III) chloride dihydrate was dissolved in 20 mL of ultrapure Millipore water. The solution, at the final concentration of 1 mM"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.0,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of a 1% (m/v) solution of trisodium citrate dihydrate was quickly added to the rapidly-stirred auric solution."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "The solution, at the final concentration of 1 mM, was heated to boiling on a hot plate"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "as soon as the solution turned from yellow to deep red, AuNPs were formed and the beaker was removed from the hot plate"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 11.0,
+     "sd": null,
+     "evidence": "The plasmon peak parameters, i.e., the wavelength at the maximum absorbance (λmax = 519 nm) and the full width at half maximum (FWHM = 54 nm) point to the formation of a gold colloidal solution of spherical nanoparticles with an optical diameter of 11 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 30.0,
+     "evidence": "The hydrodynamic size of ~30 nm for the aqueous dispersion of gold nanoparticles (1.7 × 108 NP/mL) did not change significantly upon addition of the peptide solution (3 × 10−5 M), for both Ang60–68 and Ang60–68Cys fragments (Table 1)."
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 519.0,
+     "evidence": "The plasmon peak parameters, i.e., the wavelength at the maximum absorbance (λmax = 519 nm)"
+    }
+   },
+   "post_synthesis_modification": "citrate coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of AuNPs using the Turkevich method. The nanoparticles were further functionalized with peptides and proteins, but these are considered post-synthesis modifications. The hydrodynamic size was measured by DLS, and the optical diameter was derived from the plasmon peak. The paper does not report drug loading or encapsulation efficiency.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

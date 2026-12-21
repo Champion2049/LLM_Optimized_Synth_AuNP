@@ -1,0 +1,125 @@
+{
+ "doi": "10.1021/acsomega.2c07054",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.25,
+     "concentration_mM": 25.4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.25 mL (25.4 mM) chloroauric acid was added."
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": 24.75,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "to boiling solution (24.75 mL) of disodium citrate, 0.25 mL (25.4 mM) chloroauric acid was added."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "to boiling solution"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "The solution mixture was stirred continuously for 15 min."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": null,
+     "evidence": "an average diameter of 15 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 521,
+     "evidence": "An absorption peak was observed around 521 and 537 nm for tGNP and gGNP respectively,"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "green synthesis using plant extract",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 4,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 mL of an aqueous solution of HAuCl4 was added very quickly."
+    },
+    {
+     "role": "reducer",
+     "name": "Hubertia ambavilla extract",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "extract of dry Hubertia ambavilla leaves were dissolved in an aqueous acidic solution (pH 4)."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "This solution was refluxed with vigorous stirring"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "the solution remained under vigorous stirring for additional 15 min."
+   },
+   "pH": {
+    "value": 4,
+    "evidence": "dissolved in an aqueous acidic solution (pH 4)"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": null,
+     "evidence": "an average diameter of 15 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 35,
+     "evidence": "an average hydrodynamic diameter of 35 to 70 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 537,
+     "evidence": "An absorption peak was observed around 521 and 537 nm for tGNP and gGNP respectively,"
+    }
+   },
+   "post_synthesis_modification": "glucose coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Two syntheses described: tGNP (Turkevich) and gGNP (green synthesis). gGNP is later coated with glucose and CBOP11 peptide. The hydrodynamic diameter is reported as a range (35 to 70 nm) depending on the coating. The TEM diameter is 15 nm for both. The SPR peaks differ due to capping layer differences.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

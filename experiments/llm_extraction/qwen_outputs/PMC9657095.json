@@ -1,0 +1,101 @@
+{
+ "doi": "10.3390/ijms232112939",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Biosynthesis by Rhodococcus cells",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_mM": 1.6,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The collected biomass was suspended in 50 mL of water (OD600 1.5–2.2) with the addition of 1.6 mM chloroauric acid in 250 mL Erlenmeyer flasks."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The reaction was carried out at room temperature for 24 h."
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "The reaction was carried out at room temperature for 24 h."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 60,
+     "sd": 20,
+     "evidence": "AFM analysis revealed (Figure 6) spherical nanoparticles of 60 ± 20 nm in size with smooth surfaces, synthesized by R. erythropolis IEGM 766."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 80,
+     "evidence": "The average hydrodynamic diameter of AuNPs determined by the method of dynamic light scattering (Figure 7) was smaller (~80 nm) for nanoparticles synthesized by R. erythropolis IEGM 766."
+    },
+    "zeta_mV": {
+     "value": 12,
+     "evidence": "zeta potential of AuNPs synthesized by R. erythropolis IEGM 766 was positive (12 mV)."
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Biosynthesis by Rhodococcus cells",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_mM": 1.6,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The collected biomass was suspended in 50 mL of water (OD600 1.5–2.2) with the addition of 1.6 mM chloroauric acid in 250 mL Erlenmeyer flasks."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The reaction was carried out at room temperature for 24 h."
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "The reaction was carried out at room temperature for 24 h."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 120,
+     "sd": 160,
+     "evidence": "AuNPs synthesized by R. ruber IEGM 1135 (40–200 nm), which tended to aggregate."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -20,
+     "evidence": "nanoparticles from R. ruber IEGM 1135 had a negative charge (−20 mV) higher in modulus."
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes two different syntheses (S1 and S2) corresponding to AuNPs synthesized by R. erythropolis IEGM 766 and R. ruber IEGM 1135, respectively. The hydrodynamic diameter for S2 is not explicitly stated in the input text and thus set to null.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

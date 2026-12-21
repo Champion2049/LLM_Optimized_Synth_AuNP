@@ -1,0 +1,163 @@
+{
+ "doi": "10.1021/acsbiomaterials.3c00516",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB/NaBH4 seed for nanorods",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 0.5 mM HAuCl4"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 0.2 M CTAB"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "600 μL of 0.01 M NaBH4"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB/sodium oleate/AgNO3 growth of rods from seed",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 3600,
+     "evidence": "3.6 g of CTAB and 0.4936 g of sodium oleate"
+    },
+    {
+     "role": "surfactant",
+     "name": "sodium oleate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 493.6,
+     "evidence": "3.6 g of CTAB and 0.4936 g of sodium oleate"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 8.5,
+     "concentration_mM": 4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "8.5 mL of 4 mM AgNO3"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 4,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 mL of 25 mM HAuCl4 was diluted to 100 mL"
+    },
+    {
+     "role": "other",
+     "name": "HCl",
+     "volume_mL": 0.6,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "600 μL of HCl"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.6,
+     "concentration_mM": 64,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "600 μL of 64 mM ascorbic acid"
+    },
+    {
+     "role": "seed",
+     "name": "seed solution",
+     "volume_mL": 0.08,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "80 μL of seed solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "left undisturbed for at least 12 h at 30 °C"
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "left undisturbed for at least 12 h at 30 °C"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": {
+     "value": 120,
+     "evidence": "120 × 20 nm2 AuNR core"
+    },
+    "rod_width_nm": {
+     "value": 20,
+     "evidence": "120 × 20 nm2 AuNR core"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "thiolated vinyl, then pNIPMAm microgel shell (OMA)"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Rod growth time is 'at least 12 h'. OMA sizes (340, 560 nm) belong to microgel-coated particles and are omitted."
+}

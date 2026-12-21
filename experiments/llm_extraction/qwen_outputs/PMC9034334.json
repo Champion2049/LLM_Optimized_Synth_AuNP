@@ -1,0 +1,64 @@
+{
+ "doi": "10.1039/d1ra02404c",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 1% HAuCl4 solution was dissolved into 99 mL of ultrapure water"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of 1% trisodium citrate solution was rapidly added"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "heated up to the boiling temperature under intense stirring"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "After 30 minutes, the solution color changed from light yellow to purplish red"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 36,
+     "sd": null,
+     "evidence": "the synthesized AuNPs are uniform spheres with an average diameter of 36 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 524,
+     "evidence": "AuNPs solution displayed a characteristic absorption peak at 524 nm"
+    }
+   },
+   "post_synthesis_modification": "BSA coating, PDA coating, RA-HIgG antibody conjugation"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of AuNPs is based on Frens' method with citrate reduction. The post-synthesis modifications include BSA coating, PDA layer formation, and RA-HIgG antibody conjugation. The final product is used as a SERSIA tag with 4-ATP as the Raman reporter molecule.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

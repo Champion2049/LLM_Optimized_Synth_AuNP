@@ -1,0 +1,208 @@
+{
+ "doi": "10.1039/c8ra00665b",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seeded growth method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 20,
+     "concentration_mM": 0.25,
+     "evidence": "20 mL mixed solution of trisodium citrate (2.5 × 10−4 M) and chloroauric acid (HAuCl4, 2.5 × 10−4 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 100,
+     "evidence": "0.6 mL of ice-cold and freshly prepared 0.1 M NaBH4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "trisodium citrate",
+     "volume_mL": 20,
+     "concentration_mM": 0.25,
+     "evidence": "20 mL mixed solution of trisodium citrate (2.5 × 10−4 M) and chloroauric acid (HAuCl4, 2.5 × 10−4 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "ice-cold"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "The color turned pink, suggesting the formation of Au seeds."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 23,
+     "evidence": "The Au NPs (Fig. 1a and b) with diameters of about 23 nm (Au sNPs) and 62 nm (Au bNPs) were successfully obtained."
+    }
+   }
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seeded growth method",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 0.25,
+     "evidence": "HAuCl4 (2.5 × 10−4 M) and cetyltrimethylammonium bromide (CTAB, 0.08 M) were mixed in 100 mL aqueous solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 100,
+     "concentration_mM": 80,
+     "evidence": "HAuCl4 (2.5 × 10−4 M) and cetyltrimethylammonium bromide (CTAB, 0.08 M) were mixed in 100 mL aqueous solution"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.05,
+     "concentration_mM": 100,
+     "evidence": "9 mL of the growth solution and 0.05 mL of 0.1 M ascorbic acid solution were mixed"
+    },
+    {
+     "role": "seed",
+     "name": "Au seed solution",
+     "volume_mL": 1,
+     "evidence": "1 mL of the seed solution was added under vigorously stirring"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The mixed solution was used as seed solution for the next growth process in 30 min."
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "The mixed solution was used as seed solution for the next growth process in 30 min."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 62,
+     "evidence": "The Au NPs (Fig. 1a and b) with diameters of about 23 nm (Au sNPs) and 62 nm (Au bNPs) were successfully obtained."
+    }
+   }
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method with CTAB and AgNO3",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 0.25,
+     "evidence": "HAuCl4 (2.5 × 10−4 M) and CTAB (0.1 M) were mixed in 10 mL aqueous solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 10,
+     "concentration_mM": 100,
+     "evidence": "HAuCl4 (2.5 × 10−4 M) and CTAB (0.1 M) were mixed in 10 mL aqueous solution"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 100,
+     "evidence": "0.6 mL of ice-cold and freshly prepared 0.1 M aqueous NaBH4 solution were added"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "ice-cold"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "The resulted solution could be used as seed solution for the growth of Au NRs."
+   },
+   "product": {
+    "shape": "rod",
+    "rod_length_nm": {
+     "value": 46,
+     "evidence": "the as-synthesized Au NRs are about 46 nm in length and 17 nm in width"
+    },
+    "rod_width_nm": {
+     "value": 17,
+     "evidence": "the as-synthesized Au NRs are about 46 nm in length and 17 nm in width"
+    }
+   }
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method with CTAB and AgNO3",
+   "uses_seed_from": "S3",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 47.5,
+     "concentration_mM": 10,
+     "evidence": "2 mL 0.01 M HAuCl4, 500 μL 0.01 M AgNO3 and 300 μL 0.1 M ascorbic acid solution into 47.5 mL 0.1 M CTAB aqueous solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 47.5,
+     "concentration_mM": 100,
+     "evidence": "2 mL 0.01 M HAuCl4, 500 μL 0.01 M AgNO3 and 300 μL 0.1 M ascorbic acid solution into 47.5 mL 0.1 M CTAB aqueous solution"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.3,
+     "concentration_mM": 100,
+     "evidence": "2 mL 0.01 M HAuCl4, 500 μL 0.01 M AgNO3 and 300 μL 0.1 M ascorbic acid solution into 47.5 mL 0.1 M CTAB aqueous solution"
+    },
+    {
+     "role": "seed",
+     "name": "Au seed solution",
+     "volume_mL": 0.06,
+     "evidence": "60 μL seed solution was added to the growth solution by hand shaking"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The solution was left undisturbed overnight to grow Au NRs."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "The solution was left undisturbed overnight to grow Au NRs."
+   },
+   "product": {
+    "shape": "rod",
+    "rod_length_nm": {
+     "value": 46,
+     "evidence": "the as-synthesized Au NRs are about 46 nm in length and 17 nm in width"
+    },
+    "rod_width_nm": {
+     "value": 17,
+     "evidence": "the as-synthesized Au NRs are about 46 nm in length and 17 nm in width"
+    }
+   }
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The Pd NCs synthesis is not a gold synthesis and is omitted. The Au sNPs and Au bNPs are synthesized in two steps. The Au NRs are synthesized in two steps as well. The loading content of the assembled Au sNPs inside the nanofibers is 11.5 wt%, while the loading contents of the assembled Au bNPs, Au NRs and Pd NCs outside the nanofibers are 13.2 wt%, 11.0 wt% and 13.5 wt%, respectively.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,72 @@
+{
+ "doi": "10.3390/ph14111071",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "reduction method with gallic acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 2.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The mixture was prepared by trickling gallic acid (10 mM, 0.1 mL, 50 °C) into 10 mL HAuCl4 (2.5 mM, pH 6, 9 or 11) solution, then stirred for 6 h at room temperature."
+    },
+    {
+     "role": "reducer",
+     "name": "gallic acid",
+     "volume_mL": 0.1,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The mixture was prepared by trickling gallic acid (10 mM, 0.1 mL, 50 °C) into 10 mL HAuCl4 (2.5 mM, pH 6, 9 or 11) solution, then stirred for 6 h at room temperature."
+    }
+   ],
+   "temperature_C": {
+    "value": 50,
+    "evidence": "The mixture was prepared by trickling gallic acid (10 mM, 0.1 mL, 50 °C) into 10 mL HAuCl4 (2.5 mM, pH 6, 9 or 11) solution, then stirred for 6 h at room temperature."
+   },
+   "time_min": {
+    "value": 360,
+    "evidence": "then stirred for 6 h at room temperature."
+   },
+   "pH": {
+    "value": 11,
+    "evidence": "GA–AuNPs prepared at pH 11 were used in the subsequent experiments."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 30.3,
+     "sd": 3.98,
+     "evidence": "GA–AuNPs had spherical shapes with an average diameter of 30.30 ± 3.98 nm when the synthesis was conducted at pH 11"
+    },
+    "hydrodynamic_nm": {
+     "value": 40.8,
+     "sd": 15.4,
+     "evidence": "The average hydrodynamic diameter of the GA–AuNPs (pH 11) was 40.8 ± 15.4 nm using dynamic light scattering (DLS) measurement"
+    },
+    "zeta_mV": {
+     "value": -49.63,
+     "sd": 2.11,
+     "evidence": "A zeta potential of 61.30 ± 2.84 mV, 48.26 ± 1.84 mV, and −49.63 ± 2.11 mV of the GA–AuNPs was prepared by pH 6, pH 9, and pH11, respectively"
+    },
+    "spr_nm": {
+     "value": 522,
+     "evidence": "Figure 1D presents the absorption spectra of the suspension of synthesized GA–AuNPs (pH 11), showing the typical curve with the absorption maximum at 522 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis was conducted at different pH levels (6, 9, and 11), but only the pH 11 synthesis is detailed in the characterization. The other pH conditions are mentioned but not characterized in detail.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

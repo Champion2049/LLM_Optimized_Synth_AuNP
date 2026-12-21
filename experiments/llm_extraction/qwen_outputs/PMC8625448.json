@@ -1,0 +1,158 @@
+{
+ "doi": "10.3390/pharmaceutics13111905",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Brust-Schiffrin",
+   "route_reason": "uses Brust–Schiffrin method with TOAB as phase-transfer agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "Au(III) chloride hydrate",
+     "volume_mL": null,
+     "concentration_mM": 30,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an aqueous solution of gold (III) chloride hydrate (30 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "volume_mL": null,
+     "concentration_mM": 400,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "sodium borohydride (0.4 M) was slowly added"
+    },
+    {
+     "role": "phase_transfer_agent",
+     "name": "tetraoctylammonium bromide",
+     "volume_mL": null,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "tetraoctylammonium bromide (50 mM) in toluene"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "under magnetic stirring"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "under magnetic stirring"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "not stated"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10,
+     "sd": 2,
+     "evidence": "10 ± 2 nm for the small particles observed in Figure S3E"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "not stated"
+    }
+   },
+   "post_synthesis_modification": "cysteamine-functionalized"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "uses seeding method with hydroxylamine as reductant",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2.4,
+     "concentration_mM": 0.6,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2.4 mL of HAuCl4 (0.01%)"
+    },
+    {
+     "role": "reducer",
+     "name": "hydroxylamine",
+     "volume_mL": 0.1,
+     "concentration_mM": 40,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 µL of hydroxylamine (40 mM)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.1,
+     "concentration_mM": 10,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 µL of 1% HAuCl4"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "not stated"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "not stated"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "not stated"
+   },
+   "product": {
+    "shape": "shell",
+    "tem_diameter_nm": {
+     "value": 30,
+     "sd": 4,
+     "evidence": "size estimations of 30 ± 4 nm for the core/shell nanoparticles"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 100,
+     "evidence": "TEM images evidence mainly spherical structures with sizes around 100 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 800,
+     "evidence": "the plasmon band extending to 800 nm"
+    }
+   },
+   "post_synthesis_modification": "lipid bilayer coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "tricyclic lactones 1 or 2",
+   "carrier_synthesis_id": "S2",
+   "metric": "encapsulation_efficiency_pct",
+   "definition_given": "total amount−amount of non encapsulated compound / total amount × 100",
+   "value": null,
+   "particle_size_nm": 100,
+   "surface_chemistry": "lipid bilayer",
+   "evidence": "The encapsulation efficiency (EE%) is then obtained by:(2)EE(%)=(total amount−amount of non encapsulated compound)total amount×100"
+  }
+ ],
+ "notes": "The synthesis of MnFe2O4 nanoparticles is not a gold nanoparticle synthesis and is omitted. The gold-decorated nanoparticles are considered a separate synthesis (S1), while the gold-coated core-shell nanoparticles are a growth step (S2). The drug-loading is associated with the core-shell nanoparticles (S2).",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,67 @@
+{
+ "doi": "10.710/thno.8575",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 40,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Hydrogen tetrachloroaurate (HAuCl4) (40 ml, 1.0 mM) was added to an Erlenmeyer flask (250 ml), stirred and brought to the boil on a hotplate."
+    },
+    {
+     "role": "reducer",
+     "name": "Na3C6H5O7",
+     "volume_mL": 4,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Trisodium citrate (Na3C6H5O7) (4 ml, 1%) was added to the boiling solution."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "Hydrogen tetrachloroaurate (HAuCl4) (40 ml, 1.0 mM) was added to an Erlenmeyer flask (250 ml), stirred and brought to the boil on a hotplate."
+   },
+   "time_min": {
+    "value": 13,
+    "evidence": "Three minutes after the addition of trisodium citrate, and 10 minutes of stirring, AuNPs were formed."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": null,
+     "evidence": "The size of the AuNPs was characterized by the Zetasizer (Malvern Instruments, Woodstock, GA) and TEM and found to be 20 nm, the size indicated in the HER2 functionalization procedure."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -37.4,
+     "evidence": "In all cases, the bare AuNPs had the lowest zeta potentials with values of -37.4 ± 0.7, -40.0 ± 0.05, -43.3 ± 0.7, and -39.3 ± 0.4 as shown in Figure 7 (a), (b), (c) and (d), respectively."
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The zeta potential of the AuNPs was measured before and after HER2 antibody functionalization. The zeta potential of the AuNPs was -37.4 ± 0.7. The size of the AuNPs was measured by TEM and found to be 20 nm. The zeta potential of the AuNPs was measured using a ZetasizerNano ZEN 3600. The zeta potential of the AuNPs was measured before and after functionalization with the HER2 antibody. The zeta potential of the AuNPs was -37.4 ± 0.7 before functionalization and -30.5 ± 1.4 after functionalization. The zeta potential of the cells was measured before and after incorporation of the HER2-AuNPs. The zeta potential of the cells was -19.2 ± 0.9 (HUVEC), -19.3 ± 0.8 (SKOV3), -20.5 ± 0.9 (MCF10a) and -28.3 ± 1.3 (MCF7) before incorporation of the HER2-AuNPs. After incorporation of the HER2-AuNPs, the zeta potential of the cells was -18.3 ± 0.9 (HUVEC), -18.9 ± 2.3 (MCF10a), -25.3 ± 1.3 (SKOV3) and -37.6 ± 1.3 (MCF7).",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

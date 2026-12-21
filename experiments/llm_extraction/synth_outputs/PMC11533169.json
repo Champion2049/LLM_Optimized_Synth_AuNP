@@ -1,0 +1,31 @@
+{
+  "doi": "10.1021/acsami.4c12063",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "boiling HAuCl4 reduced by trisodium citrate (stated Turkevich method)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "chloroauric acid", "volume_mL": 50, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "A stirred solution of chloroauric acid (1 mM) in 50 mL H2O was heated until it was boiled vigorously."},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": null, "concentration_mM": 38.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Trisodium citrate solution (38.8 mM) was added to the reaction mixture"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "A stirred solution of chloroauric acid (1 mM) in 50 mL H2O was heated until it was boiled vigorously."},
+      "time_min": {"value": 10, "evidence": "which was then heated for 10 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 15, "sd": null, "evidence": "The TEM images showed that the size of the gold core remained unchanged at an average diameter of about 15 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 28.6, "evidence": "Au@citrate and Au@PEG exhibit average hydrodynamic diameters of approximately 28.6 ± 1.7 and 43.5 ± 0.8 nm, respectively"},
+        "zeta_mV": null,
+        "spr_nm": {"value": 520, "evidence": "200 μL of Au@citrate (Absmax = 520 nm) solution"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Volume of citrate solution not stated. Later PEG/alkyne functionalisation not recorded as separate syntheses."
+}

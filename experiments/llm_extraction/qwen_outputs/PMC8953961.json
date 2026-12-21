@@ -1,0 +1,125 @@
+{
+ "doi": "10.3390/toxins14030191",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of 0.01% chloroauric acid solution (HAuCl4) in distilled water"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2.0 mL of 1% trisodium citrate solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated to boiling point"
+   },
+   "time_min": {
+    "value": 7,
+    "evidence": "boiled continuously for 7 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": null,
+     "evidence": "the average diameter of these particles was approximately 15 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 519,
+     "evidence": "the prepared colloidal gold solution had a maximum absorption wavelength of 519 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seeding growth method",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 750,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4 solution (0.01%, 750 μL)"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 300,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1% trisodium citrate solution"
+    },
+    {
+     "role": "reducer",
+     "name": "hydroquinone",
+     "volume_mL": 750,
+     "concentration_mM": 0.03,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "hydroquinone (0.03 mol/L, 750 μL)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": {
+    "value": 7.0,
+    "evidence": "the pH of the reaction solution was adjusted to 7.0"
+   },
+   "product": {
+    "shape": "other",
+    "tem_diameter_nm": {
+     "value": 45,
+     "sd": null,
+     "evidence": "the average diameter of the AuNFs was measured to be about 45 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 622,
+     "evidence": "the prepared nanoflower solution, with a maximum absorption wavelength of 622 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "AuNFs are described as 'nanoflower' and 'flower-like' in TEM, but no specific shape is assigned in the shape field. The AuNPs are described as spherical and TEM diameter is given. The AuNFs are prepared using AuNPs as seeds.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

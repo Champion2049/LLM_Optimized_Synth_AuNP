@@ -1,0 +1,158 @@
+{
+ "doi": "10.3390/gels12010088",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth with CTAB and Ag+",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.043,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "43 μL of 10 mM HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.06,
+     "concentration_mM": 3.78,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1.89,
+     "evidence": "60 μL of ice-cooled freshly prepared NaBH4 solution (1.89 mg in 0.5 mL Milli-Q water)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 1,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of a 0.1 M CTAB solution"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 4,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 mL of a 10 mM HAuCl4 solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 40,
+     "concentration_mM": 3.6,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 144,
+     "evidence": "0.144 g of CTAB"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.8,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "800 μL of 10 mM AgNO3 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.128,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "128 μL of 0.1 M AA solution"
+    },
+    {
+     "role": "surfactant",
+     "name": "sodium oleate",
+     "volume_mL": 40,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 196,
+     "evidence": "0.196 g of sodium oleate"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": 0.336,
+     "concentration_mM": null,
+     "concentration_pct_wv": 37,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "336 µL HCl 37% w/w"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "30 °C"
+   },
+   "time_min": {
+    "value": 732,
+    "evidence": "12 h at 30 °C"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 12,
+     "sd": null,
+     "evidence": "synthesized AuNRs have dimensions of approximately 50 × 12 nm"
+    },
+    "rod_length_nm": {
+     "value": 50,
+     "sd": null,
+     "evidence": "synthesized AuNRs have dimensions of approximately 50 × 12 nm"
+    },
+    "rod_width_nm": {
+     "value": 12,
+     "sd": null,
+     "evidence": "synthesized AuNRs have dimensions of approximately 50 × 12 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 58,
+     "evidence": "hydrodynamic diameter (dh) of 58 nm"
+    },
+    "zeta_mV": {
+     "value": 33,
+     "evidence": "positive surface charge of around +33 mV"
+    },
+    "spr_nm": {
+     "value": 847,
+     "evidence": "second one in the NIR region (at λ = 847 nm)"
+    }
+   },
+   "post_synthesis_modification": "centrifugation to remove excess CTAB"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "BSA",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 2,
+   "particle_size_nm": 7,
+   "surface_chemistry": "AuNRs stabilized with CTAB",
+   "evidence": "BSA was chosen as a protein high-steric-hindrance drug mimetic for light-assisted delivery studies, owing to its dimension (66 kDa), hydrodynamic diameter (~7 nm), and well-characterized properties."
+  }
+ ],
+ "notes": "The AuNRs were synthesized using a seed-mediated method with CTAB and AgNO3. The hydrodynamic diameter was measured by DLS, and the shape was confirmed by TEM. The BSA loading is described as a model protein with a hydrodynamic diameter of ~7 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

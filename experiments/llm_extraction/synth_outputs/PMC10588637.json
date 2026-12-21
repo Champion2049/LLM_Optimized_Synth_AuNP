@@ -1,0 +1,61 @@
+{
+ "doi": "10.3389/fphar.2023.1258057",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "green synthesis with Bidens tripartita leaf extract (BT) as reducer",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 1.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4⋅3H2O (1.5 mM) at 40°C for 40 min"
+    },
+    {
+     "role": "reducer",
+     "name": "B. tricuspis (BT) extract",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "BT (0.5 mg/mL) reacted with HAuCl4⋅3H2O (1.5 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 40,
+    "evidence": "BT (0.5 mg/mL) reacted with HAuCl4⋅3H2O (1.5 mM) at 40°C for 40 min"
+   },
+   "time_min": {
+    "value": 40,
+    "evidence": "BT (0.5 mg/mL) reacted with HAuCl4⋅3H2O (1.5 mM) at 40°C for 40 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 62.7,
+     "evidence": "BT-AuNPs had a hydrodynamic diameter of 62.7 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 538,
+     "evidence": "BT-AuNPs revealed a strong peak at 538 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "TEM gives only a size range of 6-37 nm with spherical, triangular and polygonal shapes, so no TEM mean recorded. Extract concentration 0.5 mg/mL could not be placed in a numeric reagent field."
+}

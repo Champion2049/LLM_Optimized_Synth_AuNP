@@ -1,0 +1,33 @@
+{
+  "doi": "10.3390/s140713298",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "HAuCl4 refluxed with sodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 21, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.029, "mass_mg": 11.6,
+         "evidence": "tetrachloroauric(III) acid trihydrate (11.6 mg, 2.9 × 10−5 mol) were dissolved in pure water (21 mL)"},
+        {"role": "reducer", "name": "sodium citrate dihydrate", "volume_mL": 7, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.093, "mass_mg": 27.4,
+         "evidence": "sodium citrate dihydrate (27.4 mg, 9.3 × 10−5 mol) was dissolved in pure water (7 mL)"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "Then this solution was heated to reflux."},
+      "time_min": {"value": 30, "evidence": "The mixture was moderately stirred, refluxed during 30 min and cooled to room temperature"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 23, "evidence": "show the absence of aggregates and a nanoparticle size of around 23 nm with a standard deviation of 5 nm"},
+        "zeta_mV": null,
+        "spr_nm": {"value": 527, "evidence": "the plasmon band is measured at around 527 nm"}
+      },
+      "post_synthesis_modification": "protease coating by adsorption"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "23 nm size comes from laser granulometry (DLS-type), not TEM. Shape sphere from 'spherical shape of the majority of the particles'. Magnetic nanoparticles are commercial iron oxide, ignored."
+}

@@ -1,0 +1,83 @@
+{
+  "doi": "10.3390/molecules25112628",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich", "route_reason": "inverted Turkevich, citrate reduction of HAuCl4 at boiling temperature (18 nm target)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "we used a molar ratio of 3.4 M HAuCl4:sodium citrate"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "with sodium citrate as a reduction agent at its boiling temperature"},
+      "time_min": null, "pH": null,
+      "product": {"shape": "sphere",
+        "tem_diameter_nm": {"value": 15.6, "sd": 2.9, "evidence": "15.6 ± 2.9 nm by TEM or 18 ± 0.3 nm of hydrodynamic diameter by DLS"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 18, "sd": 0.3, "evidence": "15.6 ± 2.9 nm by TEM or 18 ± 0.3 nm of hydrodynamic diameter by DLS"},
+        "zeta_mV": {"value": -49, "evidence": "with a surface charge of −49 mV (obtained by dynamic light scattering, not shown)"},
+        "spr_nm": {"value": 525, "evidence": "in the visible region, at about 525 nm"}},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Turkevich", "route_reason": "inverted Turkevich, 5 nm target with higher HAuCl4:citrate ratio",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "for the 5 nm particles, we used a molar ratio of 20 M HAuCl4:sodium citrate"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "with sodium citrate as a reduction agent at its boiling temperature"},
+      "time_min": null, "pH": null,
+      "product": {"shape": "sphere", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3", "source": "described", "route": "Other", "route_reason": "gold shell deposited on citrate-reduced silver seeds (Lee-Meisel growth, K-gold solution)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "other", "name": "K2CO3", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 2.5, "evidence": "10 mL of deionized water and 2.5 mg of K2CO3"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.2, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "200 µL of 1% solution of HAuCl4"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 30, "evidence": "under vigorous stirring at room temperature for 30 min"},
+      "pH": null,
+      "product": {"shape": "shell",
+        "tem_diameter_nm": {"value": 25, "sd": 5, "evidence": "The synthetized AuNS have an average diameter of 25 ± 5 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null,
+        "zeta_mV": {"value": -22, "evidence": "average surface charge average of −22 mV at pH 4"},
+        "spr_nm": {"value": 815, "evidence": "have a maximum absorption peak in the near infrared range at 815 nm"}},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S4", "source": "described", "route": "Seed-Mediated (CTAB rods)", "route_reason": "CTAB/NaBH4 seed for rods",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "to a final concentration of 5 × 10−3 M HAuCl4, 0.2 M CTAB and 0.01 M NaBH4"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": null, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "to a final concentration of 5 × 10−3 M HAuCl4, 0.2 M CTAB and 0.01 M NaBH4"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": null, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "to a final concentration of 5 × 10−3 M HAuCl4, 0.2 M CTAB and 0.01 M NaBH4"}
+      ],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S5", "source": "described", "route": "Seed-Mediated (CTAB rods)", "route_reason": "alkaline H2O2/AgNO3 CTAB growth of rods (Xu et al.)",
+      "uses_seed_from": "S4",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 10, "concentration_mM": 5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 mL of a solution composed of 5 × 10−3 M HAuCl4, 0.1 M CTAB"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": null, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 mL of a solution composed of 5 × 10−3 M HAuCl4, 0.1 M CTAB"},
+        {"role": "pH", "name": "NaOH", "volume_mL": null, "concentration_mM": 5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 × 10−3 M NaOH, 0.02 M H2O2"},
+        {"role": "reducer", "name": "H2O2", "volume_mL": null, "concentration_mM": 20, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 × 10−3 M NaOH, 0.02 M H2O2"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": null, "concentration_mM": 6e-8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.06 nM AgNO3 and 15 µL of the seed solution"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.015, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.06 nM AgNO3 and 15 µL of the seed solution"}
+      ],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 48.75, "sd": 8.04, "evidence": "48.75 ± 8.04 nm long and 12.73 ± 2.36 nm wide"},
+        "rod_width_nm": {"value": 12.73, "sd": 2.36, "evidence": "48.75 ± 8.04 nm long and 12.73 ± 2.36 nm wide"},
+        "hydrodynamic_nm": null,
+        "zeta_mV": {"value": 20, "evidence": "the AuNRs have an average zeta potential of +20 mV"},
+        "spr_nm": {"value": 780, "evidence": "a maximum absorbance peak at ~780 nm"}},
+      "post_synthesis_modification": "phosphatidic acid lipid bilayer replacing CTAB (zeta -63.8 mV)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S3 gold nanoshell is grown on silver nanoparticle seeds (silver synthesis ignored). S2 (5 nm) has no TEM size beyond the name. Seed S4 volumes not given. AgNO3 given as 0.06 nM, converted to mM (6e-8)."
+}

@@ -1,0 +1,81 @@
+{
+ "doi": "10.1038/s41598-020-63245-8",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "modified Turkevich method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 5,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.125,
+     "mass_mg": null,
+     "evidence": "5 mL HAuCl4 25 mM (0.125 mmol)"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": 16.5,
+     "concentration_mM": 20,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.33,
+     "mass_mg": null,
+     "evidence": "16.5 mL NaOH 20 mM (0.33 mmol)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 1.5,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.5 mL of sodium citrate (50 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "The mixture was heated for 30 min., when the system has reached 90 °C."
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 17,
+     "sd": 0.25,
+     "evidence": "particles of approximately 17 nm in diameter (16.83 ± 0.25 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -40,
+     "evidence": "the ζ potential of around –40 mV in AuNPs"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PEGylation with PEG500 and PEG2000"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 22,
+   "surface_chemistry": "PEGylated with PEG500 and PEG2000, DOX conjugated via covalent coupling",
+   "evidence": "The resulted suspension was sonicated for 10 min on bath water (mild conditions) and then centrifuged for 60 min at 5000 rpm to remove the thiol ligand excess and citrate."
+  }
+ ],
+ "notes": "The paper describes a modified Turkevich method for AuNP synthesis with sodium citrate and NaOH. The PEGylation and DOX conjugation are described but no specific drug loading metric is given. The hydrodynamic diameter of 39 nm is reported, but the TEM diameter is 17 nm. The PEGylated particles show a mean diameter of 22 nm. The zeta potential changes from -40 mV to +28 mV after PEGylation. The drug loading is mentioned but not quantified.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

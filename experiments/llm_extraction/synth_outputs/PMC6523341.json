@@ -1,0 +1,39 @@
+{
+  "doi": "10.3390/nano9040622",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of HAuCl4 (with silver nitrate) in boiling water",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 1.6, "concentration_mM": 510, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "1.6 mL of sodium citrate (510 mM)"},
+        {"role": "other", "name": "silver nitrate", "volume_mL": 0.25, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "250 µL of silver nitrate (10 mM)"},
+        {"role": "gold", "name": "tetrachloroauric acid", "volume_mL": 0.5, "concentration_mM": 250, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "500 µL of tetrachloroauric acid (250 mM)"},
+        {"role": "solvent", "name": "water (initial)", "volume_mL": 5.6, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "to 5.6 mL of water, sequentially and under vigorous stirring"},
+        {"role": "solvent", "name": "boiling water", "volume_mL": 117, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "the solution was quickly added to 117 mL of boiling water and heated under reflux for 1 h"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "the solution was quickly added to 117 mL of boiling water and heated under reflux for 1 h"},
+      "time_min": {"value": 60, "evidence": "the solution was quickly added to 117 mL of boiling water and heated under reflux for 1 h"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 8.5, "sd": 1.5, "evidence": "Their size was estimated by TEM (Figure 2A) to be 8.5 ± 1.5 nm."},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": {"value": -25.5, "evidence": "The Zeta potential of the as-prepared AuNPs is −25.5 mV"},
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Mixture was first stirred 5 min before being added to boiling water. Citrate depletion by washing and GAP-induced nanowire formation are later experiments, not separate syntheses of particles with reported recipes. Shape 'spherical' from 'By considering 8.5 nm spherical nanoparticles'."
+}

@@ -1,0 +1,67 @@
+{
+ "doi": "10.1186/s12951-021-00988-0",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1.5,
+     "concentration_mM": 20,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.5 mL HAuCl4 solution (20 mg mL−1) was diluted in 300 mL deionized water"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 12,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "12 mL sodium citrate solution (1%) was added into the boiling solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "The mixed solution was kept boiling until its color turned to wine red"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "The mixed solution was kept boiling until its color turned to wine red"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 30,
+     "evidence": "DLS analysis showed that the particle size of AuNPs was around 30 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PEG-AK or PEG-CABT coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "AuNPs-AK and AuNPs-CABT are modified versions of AuNPs. The synthesis of AuNPs is cited, not described in detail. The hydrodynamic diameter of AuNPs is reported as 30 nm, and of AuNPs-AK/CABT as 40–50 nm. The post-synthesis modification is described as PEG-AK or PEG-CABT coating.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

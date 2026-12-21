@@ -1,0 +1,164 @@
+{
+ "doi": "10.3390/ijms22052543",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "Au NPs grown on SiO2@Au seed",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 µL of HAuCl4 (10 mM) was added to the suspension"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "40 µL of AA (10 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PVP",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 10.0,
+     "evidence": "10 mg of PVP"
+    },
+    {
+     "role": "solvent",
+     "name": "water",
+     "volume_mL": 9.8,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "9.8 mL of water"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "under mild reducing conditions"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "The suspension was incubated for 15 min to completely reduce the Au3+ ions to Au0"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 211,
+     "sd": 7,
+     "evidence": "the average size of SiO2@Au was 211 ± 7 nm (n = 172, Figure S2b)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 615,
+     "evidence": "the maximum peak at 615 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "Au NPs grown on SiO2@Au seed",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 µL of HAuCl4 (10 mM) was added to the suspension"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "40 µL of AA (10 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PVP",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 10.0,
+     "evidence": "10 mg of PVP"
+    },
+    {
+     "role": "solvent",
+     "name": "water",
+     "volume_mL": 9.8,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "9.8 mL of water"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "under mild reducing conditions"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "The suspension was incubated for 15 min to completely reduce the Au3+ ions to Au0"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 211,
+     "sd": 7,
+     "evidence": "the average size of SiO2@Au was 211 ± 7 nm (n = 172, Figure S2b)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 615,
+     "evidence": "the maximum peak at 615 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of SiO2@Au seed is described as being prepared as in a previous report, but the exact method is not detailed in the provided text. The SiO2@Au seed is used in the growth process described in S1 and S2. The final SiO2@Au nanostructure is characterized by TEM and UV-Vis spectroscopy. The paper discusses the effect of Au3+ concentration on the size and optical properties of the nanostructures.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

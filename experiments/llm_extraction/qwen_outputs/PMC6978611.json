@@ -1,0 +1,77 @@
+{
+ "doi": "10.1016/j.jsps.2019.07.005",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "uses sodium citrate as reducing agent and HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 15,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "15 mL of a HAuCl4 solution (0.1 g/L, pH 5.0) was used"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 10,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of an aqueous sodium citrate solution (10 g/L) was added"
+    },
+    {
+     "role": "other",
+     "name": "quercetin",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 0.17,
+     "evidence": "quercetin were added with an additional 5 min of shaking"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "maintained under stirring at 600 rpm at 90 °C"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "added with stirring for 10 min"
+   },
+   "pH": {
+    "value": 5.0,
+    "evidence": "HAuCl4 solution (0.1 g/L, pH 5.0)"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 100,
+     "sd": null,
+     "evidence": "sizes smaller than 100 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -54.8,
+     "evidence": "AuNps with 0.17 mg/mL quercetin show the best stability (−54,80 mv)"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "characteristic localized surface plasmon resonance (LSPR) band was observed at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "quercetin coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Multiple quercetin concentrations were tested, but only 0.17 mg/mL is included in the synthesis as it is the one for which zeta potential and stability are reported. The other concentrations are not described in enough detail for a separate synthesis.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

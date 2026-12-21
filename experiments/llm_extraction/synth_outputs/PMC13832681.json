@@ -1,0 +1,25 @@
+{"doi":"10.1021/acs.langmuir.6c04203","syntheses":[
+{"id":"S1","source":"described","route":"Seed-Mediated (spheres)","route_reason":"CTAC-capped NaBH4 seeds for gold nanosphere growth","uses_seed_from":null,
+"reagents":[
+{"role":"gold","name":"HAuCl4·3H2O","volume_mL":0.05,"concentration_mM":25,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"To a mixture of 50 μL of HAuCl4·3H2O (25 mM) and 4.7 mL of CTAC (100 mM)"},
+{"role":"surfactant","name":"CTAC","volume_mL":4.7,"concentration_mM":100,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"To a mixture of 50 μL of HAuCl4·3H2O (25 mM) and 4.7 mL of CTAC (100 mM)"},
+{"role":"reducer","name":"NaBH4","volume_mL":0.3,"concentration_mM":10,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"300 μL of NaBH4 (10 mM) was added under very fast stirring"}],
+"temperature_C":{"value":30,"evidence":"left to rest for 1 h at 30 °C"},"time_min":{"value":60,"evidence":"left to rest for 1 h at 30 °C"},"pH":null,
+"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},"post_synthesis_modification":null},
+{"id":"S2","source":"described","route":"Seed-Mediated (spheres)","route_reason":"ascorbic acid growth on seeds in CTAC to 16 nm","uses_seed_from":"S1",
+"reagents":[
+{"role":"gold","name":"HAuCl4·3H2O","volume_mL":6.4,"concentration_mM":25,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"6.4 mL of HAuCl4·3H2O (25 mM) were mixed under stirring"},
+{"role":"surfactant","name":"CTAC","volume_mL":21,"concentration_mM":null,"concentration_pct_wv":25,"amount_mmol":null,"mass_mg":null,"evidence":"21 mL of CTAC (25 wt %)"},
+{"role":"reducer","name":"ascorbic acid","volume_mL":60,"concentration_mM":100,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"60 mL of ascorbic acid (100 mM) were added"},
+{"role":"seed","name":"seed solution","volume_mL":2,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"followed by 2 mL of the seeds synthesized in the previous step"}],
+"temperature_C":null,"time_min":{"value":60,"evidence":"After 1 h, the resulting nanoparticles were centrifuged"},"pH":null,
+"product":{"shape":null,"tem_diameter_nm":{"value":16,"sd":null,"evidence":"First growth to 16 nm"},"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},"post_synthesis_modification":null},
+{"id":"S3","source":"described","route":"Seed-Mediated (spheres)","route_reason":"second ascorbic acid growth from 16 nm particles to 40 nm","uses_seed_from":"S2",
+"reagents":[
+{"role":"gold","name":"HAuCl4·3H2O","volume_mL":5,"concentration_mM":25,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"5 mL of HAuCl4·3H2O (25 mM) were added in 1 h using a syringe pump"},
+{"role":"surfactant","name":"CTAC","volume_mL":20,"concentration_mM":100,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"325 μL of ascorbic acid (500 mM) were dispersed in 20 mL of CTAC (100 mM)"},
+{"role":"reducer","name":"ascorbic acid","volume_mL":0.325,"concentration_mM":500,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"325 μL of ascorbic acid (500 mM) were dispersed in 20 mL of CTAC (100 mM)"},
+{"role":"seed","name":"16 nm particles","volume_mL":0.1,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"100 μL of 16 nm particles and 325 μL of ascorbic acid (500 mM)"}],
+"temperature_C":{"value":27,"evidence":"In a round-bottom flask at 27 °C"},"time_min":{"value":60,"evidence":"5 mL of HAuCl4·3H2O (25 mM) were added in 1 h using a syringe pump"},"pH":null,
+"product":{"shape":"sphere","tem_diameter_nm":{"value":38.9,"sd":null,"evidence":"the AuNS (D = 38.9 nm) were concentrated"},"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":{"value":525,"evidence":"progressive decrease of the plasmon peak at 525 nm"}},"post_synthesis_modification":null}],
+"drug_loading":[],"notes":"Method is from Zheng et al. S2 size 16 nm is the nominal target given in the step name. Measurement technique for 38.9 nm not stated. Final particles called nanospheres (AuNS)."}

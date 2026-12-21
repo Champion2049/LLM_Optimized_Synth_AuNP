@@ -1,0 +1,93 @@
+{
+  "doi": "10.1038/s41598-026-38217-z",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "green synthesis with ginger extract at 70 C followed by PEG-20,000",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 50, "concentration_mM": 10, "evidence": "50 mL of the 0.01 M HAuCl"},
+        {"role": "reducer", "name": "ginger extract", "volume_mL": 10, "evidence": "10 mL of ginger extract solution (5 mg/mL) was incrementally introduced"},
+        {"role": "stabilizer", "name": "PEG-20,000", "volume_mL": 10, "concentration_pct_wv": 0.1, "evidence": "10 mL of a 0.1% (w/v) aqueous solution of PEG-20,000"}
+      ],
+      "temperature_C": {"value": 70, "evidence": "The solution was agitated at 70 °C for 30 min"},
+      "time_min": {"value": 30, "evidence": "The solution was agitated at 70 °C for 30 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 12.24, "sd": 1.23, "evidence": "12.24 ± 1.23 nm (GS-PEG-Ginger-AuNPs)"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 16.84, "evidence": "GS-PEG-Ginger-AuNPs exhibited a mean hydrodynamic diameter of 16.84 nm"},
+        "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": "PEGylation with PEG-20,000 for a further 2 h at 70 C"
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "boiling HAuCl4 reduced with trisodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 50, "concentration_mM": 10, "evidence": "A 50 mL of 0.01 M HAuCl"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 5, "concentration_pct_wv": 1, "evidence": "a 5 mL of a 1% (w/v) trisodium citrate solution was injected quickly"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "solution was vigorously boiled with stirring"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 12.57, "sd": 1.57, "evidence": "12.57 ± 1.57 nm (CS-PEG-Ginger-AuNPs)"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 14.91, "evidence": "The CS-PEG-Ginger-AuNPs possessed a mean hydrodynamic diameter of 14.91 nm"},
+        "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": "Ginger extract (5 mL, 5 mg/mL) loading and PEG-20,000 coating at 40 C for 2 h"
+    }
+  ],
+  "drug_loading": [
+    {
+      "drug": "ginger extract (gingerols)",
+      "carrier_synthesis_id": "S1",
+      "metric": "loading_content_pct",
+      "definition_given": null,
+      "value": 90.69,
+      "particle_size_nm": 12.24,
+      "surface_chemistry": "PEG-20,000 coated, extract present during green synthesis",
+      "evidence": "GS-PEG-Ginger-AuNPs exhibited the capacity for drug loading as 90.69 ± 9.47%"
+    },
+    {
+      "drug": "ginger extract (gingerols)",
+      "carrier_synthesis_id": "S2",
+      "metric": "loading_content_pct",
+      "definition_given": null,
+      "value": 77.85,
+      "particle_size_nm": 12.57,
+      "surface_chemistry": "citrate AuNPs, then ginger extract and PEG-20,000",
+      "evidence": "CS-PEG-Ginger-AuNPs exhibited as 77.85 ± 15.79%"
+    },
+    {
+      "drug": "ginger extract (gingerols)",
+      "carrier_synthesis_id": "S1",
+      "metric": "encapsulation_efficiency_pct",
+      "definition_given": null,
+      "value": 80.72,
+      "particle_size_nm": 12.24,
+      "surface_chemistry": "PEG-20,000 coated, extract present during green synthesis",
+      "evidence": "the higher encapsulation efficiency (EE = 80.72%)"
+    },
+    {
+      "drug": "ginger extract (gingerols)",
+      "carrier_synthesis_id": "S2",
+      "metric": "encapsulation_efficiency_pct",
+      "definition_given": null,
+      "value": 61.82,
+      "particle_size_nm": 12.57,
+      "surface_chemistry": "citrate AuNPs, then ginger extract and PEG-20,000",
+      "evidence": "the low encapsulation efficiency (EE = 61.82%)"
+    }
+  ],
+  "notes": "Four formulations exist (GS/CS with and without ginger); the ginger-loaded ones match the written recipes and are the ones recorded. TEM sizes used (SEM sizes are larger). The paper's LC and EE are not defined by formula in the text. EE 61.82 is attributed to the CS preparation from the summary paragraph."
+}

@@ -1,0 +1,232 @@
+{
+ "doi": "10.1038/s42004-026-01909-8",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "reduction of gold precursor (HAuCl4) using trisodium citrate as reducing and stabilizing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 0.05,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 μL of HAuCl4.3H2O (100 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "brought to boiling point"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "left overnight at room temperature to stabilize"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15.2,
+     "sd": 1.3,
+     "evidence": "15.2 ± 1.3 nm (measured by TEM)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 23.6,
+     "evidence": "Dh of 23.6 ± 0.6 nm"
+    },
+    "zeta_mV": {
+     "value": -41.3,
+     "evidence": "zeta potential of -41.3 ± 0.8 mV"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "PLGA encapsulation via solvent evaporation",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "PLGA",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1,
+     "evidence": "1 mL of PLGA (1 mg/mL in ACN)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirred at 25 °C"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "stirred for 3 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 63.3,
+     "evidence": "Dh of 63.3 ± 1.6 nm"
+    },
+    "zeta_mV": {
+     "value": -51.7,
+     "evidence": "surface charge of –51.7 ± 0.6 mV"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "IL-capping of Au-PLGA NPs",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "CA2HEP(1:1) IL",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 30,
+     "evidence": "30 mg of neat IL"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirred at 25 °C"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "stirred for 1 h at 800 rpm and 1 h at 900 rpm"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 152.5,
+     "evidence": "Dh of 152.5 ± 4.3 nm"
+    },
+    "zeta_mV": {
+     "value": -42.4,
+     "evidence": "surface charge of -42.4 ± 0.6 mV"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "IL coating"
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "IL-capping of Au-PLGA NPs",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "CA3NE(1:2) IL",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "small drop (2.5 μL – 5 μL) of neat CA3NE(1:2) IL"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "allowed to sit undisturbed for 5 min at 25 °C"
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "allowed to sit undisturbed for 5 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 173,
+     "evidence": "Dh of 173 ± 0.5 nm"
+    },
+    "zeta_mV": {
+     "value": -40.6,
+     "evidence": "surface charge of -40.6 ± 0.4 mV"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "IL coating"
+  },
+  {
+   "id": "S5",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "IL-capping of Au-PLGA NPs",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "CA2DEC(1:1) IL",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 30,
+     "evidence": "30 mg of neat IL"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirred at 25 °C"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "stirred for 1 h at 800 rpm and 1 h at 900 rpm"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 139.5,
+     "evidence": "Dh of 139.5 ± 1.4 nm"
+    },
+    "zeta_mV": {
+     "value": -42.8,
+     "evidence": "surface charge of -42.8 ± 0.8 mV"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "IL coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Multiple IL-coated NPs were synthesized with different ILs, each with distinct sizes and zeta potentials. The core AuNPs were synthesized using the Turkevich method and then encapsulated with PLGA. The IL-capping step varied slightly for CA3NE(1:2) due to stability concerns. The TEM-derived Au core size was smaller than the DLS-measured hydrodynamic diameter, indicating the contribution of surface coatings and hydration shells.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

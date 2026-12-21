@@ -1,0 +1,166 @@
+{
+ "doi": "10.3390/ma6041255",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom synthesis of Fe3O4@SiO2 MNPs",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "other",
+     "name": "Fe3O4 magnetic nanoparticles",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 500,
+     "evidence": "Fe3O4 magnetic nanoparticles (0.5 g) were added into 0.1 mol L−1 hydrochloric acid (100 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 35,
+    "evidence": "the solution was uniformly mixed and stirred under ultrasonic dispersion for 30 min, and then in a 35 °C water bath"
+   },
+   "time_min": {
+    "value": 50,
+    "evidence": "the solution was uniformly mixed and stirred under ultrasonic dispersion for 30 min, and then in a 35 °C water bath; a certain amount of TEOS was added drop-wise to the above solution and reacted for 20 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 200,
+     "sd": 23,
+     "evidence": "the transmission electron microscopy (TEM) image of the Fe3O4@SiO2 (MNPs) (Figure 2a) revealed that the MNPs have a diameter of about 200 ± 23 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "coating with SiO2"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom synthesis of AuNPs-protein A conjugates",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "AuNPs",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1,
+     "evidence": "AuNPs (18 nm diameter, 1 mg mL−1)"
+    },
+    {
+     "role": "other",
+     "name": "protein A",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1,
+     "evidence": "protein A (1 mg mL−1) and AuNPs (18 nm diameter, 1 mg mL−1)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 120,
+    "evidence": "protein A (1 mg mL−1) and AuNPs (18 nm diameter, 1 mg mL−1) in pH = 7.0 PBS solutions for 2 h"
+   },
+   "pH": {
+    "value": 7.0,
+    "evidence": "protein A (1 mg mL−1) and AuNPs (18 nm diameter, 1 mg mL−1) in pH = 7.0 PBS solutions"
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 18,
+     "sd": null,
+     "evidence": "AuNPs (18 nm diameter, 1 mg mL−1)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "coated with protein A"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom synthesis of AuNPs/EV-p24 Ab2 signal tags",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "EV-p24 Ab2",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": 1,
+     "evidence": "EV-p24 Ab2 solution (1 mg mL−1)"
+    },
+    {
+     "role": "other",
+     "name": "AuNPs-protein A",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "original AuNPs–protein A solution (1.0 mL) was added into the mixture"
+    },
+    {
+     "role": "other",
+     "name": "HRP",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "incubated with 1.0 wt % HRP (1 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 4,
+    "evidence": "incubated for 12 h at 4 °C with slight stirring"
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "incubated for 12 h at 4 °C with slight stirring"
+   },
+   "pH": {
+    "value": 8.2,
+    "evidence": "EV-p24 Ab2 solution (1 mg mL−1) was initially adjusted to pH 8.2 using sodium carbonate"
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "Figure 4c showed another 520 nm peak which was attributed to AuNPs"
+    }
+   },
+   "post_synthesis_modification": "coated with EV-p24 Ab2 and HRP"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the preparation of AuNPs and their conjugation with protein A and EV-p24 Ab2, but does not report any drug loading metrics. The AuNPs are used as signal tags in an immunosensor. The Fe3O4@SiO2 MNPs are used as capture probes and are not gold nanoparticles. The AuNPs are 18 nm in diameter as stated in the text.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

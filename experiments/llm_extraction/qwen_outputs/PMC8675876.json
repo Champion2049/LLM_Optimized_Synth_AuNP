@@ -1,0 +1,87 @@
+{
+ "doi": "10.1021/acsbiomedchemau.1c00021",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "uses β-1,3-glucan to reduce Au3+ and passivate particles",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.1,
+     "mass_mg": 0.0327,
+     "evidence": "100 μL of 10 mM HAuCl4 was introduced into the mixture."
+    },
+    {
+     "role": "reducer",
+     "name": "β-1,3-glucan",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1,
+     "evidence": "β-1,3-glucan (1 mg/mL)"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": null,
+     "concentration_mM": 20,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "NaOH (20 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "The mixture was then microwave-heated to 90 °C for 60 min to form the β-1,3-glucan AuNPs."
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "The mixture was then microwave-heated to 90 °C for 60 min to form the β-1,3-glucan AuNPs."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": 2,
+     "evidence": "average core diameters of 15–17 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 40,
+     "evidence": "hydrodynamic diameters much larger at ∼40 nm"
+    },
+    "zeta_mV": {
+     "value": -35.2,
+     "evidence": "average of −35.2 mV"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "MUC4-PEG-SH conjugation via place exchange"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "FITC-PEG",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 0.0905,
+   "particle_size_nm": 40,
+   "surface_chemistry": "B13G-AuNPs with PEG conjugation",
+   "evidence": "This corresponded to a loading of 362 nM FITC-PEG per a solution of 400 μg/mL of nanoparticle"
+  }
+ ],
+ "notes": "The synthesis uses β-1,3-glucan as both a reducing agent and a stabilizer. The particle size is reported as both TEM core diameter and DLS hydrodynamic diameter. The drug loading is calculated from the given nM and μg/mL values.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

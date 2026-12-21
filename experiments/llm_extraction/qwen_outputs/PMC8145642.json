@@ -1,0 +1,72 @@
+{
+ "doi": "10.3390/nano11051178",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "classic citrate reduction procedure",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Tetrachloroauric acid (HAuCl4·3H2O) was purchased from Aurat PAO (Moscow, Russia)."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate dihydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Fluorescein 5(6) and rhodamine B (mixed isomers) isothiocyanates and sodium citrate dihydrate (Na3C6H5O7∙2H2O) were purchased from Sigma-Aldrich (Darmstadt, Germany)."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": "GNPs were prepared using a classic citrate reduction procedure [35]."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "GNPs were prepared using a classic citrate reduction procedure [35]."
+   },
+   "pH": {
+    "value": null,
+    "evidence": "GNPs were prepared using a classic citrate reduction procedure [35]."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12.7,
+     "sd": 2.0,
+     "evidence": "Examination of GNPs in TEM revealed a homogeneous suspension consisting of spherical NPs (Figure S1) of 12.7 ± 2.0 nm in diameter."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 17.3,
+     "sd": 2.1,
+     "evidence": "The GNPs had a hydrodynamic diameter of 17.3 ± 2.1 nm, zeta-potential (ζ) of −33.6 ± 2.0 mV and polydispersity index (PdI) of 0.127 ± 0.020."
+    },
+    "zeta_mV": {
+     "value": -33.6,
+     "sd": 2.0,
+     "evidence": "The GNPs had a hydrodynamic diameter of 17.3 ± 2.1 nm, zeta-potential (ζ) of −33.6 ± 2.0 mV and polydispersity index (PdI) of 0.127 ± 0.020."
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "citrate coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the preparation of citrate-coated GNPs using the classic citrate reduction method. The GNPs are spherical with a TEM diameter of 12.7 ± 2.0 nm and a hydrodynamic diameter of 17.3 ± 2.1 nm. The zeta potential is −33.6 ± 2.0 mV. The paper also discusses the interaction of these GNPs with various oligonucleotides and fluorescently labeled derivatives, but no drug loading data is provided.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

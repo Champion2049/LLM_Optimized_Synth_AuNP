@@ -1,0 +1,130 @@
+{
+ "doi": "10.3762/bjnano.4.39",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "synthesised according to known procedures from Turkevich and Frens",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "tetrachloroaurate(III) trihydrate",
+     "volume_mL": null,
+     "concentration_mM": 0.056,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.056 mM of tetrachloroaurate(III) trihydrate"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": null,
+     "concentration_mM": 0.178,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.178 mM of trisodium citrate dehydrate"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": 4.7,
+    "evidence": "the pH value was adjusted to 4.7"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 16,
+     "sd": null,
+     "evidence": "AuNPs with a diameter of 16 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduced by dropwise addition of sodium borohydride",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "hydrogen tetrachloroaurate(III)",
+     "volume_mL": 50,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 mL of a stirred 0.5 mM solution of hydrogen tetrachloroaurate(III)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "volume_mL": 4.5,
+     "concentration_mM": 48.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4.5 mL of a 48.5 mM solution of sodium borohydride"
+    },
+    {
+     "role": "stabilizer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": 2.5,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2.5 mL of a 50 mM solution of trisodium citrate dihydrate"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "the red solution was stirred for 5 min and 2.5 mL of a 50 mM solution of trisodium citrate dihydrate was added as a capping agent. Finally, the solution was stirred for an additional 5 min"
+   },
+   "pH": {
+    "value": 4.7,
+    "evidence": "50 mM citrate buffer was added until the buffer concentration in solution was equal to 10 mM"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 6,
+     "sd": null,
+     "evidence": "citrate-stabilised AuNPs with a diameter of 6 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Two syntheses were extracted: one using the Turkevich method for 16 nm AuNPs and another using a Citrate-NaBH4 method for 6 nm AuNPs. The pH was adjusted to 4.7 for both. No drug loading information was found.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

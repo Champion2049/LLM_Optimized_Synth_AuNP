@@ -1,0 +1,125 @@
+{
+ "doi": "10.1016/j.apsb.2018.05.011",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.1,
+     "concentration_mM": 24,
+     "evidence": "100 μL HAuCl4 (0.024 mol/L)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "evidence": "0.6 mL NaBH4 solution (0.01 mol/L, 4 °C)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 7.5,
+     "concentration_mM": 100,
+     "evidence": "7.5 mL CTAB (0.1 mol/L)"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.9,
+     "concentration_mM": 10,
+     "evidence": "0.9 mL 0.01 mol/L AgNO3"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.8,
+     "concentration_mM": 100,
+     "evidence": "0.8 mL 0.1 mol/L ascorbic acid"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "25 °C"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "set overnight at 25 °C"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 70,
+     "evidence": "their diameters were around 70 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 70,
+     "evidence": "their diameters were around 70 nm"
+    },
+    "zeta_mV": {
+     "value": 34.16,
+     "evidence": "The zeta potential of the AuNR (34.16 mV)"
+    }
+   },
+   "post_synthesis_modification": "MPEG coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated method",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "MPEG-thiol",
+     "mass_mg": 100,
+     "evidence": "100 mg MPEG-thiol (5 kDa)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "25 °C"
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "After stirring for 12 h"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 70,
+     "evidence": "their diameters were around 70 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 70,
+     "evidence": "their diameters were around 70 nm"
+    },
+    "zeta_mV": {
+     "value": -3.2,
+     "evidence": "the MPEG-AuNR (−3.2 mV)"
+    }
+   }
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "VER-155008",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 75,
+   "particle_size_nm": 30,
+   "surface_chemistry": "MPEG-thiol",
+   "evidence": "approximate 75% of VER was released from MPEG-PDLLA micelles after 24 h"
+  }
+ ],
+ "notes": "The paper describes the synthesis of AuNR and their modification with MPEG-thiol. The drug loading is reported for MPEG-PDLLA micelles, which are a separate system from the MPEG-AuNR. The AuNR synthesis is seed-mediated with CTAB, and the growth solution includes AgNO3 and ascorbic acid. The post-synthesis modification with MPEG-thiol is confirmed by zeta potential and FTIR. The drug loading is reported for the micelles, not the AuNR.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

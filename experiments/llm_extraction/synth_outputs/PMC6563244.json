@@ -1,0 +1,67 @@
+{
+  "doi": "10.3390/toxins11050274",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/NaBH4 seed solution for rod growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.3, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.3 mL of 0.01 M NaBH4 was added to a seed solution which is comprised of 3.75 mL of 0.1 M CTAB and 0.12 mL of 0.01 M HAuCl4"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 3.75, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "3.75 mL of 0.1 M CTAB and 0.12 mL of 0.01 M HAuCl4"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.12, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "3.75 mL of 0.1 M CTAB and 0.12 mL of 0.01 M HAuCl4"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB growth solution with AgNO3 and ascorbic acid, seeded",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 4.72, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "mixing 4.72 mL of 0.1 M CTAB, 0.2 mL of 0.01 M HAuCl4, 0.025 mL of 0.01 M AgNO3, and 0.04 mL of 0.1 M ascorbic acid"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.2, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "mixing 4.72 mL of 0.1 M CTAB, 0.2 mL of 0.01 M HAuCl4, 0.025 mL of 0.01 M AgNO3, and 0.04 mL of 0.1 M ascorbic acid"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.025, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "mixing 4.72 mL of 0.1 M CTAB, 0.2 mL of 0.01 M HAuCl4, 0.025 mL of 0.01 M AgNO3, and 0.04 mL of 0.1 M ascorbic acid"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.04, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "mixing 4.72 mL of 0.1 M CTAB, 0.2 mL of 0.01 M HAuCl4, 0.025 mL of 0.01 M AgNO3, and 0.04 mL of 0.1 M ascorbic acid"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.04, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Then, 40 μL of the seed solution was added to the growth solution"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "the resulting solution was incubated for 4 h at 30°C"},
+      "time_min": {"value": 240, "evidence": "the resulting solution was incubated for 4 h at 30°C"},
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 35.6, "sd": 2.81, "evidence": "average aspect ratio of 3.78 (35.6 ± 2.81 nm length and 9.4 ± 1.33 nm width)"},
+        "rod_width_nm": {"value": 9.4, "sd": 1.33, "evidence": "average aspect ratio of 3.78 (35.6 ± 2.81 nm length and 9.4 ± 1.33 nm width)"},
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Rod size from HR-TEM. Particles were then immobilised on a thiol-silane glass slide (sensor substrate)."
+}

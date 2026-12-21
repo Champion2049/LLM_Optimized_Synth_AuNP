@@ -1,0 +1,37 @@
+{
+  "doi": "10.3389/fchem.2020.00285",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Seed-Mediated (CTAB rods)", "route_reason": "CTAB/NaBH4 seed for seeded CTAB growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.25, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "250 μL of 0.01 M HAuCl4 and 600 μL of 0.01 M NaBH4 to 7.5 mL of 0.1 M CTAB"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "250 μL of 0.01 M HAuCl4 and 600 μL of 0.01 M NaBH4 to 7.5 mL of 0.1 M CTAB"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 7.5, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "250 μL of 0.01 M HAuCl4 and 600 μL of 0.01 M NaBH4 to 7.5 mL of 0.1 M CTAB"}
+      ],
+      "temperature_C": {"value": 29, "evidence": "The solution was matured at 29°C for 1 h."},
+      "time_min": {"value": 60, "evidence": "The solution was matured at 29°C for 1 h."},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Seed-Mediated (CTAB rods)", "route_reason": "CTAB/ascorbic acid growth solution seeded with S1 (no Ag, product called AuNC)",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 6.4, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "6.4 mL of 0.1 M CTAB"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.8, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "800 μL of 0.01 M HAuCl4 solution"},
+        {"role": "reducer", "name": "L-ascorbic acid", "volume_mL": 3.8, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "3.8 mL of 0.1 M L-ascorbic acid solution"},
+        {"role": "seed", "name": "seed solution (10X diluted)", "volume_mL": 0.02, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "20 μL of 10X-diluted seed solution"},
+        {"role": "solvent", "name": "DI water", "volume_mL": 32, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "added to 32 mL DI water"}
+      ],
+      "temperature_C": {"value": 29, "evidence": "The resulting solution was incubated at 29°C overnight."},
+      "time_min": null, "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 534, "evidence": "the monodispersed AuNC has an extinction peak at 534 nm"}},
+      "post_synthesis_modification": "MUA functionalisation and antibody conjugation for IL-10 sandwich assay"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "AuNC shape not stated in the excerpt; no size numbers given. The Au LSPR strip is lithographic, not a colloidal synthesis."
+}

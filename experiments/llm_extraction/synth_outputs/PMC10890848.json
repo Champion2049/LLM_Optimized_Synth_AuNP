@@ -1,0 +1,22 @@
+{
+  "doi": "10.1364/boe.514425",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich", "route_reason": "boiling HAuCl4 reduced by trisodium citrate", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 50, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "50 mL of HAuCl4 solution (1 mM) was heated and boiled"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 7.5, "concentration_mM": 40, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "7.5 mL of trisodium citrate solution (40 mM) was slowly added for 20 min"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "50 mL of HAuCl4 solution (1 mM) was heated and boiled"},
+      "time_min": {"value": 20, "evidence": "7.5 mL of trisodium citrate solution (40 mM) was slowly added for 20 min"},
+      "pH": null,
+      "product": {"shape": null,
+        "tem_diameter_nm": {"value": 16, "sd": null, "evidence": "the plasmon resonance band appears near 512 for AuNPs with a diameter of 16 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 512, "evidence": "the plasmon resonance band appears near 512 for AuNPs with a diameter of 16 nm"}},
+      "post_synthesis_modification": "attached to PEI-coated Fe3O4 cores (Fe3O4@AuNPs), then DNA SERS nanoprobes"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Time 20 min is the stated citrate addition time. Fe3O4 core is about 280 nm; Fe3O4@AuNPs is a gold-shell composite, no separate synthesis of gold alone."
+}

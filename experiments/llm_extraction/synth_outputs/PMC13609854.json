@@ -1,0 +1,24 @@
+{"doi":"10.3390/molecules31183328","syntheses":[
+{"id":"S1","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB/NaBH4 seed solution for rod growth","uses_seed_from":null,
+"reagents":[
+{"role":"gold","name":"HAuCl4","volume_mL":5,"concentration_mM":0.5,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"5 mL of HAuCl4 solution (0.5 mM) was combined with 5 mL of CTAB (0.2 M)"},
+{"role":"surfactant","name":"CTAB","volume_mL":5,"concentration_mM":200,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"5 mL of HAuCl4 solution (0.5 mM) was combined with 5 mL of CTAB (0.2 M)"},
+{"role":"reducer","name":"NaBH4","volume_mL":1,"concentration_mM":10,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"1 mL of an aqueous NaBH4 solution (0.01 M) was rapidly injected"}],
+"temperature_C":null,"time_min":{"value":30,"evidence":"allowed to age at room temperature for 30 min prior to use"},"pH":null,
+"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},"post_synthesis_modification":null},
+{"id":"S2","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB/sodium oleate binary surfactant growth of gold nanorods","uses_seed_from":"S1",
+"reagents":[
+{"role":"surfactant","name":"CTAB","volume_mL":null,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":7000,"evidence":"7.0 g of CTAB and 1.234 g of NaOL were dissolved in 250 mL of warm water"},
+{"role":"surfactant","name":"sodium oleate","volume_mL":null,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":1234,"evidence":"7.0 g of CTAB and 1.234 g of NaOL were dissolved in 250 mL of warm water"},
+{"role":"shape_director","name":"AgNO3","volume_mL":24,"concentration_mM":4,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"24 mL of AgNO3 aqueous solution (4 mM) was added"},
+{"role":"gold","name":"HAuCl4","volume_mL":250,"concentration_mM":1,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"250 mL of HAuCl4 solution (1 mM) was introduced"},
+{"role":"pH","name":"HCl","volume_mL":3,"concentration_mM":12100,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"3 mL of concentrated HCl (12.1 M)"},
+{"role":"reducer","name":"ascorbic acid","volume_mL":1.25,"concentration_mM":64,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"1.25 mL of ascorbic acid (0.064 M) was added"},
+{"role":"seed","name":"seed solution","volume_mL":0.4,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"400 μL of the seed solution was introduced into the growth mixture"}],
+"temperature_C":{"value":30,"evidence":"left undisturbed overnight at 30 °C to allow the formation of AuNRs"},"time_min":null,"pH":{"value":1.3,"evidence":"subsequently adjusted to 1.3 by the addition of 3 mL of concentrated HCl (12.1 M)"},
+"product":{"shape":"rod","tem_diameter_nm":null,"rod_length_nm":{"value":96.8,"sd":10.1,"evidence":"rod-shaped gold nanoparticles with a length of 96.8 ± 10.1 nm, a width of 18.3 ± 2.1 nm"},"rod_width_nm":{"value":18.3,"sd":2.1,"evidence":"rod-shaped gold nanoparticles with a length of 96.8 ± 10.1 nm, a width of 18.3 ± 2.1 nm"},"hydrodynamic_nm":null,"zeta_mV":{"value":34.8,"evidence":"reduction in ζ-potential from 34.8 mV (CTAB-covered AuNRs)"},"spr_nm":{"value":920,"evidence":"approximately 518 nm (transverse SPR, TSPR) and 920 nm (longitudinal SPR, LSPR)"}},
+"post_synthesis_modification":"PEGylation with mPEG-SH (24 h at 29 C), then loading of fenamic acid / 4'-bromo-fenamic acid"}],
+"drug_loading":[
+{"drug":"fenamic acid and 4'-bromo-fenamic acid","carrier_synthesis_id":"S2","metric":"other","definition_given":null,"value":80,"particle_size_nm":null,"surface_chemistry":"AuNRs@PEG (mPEG-SH ligand exchange), drug added in ethanol and sonicated","evidence":"their loading capacity (LC) is calculated at around 80 mg/g"},
+{"drug":"fenamic acid and 4'-bromo-fenamic acid","carrier_synthesis_id":"S2","metric":"encapsulation_efficiency_pct","definition_given":null,"value":5,"particle_size_nm":null,"surface_chemistry":"AuNRs@PEG (mPEG-SH ligand exchange), drug added in ethanol and sonicated","evidence":"the encapsulation efficiency (EE) is 5%"}],
+"notes":"Loading capacity is in mg/g (not %), so metric 'other'. Both drugs reported jointly. Growth reaction time overnight (not converted). Zeta is for CTAB-capped rods; seeds stirring 2 min then aged 30 min."}

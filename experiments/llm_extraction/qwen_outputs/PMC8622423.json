@@ -1,0 +1,186 @@
+{
+ "doi": "10.3390/nano11112976",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Other",
+   "route_reason": "synthesised as previously reported",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "other",
+     "name": "iron sulphate heptahydrate",
+     "volume_mL": null,
+     "concentration_mM": 1300,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a 1.3 M solution of iron sulphate heptahydrate in 0.01 M sulfuric acid"
+    },
+    {
+     "role": "other",
+     "name": "sodium hydroxide/potassium nitrate",
+     "volume_mL": 9,
+     "concentration_mM": 1200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a 120 mM/100 mM aqueous solution of sodium hydroxide/potassium nitrate (9 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "heating all solutions to 90 °C under nitrogen flow"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 2159,
+     "evidence": "the uncoated iron oxide particles appeared to possess a large size of 2159 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "poly(ethylenimine) coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of chloroauric acid with sodium borohydride",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": 0.375,
+     "concentration_mM": null,
+     "concentration_pct_wv": 4,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "chloroauric acid HAuCl4 (375 µL, 4%) and Na2CO3 (500 µL, 0.2 M) in 100 mL DI water"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium carbonate",
+     "volume_mL": 0.5,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Na2CO3 (500 µL, 0.2 M) in 100 mL DI water"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "volume_mL": 5,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "NaBH4 (0.5 mgmL −1, 5 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 5,
+    "evidence": "which was chilled to 5 °C and stirred for 10 min"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "stirred for 10 min prior to immediate use"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 2,
+     "evidence": "electrostatically attaching 2 nm gold seeds onto their surface"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -3,
+     "evidence": "The 2 nm gold seeds possess a very slight electronegativity"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "iterative reduction of chloroauric acid onto gold seeds",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": 0.05,
+     "concentration_mM": 10000,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Chloroauric acid (1%, 50 µL) was added to the diluted suspension of Fe3O4-PEI-Au seeds (5 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "hydroxylamine",
+     "volume_mL": 0.025,
+     "concentration_mM": 200000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.2 M solution of hydroxylamine (25 µL)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": 0.012,
+    "evidence": "Fe3O4-PEI-Au seeds (7.36 mgmL−1 Fe) were diluted by a factor of 100 in 0.012 mM sodium hydroxide"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 60,
+     "evidence": "the size under TEM looked consistent across both methods (Figure 3(C2a,C2b)), which was observed to be around 60 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 1050,
+     "evidence": "When the size was measured for these particles using photon correlation spectroscopy, large clusters were once again forming with sizes of 1050 nm for the standard procedure"
+    },
+    "zeta_mV": {
+     "value": 4,
+     "evidence": "those particles produced using the standard methods exhibited a greater reduction in zeta potential down to 4 mV"
+    },
+    "spr_nm": {
+     "value": 650,
+     "evidence": "UV–vis spectroscopy confirmed that both HNPs possessed a lambda max of around 650 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of Fe3O4 nanoparticles is cited from previous work. The gold seed synthesis is described in detail. The final gold coating step is also described, with iterative additions of chloroauric acid and hydroxylamine. The TEM diameter of the final product is 60 nm, and the hydrodynamic size is 1050 nm. Zeta potential and SPR are reported. The microfluidic synthesis is described but not fully quantified in terms of reagent amounts.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

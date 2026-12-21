@@ -1,0 +1,70 @@
+{
+ "doi": "10.3390/nano14161364",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Citrate-NaBH4",
+   "route_reason": "synthesized according to a prior publication",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Hydrogen Tetrachloroaurate Trihydrate (HAuCl4 ∙ 3H2O) and Hydrochloric Acid 1N were purchased from Sigma-Aldrich"
+    },
+    {
+     "role": "stabilizer",
+     "name": "Tri-sodium Citrate dihydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Tri-sodium Citrate dihydrate (Na3C6H5O7 ∙ 2H2O), magnesium chloride hexahydrate (MgCl2 ∙ 6H2O), TBE (5X), Tris + borate + EDTA, Tween®20 (C58H114O26), and Potassium Chloride (KCl) were purchased from Thermo Fisher Scientific"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 16,
+     "sd": 1,
+     "evidence": "the mean diameter of the produced AuNPs was determined to be 16 ± 1 nm (n = 100)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -21,
+     "evidence": "a zeta potential of −21 mV in aqueous solution containing 1 mM KCl at pH 7"
+    },
+    "spr_nm": {
+     "value": 517,
+     "evidence": "based on an extinction coefficient of 4.92 × 108 M−1 cm−1 at λ = 517 nm for 16 nm AuNPs"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis is cited from a prior publication. The PEG coating is mentioned as a post-synthesis modification. The SPR peak at 517 nm is used to calculate the extinction coefficient.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

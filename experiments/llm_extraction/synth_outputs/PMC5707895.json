@@ -1,0 +1,32 @@
+{
+  "doi": "10.1186/s12989-017-0231-3",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "sodium citrate added to refluxing HAuCl4, then tiopronin exchange",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "tetrachloroauric acid", "volume_mL": 500, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "tetrachloroauric acid (500 mL, 0.5 mm"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 25, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "sodium citrate (25 mL, 1% w/v)"},
+        {"role": "stabilizer", "name": "tiopronin", "volume_mL": 15.5, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "tiopronin (2-mercaptopropionylglycine; Sigma-Aldrich) (15.5 mL, 0.5 mm)"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "heated at reflux was added quickly a warmed solution of sodium citrate"},
+      "time_min": {"value": 15, "evidence": "(25 mL, 1% w/v) and stirred for 15 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 14.5, "sd": null, "evidence": "Single AuNPs showed a core size of 14.5 nm (TEM)"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 32, "sd": 12, "evidence": "a hydrodynamic diameter of 32 ± 12 nm (DDLS)"},
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "Tiopronin ligand exchange, then PVA/PAAm polymer coating; aggregated version made by acidifying with HCl to pH 3 and adding PVA/PAAm-65 kDa (hydrodynamic 106 ± 32 nm)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Concentrations written as '0.5 mm' read as mM. Hydrodynamic size 32 nm is for the polymer-coated single particles; aggregates not recorded as a separate synthesis. UV-Vis shift 524 to 574 nm (single to aggregate) not assigned to a single sample, so spr_nm left null."
+}

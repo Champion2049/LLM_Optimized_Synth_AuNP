@@ -1,0 +1,100 @@
+{
+ "doi": "10.1186/s11671-020-03370-5",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "modified Turkevich approach",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 20,
+     "concentration_mM": 5.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mM HAuCl4 aqueous solution"
+    },
+    {
+     "role": "reducer",
+     "name": "L-ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": 1.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "initial concentration of the HAuCl4 and L-ascorbic acid in the final reaction mixture was set as 0.15 mM and 1.5 mM respectively"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PVP",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.0,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "PVP was directly dissolved into the L-ascorbic acid/ethanol to water solvent mixture to the final concentration of 1% (w/v)"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": null,
+     "concentration_mM": 2000.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "pH of reducing agent solution was adjusted to 10.5 from its initial value by adding 2 M NaOH in drop-wise"
+    },
+    {
+     "role": "solvent",
+     "name": "ethanol",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "L-ascorbic acid was used as a reducing agent while polyvinyl pyrrolidine (PVP) as a stabilizer. The reducing agent solution was prepared by dissolving L-ascorbic acid in absolute ethanol or 20%, 50%, and 80% volume ratios of ethanol to water binary solvent mixture"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "reaction mixture was vigorously stirred with 800 rpm for 30 min at ambient temperature"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "reaction mixture was vigorously stirred with 800 rpm for 30 min"
+   },
+   "pH": {
+    "value": 10.5,
+    "evidence": "pH of reducing agent solution was adjusted to 10.5 from its initial value by adding 2 M NaOH in drop-wise"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 9.7,
+     "sd": 4.6,
+     "evidence": "9.7 nm and 13.9 nm of nearly spherical nanoparticles were produced in 20% and 50% volumetric percentage of ethanol to water solvent mixture respectively"
+    },
+    "hydrodynamic_nm": {
+     "value": 22,
+     "evidence": "mean hydrodynamic diameters of GNPs in solvent mixtures containing absolute ethanol, 80%, 50%, and 20% ethanol to water volumetric percentage, were 154 ± 56.7, 219 ± 84.9, 28 ± 10.5, and 22 ± 4.6 nm respectively"
+    },
+    "zeta_mV": {
+     "value": -5.53,
+     "evidence": "the obtained lowest value of zeta potential (-5.53 mV) in absolute ethanol indicates that the synthesized GNPs were fully surrounded by PVP molecules"
+    },
+    "spr_nm": {
+     "value": 514,
+     "evidence": "the maximum λm of the colloidal GNPs synthesized in reaction mixtures containing ethanol with 20% and 50% volumetric percentage appears in the shorter region of absorption wavelengths (514 nm and 520 nm)"
+    }
+   },
+   "post_synthesis_modification": "PVP coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis was performed in different ethanol to water ratios (20%, 50%, 80%, and absolute ethanol). The reported sizes and properties vary with the solvent composition. The zeta potential and hydrodynamic diameter were measured using DLS, while TEM was used for direct particle size measurement. The particle size increased with decreasing polarity index of the solvent.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

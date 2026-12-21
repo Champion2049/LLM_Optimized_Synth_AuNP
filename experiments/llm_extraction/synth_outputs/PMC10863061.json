@@ -1,0 +1,44 @@
+{
+  "doi": "10.1021/acs.jpcc.3c06520",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Citrate-NaBH4", "route_reason": "HAuCl4 and citrate reduced by ice-cold NaBH4", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "adding 1 mL of 0.01 M HAuCl4 and 1 mL of 0.01 M Na-Cit solutions into 36 mL of water"},
+        {"role": "stabilizer", "name": "sodium citrate (Na-Cit)", "volume_mL": 1, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "adding 1 mL of 0.01 M HAuCl4 and 1 mL of 0.01 M Na-Cit solutions into 36 mL of water"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 1, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of 0.1 M ice-cold NaBH4 solution was introduced"}
+      ],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Seed-Mediated (spheres)", "route_reason": "three-step CTAB/KI/ascorbic acid seeded growth to ~15 nm thick triangular/hexagonal plates", "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.25, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.25 mL of 0.01 M HAuCl4, 0.05 mL of 0.1 M NaOH, 0.05 mL of 0.01 M KI, and 0.05 mL of 0.1 M AA were added into 9 mL of 0.05 M CTAB solution"},
+        {"role": "pH", "name": "NaOH", "volume_mL": 0.05, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.05 mL of 0.1 M NaOH, 0.05 mL of 0.01 M KI"},
+        {"role": "shape_director", "name": "KI", "volume_mL": 0.05, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.05 mL of 0.01 M KI, and 0.05 mL of 0.1 M AA"},
+        {"role": "reducer", "name": "ascorbic acid (AA)", "volume_mL": 0.05, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.05 mL of 0.01 M KI, and 0.05 mL of 0.1 M AA were added into 9 mL of 0.05 M CTAB solution"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 9, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.05 mL of 0.1 M AA were added into 9 mL of 0.05 M CTAB solution"},
+        {"role": "seed", "name": "Au seed solution", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of the Au seed stocking solution was added into growing solution 1"}
+      ],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": "plate", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3", "source": "described", "route": "Seed-Mediated (spheres)", "route_reason": "isotropic growth of plates in dilute CTAB with ascorbic acid", "uses_seed_from": "S2",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 250, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "mixing 1 mL of 0.25 M HAuCl4, 0.055 mL of 0.1 M AA, and water (8 mL) with 1 mL of 0.1 M CTAB solution"},
+        {"role": "reducer", "name": "ascorbic acid (AA)", "volume_mL": 0.055, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.055 mL of 0.1 M AA, and water (8 mL) with 1 mL of 0.1 M CTAB solution"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 1, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "water (8 mL) with 1 mL of 0.1 M CTAB solution by order"},
+        {"role": "seed", "name": "AuNP seed solution (15 nm)", "volume_mL": 0.3, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "adding 0.3 mL of the AuNP seed solution (15 nm)"}
+      ],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": "plate", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "Pt or Pd coating (Au@PtNPs, Au@PdNPs) by galvanic replacement"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Triangular/hexagonal plates, seed ~15 nm thick, final at least 60 nm thick (thickness, not diameter, so not recorded). Growing solutions 2 and 3 repeat the S2 composition (solution 3 is 10x scale in 90 mL CTAB). HAuCl4 for isotropic growth printed as 0.25 M (recorded as stated). Seed aged 2-6 h at room temperature. Ag nanoparticle syntheses ignored."
+}

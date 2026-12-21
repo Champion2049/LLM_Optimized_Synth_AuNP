@@ -1,0 +1,115 @@
+{
+ "doi": "10.3390/vaccines12080829",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seeded-growth multistep method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "evidence": "1 mL of HAuCl4 (25 mM) was injected."
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 150,
+     "concentration_mM": 2.2,
+     "evidence": "A solution containing 2.2 mM sodium citrate (SC) in 150 mL of Milli-Q water"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "the reaction was cooled until the solution temperature reached 90 °C."
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "After 10 min, the reaction was completed."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 50,
+     "sd": 6,
+     "evidence": "highly monodisperse AuNPs of 50 ± 6 nm in diameter"
+    },
+    "spr_nm": {
+     "value": 529,
+     "evidence": "surface plasmon resonance (SPR) absorption peak at 529 nm"
+    },
+    "zeta_mV": {
+     "value": -44,
+     "evidence": "exhibited a surface charge of −44 mV"
+    }
+   },
+   "post_synthesis_modification": "citrate-stabilized"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seeded-growth multistep method",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "evidence": "1 mL of HAuCl4 solution (25 mM) was injected."
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 53,
+     "concentration_mM": 60,
+     "evidence": "adding 53 mL of Milli-Q water and 2 mL of 60 mM sodium citrate."
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "the reaction was cooled until the solution temperature reached 90 °C."
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "After 10 min, the reaction was completed."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 50,
+     "sd": 6,
+     "evidence": "highly monodisperse AuNPs of 50 ± 6 nm in diameter"
+    },
+    "spr_nm": {
+     "value": 529,
+     "evidence": "surface plasmon resonance (SPR) absorption peak at 529 nm"
+    },
+    "zeta_mV": {
+     "value": -44,
+     "evidence": "exhibited a surface charge of −44 mV"
+    }
+   },
+   "post_synthesis_modification": "citrate-stabilized"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "SARS-CoV-2 spike protein",
+   "carrier_synthesis_id": "S2",
+   "metric": "other",
+   "definition_given": "number of proteins per AuNP",
+   "value": 200,
+   "particle_size_nm": 50,
+   "surface_chemistry": "citrate-stabilized, then SARS-CoV-2 spike protein via adsorption",
+   "evidence": "a chosen incubation condition of 200 proteins/AuNPs."
+  }
+ ],
+ "notes": "The synthesis of AuNPs is described as a seeded-growth method. The first step (S1) produces seeds, and the second step (S2) is a growth step using the same method. The drug loading refers to the number of SARS-CoV-2 spike proteins adsorbed per AuNP. The particle size is derived from the TEM measurement. The surface chemistry is described as citrate-stabilized followed by protein adsorption.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,36 @@
+{
+  "doi": "10.34133/research.1169",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/sodium oleate, AgNO3, HCl, ascorbic acid with NaBH4 injection (one-pot, seedless-type rod growth)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 2.4, "concentration_mM": 200, "evidence": "2.4 ml of CTAB, 0.625 ml of sodium oleate, and 1.925 ml of deionized water"},
+        {"role": "surfactant", "name": "sodium oleate", "volume_mL": 0.625, "concentration_mM": 200, "evidence": "2.4 ml of CTAB, 0.625 ml of sodium oleate, and 1.925 ml of deionized water"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 2, "evidence": "5 ml of HAuCl4 solution (2 mM)"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.24, "concentration_mM": 4, "evidence": "240 μl of AgNO3 solution (4 mM)"},
+        {"role": "pH", "name": "HCl", "volume_mL": 0.05, "concentration_mM": 11800, "evidence": "50 μl of HCl (11.8 M)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.075, "concentration_mM": 85.8, "evidence": "75 μl of ascorbic acid solution (85.8 mM)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.0075, "concentration_mM": 10, "evidence": "7.5 μl of freshly prepared ice-cold NaBH4 aqueous solution (10 mM)"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "The mixture was then kept at 30 °C for 4 h."},
+      "time_min": {"value": 240, "evidence": "The mixture was then kept at 30 °C for 4 h."},
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 80, "evidence": "AuNRs with a controllable size of approximately 20 × 80 nm"},
+        "rod_width_nm": {"value": 20, "evidence": "AuNRs with a controllable size of approximately 20 × 80 nm"},
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 810, "evidence": "a stronger longitudinal mode at 810 nm"}
+      },
+      "post_synthesis_modification": "Ultrathin GeSx shell by mixing with T2-Ge cluster solution (GeSx-Au)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Other crystals (T2-Ge, P2, P1-Zn, P1-Mn) are not gold and were ignored. SPR value is the longitudinal mode (transverse 510 nm). Size is approximate, not a measured mean."
+}

@@ -1,0 +1,189 @@
+{
+ "doi": "10.3390/nano11082048",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "microemulsion synthesis with CTAB, 1-Butanol, and isooctane",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 5,
+     "concentration_mM": 7.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 mM CTAB (5 mL), 7.8 mM HAuCl4·3H2O (5 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": 2.9,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.245 × 10−3 M Co(NO3)2·6H2O and 2.9 × 10−3 M NaBH4 were added to this mixture."
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 mM CTAB (5 mL)"
+    },
+    {
+     "role": "surfactant",
+     "name": "1-Butanol",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "equal volumes of CTAB, 1-Butanol and isooctane were mixed together"
+    },
+    {
+     "role": "solvent",
+     "name": "isooctane",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "equal volumes of CTAB, 1-Butanol and isooctane were mixed together"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The microemulsions were allowed to stand together in argon atmosphere for 30 min"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "The microemulsions were allowed to stand together in argon atmosphere for 30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 7.46,
+     "sd": null,
+     "evidence": "TEM analysis showed that Co@Au NPs were spherical in shape (Figure 1a) with an average size of 7.46 nm (Figure 1b)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -34.1,
+     "evidence": "Our results show that the zeta potential was −34.1 ± 7.35 at pH 7, which highlights the prospect of using Co@Au NEs for in-vivo experiments."
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "growth of Co@Au NEs from pre-synthesized Co@Au NPs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 5,
+     "concentration_mM": 7.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 mM CTAB (5 mL), 7.8 mM HAuCl4·3H2O (5 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.8,
+     "concentration_mM": 80,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "80 mM ascorbic acid (0.8 mL)"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.9,
+     "concentration_mM": 40,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "40 mM AgNO3 (0.9 mL)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 mM CTAB (5 mL)"
+    },
+    {
+     "role": "other",
+     "name": "citric acid",
+     "volume_mL": 0.25,
+     "concentration_mM": 2.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2.5 mM aqueous citric acid (0.25 mL)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 60,
+    "evidence": "The Co@Au solution was dispersed into the nanoparticle growth solution in dark for 1 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "other",
+    "tem_diameter_nm": {
+     "value": 29,
+     "sd": null,
+     "evidence": "TEM analysis showed that Co@Au NPs were spherical in shape (Figure 1a) with an average size of 7.46 nm (Figure 1b) whereas the NEs were oval-shaped (Figure 1c) and averagely sized at 29 nm (Figure 1d)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -23.7,
+     "evidence": "We then analyzed successful MTX conjugation via Zeta potential measurement. Thus, as expected, the zeta potential post-grafting elevated from −34.1 ± 4.51 to −23.7 ± 5.64 mV (Figure 6b)."
+    },
+    "spr_nm": {
+     "value": 750,
+     "evidence": "In contrast, Co@Au NEs displayed a maximum absorption peak at 750 nm, confirming their optical activity (Figure 3c)."
+    }
+   },
+   "post_synthesis_modification": "MTX conjugation"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "methotrexate",
+   "carrier_synthesis_id": "S2",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 29,
+   "surface_chemistry": "Co@Au NEs-MTX complex",
+   "evidence": "The further elevation in the zeta potential to −17 ± 10.5 after MTX addition confirmed the successful conjugation of MTX, resulting in the formation of Co@Au NEs-MTX complex."
+  }
+ ],
+ "notes": "The zeta potential values are reported with uncertainties, but the exact definitions of the metrics are not provided. The Co@Au NEs are described as 'oval-shaped' but not as rods or spheres, so 'other' is used for shape. The post-synthesis modification is inferred from the zeta potential change and the description of the Co@Au NEs-MTX complex.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

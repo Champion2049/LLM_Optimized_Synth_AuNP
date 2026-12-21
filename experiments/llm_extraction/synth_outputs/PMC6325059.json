@@ -1,0 +1,67 @@
+{
+  "doi": "10.1186/s11671-018-2828-3",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "spherical CTAB-capped seeds from ice-cold NaBH4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "an immediate addition of an ice-cold NaBH4 solution (600 μl, 0.01 M) to the solution containing CTAB (7.5 mL, 0.1 M) and HAuCl4 (250 μl, 0.01 M)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 7.5, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "an immediate addition of an ice-cold NaBH4 solution (600 μl, 0.01 M) to the solution containing CTAB (7.5 mL, 0.1 M) and HAuCl4 (250 μl, 0.01 M)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.25, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "an immediate addition of an ice-cold NaBH4 solution (600 μl, 0.01 M) to the solution containing CTAB (7.5 mL, 0.1 M) and HAuCl4 (250 μl, 0.01 M)"}
+      ],
+      "temperature_C": {"value": 29, "evidence": "Seeds were incubated at 29 °C for 2 h."},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/AgNO3/ascorbic acid growth solution seeded",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.064, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Growth solution containing 64 μl of 0.01 M AgNO3, 9.5 mL of 0.1 M CTAB, and 500 μl of HAuCl4 0.01 M was prepared"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 9.5, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Growth solution containing 64 μl of 0.01 M AgNO3, 9.5 mL of 0.1 M CTAB, and 500 μl of HAuCl4 0.01 M was prepared"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.5, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Growth solution containing 64 μl of 0.01 M AgNO3, 9.5 mL of 0.1 M CTAB, and 500 μl of HAuCl4 0.01 M was prepared"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.055, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "55 μl of 0.1 M fresh ascorbic acid was added"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.03, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Finally, 30 μl of the seed solution was added to the final solution, gently, and kept overnight."}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": {"value": 35, "evidence": "the zeta potential analysis of GNRs still shows positive value (+ 35 mV)"},
+        "spr_nm": {"value": 720, "evidence": "appeared at 520 and 720 nm (Fig. 1a)"}
+      },
+      "post_synthesis_modification": "ligand exchange of CTAB with thiolated RGD-HK peptide (C(HK)4-mini PEG-RGD)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Growth left overnight (no minutes). SPR bands 520 and 720 nm are transverse and longitudinal; the longitudinal 720 nm recorded. Zeta +35 mV is for CTAB-GNRs. Rod dimensions not given in excerpt."
+}

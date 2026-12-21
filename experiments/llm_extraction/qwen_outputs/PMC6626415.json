@@ -1,0 +1,64 @@
+{
+ "doi": "10.1186/s12879-019-4259-x",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Turkevich",
+   "route_reason": "citrate method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 200,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 mL of 1 mM HAuCl4 prepared in nanopure water"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 4,
+     "concentration_mM": 39,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 mL of 39 mM trisodium citrate was added"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "brought to a boil with vigorous stirring under continuous condensation"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "Boiling was continued for an additional 10 min to ensure complete reaction"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": null,
+     "evidence": "the presence of spherical and monodisperse gold nanoparticles of ~ 20 nm diameter"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 523,
+     "evidence": "Localised Surface Plasmon Resonance spectrum (LSPR) of purified Au-NPs indicated a λmax of 523 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "AuNPs were purified by multiple centrifugation steps. Post-synthesis stability was confirmed by LSPR and HRTEM. A shift in LSPR λmax to 526 nm indicates conjugation with oligonucleotides.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

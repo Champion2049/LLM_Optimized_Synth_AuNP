@@ -1,0 +1,44 @@
+{
+  "doi": "10.1039/d3na00091e",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich", "route_reason": "boiling HAuCl4 with sodium citrate", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a suspension of 0.5 mM gold (99% tetrachloroauric acid, HAuCl4·3H2O, Sigma-Aldrich, Switzerland)"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": null, "concentration_mM": 1.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "and 1.5 mM of sodium citrate (≥98%, C6H5Na3O7·2H2O, Sigma-Aldrich, Switzerland) was brought to boiling"},
+        {"role": "stabilizer", "name": "PVP 8 kDa", "volume_mL": null, "concentration_mM": 2.65, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "by mixing 0.47 mM of Au sols with 2.65 mM PVP aqueous solution for the 16 nm AuNPs"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "was brought to boiling and subsequently cooled down to room temperature resulting in the formation of 16 nm AuNPs capped with citrate"},
+      "time_min": null, "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 15.9, "sd": null, "evidence": "led to an average Feret diameter of 15.9 nm and of 40.6 nm for the Au16 and the Au41 nanoparticles"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 23.9, "evidence": "a hydrodynamic diameter of about 23.9 nm and of 43.2 nm for the Au16 and the Au41 nanoparticles"},
+        "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": "PVP coating (Au16)"
+    },
+    {
+      "id": "S2", "source": "described", "route": "Seed-Mediated (spheres)", "route_reason": "hydroxylamine seeded growth on citrate Au16 seeds", "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "gold salt", "volume_mL": null, "concentration_mM": 0.25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "through the reduction of gold salt (0.25 mM) mixed with hydroxylamine hydrochloride (0.2 M)"},
+        {"role": "reducer", "name": "hydroxylamine hydrochloride", "volume_mL": null, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "through the reduction of gold salt (0.25 mM) mixed with hydroxylamine hydrochloride (0.2 M)"},
+        {"role": "stabilizer", "name": "sodium citrate", "volume_mL": null, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "in the presence of sodium citrate (0.5 mM) and as-prepared citrate capped 16 nm AuNPs (0.0125 mM)"},
+        {"role": "seed", "name": "citrate-capped 16 nm AuNPs", "volume_mL": null, "concentration_mM": 0.0125, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "in the presence of sodium citrate (0.5 mM) and as-prepared citrate capped 16 nm AuNPs (0.0125 mM)"},
+        {"role": "stabilizer", "name": "PVP 8 kDa", "volume_mL": null, "concentration_mM": 1.1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "and with 1.1 mM PVP for the 41 nm AuNPs (labelled as Au41)"}
+      ],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 40.6, "sd": null, "evidence": "led to an average Feret diameter of 15.9 nm and of 40.6 nm for the Au16 and the Au41 nanoparticles"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 43.2, "evidence": "a hydrodynamic diameter of about 23.9 nm and of 43.2 nm for the Au16 and the Au41 nanoparticles"},
+        "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": "PVP coating (Au41)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Hydrodynamic sizes are for PVP-coated particles. Shape: 'predominantly spherical' stated for both."
+}

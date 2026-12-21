@@ -1,0 +1,243 @@
+{
+ "doi": "10.7150/thno.23885",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom synthesis of hollow gold nanoparticles",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid trihydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "chloroauric acid trihydrate was added and the Au ions were reduced onto the surface of the cobalt nanoparticles."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "volume_mL": 4,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 mL sodium borohydride (1 M) in deionized water."
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 2.8,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2.8 mL sodium citrate (0.1 M), 1.0 mL cobalt chloride (0.4 M) and 4 mL sodium borohydride (1 M) in deionized water."
+    },
+    {
+     "role": "shape_director",
+     "name": "cobalt chloride hexahydrate",
+     "volume_mL": 1.0,
+     "concentration_mM": 400,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.0 mL cobalt chloride (0.4 M) and 4 mL sodium borohydride (1 M) in deionized water."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "under continuous stirring in the presence of air."
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "stirred overnight under the presence of argon."
+   },
+   "pH": {
+    "value": null,
+    "evidence": "under continuous stirring in the presence of air."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 35.8,
+     "sd": 1.2,
+     "evidence": "The average size of HAuNS was 35.8 ± 1.2 nm (polydispersity index, PDI: 0.007 ± 0.004), indicating that HAuNS could be used as an excellent photothermal conversion material with homogeneous size distribution."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 808,
+     "evidence": "HAuNS showed an obvious absorption in the NIR region with a characteristic peak at 808 nm due to the surface plasmon resonance (SPR) (Figure S2A), while DHPL exhibited the characteristic absorption peaks of both HAuNS and DOX at 808 nm and 505 nm, respectively (Figure 1A)."
+    }
+   },
+   "post_synthesis_modification": "OMP coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom synthesis of stearic acid modified DOX",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "drug",
+     "name": "doxorubicin hydrochloride",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 10,
+     "evidence": "10 mg DOX•HCl were added, followed by a moderate stir for another 24 h."
+    },
+    {
+     "role": "modifier",
+     "name": "stearic acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 5.4,
+     "evidence": "5.4 mg stearic acid were mixed with EDC (SA: EDC=1:10, mol/mol) in 4 mL HCl (pH=2) acidified DMSO at 60 °C and stirred for 30 min."
+    },
+    {
+     "role": "coupling_agent",
+     "name": "1-Ethyl-3-(3-dimethylaminopropyl) carbodiimide",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5.4 mg stearic acid were mixed with EDC (SA: EDC=1:10, mol/mol) in 4 mL HCl (pH=2) acidified DMSO at 60 °C and stirred for 30 min."
+    }
+   ],
+   "temperature_C": {
+    "value": 60,
+    "evidence": "5.4 mg stearic acid were mixed with EDC (SA: EDC=1:10, mol/mol) in 4 mL HCl (pH=2) acidified DMSO at 60 °C and stirred for 30 min."
+   },
+   "time_min": {
+    "value": 1530,
+    "evidence": "After the pH value of the reaction solution was adjusted to ~8 by triethylamine, 10 mg DOX•HCl were added, followed by a moderate stir for another 24 h."
+   },
+   "pH": {
+    "value": 2,
+    "evidence": "5.4 mg stearic acid were mixed with EDC (SA: EDC=1:10, mol/mol) in 4 mL HCl (pH=2) acidified DMSO at 60 °C and stirred for 30 min."
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom synthesis of DOX and HAuNS loaded PFC liposomes",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "lipid",
+     "name": "Soya bean lecithin (S100)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 15,
+     "evidence": "15 mg S100, 5.58 mg DSPE-PEG2000, 2 mg SA-DOX and 0.4 mg OMP-HAuNS were dissolved in 5 mL chloroform, evaporated to form a thin lipid film, which was then hydrated and sonicated to obtain homogeneous liposomes (DOX&HAuNS- loaded liposomes, DHL)."
+    },
+    {
+     "role": "lipid",
+     "name": "1,2-distearoyl-sn-glycero-3-phosphoethanolamine-N-[methoxy(polyethylene-glycol)-2000] (DSPE-PEG2000)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 5.58,
+     "evidence": "15 mg S100, 5.58 mg DSPE-PEG2000, 2 mg SA-DOX and 0.4 mg OMP-HAuNS were dissolved in 5 mL chloroform, evaporated to form a thin lipid film, which was then hydrated and sonicated to obtain homogeneous liposomes (DOX&HAuNS- loaded liposomes, DHL)."
+    },
+    {
+     "role": "drug",
+     "name": "SA-DOX",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 2,
+     "evidence": "15 mg S100, 5.58 mg DSPE-PEG2000, 2 mg SA-DOX and 0.4 mg OMP-HAuNS were dissolved in 5 mL chloroform, evaporated to form a thin lipid film, which was then hydrated and sonicated to obtain homogeneous liposomes (DOX&HAuNS- loaded liposomes, DHL)."
+    },
+    {
+     "role": "nanoparticle",
+     "name": "OMP-HAuNS",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 0.4,
+     "evidence": "15 mg S100, 5.58 mg DSPE-PEG2000, 2 mg SA-DOX and 0.4 mg OMP-HAuNS were dissolved in 5 mL chloroform, evaporated to form a thin lipid film, which was then hydrated and sonicated to obtain homogeneous liposomes (DOX&HAuNS- loaded liposomes, DHL)."
+    },
+    {
+     "role": "gas",
+     "name": "Sulphur Hexafluoride Microbubbles for Injection (SonoVue®)",
+     "volume_mL": 0.06,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "60 μL PFC with DHL and sonicated under ice bath."
+    }
+   ],
+   "temperature_C": {
+    "value": 4,
+    "evidence": "The nanoparticle size of DHPL at 4 °C was measured by a Zetasizer and the encapsulation of OMP-HAuNS was observed by TEM."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "The obtained liposomes were purified by dialysis and chromatography using a Sephadex G-50 column and eluted with PBS buffer (pH=7.4) in the absence of light."
+   },
+   "pH": {
+    "value": 7.4,
+    "evidence": "eluted with PBS buffer (pH=7.4) in the absence of light."
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 196.6,
+     "sd": 17.6,
+     "evidence": "The particle size of DHPL was 196.6 ± 17.6 nm at 4 °C with a PDI of 0.165 ± 0.044."
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S3",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 4.4,
+   "particle_size_nm": 196.6,
+   "surface_chemistry": "SA-DOX and OMP-HAuNS",
+   "evidence": "The drug loading content (DL) was 4.4 % ± 0.27 %, which could meet the requirements of the subsequent experiments."
+  }
+ ],
+ "notes": "The synthesis of HAuNS is based on a previously reported procedure. The drug loading content is reported as a percentage. The particle size of DHPL is measured by Zetasizer at 4 °C. The post-synthesis modification of HAuNS includes OMP coating.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

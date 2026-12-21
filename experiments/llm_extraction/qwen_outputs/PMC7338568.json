@@ -1,0 +1,73 @@
+{
+ "doi": "10.3389/fbioe.2020.00655",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AuNPs solution (50 mM, 10 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "citrate reduction method"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "citrate reduction method"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "heated to 75°C for 2 h"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "heated to 75°C for 2 h"
+   },
+   "pH": {
+    "value": 10.0,
+    "evidence": "The pH value of the solution was tuned to 10.0 using NaOH (1M) solution."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 14,
+     "sd": null,
+     "evidence": "AuNPs with the size of 14 nm was conjugated on the GO surface"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The rGO-AuNP is a composite of AuNPs and reduced graphene oxide. The AuNPs were synthesized via the citrate reduction method and then immobilized on the GO surface. The final rGO-AuNP has an average size of 160 nm as measured by TEM. The PEG coating was added to increase stability.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

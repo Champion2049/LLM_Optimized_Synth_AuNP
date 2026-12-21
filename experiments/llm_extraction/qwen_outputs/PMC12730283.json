@@ -1,0 +1,125 @@
+{
+ "doi": "10.3390/bios15120812",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of HAuCl4 under boiling",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 1% HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 3,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3 mL (GNP-1) or 4.2 mL (GNP-2) of 1% sodium citrate"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 4.2,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3 mL (GNP-1) or 4.2 mL (GNP-2) of 1% sodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "boiling solution of HAuCl4"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "GNP solution was boiled for an additional 30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 21.6,
+     "sd": 3.5,
+     "evidence": "GNP-1 with a diameter of 21.6 ± 3.5 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 32.1,
+     "evidence": "hydrodynamic diameters of 32.1 nm for GNP21"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "absorption maximum at 520 nm for both preparations"
+    }
+   },
+   "post_synthesis_modification": "conjugated with antiFAM antibodies via physical adsorption"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of HAuCl4 under boiling",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 1% HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 4.2,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3 mL (GNP-1) or 4.2 mL (GNP-2) of 1% sodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "boiling solution of HAuCl4"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "GNP solution was boiled for an additional 30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 16.0,
+     "sd": 2.1,
+     "evidence": "GNP-2 with a diameter of 16.0 ± 2.1 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 23.5,
+     "evidence": "hydrodynamic diameters of 23.5 nm for GNP16"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "absorption maximum at 520 nm for both preparations"
+    }
+   },
+   "post_synthesis_modification": "conjugated with antiFAM antibodies via physical adsorption"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Two distinct GNP syntheses (S1 and S2) were performed with different amounts of sodium citrate. Both were conjugated with antiFAM antibodies. The conjugation process involved pH adjustment, antibody addition, BSA blocking, and centrifugation. The conjugates were characterized by increased hydrodynamic diameters and a red shift in the absorption maximum. The paper also discusses optimization of LFT configurations but does not report drug loading.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

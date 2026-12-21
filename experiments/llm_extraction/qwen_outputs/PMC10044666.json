@@ -1,0 +1,170 @@
+{
+ "doi": "10.1039/d3na00061c",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method with CTAB as surfactant-directing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 5,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of HAuCl4·3H2O (0.5 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of CTAB (0.2 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.6 mL of freshly prepared ice-cold NaBH4 solution (10 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "no temperature specified"
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "stirring was continued for 5 min"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "no pH specified"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": "no TEM diameter specified for seeds"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method with CTAB as surfactant-directing agent",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 0.5,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 mL of HAuCl4·3H2O (10 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5.0 mL of CTAB (0.2 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.08,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "80 µL of freshly prepared ascorbic acid (0.1 M) solution"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.12,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "120 µL of AgNO3 (10.0 mM) solution"
+    },
+    {
+     "role": "seed",
+     "name": "gold seed",
+     "volume_mL": 0.012,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "12 µL of the as-prepared gold seed"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "no temperature specified"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "Red-to-pink coloration appeared slowly within 15–20 min"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "no pH specified"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": "no TEM diameter specified for nanorods"
+    },
+    "rod_length_nm": {
+     "value": 55,
+     "sd": 5,
+     "evidence": "monomeric gold nanorods with an average length of 55 ± 5 nm"
+    },
+    "rod_width_nm": {
+     "value": 17,
+     "sd": 2,
+     "evidence": "width of 17 ± 2 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 41.0,
+     "evidence": "monomeric gold nanorods show an average zeta potential of +41.0 mV"
+    },
+    "spr_nm": {
+     "value": 732,
+     "evidence": "monomeric gold nanorods exhibit transverse (∼557 nm) and longitudinal (∼732 nm) plasmon resonances"
+    }
+   },
+   "post_synthesis_modification": "CTAB-stabilised"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of gold nanorods using a seed-mediated growth method with CTAB as the surfactant-directing agent. The synthesis involves two steps: preparation of gold seeds and growth of nanorods. The nanorods have an average length of 55 ± 5 nm and width of 17 ± 2 nm with a zeta potential of +41.0 mV and longitudinal plasmon resonance at 732 nm. The paper also mentions the use of organic ligands to induce dimerisation among the nanorods, but no drug loading data was found.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

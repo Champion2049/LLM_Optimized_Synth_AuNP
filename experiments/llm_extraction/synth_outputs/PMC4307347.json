@@ -1,0 +1,33 @@
+{
+  "doi": "10.3390/ijms16012034",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "gold coating of citrate-stabilized maghemite by slow HAuCl4 addition at 90 °C",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "stabilizer", "name": "sodium citrate", "volume_mL": 200, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Sodium citrate (200 mL of 0.1 M water solution) was added to the water suspension of maghemite nanoparticles (200 mg)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 30, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "One-milliliter aliquots of HAuCl4 (1% water solution; 30 mL) were added to this suspension every 5 min"}
+      ],
+      "temperature_C": {"value": 90, "evidence": "the suspension was stirred at 90 °C for 10 min"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 12.2, "sd": 1.9, "evidence": "uniform spherical shape (average size of 12.2 ± 1.9 nm)"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "lipoic acid layer then activated cisplatin (CDDP*) binding"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Gold-coated maghemite (mag/Au), not free gold particles. The 12.2 nm size is for the final mag/Au-LA-CDDP* system. Stirring at 90 C for 10 min is before gold addition; HAuCl4 aliquots added every 5 min (30 mL total), so no total time. Pt content discussed but no numeric loading value in excerpt."
+}

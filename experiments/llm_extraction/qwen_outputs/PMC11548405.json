@@ -1,0 +1,70 @@
+{
+ "doi": "10.3390/s24216865",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of chloroauric acid by citrate anions",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "reduction of chloroauric acid by citrate anions"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "reduction of chloroauric acid by citrate anions"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 24.51,
+     "sd": 3.02,
+     "evidence": "the average diameter of the obtained nanoparticles was 24.51 ± 3.02 nm (n = 300, the minimum value was 12.34 nm, and the maximum value was 26.58 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 30.7,
+     "evidence": "The hydrodynamic diameter of the initial GNPs was 30.7 ± 6.8 nm."
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 522,
+     "evidence": "The absorption maximum was localized in the region of 522 nm."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis was based on the Frens method and adapted for 25 nm GNPs. The DLS diameter is higher than the TEM diameter due to the hydration shell. Antibody conjugation increased the DLS diameter by ~20 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

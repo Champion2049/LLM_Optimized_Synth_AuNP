@@ -1,0 +1,181 @@
+{
+ "doi": "10.2147/ijn.s518427",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seeded growth method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "Chlorauric acid",
+     "volume_mL": 1,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "evidence": "Chlorauric acid solution (Macklin, C805628-5g, 1%, 1mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "Sodium citrate",
+     "volume_mL": 3,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "evidence": "1% sodium citrate solution (Aladdin, T433108-500g, 3mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "Ascorbic acid",
+     "volume_mL": 45,
+     "concentration_pct_wv": 0.1,
+     "amount_mmol": null,
+     "evidence": "45mL 0.1% ascorbic acid solution (Aladdin, S431925-250g)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "Sodium citrate",
+     "volume_mL": 0.02,
+     "concentration_pct_wv": 0.02,
+     "amount_mmol": null,
+     "evidence": "0.02% sodium citrate solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "deionized water of 100mL in a 250mL three-neck flask was heated to 100°C"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "45mL 0.1% ascorbic acid solution ... added to the solution at a constant rate (1.5mL/min, 30min) with an infusion pump at the flow rate of 1mLmin-1 within 45min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 77.07,
+     "evidence": "The average particle size of the gold nanoparticles is 77.07nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 77.07,
+     "evidence": "The average particle size of the gold nanoparticles is 77.07nm"
+    },
+    "zeta_mV": {
+     "value": -36.7,
+     "evidence": "the average potential is −36.7mV"
+    },
+    "spr_nm": {
+     "value": 548,
+     "evidence": "the maximum absorption peak of the AuNP is 548nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "PEGylation of AuNPs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "NH2-PEG-SH",
+     "mass_mg": 1,
+     "evidence": "The NH2-PEG-SH (Ponsure Biotechnology, PS2-SN-10K) (1mg)"
+    },
+    {
+     "role": "solvent",
+     "name": "Sodium bicarbonate",
+     "volume_mL": 1,
+     "concentration_mM": 100,
+     "evidence": "1mL 0.1mol/L sodium bicarbonate solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 60,
+    "evidence": "the reaction was carried out at 60°C in a constant temperature mixer for 1h"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "the reaction was carried out at 60°C in a constant temperature mixer for 1h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 80.39,
+     "evidence": "the mean particle size of AuNP@NH2-PEG-SH is 80.39nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 80.39,
+     "evidence": "the mean particle size of AuNP@NH2-PEG-SH is 80.39nm"
+    },
+    "zeta_mV": {
+     "value": 35.63,
+     "evidence": "the mean potential is 35.63mV"
+    },
+    "spr_nm": {
+     "value": 549,
+     "evidence": "AuNP@NH2-PEG-SH displayed a maximum absorption peak at 549nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "siRNA loading onto AuNP@NH2-PEG-SH",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "NC siRNA",
+     "amount_mmol": 5,
+     "evidence": "NC siRNA (GenePharma, sense: UUCUCCGAACGUGUCACGUTT; antisense: UUCUCCGAACGUGUCACGUTT) (5noml)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 30,
+    "evidence": "allowed for reaction under room temperature for precisely 30 minutes"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "hydrodynamic_nm": {
+     "value": 81.04,
+     "evidence": "the average particle size of AuNP@NH2-PEG-SH/siRNA is 81.04nm"
+    },
+    "zeta_mV": {
+     "value": -8.72,
+     "evidence": "the average potential of AuNP@NH2-PEG-SH/siRNA is −8.72mV"
+    },
+    "spr_nm": {
+     "value": 543,
+     "evidence": "AuNP@NH2-PEG-SH/siRNA exhibited a maximum absorption peak at 543nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "NC siRNA",
+   "carrier_synthesis_id": "S3",
+   "metric": "encapsulation_efficiency_pct",
+   "definition_given": null,
+   "value": 90.3,
+   "particle_size_nm": 81.04,
+   "surface_chemistry": "NH2-PEG-SH",
+   "evidence": "The encapsulation rate of AuNP@NH2-PEG-SH for NC siRNA was 90.3%"
+  }
+ ],
+ "notes": "The paper describes a seed-mediated growth method for AuNPs, followed by PEGylation and siRNA loading. The AuNP@NH2-PEG-SH/siRNA complex was characterized by TEM, DLS, and UV-Vis. The encapsulation efficiency of siRNA was calculated based on the amount of free siRNA after ultrafiltration.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

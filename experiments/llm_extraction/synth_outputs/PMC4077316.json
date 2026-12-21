@@ -1,0 +1,16 @@
+{"doi":"10.3762/bjnano.5.64","syntheses":[
+{"id":"S1","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB/HAuCl4 seed reduced with NaBH4","uses_seed_from":null,"reagents":[
+{"role":"gold","name":"HAuCl4","volume_mL":5,"concentration_mM":0.5,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"5 mL of 0.5 mM HAuCl4"},
+{"role":"surfactant","name":"CTAB","volume_mL":5,"concentration_mM":200,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"5 mL of 200 mM CTAB to obtain an amber colored solution"},
+{"role":"reducer","name":"NaBH4","volume_mL":0.6,"concentration_mM":10,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"600 μL of 10 mM NaBH4"}],
+"temperature_C":null,"time_min":{"value":1,"evidence":"stirred vigorously for a minute"},"pH":null,"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},"post_synthesis_modification":null},
+{"id":"S2","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"seeded CTAB/AgNO3/ascorbic acid growth","uses_seed_from":"S1","reagents":[
+{"role":"gold","name":"HAuCl4","volume_mL":5,"concentration_mM":1,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"5 mL of 1 mM HAuCl4 was added to 5 mL of 200 mM CTAB"},
+{"role":"surfactant","name":"CTAB","volume_mL":5,"concentration_mM":200,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"5 mL of 1 mM HAuCl4 was added to 5 mL of 200 mM CTAB"},
+{"role":"shape_director","name":"AgNO3","volume_mL":0.35,"concentration_mM":4,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"350 μL of 4 mM AgNO3"},
+{"role":"reducer","name":"L-ascorbic acid","volume_mL":0.07,"concentration_mM":78.8,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"70 μL of 78.8 mM of L-ascorbic acid"},
+{"role":"seed","name":"seed solution","volume_mL":0.018,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"18 µL of the seed solution"}],
+"temperature_C":null,"time_min":{"value":60,"evidence":"left to form AuNRs for an hour at room temperature"},"pH":null,
+"product":{"shape":"rod","tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":{"value":750,"evidence":"AuNR particles with a longitudinal SPR at 750 nm"}},
+"post_synthesis_modification":"Functionalized with PEG-SH or Pluronic F127"}],
+"drug_loading":[],"notes":"Room temperature, not numeric."}

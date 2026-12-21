@@ -1,0 +1,33 @@
+{
+  "doi": "10.3390/jfb16020063",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "text says Turkevich method; citrate added to heated HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 20,
+         "evidence": "20 mg of HAuCl4 was suspended in 700 µL of DI water and heated to 100 °C with an additional 195 mL of DI water"},
+        {"role": "reducer", "name": "trisodium citrate dihydrate", "volume_mL": 3, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "3 mL of trisodium citrate dihydrate solution (12.5 mg/mL) was added gently"}
+      ],
+      "temperature_C": {"value": 100, "evidence": "20 mg of HAuCl4 was suspended in 700 µL of DI water and heated to 100 °C with an additional 195 mL of DI water"},
+      "time_min": {"value": 60, "evidence": "stirred with a magnetic stirrer bar on top of a hot plate for an hour"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 18.4, "evidence": "Their primary particle diameters were observed at 18.40 ± 28.1 nm and 97.63 ± 41.18 nm"},
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "embedded in alginate-CaCl2 hydrogel"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Size by DLS with two populations (18.40 and 97.63 nm); only the first stored. Citrate given as 12.5 mg/mL, left out of concentration fields. Absorption peaks reported at 896-971 nm look odd; not recorded."
+}

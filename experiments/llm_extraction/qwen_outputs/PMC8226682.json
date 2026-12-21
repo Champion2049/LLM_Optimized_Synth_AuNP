@@ -1,0 +1,86 @@
+{
+ "doi": "10.3390/bios11060191",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.2,
+     "concentration_mM": 25.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.2 mL of HAuCl4 solution (25 mM) was added into the flask"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 30.0,
+     "concentration_mM": 2.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "30 mL of sodium citrate solution (2.2 mM) was added into a round-bottomed flask"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 0.2,
+     "concentration_mM": 60.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.2 mL of sodium citrate and HAuCl4 solution (60 mM and 25 mM, respectively) were injected sequentially"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PVP",
+     "volume_mL": 0.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 10.0,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 μL of PVP (10%, w/v) were mixed with 0.5 mL of AuNP solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "boiled to 100 °C for 15 min with vigorous stirring"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "boiled to 100 °C for 15 min with vigorous stirring"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20.1,
+     "sd": null,
+     "evidence": "the average size of the AuNPs was measured to be 20.1 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 71,
+     "evidence": "the hydrodynamic diameter of AuNP probes were measured as 71 ± 13.7 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 527,
+     "evidence": "the absorbance peak of the AuNP probes was shifted to 527 nm"
+    }
+   },
+   "post_synthesis_modification": "antibody and HRP conjugation"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis is described as a citrate reduction method with multiple additions of citrate and HAuCl4. The final AuNP probes are modified with antibodies and HRP.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

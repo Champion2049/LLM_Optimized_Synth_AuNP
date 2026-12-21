@@ -1,0 +1,147 @@
+{
+ "doi": "10.1038/s41598-023-28678-x",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (other)",
+   "route_reason": "seed-mediated method based on Murphy preparation",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4.3H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Sigma-Aldrich, India provided Chloroauric acid (HAuCl4.3H2O)"
+    },
+    {
+     "role": "shape_director",
+     "name": "CTAC",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "positively charged AuNTs were produced by a seed-mediated method based on the Murphy preparation of AuNTs"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "not specified"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "growth between 2 and 16 h"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "not specified"
+   },
+   "product": {
+    "shape": "triangle",
+    "tem_diameter_nm": {
+     "value": 22.5,
+     "sd": 2.5,
+     "evidence": "HR-TEM shows the synthesis of highly pristine CTAC©AuNTs with sizes varying from 20 to 25 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 50.33,
+     "evidence": "The hydrodynamic diameter of CTAC©AuNTs was 50.33 ± 6.69 nm"
+    },
+    "zeta_mV": {
+     "value": 33,
+     "evidence": "the capping of CTAC on the surface of AuNTs provided a positive surface charge of + 33 ± 2.9 mV"
+    },
+    "spr_nm": {
+     "value": 548,
+     "evidence": "a distinct surface plasmon resonance (SPR) at 548 nm designates the growth of CTAC©AuNTs"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "coating of PSS on CTAC©AuNTs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "PSS",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 2,
+     "evidence": "anionic PSS (2 mg/mL in 6 mM NaCl) to react with CTAC©AuNTs (50 µg/mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "not specified"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "centrifuging at 12,000 rpm for 15 min to remove excess unbound PSS"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "not specified"
+   },
+   "product": {
+    "shape": "triangle",
+    "tem_diameter_nm": {
+     "value": 27.5,
+     "sd": 2.5,
+     "evidence": "HR-TEM analysis of PSS@CTAC©AuNTs revealed a similar structure to CTAC©AuNTs with an increased size (25–30 nm) due to coating with PSS"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 51.64,
+     "evidence": "an average hydrodynamic diameter of 51.64 ± 5.79 nm"
+    },
+    "zeta_mV": {
+     "value": -42.9,
+     "evidence": "the coating of PSS on the surface of CTAC©AuNTs provides a negative surface charge value of − 42.9 ± 9.88 mV"
+    },
+    "spr_nm": {
+     "value": 650,
+     "evidence": "UV–vis absorption spectral analysis confirms the conjugation of PSS onto the surface of CTAC©AuNTs with a redshift in surface plasmon resonance (650 nm)"
+    }
+   },
+   "post_synthesis_modification": "PSS coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "TPP",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 48.5,
+   "surface_chemistry": "CTAC©AuNTs",
+   "evidence": "an increased hydrodynamic diameter assumes the contact of TPP with CTAC©AuNTs (48.50 ± 2.60 nm)"
+  },
+  {
+   "drug": "TPP",
+   "carrier_synthesis_id": "S2",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 110.7,
+   "surface_chemistry": "PSS@CTAC©AuNTs",
+   "evidence": "an increased hydrodynamic diameter assumes the contact of TPP with PSS@CTAC©AuNTs (110.7 ± 2.41 nm)"
+  }
+ ],
+ "notes": "The paper describes two syntheses: CTAC©AuNTs (S1) and PSS@CTAC©AuNTs (S2). The drug loading of TPP is reported as an increase in hydrodynamic diameter, but no specific loading efficiency or content is given. The shape is inferred as 'triangle' from the context of 'nanotriangles'.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

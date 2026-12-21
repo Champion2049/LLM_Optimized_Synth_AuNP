@@ -1,0 +1,31 @@
+{
+  "doi": "10.1088/1468-6996/14/4/044403",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of boiling HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 250, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "A 1 mM HAuCl4 solution (250 ml) was prepared and stirred while boiling."},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 25, "concentration_mM": 38.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "An amount of 25 ml 38.8 mM trisodium citrate was added and refluxed for an additional 15 min."}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "A 1 mM HAuCl4 solution (250 ml) was prepared and stirred while boiling."},
+      "time_min": {"value": 15, "evidence": "An amount of 25 ml 38.8 mM trisodium citrate was added and refluxed for an additional 15 min."},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 13, "sd": null, "evidence": "The TEM image reveals uniform sized AuNPs with a diameter of ∼13 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 520, "evidence": "The color of the 13 nm diameter monodispersed AuNP colloid absorbs at 520 nm"}
+      },
+      "post_synthesis_modification": "conjugated with anti-HIgG antibody (aHIgG-AuNP probes)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": ""
+}

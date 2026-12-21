@@ -1,0 +1,158 @@
+{
+ "doi": "10.1021/acsami.2c14220",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 100,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of a 0.25 mM aqueous HAuCl4·3H2O solution"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 3,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of a 3% (w/v) aqueous sodium citrate solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heating 100 mL of a 0.25 mM aqueous HAuCl4·3H2O solution in a 250 mL Erlenmeyer flask, under magnetic stirring"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "heating was continued until it became a stable bright red color (within 10 min)"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12,
+     "sd": null,
+     "evidence": "spherical citrate-stabilized Au nanoparticle (AuNP) seeds, with average sizes of 12 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -30,
+     "evidence": "The zeta potentials did not vary significantly depending on the media types, particle geometry, or PEGylation, remaining in the range of −30 to −10 mV."
+    },
+    "spr_nm": {
+     "value": 530,
+     "evidence": "naked AuNPs had a UV–vis absorption maximum around 530 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed-mediated growth using 12 nm Au seeds",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 10,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 μL of the 12 nm Au seeds was added to 10 mL of 0.1 mM HAuCl4·3H2O"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.05,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 μL of 100 mM ascorbic acid"
+    },
+    {
+     "role": "reducer",
+     "name": "AgNO3",
+     "volume_mL": 0.1,
+     "concentration_mM": 3,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 μL of 3 mM AgNO3"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "at RT, under moderate stirring"
+   },
+   "time_min": {
+    "value": 0.5,
+    "evidence": "stirring was stopped after 30 s"
+   },
+   "pH": null,
+   "product": {
+    "shape": "star",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 101.6,
+     "evidence": "DLS analysis of H3 nanospheres showed a slight increase of hydrodynamic diameter over 16 days (from 76.4 ± 0.4 nm at day 0 to 101.6 ± 1.7 nm at day 16)"
+    },
+    "zeta_mV": {
+     "value": -30,
+     "evidence": "The zeta potentials did not vary significantly depending on the media types, particle geometry, or PEGylation, remaining in the range of −30 to −10 mV."
+    },
+    "spr_nm": {
+     "value": 730,
+     "evidence": "UV–vis at wavelengths corresponding to the maximal absorbances of the H3-AuNP/AuNS batches (535 nm/730 nm, respectively)"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "H3",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 0.5,
+   "particle_size_nm": 50,
+   "surface_chemistry": "PEG-thiol, then H3 via thiol modification",
+   "evidence": "the H3 nanospheres (ca. 0.5% peptide released)"
+  },
+  {
+   "drug": "H6",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 1.4,
+   "particle_size_nm": 50,
+   "surface_chemistry": "PEG-thiol, then H6 via thiol modification",
+   "evidence": "the H6 nanospheres (ca. 1.4% peptide released)"
+  }
+ ],
+ "notes": "The paper describes a surfactant-free seed-mediated method for AuNS synthesis using 12 nm Au seeds. The AuNP synthesis is via the citrate reduction method. The AuNS synthesis is a growth step using the AuNP seeds. The drug loading is inferred from the peptide release data. The zeta potential and SPR values are reported for both AuNP and AuNS. The hydrodynamic diameter is reported for AuNS. The PEGylation is mentioned as a post-synthesis modification.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

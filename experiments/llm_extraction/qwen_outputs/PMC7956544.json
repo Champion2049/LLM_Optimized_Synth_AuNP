@@ -1,0 +1,110 @@
+{
+ "doi": "10.3390/ijms22052328",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "uses ferrocene derivatives and sodium borohydride in two stages",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 2.25,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 25,
+     "evidence": "25 mg HAuCl4·3H2O and 1.9 mg sodium citrate in 2.25 mL water"
+    },
+    {
+     "role": "reducer",
+     "name": "ferrocene derivative",
+     "volume_mL": 20,
+     "concentration_mM": 0.32,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.0064,
+     "mass_mg": null,
+     "evidence": "0.0064 mmol ferrocene derivative (Compounds 1–4, Figure 4) in 20 mL DMF"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "volume_mL": 15,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 10,
+     "evidence": "10 mg sodium borohydride in 15 mL water"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 2.25,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1.9,
+     "evidence": "1.9 mg sodium citrate in 2.25 mL water"
+    },
+    {
+     "role": "solvent",
+     "name": "DMF",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.0064 mmol ferrocene derivative (Compounds 1–4, Figure 4) in 20 mL DMF"
+    },
+    {
+     "role": "solvent",
+     "name": "water",
+     "volume_mL": 2.25,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "25 mg HAuCl4·3H2O and 1.9 mg sodium citrate in 2.25 mL water"
+    },
+    {
+     "role": "solvent",
+     "name": "water",
+     "volume_mL": 15,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mg sodium borohydride in 15 mL water"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "at room temperature"
+   },
+   "time_min": {
+    "value": 270,
+    "evidence": "30 min without precipitation or agglomeration to provide a purple GNPs solution in DMF/H2O. Then, under the ice bath, 10 mg sodium borohydride in 15 mL water was slowly added to the reaction system through a peristaltic pump for 30 min. The solution color gradually became dark and red, and the reaction took 240 min to reach completion"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 229.6,
+     "sd": 14.5,
+     "evidence": "GNP with a diameter of 229.6 ± 14.5 nm was successfully synthesized"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper discusses other methods and reducing agents but the only synthesis described in detail is the one using ferrocene derivatives and sodium borohydride. The role of sodium citrate is clarified as a dispersant, not a reducing agent. The synthesis is a one-pot method with two stages.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

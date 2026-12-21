@@ -1,0 +1,21 @@
+{"doi":"10.1038/s41467-019-11762-0","syntheses":[
+{"id":"S1","source":"described","route":"Other","route_reason":"protein (beta-casein) templated, NaBH4 reduced","uses_seed_from":null,
+"reagents":[
+{"role":"gold","name":"HAuCl4","volume_mL":null,"concentration_mM":1,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"HAuCl4 (1 mM, PBS pH 6) was heated at 40 °C"},
+{"role":"stabilizer","name":"βCas","volume_mL":null,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"added with an equal volume of βCas in PBS (pH 6) at the concentration of 1 mg mL−1"},
+{"role":"reducer","name":"NaBH4","volume_mL":0.1,"concentration_mM":0.5,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"100 µL of 0.5 mM NaBH4 was added dropwise to the reaction mixture"}],
+"temperature_C":{"value":40,"evidence":"HAuCl4 (1 mM, PBS pH 6) was heated at 40 °C"},
+"time_min":{"value":120,"evidence":"Heating was stopped after 2 h while the reaction was kept on stirring for overnight"},
+"pH":{"value":6,"evidence":"HAuCl4 (1 mM, PBS pH 6) was heated at 40 °C"},
+"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":{"value":7.5,"evidence":"The hydrodynamic diameters of βCas AuNPs and βCas were increased from 7.5 ± 2.6 and 156.3 ± 34.4 nm"},"zeta_mV":{"value":-11.7,"evidence":"The zeta potential of βCas AuNPs was markedly elevated from −11.7 ± 1.8 to −33.7 ± 2.1 mV"},"spr_nm":{"value":490,"evidence":"the surface plasmon resonance (SPR) of βCas AuNPs was red shifted from 490 ± 21 to 601 ± 24 nm"}},
+"post_synthesis_modification":null},
+{"id":"S2","source":"described","route":"Turkevich","route_reason":"trisodium citrate reduction at boiling","uses_seed_from":null,
+"reagents":[
+{"role":"gold","name":"HAuCl4","volume_mL":10,"concentration_mM":1,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"a solution of HAuCl4 (10 mL, 1 mM) was brought to boiling at 120 °C and then 1 mL (10 mM) trisodium citrate was added dropwise"},
+{"role":"reducer","name":"trisodium citrate","volume_mL":1,"concentration_mM":10,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"a solution of HAuCl4 (10 mL, 1 mM) was brought to boiling at 120 °C and then 1 mL (10 mM) trisodium citrate was added dropwise"}],
+"temperature_C":{"value":120,"evidence":"was brought to boiling at 120 °C and then 1 mL (10 mM) trisodium citrate"},
+"time_min":null,"pH":null,
+"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":null}],
+"drug_loading":[],
+"notes":"Total volume of S1 not stated. Particle size of S1 given as '~5 nm' (design target, 'optimized ... to obtain ~5 nm'), without stating TEM; not recorded as TEM size. S2 is the citrate control particle."}

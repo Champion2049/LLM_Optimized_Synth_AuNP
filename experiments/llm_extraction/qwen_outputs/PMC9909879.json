@@ -1,0 +1,75 @@
+{
+ "doi": "10.1186/s12951-023-01806-5",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "classical sodium citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 mL HAuCl4 (0.01%)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 0.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 mL sodium citrate (1%)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "heated to boiling and added with 0.5 mL sodium citrate (1%). Then the solution was refluxed for 10 min"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "refluxed for 10 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 54,
+     "sd": null,
+     "evidence": "monodispersed particle size of ~ 54 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -5.34,
+     "evidence": "the zeta potential from −5.34 mV to −14.66 mV"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "quercetin",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 8147,
+   "particle_size_nm": 86.7,
+   "surface_chemistry": "DNA nanosphere with Sgc8 aptamer and DNA spacer",
+   "evidence": "The loading amount of quercetin molecule in each AuNP-DNS/Que was measured to be 8147"
+  }
+ ],
+ "notes": "The drug loading is reported as the number of quercetin molecules per AuNP-DNS, not as a percentage. The hydration diameter of the AuNPs-DNS is 86.7 nm after bundling strand incubation. The zeta potential of AuNPs increased from −5.34 mV to −26.81 mV after DNA primer extension.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

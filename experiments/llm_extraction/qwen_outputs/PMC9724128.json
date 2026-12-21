@@ -1,0 +1,92 @@
+{
+ "doi": "10.1039/d2ra06528b",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "ascorbic acid reduction in chitosan solution",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 2.0,
+     "concentration_mM": 2.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an aqueous HAuCl4 (2.5 mM, 2.0 mL) solution"
+    },
+    {
+     "role": "reducer",
+     "name": "C6H8O6",
+     "volume_mL": 0.5,
+     "concentration_mM": 100.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.50 mL ascorbic acid 0.10 M"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CS",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.0,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a 1.0 mL volume of 10 mM MBA, role as SERS reporter, and then added into CS solution under appropriate pH conditions (varying from 1.0 to 8.0)"
+    },
+    {
+     "role": "other",
+     "name": "4-MBA",
+     "volume_mL": 1.0,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a 1.0 mL volume of 10 mM MBA, role as SERS reporter"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "the colloidal solution was then left undisturbed for nine hours at room temperature"
+   },
+   "time_min": {
+    "value": 540,
+    "evidence": "the colloidal solution was then left undisturbed for nine hours"
+   },
+   "pH": {
+    "value": 4.0,
+    "evidence": "under appropriate pH conditions (varying from 1.0 to 8.0) while gently stirring for 5 min at the ambient temperature"
+   },
+   "product": {
+    "shape": "flower",
+    "tem_diameter_nm": {
+     "value": 83,
+     "sd": null,
+     "evidence": "the DLS results (83 nm, 92 nm, and 122 nm corresponding to pH of 4, 5, and 1, respectively)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 83,
+     "evidence": "the DLS results (83 nm, 92 nm, and 122 nm corresponding to pH of 4, 5, and 1, respectively)"
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 614,
+     "evidence": "a remarkable red shift of the SPR band from 578 to 614 nm was observed"
+    }
+   },
+   "post_synthesis_modification": "4-MBA coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves chitosan as a stabilizer and 4-MBA as a SERS reporter. The pH is varied from 1.0 to 8.0, but the main synthesis is described at pH 4.0. The DLS sizes vary with pH, but the main reported size is 83 nm at pH 4.0. The shape is described as 'flower-like' based on TEM and HR-TEM images.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

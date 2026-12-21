@@ -1,0 +1,206 @@
+{
+ "doi": "10.3390/nano13192719",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "Turkevich-Frens citrate reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 150,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "150 mL of a HAuCl4 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 10,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.1 M of a sodium citrate (10 mL) aqueous solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated at 100 °C until boiling under stirring and reflux"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "evidence": "these AuNPs were spherical in shape and around 20 nm in size"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 19,
+     "evidence": "the hydrodynamic diameter was 19 ± 2 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "NaBH4 reduction with Triton X-100 for seeds",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "600 µL of a NaBH4 solution (10 mM)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.1,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.1 mL of HAuCl4 (25 mM)"
+    },
+    {
+     "role": "surfactant",
+     "name": "Triton X",
+     "volume_mL": null,
+     "concentration_mM": 150,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Triton X (150 mM)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5,
+     "sd": 4,
+     "evidence": "exhibited a small size around 5 ± 4 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 7,
+     "sd": 5,
+     "evidence": "the seeds exhibited a hydrodynamic diameter of 7 ± 5 nm"
+    },
+    "zeta_mV": {
+     "value": -11,
+     "sd": 1.3,
+     "evidence": "the seeds presented a ZP value of −11 ± 1.3 mV"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "the NPs show only a plasmon peak at 520 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed and growth with Triton X-100, ascorbic acid and AgNO3 giving nanostars",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "surfactant",
+     "name": "Triton X",
+     "volume_mL": 20,
+     "concentration_mM": 150,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 mL of Triton X (150 mM)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.4,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.4 mL of HAuCl4 (25 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": 788,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.788 M of ascorbic acid"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.1,
+     "concentration_mM": 0.045,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 µL of AgNO3 (45 µM)"
+    },
+    {
+     "role": "seed",
+     "name": "seed solution",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a small amount of the seed solution was added to the growth mixture"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 720,
+    "evidence": "the 12 h of the synthetic procedure was the most suitable"
+   },
+   "pH": null,
+   "product": {
+    "shape": "star",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 70,
+     "evidence": "60 ± 6, 68 ± 3 and 70 ± 2 nm, respectively"
+    },
+    "zeta_mV": {
+     "value": -24,
+     "evidence": "−16 ± 3, −20 ± 2 and −24 ± 2 mV, respectively"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Room-temperature growth. Nanostars also studied at 6 h and 9 h but not recorded separately. Turkevich TEM diameter also given as range 20-30 nm. Star TEM dimensions (h, R, r) not recorded."
+}

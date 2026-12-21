@@ -1,0 +1,33 @@
+{
+  "doi": "10.3390/nano8100819",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "HAuCl4 reduced by sodium citrate while boiling",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 2, "concentration_mM": 10.0, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "2 mL of HAuCl4 solution (10.0 mM) was added into 60 mL of water containing 1 mL of Na3Ct (1.0%)"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": 1.0, "amount_mmol": null, "mass_mg": null,
+         "evidence": "2 mL of HAuCl4 solution (10.0 mM) was added into 60 mL of water containing 1 mL of Na3Ct (1.0%)"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "and the mixture was heated to boiling for 3.0 min"},
+      "time_min": {"value": 3.0, "evidence": "and the mixture was heated to boiling for 3.0 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 35, "sd": null, "evidence": "AuNPs of about 35 nm in size are modified with a Raman reporter molecule of 4-MBA"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": {"value": -4.2, "evidence": "the zeta potentials of the AuNPs, AuNP-MBA, AuNP@SiO2, AuNPC and AuNPC-RGD are −4.2 mV, 9.7 mV"},
+        "spr_nm": {"value": 525, "evidence": "the absorbance peak of AuNPs at 525 nm with the wavelength range of 460–700 nm"}
+      },
+      "post_synthesis_modification": "4-MBA Raman reporter, SiO2 shell, mercapto modification, gold nanocluster growth with BSA on the shell (AuNPC), cRGD conjugation"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Only the AuNP core is a gold-nanoparticle synthesis; AuNP-MBA, AuNP@SiO2 and AuNPC are coatings of it. The 35 nm size is stated for the AuNPs without naming the method (TEM and DLS were both used)."
+}

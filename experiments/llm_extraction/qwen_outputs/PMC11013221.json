@@ -1,0 +1,65 @@
+{
+ "doi": "10.3390/molecules29071426",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "synthesis using cinnamon extract as a reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 0.1 M gold solution"
+    },
+    {
+     "role": "reducer",
+     "name": "cinnamon extract",
+     "volume_mL": 9,
+     "concentration_mM": null,
+     "concentration_pct_wv": 2,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "9 mL 20 g/L fresh filtered cinnamon extract"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The process of slow nucleation and fast autocatalytic growth was carried out in the temperature range from 20 to 60 °C."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "Depending on the temperature, the solution color change was observed after a different period of time, suggesting the process of nanoparticle formation."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "other",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 538,
+     "evidence": "During this process, the spectra evolution in visible wavelength range, with a visible LSPR peak located at the wavelength (λmax) = 538 nm, was recorded"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis uses cinnamon extract as a reducing agent. The temperature range is 20–60 °C. The product includes ultra-small particles (1–2 nm) and larger particles (10–20 nm) with irregular shapes. HRSTEM and UV-Vis were used for characterization. The SPR peak at 538 nm is reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

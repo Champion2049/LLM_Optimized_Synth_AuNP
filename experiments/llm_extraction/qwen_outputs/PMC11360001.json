@@ -1,0 +1,298 @@
+{
+ "doi": "10.3390/pharmaceutics16081089",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Citrate-NaBH4",
+   "route_reason": "prepared according to literature report",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·4H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "prepared according to literature report [34]"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "prepared according to literature report [34]"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": "prepared according to literature report [34]"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "prepared according to literature report [34]"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "prepared according to literature report [34]"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 35,
+     "sd": null,
+     "evidence": "showed a relatively uniform spherical shape with an average hydrodynamic diameter of 35 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 35,
+     "evidence": "showed a relatively uniform spherical shape with an average hydrodynamic diameter of 35 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 521,
+     "evidence": "The peak of PEG-AuNPs at 521 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "Au NPs were used as core and CuS shell was grown",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "Au NPs",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1.5,
+     "evidence": "100 mL of synthesized Au NP solution (1.5 mg/mL of Au)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PVP",
+     "volume_mL": 10,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL PVP solution (50 μg/mL)"
+    },
+    {
+     "role": "shape_director",
+     "name": "Cu(Ac)2·2H2O",
+     "volume_mL": 0.25,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Cu(Ac)2 (0.1 M, 250 μL)"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": 0.7,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "NaOH (1 M, 700 μL)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 1.5,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "ascorbic acid (0.1 M, 1.5 mL)"
+    },
+    {
+     "role": "shape_director",
+     "name": "Na2S·9H2O",
+     "volume_mL": 0.25,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Na2S (0.1 M, 250 μL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "boiling_or_reflux": null,
+    "evidence": "The temperature was increased to 90 °C."
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "After 2 h, the system was naturally cooled down to room temperature."
+   },
+   "pH": {
+    "value": null,
+    "evidence": "NaOH (1 M, 700 μL)"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 70,
+     "sd": null,
+     "evidence": "the diameter of PEG-Au@CuS NSs increased to 70 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 70,
+     "evidence": "the diameter of PEG-Au@CuS NSs increased to 70 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 548,
+     "evidence": "The peak of PEG-AuNPs at 521 nm was red-shifted to 548 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "PEG-Au-DTTC NPs were used as core and CuS shell was grown",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "PEG-Au-DTTC NPs",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the as-synthesized PEG-Au-DTTC NPs were used as the core instead of the Au NPs"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PVP",
+     "volume_mL": 10,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL PVP solution (50 μg/mL)"
+    },
+    {
+     "role": "shape_director",
+     "name": "Cu(Ac)2·2H2O",
+     "volume_mL": 0.25,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Cu(Ac)2 (0.1 M, 250 μL)"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": 0.7,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "NaOH (1 M, 700 μL)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 1.5,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "ascorbic acid (0.1 M, 1.5 mL)"
+    },
+    {
+     "role": "shape_director",
+     "name": "Na2S·9H2O",
+     "volume_mL": 0.25,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Na2S (0.1 M, 250 μL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "boiling_or_reflux": null,
+    "evidence": "The temperature was increased to 90 °C."
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "After 2 h, the system was naturally cooled down to room temperature."
+   },
+   "pH": {
+    "value": null,
+    "evidence": "NaOH (1 M, 700 μL)"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 70,
+     "sd": null,
+     "evidence": "the diameter of PEG-Au@CuS NSs increased to 70 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 70,
+     "evidence": "the diameter of PEG-Au@CuS NSs increased to 70 nm"
+    },
+    "zeta_mV": {
+     "value": -11.4,
+     "evidence": "exhibited a zeta potential of −11.4 ± 0.35 mV"
+    },
+    "spr_nm": {
+     "value": 548,
+     "evidence": "The peak of PEG-AuNPs at 521 nm was red-shifted to 548 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "DTTC",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 35,
+   "surface_chemistry": "SH-PEG5000-methoxy",
+   "evidence": "700 μL of the Raman reporter DTTC (10 μg/mL in DMSO) and 500 μL of SH-PEG5000-methoxy (1 mg/mL) were added to 20 mL of the as-synthesized Au NPs in sequence under vigorous stirring"
+  },
+  {
+   "drug": "DTTC",
+   "carrier_synthesis_id": "S2",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 70,
+   "surface_chemistry": "SH-PEG5000-methoxy",
+   "evidence": "the as-synthesized PEG-Au-DTTC NPs were used as the core instead of the Au NPs. The PEG-Au-DTTC NPs were coated with CuS shell followed by pegylation with the same method as PEG-Au@CuS NSs"
+  }
+ ],
+ "notes": "The PEG-Au@CuS NSs and PEG-Au-DTTC@CuS NSs are based on the same CuS shell growth method applied to different cores. The particle size of PEG-Au@CuS NSs is double that of PEG-AuNPs (70 nm vs. 35 nm).",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

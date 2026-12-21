@@ -1,0 +1,167 @@
+{
+  "doi": "10.1021/acs.langmuir.5c05520",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "CTAB-stabilised NaBH4 reduction of HAuCl4 in a second flask to make seed solution",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 0.83,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "4.2 mL of iced Milli-Q water, 5 mL of CTAB solution, and 830 μL of HAuCl4 solution were mixed with stirring."
+        },
+        {
+          "role": "solvent",
+          "name": "Milli-Q water",
+          "volume_mL": 4.2,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "4.2 mL of iced Milli-Q water, 5 mL of CTAB solution, and 830 μL of HAuCl4 solution were mixed with stirring."
+        },
+        {
+          "role": "stabilizer",
+          "name": "CTAB",
+          "volume_mL": 5,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "4.2 mL of iced Milli-Q water, 5 mL of CTAB solution, and 830 μL of HAuCl4 solution were mixed with stirring."
+        },
+        {
+          "role": "reducer",
+          "name": "NaBH4",
+          "volume_mL": 0.6,
+          "concentration_mM": 10,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "600 μL of freshly prepared, cold NaBH4 solution (0.01 M) was quickly added and stirred at 1200 rpm for 2 min"
+        }
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB-templated seed-mediated growth of gold nanorods with AgNO3 and ascorbic acid",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 50,
+          "concentration_mM": 3,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "50 mL of HAuCl4 solution (0.003 M) was mixed with 100 mL of Milli-Q water and stirred at 25 °C (250–300 rpm)."
+        },
+        {
+          "role": "solvent",
+          "name": "Milli-Q water",
+          "volume_mL": 100,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "50 mL of HAuCl4 solution (0.003 M) was mixed with 100 mL of Milli-Q water and stirred at 25 °C (250–300 rpm)."
+        },
+        {
+          "role": "surfactant",
+          "name": "CTAB",
+          "volume_mL": 150,
+          "concentration_mM": 200,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "150 mL of cetyltrimethylammonium bromide (CTAB, 0.2 M) solution (VWR International) was added very slowly with stirring to avoid foaming."
+        },
+        {
+          "role": "reducer",
+          "name": "ascorbic acid",
+          "volume_mL": 3.1,
+          "concentration_mM": 50,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "3.1 mL of ascorbic acid (Fluka) solution (0.05 M) was added dropwise."
+        },
+        {
+          "role": "shape_director",
+          "name": "AgNO3",
+          "volume_mL": 3.3,
+          "concentration_mM": 8,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "Then, 3.3 mL of AgNO3 solution (0.008 M) was added and stirred continuously"
+        },
+        {
+          "role": "seed",
+          "name": "seed solution (S1)",
+          "volume_mL": 0.875,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "875 μL of seed solution was added to the growth solution while stirring at 1200 rpm."
+        },
+        {
+          "role": "reducer",
+          "name": "ascorbic acid",
+          "volume_mL": 2,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "Then, 2 mL of ascorbic acid solution was added once the solution turned purple"
+        }
+      ],
+      "temperature_C": {
+        "value": 25,
+        "evidence": "50 mL of HAuCl4 solution (0.003 M) was mixed with 100 mL of Milli-Q water and stirred at 25 °C (250–300 rpm)."
+      },
+      "time_min": {
+        "value": 270,
+        "evidence": "After 4.5 h, the solution was centrifuged"
+      },
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "PEG-SH coating: 32 mg PEG-SH and TCEP in 20% (v/v) ethanol in water, ultrasonicated at 60 °C for 30 min then at 20 °C for 3.5 h, transferred to DMSO"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S1 seed: no temperature given (only 'cold' NaBH4 and 'iced' water); stirring stages are 2 min at 1200 rpm, another 2 min at 700 rpm, then left 30 min without stirring to achieve seed formation, so time_min is null. HAuCl4 and CTAB concentrations are not stated for the seed (the 0.003 M HAuCl4 and 0.2 M CTAB values are stated only in the separate growth-solution preparation), so they are left null. S2 growth is multi-stage: 20–30 min stirring after CTAB, 5 min at 1200 rpm then 30 min at 250–300 rpm after seed addition, ascorbic acid pumped at 500 μL/h for 4 h, then stirring continued 30 min; time_min 270 was taken from the stated 'After 4.5 h' total before centrifugation (4.5 h converted to 270 min). The second ascorbic acid addition (2 mL) has no stated concentration. AuNRs were 'functionalized with thiol-poly(ethylene glycol) (PEG-SH)' and the protocol is said to be 'as previously described elsewhere', but the full recipe is given in the text so it is recorded as described. No TEM/DLS sizes, zeta potentials or SPR wavelength values for the AuNRs are given in the excerpt."
+}

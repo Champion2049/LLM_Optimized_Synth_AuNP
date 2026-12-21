@@ -1,0 +1,83 @@
+{
+ "doi": "10.1016/j.isci.2022.104479",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "PEI reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 2.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL chloroauric acid (HAuCl4, Aladdin, Shanghai, China) solution (final concentration 2 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "PEI",
+     "volume_mL": 14,
+     "concentration_mM": 0.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Prepare 14 mL PEI (branched polyethylenimine, 25KD, Shyuanye, Shanghai, China) solution (final concentration 0.2 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 85,
+    "evidence": "slowly heated to 85°C until the solution was ruby red in color"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "Continued to stir until the solution cooled to room temperature"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 17.5,
+     "sd": 0.5,
+     "evidence": "The particle size of AuNPs-PEI was mainly distributed in 17–18 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 64,
+     "evidence": "the hydrated particle size of AuNPs-PEI-pNPR1-GFP measured was about 64 nm"
+    },
+    "zeta_mV": {
+     "value": 32,
+     "evidence": "the zeta potential of AuNPs-PEI-pNPR1-GFP was decreased from +32 mV to +20 mV"
+    },
+    "spr_nm": {
+     "value": 530,
+     "evidence": "the nano-gold with a particle size between 10 and 20 nm for optical colorimetric analysis has an absorption peak at about 530 nm"
+    }
+   },
+   "post_synthesis_modification": "Centrifugation to remove free PEI"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "pDNA",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_efficiency_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 64,
+   "surface_chemistry": "AuNPs-PEI-pDNA",
+   "evidence": "The plasmid carrying AtNPR1-GFP (Arabidopsis thaliana NPR1-GFP) gene was provided by Professor Zhengqing-Fu of the University of South Carolina"
+  }
+ ],
+ "notes": "The zeta potential of AuNPs-PEI-pNPR1-GFP was reported as +20 mV after binding to pDNA. The particle size of AuNPs-PEI-pDNA was measured as ~64 nm by DLS, but TEM confirmed no significant change in the core size. The drug loading efficiency was not quantified as a percentage.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

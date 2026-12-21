@@ -1,0 +1,20 @@
+{"doi":"10.1021/acsabm.4c00379","syntheses":[
+{"id":"S1","source":"described","route":"Turkevich","route_reason":"boiling HAuCl4 reduced by sodium citrate (seed nanospheres)","uses_seed_from":null,
+"reagents":[
+{"role":"gold","name":"HAuCl4·3H2O","volume_mL":1.5,"concentration_mM":30,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"1.5 mL of 30 mM HAuCl4·3H2O (1% w/v) to 48.5 mL of boiling Milli-Q water"},
+{"role":"reducer","name":"sodium citrate","volume_mL":4.5,"concentration_mM":38.8,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"4.5 mL of a 38.8 mM sodium citrate solution was added"}],
+"temperature_C":{"value":null,"boiling_or_reflux":true,"evidence":"to 48.5 mL of boiling Milli-Q water"},"time_min":{"value":15,"evidence":"The boiling solution was stirred under heating for 15 min"},"pH":null,
+"product":{"shape":"sphere","tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":{"value":520,"evidence":"nanospheres (λ = 520 nm)"}},
+"post_synthesis_modification":null},
+{"id":"S2","source":"described","route":"Seed-Mediated (spheres)","route_reason":"star-shaped particles grown from citrate seeds with AgNO3 and ascorbic acid","uses_seed_from":"S1",
+"reagents":[
+{"role":"gold","name":"HAuCl4·3H2O","volume_mL":0.083,"concentration_mM":30,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"0.083 mL of 30 mM HAuCl4·3H2O (1% w/v)"},
+{"role":"pH","name":"HCl","volume_mL":0.01,"concentration_mM":1000,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"10 μL of 1 M HCl"},
+{"role":"seed","name":"NSps-cit","volume_mL":0.1,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"0.1 mL of the NSps-cit dispersion"},
+{"role":"shape_director","name":"AgNO3","volume_mL":0.1,"concentration_mM":2.86,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"0.1 mL of 2.86 mM AgNO3"},
+{"role":"reducer","name":"ascorbic acid","volume_mL":0.05,"concentration_mM":100,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"0.05 mL of 0.1 M ascorbic acid"}],
+"temperature_C":null,"time_min":null,"pH":null,
+"product":{"shape":"star","tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":{"value":107,"evidence":"increase from 107 ± 1 nm immediately after the synthesis"},"zeta_mV":{"value":-36.7,"evidence":"from −36.7 ± 0.8 mV for NSts-cit"},"spr_nm":{"value":780,"evidence":"nanostars (λ = 780 nm)"}},
+"post_synthesis_modification":"PEG (SH-PEG-COOH) exchange, then allylamine conjugation"}],
+"drug_loading":[],
+"notes":"Reaction time for nanostars given as 30-60 s (stirring); left null. Silver used only as shape director. Hydrodynamic and zeta values are for NSts-cit (before PEG)."}

@@ -1,0 +1,87 @@
+{
+ "doi": "10.2147/ijn.s368458",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction with NaBH4 and citrate-like ligand (DOTA)",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 20,
+     "concentration_mM": 0.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 mL of aqueous HAuCl4 solution (0.8 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 1.8,
+     "concentration_mM": 7.93,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.8 mL of ice-cold 7.93 mM NaBH4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "DOTA",
+     "volume_mL": 5,
+     "concentration_mM": 1.3,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of DOTA (1.3 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTL",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of CTL solution (1 mg/mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "under room temperature"
+   },
+   "time_min": {
+    "value": 3,
+    "evidence": "for 3 mins"
+   },
+   "pH": {
+    "value": 6,
+    "evidence": "CTL was solubilized at a concentration of 1 mg/mL in Milli-Q water (pH 6)"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 18,
+     "sd": null,
+     "evidence": "TEM images showed a characteristic spherical shape (Figure 1B) with a diameter of about 18 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 30,
+     "evidence": "zeta-potential = +30 ±1 mV"
+    },
+    "spr_nm": {
+     "value": 540,
+     "evidence": "blue line displays the localized surface plasmon resonance (LSPR) bands of DOTA IN-CTL AuNPs with a strong resonance band at around 540 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves DOTA and CTL as stabilizers. The pH is explicitly stated as 6. The temperature is room temperature (25°C). The TEM diameter is 18 nm. The zeta potential is +30 ±1 mV. The SPR is at 540 nm. The post-synthesis modification is described as PEG coating.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

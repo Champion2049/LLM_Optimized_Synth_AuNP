@@ -1,0 +1,22 @@
+{
+  "doi": "10.1038/srep45979",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "L-cysteine reduction of HAuCl4 with trace nanoparticle nanocatalyst at 50 °C",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "L-cysteine", "volume_mL": null, "concentration_mM": 0.2, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "So a 0.2 mmoL/L L-CyS was selected."}
+      ],
+      "temperature_C": {"value": 50, "evidence": "So a temperature of 50 °C was selected."},
+      "time_min": {"value": 5, "evidence": "So, a reaction time was 5 min."},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": {"value": 560, "evidence": "AuNPs appeared a wide surface Plasmon resonance (SPR) absorption peak at 560 nm"}},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "HAuCl4 given only as a 1% stock, final concentration not stated. Four nanosols were prepared (uncatalysed AuNPs; Au/AuNPs, Ag/AuNPs, GO/AuNPs catalysts at 0.58 μg/mL, 4 nmoL/L, 2 μg/mL); only the plain AuNP sol recorded. No TEM sizes in the text."
+}

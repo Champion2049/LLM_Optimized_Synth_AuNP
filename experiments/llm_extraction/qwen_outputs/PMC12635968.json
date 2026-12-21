@@ -1,0 +1,66 @@
+{
+ "doi": "10.1021/acsami.5c18171",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of a boiling solution of HAuCl4 (10–4 g/mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 1% sodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "the mixture was boiled for 10 min"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "the mixture was boiled for 10 min, and the mixture was heated at 100 °C for an additional 20 min"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 43.3,
+     "sd": 8.7,
+     "evidence": "Based on the SEM analysis, the size distribution of the Au NPs is monodispersed, with a mean size of 43.3 ± 8.7 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 640,
+     "evidence": "The maximum LSPR peak is at 640 nm"
+    }
+   },
+   "post_synthesis_modification": "centrifugation and redispersion in 50:50 deionized water–ethanol solution"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves multiple additions of HAuCl4 and sodium citrate over time, but the total time is not explicitly stated in the input. The size is reported as 43.3 ± 8.7 nm from SEM analysis.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

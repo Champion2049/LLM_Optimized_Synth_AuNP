@@ -1,0 +1,69 @@
+{
+  "doi": "10.3389/fbioe.2023.1165724",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "trisodium citrate reduction of HAuCl4 in boiling water",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 100,
+          "concentration_mM": null,
+          "concentration_pct_wv": 0.01,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "an aqueous of 0.01% HAuCl4 (100 mL) solution"
+        },
+        {
+          "role": "reducer",
+          "name": "trisodium citrate",
+          "volume_mL": 3,
+          "concentration_mM": null,
+          "concentration_pct_wv": 1,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "3 mL 1% trisodium citrate solution was quickly introduced under vigorous stirring (450 rpm)"
+        }
+      ],
+      "temperature_C": {
+        "value": null,
+        "boiling_or_reflux": true,
+        "evidence": "an aqueous of 0.01% HAuCl4 (100 mL) solution was heated to boiling"
+      },
+      "time_min": {
+        "value": 20,
+        "evidence": "The mixture solution kept boiling for an additional 20 min."
+      },
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {
+          "value": 13,
+          "sd": null,
+          "evidence": "the size of AuNPs determined by TEM was about 13 nm"
+        },
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {
+          "value": 18.47,
+          "evidence": "The hydrodynamic diameter of AuNPs was estimated to be 18.47 nm"
+        },
+        "zeta_mV": {
+          "value": -37.31,
+          "evidence": "a Zeta potential of −37.31 mV was recorded"
+        },
+        "spr_nm": {
+          "value": 520,
+          "evidence": "the absorption peak of bare AuNPs was around 520 nm"
+        }
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Trisodium citrate acts as both reducing and capping agent per the text. Shape is not explicitly named, so shape is null. The text also mentions a hydrodynamic size of about 24 nm for AuNPs alone in a later aggregation context; the 18.47 nm value from DLS characterization is reported here."
+}

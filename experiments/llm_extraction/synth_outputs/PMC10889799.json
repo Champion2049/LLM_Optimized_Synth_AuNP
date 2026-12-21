@@ -1,0 +1,23 @@
+{
+  "doi": "10.3390/ijms25042115",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other", "route_reason": "green synthesis with Nilavembu Choornam polyherbal extract as reducer and stabilizer", "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "Nilavembu Choornam extract filtrate", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 mL of the above concentrated NC filtrate was mixed with 40 mL of HAuCl4·3H2O (0.1 mM) solution"},
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 40, "concentration_mM": 0.1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 mL of the above concentrated NC filtrate was mixed with 40 mL of HAuCl4·3H2O (0.1 mM) solution"}
+      ],
+      "temperature_C": {"value": 37, "evidence": "diluted NC extract were then used to obtain optimized nanoparticles at 37 °C"},
+      "time_min": null, "pH": null,
+      "product": {"shape": "sphere",
+        "tem_diameter_nm": {"value": 57.6, "sd": null, "evidence": "The synthesized NC–GNPs were spherical, almost homogeneous, and non-aggregated, with an average particle size of 57.6 nm"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 76.99, "evidence": "The average hydrodynamic size distribution analyzed by DLS was found to be 76.99 nm"},
+        "zeta_mV": {"value": -20.9, "evidence": "The values of the zeta potential (−20.9 mV in Figure 4C)"},
+        "spr_nm": {"value": 534, "evidence": "displayed an intense peak at λmax = 534 nm"}},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Optimization used different volumes of diluted extract (2.5 mL gave best yield vs 5 and 10 mL) but the recipe applied to the reported characterization is ambiguous; 10 mL filtrate recipe recorded."
+}

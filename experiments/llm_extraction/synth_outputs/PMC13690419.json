@@ -1,0 +1,20 @@
+{"doi":"10.1093/rb/rbag179","syntheses":[
+{"id":"S1","source":"described","route":"Other","route_reason":"one-pot NaBH4 reduction of HAuCl4 in presence of thiol ligand ATT","uses_seed_from":null,
+"reagents":[
+{"role":"gold","name":"HAuCl4·3H2O","volume_mL":null,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":0.1,"mass_mg":null,"evidence":"After mixing the ATT (0.1 mmol), HAuCl4•3H2O (0.1 mmol), triethylamine (50 μL) and Tween 80 (30 mg) in 10 mL ice water"},
+{"role":"stabilizer","name":"3-amino-1,2,4-triazole-5-thiol (ATT)","volume_mL":null,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":0.1,"mass_mg":null,"evidence":"After mixing the ATT (0.1 mmol), HAuCl4•3H2O (0.1 mmol), triethylamine (50 μL) and Tween 80 (30 mg) in 10 mL ice water"},
+{"role":"surfactant","name":"Tween 80","volume_mL":null,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":30,"evidence":"triethylamine (50 μL) and Tween 80 (30 mg) in 10 mL ice water"},
+{"role":"reducer","name":"NaBH4","volume_mL":null,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"we added the NaBH4 (3 mg/mL) dropwise"}],
+"temperature_C":null,"time_min":{"value":120,"evidence":"dropwise to the above mixture for an additional 2 h"},"pH":null,
+"product":{"shape":"sphere","tem_diameter_nm":{"value":7.33,"sd":1.32,"evidence":"average diameters of 2.18 ± 0.22 nm (A-sGNPs) and 7.33 ± 1.32 nm (A-lGNPs"},"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":{"value":10.33,"evidence":"zeta potential of 14.76 and 10.33 mV, respectively"},"spr_nm":{"value":520,"evidence":"A-sGNPs and A-lGNPs showed an absorption peak at 520 nm"}},
+"post_synthesis_modification":null},
+{"id":"S2","source":"described","route":"Other","route_reason":"one-step NaBH4 reduction with ATT, higher reductant dose and basic pH for small particles","uses_seed_from":null,
+"reagents":[
+{"role":"gold","name":"HAuCl4·3H2O","volume_mL":null,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":0.05,"mass_mg":null,"evidence":"We mixed the ATT (0.1 mmol), HAuCl4•3H2O (0.05 mmol) and triethylamine (3 mmol) in 20 mL of water"},
+{"role":"stabilizer","name":"3-amino-1,2,4-triazole-5-thiol (ATT)","volume_mL":null,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":0.1,"mass_mg":null,"evidence":"We mixed the ATT (0.1 mmol), HAuCl4•3H2O (0.05 mmol) and triethylamine (3 mmol) in 20 mL of water"},
+{"role":"pH","name":"triethylamine","volume_mL":null,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":3,"mass_mg":null,"evidence":"We mixed the ATT (0.1 mmol), HAuCl4•3H2O (0.05 mmol) and triethylamine (3 mmol) in 20 mL of water"},
+{"role":"reducer","name":"NaBH4","volume_mL":1,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":4.3,"evidence":"added 1 mL of NaBH4 (4.3 mg dissolved in 1 mL of 0.2 M triethylamine solution)"}],
+"temperature_C":null,"time_min":{"value":180,"evidence":"with vigorous stirring (800 rpm) for 3 h at room temperature"},"pH":null,
+"product":{"shape":"sphere","tem_diameter_nm":{"value":2.18,"sd":0.22,"evidence":"average diameters of 2.18 ± 0.22 nm (A-sGNPs) and 7.33 ± 1.32 nm (A-lGNPs"},"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":{"value":14.76,"evidence":"zeta potential of 14.76 and 10.33 mV, respectively"},"spr_nm":{"value":520,"evidence":"A-sGNPs and A-lGNPs showed an absorption peak at 520 nm"}},
+"post_synthesis_modification":null}],
+"drug_loading":[],"notes":"S1 (first recipe) is assumed to give the large A-lGNPs and S2 (explicitly the small-particle recipe) the A-sGNPs; text does not state the mapping for S1 explicitly. Temperature of S1 is ice-water bath, S2 room temperature, no numbers."}

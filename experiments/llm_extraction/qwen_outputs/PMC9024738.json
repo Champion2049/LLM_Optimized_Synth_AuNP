@@ -1,0 +1,54 @@
+{
+ "doi": "10.3390/bios12040226",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "reduction of chloroauric acid by sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "GNPs with a diameter of 25 nm were prepared by the Frens method [34], based on the reduction of chloroauric acid by sodium citrate."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate dihydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "GNPs with a diameter of 25 nm were prepared by the Frens method [34], based on the reduction of chloroauric acid by sodium citrate."
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 25,
+     "sd": null,
+     "evidence": "GNPs with a diameter of 25 nm were prepared by the Frens method [34], based on the reduction of chloroauric acid by sodium citrate."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "streptavidin conjugate"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of GNPs is described as using the Frens method, which is a variant of the Turkevich method. The size of GNPs is stated as 25 nm, which is a TEM/SEM measurement. The post-synthesis modification is a streptavidin conjugate.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,31 @@
+{
+  "doi": "10.2147/ijn.s125000",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citric acid added to refluxing HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 50, "concentration_mM": 0.1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Fifty milliliters of HAuCl4 (0.1 mM) was refluxed"},
+        {"role": "reducer", "name": "citric acid", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 500, "evidence": "500 mg of citric acid was added to it"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "Fifty milliliters of HAuCl4 (0.1 mM) was refluxed"},
+      "time_min": {"value": 10, "evidence": "the solution was continued to reflux for 10 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 520, "evidence": "with a peak in the optical absorbance spectra (Jasco V-570 ultraviolet-visible/near infrared spectrophotometer) at 520 nm"}
+      },
+      "post_synthesis_modification": "Attachment to plasma-treated HDPE scaffold, then arginine treatment"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "TEM size given only as a range 'around 15-20 nm', so tem_diameter_nm left null."
+}

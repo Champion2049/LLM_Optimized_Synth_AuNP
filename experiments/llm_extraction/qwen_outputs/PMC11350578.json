@@ -1,0 +1,140 @@
+{
+ "doi": "10.1021/jacsau.4c00610",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "citrate reduction of HAuCl4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "standard citrate reduction method"
+    },
+    {
+     "role": "shape_director",
+     "name": "tannic acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "presence of a small amount of tannic acid"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "incubated at room temperature"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "incubated for a further 48 h"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "no pH information provided"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5,
+     "sd": null,
+     "evidence": "5 nm GNPs (G5s)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 8.7,
+     "evidence": "Dh = ∼8.7 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 515,
+     "evidence": "SPR peak absorbance at ∼515 nm"
+    }
+   },
+   "post_synthesis_modification": "citrate-stabilized"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "citrate reduction of HAuCl4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "standard citrate reduction method"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "incubated at room temperature"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "incubated for a further 48 h"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "no pH information provided"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13,
+     "sd": null,
+     "evidence": "13 nm GNPs (G13s)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 15.3,
+     "evidence": "Dh = ∼15.3 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "SPR peak absorbance at ∼520 nm"
+    }
+   },
+   "post_synthesis_modification": "citrate-stabilized"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of two different-sized GNPs (G5 and G13) using the citrate reduction method. The G5 synthesis includes tannic acid as a shape director. The G13 synthesis does not include tannic acid. Both syntheses are described as being carried out at room temperature for 48 hours. The G5 and G13 particles are then modified with ligands to create Gx-psDiMan conjugates, but these are not considered as separate syntheses since they are post-synthesis modifications.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

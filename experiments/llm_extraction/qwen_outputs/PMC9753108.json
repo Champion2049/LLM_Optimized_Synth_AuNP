@@ -1,0 +1,137 @@
+{
+ "doi": "10.1021/acsomega.2c03275",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "TBP seed synthesis using F127 and AA as co-reductants",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "Pluronic F127",
+     "volume_mL": 5,
+     "concentration_pct_wv": 10,
+     "evidence": "Solutions of 1–5% w/v F127 were prepared at pH ∼ 5–8 in citrate (pH ≈ 5–6) or MOPS (pH ≈ 7–8) buffers (1 mM final). In a typical NP synthesis, 5% w/v F127 in buffer (10 mL, 1 mM) was made by combining 10% w/v F127 TBP (5 mL), water (4 mL), and buffer (1 mL, 10 mM stock)."
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid (AA)",
+     "volume_mL": 0.2,
+     "concentration_mM": 100,
+     "evidence": "Solutions of AA (200 μL, 0.1 M) followed by HAuCl4 (100 μL, 0.1 M) were added, followed by vigorous shaking."
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.1,
+     "concentration_mM": 100,
+     "evidence": "Solutions of AA (200 μL, 0.1 M) followed by HAuCl4 (100 μL, 0.1 M) were added, followed by vigorous shaking."
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "Formation of GNPs was left to continue for 30 min at temperatures between 25 and 37 °C."
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "Formation of GNPs was left to continue for 30 min at temperatures between 25 and 37 °C."
+   },
+   "pH": {
+    "value": 6,
+    "evidence": "Solutions of 1–5% w/v F127 were prepared at pH ∼ 5–8 in citrate (pH ≈ 5–6) or MOPS (pH ≈ 7–8) buffers (1 mM final)."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10,
+     "evidence": "Size distribution analysis by TEM and AFM indicates bimodal size distributions centered around 5 and 10 nm and interspersed with larger aggregates of ∼ 50 nm."
+    },
+    "hydrodynamic_nm": {
+     "value": 10,
+     "evidence": "Sizes are confirmed by DLS showing two populations centered at ∼ 10 and ∼ 50 nm."
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "For TBP-coated GNPs, the UV–vis LSPR maximum is ≈ 520 nm."
+    }
+   },
+   "post_synthesis_modification": "F127 coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "GNS synthesis using TBP-coated GNPs as seeds",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 100,
+     "evidence": "Two stock solutions were prepared: (A) CTAB (0.1 M) and (B) HAuCl4 in CTAB (100 μL, 0.1 M Au3+ in 10 mL, 0.1 M CTAB)."
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid (AA)",
+     "volume_mL": 0.1,
+     "concentration_mM": 100,
+     "evidence": "l-AA (100 μL, 0.1 M) was added to 5 mL of solution A."
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.1,
+     "concentration_mM": 100,
+     "evidence": "To this solution was added 5 mL solution B."
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.1,
+     "concentration_mM": 5,
+     "evidence": "AgNO3 (100 μL, 5 mM) was added and the solution vortexed for ∼ 5 s."
+    },
+    {
+     "role": "seed",
+     "name": "TBP-coated GNPs",
+     "volume_mL": 0.015,
+     "evidence": "GNS growth was started within 1 min by adding TBP seed solution (10–150 μL), followed by vigorous shaking."
+    }
+   ],
+   "temperature_C": {
+    "value": 35,
+    "evidence": "GNSs were left to form at ≈ 35–37 °C for a minimum of 30 min."
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "GNSs were left to form at ≈ 35–37 °C for a minimum of 30 min."
+   },
+   "product": {
+    "shape": "star",
+    "tem_diameter_nm": {
+     "value": 150,
+     "evidence": "GNSs made from ∼ 12 nm type A seeds had sizes ∼150–200 nm, with typical core sizes ∼ 100 nm."
+    },
+    "rod_length_nm": {
+     "value": 150,
+     "evidence": "GNSs made from ∼ 12 nm type A seeds had sizes ∼150–200 nm, with typical core sizes ∼ 100 nm."
+    },
+    "rod_width_nm": {
+     "value": 100,
+     "evidence": "GNSs made from ∼ 12 nm type A seeds had sizes ∼150–200 nm, with typical core sizes ∼ 100 nm."
+    },
+    "spr_nm": {
+     "value": 650,
+     "evidence": "The UV–vis LSPR maximum is ≈ 520 nm for GNPs, but GNSs exhibit a redshifted SPR peak."
+    }
+   },
+   "post_synthesis_modification": "CTAB coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes a seed-mediated synthesis of gold nanostars (GNSs) using TBP-coated GNPs as seeds. The GNSs are synthesized at 35–37 °C with CTAB, AA, and AgNO3. The GNP seeds are synthesized using F127 and AA as co-reductants. The GNSs show a bimodal size distribution and are characterized by TEM, DLS, and UV–vis spectroscopy. The GNSs have an average aspect ratio of ≈ 2.2 ± 0.4 and ≈ 1.8 ± 0.2 for 10 and 150 μL seed preparation, respectively. The GNSs are defined as having a core with spikes, and the webbed, triangle, and double shapes are also considered stars.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

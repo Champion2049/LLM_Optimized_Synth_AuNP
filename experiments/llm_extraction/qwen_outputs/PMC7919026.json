@@ -1,0 +1,200 @@
+{
+ "doi": "10.3390/pharmaceutics13020261",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "uses hydroxylamine as reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.1,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 µL of 10.0 mmol/L HAuCl4 was added to the solution"
+    },
+    {
+     "role": "reducer",
+     "name": "hydroxylamine",
+     "volume_mL": 1.0,
+     "concentration_mM": 100.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "One milliliter of 100 mmol/L hydroxylamine solution"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "adjusted to pH 12.3 with NaOH"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "All procedures were performed at 25 °C"
+   },
+   "time_min": {
+    "value": 1,
+    "evidence": "One minute later, the solution was diluted"
+   },
+   "pH": {
+    "value": 12.3,
+    "evidence": "adjusted to pH 12.3 with NaOH"
+   },
+   "product": {
+    "shape": "star",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 121,
+     "evidence": "hydrodynamic diameters were 121 (±18) nm in the first method"
+    },
+    "zeta_mV": {
+     "value": -49,
+     "evidence": "surface charges of the resuspended colloidal solutions were −49 (±3) mV"
+    },
+    "spr_nm": {
+     "value": 639,
+     "evidence": "Figure 1A shows the spectra with a maximum absorbance at 639 nm"
+    }
+   },
+   "post_synthesis_modification": "CCD/P coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "synthesis of cationic β-cyclodextrin-based polymer",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "other",
+     "name": "βCD",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 994,
+     "evidence": "994 mg of βCD"
+    },
+    {
+     "role": "other",
+     "name": "NaOH",
+     "volume_mL": 3.5,
+     "concentration_mM": 2700,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3.5 mL of aqueous 2.7 mol/L NaOH solution"
+    },
+    {
+     "role": "other",
+     "name": "CC",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 125.2,
+     "evidence": "125.2 mg of CC"
+    },
+    {
+     "role": "other",
+     "name": "EP",
+     "volume_mL": 1.04,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1040 µL of EP"
+    },
+    {
+     "role": "other",
+     "name": "HCl",
+     "volume_mL": null,
+     "concentration_mM": 3000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "neutralization with aqueous 3 mol/L HCl solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The flask with the solution was placed inside a water bath at 25 °C"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "incubated under gentle agitation for 24 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "PhEA",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_efficiency_pct",
+   "definition_given": null,
+   "value": 91,
+   "particle_size_nm": 78,
+   "surface_chemistry": "CCD/P",
+   "evidence": "Entrapment efficiency was decreased concomitant to an increase in the concentrations of included drugs and varied between 91 and 76%"
+  },
+  {
+   "drug": "PIP",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_efficiency_pct",
+   "definition_given": null,
+   "value": 91,
+   "particle_size_nm": 78,
+   "surface_chemistry": "CCD/P",
+   "evidence": "Entrapment efficiency was decreased concomitant to an increase in the concentrations of included drugs and varied between 91 and 76%"
+  },
+  {
+   "drug": "PhEA",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 95,
+   "particle_size_nm": 78,
+   "surface_chemistry": "CCD/P",
+   "evidence": "The loading capacity was 95% at the maximum concentration of the drugs added to the system"
+  },
+  {
+   "drug": "PIP",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 95,
+   "particle_size_nm": 78,
+   "surface_chemistry": "CCD/P",
+   "evidence": "The loading capacity was 95% at the maximum concentration of the drugs added to the system"
+  }
+ ],
+ "notes": "AuNSs were synthesized using hydroxylamine as a reducing agent and functionalized with a cationic β-cyclodextrin-based polymer (CCD/P) for drug loading. The drug loading of PhEA and PIP was evaluated using SPR. The AuNSs were characterized using UV-VIS, TEM, DLS, and zeta potential. The CCD/P was synthesized via a reaction of βCD with epichlorohydrin and choline chloride. The drug loading capacity was 95% at the highest drug concentration. The zeta potential of AuNSs after sonication was -49 mV. The hydrodynamic diameter of AuNSs increased from 121 nm to 167 nm after functionalization with CCD/P and to 178 nm after loading with PhEA and PIP.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

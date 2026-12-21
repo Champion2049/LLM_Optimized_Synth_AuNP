@@ -1,0 +1,46 @@
+{
+  "doi": "10.1002/adma.202519964",
+  "syntheses": [
+    {"id": "S1", "source": "described", "route": "Seed-Mediated (spheres)", "route_reason": "CTAC/NaBH4 seed A", "uses_seed_from": null,
+     "reagents": [
+      {"role": "gold", "name": "HAuCl4", "volume_mL": 0.05, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "50 µL of 50 mm HAuCl4 solution"},
+      {"role": "reducer", "name": "NaBH4", "volume_mL": 0.2, "concentration_mM": 20, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "200 µL of 20 mm NaBH4 solution"},
+      {"role": "surfactant", "name": "CTAC", "volume_mL": 5, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 mL of 0.1 m CTAC solution"}
+     ],
+     "temperature_C": null,
+     "time_min": {"value": 5, "evidence": "under vigorous stirring for 5 min"},
+     "pH": null,
+     "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+     "post_synthesis_modification": null},
+    {"id": "S2", "source": "described", "route": "Seed-Mediated (spheres)", "route_reason": "growth of seed A to seed B with AA and HAuCl4 in CTAC", "uses_seed_from": "S1",
+     "reagents": [
+      {"role": "seed", "name": "diluted seed A", "volume_mL": 0.9, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "900 µL of the diluted seed A solution was added to 10 mL of 25 mm CTAC solution"},
+      {"role": "surfactant", "name": "CTAC", "volume_mL": 10, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 mL of 25 mm CTAC solution"},
+      {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.04, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "40 µL of 10 mg/mL AA solution"},
+      {"role": "gold", "name": "HAuCl4", "volume_mL": 0.05, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "50 µL of 50 mm HAuCl4 solution"}
+     ],
+     "temperature_C": null,
+     "time_min": {"value": 10, "evidence": "left at room temperature for 10 min to obtain 10 nm AuNPs"},
+     "pH": null,
+     "product": {"shape": null,
+      "tem_diameter_nm": {"value": 10, "evidence": "to obtain 10 nm AuNPs, denoted as seed B"},
+      "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+     "post_synthesis_modification": null},
+    {"id": "S3", "source": "described", "route": "Seed-Mediated (spheres)", "route_reason": "growth of seed B to 30 nm spheres in CTAC with AA", "uses_seed_from": "S2",
+     "reagents": [
+      {"role": "seed", "name": "seed B", "volume_mL": 3.5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "3.5 mL of seed B was added to 100 mL of 25 mm CTAC solution"},
+      {"role": "surfactant", "name": "CTAC", "volume_mL": 100, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "100 mL of 25 mm CTAC solution"},
+      {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.25, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "250 µL of 0.1 m AA solution"},
+      {"role": "gold", "name": "HAuCl4", "volume_mL": 0.25, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "250 µL of 50 mm HAuCl4 solution"}
+     ],
+     "temperature_C": null,
+     "time_min": {"value": 60, "evidence": "at room temperature for 1 h"},
+     "pH": null,
+     "product": {"shape": "sphere",
+      "tem_diameter_nm": {"value": 30, "sd": 1.5, "evidence": "average diameter of 30 ± 1.5 nm"},
+      "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+     "post_synthesis_modification": "NaClO/HAuCl4 etching at 30 C for sphericity, then mPEG-SH (2000) functionalization"}
+  ],
+  "drug_loading": [],
+  "notes": "AA concentration in S2 given as 10 mg/mL, not converted. Size method for 30 nm particles not explicit (Figure S1); 10 nm for seed B stated without method."
+}

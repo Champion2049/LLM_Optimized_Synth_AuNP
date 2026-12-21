@@ -1,0 +1,77 @@
+{
+ "doi": "10.3390/ijms23147552",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "modified Turkevich method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "tetrachloroauric acid",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 0.1% tetrachloroauric acid"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of 1% trisodium citrate"
+    },
+    {
+     "role": "other",
+     "name": "silver nitrate",
+     "volume_mL": 0.0425,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "42.5 μL of 0.1% silver nitrate"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "45 mL of deionized water was added to a reaction flask and refluxed."
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "Synthesis reactions were carried out for 60 min"
+   },
+   "pH": {
+    "value": 5.5,
+    "evidence": "nfGNP characterization was made in the synthesis final reaction conditions (pH 5.5)"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 18,
+     "sd": 8.164,
+     "evidence": "Dynamic light scattering (DLS) analysis showed a narrow nfGNP size distribution of 18 nm with a standard deviation of 8.164"
+    },
+    "hydrodynamic_nm": {
+     "value": 18,
+     "evidence": "Dynamic light scattering (DLS) analysis showed a narrow nfGNP size distribution of 18 nm"
+    },
+    "zeta_mV": {
+     "value": -22.8,
+     "evidence": "a zeta potential of −22.8 mV"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper mentions other gold nanoparticles (e.g., GNP-PEG, GNP-SO4Na) but does not describe their synthesis in detail. The synthesis of nfGNPs is described in detail.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

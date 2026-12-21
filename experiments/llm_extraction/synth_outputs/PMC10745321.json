@@ -1,0 +1,78 @@
+{
+ "doi": "10.3390/molecules28247939",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "sulfite/ascorbic acid gold shell growth on PVP-capped Ag cores (Ag@Au)",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.04,
+     "concentration_mM": 250,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "40 µL of HAuCl4 solution (0.25 M)"
+    },
+    {
+     "role": "other",
+     "name": "NaOH",
+     "volume_mL": 0.24,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "240 µL of NaOH solution (0.2 M)"
+    },
+    {
+     "role": "other",
+     "name": "Na2SO3",
+     "volume_mL": 3.0,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3.0 mL of Na2SO3 solution (0.01 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.2,
+     "concentration_mM": 500,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 µL of L-ascorbic acid solution (0.5 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 37,
+    "evidence": "the reaction was maintained at 37 °C for 6 h"
+   },
+   "time_min": {
+    "value": 360,
+    "evidence": "the reaction was maintained at 37 °C for 6 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "shell",
+    "tem_diameter_nm": {
+     "value": 46,
+     "evidence": "their average diameter increased slightly to about 46 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "gold shell on silver nanoparticle core (Ag@Au)"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Gold shell grown on AgNPs (about 44 nm core). Core volume added to growth solution not stated. Ag seed/core synthesis ignored."
+}

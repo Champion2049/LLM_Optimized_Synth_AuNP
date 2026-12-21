@@ -1,0 +1,181 @@
+{
+ "doi": "10.1016/j.talanta.2021.122868",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction at boiling",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 200,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 mL of HAuCl4 solution (0.01%)"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5.0 mL of trisodium citrate (1%)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heating 200 mL of HAuCl4 solution (0.01%) to 100 °C"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "stirred at 100 °C for 1 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13,
+     "sd": null,
+     "evidence": "Gold nanoparticles (AuNP) with a diameter of 13 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "DNA functionalization"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "seed-mediated with DNA and MCH",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "600 μL of HAuCl4 (0.01 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "600 μL of fresh NaBH4 (0.01 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PEI",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "PEI (1%, w/v)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "Ti3C2",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Ti3C2 suspension"
+    },
+    {
+     "role": "other",
+     "name": "Ru(dcbpy)3Cl2",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 10,
+     "evidence": "10 mg of Ru(dcbpy)3 2+"
+    },
+    {
+     "role": "other",
+     "name": "EDC",
+     "volume_mL": null,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "EDC (200 mM)"
+    },
+    {
+     "role": "other",
+     "name": "NHS",
+     "volume_mL": null,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "NHS (50 mM)"
+    },
+    {
+     "role": "other",
+     "name": "DNA7",
+     "volume_mL": 0.2,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 μL of DNA7 (10 μM)"
+    },
+    {
+     "role": "other",
+     "name": "MCH",
+     "volume_mL": 0.1,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 μL of MCH (100 μM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stored in a refrigerator at 4 °C for overnight"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "stirred for 1 h"
+   },
+   "pH": {
+    "value": 7.4,
+    "evidence": "PBS (0.1 M, pH = 7.4)"
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "DNA7 functionalization, MCH coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Two syntheses: one for 13 nm AuNPs using Turkevich method, another for PEI-Ru@Ti3C2@AuNPs-DNA7 with DNA functionalization. The second synthesis uses the first as a base.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

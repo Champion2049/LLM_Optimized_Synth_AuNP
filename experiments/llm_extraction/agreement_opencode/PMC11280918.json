@@ -1,0 +1,60 @@
+{
+  "doi": "10.3390/s24144447",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of boiling chloroauric acid solution",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "chloroauric acid",
+          "volume_mL": 100,
+          "concentration_mM": null,
+          "concentration_pct_wv": 0.01,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "100 mL of 0.01% chloroauric acid solution was placed on a magnetic stirrer"
+        },
+        {
+          "role": "reducer",
+          "name": "trisodium citrate",
+          "volume_mL": 1,
+          "concentration_mM": null,
+          "concentration_pct_wv": 1,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "1 mL of 1% trisodium citrate solution was quickly added"
+        }
+      ],
+      "temperature_C": {
+        "value": null,
+        "boiling_or_reflux": true,
+        "evidence": "stirred continuously until boiling"
+      },
+      "time_min": {
+        "value": 15,
+        "evidence": "stirring was continued for 15 min"
+      },
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {
+          "value": 15,
+          "sd": null,
+          "evidence": "an average gold nanoparticle size of 15 nm"
+        },
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "adsorption of AuNPs on PDDA-modified TiO2NTs, then ZIF-8 shell coating"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "The synthesis section cites ref. [32] but gives the recipe in the text. The 15 nm gold nanoparticle size is from SEM image analysis of AuNPs on TiO2NTs (AuNPs are not described as spherical in the text, so shape is null). The cited HAuCl4 source in Materials is HAuCl4·4H2O. The ZIF-8 shell thicknesses (about 3.5, 6, and 9.4 nm for 15, 30, and 45 min deposition) belong to the composite coating and are not reported as a gold product size."
+}

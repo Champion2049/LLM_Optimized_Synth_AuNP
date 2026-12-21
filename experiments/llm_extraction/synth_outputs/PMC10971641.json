@@ -1,0 +1,52 @@
+{
+  "doi": "10.3390/jfb15030058",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Citrate-NaBH4", "route_reason": "citrate plus ice-cold NaBH4 reduction giving ~5 nm particles", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.972, "concentration_mM": 25.4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a HAuCl4 solution (25.4 mM; 972 μL) and trisodium citrate (34 mM; 2 mL) were added to 90 mL of ultrapure water"},
+        {"role": "stabilizer", "name": "trisodium citrate", "volume_mL": 2, "concentration_mM": 34, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a HAuCl4 solution (25.4 mM; 972 μL) and trisodium citrate (34 mM; 2 mL) were added to 90 mL of ultrapure water"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 1, "concentration_mM": 19.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "NaBH4 (19.8 mM; 1 mL) prepared with an ice-cold trisodium citrate solution (34 mM)"}
+      ],
+      "temperature_C": {"value": 0, "evidence": "stirred for 10 min (800 rpm; 0 °C)"},
+      "time_min": {"value": 10, "evidence": "stirred for 10 min (800 rpm; 0 °C)"},
+      "pH": null,
+      "product": {"shape": null,
+        "tem_diameter_nm": {"value": 4.8, "sd": 1.19, "evidence": "the diameters of the GNPs were measured to be 4.80 nm ± 1.19 nm, 12.49 nm ± 1.69 nm, and 22.01 nm ± 2.29 nm, respectively"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 7.66, "evidence": "the hydrodynamic size increased from 7.66 nm ± 0.19 nm to 12.31 nm ± 0.73 nm"},
+        "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "S9.6 antibody, BSA, P12 and Cy5-PEG5000-SH conjugation (DMNPs)"
+    },
+    {
+      "id": "S2", "source": "described", "route": "Turkevich", "route_reason": "boiling HAuCl4 reduced by trisodium citrate", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.1612, "concentration_mM": 1066, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a HAuCl4 solution (1.066 M; 161.2 μL) was added to 200 mL of ultrapure water"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 2, "concentration_mM": 340, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "followed by the addition of trisodium citrate (340 mM; 2 mL). After 15 min"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "The mixture was heated to boiling under stirring (800 rpm)"},
+      "time_min": {"value": 15, "evidence": "followed by the addition of trisodium citrate (340 mM; 2 mL). After 15 min"},
+      "pH": null,
+      "product": {"shape": null,
+        "tem_diameter_nm": {"value": 12.49, "sd": 1.69, "evidence": "the diameters of the GNPs were measured to be 4.80 nm ± 1.19 nm, 12.49 nm ± 1.69 nm, and 22.01 nm ± 2.29 nm, respectively"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3", "source": "described", "route": "Turkevich", "route_reason": "boiling HAuCl4 reduced by trisodium citrate", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.0238, "concentration_mM": 1066, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a HAuCl4 solution (1.066 M; 23.8 μL) was added to the 100 mL of ultrapure water and heated to boiling"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 5, "concentration_mM": 34, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Trisodium citrate (34 mM; 5 mL) was added to the mixture. After 30 min"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "was added to the 100 mL of ultrapure water and heated to boiling"},
+      "time_min": {"value": 30, "evidence": "Trisodium citrate (34 mM; 5 mL) was added to the mixture. After 30 min"},
+      "pH": null,
+      "product": {"shape": null,
+        "tem_diameter_nm": {"value": 22.01, "sd": 2.29, "evidence": "the diameters of the GNPs were measured to be 4.80 nm ± 1.19 nm, 12.49 nm ± 1.69 nm, and 22.01 nm ± 2.29 nm, respectively"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S1/S2/S3 are the GNP5, GNP13, GNP20 samples. Hydrodynamic 7.66 nm is the unmodified GNP5 (before antibody/Cy5 modification). HAuCl4 volumes converted from uL."
+}

@@ -1,0 +1,62 @@
+{
+ "doi": "10.3390/nano9101443",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "BC-poly(HEMA) membrane reduces HAuCl4 in boiling water",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 20,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4 (1.0 mM, 20 mL) aqueous solution in a 50 mL Erlenmeyer flask was heated to 110 °C"
+    },
+    {
+     "role": "reducer",
+     "name": "BC-poly(HEMA) membrane",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Then BC-poly(HEMA) was added to the boiling solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 110,
+    "evidence": "HAuCl4 (1.0 mM, 20 mL) aqueous solution in a 50 mL Erlenmeyer flask was heated to 110 °C"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "Finally the membrane was taken out from the heated aqueous solution after 10 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 8,
+     "sd": null,
+     "evidence": "Figure 3c depicts the successful formation of AuNPs/BC-poly(HEMA) with the average dimension of about 8 nm for AuNP"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 524,
+     "evidence": "the characteristic peaks were observed at 524 nm (Figure S1)"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Particles form on a bacterial cellulose poly(HEMA) membrane. 8 nm from Figure 3c (TEM/FE-SEM figure)."
+}

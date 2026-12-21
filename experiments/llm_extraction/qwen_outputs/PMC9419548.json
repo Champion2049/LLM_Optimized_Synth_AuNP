@@ -1,0 +1,66 @@
+{
+ "doi": "10.1039/c9na00607a",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction with NaBH4 followed by citrate stabilization",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 0.5,
+     "amount_mmol": null,
+     "evidence": "To 100 mL of an aqueous HAuCl4 solution (c = 0.50 × 10−3 mol L−1), 9 mL of a NaBH4 solution in water (c = 4.85 × 10−2 mol L−1) were added dropwise"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 9,
+     "concentration_mM": 48.5,
+     "amount_mmol": null,
+     "evidence": "To 100 mL of an aqueous HAuCl4 solution (c = 0.50 × 10−3 mol L−1), 9 mL of a NaBH4 solution in water (c = 4.85 × 10−2 mol L−1) were added dropwise"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 5,
+     "concentration_mM": 50,
+     "amount_mmol": null,
+     "evidence": "5 mL of an aqueous sodium citrate solution (c = 0.05 mol L−1) were added"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The reaction mixture changed colour from yellow to red, indicating the formation of Au NPs."
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "The reaction mixture changed colour from yellow to red, indicating the formation of Au NPs. Subsequently, 5 mL of an aqueous sodium citrate solution (c = 0.05 mol L−1) were added and the mixture was stirred for another 5 min."
+   },
+   "pH": {
+    "value": null,
+    "evidence": "The reaction mixture changed colour from yellow to red, indicating the formation of Au NPs."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 9.5,
+     "sd": 2.4,
+     "evidence": "Au NPs (cAu = 0.50 × 10−3 mol L−1, determined by inductively coupled plasma-optical emission spectrometry (ICP-OES)) with a mean diameter of DTEM = 9.5 ± 2.4 nm, as determined by transmission electron microscopy (TEM), were obtained"
+    },
+    "spr_nm": {
+     "value": 529,
+     "evidence": "The Au NP dispersion showed a localized surface plasmon resonance at λmax = 529 nm"
+    }
+   },
+   "post_synthesis_modification": "ligand exchange with amino-group containing patches"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of citrate-stabilized Au NPs and their use in hybrid nonwovens. The Au NPs were prepared using a Citrate-NaBH4 method. The post-synthesis modification involves ligand exchange with amino-group containing patches. The Au NPs have a mean diameter of 9.5 ± 2.4 nm and an SPR at 529 nm. The paper also discusses the preparation of patchy nonwovens and the loading of Au NPs into them, but no drug loading data was found.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

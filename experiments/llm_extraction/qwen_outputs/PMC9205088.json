@@ -1,0 +1,60 @@
+{
+ "doi": "10.1186/s12951-022-01500-y",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "reduction of chloroauric acid with citric acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AuNPs with a size of 16 nm were synthesized by reducing chloroauric acid with citric acid"
+    },
+    {
+     "role": "reducer",
+     "name": "citric acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AuNPs with a size of 16 nm were synthesized by reducing chloroauric acid with citric acid"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": null,
+    "evidence": "AuNPs with a size of 16 nm were synthesized by reducing chloroauric acid with citric acid"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 16,
+     "sd": null,
+     "evidence": "AuNPs with a size of 16 nm were synthesized by reducing chloroauric acid with citric acid"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "the absorption band assigned to AuNP shifted from 520 to 530 nm after adding target miRNA to the mixture of AuNPs-hp1 and AuNPs-hp2"
+    }
+   },
+   "post_synthesis_modification": "HCR hairpin units and Raman dye (4-nitrophenylthiophenol) modified onto surface"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The Fe3O4 nanoparticle synthesis is not a gold synthesis and is omitted. The gold nanotag synthesis is described as a modification of AuNPs with HCR hairpin units and Raman dye. The TEM diameter of 16 nm is reported for the AuNPs. The SPR shift from 520 to 530 nm is noted upon miRNA addition.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

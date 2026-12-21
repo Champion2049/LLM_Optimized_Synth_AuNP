@@ -1,0 +1,149 @@
+{
+ "doi": "10.1016/j.isci.2023.107348",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom synthesis of COF-Au",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.05,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.05 mL of 10 mM HAuCl4 solution was added dropwise to 1 mL of TPE-s COF dispersion"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "NaBH4 was slowly added dropwise to change the solution from initial yellow to reddish-brown and finally to light black"
+    },
+    {
+     "role": "stabilizer",
+     "name": "TPE-s COF",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.05 mL of 10 mM HAuCl4 solution was added dropwise to 1 mL of TPE-s COF dispersion"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": null,
+     "concentration_mM": 500,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5M NaOH solution was added with slow stirring to adjust the pH to 12"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": "The mixture was sonicated for 30 sec, degassed through three freeze–pump–thaw cycles, sealed under vacuum, and heated at 120°C for 3 days and additional days at 90°C."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "The mixture was sonicated for 30 sec, degassed through three freeze–pump–thaw cycles, sealed under vacuum, and heated at 120°C for 3 days and additional days at 90°C."
+   },
+   "pH": {
+    "value": 12,
+    "evidence": "0.5M NaOH solution was added with slow stirring to adjust the pH to 12"
+   },
+   "product": {
+    "shape": "flake",
+    "tem_diameter_nm": {
+     "value": 100,
+     "sd": null,
+     "evidence": "Transmission electron microscopy (TEM) showed TPE-s COF-Au carriers had a regular flake structure with a monodispersed size of ∼100 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 100,
+     "evidence": "The average hydrodynamic diameters of TPE-s COF-Au and M@TPE-s COF-Au@Cisplatin are ∼100 nm and ∼220 nm, respectively"
+    },
+    "zeta_mV": {
+     "value": -19,
+     "evidence": "The charge of the TPE-s COF-Au@Cisplatin decreased to ∼ -19 mV"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "Cisplatin coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom synthesis of COF-Au@Cisplatin",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "drug",
+     "name": "Cisplatin",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 4,
+     "evidence": "4 mg of Cisplatin was dissolved in 2 mL of water"
+    }
+   ],
+   "temperature_C": {
+    "value": 37,
+    "evidence": "First, 2 mg of TPE-s COF-Au was dispersed in 1 mL of 1,4-dioxane by stirring and maintained at a pre-determined temperature of 37°C with a water bath for 20 min"
+   },
+   "time_min": {
+    "value": 140,
+    "evidence": "Afterward, 4 mg of Cisplatin was dissolved in 2 mL of water and the aqueous solution was slowly added within 2 h, followed by the injection of 7 mL of water within 1 h. After the stirring for another 2 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "flake",
+    "tem_diameter_nm": {
+     "value": 100,
+     "sd": null,
+     "evidence": "The average hydrodynamic diameters of TPE-s COF-Au and M@TPE-s COF-Au@Cisplatin are ∼100 nm and ∼220 nm, respectively"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 220,
+     "evidence": "The average hydrodynamic diameters of TPE-s COF-Au and M@TPE-s COF-Au@Cisplatin are ∼100 nm and ∼220 nm, respectively"
+    },
+    "zeta_mV": {
+     "value": -28,
+     "evidence": "The charge of M@TPE-s COF-Au@Cisplatin decreased to ∼ −28 mV due to the anionic HepG2 shock cell membrane surface"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "HepG2 shock cell membrane coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "Cisplatin",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": "Drug loading capacity = mass of drug in NP/mass of NP × 100%",
+   "value": null,
+   "particle_size_nm": 100,
+   "surface_chemistry": "TPE-s COF-Au@Cisplatin",
+   "evidence": "The drug loading capacity (DLC) of the obtained carriers was then analyzed by a UV absorption spectroscopy according to the following formula: Drug loading capacity = mass of drug in NP/mass of NP × 100%"
+  }
+ ],
+ "notes": "The drug loading value is not provided in the text, only the formula. The particle size refers to the TPE-s COF-Au@Cisplatin carrier. The surface chemistry is inferred from the name of the carrier.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

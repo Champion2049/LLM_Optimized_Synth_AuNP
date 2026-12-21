@@ -1,0 +1,139 @@
+{
+ "doi": "10.1021/acsphyschemau.4c00027",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction with NaBH4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.25,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.25 mL of 10 mM HAuCl4 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.6 mL of 10 mM NaBH4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "SCx6",
+     "volume_mL": 1.5,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.5 mL of 10 mM SCx6 solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "prepared by a wet chemical reduction method at room temperature"
+   },
+   "time_min": {
+    "value": 45,
+    "evidence": "stirred for 15 min. Next, the solution was diluted with the addition of 6 mL of water. To this, 0.6 mL of 10 mM NaBH4 was added in a dropwise manner. The solution changed from yellow to reddish, indicating the formation of gold nanoparticles. After 30 min of stirring"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 7.5,
+     "sd": null,
+     "evidence": "mean diameter of approximately 7.5 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 525,
+     "evidence": "surface plasmon band became narrower and shifted to 525 nm as compared to the relatively broader band of bare AuNP at 538 nm"
+    }
+   },
+   "post_synthesis_modification": "SCx6 coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction with NaBH4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.25,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.25 mL of 10 mM HAuCl4 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.6 mL of 10 mM NaBH4"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "prepared by a wet chemical reduction method at room temperature"
+   },
+   "time_min": {
+    "value": 45,
+    "evidence": "stirred for 15 min. Next, the solution was diluted with the addition of 6 mL of water. To this, 0.6 mL of 10 mM NaBH4 was added in a dropwise manner. The solution changed from yellow to reddish, indicating the formation of gold nanoparticles. After 30 min of stirring"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 19,
+     "sd": null,
+     "evidence": "mean diameter of around 19 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 538,
+     "evidence": "relatively broader band of bare AuNP at 538 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_efficiency_pct",
+   "definition_given": "gram of Dox loaded per gram of the nanoparticles",
+   "value": 5.3,
+   "particle_size_nm": 7.5,
+   "surface_chemistry": "SCx6",
+   "evidence": "loading efficiency has been evaluated at 5.3% considering the gram of Dox loaded per gram of the nanoparticles"
+  }
+ ],
+ "notes": "Two syntheses: one with SCx6 stabilizer (S1), one without (S2). Drug loading reported for S1 only. SCx6-capped AuNPs are more stable and smaller than uncapped ones.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

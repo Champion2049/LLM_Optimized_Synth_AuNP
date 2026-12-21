@@ -1,0 +1,72 @@
+{
+ "doi": "10.3390/bioengineering13060592",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "reduction of chloroauric acid using trisodium citrate as both reducing and stabilizing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "reduction of chloroauric acid (HAuCl4) using 1.5% trisodium citrate as both a reducing and stabilizing agent in 10 mL of water."
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.5,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "reduction of chloroauric acid (HAuCl4) using 1.5% trisodium citrate as both a reducing and stabilizing agent in 10 mL of water."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "boiling solution (100 °C) of HAuCl4 was rapidly mixed with a specific concentration of sodium citrate under vigorous stirring"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 62.71,
+     "sd": null,
+     "evidence": "DLS analysis revealed a monomodal size distribution with a peak intensity of 62.71 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 62.71,
+     "evidence": "DLS analysis revealed a monomodal size distribution with a peak intensity of 62.71 nm"
+    },
+    "zeta_mV": {
+     "value": -31.16,
+     "evidence": "The zeta potential of AuNPs was measured at −31.16 mV"
+    },
+    "spr_nm": {
+     "value": 522,
+     "evidence": "AuNPs have a maximum absorption peak at about 522 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis uses a modified Turkevich method with 1.5% trisodium citrate. The DLS and zeta potential measurements are reported, but the TEM diameter is not explicitly given in the synthesis section. The DLS value is used for hydrodynamic diameter. The SPR peak is reported at 522 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

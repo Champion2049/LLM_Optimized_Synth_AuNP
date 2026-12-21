@@ -1,0 +1,313 @@
+{
+ "doi": "10.1038/s41467-022-35699-z",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of HAuCl4 with NaBH4 in the presence of CTAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.113,
+     "concentration_mM": 22.1,
+     "evidence": "HAuCl4 (22.1 mM, 0.113 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10.0,
+     "evidence": "NaBH4 (0.01 M, 0.6 mL)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 7.5,
+     "concentration_mM": 100.0,
+     "evidence": "CTAB (0.1 M, 7.5 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "The Au-seeds solution was kept at 30 °C"
+   },
+   "time_min": {
+    "value": 3,
+    "evidence": "continued to agitate for 3 min"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10,
+     "evidence": "About 10 nm Au nanoparticles were synthesized by a seed-mediated method."
+    }
+   }
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed-mediated growth using 10 nm Au seeds",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5.65,
+     "concentration_mM": 22.1,
+     "evidence": "HAuCl4 (22.1 mM, 5.65 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "AA",
+     "volume_mL": 75,
+     "concentration_mM": 100.0,
+     "evidence": "AA (0.1 M, 20 mL)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAC",
+     "volume_mL": 500,
+     "concentration_mM": 100.0,
+     "evidence": "CTAC (0.1 M, 500 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "The well-mixed solution was kept at 30 °C"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "The well-mixed solution was kept at 30 °C for 0.5 h."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "evidence": "gold nanospheres with the diameter around 20 nm"
+    }
+   }
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth of Au nanorods with CTAB and AgNO3",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2.61,
+     "concentration_mM": 22.1,
+     "evidence": "HAuCl4 (22.1 mM, 2.61 mL)"
+    },
+    {
+     "role": "silver",
+     "name": "AgNO3",
+     "volume_mL": 0.6,
+     "concentration_mM": 10.0,
+     "evidence": "AgNO3 (0.01 M, 0.6 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "AA",
+     "volume_mL": 0.55,
+     "concentration_mM": 100.0,
+     "evidence": "AA (0.1 M, 0.55 mL)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 100,
+     "concentration_mM": 100.0,
+     "evidence": "CTAB (0.1 M, 100 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "initiate rod growth at 30 °C"
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "growth for 12 h"
+   },
+   "product": {
+    "shape": "rod",
+    "spr_nm": {
+     "value": 653,
+     "evidence": "AuNR653"
+    }
+   }
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth of Au nanorods with CTAB and AgNO3",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2.26,
+     "concentration_mM": 22.1,
+     "evidence": "HAuCl4 (22.1 mM, 2.26 mL)"
+    },
+    {
+     "role": "silver",
+     "name": "AgNO3",
+     "volume_mL": 1.2,
+     "concentration_mM": 10.0,
+     "evidence": "AgNO3 (0.01 M, 1.2 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "AA",
+     "volume_mL": 0.55,
+     "concentration_mM": 100.0,
+     "evidence": "AA (0.1 M, 0.55 mL)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 100,
+     "concentration_mM": 100.0,
+     "evidence": "CTAB (0.1 M, 100 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "initiate rod growth at 30 °C"
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "growth for 12 h"
+   },
+   "product": {
+    "shape": "rod",
+    "spr_nm": {
+     "value": 737,
+     "evidence": "AuNR737"
+    }
+   }
+  },
+  {
+   "id": "S5",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth of Au nanorods with CTAB, AgNO3, and H2SO4",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2.26,
+     "concentration_mM": 22.1,
+     "evidence": "HAuCl4 (22.1 mM, 2.26 mL)"
+    },
+    {
+     "role": "silver",
+     "name": "AgNO3",
+     "volume_mL": 1.0,
+     "concentration_mM": 10.0,
+     "evidence": "AgNO3 (0.01 M, 1.0 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "AA",
+     "volume_mL": 0.8,
+     "concentration_mM": 100.0,
+     "evidence": "AA (0.1 M, 0.8 mL)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 100,
+     "concentration_mM": 100.0,
+     "evidence": "CTAB (0.1 M, 100 mL)"
+    },
+    {
+     "role": "acid",
+     "name": "H2SO4",
+     "volume_mL": 2,
+     "concentration_mM": 100.0,
+     "evidence": "H2SO4 (0.1 M, 2 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "initiate rod growth at 30 °C"
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "growth for 12 h"
+   },
+   "product": {
+    "shape": "rod",
+    "spr_nm": {
+     "value": 812,
+     "evidence": "AuNR812"
+    }
+   }
+  },
+  {
+   "id": "S6",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth of Au nanorods with CTAB and AgNO3",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2.26,
+     "concentration_mM": 22.1,
+     "evidence": "HAuCl4 (22.1 mM, 2.26 mL)"
+    },
+    {
+     "role": "silver",
+     "name": "AgNO3",
+     "volume_mL": 1.0,
+     "concentration_mM": 10.0,
+     "evidence": "AgNO3 (0.01 M, 1.0 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "AA",
+     "volume_mL": 0.55,
+     "concentration_mM": 100.0,
+     "evidence": "AA (0.1 M, 0.55 mL)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 100,
+     "concentration_mM": 100.0,
+     "evidence": "CTAB (0.1 M, 100 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "initiate rod growth at 30 °C"
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "growth for 12 h"
+   },
+   "product": {
+    "shape": "rod",
+    "spr_nm": {
+     "value": 659,
+     "evidence": "AuNR@Ag659"
+    }
+   }
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Multiple syntheses of Au nanoparticles were described, including seeds, nanospheres, and nanorods. The nanorods were synthesized using a seed-mediated method with CTAB, HAuCl4, AgNO3, and AA. The nanorods were further modified with PSS and micellar aggregates. The sizes and SPR values were reported for the nanorods. The Zeta potential and hydrodynamic diameter changes were also noted.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

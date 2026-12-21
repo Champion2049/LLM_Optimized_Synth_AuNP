@@ -1,0 +1,160 @@
+{
+ "doi": "10.3390/nano10040799",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom synthesis using SPB as nanoreactors",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·4H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 72.3,
+     "evidence": "0.0723 g HAuCl4·4H2O"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a freshly prepared aqueous solution of NaBH4 was injected"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PAA",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "SPB with a PS core and PAA chains"
+    },
+    {
+     "role": "solvent",
+     "name": "ethanol",
+     "volume_mL": 90,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5.0 g SPB latex (2.0 wt%, pH = 7.0) was dispersed into 90.0 g ethanol solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirred for 2 h at room temperature"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "stirred for 2 h at room temperature"
+   },
+   "pH": {
+    "value": 7.0,
+    "evidence": "5.0 g SPB latex (2.0 wt%, pH = 7.0)"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 6.6,
+     "sd": null,
+     "evidence": "The gold nanoparticles have an average diameter of 6.6 nm."
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 529,
+     "evidence": "the typical absorption peak of gold nanoparticles at 529 nm"
+    }
+   },
+   "post_synthesis_modification": "SiO2 shell"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom synthesis using SPB as nanoreactors",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "silver",
+     "name": "AgNO3",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 17,
+     "evidence": "0.0170 g AgNO3"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a freshly prepared aqueous solution of NaBH4 was injected"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PAA",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "SPB with a PS core and PAA chains"
+    },
+    {
+     "role": "solvent",
+     "name": "ethanol",
+     "volume_mL": 90,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5.0 g SPB latex (2.0 wt%, pH = 7.0) was dispersed into 90.0 g ethanol solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirred for 2 h at room temperature"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "stirred for 2 h at room temperature"
+   },
+   "pH": {
+    "value": 7.0,
+    "evidence": "5.0 g SPB latex (2.0 wt%, pH = 7.0)"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 3.4,
+     "sd": null,
+     "evidence": "The average size of encapsulated silver nanoparticles is about 3.4 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 407,
+     "evidence": "an obvious absorption peak at about 407 nm"
+    }
+   },
+   "post_synthesis_modification": "SiO2 shell"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The syntheses of Ag@SiO2 and Au@SiO2 nanoparticles are described using SPB as nanoreactors. The SPB itself is a composite of polystyrene (PS) core and poly(acrylic acid) (PAA) shell. The gold and silver nanoparticles are generated in situ within the PAA shell and then encapsulated in a silica shell. The sizes of the nanoparticles are measured by TEM. The paper does not describe a drug loading process.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

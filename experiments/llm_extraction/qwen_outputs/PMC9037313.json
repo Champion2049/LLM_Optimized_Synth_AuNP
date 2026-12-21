@@ -1,0 +1,64 @@
+{
+ "doi": "10.1039/d1ra05446e",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "tetrachloroauric acid",
+     "volume_mL": 100,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "to a boiling aqueous solution of tetrachloroauric acid (100 mL, 1 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 2.0,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a hot aqueous solution of trisodium citrate (5 mL, 2% w/v)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "to a boiling aqueous solution of tetrachloroauric acid"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "the solution was continuously stirred for 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13.6,
+     "sd": 1.8,
+     "evidence": "TEM results showed a bare AuNP diameter of 13.6 ± 1.8 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 15.3,
+     "evidence": "the corresponding DLS diameter was of 15.3 ± 0.2 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The PEGylation step is considered a post-synthesis modification. The AuNP@PEG30% and AuNP@PEG100% are variations of the same synthesis with different PEG concentrations. The TEM diameter is reported as 13.6 ± 1.8 nm, and the DLS diameter is 15.3 ± 0.2 nm. The PEG-coated AuNPs have DLS diameters of 16.4 ± 1.2 nm and 16.8 ± 1.1 nm, respectively.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

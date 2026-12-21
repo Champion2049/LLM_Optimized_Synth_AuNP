@@ -1,0 +1,60 @@
+{
+ "doi": "10.3390/nano11020415",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "modified synthesis of Turkevich",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4*3H2O",
+     "volume_mL": 110,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 75,
+     "evidence": "A solution of 75 mg gold tetrachloroaurate in 110 mL of distilled water was placed in a 250 mL round-bottom flask equipped with a reflux condenser and the solution was brought to a boil."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate monobasic",
+     "volume_mL": 26.25,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "26.25 mL of 1% sodium citrate solution was quickly added and boiling was continued for one hour."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "the solution was brought to a boil"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "boiling was continued for one hour"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "BSA coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes a surface modification of AuNPs with BSA but does not provide TEM diameter measurements for the AuNPs. The zeta-potential of the modified AuNPs is not included in the synthesis section but in a supplementary table.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

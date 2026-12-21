@@ -1,0 +1,153 @@
+{
+ "doi": "10.1002/advs.202002788",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "green chemistry process with H2O2 as reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.2,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A total of 200 µL of 0.1 m HAuCl4 aqueous solution was added to a glass tube with 20 mL PVP aqueous solution."
+    },
+    {
+     "role": "reducer",
+     "name": "H2O2",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 30,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Next, 1 mL of 30 vol% aqueous solutions of H2O2 was added after vigorous stirring of the solution for 30 s."
+    },
+    {
+     "role": "stabilizer",
+     "name": "PVP",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A total of 200 µL of 0.1 m HAuCl4 aqueous solution was added to a glass tube with 20 mL PVP aqueous solution."
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": null,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The solution was then adjusted to pH 11 by addition of NaOH (1 m)."
+    }
+   ],
+   "temperature_C": {
+    "value": 26,
+    "evidence": "The Au‐Ur nanoparticles were collected by centrifugation (3763 g for 15 min at 26 °C) and redispersed in deionized water to produce a colloidal suspension that can be used for subsequent experiments (Final Au concentration = 2 mg mL−1)."
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "The Au‐Ur nanoparticles were collected by centrifugation (3763 g for 15 min at 26 °C) and redispersed in deionized water to produce a colloidal suspension that can be used for subsequent experiments (Final Au concentration = 2 mg mL−1)."
+   },
+   "pH": {
+    "value": 11,
+    "evidence": "The solution was then adjusted to pH 11 by addition of NaOH (1 m)."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 72,
+     "sd": null,
+     "evidence": "Adjustment of sodium hydroxide concentration during the synthesis allowed for tuning of the mean particle diameters to ≈55, ≈72, and ≈92 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 131,
+     "evidence": "Dynamic light scattering (DLS) showed that the hydrodynamic diameter of the Au‐Ur@DTTC nanoparticles was around 131 nm (Figure 1B), and was quite stable in serum solution (Figure 1C), with negligible changes in size after 72 h of incubation (p> 0.05 relative to time 0 h)."
+    },
+    "zeta_mV": {
+     "value": -29.5,
+     "evidence": "The zeta‐potential of the Au‐Ur@DTTC nanoparticles was changed from −29.5 ± 4.1 to −8.5 ± 1.3 mV due to the presence of DTTC molecules on the surface of Au‐Ur nanoparticles (Figure S3A,B, Supporting Information)."
+    },
+    "spr_nm": {
+     "value": 808,
+     "evidence": "The UV–vis absorbance spectra (Figure S1D–F, Supporting Information) showed that the maximum absorption wavelength of the nanoparticles depends on their size, wherein the larger size nanoparticles have greater red‐shifts. ≈72 nm nanoparticles that showed a sharp absorption peak at 808 nm were aligned well with the wavelength of the near‐infrared (NIR) laser system used for PTT and then used for all the subsequent experiments reported in this study."
+    }
+   },
+   "post_synthesis_modification": "DTTC coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "coating with DTTC and PVP",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "DTTC",
+     "volume_mL": 1,
+     "concentration_mM": 5e-06,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "DTTC (5 × 10−6 m) solutions with varying volumes ranging from 1 to 10 mL were added to 1 mL of the above collected colloidal Au‐Ur solutions by stirring at medium speed (2.35 g)."
+    },
+    {
+     "role": "stabilizer",
+     "name": "PVP",
+     "volume_mL": null,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "PVP (0.1 mg mL−1) was added to the solution that was prepared as a stabilizer to improve the stability of Au‐Ur@DTTC nanoparticles."
+    }
+   ],
+   "temperature_C": {
+    "value": 28,
+    "evidence": "The mixtures were then incubated for 20 min at 28–30 °C."
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "The mixtures were then incubated for 20 min at 28–30 °C."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 72,
+     "sd": null,
+     "evidence": "Adjustment of sodium hydroxide concentration during the synthesis allowed for tuning of the mean particle diameters to ≈55, ≈72, and ≈92 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 131,
+     "evidence": "Dynamic light scattering (DLS) showed that the hydrodynamic diameter of the Au‐Ur@DTTC nanoparticles was around 131 nm (Figure 1B), and was quite stable in serum solution (Figure 1C), with negligible changes in size after 72 h of incubation (p> 0.05 relative to time 0 h)."
+    },
+    "zeta_mV": {
+     "value": -8.5,
+     "evidence": "The zeta‐potential of the Au‐Ur@DTTC nanoparticles was changed from −29.5 ± 4.1 to −8.5 ± 1.3 mV due to the presence of DTTC molecules on the surface of Au‐Ur nanoparticles (Figure S3A,B, Supporting Information)."
+    },
+    "spr_nm": {
+     "value": 825,
+     "evidence": "Furthermore, the Au‐Ur@DTTC nanoparticles showed a strong absorption in the near infrared region (Figure 1G, peak at 825 nm), indicating potential PTT capabilities under 808 nm laser irradiation (Figure 1H,I)."
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The Au‐Ur@DTTC nanoparticles were synthesized by coating Au‐Ur nanoparticles with DTTC and PVP. The zeta potential changed from -29.5 mV to -8.5 mV after DTTC coating. The hydrodynamic diameter was measured by DLS as 131 nm. The TEM diameter was reported as ≈72 nm. The SPR was reported as 808 nm for Au‐Ur and 825 nm for Au‐Ur@DTTC.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

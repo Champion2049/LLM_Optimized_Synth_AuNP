@@ -1,0 +1,26 @@
+{
+  "doi": "10.1038/s41598-018-28789-w",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other",
+      "route_reason": "NaBH4 reduction of HAuCl4 with cysteamine capping (positively charged AuNPs)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 40, "concentration_mM": 1.42, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Forty milliliters of 1.42 mM HAuCl4 in deionized water"},
+        {"role": "stabilizer", "name": "cysteamine hydrochloride", "volume_mL": 0.4, "concentration_mM": 213, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "400 μL of 213 mM cysteamine hydrochloride"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 1, "concentration_mM": 0.1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Fresh 1 mL of 0.1 mM NaBH4 in deionized water"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 60, "evidence": "magnetically stirred at 200 rpm for 60 min at room temperature in the dark"},
+      "pH": null,
+      "product": {"shape": "other",
+        "tem_diameter_nm": {"value": 37.6, "sd": 3.37, "evidence": "The average diameter of AuNPs was 37.6 ± 3.37 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null,
+        "zeta_mV": {"value": 36.17, "evidence": "The average zeta potentials were 36.17 mV"},
+        "spr_nm": {"value": 526, "evidence": "their maximum absorption peak appeared at 526 nm"}},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Shape described as spherical or ellipsoidal (recorded as other). TiO2 nanoparticle synthesis ignored (not gold). Stirred 20 min with cysteamine before NaBH4 added; time given is after NaBH4."
+}

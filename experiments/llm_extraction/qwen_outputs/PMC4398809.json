@@ -1,0 +1,87 @@
+{
+ "doi": "10.1016/j.pacs.2014.12.003",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction of tetrachloroauric (III) acid under reflux (Frens method)",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Gold nanoparticles (20 nm in diameter) were prepared using citrate reduction of tetrachloroauric (III) acid (HAuCl4) under reflux (Frens method)."
+    }
+   ],
+   "temperature_C": {
+    "boiling_or_reflux": true,
+    "evidence": "under reflux"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "evidence": "Gold nanoparticles (20 nm in diameter) were prepared using citrate reduction of tetrachloroauric (III) acid (HAuCl4) under reflux (Frens method)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The cells mixed with PEGylated AuNPs have an absorbance peak around 520 nm similar to a suspension of isolated gold nanoparticles."
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "PEGylation of AuNPs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "mPEG-SH",
+     "volume_mL": 1.2,
+     "concentration_mM": 0.01,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The non-targeted AuNPs were prepared by reacting AuNPs (12 mL, 4 × 1010 particles/mL) with mPEG-SH (1.2 mL, 10−5 M, 5 kD, Creative PEGWorks)."
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 30,
+    "evidence": "The Ab-linker was mixed with AuNPs (12 mL, 4 × 1010 particles/mL) at a 1:1 volume ratio and reacted on a shaker for 30 min at room temperature."
+   },
+   "pH": {
+    "value": 8,
+    "evidence": "The Ab was then allowed to react with a hydrazide PEG di-thiol heterobifunctional linker (Sensopath Technologies, Inc.), where the hydrazide portion of the linker covalently bonded to the aldehyde portion of the Ab, yielding an exposed di-thiol moiety which could react strongly with the AuNPs."
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of AuNPs is described as using the Frens method (citrate reduction under reflux). The PEGylation process is described as a post-synthesis modification. The antibody conjugation is not considered a drug loading process but a surface modification. The absorbance peak at 520 nm is associated with the PEGylated AuNPs. The red shift in absorbance for EGFR-targeted AuNPs is due to aggregation, not a change in the intrinsic properties of the AuNPs.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

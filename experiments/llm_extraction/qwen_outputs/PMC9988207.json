@@ -1,0 +1,118 @@
+{
+ "doi": "10.1021/acsbiomaterials.2c00334",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "multi-step seed-mediated growth with citrate-stabilized AuNPs",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of HAuCl4 solution was injected."
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 150,
+     "concentration_mM": 2.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "150 mL of sodium citrate solution (2.2 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated to 100 °C"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 49.9,
+     "sd": 0.9,
+     "evidence": "AuNPs with a diameter of 49.9 ± 0.9 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 530,
+     "evidence": "the typical absorbance band of the AuNPs centered at ∼530 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "multi-step seed-mediated growth with citrate-stabilized AuNPs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of HAuCl4 solution was injected."
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 53,
+     "concentration_mM": 60,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of a sodium citrate solution (60 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "heated to 90 °C"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 59.0,
+     "sd": 0.1,
+     "evidence": "AuNPs with a diameter of 59.0 ± 0.1 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 530,
+     "evidence": "the typical absorbance band of the AuNPs centered at ∼530 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves multiple steps of HAuCl4 injection and dilution. The final AuNP sizes (49.9 ± 0.9 nm and 59.0 ± 0.1 nm) are reported after 5 and 10 steps, respectively. The color changes and UV-vis measurements are described but not quantified in the synthesis steps.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

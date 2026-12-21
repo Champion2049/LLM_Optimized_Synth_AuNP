@@ -1,0 +1,60 @@
+{
+ "doi": "10.3390/pathogens11050570",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 1.0,
+     "evidence": "10 mL HAuCl4 (1 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 2,
+     "concentration_mM": 10.0,
+     "evidence": "2 mL of sodium citrate (10 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "until it reached 100 °C"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 23.89,
+     "sd": 0.25,
+     "evidence": "mean diameter reached 23.89 ± 0.25 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 524.92,
+     "evidence": "absorbance peak at 524.92 nm"
+    }
+   },
+   "post_synthesis_modification": "MPA coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "SAMN synthesis is cited but not described in detail. AuNPs synthesis is described in detail. Hybrid preparation is a post-synthesis modification. PCV-2 virus size is mentioned but not relevant to AuNPs synthesis.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

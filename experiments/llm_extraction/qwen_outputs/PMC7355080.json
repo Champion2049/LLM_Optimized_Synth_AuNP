@@ -1,0 +1,156 @@
+{
+ "doi": "10.2147/ijn.s253184",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom synthesis of Fe3O4@AuNPs using glucose as a stabilizer and reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of 1% HAuCl4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "glucose",
+     "volume_mL": 1,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 1.5 M NaOH added"
+    },
+    {
+     "role": "stabilizer",
+     "name": "glucose",
+     "volume_mL": 30,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "30 mL of 0.1 M glucose"
+    },
+    {
+     "role": "stabilizer",
+     "name": "glucose",
+     "volume_mL": 500,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "500 µL of 0.1 M glucose"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": 1,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 1% NaOH"
+    },
+    {
+     "role": "iron",
+     "name": "FeCl3",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 5200,
+     "evidence": "5.2 g of FeCl3"
+    },
+    {
+     "role": "iron",
+     "name": "FeCl2",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 2000,
+     "evidence": "2 g of FeCl2"
+    },
+    {
+     "role": "solvent",
+     "name": "H2O",
+     "volume_mL": 250,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "250 mL of 1.5 M NaOH"
+    },
+    {
+     "role": "solvent",
+     "name": "H2O",
+     "volume_mL": 250,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "resuspended in 250 mL of ultra-pure H2O"
+    },
+    {
+     "role": "solvent",
+     "name": "H2O",
+     "volume_mL": 40,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "40 mL of H2O"
+    },
+    {
+     "role": "solvent",
+     "name": "H2O",
+     "volume_mL": 60,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "resuspended in 60 mL of ultrapure H2O"
+    }
+   ],
+   "temperature_C": {
+    "value": 85,
+    "evidence": "heated to 85°C"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "kept at 85°C for 20 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "core/shell",
+    "tem_diameter_nm": {
+     "value": 2,
+     "sd": 1,
+     "evidence": "small (2–3 nm) NPs"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -12.6,
+     "evidence": "Zeta potential of the Fe3O4@Au NPs nanoparticles reaches a mean value of –12.6 mV"
+    },
+    "spr_nm": {
+     "value": 540,
+     "evidence": "the spectrum of Fe3O4@AuNPs presents a peak around 540 nm"
+    }
+   },
+   "post_synthesis_modification": "glucose coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves multiple steps and uses glucose as both a stabilizer and reducing agent. The Fe3O4@AuNPs are described as core/shell particles with a gold shell formed via glucose-mediated reduction. The TEM diameter is reported as 2–3 nm, but the particles aggregate during sample preparation. The zeta potential is reported as -12.6 mV. The SPR peak is at 540 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

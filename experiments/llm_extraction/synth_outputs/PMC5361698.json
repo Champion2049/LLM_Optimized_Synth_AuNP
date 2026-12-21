@@ -1,0 +1,43 @@
+{
+  "doi": "10.1186/s12951-017-0256-7",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate/citric acid with EDTA in boiling water, HAuCl4 added",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "solvent", "name": "Milli-Q water", "volume_mL": 144, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "144 mL of Milli-Q water was added to 250 mL three-necked round-bottomed flask"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 3.5, "concentration_mM": 60, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "sodium citrate (3.5 mL; 60 mM) and citric acid (1.5 mL; 60 mM)"},
+        {"role": "pH", "name": "citric acid", "volume_mL": 1.5, "concentration_mM": 60, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "sodium citrate (3.5 mL; 60 mM) and citric acid (1.5 mL; 60 mM)"},
+        {"role": "other", "name": "EDTA", "volume_mL": 0.1, "concentration_mM": 30, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "100 μL of ethylene diamine tetraacetic acid (EDTA 30 mM)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of 25 mM hydrogen tetrachloroaurate (III) aqueous solution"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "heated up until boiling with a heating mantle"},
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": {"value": 13.5, "sd": 0.8, "evidence": "average inorganic diameter of 13.5 nm (±0.8 nm), as determined by transmission electron microscopy (TEM)"}, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "PEG coating (HS-PEG-COOH) or PMA polymer coating"
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Brust-Schiffrin",
+      "route_reason": "two-phase TOAB/toluene NaBH4 reduction",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 25, "concentration_mM": 40, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "an aqueous solution of hydrogen tetrachloroaurate-(III) (40 mM, 25 mL)"},
+        {"role": "surfactant", "name": "tetraoctylammonium bromide", "volume_mL": 80, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "tetraoctylammonium bromide (TOAB) in toluene (50 mM, 80 mL)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 25, "concentration_mM": 350, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "aqueous solution of NaBH4 (350 mM, 25 mL)"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 60, "evidence": "kept under stirring for 1 h"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": {"value": 5.5, "sd": 1.0, "evidence": "with an inorganic diameter of 5.5 nm (±1.0 nm), as determined by TEM"}, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "TOAB exchanged for 1-dodecanethiol (65 °C, 3 h), then PMA coating"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S1 time: boiling water stirred 30 min before gold; reaction color change after ca. 70 s; not recorded as time_min. Hydrodynamic sizes (22, 17, 11 nm) belong to PEG/PMA-coated particles and are omitted."
+}

@@ -1,0 +1,212 @@
+{
+ "doi": "10.1038/s41598-024-54778-3",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4.3H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Gold (III) chloride solution (HAuCl4.3H2O)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "sodium borohydride (NaBH4)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Cetyltrimethylammonium bromide (CTAB)"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Silver Nitrate (AgNO3)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 11,
+     "sd": 0.5,
+     "evidence": "the average width and length of AuNRs were 11 ± 0.5 nm and 34 ± 2 nm, respectively"
+    },
+    "rod_length_nm": {
+     "value": 34,
+     "sd": 2,
+     "evidence": "the average width and length of AuNRs were 11 ± 0.5 nm and 34 ± 2 nm, respectively"
+    },
+    "rod_width_nm": {
+     "value": 11,
+     "sd": 0.5,
+     "evidence": "the average width and length of AuNRs were 11 ± 0.5 nm and 34 ± 2 nm, respectively"
+    },
+    "hydrodynamic_nm": {
+     "value": 54,
+     "evidence": "AuNRs had hydrodynamic sizes about 54, 122.4 and 164.2 nm, respectively"
+    },
+    "zeta_mV": {
+     "value": 39.2,
+     "evidence": "AuNRs in water (+ 39.2 mV)"
+    },
+    "spr_nm": {
+     "value": 710,
+     "evidence": "AuNRs indicated transverse and longitudinal bands around 517 and 710 nm, respectively"
+    }
+   },
+   "post_synthesis_modification": "MCM-41-SH coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "post grafting method using 3-mercaptopropyl trimethoxysilane",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "MPTMS",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "(3-mercatopropyl)trimethoxy-silane (MPTMS)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "AuNR@S-MCM-41"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "loading of DOX on AuNR@S-MCM-41 nanocomposite by strong electrostatic interactions",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "drug",
+     "name": "DOX",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A solution of DOX at a concentration of 5 µM (1 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "stirred for 24 h"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 164.2,
+     "evidence": "AuNR@S-MCM-41-DOX had hydrodynamic sizes about 164.2 nm"
+    },
+    "zeta_mV": {
+     "value": 25,
+     "evidence": "DOX loading onto the AuNR@S-MCM-41 nanocomposite further reduces the zeta potential to + 25 mV"
+    },
+    "spr_nm": {
+     "value": 760,
+     "evidence": "successful loading of DOX in AuNR@S-MCM-41 was indicated by an LSPR to 760 nm"
+    }
+   },
+   "post_synthesis_modification": "DOX loading"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S3",
+   "metric": "loading_content_pct",
+   "definition_given": "DLE(%)= (Total amount of DOX)-(Residual amount of DOX)/(Total amount of Nanocomposite)×100",
+   "value": null,
+   "particle_size_nm": 164.2,
+   "surface_chemistry": "AuNR@S-MCM-41, DOX via electrostatic interactions",
+   "evidence": "The efficiency percentages of DOX loading and entrapment were calculated using Eqs. (1) and (2), respectively."
+  },
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S3",
+   "metric": "encapsulation_efficiency_pct",
+   "definition_given": "EE(%)= Abs(original DOX)-Abs(residual DOX)/Abs(original DOX)×100",
+   "value": null,
+   "particle_size_nm": 164.2,
+   "surface_chemistry": "AuNR@S-MCM-41, DOX via electrostatic interactions",
+   "evidence": "The efficiency percentages of DOX loading and entrapment were calculated using Eqs. (1) and (2), respectively."
+  }
+ ],
+ "notes": "The drug loading values are not explicitly reported in the text, only the equations and methods are described.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,234 @@
+{
+ "doi": "10.2147/ijn.s336788",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth using CTAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 250,
+     "concentration_mM": 10,
+     "evidence": "250 µL 0.01 M HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "evidence": "0.6 mL of ice-cold NaBH4 aqueous solution (0.01 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 7.5,
+     "concentration_mM": 100,
+     "evidence": "7.5 mL 0.1 M CTAB"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "placed at 30°C for 2 h"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "placed at 30°C for 2 h"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 18,
+     "sd": 3,
+     "evidence": "average width, 18 ± 3 nm"
+    },
+    "rod_length_nm": {
+     "value": 75,
+     "sd": 8,
+     "evidence": "length, 75 ± 8 nm"
+    },
+    "spr_nm": {
+     "value": 750,
+     "evidence": "strong longitudinal plasmon band at 750 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "mesoporous silica coating",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "solvent",
+     "name": "TEOS",
+     "volume_mL": 0.75,
+     "concentration_pct_wv": 20,
+     "evidence": "750 μL of 20% TEOS reagent diluted with methanol"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": null,
+     "concentration_mM": 100,
+     "evidence": "pH was up-regulated in 10 with the 0.1m NaOH solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 0.8,
+     "concentration_mM": 8,
+     "evidence": "Add a certain amount of CTAB (0.8 mm) to 250 mL AuNRs"
+    }
+   ],
+   "temperature_C": {
+    "value": 33,
+    "evidence": "stirred at 33°C for half an hour"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "reaction for 24 h"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 16,
+     "evidence": "mesoporous silica shells (16 nm thickness)"
+    },
+    "spr_nm": {
+     "value": 790,
+     "evidence": "longitudinal surface plasmon resonance peak exhibited a small red-shift (40 nm)"
+    }
+   },
+   "post_synthesis_modification": "mesoporous silica coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "amino modification with APTES",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "APTES",
+     "volume_mL": 0.05,
+     "evidence": "50 μL of 3-aminopropyltriethoxysilane (APTES)"
+    }
+   ],
+   "temperature_C": {
+    "value": 60,
+    "evidence": "at 60°C for 24 h"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "at 60°C for 24 h"
+   },
+   "product": {
+    "shape": "rod",
+    "zeta_mV": {
+     "value": 28.9,
+     "evidence": "potential rose to +28.9 mV due to its positive charge when connected to -NH2"
+    }
+   },
+   "post_synthesis_modification": "amino modification with APTES"
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "DOX loading",
+   "uses_seed_from": "S3",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "DOX",
+     "volume_mL": 20,
+     "concentration_mM": 1000,
+     "evidence": "DOX (20 mL, 1 mg mL−1)"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "stirred at 30°C for 24 h"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "stirred at 30°C for 24 h"
+   },
+   "product": {
+    "shape": "rod",
+    "zeta_mV": {
+     "value": -34.1,
+     "evidence": "zeta potential was −34.1 mV"
+    }
+   },
+   "post_synthesis_modification": "DOX loading"
+  },
+  {
+   "id": "S5",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "HA conjugation",
+   "uses_seed_from": "S4",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "HA",
+     "volume_mL": 15,
+     "concentration_mM": 133.3,
+     "evidence": "20 mg of HA was dispersed in 15 mL of deionized water"
+    },
+    {
+     "role": "other",
+     "name": "EDC",
+     "volume_mL": null,
+     "mass_mg": 8,
+     "evidence": "8 mg of EDC"
+    },
+    {
+     "role": "other",
+     "name": "NHS",
+     "volume_mL": null,
+     "mass_mg": 5,
+     "evidence": "5 mg of the NHS"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "stirred for 24 h"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "stirred for 24 h"
+   },
+   "product": {
+    "shape": "rod",
+    "zeta_mV": {
+     "value": -34.1,
+     "evidence": "zeta potential was −34.1 mV"
+    }
+   },
+   "post_synthesis_modification": "HA conjugation"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S4",
+   "metric": "loading_efficiency_pct",
+   "definition_given": "LE(%) = (WinitialDOX - WremanentDOX) / WAuNRs@mSi02 - NH2 × 100% (mg. m·g−1)",
+   "value": null,
+   "particle_size_nm": null,
+   "surface_chemistry": "AuNRs@mSiO2-NH2",
+   "evidence": "DOX-loading efficiency (LE) was calculated by Eq.1"
+  }
+ ],
+ "notes": "The DOX-loading efficiency value is not provided in the input text. The synthesis of AuNRs@mSiO2-HA nanoparticles is described but not explicitly listed as a separate synthesis. The drug release and photothermal experiments are described but not relevant to the synthesis extraction.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

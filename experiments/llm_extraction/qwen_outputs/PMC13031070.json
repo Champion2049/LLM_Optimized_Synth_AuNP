@@ -1,0 +1,73 @@
+{
+ "doi": "10.1016/j.apsb.2025.12.015",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "reduction of graphene oxide and gold ions using glucose under ultrasound",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.05,
+     "concentration_mM": 500,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a 50 μL solution of HAuCl4 (Sangon Biotech A602523, Shanghai, China) with a concentration of 0.5 mol/L was added to the 100 mL graphene oxide dispersion."
+    },
+    {
+     "role": "reducer",
+     "name": "glucose",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 5000,
+     "evidence": "5 g of glucose was dispersed in the solution."
+    },
+    {
+     "role": "stabilizer",
+     "name": "graphene oxide",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A 100 mL solution of graphite oxide with a concentration of 1 mg/mL was prepared and ultrasonicated (100 kHz, 200 W) for 2 h to obtain the exfoliated graphene oxide."
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "The system was kept in a constant temperature water bath at 30 °C for 12 h under ultrasonication (40 kHz, 50 W) to simultaneously reduce the graphene oxide and gold ions, allowing AuNPs to nucleate on the surface of graphene."
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "The system was kept in a constant temperature water bath at 30 °C for 12 h under ultrasonication (40 kHz, 50 W) to simultaneously reduce the graphene oxide and gold ions, allowing AuNPs to nucleate on the surface of graphene."
+   },
+   "pH": {
+    "value": 10,
+    "evidence": "The pH of the mixture was adjusted to 10, and 5 g of glucose was dispersed in the solution."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 21.1,
+     "sd": null,
+     "evidence": "X-ray diffraction analysis displayed distinctive peaks for gold, and the estimated size of the AuNPs from the peak width of the (111) (200) (220) (311) (222) Bragg reflection was approximately 21.1 nm, using the Scherrer formula (Fig. 1G), which is consistent with the previous results."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves simultaneous reduction of graphene oxide and gold ions using glucose under ultrasound. The AuNPs are nucleated on the surface of graphene. The size distribution of AuNPs is reported as 15–25 nm via TEM, and the average size is estimated as 21.1 nm via X-ray diffraction using the Scherrer formula. The paper does not report drug loading data.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,60 @@
+{
+ "doi": "10.1021/acsomega.5c01607",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "synthesized by reducing HAuCl4 salt to Au using sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Gold nanoparticles (AuNPs) were synthesized by reducing HAuCl4 salt to Au using sodium citrate by the Turkevich method as in a previous study."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Gold nanoparticles (AuNPs) were synthesized by reducing HAuCl4 salt to Au using sodium citrate by the Turkevich method as in a previous study."
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 25,
+     "sd": 5,
+     "evidence": "Based on the analysis in the TEM image, the average size of the AuNPs was determined to be 25–30 nm (Figure A)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 47.79,
+     "evidence": "The average size of AuNPs was measured as 47.79 nm with polydispersity index value (PdI: 0.075) (Figure B)."
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 450,
+     "evidence": "The highest absorbance value was observed at 450 nm for AuNPs (Figure C)."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of AuNPs is described as following the Turkevich method, but no specific concentrations or volumes of HAuCl4 or sodium citrate are provided. The size range from TEM is given as 25–30 nm, and the hydrodynamic size from DLS is 47.79 nm. The SPR peak is at 450 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

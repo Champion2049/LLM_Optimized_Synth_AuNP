@@ -1,0 +1,129 @@
+{
+ "doi": "10.1002/smll.202406599",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "modified Stöber method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "solvent",
+     "name": "ethanol",
+     "volume_mL": 60,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "ethanol (60 mL)"
+    },
+    {
+     "role": "solvent",
+     "name": "water",
+     "volume_mL": 7,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "water (7 mL)"
+    },
+    {
+     "role": "catalyst",
+     "name": "ammonia",
+     "volume_mL": 6,
+     "concentration_mM": null,
+     "concentration_pct_wv": 30,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "ammonia (30%, 6 mL)"
+    },
+    {
+     "role": "precursor",
+     "name": "tetraethoxysilane",
+     "volume_mL": 6.4,
+     "concentration_mM": null,
+     "concentration_pct_wv": 98,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "tetraethoxysilane (98%, 6.4 mL)"
+    },
+    {
+     "role": "other",
+     "name": "KCl",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 15,
+     "evidence": "KCl (15 mg)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 17,
+     "sd": null,
+     "evidence": "average size estimated to be ≈17 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 92,
+     "evidence": "functionalized SiO2 microspheres (+92 mV)"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "in situ reduction",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.008,
+     "concentration_mM": 35000,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.035,
+     "mass_mg": null,
+     "evidence": "aqueous solution of HAuCl4 (35.0 mmol, 8 µL)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 60,
+    "evidence": "The mixture was left to react for at least 1 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 17,
+     "sd": null,
+     "evidence": "NPs with diameters ranging approximately from 5 to 40 nm, with an average size estimated to be ≈17 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -26,
+     "evidence": "SiO2@MoS2 heterostructure exhibiting an intermediate Zeta potential (−26 mV)"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of SiO2@1T-MoS2|Au is described as a functionalization step on SiO2 microspheres. The Au NPs are synthesized in situ via reduction of HAuCl4. The TEM diameter of the Au NPs is reported as an average of ≈17 nm with a range of 5–40 nm. The Zeta potential of the SiO2@MoS2 heterostructure is reported as −26 mV.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

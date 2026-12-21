@@ -1,0 +1,153 @@
+{
+ "doi": "10.1021/acsami.4c08105",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "organic synthesis with tert-butylamine-borane complex",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid trihydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 100,
+     "evidence": "100 mg of chloroauric acid trihydrate (99.99%, Alfa Aesar)"
+    },
+    {
+     "role": "reducer",
+     "name": "tert-butylamine-borane complex",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 44,
+     "evidence": "44 mg of tert-butylamine-borane complex (98%, Merck)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "1-dodecylamine",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 5.66,
+     "evidence": "5.66 g of 1-dodecylamine (98%, Sigma-Aldrich)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "1-dodecylamine",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 0.56,
+     "evidence": "0.56 g of 1-dodecylamine"
+    },
+    {
+     "role": "solvent",
+     "name": "hexane",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of hexane (≥99%, VWR Chemicals)"
+    },
+    {
+     "role": "solvent",
+     "name": "hexane",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of hexane"
+    },
+    {
+     "role": "solvent",
+     "name": "ethanol",
+     "volume_mL": 50,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 mL of ethanol (≥99.9%, VWR Chemicals)"
+    },
+    {
+     "role": "solvent",
+     "name": "n-heptane",
+     "volume_mL": 4,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 mL of n-heptane (>99%, Honeywell)"
+    },
+    {
+     "role": "solvent",
+     "name": "2-propanol",
+     "volume_mL": 12,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "12 mL of 2-propanol (≥99.5%, VWR Chemicals)"
+    },
+    {
+     "role": "solvent",
+     "name": "n-heptane",
+     "volume_mL": 4,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 mL of n-heptane to form the GNP stock solution"
+    },
+    {
+     "role": "post_synthesis_modification",
+     "name": "1-dodecanethiol",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 42,
+     "mass_mg": null,
+     "evidence": "10 μL (42 μmol) of 1-dodecanethiol"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "under a nitrogen atmosphere at a temperature of 30 °C"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "After 1 h at a fixed stirring speed of 1000 rpm"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 7.5,
+     "sd": 0.6,
+     "evidence": "an average diameter of 7.5 ± 0.6 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "the localized surface plasmon resonance peak at the wavelength of ∼520 nm"
+    }
+   },
+   "post_synthesis_modification": "1-dodecanethiol"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves a multi-step purification and solvent exchange process. The final GNP stock solution is reported to have a concentration of ∼9 μM, but this is not included in the JSON as it is not a measured outcome of the synthesis.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

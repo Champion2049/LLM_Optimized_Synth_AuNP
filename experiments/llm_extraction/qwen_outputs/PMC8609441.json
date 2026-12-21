@@ -1,0 +1,87 @@
+{
+ "doi": "10.1016/j.ajps.2021.07.004",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citric acid reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": 95,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "95 ml boiled auric acid solution (0.01%, w/v)"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 5,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 ml fresh trisodium citrate solution (1%, w/v)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "boiled auric acid solution"
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "the color of the reaction system changed from light yellow to wine red and remained stable for 5 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": null,
+     "evidence": null
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": "DL%=C1/(C1+C2) × 100",
+   "value": 16.96,
+   "particle_size_nm": 243.2,
+   "surface_chemistry": "HTCP-Au/shPD-L1/DOX",
+   "evidence": "The DOX-loading rate reached 16.96% ± 1.17%."
+  },
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S1",
+   "metric": "encapsulation_efficiency_pct",
+   "definition_given": "EE%=C1/C3 × 100",
+   "value": 51.07,
+   "particle_size_nm": 243.2,
+   "surface_chemistry": "HTCP-Au/shPD-L1/DOX",
+   "evidence": "the drug encapsulation efficiency of HTCP-Au/shNC/DOX gradually increased and reached a maximum value of 51.07% ± 4.23%"
+  }
+ ],
+ "notes": "The AuNP synthesis is described as a citrate reduction method. The drug loading and encapsulation efficiencies are reported for the HTCP-Au/shPD-L1/DOX system. The particle size and zeta potential of the final drug-loaded system are reported, but the AuNP itself does not have a reported size or zeta potential.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

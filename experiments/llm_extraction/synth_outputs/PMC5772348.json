@@ -1,0 +1,31 @@
+{
+  "doi": "10.1186/s11671-018-2436-2",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "green synthesis; Platycodi Radix PD-enriched fraction acts as reducer",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "PD-enriched fraction of Platycodi Radix", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": 0.05, "amount_mmol": null, "mass_mg": null, "evidence": "final concentration of the PD-enriched fraction (0.05%) and HAuCl4·3H2O (0.2 mM)"},
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": null, "concentration_mM": 0.2, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "final concentration of the PD-enriched fraction (0.05%) and HAuCl4·3H2O (0.2 mM)"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 5, "evidence": "The reaction mixture was incubated at ambient temperature for 5 min."},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 14.94, "sd": 2.14, "evidence": "PD-AuNPs were spherically shaped with an average diameter of 14.94 ± 2.14 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 536, "evidence": "wine-purple with a SPR at 536 nm"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "1 mL batch; temperature given only as 'ambient'. AFM sizes (19.14 nm, heights) omitted. The silver nanoparticle synthesis was ignored. A separate catalytic-batch recipe (0.1% PD fraction 500 µL, water 480 µL, 10 mM HAuCl4 20 µL) not recorded as a synthesis."
+}

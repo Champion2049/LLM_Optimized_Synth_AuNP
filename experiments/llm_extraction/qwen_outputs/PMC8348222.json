@@ -1,0 +1,195 @@
+{
+ "doi": "10.3390/ma14154094",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Biofabrication using N. shiloi biomass and fucoxanthin",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4.xH2O",
+     "volume_mL": 50,
+     "concentration_mM": 0.05,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1.25,
+     "evidence": "50 mL aqueous solution of 25 mg L−1 (pH 6) hydrogen tetrachloroaurate (HAuCl4.xH2O; SRL, MW 339.79)"
+    },
+    {
+     "role": "reducer",
+     "name": "fucoxanthin",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.012,
+     "amount_mmol": null,
+     "mass_mg": 0.012,
+     "evidence": "1 mL ethanol extract (~12 µg of fucoxanthin) of N. shiloi"
+    },
+    {
+     "role": "reducer",
+     "name": "fucoxanthin",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.0014,
+     "amount_mmol": null,
+     "mass_mg": 0.0014,
+     "evidence": "100 µL of a solution of standard fucoxanthin was also added to the 50 mL, 25 mg L−1 (pH 6) HAuCl4 solution separately to check the reducing efficacy of fucoxanthin"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": null
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "The selected strain, N. shiloi (100 mg fresh weight), was exposed to 100 mL of 25 mg L−1 Au3+ solution pH 4 for 72 h"
+   },
+   "pH": {
+    "value": 4,
+    "evidence": "The selected strain, N. shiloi (100 mg fresh weight), was exposed to 100 mL of 25 mg L−1 Au3+ solution pH 4 for 72 h"
+   },
+   "product": {
+    "shape": "triangle",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 540,
+     "evidence": "The optical absorptions of GNPs synthesized by whole biomass of N. shiloi at 25 mg L−1 concentration and pH 4 of HAuCl4 solutions were recorded at 540 and 966 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Biofabrication using extracted fucoxanthin",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4.xH2O",
+     "volume_mL": 50,
+     "concentration_mM": 0.05,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1.25,
+     "evidence": "50 mL aqueous solution of 25 mg L−1 (pH 6) hydrogen tetrachloroaurate (HAuCl4.xH2O; SRL, MW 339.79)"
+    },
+    {
+     "role": "reducer",
+     "name": "fucoxanthin",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.0014,
+     "amount_mmol": null,
+     "mass_mg": 0.0014,
+     "evidence": "100 µL of a solution of standard fucoxanthin was also added to the 50 mL, 25 mg L−1 (pH 6) HAuCl4 solution separately to check the reducing efficacy of fucoxanthin"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": null
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "The selected strain, N. shiloi (100 mg fresh weight), was exposed to 100 mL of 25 mg L−1 Au3+ solution pH 4 for 72 h"
+   },
+   "pH": {
+    "value": 6,
+    "evidence": "50 mL aqueous solution of 25 mg L−1 (pH 6) hydrogen tetrachloroaurate (HAuCl4.xH2O; SRL, MW 339.79)"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 18.5,
+     "sd": 17.5,
+     "evidence": "TEM images of GNPs synthesized by extracted fucoxanthin confirmed the production of spherical-shaped particles with a 2–35 nm diameter range"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 529,
+     "evidence": "The pink suspensions synthesized by extracted and standard fucoxanthin showed distinct plasmon bands at ~525–535 and ~529–540 nm, respectively, in UV-vis spectroscopy"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Biofabrication using standard fucoxanthin",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4.xH2O",
+     "volume_mL": 50,
+     "concentration_mM": 0.05,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1.25,
+     "evidence": "50 mL aqueous solution of 25 mg L−1 (pH 6) hydrogen tetrachloroaurate (HAuCl4.xH2O; SRL, MW 339.79)"
+    },
+    {
+     "role": "reducer",
+     "name": "fucoxanthin",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.0014,
+     "amount_mmol": null,
+     "mass_mg": 0.0014,
+     "evidence": "100 µL of a solution of standard fucoxanthin was also added to the 50 mL, 25 mg L−1 (pH 6) HAuCl4 solution separately to check the reducing efficacy of fucoxanthin"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": null
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "The selected strain, N. shiloi (100 mg fresh weight), was exposed to 100 mL of 25 mg L−1 Au3+ solution pH 4 for 72 h"
+   },
+   "pH": {
+    "value": 6,
+    "evidence": "50 mL aqueous solution of 25 mg L−1 (pH 6) hydrogen tetrachloroaurate (HAuCl4.xH2O; SRL, MW 339.79)"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12.5,
+     "sd": 15,
+     "evidence": "TEM micrograph revealed that GNPs synthesized by standard fucoxanthin are also spherical in nature with a 5–20 nm size range"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 529,
+     "evidence": "The pink suspensions synthesized by extracted and standard fucoxanthin showed distinct plasmon bands at ~525–535 and ~529–540 nm, respectively, in UV-vis spectroscopy"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Multiple syntheses were performed using different concentrations and pH values. The best conditions were selected for rapid GNP synthesis. The shape of GNPs varied depending on the method (triangular for whole biomass, spherical for extracted and standard fucoxanthin).",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

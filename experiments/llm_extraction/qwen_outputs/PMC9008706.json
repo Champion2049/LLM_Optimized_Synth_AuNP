@@ -1,0 +1,134 @@
+{
+ "doi": "10.1039/d1nr08513a",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth using CTAB and silver nitrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 5,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Solutions of 1 mM HAuCl4·3H2O, 8 mM silver nitrate (AgNO3), 78.8 mM ascorbic acid (C6H8O6) and 10 mM sodium borohydride (NaBH4) were prepared at room temperature."
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 0.2 M CTAB, 2.5 mL of 1 mM HAuCl4 and 0.6 mL of ice-cold 10 mM NaBH4 were mixed and stirred for 2 min at 25 °C."
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 0.2 M CTAB were placed in a flask previously heated in an oil bath at 30 °C and under stirring at 180 rpm."
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.1,
+     "concentration_mM": 8000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 1 mM HAuCl4, 70 μL of 78.8 mM ascorbic acid and 100 μL of 8 mM AgNO3 were added in that order to the CTAB solution."
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.07,
+     "concentration_mM": 78800,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 1 mM HAuCl4, 70 μL of 78.8 mM ascorbic acid and 100 μL of 8 mM AgNO3 were added in that order to the CTAB solution."
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "5 mL of 0.2 M CTAB were placed in a flask previously heated in an oil bath at 30 °C and under stirring at 180 rpm."
+   },
+   "time_min": {
+    "value": 2880,
+    "evidence": "The final mixture was stirred at 180 rpm and 30 °C for 48 h."
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "MUTAB coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "synthesis using sodium thiosulfate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 2000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of HAuCl4 2 mM and 120 mL of fresh sodium thiosulfate (Na2S2O3) 0.5 mM, both prepared in Milli-Q ultrapure water, were mixed and stirred gently at 15 °C."
+    },
+    {
+     "role": "shape_director",
+     "name": "Na2S2O3",
+     "volume_mL": 120,
+     "concentration_mM": 500,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of HAuCl4 2 mM and 120 mL of fresh sodium thiosulfate (Na2S2O3) 0.5 mM, both prepared in Milli-Q ultrapure water, were mixed and stirred gently at 15 °C."
+    }
+   ],
+   "temperature_C": {
+    "value": 15,
+    "evidence": "100 mL of HAuCl4 2 mM and 120 mL of fresh sodium thiosulfate (Na2S2O3) 0.5 mM, both prepared in Milli-Q ultrapure water, were mixed and stirred gently at 15 °C."
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "Growth mixture was left overnight at 15 °C under mild stirring conditions."
+   },
+   "pH": null,
+   "product": {
+    "shape": "plate",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The maghemite synthesis is not a gold synthesis and was omitted. The AuNR synthesis includes a post-synthesis modification with MUTAB. The AuNPR synthesis is described as a different route using sodium thiosulfate.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

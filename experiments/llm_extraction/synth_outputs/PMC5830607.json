@@ -1,0 +1,32 @@
+{
+  "doi": "10.1038/s41598-018-22172-5",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "CTAB-stabilized NaBH4 reduction of HAuCl4 (Tinguely et al.)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 34, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "The typical reaction containing 34 ml of HAuCl4 and 10 ml of CTAB was prepared in Milli-Q water"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "The typical reaction containing 34 ml of HAuCl4 and 10 ml of CTAB was prepared in Milli-Q water"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 6, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "A specific amount of NaBH4 (6 ml) was added dropwise into precursor solution"}
+      ],
+      "temperature_C": {"value": 60, "evidence": "solution mixture was heated to 60 °C to activate the reduction of HAuCl4"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 13.6, "sd": null, "evidence": "mostly spherical in shape with 13.6 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": {"value": -34.3, "evidence": "reduction of HAuCl4 by NaBH4 was found to be an −34.3 mV"},
+        "spr_nm": {"value": 525, "evidence": "shows maximum absorbance at 525 nm indicating the presence of AuNPs"}
+      },
+      "post_synthesis_modification": "PVP coating (1 mg/mL AuNPs and PVP, 60 °C, 3 h); size after PVP 14.5 nm by HRTEM, zeta -18.7 mV; later loaded with doxorubicin"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Stock solutions: 1 x 10-3 M HAuCl4, 0.08 M CTAB, 2 x 10-3 M NaBH4 (100 mL each, 30 min at 4 °C), not attached to reagents because the volumes and concentrations are in different sentences. Mixing was at 70 °C for 10 min, then NaBH4 added and kept in an ice bath for 30 min, then heated to 60 °C. Paper also states a histogram average diameter of 12 nm in addition to 13.6 nm."
+}

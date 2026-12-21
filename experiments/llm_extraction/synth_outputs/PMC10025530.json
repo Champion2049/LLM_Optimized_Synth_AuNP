@@ -1,0 +1,75 @@
+{
+  "doi": "10.3389/fnut.2023.1122876",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "CDFe-catalyzed reduction of HAuCl4 by glyoxal in HCl",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 0.08,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": 0.08,
+          "evidence": "80 μl of 1 mg/ml HAuCl4"
+        },
+        {
+          "role": "pH",
+          "name": "HCl",
+          "volume_mL": 0.18,
+          "concentration_mM": 10,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "180 μl of 0.01 mol/L HCl"
+        },
+        {
+          "role": "reducer",
+          "name": "glyoxal (GX)",
+          "volume_mL": 0.06,
+          "concentration_mM": 87,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "60 μl of 0.087 mol/L GX"
+        },
+        {
+          "role": "other",
+          "name": "CDFe catalyst (0.6 mg/L solution)",
+          "volume_mL": 0.12,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "120 μl of 0.6 mg/L CDFe solution"
+        }
+      ],
+      "temperature_C": {
+        "value": 80,
+        "evidence": "After 35 min in a water bath at 80°C, the reaction was terminated with ice water"
+      },
+      "time_min": {
+        "value": 35,
+        "evidence": "After 35 min in a water bath at 80°C, the reaction was terminated with ice water"
+      },
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "AuNPs are generated in situ as the detection signal of an aptamer assay: besides the listed reagents, the procedure also includes 180 μl of 10 nmol/L Apt and a certain concentration of CBZ solution, with dilution to 1.5 ml (Apt/CBZ omitted from reagents). A separate sentence reports catalysis 'at 85°C in a water bath', conflicting with the 80°C in the Experimental method. TEM particle sizes are given only as ranges (20–100 nm without CBZ; 25–150 nm after adding CBZ) rather than a mean diameter, so tem_diameter_nm is null. Three spectral peaks at 280, 370, and 550 nm are reported for the system without explicitly labeling 550 nm as SPR, so spr_nm is null. The optimization sentence mentions a HAuCl4 dosage of 0.053 mg/ml, which does not match the 80 μl of 1 mg/ml recipe. CDFe catalyst concentration is in mg/L, which does not fit the schema fields."
+}

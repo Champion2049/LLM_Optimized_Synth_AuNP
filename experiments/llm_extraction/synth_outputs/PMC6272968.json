@@ -1,0 +1,56 @@
+{
+  "doi": "10.3390/molecules21091218",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "HAuCl4 reduced by hydrazine in methanol with PVP",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 2, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.0571, "mass_mg": 22.5,
+         "evidence": "HAuCl4·3H2O (22.5 mg, 0.0571 mmol, 0.0525 mmol Au/g) dissolved in dry MeOH (2 mL) was added"},
+        {"role": "stabilizer", "name": "PVP", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 1076,
+         "evidence": "PVP (1.076 g, 8.38 × 10−4 mmol, 9.8 mmol per VP unit) was dissolved in dry MeOH (8 mL)"},
+        {"role": "reducer", "name": "hydrazine monohydrate", "volume_mL": 0.0277, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.571, "mass_mg": 28.6,
+         "evidence": "hydrazine monohydrate (27.7 μL, 28.6 mg, 0.571 mmol) was added using a micropipette"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 120, "evidence": "it was left to stir under ambient conditions for another 2 h"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 8.86, "sd": 3.04, "evidence": "the PVP/Au (2% wt) system is characterized by smaller average NP diameters (8.86 ± 3.04 nm)"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 520, "evidence": "a characteristic absorption band appeared at around 520 nm, which corresponded to the surface plasmon resonance (SPR) of the Au NPs"}
+      },
+      "post_synthesis_modification": "electrospun into crosslinked PVP fibrous mats"
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "same PVP/hydrazine/MeOH route at higher Au loading (31:1)",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 15.40, "sd": 3.93, "evidence": "the PVP/Au (9% wt) analogue exhibiting average NP diameters of 15.40 ± 3.93 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 520, "evidence": "a characteristic absorption band appeared at around 520 nm, which corresponded to the surface plasmon resonance (SPR) of the Au NPs"}
+      },
+      "post_synthesis_modification": "electrospun into crosslinked PVP fibrous mats"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Only the 171:1 (2% wt) recipe is written out; the 31:1 (9% wt) recipe amounts are not given so S2 has no reagents. The ~520 nm band is stated for both systems together. TEM sizes were measured on particles embedded in the electrospun fibres."
+}

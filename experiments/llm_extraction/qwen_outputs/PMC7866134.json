@@ -1,0 +1,91 @@
+{
+ "doi": "10.3390/s21030883",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom synthesis of Fe3O4-Au-IL nanocomposite",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 20,
+     "evidence": "10 mL of HAuCl4·3H2O (20 mg/mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.3,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of sodium citrate (0.3%)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.3,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of sodium citrate (0.3%)"
+    },
+    {
+     "role": "solvent",
+     "name": "ethylene glycol",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of EG"
+    },
+    {
+     "role": "pH",
+     "name": "ammonia solution",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 5,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "ammonia solution (5%)"
+    }
+   ],
+   "temperature_C": {
+    "value": 80,
+    "evidence": "stirred at 80 °C"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "stirred at 80 °C for half an hour"
+   },
+   "pH": {
+    "value": 10,
+    "evidence": "until reaching the pH of 10"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 70,
+     "sd": null,
+     "evidence": "AuNPs (70 nm average diameter)"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "IL coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of Fe3O4NPs is cited from prior work. The Fe3O4-Au-IL nanocomposite is a hybrid structure, but the gold synthesis is described in detail. The Fe3O4-Au nanocomposite is synthesized in situ without linkers. The TEM image confirms the spherical shape of AuNPs with an average diameter of 70 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

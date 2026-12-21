@@ -1,0 +1,69 @@
+{
+ "doi": "10.2147/ijn.s448282",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "uses sodium citrate as reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4.4H2O",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of 1% HAuCl4.4H2O"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 3.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 2,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3.5 mL of 2% sodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "value": 60,
+    "evidence": "using a magnetic stirrer and obtained a solution of 0.1 mg/mL AuNPs that was red colored."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 14.15,
+     "sd": 1.02,
+     "evidence": "TEM images showed that the AuNPs and CS-AuNPs were spherical with diameters of 14.15±1.02 nm and 14.89±1.38 nm, respectively"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -25,
+     "evidence": "Zeta potential of the AuNPs was about −25 mV"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The surface plasma resonance absorbance peak for AuNP was observed at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "CS coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of CS-AuNPs is a modification of the AuNPs, not a separate synthesis. The AuNPs are first synthesized, then coated with CS.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

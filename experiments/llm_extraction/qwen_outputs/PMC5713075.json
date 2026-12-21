@@ -1,0 +1,56 @@
+{
+ "doi": "10.3390/s17112628",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "hydrogen tetrachloroaurate trihydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a triple-distilled water solution of hydrogen tetrachloroaurate trihydrate was mixed"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "sodium citrate was quickly added to this mixture"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "the mixture was boiling"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "the level of the reaction solution was always kept at the beginning levels for 1 h by adding triple-distilled water slowly and continuously"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": null,
+     "evidence": "the AuNPs were obtained at about 20 nm in diameter according to the measurements by Otsuka ELZ-2 and high-resolution transmission electron microscope (TEM) (JEOL JEM-3100)"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AuNPs were synthesized using the citrate reduction method and characterized by TEM and Otsuka ELZ-2. The SPR at 520 nm was observed for the pristine AuNPs. The DDTC-Cu2+ complex was prepared separately and used in UV-Vis and SERS experiments, but no drug loading was reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

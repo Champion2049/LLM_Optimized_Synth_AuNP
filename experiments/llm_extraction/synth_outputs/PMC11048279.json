@@ -1,0 +1,17 @@
+{"doi":"10.3390/bios14040162","syntheses":[
+{"id":"S1","source":"described","route":"Seed-Mediated (spheres)","route_reason":"Bastus seed-mediated citrate method, seed step","uses_seed_from":null,
+"reagents":[
+{"role":"gold","name":"HAuCl4","volume_mL":1,"concentration_mM":25,"evidence":"1 mL of 25 mmol dm−3 HAuCl4 to 150 mL of 2.2 mmol dm−3 sodium citrate solution"},
+{"role":"reducer","name":"sodium citrate","volume_mL":150,"concentration_mM":2.2,"evidence":"1 mL of 25 mmol dm−3 HAuCl4 to 150 mL of 2.2 mmol dm−3 sodium citrate solution"}],
+"temperature_C":{"value":null,"boiling_or_reflux":true,"evidence":"the mixture was refluxed for 10 min"},
+"time_min":{"value":10,"evidence":"the mixture was refluxed for 10 min"},"pH":null,
+"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":null},
+{"id":"S2","source":"described","route":"Seed-Mediated (spheres)","route_reason":"Bastus growth steps with HAuCl4 at 90 C","uses_seed_from":"S1",
+"reagents":[
+{"role":"gold","name":"HAuCl4","volume_mL":1,"concentration_mM":25,"evidence":"the addition of 1 mL of 25 mmol dm−3 HAuCl4 and refluxing for 30 min"}],
+"temperature_C":{"value":90,"evidence":"Then, the mixture was cooled to 90 °C"},"time_min":{"value":30,"evidence":"the addition of 1 mL of 25 mmol dm−3 HAuCl4 and refluxing for 30 min"},"pH":null,
+"product":{"shape":"sphere","tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":{"value":525,"evidence":"localized surface plasmon resonance (LSPR) bands centered around 525 nm"}},
+"post_synthesis_modification":"oligonucleotide functionalisation (Au nanoprobe)"}],
+"drug_loading":[],
+"notes":"Three growth steps; 30 min per step. The ~35 nm size comes from UV-Vis (Haiss method), not TEM, so tem_diameter_nm left null. Hydrodynamic diameter only in a table not included."}

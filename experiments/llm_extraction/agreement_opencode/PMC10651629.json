@@ -1,0 +1,248 @@
+{
+  "doi": "10.1186/s43141-023-00589-4",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "CTAB-stabilised NaBH4 reduction of HAuCl4 to make seed solution",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 2,
+          "concentration_mM": 0.25,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "2 ml of HAuCl4 0.25 × 10−3 M solution was reduced by 400 μl of cold NaBH4 0.1-M solution"
+        },
+        {
+          "role": "reducer",
+          "name": "NaBH4",
+          "volume_mL": 0.4,
+          "concentration_mM": 100,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "reduced by 400 μl of cold NaBH4 0.1-M solution"
+        },
+        {
+          "role": "stabilizer",
+          "name": "CTAB",
+          "volume_mL": null,
+          "concentration_mM": 100,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "in the presence of CTAB 0.1 M to make seed solution"
+        }
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "CTAB/AgNO3 seed-mediated growth of gold nanobipyramids, microwave-assisted",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 0.5,
+          "concentration_mM": 10,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "500 μl of HAuCl4 0.01 M was added into 9.5 ml of CTAB 0.1-M solution"
+        },
+        {
+          "role": "stabilizer",
+          "name": "CTAB",
+          "volume_mL": 9.5,
+          "concentration_mM": 100,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "500 μl of HAuCl4 0.01 M was added into 9.5 ml of CTAB 0.1-M solution"
+        },
+        {
+          "role": "pH",
+          "name": "H2SO4",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": 20,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "Adjust pH to 3 using H2SO4 20% solution"
+        },
+        {
+          "role": "shape_director",
+          "name": "AgNO3",
+          "volume_mL": 0.075,
+          "concentration_mM": 10,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "75 μl of AgNO3 0.01 M and 75 μl of ascorbic acid (AA) 0.1 M"
+        },
+        {
+          "role": "reducer",
+          "name": "ascorbic acid",
+          "volume_mL": 0.075,
+          "concentration_mM": 100,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "75 μl of AgNO3 0.01 M and 75 μl of ascorbic acid (AA) 0.1 M"
+        },
+        {
+          "role": "seed",
+          "name": "seed solution (S1)",
+          "volume_mL": 0.035,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "Finally, 35 μl of seed solution was dissolved rapidly into this mixture."
+        }
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": {
+        "value": 3,
+        "evidence": "Adjust pH to 3 using H2SO4 20% solution"
+      },
+      "product": {
+        "shape": "other",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {
+          "value": 76.33,
+          "sd": 10.11,
+          "evidence": "NBPs were 76.33 ± 10.11 nm in length and 26.57 ± 2.25 nm in diameter"
+        },
+        "rod_width_nm": {
+          "value": 26.57,
+          "sd": 2.25,
+          "evidence": "NBPs were 76.33 ± 10.11 nm in length and 26.57 ± 2.25 nm in diameter"
+        },
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "silver coating (Ag@NBPs nanorods) then Ag etched away with NH4OH and H2O2; purified NBPs redispersed in CTAB 0.05 M"
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "purified NBPs used as seeds with AgNO3 and ascorbic acid to grow spikes",
+      "uses_seed_from": "S2",
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 0.5,
+          "concentration_mM": 10,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "Firstly, 500 μl of HAuCl4 0.01-M solution was diluted in 4.25-ml deionized water (DI)."
+        },
+        {
+          "role": "solvent",
+          "name": "deionized water",
+          "volume_mL": 4.25,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "Firstly, 500 μl of HAuCl4 0.01-M solution was diluted in 4.25-ml deionized water (DI)."
+        },
+        {
+          "role": "stabilizer",
+          "name": "CTAB",
+          "volume_mL": 3,
+          "concentration_mM": 200,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "Next, 3-ml CTAB 0.2 M and 2-ml SB3-14 0.2 M were added into the solution above."
+        },
+        {
+          "role": "surfactant",
+          "name": "SB3-14",
+          "volume_mL": 2,
+          "concentration_mM": 200,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "Next, 3-ml CTAB 0.2 M and 2-ml SB3-14 0.2 M were added into the solution above."
+        },
+        {
+          "role": "seed",
+          "name": "purified NBPs (S2)",
+          "volume_mL": 1,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "Then, 1000 μl of purified NBPs solution was injected into the mixture."
+        },
+        {
+          "role": "shape_director",
+          "name": "AgNO3",
+          "volume_mL": null,
+          "concentration_mM": 10,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "various volumes of AgNO3 0.01 M and 250-μl AA 0.1-M solution were added into mixture"
+        },
+        {
+          "role": "reducer",
+          "name": "ascorbic acid",
+          "volume_mL": 0.25,
+          "concentration_mM": 100,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "various volumes of AgNO3 0.01 M and 250-μl AA 0.1-M solution were added into mixture"
+        }
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "other",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {
+          "value": 182.37,
+          "sd": 21.74,
+          "evidence": "SNBPs were 182.37 ± 21.74 nm in length with multi-branches protruding whole surface areas"
+        },
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "All three syntheses are gold nanobipyramid routes; the route list has no bipyramid option, so route is 'Other' and product shape is 'other' (text says 'nanobipyramidal particles' and 'multi-branches'). Bipyramid length/diameter are recorded in rod_length_nm/rod_width_nm as the closest fields. Both seed preparation and NBP growth are stated only as 'room temperature' / 'microwave assisted at room temperature' with no numeric temperature, and no reaction times are given, so temperature_C and time_min are null. NBPs show two SPR bands (555 nm and 852 nm; purified 550 nm and 849 nm) so the single-valued spr_nm is left null. SNBPs were made with 'various volumes' of AgNO3 0.01 M; the text reports a separate AgNO3 series (e.g. 25 μl giving a peak at 681 nm, up to 100 μl) but gives no size for those samples, so a single S3 entry is recorded. Silver is described as a core@shell coating on the NBPs that is subsequently etched away, recorded under S2 post_synthesis_modification."
+}

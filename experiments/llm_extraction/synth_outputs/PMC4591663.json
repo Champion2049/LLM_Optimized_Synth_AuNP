@@ -1,0 +1,35 @@
+{
+  "doi": "10.3390/toxins7093540",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "HAuCl4 with p-aminothiophenol in methanol reduced by NaBH4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 30, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.08, "mass_mg": 31.6,
+         "evidence": "31.6 mg (8 × 10−5 mol) of tetrachloroauric (III) acid trihydrate was dissolved in 30 mL of methanol"},
+        {"role": "stabilizer", "name": "p-aminothiophenol (PATP)", "volume_mL": 12, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.16, "mass_mg": null,
+         "evidence": "A solution of p-aminothiophenol (1.6 × 10−4 mol) in 12 mL of a methanol/water (v/v) mixture"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 2.2, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.8, "mass_mg": 30.4,
+         "evidence": "30.4 mg of NaBH4 (8 × 10−4 mol) dissolved in 2.2 mL of water was added dropwise"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 5, "sd": null, "evidence": "TEM observation presented in Figure 3, depicts a mean diameter of around 5 nm with a narrow size distribution."},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 535, "evidence": "show a small surface plasmon band centered around 535 nm"}
+      },
+      "post_synthesis_modification": "PATP functionalized; later electropolymerized into MIP film"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Several timed stages (10 min, 10 min, then 1 h in darkness) so time_min is null. AFM apparent diameter ~30 nm (tip curvature) excluded from tem_diameter_nm."
+}

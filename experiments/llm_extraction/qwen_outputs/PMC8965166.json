@@ -1,0 +1,213 @@
+{
+ "doi": "10.1016/j.bioactmat.2022.01.036",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "solvothermal synthesis of ZIF8",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "other",
+     "name": "2-methylimidazole",
+     "volume_mL": 150,
+     "concentration_mM": 250,
+     "concentration_pct_wv": null,
+     "amount_mmol": 37.5,
+     "mass_mg": null,
+     "evidence": "2-methylimidazole (37.50 mmol) and Zn(NO3)2·6H2O (7.50 mmol) were added to methanol (150 mL), respectively."
+    },
+    {
+     "role": "other",
+     "name": "Zn(NO3)2·6H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 7.5,
+     "mass_mg": null,
+     "evidence": "2-methylimidazole (37.50 mmol) and Zn(NO3)2·6H2O (7.50 mmol) were added to methanol (150 mL), respectively."
+    },
+    {
+     "role": "solvent",
+     "name": "methanol",
+     "volume_mL": 150,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2-methylimidazole (37.50 mmol) and Zn(NO3)2·6H2O (7.50 mmol) were added to methanol (150 mL), respectively."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The solutions were mixed and then stand at room temperature for 24 h."
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "The solutions were mixed and then stand at room temperature for 24 h."
+   },
+   "pH": null,
+   "product": {
+    "shape": "other",
+    "tem_diameter_nm": {
+     "value": 50,
+     "sd": null,
+     "evidence": "the diameters detected via TEM images (∼50 nm) due to the reduced hydrophobicity of ZIF8 induced by Au NPs and GOx."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "in situ reduction of HAuCl4 with NaBH4",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.75,
+     "concentration_mM": 20,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.015,
+     "mass_mg": null,
+     "evidence": "750 μL of chloroauric acid methanol solution (20 mM) was added into the above uniformly dispersed ZIF8 solution for another 20-min of ultrasonication."
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 3.75,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.375,
+     "mass_mg": null,
+     "evidence": "3.75 mL NaBH4 methanol solution (0.1 M) was added into the above mixture with vigorous stirring."
+    },
+    {
+     "role": "solvent",
+     "name": "methanol",
+     "volume_mL": 50,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 mg ZIF8 powder was dispersed in 50 mL methanol and then ultrasonic for 20 min."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "3.75 mL NaBH4 methanol solution (0.1 M) was added into the above mixture with vigorous stirring."
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "After 1 h, the resulting precipitate could be separated and obtained from the solution by centrifugation."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 4,
+     "sd": null,
+     "evidence": "Au NPs with diameters about 4 nm were homodispersed in ZIF8 NPs"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The characteristic absorption of UV-Vis spectrum at 520 nm of Au NPs and ZAG NPs illustrates the satisfactory integration of Au NPs within ZAG NPs further (Fig. 2d)."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "adsorption of GOx onto ZIF8/Au NPs",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "GOx",
+     "volume_mL": 20,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 20,
+     "evidence": "A total of 20 mg GOx in 20 mL ultra-pure water was then added into the above ZIF8/Au solution with mild stirring for another 2 h."
+    },
+    {
+     "role": "solvent",
+     "name": "ultra-pure water",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 mg of the obtained ZIF8/Au NPs was dispersed into 20 mL ultra-pure water under mild magnetic stirring."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "A total of 20 mg GOx in 20 mL ultra-pure water was then added into the above ZIF8/Au solution with mild stirring for another 2 h."
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "A total of 20 mg GOx in 20 mL ultra-pure water was then added into the above ZIF8/Au solution with mild stirring for another 2 h."
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": -24.87,
+     "evidence": "The zeta potential of ZAG NPs is about −24.87 ± 3.78 mV because of the coating of negative GOx whose equipotential point is 4.9"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "GOx coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "GOx",
+   "carrier_synthesis_id": "S3",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 48.52,
+   "particle_size_nm": null,
+   "surface_chemistry": null,
+   "evidence": "BCA protein and thermogravimetric test show that GOx exhibits a loading amount of 48.52% in ZAG NPs"
+  },
+  {
+   "drug": "Au NPs",
+   "carrier_synthesis_id": "S3",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 26.34,
+   "particle_size_nm": null,
+   "surface_chemistry": null,
+   "evidence": "Au NPs of 26.34% (Fig. S3)."
+  }
+ ],
+ "notes": "ZIF8 is a metal-organic framework (MOF), not a gold nanoparticle. The gold nanoparticles are Au NPs synthesized on ZIF8. The ZIF8/Au-GOx NPs are a composite of ZIF8, Au NPs, and GOx. The ZIF8/Au NPs are used as a carrier for GOx. The ZIF8/Au-GOx NPs are referred to as ZAG NPs. The ZIF8/Au NPs are synthesized via in situ reduction of HAuCl4 with NaBH4. The ZAG NPs are obtained by adsorption of GOx onto ZIF8/Au NPs. The ZIF8/Au NPs have a diameter of about 4 nm. The ZAG NPs have a zeta potential of about -24.87 mV. The GOx loading is 48.52% and Au NPs loading is 26.34% in ZAG NPs.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

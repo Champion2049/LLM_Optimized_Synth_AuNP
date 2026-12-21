@@ -1,0 +1,124 @@
+{
+ "doi": "10.3390/nano9111561",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of boiling HAuCl4 (Ojea-Jiménez variation)",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 2,
+     "concentration_mM": 343,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of a 343 mM trisodium citrate (Sigma-Aldrich, St. Louis, MO, USA) solution were added to 98 mL of Milli-Q water"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.0692,
+     "concentration_mM": 1445,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "After boiling, 69.2 µL of a 1.445 M HAuCl4 solution"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "After boiling, 69.2 µL of a 1.445 M HAuCl4 solution"
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "After 5 min, the heating was stopped, and the suspension was cooled down to room temperature."
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 519,
+     "evidence": "shows a localized surface plasmon resonance (LSPR) band centered at approximately 519 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "surfactant-free seed-mediated star growth with ascorbic acid and AgNO3 (Yuan method)",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.0155,
+     "concentration_mM": 1445,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A solution of 15.5 µL of HAuCl4 at 1.445 M was added to 7 mL of a 2 nM suspension of AuNPs (diameter of 12 nm)"
+    },
+    {
+     "role": "seed",
+     "name": "AuNP suspension",
+     "volume_mL": 7,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A solution of 15.5 µL of HAuCl4 at 1.445 M was added to 7 mL of a 2 nM suspension of AuNPs (diameter of 12 nm)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.45,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Then, 450 μL of a 100 mM ascorbic acid (Fluka Buchs, Switzerland) solution and 450 μL of a 4 mM silver nitrate"
+    },
+    {
+     "role": "shape_director",
+     "name": "silver nitrate",
+     "volume_mL": 0.45,
+     "concentration_mM": 4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Then, 450 μL of a 100 mM ascorbic acid (Fluka Buchs, Switzerland) solution and 450 μL of a 4 mM silver nitrate"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 0.5,
+    "evidence": "The resulting suspension was gently stirred for 30 s before centrifugation"
+   },
+   "pH": null,
+   "product": {
+    "shape": "star",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "functionalized with 4-mercaptobenzoic acid (MBA) Raman reporter, then anti-HRP antibody"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The 12 nm seed diameter is stated without method (determined via Haiss relation, UV-Vis), so no TEM size recorded. Nanostars tip-to-tip length ~70 nm by SEM (not a diameter field)."
+}

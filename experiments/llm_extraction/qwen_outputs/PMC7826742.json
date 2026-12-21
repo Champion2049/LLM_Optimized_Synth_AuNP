@@ -1,0 +1,217 @@
+{
+ "doi": "10.3390/nano11010146",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Five milliliters of a 1.0 mM aqueous solution of HAuCl4 was stirred and heated to boiling on a hot plate."
+    },
+    {
+     "role": "reducer",
+     "name": "Na3C6H5O7",
+     "volume_mL": 0.5,
+     "concentration_mM": 38800,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "500 μL of a 38.8 mM aqueous solution of Na3C6H5O7 was added."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated to boiling on a hot plate"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "boiled and stirred continuously for about 10 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12,
+     "sd": 2,
+     "evidence": "AuNSs (average particle size distribution of 12 ± 2 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 530,
+     "evidence": "the typical SPR absorption band for 12 nm isolated spherical gold NPs centered at 530 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth in CTAB",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4 solution (5 mL,1 mM) in 0.2 M cetyltrimethylammonium bromide (CTAB)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4 solution (1 mL, 1 mM) in 0.2 M cetyltrimethylammonium bromide (CTAB)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mM solution of NaBH4 was freshly prepared. We added 600 µL of the NaBH4 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.07,
+     "concentration_mM": 78800,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "ascorbic acid solution (70 µL, 78.8 mM)"
+    },
+    {
+     "role": "shape_director",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "in 0.2 M cetyltrimethylammonium bromide (CTAB)"
+    },
+    {
+     "role": "gold",
+     "name": "AgNO3",
+     "volume_mL": 0.1,
+     "concentration_mM": 8000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AgNO3 solution (100 µL, 8 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "the growth solution was mixed thoroughly at 30 °C for 7 days"
+   },
+   "time_min": {
+    "value": 10080,
+    "evidence": "the growth solution was mixed thoroughly at 30 °C for 7 days"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 13,
+     "sd": 1,
+     "evidence": "The AuNRs had an average diameter of 13 ± 1 nm"
+    },
+    "rod_length_nm": {
+     "value": 42,
+     "sd": 2,
+     "evidence": "length distribution of 42 ± 2 nm"
+    },
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 750,
+     "evidence": "two absorption bands centred at 530 nm and 750 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "in situ synthesis on APO fibrils",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 0.004,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.004 M solutions of HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.006,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "6 μL of reducing agent (NaBH4 0.01M) was added"
+    }
+   ],
+   "temperature_C": {
+    "value": 23,
+    "evidence": "incubation at room temperature (23 °C)"
+   },
+   "time_min": {
+    "value": 75,
+    "evidence": "15 min of incubation at room temperature (23 °C), and the solution incubated for 1 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5,
+     "sd": 2,
+     "evidence": "AuNPs formed were simultaneously assembled on both sides of the fibrils (average diameter: 5 ± 2 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 530,
+     "evidence": "absorption band attributed to the collective dipole oscillation at 530 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AuNSs and AuNRs syntheses are described in detail. The AuNPs on APO fibrils are also described as a separate synthesis. The maghemite NPs are not gold and are excluded. The AuNSs–protein and AuNRs–protein bioconjugates are not considered as separate syntheses but as product characterizations.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

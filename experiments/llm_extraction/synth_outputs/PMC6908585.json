@@ -1,0 +1,153 @@
+{
+ "doi": "10.1038/s41467-019-13422-9",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate plus NaBH4 reduction of HAuCl4 (4 nm Au NPs)",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 4,
+     "concentration_mM": 25.4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Four nanometers Au NPs were synthesised by adding 4 mL of 1 wt% HAuCl4 3H2O (25.4 mM) to 360 mL DI water, and then adding 8 mL of a 1 wt% solution of sodium citrate (38.2 mM)."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 8,
+     "concentration_mM": 38.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Four nanometers Au NPs were synthesised by adding 4 mL of 1 wt% HAuCl4 3H2O (25.4 mM) to 360 mL DI water, and then adding 8 mL of a 1 wt% solution of sodium citrate (38.2 mM)."
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 4,
+     "concentration_mM": 20,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "before quickly adding 4 mL of 20 mM sodium borohydride solution with vigorous stirring"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "coated with PGMA/PMAA polymers (80 mg per batch) by overnight stirring"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction at reflux (14 nm Au NPs)",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 20,
+     "concentration_mM": 38.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Twenty milliliters of a 1 wt% solution of sodium citrate (38.2 mM) were then added under vigorous stirring"
+    },
+    {
+     "role": "solvent",
+     "name": "DI water",
+     "volume_mL": 400,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "placing 400 mL of DI water in a 500 mL round-bottomed flask fitted with a condenser, and heating the solution to reflux"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "heating the solution to reflux"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "The solution was stirred for a further 20 min and was then cooled to room temperature."
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "coated with proteins (BSA, GP) or polymers (40 mg) by overnight stirring"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "PAH-stabilised gold from HAuCl4 at pH 9 (published protocol)",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 4,
+     "concentration_mM": 25.4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Four milliliters of HAuCl4 3H2O (25.4 mM) were dissolved in 380 mL of DI water"
+    },
+    {
+     "role": "stabilizer",
+     "name": "poly(allylamine hydrochloride) (PAH)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 100,
+     "evidence": "One hundred milligrams of PAH were then added"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": {
+    "value": 9,
+    "evidence": "the pH of the solution was adjusted to 9 using 100 mM Na2CO3 solution"
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Sizes 4 nm and 14 nm appear only as sample names ('Four nanometers Au NPs', '14 nm Au NPs'), so no TEM size recorded. S1 stirred 5 min before NaBH4 and 30 min after. S3: heated to reflux then stirred overnight at room temperature; no temperature value."
+}

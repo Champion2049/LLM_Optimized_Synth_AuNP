@@ -1,0 +1,136 @@
+{
+ "doi": "10.1186/s12951-020-00678-3",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "oleylamine/triisopropylsilane nanowire synthesis in hexane",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 22,
+     "evidence": "22 mg HAuCl4∙3H2O was mixed with 0.738 mL of oleylamine and 20 mL of hexane"
+    },
+    {
+     "role": "surfactant",
+     "name": "oleylamine",
+     "volume_mL": 0.738,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "22 mg HAuCl4∙3H2O was mixed with 0.738 mL of oleylamine and 20 mL of hexane"
+    },
+    {
+     "role": "solvent",
+     "name": "hexane",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "22 mg HAuCl4∙3H2O was mixed with 0.738 mL of oleylamine and 20 mL of hexane"
+    },
+    {
+     "role": "reducer",
+     "name": "triisopropylsilane",
+     "volume_mL": 1.03,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.03 mL of triisopropylsilane was then added"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 720,
+    "evidence": "The final solution was kept still at room temperature for 12 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "other",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": {
+     "value": 3.6,
+     "evidence": "as-synthesized GNWs had a diameter of ~ 3.6 nm and a length of 1–3 μm"
+    },
+    "hydrodynamic_nm": {
+     "value": 4,
+     "evidence": "hydrodynamic size of GNWs in hexane was ~ 4 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "phospholipid coating for PBS dispersion"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "oleylamine reduction of HAuCl4 at 80 C",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 231.8,
+     "evidence": "0.2318 g HAuCl4∙3H2O was mixed with 2 mL hexane and 10 mL oleylamine"
+    },
+    {
+     "role": "solvent",
+     "name": "hexane",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.2318 g HAuCl4∙3H2O was mixed with 2 mL hexane and 10 mL oleylamine"
+    },
+    {
+     "role": "surfactant",
+     "name": "oleylamine",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.2318 g HAuCl4∙3H2O was mixed with 2 mL hexane and 10 mL oleylamine"
+    }
+   ],
+   "temperature_C": {
+    "value": 80,
+    "evidence": "The solution was kept at 80 °C under vigorous stirring"
+   },
+   "time_min": {
+    "value": 300,
+    "evidence": "the solution kept still at 80 °C for 5 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Nanowire diameter put in rod_width (length 1-3 um range not a single value). GNS 14 nm diameter is for coated particles (Fig 2e, likely DLS), omitted."
+}

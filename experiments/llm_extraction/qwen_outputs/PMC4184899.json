@@ -1,0 +1,76 @@
+{
+ "doi": "10.1186/1556-276x-9-529",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of HAuCl4 with NaBH4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The solution of G5.NH2-mPEG and HAuCl4 (molar ratio between G5.NH2-mPEG and HAuCl4 is 1 to 300) was mixed for 30 min, followed by an addition of NaBH4 (four times molar excess of the Au salt) solution (V(H2O):V(CH3OH) = 1:1) under vigorous stirring for 2 h to obtain a wine red solution (denoted as [(Au0)300-G5.NH2-mPEG] DENPs)."
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "NaBH4 (four times molar excess of the Au salt) solution (V(H2O):V(CH3OH) = 1:1) under vigorous stirring for 2 h to obtain a wine red solution (denoted as [(Au0)300-G5.NH2-mPEG] DENPs)."
+    },
+    {
+     "role": "stabilizer",
+     "name": "G5.NH2-mPEG",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The solution of G5.NH2-mPEG and HAuCl4 (molar ratio between G5.NH2-mPEG and HAuCl4 is 1 to 300) was mixed for 30 min, followed by an addition of NaBH4 (four times molar excess of the Au salt) solution (V(H2O):V(CH3OH) = 1:1) under vigorous stirring for 2 h to obtain a wine red solution (denoted as [(Au0)300-G5.NH2-mPEG] DENPs)."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "under vigorous stirring for 2 h to obtain a wine red solution"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "under vigorous stirring for 2 h to obtain a wine red solution"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 3.2,
+     "sd": null,
+     "evidence": "TEM image demonstrated that the formed Au DENPs were relative uniform in morphology with a mean diameter of 3.2 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 515,
+     "evidence": "the PEGylated Au DENPs had a typical surface plasmon resonance (SPR) peak at around 515 nm"
+    }
+   },
+   "post_synthesis_modification": "PEGylation with mPEG-MAL"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis is based on a previously reported method [29], but the details provided in the text are sufficient to extract the synthesis parameters. The PEGylation step is considered a post-synthesis modification.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

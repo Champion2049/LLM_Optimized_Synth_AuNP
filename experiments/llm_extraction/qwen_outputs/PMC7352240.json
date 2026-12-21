@@ -1,0 +1,172 @@
+{
+ "doi": "10.3390/nano10061048",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth using CTAB and ascorbic acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.25,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "250 µL 0.01 M HAuCl4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 10.0,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10.0 mL 0.1 M CTAB solution"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "freshly prepared ice-cold NaBH4 (0.6 mL 0.01 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "kept at room temperature"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "stirred for 5 min and kept at room temperature for at least 2 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth using CTAB and ascorbic acid",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2.0,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2.0 mL 0.01 M HAuCl4"
+    },
+    {
+     "role": "gold",
+     "name": "AgNO3",
+     "volume_mL": 0.15,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "150 µL of 0.01 M AgNO3"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 40.0,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "40 mL 0.1 M CTAB solution"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.32,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.32 mL 0.1 M freshly prepared ascorbic acid"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": 0.8,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.8 mL 1M HCl"
+    },
+    {
+     "role": "seed",
+     "name": "Au NR seed solution",
+     "volume_mL": 0.096,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "96 µL seed solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 40,
+    "evidence": "24 h at 40 °C"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "left undisturbed for 24 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 14.6,
+     "sd": 2.5,
+     "evidence": "mean value of the gold nanorods’ short and long axis is 14.6 nm ± 2.5 nm"
+    },
+    "rod_length_nm": {
+     "value": 42.9,
+     "sd": 7.1,
+     "evidence": "mean value of the gold nanorods’ short and long axis is 42.9 nm ± 7.1 nm"
+    },
+    "rod_width_nm": {
+     "value": 14.6,
+     "sd": 2.5,
+     "evidence": "mean value of the gold nanorods’ short and long axis is 14.6 nm ± 2.5 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 662,
+     "evidence": "local and global maximum at ~520 nm and 662 nm corresponds to the transversal and longitudinal resonance of the nanorod"
+    }
+   },
+   "post_synthesis_modification": "Tween 20 and mPEG-SH displaced CTAB on the surface of Au NRs and 5’-thiol-modified-DNA can be attached to it in a 100 mM solution of sodium-citrate"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The seed solution (S1) is used in the growth step (S2). The final Au NRs are characterized by TEM with a mean short axis of 14.6 nm and a mean long axis of 42.9 nm. The SPR is reported at 662 nm. Post-synthesis modification includes displacement of CTAB with Tween 20 and mPEG-SH, followed by DNA attachment.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

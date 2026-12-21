@@ -1,0 +1,21 @@
+{
+  "doi": "10.1016/j.mtbio.2024.100982",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other", "route_reason": "ascorbic acid reduction of HAuCl4 in the presence of Triton X-100", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "chloroauric acid", "volume_mL": null, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "chloroauric acid (5 × 10−4 M) is mixed with Triton X-100 (1 × 10−2 M) in 40 mL deionized water"},
+        {"role": "surfactant", "name": "Triton X-100", "volume_mL": null, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Triton X-100 (1 × 10−2 M) in 40 mL deionized water, then reduced using l-ascorbic acid (3 × 10−2 M)"},
+        {"role": "reducer", "name": "L-ascorbic acid", "volume_mL": null, "concentration_mM": 30, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "then reduced using l-ascorbic acid (3 × 10−2 M)"}
+      ],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": null,
+        "tem_diameter_nm": {"value": 15, "sd": null, "evidence": "the size of most AuNPs is approximately 15 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 520, "evidence": "AuNPs with a peak absorbance at approximately 520 nm"}},
+      "post_synthesis_modification": "mixed with metronidazole and dopamine to coat PEEK"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Reaction volume of 40 mL water given but reagent volumes not stated. Size range 10-30 nm. Metronidazole loading value not given in excerpt."
+}

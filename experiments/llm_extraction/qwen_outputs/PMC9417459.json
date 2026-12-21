@@ -1,0 +1,208 @@
+{
+ "doi": "10.1039/d2na00096b",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction with NaBH4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 20,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 mL of HAuCl4 aqueous dispersion (1 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 1.2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 0.36,
+     "evidence": "1.2 mL of aqueous NaBH4 (3 mg/10 mL)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PEG-COOH",
+     "volume_mL": 0.25,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "250 μL of a stabilizing agent dicarboxylic PEG (PEG-COOH)"
+    },
+    {
+     "role": "other",
+     "name": "BIOT-NFL-peptide",
+     "volume_mL": 0.08,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.0,
+     "amount_mmol": null,
+     "mass_mg": 0.08,
+     "evidence": "NFL-peptide solution (0.08 mL, 1 mg mL−1 in water/10% ethanol)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The experiments were carried out at room temperature if not specified otherwise."
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "stirred vigorously for 10 minutes"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 19,
+     "sd": null,
+     "evidence": "The TEM images of BIOT-NFL-PEG-AuNPs display polydisperse nanoparticles with an average size of 19 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 91,
+     "evidence": "The hydrodynamic diameter measured by the DLS technique is about 91 ± 2 nm"
+    },
+    "zeta_mV": {
+     "value": 24.7,
+     "evidence": "confirmed by dynamic light scattering (DLS) and zeta potential analyses (Table 1)"
+    },
+    "spr_nm": {
+     "value": 525,
+     "evidence": "The absorption spectra of BIOT-NFL-PEG-AuNPs were characterized by a prominent surface plasmon band at 525 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction with NaBH4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 20,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 mL of HAuCl4 aqueous dispersion (1 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 1.2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 0.72,
+     "evidence": "1.2 mL at 6 mg/10 mL of NaBH4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PEG-COOH",
+     "volume_mL": 0.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "500 μL of a stabilizing agent dicarboxylic PEG (PEG-COOH)"
+    },
+    {
+     "role": "other",
+     "name": "BIOT-VIM-peptide",
+     "volume_mL": 0.07,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.07,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "VIM-peptide solution (0.07 mg mL−1, in water/10% ethanol)"
+    },
+    {
+     "role": "other",
+     "name": "BIOT-TAT-peptide",
+     "volume_mL": 0.07,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.07,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "TAT-peptide solution (0.07 mg mL−1 in water/10% ethanol)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The experiments were carried out at room temperature if not specified otherwise."
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "stirred vigorously for 10 minutes"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 91,
+     "evidence": "The hydrodynamic diameter measured by the DLS technique is about 91 ± 2 nm"
+    },
+    "zeta_mV": {
+     "value": -15.3,
+     "evidence": "confirmed by dynamic light scattering (DLS) and zeta potential analyses (Table 1)"
+    },
+    "spr_nm": {
+     "value": 546,
+     "evidence": "The absorption spectra of BIOT-VIM-PEG-AuNPs were characterized by a small red shift at 312 nm and a surface plasmon band at 546 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S3",
+   "source": "cited",
+   "route": "Other",
+   "route_reason": "cited",
+   "uses_seed_from": null,
+   "reagents": [],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "BIOT-NFL-peptide",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_efficiency_pct",
+   "definition_given": "C1 is the initial drug content, and C2 is the amount of the free peptide in the filtrate after separation of the nanoparticles",
+   "value": 85.0,
+   "particle_size_nm": 19,
+   "surface_chemistry": "PEG-thiol, then BIOT-NFL-peptide via coordination",
+   "evidence": "The loading efficiency was calculated as follows under specific experimental conditions20–22 (eqn (1)):1where C1 is the initial drug content, and C2 is the amount of the free peptide in the filtrate after separation of the nanoparticles."
+  }
+ ],
+ "notes": "The paper describes two distinct syntheses (S1 and S2) for BIOT-NFL-PEG-AuNPs and BIOT-VIM-PEG-AuNPs, respectively. The third synthesis (S3) is cited. The drug loading is reported for S1 only. The route is classified as 'Citrate-NaBH4' due to the use of NaBH4 as the reducing agent. The zeta potential for S2 is assumed to be negative based on the description of a 'double layer of pegylated chains' and 'negative charge'.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

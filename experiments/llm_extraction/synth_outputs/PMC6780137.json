@@ -1,0 +1,38 @@
+{"doi":"10.3390/nano9091202","syntheses":[
+{"id":"S1","source":"described","route":"Other","route_reason":"THPC reduction giving ~2 nm gold nanoseeds","uses_seed_from":null,
+"reagents":[
+{"role":"reducer","name":"THPC","volume_mL":1,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"1 mL THPC diluted solution (1.2 mL 80% aqueous solution diluted to 100 mL with water) was added to a 47 mL aqueous solution containing 3 mL NaOH (0.1 M)"},
+{"role":"pH","name":"NaOH","volume_mL":3,"concentration_mM":100,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"a 47 mL aqueous solution containing 3 mL NaOH (0.1 M) and stirred for 2 min"},
+{"role":"gold","name":"HAuCl4","volume_mL":0.5,"concentration_mM":100,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"Then 0.5 mL HAuCl4 (100 mM) was added into the mixed solution under vigorous stirring"}],
+"temperature_C":null,"time_min":null,"pH":null,
+"product":{"shape":null,"tem_diameter_nm":{"value":2,"sd":null,"evidence":"The size of the gold nanoseeds in AuNC (Figure 2a) were estimated to be around 2 nm in diameter"},"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":"seeds attached by electrostatic force onto amino-modified spiky silica (V-SiO2) to form AuNCs"},
+{"id":"S2","source":"described","route":"Seed-Mediated (spheres)","route_reason":"hydroxylamine reduction of HAuCl4 onto seeds on silica core, forming raspberry-like AuNRbs","uses_seed_from":"S1",
+"reagents":[
+{"role":"seed","name":"AuNC solution","volume_mL":0.2,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"200 μL AuNC solution was added into a growth solution containing 10 mg K2CO3, a pre-setting amount of HAuCl4 and 40 mL deionized water"},
+{"role":"gold","name":"HAuCl4","volume_mL":null,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"AuNRbs at different growth stages were synthesized by controlling the amount of HAuCl4 in the growth solution (from 0.025 mM to 0.225 mM)"},
+{"role":"reducer","name":"hydroxylamine hydrochloride","volume_mL":0.01,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"10 μL hydroxylamine hydrochloride (250 mg/mL) was injected into the mixture as the reducing agent"}],
+"temperature_C":null,"time_min":null,"pH":null,
+"product":{"shape":"other","tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":null},
+{"id":"S3","source":"described","route":"Turkevich","route_reason":"citrate reduction of boiling HAuCl4 (first step of AuNP-20)","uses_seed_from":null,
+"reagents":[
+{"role":"gold","name":"HAuCl4","volume_mL":50,"concentration_mM":0.25,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"50 mL HAuCl4 solution (0.25 mM) was heated to boiling and then 1.5 mL of 34 mM sodium citrate solution was rapidly injected"},
+{"role":"reducer","name":"sodium citrate","volume_mL":1.5,"concentration_mM":34,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"50 mL HAuCl4 solution (0.25 mM) was heated to boiling and then 1.5 mL of 34 mM sodium citrate solution was rapidly injected"}],
+"temperature_C":{"value":null,"boiling_or_reflux":true,"evidence":"50 mL HAuCl4 solution (0.25 mM) was heated to boiling"},
+"time_min":{"value":10,"evidence":"injected into the boiling solution and kept boiling for 10 min"},
+"pH":null,
+"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":null},
+{"id":"S4","source":"described","route":"Seed-Mediated (spheres)","route_reason":"added HAuCl4 and citrate to extracted seed solution at 80 °C (AuNP-20)","uses_seed_from":"S3",
+"reagents":[
+{"role":"seed","name":"extracted S3 reaction mixture","volume_mL":20,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"After the solution was cooled down to 80 °C, 20 mL reaction mixture was extracted."},
+{"role":"gold","name":"HAuCl4","volume_mL":0.2,"concentration_mM":0.25,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"0.2 mL of 0.25 mM HAuCl4 solution and 2.8 mL of 34 mM sodium citrate solution were added subsequently into the extracted solution"},
+{"role":"reducer","name":"sodium citrate","volume_mL":2.8,"concentration_mM":34,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"0.2 mL of 0.25 mM HAuCl4 solution and 2.8 mL of 34 mM sodium citrate solution were added subsequently into the extracted solution"}],
+"temperature_C":{"value":80,"evidence":"The system was kept stirring at 80 °C for 10 min and the citrate-stabilized AuNP-20 was obtained."},
+"time_min":{"value":10,"evidence":"The system was kept stirring at 80 °C for 10 min and the citrate-stabilized AuNP-20 was obtained."},
+"pH":null,
+"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":null}],
+"drug_loading":[],
+"notes":"S2: HAuCl4 concentration varied 0.025-0.225 mM across growth stages (AuNRb-8 to AuNRb-22); the mapping of concentration to each sample is not given, so a single entry was made and sizes (8.3 to 22 nm) not recorded. S4 water (17 mL) also added. AuNP-20 size '~20 nm' given only as its name, so no size recorded. Stirring times for AuNC formation 4 h."}

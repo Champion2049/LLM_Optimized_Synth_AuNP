@@ -1,0 +1,26 @@
+{"doi":"10.1039/d4nr01901f","syntheses":[
+{"id":"S1","source":"described","route":"Turkevich","route_reason":"refluxing citrate/citric acid/EDTA with HAuCl4 injection","uses_seed_from":null,
+"reagents":[
+{"role":"reducer","name":"trisodium citrate","volume_mL":null,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":0.21,"mass_mg":60.3,"evidence":"A solution of trisodium citrate (60.3 mg, 0.21 mmol), citric acid (13.6 mg, 0.07 mmol)"},
+{"role":"gold","name":"HAuCl4","volume_mL":25,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":0.022,"mass_mg":8.5,"evidence":"hydrogen tetrachloroaurate (HAuCl4) (8.5 mg, 0.022 mmol) in deionised water (25 mL)"}],
+"temperature_C":{"value":null,"boiling_or_reflux":true,"evidence":"was stirred vigorously and brought to reflux"},"time_min":{"value":30,"evidence":"After a 30-minute reflux, the heat was turned off"},"pH":null,
+"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":{"value":14,"sd":3,"evidence":"Diameter/nm: 14 ± 3 (DLS number distribution)"},"zeta_mV":{"value":-35,"evidence":"ζ-potential/mV = −35 ± 4"},"spr_nm":{"value":517,"evidence":"λmax (H2O) 517 nm (SPR)"}},
+"post_synthesis_modification":null},
+{"id":"S2","source":"described","route":"Turkevich","route_reason":"refluxing citrate/citric acid/EDTA in D2O with HAuCl4 injection (AuNP13)","uses_seed_from":null,
+"reagents":[
+{"role":"reducer","name":"trisodium citrate dihydrate","volume_mL":null,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":0.11,"mass_mg":30.3,"evidence":"A solution of trisodium citrate dihydrate (30.3 mg, 0.11 mmol)"},
+{"role":"gold","name":"HAuCl4.3H2O","volume_mL":12.5,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":0.010,"mass_mg":4.3,"evidence":"(HAuCl4.3H2O) (4.3 mg, 0.010 mmol) in 12.5 mL of D2O"}],
+"temperature_C":{"value":null,"boiling_or_reflux":true,"evidence":"brought to reflux under a nitrogen atmosphere"},"time_min":null,"pH":null,
+"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":{"value":13,"sd":3,"evidence":"Diameter 13 ± 3 nm (DLS number distribution)"},"zeta_mV":{"value":-33,"evidence":"ζ-potential/mV = −33 ± 8"},"spr_nm":{"value":517,"evidence":"λmax(D2O): 517 nm (SPR)"}},
+"post_synthesis_modification":"Zonyl FSA coating, then OsPhenSS loading"},
+{"id":"S3","source":"described","route":"Seed-Mediated (spheres)","route_reason":"AuNP13 seeds grown with HAuCl4 and ascorbic acid/citrate (AuNP25)","uses_seed_from":"S2",
+"reagents":[
+{"role":"seed","name":"AuNP13","volume_mL":36,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"AuNP13 (36 mL, 2 nM) were diluted to 40 mL"},
+{"role":"gold","name":"HAuCl4·3H2O","volume_mL":40,"concentration_mM":1,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"diluted to 1 mM, 3 mM and 0.75 mM in MILLI-Q® water to 40 mL for HAuCl4·3H2O, ascorbic acid and trisodium citrate dihydrate respectively"},
+{"role":"reducer","name":"ascorbic acid","volume_mL":40,"concentration_mM":3,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"diluted to 1 mM, 3 mM and 0.75 mM in MILLI-Q® water to 40 mL for HAuCl4·3H2O, ascorbic acid and trisodium citrate dihydrate respectively"},
+{"role":"stabilizer","name":"trisodium citrate dihydrate","volume_mL":40,"concentration_mM":0.75,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"diluted to 1 mM, 3 mM and 0.75 mM in MILLI-Q® water to 40 mL for HAuCl4·3H2O, ascorbic acid and trisodium citrate dihydrate respectively"}],
+"temperature_C":{"value":null,"boiling_or_reflux":true,"evidence":"The resultant solution was heated to reflux for 30 min"},"time_min":{"value":30,"evidence":"The resultant solution was heated to reflux for 30 min"},"pH":null,
+"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":{"value":21,"sd":5,"evidence":"Diameter/nm = 21 ± 5 (DLS number distribution)"},"zeta_mV":{"value":-34,"evidence":"ζ-potential/mV = −34 ± 4"},"spr_nm":null},
+"post_synthesis_modification":"Zonyl FSA coating, then OsPhenSS loading"}],
+"drug_loading":[],
+"notes":"S1 is the H2O-based preparation (first); S2 is the D2O preparation named AuNP13; S3 is called AuNP25. Additions were dropwise over 10 min in S3. TEM sizes are cut off in the excerpt. Os complex synthesis ignored."}

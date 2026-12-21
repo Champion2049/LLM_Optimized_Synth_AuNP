@@ -1,0 +1,180 @@
+{
+ "doi": "10.7150/thno.75816",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of HAuCl4 under boiling",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 50,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 mL of 1 mM Au(III) chloride trihydrate (HAuCl4·3H2O, Au3+; Sigma-Aldrich) solution to boil"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.0,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of sodium citrate (1% w/v) (Alfa Aesar) was added under vigorous stirring"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "After bringing 50 mL of 1 mM Au(III) chloride trihydrate (HAuCl4·3H2O, Au3+; Sigma-Aldrich) solution to boil"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "the mixture was kept boiling for 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13,
+     "sd": null,
+     "evidence": "AuNPs of ~13 nm in diameter"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed-mediated growth using citrate as stabilizer",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "Au3+",
+     "volume_mL": 0.2,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.2 mL of 25 mM Au3+ solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 30,
+     "concentration_mM": 2.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "30 mL of 2.2 mM sodium citrate was boiled to reflux"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "the reaction mixture was boiled for 15 min"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "the addition of 0.2 mL of 25 mM Au3+ solution was repeated three times every 30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 40,
+     "sd": null,
+     "evidence": "AuNPs of ~40 nm in diameter"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 40,
+     "evidence": "AuNPs of ~40 nm in hydrodynamic diameter"
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "magnetic core (FeNP) with Au shell",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 200,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 μL of 10 mM HAuCl4 into 5 mL of 0.1 M cetyltrimethylammonium bromide (CTAB; Tokyo Chemical Industry Co., Ltd.) aqueous solution"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 32,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "32 μL of 100 mM ascorbic acid (AA; Sigma-Aldrich) was added to reduce HAuCl4 to HAuCl2"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 0.1 M cetyltrimethylammonium bromide (CTAB; Tokyo Chemical Industry Co., Ltd.) aqueous solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 60,
+    "evidence": "heated at 60 °C for 3 h"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "incubation for 2 h to allow complete growth of Fe@Au40 NPs"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 40,
+     "sd": null,
+     "evidence": "Fe@Au40 NPs are ~40 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 40,
+     "evidence": "Fe@Au40 NPs are ~40 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "magnetic core (FeNP) with Au shell"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Au13NPs and Au40NPs are used for functionalization with DNA strands. Fe@Au40 NPs are used for magnetic separation. The Au13NPs and Au40NPs are characterized by TEM, UV-vis, and DLS. The Fe@Au40 NPs are synthesized by coating superparamagnetic iron oxide NPs with Au.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

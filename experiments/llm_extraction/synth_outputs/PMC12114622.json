@@ -1,0 +1,33 @@
+{
+  "doi": "10.3390/pharmaceutics17050633",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "chitosan/acrylic acid acts as reductant and stabilizer for HAuCl4 injected at 70 C",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "stabilizer", "name": "chitosan", "volume_mL": 20, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 600,
+         "evidence": "A solution was made by dissolving 0.60 g of CS in 0.3 mL of acrylic acid (1.048–1.050 g/mL) and 20 mL of deionized water"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "the solution was heated to 70 °C, followed by the injection of 1% (w/v) HAuCl4 (1 mL)"}
+      ],
+      "temperature_C": {"value": 70, "evidence": "the solution was heated to 70 °C, followed by the injection of 1% (w/v) HAuCl4 (1 mL)"},
+      "time_min": {"value": 10, "evidence": "After continuous stirring for 10 min with heating, the color of the hydrogel changed to a wine red"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 89.31, "sd": null, "evidence": "exhibited a smooth spherical morphology characterized by a consistent size and shape distribution, with a diameter of approximately 89.31 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 530, "evidence": "The SPR of the AuNPs showed a singular narrow peak at 530 nm"}
+      },
+      "post_synthesis_modification": "embedded in chitosan-acrylic acid hydrogel (CS-Au), later loaded with 5-fluorouracil"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "5-FU encapsulation efficiency is mentioned (with a definition equation) but no numeric value appears in the supplied text, so no drug_loading entry. TEM range 10-200 nm also stated for NPs in hydrogel. 89.31 nm refers to the CS-Au hydrogel particles in TEM."
+}

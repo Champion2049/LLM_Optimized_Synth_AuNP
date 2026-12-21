@@ -1,0 +1,178 @@
+{
+ "doi": "10.1021/acsomega.3c09664",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "Sodium citrate is used as both a reducing and stabilizing agent.",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 125,
+     "concentration_mM": 0.254,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a solution of 125 mL HAuCl4·3H2O (0.254 mM) was added to a 250 mL round-bottom flask"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 12.5,
+     "concentration_mM": 40,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "12.5 mL of a 40 mM sodium citrate solution was immediately added to the gold solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated to boiling temperature"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "After boiling, 12.5 mL of a 40 mM sodium citrate solution was immediately added to the gold solution."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10,
+     "sd": null,
+     "evidence": "AuNPs with diameters 10, 20, and 30 nm were synthesized according to Grabar et al."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 519,
+     "evidence": "λSPR are 519, 522, and 525 nm for the sizes of 10, 20, and 30 nm, respectively."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "Sodium citrate is used as both a reducing and stabilizing agent.",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.01 g of HAuCl4·3H2O was dissolved in 100 mL of distilled water to create a 0.01% (w/v) gold solution"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a 1% (w/v) solution of sodium citrate was added. Then, 2 mL of sodium citrate solution was added to the mixture"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated until boiling"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "Then, 2 mL of sodium citrate solution was added to the mixture, stirred vigorously, and heated until boiling."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": null,
+     "evidence": "AuNPs with diameters 10, 20, and 30 nm were synthesized according to Grabar et al."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 522,
+     "evidence": "λSPR are 519, 522, and 525 nm for the sizes of 10, 20, and 30 nm, respectively."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "20 nm AuNPs are used as seeds for the synthesis of 30 nm AuNPs.",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "30 mL of 20 nm AuNPs from the previous step were added to 100 mL of HAuCl4·3H2O solution with a concentration of 0.01% (w/v)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 1% (w/v) sodium citrate solution was added to the flask"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 30,
+     "sd": null,
+     "evidence": "AuNPs with diameters 10, 20, and 30 nm were synthesized according to Grabar et al."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 525,
+     "evidence": "λSPR are 519, 522, and 525 nm for the sizes of 10, 20, and 30 nm, respectively."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "insulin",
+   "carrier_synthesis_id": "S3",
+   "metric": "partitioning_coefficient",
+   "definition_given": null,
+   "value": 192.96,
+   "particle_size_nm": 30,
+   "surface_chemistry": "Citrate-stabilized AuNPs with insulin conjugated via unknown mechanism",
+   "evidence": "The highest partitioning coefficient value was achieved for a system with a pH of 8, 21% PEG 4000, 5% dextran 100,000, AuNPs/insulin 100 (IU/mL), and 30 nm AuNPs, resulting in a partition coefficient of 192.96."
+  }
+ ],
+ "notes": "The paper describes the synthesis of AuNPs of different sizes (10, 20, and 30 nm) using a modified method from Grabar et al. The 30 nm AuNPs are synthesized using 20 nm AuNPs as seeds. The drug loading is reported as a partition coefficient, which is a custom metric defined in the paper. The surface chemistry of the AuNPs is citrate-stabilized, and insulin is conjugated to the AuNPs, but the exact conjugation mechanism is not specified.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

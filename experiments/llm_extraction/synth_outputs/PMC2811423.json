@@ -1,0 +1,18 @@
+{"doi":"10.1021/nn8006465","syntheses":[
+{"id":"S1","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB/NaBH4 spherical seed particles for nanorod growth","uses_seed_from":null,
+"reagents":[
+{"role":"surfactant","name":"CTAB","volume_mL":7.5,"concentration_mM":100,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"to a mixture of 7.5 mL of 0.1 M CTAB in water and 0.250 mL of 0.01 M HAuCl4"},
+{"role":"gold","name":"HAuCl4","volume_mL":0.25,"concentration_mM":10,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"to a mixture of 7.5 mL of 0.1 M CTAB in water and 0.250 mL of 0.01 M HAuCl4"},
+{"role":"reducer","name":"NaBH4","volume_mL":0.6,"concentration_mM":10,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"0.6 mL of chilled 0.01 M NaBH4"}],
+"temperature_C":null,"time_min":null,"pH":null,
+"product":{"shape":"sphere","tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},"post_synthesis_modification":null},
+{"id":"S2","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"silver nitrate and ascorbic acid growth in CTAB from seeds","uses_seed_from":"S1",
+"reagents":[
+{"role":"surfactant","name":"CTAB","volume_mL":95,"concentration_mM":100,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"To 95 mL of 0.1 M CTAB in water were added 0.6 mL of silver nitrate and 0.64 mL of 0.1 M ascorbic acid"},
+{"role":"shape_director","name":"AgNO3","volume_mL":0.6,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"To 95 mL of 0.1 M CTAB in water were added 0.6 mL of silver nitrate and 0.64 mL of 0.1 M ascorbic acid"},
+{"role":"reducer","name":"ascorbic acid","volume_mL":0.64,"concentration_mM":100,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"To 95 mL of 0.1 M CTAB in water were added 0.6 mL of silver nitrate and 0.64 mL of 0.1 M ascorbic acid"},
+{"role":"seed","name":"gold seed particles","volume_mL":0.06,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"Sixty microliters of gold seed particles was added"}],
+"temperature_C":{"value":29,"evidence":"Gold nanorods were synthesized in a water bath at 29 °C as follows"},"time_min":null,"pH":null,
+"product":{"shape":"rod","tem_diameter_nm":null,"rod_length_nm":{"value":63.3,"sd":8.2,"evidence":"shown by TEM to have a length of 63.3 ± 8.2 nm and a diameter of 24.9 ± 4.9 nm (n = 319)"},"rod_width_nm":{"value":24.9,"sd":4.9,"evidence":"shown by TEM to have a length of 63.3 ± 8.2 nm and a diameter of 24.9 ± 4.9 nm (n = 319)"},"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":"CTAB removal by centrifugation, then biotin functionalization"}],
+"drug_loading":[],"notes":"AgNO3 concentration not given. Growth left overnight (not converted). TEM size is of the biotin-functionalized rods used in the streptavidin experiments."}

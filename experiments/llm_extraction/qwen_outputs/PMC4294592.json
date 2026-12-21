@@ -1,0 +1,197 @@
+{
+ "doi": "10.1021/co500072c",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom solvent screen with pMBA and NaBH4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "Au",
+     "volume_mL": null,
+     "concentration_mM": 2.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "initial [Au] = 2 mM"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 1.0,
+     "mass_mg": null,
+     "evidence": "1 equiv of NaBH4 with respect to Au"
+    },
+    {
+     "role": "stabilizer",
+     "name": "pMBA",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 6.8,
+     "mass_mg": null,
+     "evidence": "1:3.4 Au/pMBA ratio"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "reactions were allowed to proceed for 17 h at 30 °C"
+   },
+   "time_min": {
+    "value": 1020,
+    "evidence": "reactions were allowed to proceed for 17 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 1.84,
+     "sd": 0.3,
+     "evidence": "40% THF condition corresponding to 1.84 nm ±0.30 nm nanoparticles"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom solvent screen with Tm and NaBH4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "Au",
+     "volume_mL": null,
+     "concentration_mM": 2.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "[Au] = 2 mM"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 3.0,
+     "mass_mg": null,
+     "evidence": "1.5 equiv of NaBH4 with respect to Au"
+    },
+    {
+     "role": "stabilizer",
+     "name": "Tm",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 6.0,
+     "mass_mg": null,
+     "evidence": "1:3 Au/Tm ratio"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "reactions were allowed to proceed for 17 h at 30 °C"
+   },
+   "time_min": {
+    "value": 1020,
+    "evidence": "reactions were allowed to proceed for 17 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 1.96,
+     "sd": 0.29,
+     "evidence": "60% nBuOH condition corresponding to 1.96 ± 0.29 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom solvent screen with GSH and NaBH4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "Au",
+     "volume_mL": null,
+     "concentration_mM": 2.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "[Au] = 2 mM"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 6.0,
+     "mass_mg": null,
+     "evidence": "3 equiv of BH4– with respect to Au"
+    },
+    {
+     "role": "stabilizer",
+     "name": "GSH",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 6.0,
+     "mass_mg": null,
+     "evidence": "1:3 Au/GSH"
+    }
+   ],
+   "temperature_C": {
+    "value": 4,
+    "evidence": "reactions were allowed to proceed for 2 h and 15 min at 4 °C"
+   },
+   "time_min": {
+    "value": 135,
+    "evidence": "reactions were allowed to proceed for 2 h and 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 1.11,
+     "sd": null,
+     "evidence": "Stokes–Einstein radius of 1.11 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 2.44,
+     "evidence": "total hydrodynamic diameter of 2.44 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes multiple solvent screens for gold nanocluster synthesis using different ligands (pMBA, Tm, GSH). Each screen is considered a separate synthesis. The sizes reported are based on TEM and hydrodynamic measurements. The GSH synthesis includes a Stokes–Einstein radius and estimated molecular formula. The pMBA and Tm syntheses include TEM diameters and dispersity. The paper does not describe drug loading or commercial sources.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

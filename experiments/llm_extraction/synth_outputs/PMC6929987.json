@@ -1,0 +1,147 @@
+{
+ "doi": "10.7150/thno.38684",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB NaBH4 seed",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The seed solution was prepared using CTAB (0.2 M, 5 mL) and HAuCl4 (0.1 M, 25 µL) solutions"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.025,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The seed solution was prepared using CTAB (0.2 M, 5 mL) and HAuCl4 (0.1 M, 25 µL) solutions"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "reduced to Au seeds by adding NaBH4 (0.01 M, 0.6 mL) in an ultrasonic environment"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB, sodium salicylate, AgNO3, ascorbic acid growth from seed",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 125,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The growth solution was prepared from the CTAB solution (0.2 M, 125 mL) with sodium salicylate (0.8 g) at 55 °C and mixed with the AgNO3 (4 mM, 6 mL) and HAuCl4 (1 mM, 250 mL) solutions at 30 °C for 15 min."
+    },
+    {
+     "role": "surfactant",
+     "name": "sodium salicylate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 800,
+     "evidence": "The growth solution was prepared from the CTAB solution (0.2 M, 125 mL) with sodium salicylate (0.8 g) at 55 °C and mixed with the AgNO3 (4 mM, 6 mL) and HAuCl4 (1 mM, 250 mL) solutions at 30 °C for 15 min."
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 6,
+     "concentration_mM": 4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The growth solution was prepared from the CTAB solution (0.2 M, 125 mL) with sodium salicylate (0.8 g) at 55 °C and mixed with the AgNO3 (4 mM, 6 mL) and HAuCl4 (1 mM, 250 mL) solutions at 30 °C for 15 min."
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 250,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The growth solution was prepared from the CTAB solution (0.2 M, 125 mL) with sodium salicylate (0.8 g) at 55 °C and mixed with the AgNO3 (4 mM, 6 mL) and HAuCl4 (1 mM, 250 mL) solutions at 30 °C for 15 min."
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 1,
+     "concentration_mM": 64,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the ascorbic acid solution (0.064 M, 1 mL) was added without disturbance"
+    },
+    {
+     "role": "seed",
+     "name": "seed solution",
+     "volume_mL": 0.8,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "After the addition of the seed solution (0.8 mL) into the growth solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "the solution was incubated at 30 °C overnight"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 28.3,
+     "evidence": "The results of zeta potential indicated that the surface charge of AuNR was about 28.3 mV."
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "mesoporous silica coating (TEOS) loaded with MC540, then conjugation with UCNP and nanobubble embedding"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Rods incubated overnight (no number). Aspect ratio 2.7 and silica thickness 9 nm from TEM, but no rod length or width given. UCNP and nanobubble syntheses are not gold. MC540 is a photosensitizer; no loading value is given."
+}

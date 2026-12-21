@@ -1,0 +1,29 @@
+{
+  "doi": "10.3390/foods14162806",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich",
+      "route_reason": "trisodium citrate reduction of chloroauric acid with heating",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "chloroauric acid", "volume_mL": 0.2, "concentration_mM": null, "concentration_pct_wv": 5, "amount_mmol": null, "mass_mg": null, "evidence": "0.2 mL of 5% chloroauric acid solution and 100 mL of ultrapure water"},
+        {"role": "solvent", "name": "ultrapure water", "volume_mL": 100, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.2 mL of 5% chloroauric acid solution and 100 mL of ultrapure water"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 0.85, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "0.85 mL of 1% trisodium citrate solution was added"}
+      ],
+      "temperature_C": {"value": 60, "evidence": "heated to 60 °C"},
+      "time_min": {"value": 10, "evidence": "the mixture solution was heated for 10 min to obtain the AuNP solution"},
+      "pH": null,
+      "product": {
+        "shape": "other",
+        "tem_diameter_nm": {"value": 40, "evidence": "the AuNP solution was ellipsoidal with a uniform size of about 40 nm"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 45, "evidence": "the hydration size of AuNPs was about 45 nm"},
+        "zeta_mV": null,
+        "spr_nm": {"value": 529, "evidence": "the maximum absorbent peak of AuNPs was 529 nm"}
+      },
+      "post_synthesis_modification": "Conjugated with FPT antibody and blocked with 10% BSA (AuNPs-Ab immunoprobe)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Shape given as ellipsoidal in the text. Carbon nanoparticles (CNPs) are not gold and were ignored. Heating at 60 C is the stated start temperature; the 10 min heating temperature is not restated."
+}

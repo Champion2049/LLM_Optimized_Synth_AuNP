@@ -1,0 +1,69 @@
+{
+ "doi": "10.1021/acs.molpharmaceut.5c00598",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "The synthesis was performed using the Turkevich method with modifications.",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.7,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "700 μL of 10 mM of hydrogen tetrachloroaurate (HAuCl4) was added dropwise to AG solution under continuous stirring at 1500–1800 rpm."
+    },
+    {
+     "role": "stabilizer",
+     "name": "arabinogalactan",
+     "volume_mL": 10.0,
+     "concentration_mM": null,
+     "concentration_pct_wv": 3.0,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3% (w/v) arabinogalactan (AG) aqueous solution (10 mL) was prepared and heated for 5–10 min until it reached a temperature of 75–80 °C."
+    }
+   ],
+   "temperature_C": {
+    "value": 75,
+    "evidence": "3% (w/v) arabinogalactan (AG) aqueous solution (10 mL) was prepared and heated for 5–10 min until it reached a temperature of 75–80 °C."
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "3% (w/v) arabinogalactan (AG) aqueous solution (10 mL) was prepared and heated for 5–10 min until it reached a temperature of 75–80 °C."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 35.7,
+     "sd": 2.5,
+     "evidence": "TEM analysis further confirmed the core size and morphology of AG-AuNPs indicating a mean size of 35.7 ± 2.5 nm with most of the nanoparticles exhibiting a spherical shape."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 326.1,
+     "evidence": "The average hydrodynamic size of AG-AuNPs was 326.1 ± 2.7 nm, with a PDI value of 0.25."
+    },
+    "zeta_mV": {
+     "value": -22,
+     "evidence": "The zeta potential measurements revealed that AG-AuNPs had a negative charge of −22 mV which can be attributed to the presence of ionized functional groups from arabinogalactan, such as carboxylate (−COO–) and hydroxyl-derived species, on the nanoparticle surface (Figure c)."
+    },
+    "spr_nm": {
+     "value": 542,
+     "evidence": "The UV–Vis spectrum of AG-AuNPs, demonstrating a typical characteristic absorption peak at 542 nm indicating the formation of uniformly dispersed nanoparticles (Figure a)."
+    }
+   },
+   "post_synthesis_modification": "arabinogalactan coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The hydrodynamic size is larger than the TEM core size due to the arabinogalactan coating and hydration shell. The hydrodynamic size increased slightly after 24 h of incubation, possibly due to the formation of a protein corona.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

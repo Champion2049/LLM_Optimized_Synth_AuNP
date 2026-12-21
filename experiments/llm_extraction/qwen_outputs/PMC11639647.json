@@ -1,0 +1,172 @@
+{
+ "doi": "10.1002/asia.202401035",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom synthesis of Au@UiO-66(Ce)",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.02,
+     "mass_mg": 20,
+     "evidence": "20 mg of HAuCl4 dissolved in 1.5 ml of water"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PVP",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 2000,
+     "evidence": "2 g of polyvinylpyrrolidone (PVP, average Mw ~29,000)"
+    },
+    {
+     "role": "solvent",
+     "name": "DMF",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 mL of dimethylformamide (DMF)"
+    },
+    {
+     "role": "solvent",
+     "name": "formic acid",
+     "volume_mL": 4,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 mL of formic acid"
+    },
+    {
+     "role": "solvent",
+     "name": "methanol",
+     "volume_mL": 12,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "12 mL of methanol"
+    },
+    {
+     "role": "metal",
+     "name": "(NH4)2Ce(NO3)6",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 2.5,
+     "mass_mg": 1370.3,
+     "evidence": "1.3703 g (2.5 mmol) of (NH4)2Ce(NO3)6"
+    },
+    {
+     "role": "organic linker",
+     "name": "H2BDC",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 3,
+     "mass_mg": 498.4,
+     "evidence": "0.4984 g (3 mmol) of H2BDC"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated to 100 °C in an oil bath under reflux conditions"
+   },
+   "time_min": {
+    "value": 45,
+    "evidence": "15 minutes of reflux before HAuCl4 injection, and 20 minutes after"
+   },
+   "pH": null,
+   "product": {
+    "shape": "cube",
+    "tem_diameter_nm": {
+     "value": 2,
+     "sd": null,
+     "evidence": "small Au NPs in the sample, approximately 2 nm in diameter"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PVP coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Au immobilization via double-solvent method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.006,
+     "mass_mg": 30,
+     "evidence": "0.2 mL of 30 mg/mL HAuCl4 hydrate aqueous solution"
+    },
+    {
+     "role": "support",
+     "name": "UiO-66(Ce)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 100,
+     "evidence": "100 mg of activated UiO-66(Ce)"
+    },
+    {
+     "role": "solvent",
+     "name": "n-hexane",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "dispersed in a beaker containing 20 mL of n-hexane"
+    }
+   ],
+   "temperature_C": {
+    "value": 130,
+    "evidence": "reduction of precursor HAuCl4/UiO-66(Ce) to Au nanoparticles was performed under a 5 % H2 in N2 atmosphere at 130 °C"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "for 2 hours"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 3,
+     "sd": null,
+     "evidence": "HR-TEM images reveal small Au nanoparticles dispersed on the MOF surface, approximately 3 nm in diameter"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes two distinct syntheses: one-pot synthesis of Au@UiO-66(Ce) and a double-solvent method for Au immobilization. The one-pot method includes PVP as a stabilizer, while the double-solvent method uses a hydrophilic/hydrophobic solvent system. The Au loading was determined by XRF analysis. The particle sizes were measured by HR-TEM and SAXS. The paper does not report drug loading or zeta potential.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

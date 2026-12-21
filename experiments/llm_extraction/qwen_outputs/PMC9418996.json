@@ -1,0 +1,90 @@
+{
+ "doi": "10.1039/c9na00508k",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "synthesis of Au nanoparticles confined in mesoporous silica using sol-gel method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "Pluronic P123",
+     "volume_mL": 375,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 5000,
+     "evidence": "Pluronic P123 (5 g) was dissolved in 375 mL of 2 M HCl"
+    },
+    {
+     "role": "solvent",
+     "name": "HCl",
+     "volume_mL": 375,
+     "concentration_mM": 2000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Pluronic P123 (5 g) was dissolved in 375 mL of 2 M HCl"
+    },
+    {
+     "role": "solvent",
+     "name": "TEOS",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 100,
+     "mass_mg": 10400,
+     "evidence": "Tetraethyl orthosilicate (TEOS, 10.4 g, 100 mmol) was added dropwise"
+    },
+    {
+     "role": "stabilizer",
+     "name": "bis[3-(triethoxysilyl)propyl]tetrasulfide",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 1,
+     "mass_mg": 540,
+     "evidence": "bis[3-(triethoxysilyl)propyl]tetrasulfide (0.54 g, 1 mmol)"
+    },
+    {
+     "role": "gold",
+     "name": "Au(iii) chloride trihydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 1,
+     "mass_mg": 390,
+     "evidence": "An aqueous solution of Au(iii) chloride trihydrate (0.39 g, 1 mmol) was subsequently added"
+    }
+   ],
+   "temperature_C": {
+    "value": 45,
+    "evidence": "Pluronic P123 (5 g) was dissolved in 375 mL of 2 M HCl in a 500 mL round-bottomed flask at 45 °C"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "The stirring was continued for 24 h at 45 °C temperature and aged for 72 h at 100 °C"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 4,
+     "sd": 0.5,
+     "evidence": "The HRTEM analysis confirms the average size of the intercalated AuNPs to be 4 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves embedding Au nanoparticles in mesoporous silica using a sol-gel method. The Au nanoparticles are 4 nm in diameter as confirmed by HRTEM. The paper does not report drug loading or any post-synthesis modification beyond the embedding in silica.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

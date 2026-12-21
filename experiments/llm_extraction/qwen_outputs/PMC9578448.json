@@ -1,0 +1,111 @@
+{
+ "doi": "10.1080/10717544.2022.2128469",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "seed-mediated growth using CTAB and NaBH4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A 0.01 M aqueous solution of HAuCl4 was added to 1 mL of the nanogels."
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 1,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Cetyltrimethylammonium bromide (CTAB, 0.1 M) was slowly added to the dispersion,"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "ice-cold NaBH4 was subsequently added to the dispersion."
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.01 M HAuCl4 solution was added to the prepared 0.1 M CTAB (5 mL),"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.1 M ascorbic acid (AA) was slowly added with stirring"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "sonicated at room temperature for 10 min"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "sonicated at room temperature for 10 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": null,
+     "evidence": "TEM indicated that the particle size was approximately 20 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "seed-mediated growth"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_efficiency_pct",
+   "definition_given": null,
+   "value": 42.4,
+   "particle_size_nm": 100,
+   "surface_chemistry": null,
+   "evidence": "the release efficiency increased from 42.4 ± 1.8% to 67.2 ± 2.2% after 8 h"
+  },
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_efficiency_pct",
+   "definition_given": null,
+   "value": 67.2,
+   "particle_size_nm": 100,
+   "surface_chemistry": null,
+   "evidence": "the release efficiency increased from 42.4 ± 1.8% to 67.2 ± 2.2% after 8 h"
+  }
+ ],
+ "notes": "The synthesis of AuNPs is described as a seed-mediated growth method using CTAB and NaBH4. The drug loading data refers to DOX release efficiency under laser irradiation. The particle size of AuNPs is reported as approximately 20 nm by TEM.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

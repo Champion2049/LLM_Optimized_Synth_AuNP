@@ -1,0 +1,130 @@
+{
+ "doi": "10.2147/nsa.s301942",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "synthesis using WSCS-DOTA-BBN as template",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A series of WSCS-DOTA-BBN aqueous solution (0, 1.0, 2.0 and 4.0 mg/mL, 1 mL) was mixed with HAuCl4 aqueous solution (1.0 mM, 1 mL)."
+    },
+    {
+     "role": "stabilizer",
+     "name": "WSCS-DOTA-BBN",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1.0,
+     "evidence": "A series of WSCS-DOTA-BBN aqueous solution (0, 1.0, 2.0 and 4.0 mg/mL, 1 mL) was mixed with HAuCl4 aqueous solution (1.0 mM, 1 mL)."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The mixtures were left for 0, 24, 48, 72, and 96 h at room temperature to obtain different AuNPs samples."
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "The mixtures were left for 0, 24, 48, 72, and 96 h at room temperature to obtain different AuNPs samples."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": 7,
+     "evidence": "The Au core size of AuNPs-WSCS and AuNPs-WSCS-DOTA-BBN was 17 ± 8 nm and 20 ± 7 nm (Figure 2B(a) and B(b)), respectively."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 70,
+     "evidence": "A systematic optimization of AuNPs, with optimal hydrodynamic sizes (DH of ~70 nm) for applications in nanomedicine, has been successfully achieved through the WSCS-DOTA-BBN polymer nanocolloids template (1.5 mg/mL) using HAuCl4 as the precursor (0.5 mM) and employing a reaction time of 72 h."
+    },
+    "zeta_mV": {
+     "value": 1.49,
+     "evidence": "The zeta potential of AuNPs-WSCS and AuNPs-WSCS-DOTA-BBN was +1.67 mV and +1.49 mV, respectively."
+    },
+    "spr_nm": {
+     "value": 530,
+     "evidence": "The formation of AuNPs was inferred by their SPR absorptions in the UV-absorption wavelength range of 530–540 nm which is characteristic of nanoparticulate gold formation (see Figure S4(A) in supporting information)."
+    }
+   },
+   "post_synthesis_modification": "DOTA-BBN conjugation"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "synthesis using WSCS as template",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A series of WSCS aqueous solution was mixed with HAuCl4 aqueous solution at the same protocol."
+    },
+    {
+     "role": "stabilizer",
+     "name": "WSCS",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1.0,
+     "evidence": "A series of WSCS aqueous solution was mixed with HAuCl4 aqueous solution at the same protocol."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The mixtures were left for 0, 24, 48, 72, and 96 h at room temperature to obtain different AuNPs samples."
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "The mixtures were left for 0, 24, 48, 72, and 96 h at room temperature to obtain different AuNPs samples."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 17,
+     "sd": 8,
+     "evidence": "The Au core size of AuNPs-WSCS and AuNPs-WSCS-DOTA-BBN was 17 ± 8 nm and 20 ± 7 nm (Figure 2B(a) and B(b)), respectively."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 60,
+     "evidence": "The DH of AuNPs-WSCS (ca. 60 nm) and AuNPs-WSCS-DOTA-BBN (ca. 70 nm) are approximately 3 times larger than that of the Au-core size of AuNPs (~18 and ~22 nm) as determined by TEM and SAXS."
+    },
+    "zeta_mV": {
+     "value": 1.67,
+     "evidence": "The zeta potential of AuNPs-WSCS and AuNPs-WSCS-DOTA-BBN was +1.67 mV and +1.49 mV, respectively."
+    },
+    "spr_nm": {
+     "value": 530,
+     "evidence": "The formation of AuNPs was inferred by their SPR absorptions in the UV-absorption wavelength range of 530–540 nm which is characteristic of nanoparticulate gold formation (see Figure S4(A) in supporting information)."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes two syntheses: one using WSCS-DOTA-BBN as a template and another using WSCS as a template. The AuNPs were synthesized at room temperature and left for various times. The particle sizes were measured using TEM and DLS. The zeta potentials were also measured. The paper also discusses the in vitro stability and cellular internalization of the AuNPs.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,130 @@
+{
+ "doi": "10.3390/molecules31213925",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method using CTAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 300,
+     "concentration_mM": 10.0,
+     "evidence": "300 μL of HAuCl4 solution (10 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 720,
+     "concentration_mM": 10.0,
+     "evidence": "720 μL of ice-cold NaBH4 solution (freshly prepared, 10 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 12,
+     "concentration_mM": 100.0,
+     "evidence": "12 mL of CTAB solution (100 mM)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2.4,
+     "concentration_mM": 10.0,
+     "evidence": "2.4 mL of HAuCl4 solution (10 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 48,
+     "concentration_mM": 100.0,
+     "evidence": "48 mL of CTAB solution (100 mM)"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 500,
+     "concentration_mM": 10.0,
+     "evidence": "500 μL of AgNO3 solution (10 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "AA",
+     "volume_mL": 400,
+     "concentration_mM": 0.1,
+     "evidence": "400 μL of AA solution (0.1 M)"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": 1.0,
+     "concentration_mM": 1000.0,
+     "evidence": "1.0 mL of HCl solution (1.0 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "incubation at room temperature for 24 h to full maturation"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "incubation at room temperature for 24 h to full maturation"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 796,
+     "evidence": "characteristic absorption peak of the assay system was at a wavelength of 796 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method using CTAB",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "PSS",
+     "volume_mL": 15,
+     "concentration_mM": 2.0,
+     "evidence": "15 mL of the above precipitate of CTAB-coated AuNR solution was dispersed in 15 mL of PSS solution (2.0 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "incubation at room temperature for 24 h to full maturation"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 796,
+     "evidence": "characteristic absorption peak of the assay system was at a wavelength of 796 nm"
+    }
+   },
+   "post_synthesis_modification": "PSS coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes a colorimetric biosensor for mercury detection using AuNRs, but the focus is on the application rather than the synthesis of the AuNRs. The synthesis of CTAB-coated AuNRs is described in detail in section 3.3.1. The PDDAC-coated AuNRs are mentioned but not synthesized in the text. The PSS-coated AuNRs are derived from the CTAB-coated AuNRs.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

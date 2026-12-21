@@ -1,0 +1,41 @@
+{
+  "doi": "10.1021/acsomega.5c03475",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich", "route_reason": "boiling HAuCl4 reduced with trisodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 20, "concentration_mM": 1.0, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "A 20 mL aliquot of a 1.0 mM stock solution of HAuCl4·3H2O was added to a 50 mL Erlenmeyer flask"},
+        {"role": "reducer", "name": "trisodium citrate dihydrate", "volume_mL": 2, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "The boiling solution was supplemented with 2 mL of 1% Na3C6H5O7.2H2O."}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "The boiling solution was supplemented with 2 mL of 1% Na3C6H5O7.2H2O."},
+      "time_min": {"value": 10, "evidence": "After a period of 10 min, the solution was subsequently removed from the heat source"},
+      "pH": null,
+      "product": {"shape": null,
+        "tem_diameter_nm": {"value": 13, "sd": null, "evidence": "sizes ranging from 8 to 18 nm, averaging 13 nm"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 14.3, "sd": 0.4, "evidence": "pristine AuNPs have a smaller average diameter of 14.3 ± 0.4 nm"},
+        "zeta_mV": {"value": -31.1, "evidence": "the zeta potential for pristine AuNPs was −31.1 mV"},
+        "spr_nm": {"value": 527, "evidence": "Peaks were observed at 527, 531, and 539 nm for pristine AuNPs"}},
+      "post_synthesis_modification": "FDM29 capping (separate capped sample, hydrodynamic 20.8 nm)"
+    },
+    {
+      "id": "S2", "source": "described", "route": "Other", "route_reason": "green synthesis with Baissea gracillima leaf extract",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "B. gracillima leaf aqueous extract", "volume_mL": 40, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "A prepared 40 mL aqueous solution of a leaf extract from the B. gracillima liana plant was added into a conical flask."},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 4, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "4 mL of a 1 mM HAuCl4·3H2O solution was added drop by drop at room temperature"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 60, "evidence": "The resulting solution was left for a duration of 60 min to ensure the successful formation of AuNPs."},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 182, "sd": 4.5, "evidence": "182 ± 4.5 nm with a PDI of 0.658"},
+        "zeta_mV": {"value": -34.4, "evidence": "B. gracillima (liana)-capped AuNPs was −34.4 mV"},
+        "spr_nm": {"value": 539, "evidence": "Peaks were observed at 527, 531, and 539 nm for pristine AuNPs, FDM29-capped AuNPs, and B. gracillima (liana)-capped AuNPs, respectively."}},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Input text is truncated at the end, so TEM sizes of the green AuNPs are not available. The TEM 'averaging 13 nm' sentence follows the pristine-AuNP discussion and is attached to S1 (ambiguous, text also compares 'chemically synthesized' 18.33 nm and green 433 nm in another context). Room-temperature green synthesis (temperature not numerically given)."
+}

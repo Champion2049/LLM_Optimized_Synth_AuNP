@@ -1,0 +1,45 @@
+{
+  "doi": "10.1038/s41698-017-0030-1",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/HAuCl4 seed reduced with NaBH4 (seed step of silver-assisted rod synthesis)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 ml of CTAB solution (0.2 M)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 ml of HAuCl4 (0.0005 M)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "600 μl of NaBH4 (0.01 M)"}
+      ],
+      "temperature_C": null, "time_min": {"value": 2, "evidence": "was added with stirring for 2 min"}, "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "silver ion-assisted, seed-mediated CTAB growth with ascorbic acid",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 ml of CTAB (0.2 M)"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.15, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "150 μl of silver nitrate solution (0.004 M)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 ml of HAuCl4 (0.001 M)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.07, "concentration_mM": 78.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "70 µl of ascorbic acid (0.0788 M)"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.012, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "12 µl of seed solution was added"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "The solution was kept at 30 °C for 40 min"},
+      "time_min": {"value": 40, "evidence": "The solution was kept at 30 °C for 40 min"},
+      "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 36, "evidence": "average length of ~36 nm"},
+        "rod_width_nm": {"value": 12, "evidence": "average width of ~12 nm"},
+        "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 740, "evidence": "peaks appeared at 520 nm and 740 nm"}},
+      "post_synthesis_modification": "2 nm silver layer (AuNR/Ag) with PVP/AgNO3/ascorbic acid/NaOH, then PATP, then PEG-Dox and anti-EpCAM"
+    }
+  ],
+  "drug_loading": [
+    {"drug": "doxorubicin", "carrier_synthesis_id": "S2", "metric": "loading_content_pct", "definition_given": null, "value": 4, "particle_size_nm": null,
+     "surface_chemistry": "Ag-coated AuNR, PEG, Dox via EDC/NHS coupling to PEG carboxyl",
+     "evidence": "which yielded a bulk average 4% (w/w) loading of Dox"}
+  ],
+  "notes": "Length/width were measured by TEM and AFM together; reported without a TEM-only split. Rod dimensions apply to AuNR/Ag."
+}

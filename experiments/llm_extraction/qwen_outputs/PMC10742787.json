@@ -1,0 +1,80 @@
+{
+ "doi": "10.3390/ijms242417138",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "chemical reduction of HAuCl4 with sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 4,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of HAuCl4 (Sigma-Aldrich, St. Louis, MO, USA) at 4% in deionized water"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate dehydrate",
+     "volume_mL": 3,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3 mL of 1% sodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated to boiling"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "After 30 min, the reaction was complete"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 14.17,
+     "sd": 0.05,
+     "evidence": "The average particle size, obtained by image processing with ImageJ software, was 14.17 ± 0.05 nm for AuNP"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 44.51,
+     "evidence": "DLS measurement showed that the size of AuNPs was 44.51 nm"
+    },
+    "zeta_mV": {
+     "value": -36.3,
+     "evidence": "The zeta-potential of AuNPs was −36.3 ± 12.3 mV"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "Single AuNPs showed an intense band centered at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "centrifugation and resuspension in deionized water"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "BP (polyphenolic compounds from B. procumbens)",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 16.5,
+   "surface_chemistry": "citrate groups on surface, then BP conjugation",
+   "evidence": "The conjugation of BP to AuNPs shifted the nanoparticles’ absorbance from 520 nm to 524 nm"
+  }
+ ],
+ "notes": "The paper reports multiple size measurements (TEM, DLS) for AuNPs and AuNP-BP. The zeta potential decreased after BP conjugation. The SPR band shifted slightly. The synthesis is described as a Turkevich method with sodium citrate as both reducer and capping agent.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,228 @@
+{
+ "doi": "10.1186/s40580-022-00304-y",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "one-pot method with dopamine and HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 7.2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.1,
+     "amount_mmol": null,
+     "mass_mg": 7.2,
+     "evidence": "7.2 mL of HAuCl4 (1 mg/mL) was injected into the solution."
+    },
+    {
+     "role": "reducer",
+     "name": "dopamine hydrochloride",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.4,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "dopamine hydrochloride at a concentration of 4 mg/mL with variable volumes were added into 72 mL TRIS buffer"
+    },
+    {
+     "role": "stabilizer",
+     "name": "TRIS buffer",
+     "volume_mL": 72,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "72 mL TRIS buffer (10 mM, PH = 8.5)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The reaction solution was further vortexed for 8 h."
+   },
+   "time_min": {
+    "value": 480,
+    "evidence": "The reaction solution was further vortexed for 8 h."
+   },
+   "pH": {
+    "value": 8.5,
+    "evidence": "TRIS buffer (10 mM, PH = 8.5)"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 116.4,
+     "evidence": "The mean hydrodynamic size of Au nanoparticles increased from 116.4 to 153.3 nm"
+    },
+    "zeta_mV": {
+     "value": -19.7,
+     "evidence": "The zeta potential of PEGylated Au nanoparticles decreased from − 19.7 to − 29.6 mV"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PDA coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "PEGylation via Michael addition and/or Schiff base reactions",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "COOH-PEG-SH",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 10,
+     "evidence": "10 mg of COOH-PEG-SH"
+    },
+    {
+     "role": "solvent",
+     "name": "bicine buffer",
+     "volume_mL": 10,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of bicine buffer (10 mM, pH = 8.5)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The reaction was continued for 36 h at room temperature in the dark."
+   },
+   "time_min": {
+    "value": 2160,
+    "evidence": "The reaction was continued for 36 h at room temperature in the dark."
+   },
+   "pH": {
+    "value": 8.5,
+    "evidence": "bicine buffer (10 mM, pH = 8.5)"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 153.3,
+     "evidence": "The mean hydrodynamic size of Au nanoparticles increased from 116.4 to 153.3 nm"
+    },
+    "zeta_mV": {
+     "value": -29.6,
+     "evidence": "The zeta potential of PEGylated Au nanoparticles decreased from − 19.7 to − 29.6 mV"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "antibody conjugation via EDC/NHS coupling",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "anti-TRPV1 antibody",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 10,
+     "evidence": "10 µg of antibody was added into the mixture"
+    },
+    {
+     "role": "other",
+     "name": "EDC·HCl",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 equiv of NHS and EDC•HCl were added"
+    },
+    {
+     "role": "other",
+     "name": "NHS",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 equiv of NHS and EDC•HCl were added"
+    },
+    {
+     "role": "solvent",
+     "name": "MES solution",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "MES solution (pH = 5.0)"
+    },
+    {
+     "role": "solvent",
+     "name": "PBS buffer",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "re-suspended in 2 mL PBS buffer (pH 7.4)"
+    }
+   ],
+   "temperature_C": {
+    "value": 4,
+    "evidence": "stirred overnight at 4 °C"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "stirred overnight at 4 °C"
+   },
+   "pH": {
+    "value": 5.0,
+    "evidence": "MES solution (pH = 5.0)"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 229.0,
+     "evidence": "DLS showed that the resulting Au@PDA-PEG-Ab exhibited increased hydrodynamic diameter from 153.3 to 229.0 nm"
+    },
+    "zeta_mV": {
+     "value": -23.3,
+     "evidence": "The zeta potential of Au@PDA-PEG-Ab was − 23.3 mV"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "antibody conjugation"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of Au@PDA-PEG-Ab involves multiple steps including PDA coating, PEGylation, and antibody conjugation. The particle sizes and zeta potentials are reported for each step. The final product has a hydrodynamic diameter of 229.0 nm and a zeta potential of -23.3 mV.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

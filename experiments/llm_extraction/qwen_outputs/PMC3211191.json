@@ -1,0 +1,183 @@
+{
+ "doi": "10.1186/1556-276x-6-143",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth in presence of CTAB and BDAC",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.25 mM HAuCl4 prepared in 0.1 M CTAB solution"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.6 mL of ice-cold 10 mM NaBH4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 10,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.1 M CTAB solution"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": "ice-cold"
+   },
+   "time_min": {
+    "value": 2,
+    "evidence": "vigorous stirring for 2 min"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 4,
+     "sd": null,
+     "evidence": "approximately 4 nm gold spherical nanoparticles"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 510,
+     "evidence": "transverse band is located in the visible region of the electromagnetic spectrum at ca. 510 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth in presence of CTAB and BDAC",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4 (2 mL, 0.025 M)"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 1,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AgNO3 (1 mL, 0.01 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 50,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "CTAB (50 mL, 0.2 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "BDAC",
+     "volume_mL": 50,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "BDAC (50 ml, 0.2 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "L-ascorbic acid",
+     "volume_mL": 0.55,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "ascorbic acid (0.55 ml, 0.1 M)"
+    },
+    {
+     "role": "seed",
+     "name": "gold seeds",
+     "volume_mL": 0.12,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "addition of seed solution (0.12 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "at room temperature"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 10,
+     "sd": null,
+     "evidence": "NRs have an average diameter of 10 nm"
+    },
+    "rod_length_nm": {
+     "value": 65,
+     "sd": null,
+     "evidence": "average aspect ratio of 6.5"
+    },
+    "rod_width_nm": {
+     "value": 10,
+     "sd": null,
+     "evidence": "NRs have an average diameter of 10 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 1015,
+     "evidence": "longitudinal plasmon bands of the NRs locate at 1,015 nm (Figure 2, curve a and b)"
+    }
+   },
+   "post_synthesis_modification": "CTAB/BDAC coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes a seed-mediated growth method for gold nanorods (NRs) using CTAB and BDAC as surfactants. The seed synthesis uses NaBH4 to reduce HAuCl4, and the growth step uses ascorbic acid as a mild reducing agent. The NRs are purified by centrifugation and salt-induced phase separation. The final NRs have an average diameter of 10 nm and an average aspect ratio of 6.5. The longitudinal plasmon band is at 1015 nm, and the transverse plasmon band is at 510 nm. The purification process results in a blue shift of the transverse band to 505 nm. The paper also mentions that the NRs are coated with a bilayer of CTAB and BDAC.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,85 @@
+{
+  "doi": "10.3390/nano9040499",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "glycine reduction of HAuCl4 under microwave heating",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 100, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.0125, "mass_mg": null,
+         "evidence": "An aqueous solution (100 mL) containing HAuCl4 (12.5 μmol) and glycine (1.25 mmol) was heated at 100 °C for 10 min in a microwave reactor (700 W)."},
+        {"role": "reducer", "name": "glycine", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 1.25, "mass_mg": null,
+         "evidence": "An aqueous solution (100 mL) containing HAuCl4 (12.5 μmol) and glycine (1.25 mmol) was heated at 100 °C for 10 min in a microwave reactor (700 W)."}
+      ],
+      "temperature_C": {"value": 100, "evidence": "was heated at 100 °C for 10 min in a microwave reactor (700 W)"},
+      "time_min": {"value": 10, "evidence": "was heated at 100 °C for 10 min in a microwave reactor (700 W)"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 45.0, "sd": 9.8, "evidence": "The large AuNPs/TiO2 composite (Figure 1a,b) had an average Au nanosphere size of 45.0 ± 9.8 nm (Figure S1)"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "Mixed with TiO2 nanosheets, freeze-dried and annealed at 550 °C for 6 h (size measured after annealing on TiO2)"
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Citrate-NaBH4",
+      "route_reason": "NaBH4 reduction of HAuCl4, no citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 10, "concentration_mM": 500, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "A freshly prepared aqueous NaBH4 solution (10 mL, 0.5 M) was rapidly added into an aqueous HAuCl4 (0.5 mmol, 190 mL) solution under vigorous stirring."},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 190, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.5, "mass_mg": null,
+         "evidence": "A freshly prepared aqueous NaBH4 solution (10 mL, 0.5 M) was rapidly added into an aqueous HAuCl4 (0.5 mmol, 190 mL) solution under vigorous stirring."}
+      ],
+      "temperature_C": {"value": 22, "evidence": "The resulting solution was stirred at room temperature (ca. 22 °C) for 2.5 h."},
+      "time_min": {"value": 150, "evidence": "The resulting solution was stirred at room temperature (ca. 22 °C) for 2.5 h."},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 16.9, "sd": 5.5, "evidence": "the small AuNPs/TiO2 composite (Figure 1d,e) had an average Au nanosphere size of 16.9 ± 5.5 nm (Figure S2)"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "Mixed with TiO2, freeze-dried and annealed at 550 °C for 6 h (size measured after annealing on TiO2)"
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "HAuCl4 with dicyanodiamine forms gold-dicyanodiamine composites (GDCs) containing small AuNPs",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 20, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "An aqueous solution containing HAuCl4 (0.02 M) and dicyanodiamine (0.006 M) was heated at 60 °C for 30 min to synthesize gold-dicyanodiamine composites (GDCs)."},
+        {"role": "reducer", "name": "dicyanodiamine", "volume_mL": null, "concentration_mM": 6, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "An aqueous solution containing HAuCl4 (0.02 M) and dicyanodiamine (0.006 M) was heated at 60 °C for 30 min to synthesize gold-dicyanodiamine composites (GDCs)."}
+      ],
+      "temperature_C": {"value": 60, "evidence": "was heated at 60 °C for 30 min to synthesize gold-dicyanodiamine composites (GDCs)"},
+      "time_min": {"value": 30, "evidence": "was heated at 60 °C for 30 min to synthesize gold-dicyanodiamine composites (GDCs)"},
+      "pH": null,
+      "product": {
+        "shape": "cluster",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "GDCs mixed with TiO2 and annealed at 550 °C for 6 h to give dual-size AuNPs/TiO2"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Dual-size sample (S1+S2 mixed, or from GDC) reports two size populations (17.3 and 46.3 nm; 45.7 and 16.3 nm) not assignable to a single synthesis, so omitted. GDC contain 3-5 nm AuNPs (a range, not recorded). TiO2 nanosheet synthesis ignored."
+}

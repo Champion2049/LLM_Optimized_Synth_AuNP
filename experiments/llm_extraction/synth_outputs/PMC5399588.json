@@ -1,0 +1,59 @@
+{
+  "doi": "10.7150/thno.17252",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Citrate-NaBH4",
+      "route_reason": "citrate plus NaBH4 reduction giving 5 nm particles",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of 1 wt% HAuCl4 ·3H2O was added to 90 mL of deionized water"},
+        {"role": "solvent", "name": "deionized water", "volume_mL": 90, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of 1 wt% HAuCl4 ·3H2O was added to 90 mL of deionized water"},
+        {"role": "stabilizer", "name": "sodium citrate", "volume_mL": 2, "concentration_mM": 38.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "2 mL of 38.8 mM sodium citrate was added"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": 0.075, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of fresh 0.075 wt% NaBH4 in 38.8 mM sodium citrate was slowly added"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": "sphere", "tem_diameter_nm": {"value": 5, "sd": null, "evidence": "AuNPs with diameters of 5, 13 and 45 nm were synthesized from HAuCl4"}, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": {"value": -20.5, "evidence": "-20.5±1 mV for 5 nm AuNPs"}, "spr_nm": {"value": 515, "evidence": "515 nm, 518 nm and 530 nm for 5, 13 and 45 nm AuNPs, respectively"}},
+      "post_synthesis_modification": "L-cysteine modification"
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "boiling HAuCl4 reduced by sodium citrate, 13 nm",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 1, "concentration_mM": 5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of 5 mM HAuCl4 ·3H2O solution was added to 18 mL deionized water"},
+        {"role": "solvent", "name": "deionized water", "volume_mL": 18, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of 5 mM HAuCl4 ·3H2O solution was added to 18 mL deionized water"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": 0.5, "amount_mmol": null, "mass_mg": null, "evidence": "By varying the amount of sodium citrate (1 and 0.365 mL)"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "under stirring and heating until boiling"},
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": "sphere", "tem_diameter_nm": {"value": 13, "sd": null, "evidence": "AuNPs with diameters of 5, 13 and 45 nm were synthesized from HAuCl4"}, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": {"value": -25.2, "evidence": "-25.2±0.5 mV for 13 nm AuNPs"}, "spr_nm": {"value": 518, "evidence": "515 nm, 518 nm and 530 nm for 5, 13 and 45 nm AuNPs, respectively"}},
+      "post_synthesis_modification": "L-cysteine modification"
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "same as 13 nm recipe with 0.365 mL sodium citrate, 45 nm",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 1, "concentration_mM": 5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of 5 mM HAuCl4 ·3H2O solution was added to 18 mL deionized water"},
+        {"role": "solvent", "name": "deionized water", "volume_mL": 18, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of 5 mM HAuCl4 ·3H2O solution was added to 18 mL deionized water"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 0.365, "concentration_mM": null, "concentration_pct_wv": 0.5, "amount_mmol": null, "mass_mg": null, "evidence": "By varying the amount of sodium citrate (1 and 0.365 mL)"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "under stirring and heating until boiling"},
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": "sphere", "tem_diameter_nm": {"value": 45, "sd": null, "evidence": "AuNPs with diameters of 5, 13 and 45 nm were synthesized from HAuCl4"}, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": {"value": -26.0, "evidence": "-26.0±0.3 mV for 45 nm AuNPs"}, "spr_nm": {"value": 530, "evidence": "515 nm, 518 nm and 530 nm for 5, 13 and 45 nm AuNPs, respectively"}},
+      "post_synthesis_modification": "L-cysteine modification"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Sizes 5, 13, 45 nm are stated as particle diameters; paper says TEM, DLS and UV-Vis were used and DLS confirmed the sizes, so the method of the quoted number is not explicit. 0.5% w/w sodium citrate used for 13 and 45 nm; final colloid topped up to 20 mL (~0.25 mM). 5 nm NaBH4 step stirred another 5 min after prior 1 min stages (multi-stage, time left null)."
+}

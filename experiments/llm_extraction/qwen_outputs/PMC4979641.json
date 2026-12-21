@@ -1,0 +1,61 @@
+{
+ "doi": "10.3762/bjnano.7.87",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "inverse order of reactant addition compared to the classical citrate method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 24.3,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 24.3 mM gold chloric acid (HAuCl4) was rapidly added."
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 106,
+     "concentration_mM": 2.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The initial solution of 106 mL of 2.2 mM sodium citrate was brought to boil under stirring"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "The initial solution of 106 mL of 2.2 mM sodium citrate was brought to boil under stirring"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "Stirring and heating was continued for 30 min until the solution color did not change anymore."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": null,
+     "evidence": "Spherical gold nanoparticles with 15 nm in diameter were prepared"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "phosphinated with BSPP, then modified with oligonucleotides with thiol functionality"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of gold nanoparticles is described as an inverse citrate method. The post-synthesis modification includes phosphination with BSPP and conjugation with thiol-functionalized oligonucleotides. The DNA origami structures are not gold nanoparticle syntheses and are excluded. The TEM diameter of the gold nanoparticles is explicitly stated as 15 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,152 @@
+{
+ "doi": "10.1039/c9ra05484g",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "uses NaBH4 and DMF as solvent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 60,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 2500,
+     "evidence": "The chemical compound HAuCl4 (tetrachloroaurate/auric acid) of ∼2.5 g was taken in a 250 mL RB flask"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 500,
+     "evidence": "This is again added with the 0.5 g of NaBH4 (sodium borohydrate) strong reducing agent"
+    },
+    {
+     "role": "solvent",
+     "name": "DMF",
+     "volume_mL": 60,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "This has been added with ∼60 mL of organic solvent DMF (dimethyl formamide)"
+    },
+    {
+     "role": "solvent",
+     "name": "methanol",
+     "volume_mL": 25,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Furthermore, to that mixture methanol (MeOH) ∼25 mL has been added"
+    }
+   ],
+   "temperature_C": {
+    "value": 50,
+    "evidence": "allowed to stir for 12 h at 50 °C"
+   },
+   "time_min": {
+    "value": 1020,
+    "evidence": "allowed to stir for 12 h at 50 °C"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10.4,
+     "sd": null,
+     "evidence": "These are smaller gold nanoparticles with an average particle size of 10.4 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "uses sodium citrate and NMPL as solvent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 60,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 2500,
+     "evidence": "The chemical compound HAuCl4 (tetrachloroaurate/auric acid) of ∼2.5 g was taken in a 250 mL RB flask"
+    },
+    {
+     "role": "reducer",
+     "name": "Na3C6H5O7",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 500,
+     "evidence": "It is again added with the 0.5 g of Na3C6H5O7 (sodium citrate, >98%, SDFCL), strong reducing agent"
+    },
+    {
+     "role": "solvent",
+     "name": "NMPL",
+     "volume_mL": 60,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "This has been added with ∼60 mL of organic solvent NMPL (N-methyl-2-pyrrolidone)"
+    },
+    {
+     "role": "solvent",
+     "name": "methanol",
+     "volume_mL": 25,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Furthermore, to that mixture ∼25 mL of methanol (MeOH) has been added"
+    }
+   ],
+   "temperature_C": {
+    "value": 50,
+    "evidence": "allowed to stir for 12 h at 50 °C"
+   },
+   "time_min": {
+    "value": 1020,
+    "evidence": "allowed to stir for 12 h at 50 °C"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 40.2,
+     "sd": null,
+     "evidence": "The plotted bar graphs represents the average size of AuNPs is 40.2 nm in diameter"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Two syntheses described for AuNPs of different sizes (10 nm and 40 nm). The first uses NaBH4 and DMF, the second uses sodium citrate and NMPL. TEM images confirm the sizes. No drug loading information provided.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

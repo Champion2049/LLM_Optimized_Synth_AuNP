@@ -1,0 +1,152 @@
+{
+ "doi": "10.1186/s12951-022-01750-w",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction process",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 20,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a 20 mL aqueous solution of 0.1 mg/mL Tetrachloroauric acid (HAuCl4; 99% pure, Sigma-Aldrich, Burlington, USA) was used as a metallic precursor"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of the reducing agent, 1% sodium citrate solution, was added instantly"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "allowed to heat to the point of boiling"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "stirred for 10 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 24.3,
+     "sd": 2.73,
+     "evidence": "SEM and TEM analysis showed that AuNPs and AuNP-TNF were spherical with an average size of ~ 25 nm and ~ 31 nm, respectively"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 26.53,
+     "evidence": "The hydrodynamic size of AuNPs was determined to be 26.53 nm (Polydispersity Index (PDI)- 0.144) with a net negative surface charge of -41.1 ± 5.94 mV which could be attributed to the carboxyl groups of the citrate ions capping the AuNPs (Fig. 1A and B)."
+    },
+    "zeta_mV": {
+     "value": -41.1,
+     "evidence": "a net negative surface charge of -41.1 ± 5.94 mV which could be attributed to the carboxyl groups of the citrate ions capping the AuNPs (Fig. 1A and B)."
+    },
+    "spr_nm": {
+     "value": 524,
+     "evidence": "the AuNPs solution with a wine-red tint indicated the maximum Surface Plasmon Resonance (SPR) peak at 524 nm (Additional file 1: Fig."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction process",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 20,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "to 20 mL of 0.1 mg/mL HAuCl4 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "cysteamine hydrochloride",
+     "volume_mL": 0.2,
+     "concentration_mM": 213,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 µL of 213 mM cysteamine hydrochloride was poured"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.005,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 µL of freshly prepared cold 10 mM NaBH4 was added"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The nanoformulation was dispersed in water at a medium at 25 ℃"
+   },
+   "time_min": {
+    "value": 40,
+    "evidence": "swirled for 4 h in the dark"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 30.75,
+     "sd": 2.92,
+     "evidence": "SEM and TEM analysis showed that AuNPs and AuNP-TNF were spherical with an average size of ~ 25 nm and ~ 31 nm, respectively"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 31.78,
+     "evidence": "The measured hydrodynamic size for Cy5.5-AuNP was 31.78 nm (PDI- 0.160) with a negative charge of -19.6 ± 4.56 mV (Additional file 1: Fig."
+    },
+    "zeta_mV": {
+     "value": -19.6,
+     "evidence": "a negative charge of -19.6 ± 4.56 mV (Additional file 1: Fig."
+    },
+    "spr_nm": {
+     "value": 526,
+     "evidence": "the maximum absorption peak was found to be shifted to 526 nm (Additional file 1: Fig."
+    }
+   },
+   "post_synthesis_modification": "Cy5.5 NHS ester coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "TNF",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 37.59,
+   "surface_chemistry": null,
+   "evidence": "An increase in the hydrodynamic size, as measured by DLS of AuNPs and AuNP-TNF from 26.5 nm to 37.6 nm, confirmed the successful conjugation of TNF on the surfaces of AuNPs."
+  }
+ ],
+ "notes": "The paper describes two syntheses: one for AuNPs using citrate reduction and another for Cy5.5-tagged AuNPs. The second synthesis also involves cysteamine and NaBH4. The drug loading section refers to TNF conjugation on AuNPs from the first synthesis. The TEM and DLS data are reported for both AuNPs and AuNP-TNF. The SPR peak shifts and zeta potential values are included for characterization.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

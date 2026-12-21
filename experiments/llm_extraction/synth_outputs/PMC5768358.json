@@ -1,0 +1,31 @@
+{
+  "doi": "10.18632/oncotarget.23092",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "fucoidan acts as reducer and stabilizer for HAuCl4 at 80 °C",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "fucoidan", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 5, "evidence": "0.005 g of Fu was poured into 10 ml HAuCl4∙3H2O aqueous solution"},
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 10, "concentration_mM": 0.1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 ml HAuCl4∙3H2O aqueous solution at a concentration of 1 × 10–4 M"}
+      ],
+      "temperature_C": {"value": 80, "evidence": "the solution was stirred at 80°C for 30 min on a magnetic hot plate"},
+      "time_min": {"value": 30, "evidence": "the solution was stirred at 80°C for 30 min on a magnetic hot plate"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 101.5, "sd": 23.2, "evidence": "Dox-Fu@AuNPs had spherical shape with a size of 101.5 ± 23.2 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": {"value": -46.2, "evidence": "Dox-Fu@AuNPs in an aqueous solution was measured to be −46.2 mV"},
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "Doxorubicin loading onto fucoidan-coated AuNPs (1e-4 M Dox, 24 h at room temperature) to form Dox-Fu@AuNPs"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "TEM size and zeta potential are reported for the Dox-loaded final particles (Dox-Fu@AuNPs), not the bare Fu@AuNPs; attached to S1 because the paper presents one synthesis route. Paper cites 82 ± 11.5 nm for Fu@AuNPs from earlier work (method not stated), omitted. No numeric drug loading value in the excerpt."
+}

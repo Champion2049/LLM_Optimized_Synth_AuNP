@@ -1,0 +1,145 @@
+{
+ "doi": "10.3390/nano11113064",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated method with CTAB and NaBH4 for seed solution",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.1,
+     "concentration_mM": 25.0,
+     "evidence": "100 µL of a HAuCl4 (25 mM) aqueous solution"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 2.0,
+     "concentration_mM": 6.0,
+     "evidence": "2 mL of a fresh, ice-cold NaBH4 (6 mM) aqueous solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 10.0,
+     "concentration_mM": 100.0,
+     "evidence": "10 mL of a CTAB aqueous solution (0.1 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "stirring at 30 °C"
+   },
+   "time_min": {
+    "value": 2,
+    "evidence": "seed solution was further stirred for 2 min"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 18.7,
+     "evidence": "the average length (80.7 nm) and diameter (18.7 nm)"
+    },
+    "rod_length_nm": {
+     "value": 80.7,
+     "evidence": "the average length (80.7 nm) and diameter (18.7 nm)"
+    },
+    "zeta_mV": {
+     "value": 44.6,
+     "evidence": "the zeta potentials of 1T-MoS2 NSs and AuNRs were negative (–32.7 mV) and positive (44.6 mV), respectively."
+    },
+    "spr_nm": {
+     "value": 808,
+     "evidence": "the UV–Vis spectrum of the AuNRs exhibited transverse and longitudinal surface plasmon resonance (SPR) bands with maximal absorptions at ~520 and ~808 nm, respectively."
+    }
+   },
+   "post_synthesis_modification": "CTAB coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "AuNRs grown using CTAB and AgNO3",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50.0,
+     "concentration_mM": 1.0,
+     "evidence": "a HAuCl4 aqueous solution (50 mL, 1 mM) was also poured into the growth solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 25.0,
+     "concentration_mM": 200.0,
+     "evidence": "The growth solution (25 mL) was composed by CTAB (0.2 M)"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 4.8,
+     "concentration_mM": 4.0,
+     "evidence": "4.8 mL of an AgNO3 aqueous solution (4 mM) was added to the growth solution"
+    },
+    {
+     "role": "other",
+     "name": "oleic acid",
+     "volume_mL": 25.0,
+     "concentration_mM": 35.0,
+     "evidence": "The growth solution (25 mL) was composed by CTAB (0.2 M) and oleic acid (0.035 M)"
+    },
+    {
+     "role": "other",
+     "name": "HCl",
+     "volume_mL": 0.19,
+     "concentration_mM": 12000.0,
+     "evidence": "the colorless growth solution was added to the HCl solution (190 µL, 12 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.31,
+     "concentration_mM": 100.0,
+     "evidence": "an ascorbic acid aqueous solution (310 µL, 0.1 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "with stirring at 30 °C for 90 min"
+   },
+   "time_min": {
+    "value": 90,
+    "evidence": "with stirring at 30 °C for 90 min"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 18.7,
+     "evidence": "the average length (80.7 nm) and diameter (18.7 nm)"
+    },
+    "rod_length_nm": {
+     "value": 80.7,
+     "evidence": "the average length (80.7 nm) and diameter (18.7 nm)"
+    },
+    "zeta_mV": {
+     "value": 44.6,
+     "evidence": "the zeta potentials of 1T-MoS2 NSs and AuNRs were negative (–32.7 mV) and positive (44.6 mV), respectively."
+    },
+    "spr_nm": {
+     "value": 808,
+     "evidence": "the UV–Vis spectrum of the AuNRs exhibited transverse and longitudinal surface plasmon resonance (SPR) bands with maximal absorptions at ~520 and ~808 nm, respectively."
+    }
+   },
+   "post_synthesis_modification": "CTAB coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AuNR synthesis involves a seed-mediated method with CTAB and NaBH4 for the seed solution and a growth solution with CTAB, AgNO3, and ascorbic acid. The AuNRs are characterized by TEM and UV-Vis spectroscopy. The MoS2@AuNRs are formed via electrostatic adsorption but are not considered a separate synthesis. The AuNRs are used in photothermal applications under 808 nm NIR laser irradiation.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

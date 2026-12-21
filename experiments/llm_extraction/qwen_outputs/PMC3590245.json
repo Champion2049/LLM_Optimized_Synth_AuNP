@@ -1,0 +1,192 @@
+{
+ "doi": "10.1371/journal.pone.0057522",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of HAuCl4 with NaBH4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "tetrachloroauric acid trihydrate",
+     "volume_mL": 1200,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "reduction of 1200 ml of 0.1 mM tetrachloroauric acid trihydrate (HAuCl4) solution with 600 ml of a freshly prepared aqueous solution containing 51.6 mg of sodium borohydride (NaBH4) under vigorous and constant stirring, overnight at ambient temperature."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "volume_mL": 600,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 51.6,
+     "evidence": "reduction of 1200 ml of 0.1 mM tetrachloroauric acid trihydrate (HAuCl4) solution with 600 ml of a freshly prepared aqueous solution containing 51.6 mg of sodium borohydride (NaBH4) under vigorous and constant stirring, overnight at ambient temperature."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "overnight at ambient temperature"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "overnight at ambient temperature"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5,
+     "sd": null,
+     "evidence": "TEM analysis further confirms the absence of aggregation as well as the formation of ∼5 nm spherical nanoparticles"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 5,
+     "evidence": "TEM analysis further confirms the absence of aggregation as well as the formation of ∼5 nm spherical nanoparticles"
+    },
+    "zeta_mV": {
+     "value": -30,
+     "evidence": "The ζ-potential measurements also followed a similar trend; as expected, the GNP was most negative, with an average of approximately −30 mV."
+    },
+    "spr_nm": {
+     "value": 512,
+     "evidence": "The UV-visible spectrum of unmodified GNPs exhibits a characteristic surface plasmon resonance (SPR) band of spherical gold nanoparticle at 512 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "conjugation of antibody to pre-synthesized GNPs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "C225 (cetuximab)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 µg/ml of antibody (C225 or IgG, respectively) with the core GNP solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "IgG",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 µg/ml of antibody (C225 or IgG, respectively) with the core GNP solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirred vigorously at ambient temperature for 1 hr"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "stirred vigorously at ambient temperature for 1 hr"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 38,
+     "sd": null,
+     "evidence": "The HD increases from 5 nm for the unmodified GNP, to approximately 38 nm for AC4 and 56 nm for AI4"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 38,
+     "evidence": "The HD increases from 5 nm for the unmodified GNP, to approximately 38 nm for AC4 and 56 nm for AI4"
+    },
+    "zeta_mV": {
+     "value": -25,
+     "evidence": "The ζ-Potential starts to become less negative with the addition of C225 and IgG due to the antibody binding."
+    },
+    "spr_nm": {
+     "value": 518,
+     "evidence": "Addition of an anti-EGFR antibody cetuximab (C225), or its non-targeted counterpart immunoglobulin G (IgG) at a concentration of 4 µg/ml to the GNP solution increases the absorbance of the solution with a simultaneous red shift in the λmax value from 512 nm of unmodified GNP to 518 nm for Au-C225 (AC4) and Au-IgG (AI4) conjugates"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "conjugation of gemcitabine to pre-synthesized GNP-antibody conjugates",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "drug",
+     "name": "gemcitabine",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "addition of different concentrations of gemcitabine (1, 2, 4, 6, and 8 µg/ml) to the AC4 and AI4 solutions"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirred vigorously at ambient temperature for 1 hr"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "stirred vigorously at ambient temperature for 1 hr"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 38,
+     "sd": null,
+     "evidence": "The addition of gemcitabine, at all concentrations does not alter the HD of the nanoconjugates"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 38,
+     "evidence": "The addition of gemcitabine, at all concentrations does not alter the HD of the nanoconjugates"
+    },
+    "zeta_mV": {
+     "value": -24,
+     "evidence": "there is a minor increase in ζ-potential with the addition of gemcitabine"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The addition of different concentrations of gemcitabine (1, 2, 4, 6, and 8 µg/ml) to the AC4 and AI4 solutions caused a further red-shift in the λmax from 518 nm to 520 nm for the ACGs and AIGs"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "gemcitabine",
+   "carrier_synthesis_id": "S3",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 38,
+   "surface_chemistry": "C225 (cetuximab) conjugated to GNP, then gemcitabine added",
+   "evidence": "The gemcitabine concentration in the nanoconjugates was determined through high-performance liquid chromatography (HPLC) analysis of the supernatant and subtracted from the total µg added to determine the bound concentration as previously reported"
+  }
+ ],
+ "notes": "The core GNP synthesis is a classic NaBH4 reduction of HAuCl4. The antibody and gemcitabine conjugations are post-synthesis modifications. The hydrodynamic diameter increases with antibody conjugation but remains unchanged with gemcitabine addition. The zeta potential becomes less negative with antibody conjugation and slightly more positive with gemcitabine. The SPR band shifts from 512 nm to 518 nm with antibody and to 520 nm with gemcitabine. The TEM diameter is reported as ~5 nm for the core GNPs.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

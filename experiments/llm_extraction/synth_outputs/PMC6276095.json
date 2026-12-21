@@ -1,0 +1,42 @@
+{
+  "doi": "10.7150/thno.27165",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "HEPES buffer both reduces HAuCl4 and stabilizes ultra-small Au core",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "An aqueous solution of tetrachloroauric acid (HAuCl4·xH2O, 1 mL, 10 mM) was mixed with 9 mL HEPES buffer (pH 7.4, 50 mM)."},
+        {"role": "reducer", "name": "HEPES buffer", "volume_mL": 9, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "An aqueous solution of tetrachloroauric acid (HAuCl4·xH2O, 1 mL, 10 mM) was mixed with 9 mL HEPES buffer (pH 7.4, 50 mM)."}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 10, "evidence": "After 10 min magnetic stirring, the solution color changed from golden yellow to wine red, which is the Au core."},
+      "pH": {"value": 7.4, "evidence": "9 mL HEPES buffer (pH 7.4, 50 mM)"},
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 4, "sd": null, "evidence": "showed a 4 nm particle diameter and 5 nm hydrated particle size (PDI: 0.02)"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 5, "evidence": "showed a 4 nm particle diameter and 5 nm hydrated particle size (PDI: 0.02)"},
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "DPA-Cys peptide conjugation, polylysine (PLL) coating, then RGDDP peptide conjugation (AuNP-DPA)"
+    }
+  ],
+  "drug_loading": [
+    {"drug": "D-peptide p53 activator (DPA-Cys)",
+     "carrier_synthesis_id": "S1",
+     "metric": "other",
+     "definition_given": "mmol/g = peptide molarity/Au mass",
+     "value": 0.5,
+     "particle_size_nm": 5,
+     "surface_chemistry": "DPA-Cys on ultra-small Au core, PLL coating, RGDDP conjugated",
+     "evidence": "the loading of DPA-Cys was found to be 0.5 mmol/g (mmol/g = peptide molarity/Au mass)"}
+  ],
+  "notes": "Main text says color change after ~5 min, Methods says 10 min; Methods value used. Loading unit is mmol peptide per g Au, not percent. Particle size 5 nm for AuNP-DPA is the TEM size of the final conjugate."
+}

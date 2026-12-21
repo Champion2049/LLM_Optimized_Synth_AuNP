@@ -1,0 +1,146 @@
+{
+ "doi": "10.1021/acsami.1c23438",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "BCMN method for fabricating branch patterns of AuNPs",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 13.1,
+     "evidence": "An amount of 13.1 mg of HAuCl4·3H2O was loaded into the solution under vigorous stirring for 72 h to allow the inception of Au seeds (inside the micelle core) covered by polystyrene shells (PS-AuNPs) (Figure 7c)."
+    },
+    {
+     "role": "solvent",
+     "name": "toluene",
+     "volume_mL": 15,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "An amount of 24.3 mg of diblock copolymer P3807-S2VP (Figure 7a) was dispersed into 15 mL of toluene."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": null
+   },
+   "time_min": {
+    "value": 4320,
+    "evidence": "The solution was kept under vigorous stirring for 72 h to obtain a homogeneous monodisperse solution of reverse micelles (Figure 7b). An amount of 13.1 mg of HAuCl4·3H2O was loaded into the solution under vigorous stirring for 72 h to allow the inception of Au seeds (inside the micelle core) covered by polystyrene shells (PS-AuNPs) (Figure 7c)."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 27,
+     "sd": 5,
+     "evidence": "The histogram of the nanoparticle size before the growth process includes two Gaussian distributed populations: patterned AuNPs whose distribution is peaked at 27 nm with a standard deviation of 5 nm and isolated larger gold by-products randomly distributed onto the substrate whose size is 45 ± 7 nm (Figure 1c)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 524,
+     "evidence": "The experimental extinction spectrum of the substrate exhibits two resonances at (i) 524 and (ii) 675 nm (solid black line in Figure 2). (i) Isolated AuNPs give rise to the localized mode at 524 nm, as expected of AuNPs of 30 nm diameter in air,57,58 whereas (ii) patterned AuNPs entail a coupled mode at 675 nm.57"
+    }
+   },
+   "post_synthesis_modification": "CTAB, AgNO3, ascorbic acid growth"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "Growth of AuNPs using CTAB, HAuCl4, AgNO3, and ascorbic acid",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H20",
+     "volume_mL": null,
+     "concentration_mM": 42,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of gold growth solution (CTAB 190 mM, HAuCl4·3H20 42 mM, AgNO3 8 mM, ascorbic acid 100 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of gold growth solution (CTAB 190 mM, HAuCl4·3H20 42 mM, AgNO3 8 mM, ascorbic acid 100 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": 190,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of gold growth solution (CTAB 190 mM, HAuCl4·3H20 42 mM, AgNO3 8 mM, ascorbic acid 100 mM)"
+    },
+    {
+     "role": "other",
+     "name": "AgNO3",
+     "volume_mL": null,
+     "concentration_mM": 8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of gold growth solution (CTAB 190 mM, HAuCl4·3H20 42 mM, AgNO3 8 mM, ascorbic acid 100 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": null
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "The substrates were incubated with 2 mL of gold growth solution (CTAB 190 mM, HAuCl4·3H20 42 mM, AgNO3 8 mM, ascorbic acid 100 mM) for 2 h enabling the increase of AuNP size while holding center-to-center distances (Figure 7f)."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 31,
+     "sd": 6,
+     "evidence": "The histogram after the nanoparticle growth includes three populations: isolated AuNPs whose diameter is 31 ± 6 nm, larger AuNPs of 56 ± 10 nm diameter arranged along the branches, and isolated gold by-products of 90 ± 15 nm size (Figure 1d)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 675,
+     "evidence": "The experimental extinction spectrum of the substrate exhibits two resonances at (i) 524 and (ii) 675 nm (solid black line in Figure 2). (i) Isolated AuNPs give rise to the localized mode at 524 nm, as expected of AuNPs of 30 nm diameter in air,57,58 whereas (ii) patterned AuNPs entail a coupled mode at 675 nm.57"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes a BCMN method for fabricating branch patterns of AuNPs. Two syntheses are extracted: one for the initial PS-AuNPs and a second for the growth of AuNPs using CTAB, HAuCl4, AgNO3, and ascorbic acid. The sizes before and after growth are reported as Gaussian distributions. The growth step is linked to the initial synthesis via 'uses_seed_from'.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

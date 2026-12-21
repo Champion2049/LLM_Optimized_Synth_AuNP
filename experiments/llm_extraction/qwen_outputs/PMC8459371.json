@@ -1,0 +1,69 @@
+{
+ "doi": "10.1021/acsomega.1c00793",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 45,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "45 mL of 1 mM aqueous solution of HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "methanolic R. suaveolens extract",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 33.35,
+     "evidence": "5 mL of methanolic R. suaveolens extract (6.67 mg mL–1)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "at room temperature"
+   },
+   "time_min": {
+    "value": 100,
+    "evidence": "the reduction reaction appears to be completed after about 100 min"
+   },
+   "pH": {
+    "value": 4.5,
+    "evidence": "the HAuCl4 solution had a pH of 4.5"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 47,
+     "sd": null,
+     "evidence": "an average size of 47 nm was calculated"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 20,
+     "evidence": "DLS measurements show a bimodal distribution with the majority of AuNPs having a particle size in the range between 20 and 50 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 530,
+     "evidence": "the plasmon absorption band centered at 530 nm"
+    }
+   },
+   "post_synthesis_modification": "drop cast onto SPCE electrode"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AuNP synthesis uses a plant extract as a reducing agent. The pH increases during the reaction. DLS shows a bimodal distribution with larger particles (100–300 nm) as a minor component. SEM confirms spherical particles of 30–50 nm. The calculated average size from the plasmon resonance peak is 47 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

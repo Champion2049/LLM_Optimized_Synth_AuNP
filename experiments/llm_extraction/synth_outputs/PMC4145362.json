@@ -1,0 +1,35 @@
+{
+  "doi": "10.1186/1556-276x-9-404",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "konjac glucomannan as reducer and stabilizer under NaOH",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 2, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "aqueous HAuCl4 (2 mL, 10 mM) solution was introduced"},
+        {"role": "reducer", "name": "konjac glucomannan (KGM)", "volume_mL": 20, "concentration_mM": null, "concentration_pct_wv": 0.25, "amount_mmol": null, "mass_mg": null,
+         "evidence": "KGM solution (20 mL, 0.25 wt%) under stirring"},
+        {"role": "pH", "name": "NaOH", "volume_mL": 0.4, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "sodium hydroxide solution (0.4 mL, 1 M) was added"}
+      ],
+      "temperature_C": {"value": 50, "evidence": "The mixture was incubated at 50°C for 3 h."},
+      "time_min": {"value": 180, "evidence": "The mixture was incubated at 50°C for 3 h."},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 21.1, "sd": 3.2, "evidence": "with the mean particle diameter = 21.1 nm and σ = 3.2 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 522, "evidence": "all spectra exhibit an absorption peak around 522 nm with no significant peak shift"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "DLS hydrodynamic diameter given only as a time series (20.3 to 39.2 nm), so left null."
+}

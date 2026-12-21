@@ -1,0 +1,59 @@
+{
+  "doi": "10.3390/ijms151019239",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "UV-irradiation photoreduction with heparin as reducer/stabilizer (pharmaceutical-grade heparin)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "heparin (pharmaceutical grade)", "volume_mL": 4, "concentration_mM": 0.833, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "a 4 mL solution of either reactive-grade or pharmaceutical-grade heparin at a concentration of 0.833 mM"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 0.84, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "chloroauric acid at 0.840 mM"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 420, "evidence": "to be irradiated for seven hours inside a home-made aluminum cylindrical UV-reactor"},
+      "pH": null,
+      "product": {
+        "shape": "other",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 532, "evidence": "show two absorption peaks, one at 532 nm and another one at 824 nm"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "UV-irradiation photoreduction with heparin as reducer/stabilizer (reactive-grade heparin)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "heparin (reactive grade)", "volume_mL": 4, "concentration_mM": 0.833, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "a 4 mL solution of either reactive-grade or pharmaceutical-grade heparin at a concentration of 0.833 mM"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 0.84, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "chloroauric acid at 0.840 mM"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 420, "evidence": "to be irradiated for seven hours inside a home-made aluminum cylindrical UV-reactor"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 536, "evidence": "The UV-Vis spectra shows one band at 536 nm and a bump to its right side at 630 nm"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Both grades share one recipe; split into S1 (pharmaceutical) and S2 (reactive grade) by product. Temperature inside reactor 35-37 C (range), so null. Sizes are SEM ranges (45-60 nm quasispherical and 45-75 nm triangles for S1; 30-35 nm quasispherical for S2), left null. S1 shape 'other' because mixture of quasispherical particles and triangles; S1 spr is the 532 nm band (second band 824 nm); S2 shape from 'quasispherical particles'."
+}

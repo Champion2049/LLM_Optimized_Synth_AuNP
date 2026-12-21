@@ -1,0 +1,148 @@
+{
+ "doi": "10.3390/ijms23031382",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Hydrothermal method with citric acid and HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 3,
+     "concentration_mM": 20,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3 mL of 0.02 mol/L of HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "citric acid",
+     "volume_mL": 60,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "60 mL of 0.05 mol/L of citric acid solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PVP",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "added to 10 mL of deionized water and PVP"
+    }
+   ],
+   "temperature_C": {
+    "value": 180,
+    "evidence": "reaction at 180 °C for 12 h"
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "reaction at 180 °C for 12 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5,
+     "sd": null,
+     "evidence": "average diameter of 5 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "SPR absorption peak at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "PVP coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Hydrothermal method with RE(NO3)3 and gold solution",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "gold solution",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "add 10 mL of gold solution"
+    },
+    {
+     "role": "other",
+     "name": "RE(NO3)3",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "solid RE(NO3)3"
+    },
+    {
+     "role": "other",
+     "name": "EDTA",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "EDTA (molar ratio of EDTA: RE(NO3)3 = 1:1)"
+    },
+    {
+     "role": "other",
+     "name": "sodium fluoride",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "dissolved in sodium fluoride in deionized water by ultrasound"
+    }
+   ],
+   "temperature_C": {
+    "value": 190,
+    "evidence": "react at 190 °C for 24 h"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "react at 190 °C for 24 h"
+   },
+   "pH": {
+    "value": 5.5,
+    "evidence": "pH value was adjusted to 5.5 with NaOH"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": {
+     "value": 50,
+     "sd": null,
+     "evidence": "length of 50 nm–100 nm"
+    },
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes two syntheses: one for Au nanoparticles and one for Au-UCNPs. The Au nanoparticles are spherical with an average diameter of 5 nm and a SPR peak at 520 nm. The Au-UCNPs are rod-shaped with a length of 50–100 nm. The paper also discusses the photothermal properties of the Au nanoparticles and their interaction with UCNPs under near-infrared light.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

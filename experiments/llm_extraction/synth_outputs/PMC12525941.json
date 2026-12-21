@@ -1,0 +1,25 @@
+{
+  "doi": "10.3390/nano15191513",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other", "route_reason": "green synthesis with Rosa roxburghii crude extract at room temperature",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 0.06, "concentration_mM": null, "concentration_pct_wv": 10, "amount_mmol": null, "mass_mg": null, "evidence": "A volume of 60 μL of 10% HAuCl4·3H2O solution was dissolved in 60 mL of ultrapure water"},
+        {"role": "reducer", "name": "Rosa roxburghii Tratt. crude extract (RR)", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 40, "evidence": "A total of 0.04 g of RR was dissolved in 10 mL of ultrapure water."}
+      ],
+      "temperature_C": {"value": 25, "evidence": "reaction time of 10 min, and reaction temperature of 25 °C"},
+      "time_min": {"value": 10, "evidence": "We stirred the entire reaction for 10 min."},
+      "pH": null,
+      "product": {"shape": "sphere",
+        "tem_diameter_nm": {"value": 24.3, "sd": 7.61, "evidence": "the average particle size of RR-AuNPs was 24.30 nm with a standard deviation of 7.61 nm"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 50.5, "evidence": "the hydrodynamic diameter of the RR-AuNPs was approximately 50.5 nm, and the zeta potential was about −7.12 mV"},
+        "zeta_mV": {"value": -7.12, "evidence": "the hydrodynamic diameter of the RR-AuNPs was approximately 50.5 nm, and the zeta potential was about −7.12 mV"},
+        "spr_nm": {"value": 530, "evidence": "an asymmetric and narrow characteristic absorption peak was observed at 530 nm"}},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Synthesis stirred at room temperature; 25 C taken from the stated optimal conditions section. Extract concentration optimum 4 mg/mL. Tiopronin is an analyte, not a drug loaded."
+}

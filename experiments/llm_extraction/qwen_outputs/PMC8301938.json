@@ -1,0 +1,60 @@
+{
+ "doi": "10.3390/bios11070229",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction by citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "H[AuCl4]",
+     "volume_mL": 97,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "An aliquot of H[AuCl4] (97 mL, 0.01%) was heated to 100 °C, and sodium citrate (3 mL, 1%) was added."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 3,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "An aliquot of H[AuCl4] (97 mL, 0.01%) was heated to 100 °C, and sodium citrate (3 mL, 1%) was added."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "An aliquot of H[AuCl4] (97 mL, 0.01%) was heated to 100 °C, and sodium citrate (3 mL, 1%) was added."
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "The solution was kept at 100 °C for 30 min and stirred vigorously."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 22.8,
+     "sd": 1.1,
+     "evidence": "In accordance with TEM results, the average diameter of the obtained Au NPs was equal to 22.8 ± 1.1 nm;"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of Au NP–mAb conjugates is described but not considered a separate synthesis as it is a modification of the Au NPs. The paper also discusses silver enhancement and in situ growth, but these are not explicitly described as syntheses.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

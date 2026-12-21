@@ -1,0 +1,65 @@
+{
+ "doi": "10.3390/ph18091294",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4.3H2O",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "MAE and gold (III) chloride trihydrate (HAuCl4.3H2O) (Acros Organic, Geel, Belgium) were combined in a 4:1 ratio in 20 mL of double-distilled water at 70 to 80 °C for the environmentally friendly synthesis of AuNPs."
+    },
+    {
+     "role": "reducer",
+     "name": "Mandragora autumnalis Ethanolic Extract (MAE)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "MAE and gold (III) chloride trihydrate (HAuCl4.3H2O) (Acros Organic, Geel, Belgium) were combined in a 4:1 ratio in 20 mL of double-distilled water at 70 to 80 °C for the environmentally friendly synthesis of AuNPs."
+    }
+   ],
+   "temperature_C": {
+    "value": 75,
+    "evidence": "at 70 to 80 °C"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "After 30 min of sonication, the solution’s color changed from yellow to dark purple."
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 100,
+     "evidence": "DLS size distribution graph of the MAE-AuNPs revealed a dominant peak centered above 100 nm"
+    },
+    "zeta_mV": {
+     "value": -19.07,
+     "evidence": "The zeta potential of the nanoparticles was measured at −19.07 mV"
+    },
+    "spr_nm": {
+     "value": 570,
+     "evidence": "The UV–Vis absorption spectrum of the MAE-AuNPs showed a surface plasmon resonance peak at 570 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The particle size distribution from DLS indicates a dominant peak above 100 nm and a secondary peak above 1000 nm. SEM suggests aggregated structures of ~500 nm. The shape is not explicitly stated, so it is left as null. The zeta potential and SPR are included as reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

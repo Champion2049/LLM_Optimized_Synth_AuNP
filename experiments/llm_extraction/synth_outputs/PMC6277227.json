@@ -1,0 +1,67 @@
+{
+  "doi": "10.1016/j.pacs.2018.11.004",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB-capped seed from NaBH4 reduction",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 4.7, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "A gold seed solution was prepared by vigorous mixing of 4.7 mL of 0.1 M CTAB solution and 25 μL of 50 mM HAuCl4 with 300 μL of 10 mM NaBH4 at 30 °C."},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.025, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "A gold seed solution was prepared by vigorous mixing of 4.7 mL of 0.1 M CTAB solution and 25 μL of 50 mM HAuCl4 with 300 μL of 10 mM NaBH4 at 30 °C."},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.3, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "A gold seed solution was prepared by vigorous mixing of 4.7 mL of 0.1 M CTAB solution and 25 μL of 50 mM HAuCl4 with 300 μL of 10 mM NaBH4 at 30 °C."}
+      ],
+      "temperature_C": {"value": 30, "evidence": "with 300 μL of 10 mM NaBH4 at 30 °C."},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/AgNO3/ascorbic acid growth solution seeded",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 45, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "The GNR growth solution was prepared by mixing 45 mL of 0.2 M CTAB with 9 mL of 5 mM HAuCl4 solution and 112.5 μL of 0.1 M AgNO3."},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 9, "concentration_mM": 5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "The GNR growth solution was prepared by mixing 45 mL of 0.2 M CTAB with 9 mL of 5 mM HAuCl4 solution and 112.5 μL of 0.1 M AgNO3."},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.1125, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "The GNR growth solution was prepared by mixing 45 mL of 0.2 M CTAB with 9 mL of 5 mM HAuCl4 solution and 112.5 μL of 0.1 M AgNO3."},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 5.25, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "After 10 min of stirring, 5.25 mL of 10 mM ascorbic acid was added to the solution."},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.021, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "before addition of 21 μL of the seed solution under vigorous stirring."}
+      ],
+      "temperature_C": {"value": 25, "evidence": "The resulting solution was aged for 12 h at 25 °C"},
+      "time_min": {"value": 720, "evidence": "The resulting solution was aged for 12 h at 25 °C"},
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 700, "evidence": "The peak at ∼700 nm arises from the longitudinal surface plasmon resonance (LSPR) of the GNRs"}
+      },
+      "post_synthesis_modification": "purified by centrifugation and redispersed in 5 mM CTAB"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Input has no section headings; seed kept at 25 C for 2 h before use. No TEM size given."
+}

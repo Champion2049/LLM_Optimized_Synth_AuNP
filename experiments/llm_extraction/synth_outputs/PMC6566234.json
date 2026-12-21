@@ -1,0 +1,37 @@
+{
+  "doi": "10.3390/nano9050709",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Citrate-NaBH4",
+      "route_reason": "citrate-capped small AuNPs by NaBH4 reduction",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "stabilizer", "name": "trisodium citrate", "volume_mL": 2.5, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "A volume of 2.5 mL of 0.01 M citric acid, trisodium salt (TRIS) was added to 95.0 mL of nanopure water under intense stirring."},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 2.5, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Then, 2.5 mL of the 0.01 M HAuCl4 solution was added followed immediately by 3.0 mL of 4 °C 0.1 M sodium borohydride."},
+        {"role": "reducer", "name": "sodium borohydride", "volume_mL": 3.0, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Then, 2.5 mL of the 0.01 M HAuCl4 solution was added followed immediately by 3.0 mL of 4 °C 0.1 M sodium borohydride."},
+        {"role": "solvent", "name": "nanopure water", "volume_mL": 95, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "was added to 95.0 mL of nanopure water under intense stirring."}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 120, "evidence": "The solution was stirred for 2 h."},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 4, "sd": null, "evidence": "on the surface of the rigid GNP core (~4 nm) shell"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "Functionalized with Gd(III)-DO3A-SH and thiolated oligonucleotides (AS1411/CRO/CTR)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "The ~4 nm size is stated as the GNP core in the text; TEM of the functionalized particles gave 3-6 nm cores (a range, not recorded). Shape from 'tailored spherical GNPs (~4 nm)'. Particles are described as citrate-capped; the reducer is NaBH4."
+}

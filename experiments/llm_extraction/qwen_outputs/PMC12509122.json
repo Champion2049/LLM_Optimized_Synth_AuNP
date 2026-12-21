@@ -1,0 +1,70 @@
+{
+ "doi": "10.1021/acsomega.5c06971",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant-mediated synthesis using P. dulce leaf infusion",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 2,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of a 10 mM aqueous solution of chloroauric acid (HAuCl4·3H2O) was added dropwise to the preheated infusion."
+    },
+    {
+     "role": "reducer",
+     "name": "P. dulce leaf infusion",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of the infusion was mixed with 15 mL of deionized water in a glass beaker, resulting in a total volume of 20 mL."
+    },
+    {
+     "role": "solvent",
+     "name": "deionized water",
+     "volume_mL": 15,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of the infusion was mixed with 15 mL of deionized water in a glass beaker, resulting in a total volume of 20 mL."
+    }
+   ],
+   "temperature_C": {
+    "value": 60,
+    "evidence": "The mixture was heated to 60 °C and stirred continuously at 200 rpm for 30 min to activate the phytochemical constituents."
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "The reaction mixture was then stirred for an additional 30 min under the same conditions."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 11.63,
+     "sd": 0.46,
+     "evidence": "The particle size distribution histogram included in the figure indicates a mean diameter of 11.63 ± 0.46 nm, confirming the nanometric scale and uniformity of the colloidal system."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper does not report drug loading or encapsulation efficiency. The SPR peak is not observed in the synthesized AuNPs, which is unusual for spherical AuNPs. The particle size from XRD (12.7 nm) is slightly larger than the TEM-measured size (11.63 nm), which is expected due to the different measurement techniques.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

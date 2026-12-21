@@ -1,0 +1,31 @@
+{
+  "doi": "10.3390/pharmaceutics18050585",
+  "syntheses": [
+    {"id": "S1", "source": "described", "route": "Turkevich", "route_reason": "modified Turkevich, citrate as reductant and stabilizer (non-irradiated Au sample)", "uses_seed_from": null,
+     "reagents": [
+      {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 mL of chloroauric acid dissolved in water with a concentration of 25 mM"},
+      {"role": "pH", "name": "NaOH", "volume_mL": 16.5, "concentration_mM": 20, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "16.5 mL of NaOH (20 mM)"},
+      {"role": "reducer", "name": "sodium citrate", "volume_mL": 1.5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1.5 mL of sodium citrate (50 mL/mg)"}
+     ],
+     "temperature_C": null, "time_min": null, "pH": null,
+     "product": {"shape": "sphere",
+      "tem_diameter_nm": {"value": 16.43, "sd": 0.02, "evidence": "average sizes of 16.43 ± 0.02 nm were obtained for 123 measured nanoparticles"},
+      "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+      "spr_nm": {"value": 522, "evidence": "the irradiated Au(ir) sample showed a maximum at 523 nm, while the non-irradiated Au sample showed a maximum at 522 nm"}},
+     "post_synthesis_modification": "Hydrated into lipid vesicles (AuL) by sonication"},
+    {"id": "S2", "source": "described", "route": "Turkevich", "route_reason": "same recipe, suspension then irradiated with green light (Au(ir) sample)", "uses_seed_from": null,
+     "reagents": [
+      {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 mL of chloroauric acid dissolved in water with a concentration of 25 mM"},
+      {"role": "pH", "name": "NaOH", "volume_mL": 16.5, "concentration_mM": 20, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "16.5 mL of NaOH (20 mM)"},
+      {"role": "reducer", "name": "sodium citrate", "volume_mL": 1.5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1.5 mL of sodium citrate (50 mL/mg)"}
+     ],
+     "temperature_C": null, "time_min": null, "pH": null,
+     "product": {"shape": "sphere",
+      "tem_diameter_nm": {"value": 15.52, "sd": 0.06, "evidence": "15.52 ± 0.06 nm for 100 measured particles"},
+      "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+      "spr_nm": {"value": 523, "evidence": "the irradiated Au(ir) sample showed a maximum at 523 nm, while the non-irradiated Au sample showed a maximum at 522 nm"}},
+     "post_synthesis_modification": "Irradiated 80 min with green light (520 nm filter), then hydrated into lipid vesicles (Au(ir)L)"}
+  ],
+  "drug_loading": [],
+  "notes": "Heating is multi-stage: 100 C for 30 min, then citrate added and 85 C for another 15 min, so temperature and time left null. Citrate amount given as '50 mL/mg' (apparent typo), not converted. S2 is the irradiated Au(ir) sample; irradiation is not a growth step. Hydrodynamic sizes and zeta potentials reported are for vesicle samples, not bare particles."
+}

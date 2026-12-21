@@ -1,0 +1,63 @@
+{
+ "doi": "10.1039/d3ra01078c",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 125,
+     "concentration_mM": 25.4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a 25.4 mM solution of HAuCl4·3H2O (125 mL) was boiled under vigorous stirring at 145 °C"
+    },
+    {
+     "role": "reducer",
+     "name": "Na3C6H5O7",
+     "volume_mL": 12.5,
+     "concentration_mM": 40,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a 40 mM solution of sodium citrate (12.5 mL) was quickly added"
+    }
+   ],
+   "temperature_C": {
+    "value": 145,
+    "evidence": "boiled under vigorous stirring at 145 °C"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "The solution was further stirred for an additional 10 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 22.5,
+     "sd": null,
+     "evidence": "The shape of the cAu NPs was found nearly spherical with an average diameter of 22.5 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 524,
+     "evidence": "The absorption spectrum of cAu NPs depicted in Fig. 2(a) reveals an absorption maximum at 524 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of ZnO is described but not gold-based, so it is not included in the syntheses. The cAu NPs are used in the ZnO electron transport layer but are not modified post-synthesis.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

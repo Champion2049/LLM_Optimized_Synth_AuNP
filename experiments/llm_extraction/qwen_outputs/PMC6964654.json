@@ -1,0 +1,131 @@
+{
+ "doi": "10.3762/bjnano.11.2",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "uses sodium borohydride and PVP for silver nanoparticle synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "silver nitrate",
+     "volume_mL": 150,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 1.1,
+     "mass_mg": 190,
+     "evidence": "Silver nitrate (190 mg, 1.1 mmol) of was dissolved in 150 mL of DI water"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "volume_mL": 30,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.5,
+     "mass_mg": 20,
+     "evidence": "20 mg (0.5 mmol) of sodium borohydride in 30 mL of DI water"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PVP",
+     "volume_mL": 60,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1500,
+     "evidence": "1.5 g of PVP dissolved in 60 mL of DI water"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "dissolved in 150 mL of DI water in a 500 mL Erlenmeyer flask at room temperature"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "The solution became dichroic after few minutes"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 410,
+     "evidence": "The AgNP solution presents a peak around 410 nm"
+    }
+   },
+   "post_synthesis_modification": "PVA coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "uses citrate reduction method for gold nanoparticles",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 95,
+     "concentration_mM": 0.14,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.0133,
+     "mass_mg": null,
+     "evidence": "95 mL of 0.14 mM gold precursor solution (0.133 mL of 0.1 M HAuCl4 in 95 mL of DI water)"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": 5,
+     "concentration_mM": 34,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 50,
+     "evidence": "5 mL of 34 mM citrate solution (50 mg of citrate)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated to 100 °C"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "a gradual color change to red over a period of about 10 minutes"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 16,
+     "sd": 4,
+     "evidence": "We synthesised 16–20 nm spherical gold nanoparticles"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PVA coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper mentions a synthesis of AgNP using sunlight and a photopolymer initiator, but no details are provided for this method. The AgNP and AuNP are embedded in PVA for 3D printing, but this is considered a post-synthesis modification rather than a synthesis step.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

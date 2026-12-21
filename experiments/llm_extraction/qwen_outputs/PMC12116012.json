@@ -1,0 +1,63 @@
+{
+ "doi": "10.3390/s25103228",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of HAuCl4 with citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·4H2O",
+     "volume_mL": 100,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.0 mM AuNPs (100 mL) was injected into a 250 mL flask"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 10,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL sodium citrate (38.8 mM) was quickly added into the above flask"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated to boiling"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "stirred at 125 °C for 30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13,
+     "sd": null,
+     "evidence": "the average diameter of AuNPs is approximately 13 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 518,
+     "evidence": "AuNPs have a sharp absorption peak of 518 nm"
+    }
+   },
+   "post_synthesis_modification": "ATG ligand modification"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes a citrate-mediated synthesis of 13 nm AuNPs. The AuNPs are later modified with ATG ligands for sensing applications. The TEM diameter is reported as approximately 13 nm. The SPR peak is at 518 nm. The post-synthesis modification is noted as ATG ligand modification.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

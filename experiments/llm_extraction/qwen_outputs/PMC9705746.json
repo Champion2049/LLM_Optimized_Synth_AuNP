@@ -1,0 +1,66 @@
+{
+ "doi": "10.3389/fchem.2022.1034060",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction method as reported by Frens",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_mM": 250,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "About 50 ml aqueous solution of 0.25 M HAuCl4 was heated upto boiling with 300 µl (1%) tri sodium citrate"
+    },
+    {
+     "role": "reducer",
+     "name": "tri sodium citrate",
+     "volume_mL": 0.3,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "About 50 ml aqueous solution of 0.25 M HAuCl4 was heated upto boiling with 300 µl (1%) tri sodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated upto boiling"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "With vigorous stirring, the color of the solution at first changes to blue and then turns to reddish pink."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 55,
+     "sd": null,
+     "evidence": "Quasi spherical gold nanocolloids (average particle diameter ∼55 nm) were synthesized"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 534,
+     "evidence": "The UV-Vis spectrum of pristine AuNCs (red trace) shows an intense absorption band peaked at ∼ 534 nm."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis is described as 'quasi spherical' and the size is measured by TEM. The temperature is stated as 'boiling' but not in numeric form. The time is not given as a numeric value.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,41 @@
+{
+  "doi": "10.1038/s41598-018-31793-9",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/HAuCl4 seed reduced with ice-cooled NaBH4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 0.25, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "250 μL of 10 mM HAuCl4·3H2O"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 7.5, "concentration_mM": 93, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "7.5 mL of 93 mM hexadecyltrimethylammonium"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "600 μL of 10 mM ice-cooled sodium borohydride"}
+      ],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB growth solution with AgNO3 and ascorbic acid seeded with S1",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 9.5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "The 9.5 mL CTAB solution was prepared"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.08, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "80 μL of 10 mM silver nitrate"},
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 0.05, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "50 μL of 10 mM HAuCl4·3H2O"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.055, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "55 μL of 100 mM ascorbic acid"},
+        {"role": "seed", "name": "gold seed", "volume_mL": 0.012, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "12 μL of gold seed was added"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 1440, "evidence": "The resultant solution was stored at room temperature for 24 hours"},
+      "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 43.18, "evidence": "GNRs had a longitudinal length of ~43.18 nm"},
+        "rod_width_nm": {"value": 10.3, "evidence": "a transverse length of ~10.3 nm"},
+        "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 753, "evidence": "two absorbance peaks (~514 and ~753 nm)"}},
+      "post_synthesis_modification": "PEG coating with carboxymethyl-PEG-thiol (PGNRs), then encapsulated in PEG microcubes (GNR@MCs)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Seed was stored at room temperature for 4 h after 2 min reaction. Seed volume per growth: 12 uL."
+}

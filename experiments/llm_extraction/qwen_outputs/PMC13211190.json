@@ -1,0 +1,69 @@
+{
+ "doi": "10.3390/s26102967",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of chloroauric acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": 50,
+     "concentration_pct_wv": 0.04,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 mL of 0.04% aqueous chloroauric acid solution"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 5.6,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "addition of 5.6 mL of a 1% trisodium citrate solution"
+    },
+    {
+     "role": "other",
+     "name": "4-mercaptopyridine",
+     "volume_mL": 1,
+     "concentration_mM": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of a 1 μmol L−1 4-MPY solution"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "brought to a vigorous boil, followed immediately by addition of 5.6 mL of a 1% trisodium citrate solution"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "the mixture was kept under reflux with continuous stirring for 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13,
+     "sd": null,
+     "evidence": "an average particle diameter of 13 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "a strong and sharp surface plasmon resonance (SPR) peak centered at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "4-MPY coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of 4-MPY–AuNPs includes a post-synthesis modification with 4-MPY. The TEM diameter is reported as 13 nm. The SPR peak is at 520 nm. The synthesis uses a Turkevich method with citrate reduction. The 4-MPY is added after the citrate reduction and is anchored via Au–S bonds.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

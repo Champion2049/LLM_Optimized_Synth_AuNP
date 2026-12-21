@@ -1,0 +1,104 @@
+{
+ "doi": "10.1016/j.psj.2021.101165",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of HAuCl4 at boil, Bastus protocol seed stage",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "trisodium citrate",
+     "volume_mL": 150,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 97.0,
+     "evidence": "97.0 mg of solid trisodium citrate (analytical pure, Xilong Chemical Co., Ltd., Guangdong, China) was dissolved with 150 mL ultrapure water"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 25 mM HAuCl4 solution was added drop-wise"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "heated for 15 min until rolling boil"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "the reaction mixture was kept boiling under stirring for 10 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "Bastus kinetically controlled growth in citrate",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 1,
+     "concentration_mM": 60,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 60 mM sodium citrate aqueous was added"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of HAuCl4 solution also was added after waiting for 2 min"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "The colloidal gold nanoparticles were cooled to 90°C in a container"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "After 30 min at the same temperature"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Growth step repeated 14 times with 2 mL of colloid removed each time. No particle sizes given. HAuCl4 in growth step assumed same stock as stated for seed (text says 'HAuCl4 solution')."
+}

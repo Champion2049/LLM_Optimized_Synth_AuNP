@@ -1,0 +1,122 @@
+{
+ "doi": "10.3390/bios13121037",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Biosynthesis using peach extract as reducing and stabilizing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.25,
+     "concentration_mM": 6.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.25 mL of the 6.0 mmol L−1 HAuCl4 was quickly added to the dispersion"
+    },
+    {
+     "role": "reducer",
+     "name": "peach extract",
+     "volume_mL": 1.0,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The extract was used as both a reducing and stabilizing agent in the biosynthesis of AuNPs"
+    },
+    {
+     "role": "solvent",
+     "name": "ultrapure water",
+     "volume_mL": 2.25,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2.25 mL of ultrapure water were mixed in a beaker"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "at room temperature (25 °C)"
+   },
+   "time_min": {
+    "value": 3,
+    "evidence": "which was kept under agitation for about 3 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 11.5,
+     "sd": 1.5,
+     "evidence": "TEM images of the samples showed that AuNP-Peach-ext was roughly spherical in shape with an average diameter of around 11.5 ± 1.5 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 535,
+     "evidence": "The spectrum revealed that the synthesized gold nanoparticles absorb light in the wavelength region of 535 nm"
+    }
+   },
+   "post_synthesis_modification": "graphene immobilization"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Immobilization of AuNP-Peach-ext on graphene",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "support",
+     "name": "graphene",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 0.5,
+     "evidence": "0.5 mg of graphene (Gr)"
+    },
+    {
+     "role": "nanoparticle",
+     "name": "AuNP-Peach-ext",
+     "volume_mL": 0.1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 μL of AuNP-Peach-ext"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 1,
+    "evidence": "An ultrasonic bath was utilized for the homogenization of the dispersion (60 s)"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 11.5,
+     "sd": 1.5,
+     "evidence": "The size distribution of the Gr-AuNP-Peach-ext was also counted and the average diameter of AuNP had not changed"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper also mentions a synthesis using ascorbic acid at 90°C, but it is not described in detail and is not linked to a specific synthesis in the methods. It is likely a reference to another method and not part of the described syntheses.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

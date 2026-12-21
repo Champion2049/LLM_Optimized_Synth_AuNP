@@ -1,0 +1,154 @@
+{
+ "doi": "10.1021/acsomega.9b03716",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction of chloroauric acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 50,
+     "concentration_mM": 0.4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 mL of a 0.4 mM chloroauric acid trihydrate (HAuCl4·3H2O) solution"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of freshly prepared trisodium citrate aqueous solution (1% w/v)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "while boiling"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "kept boiling for 30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": "The gold nanoparticle sizes were measured using TEM"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "coating with SiO2 and fluorescent dye",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "TRITC",
+     "volume_mL": 0.05,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 μL of 100 μM aqueous TRITC solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "APTMS",
+     "volume_mL": 0.2,
+     "concentration_mM": 2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 μL (2 mM) of newly prepared 3-aminopropyl trimethoxysilane (APTMS) aqueous solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium silicate",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.54,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "freshly prepared sodium silicate solution (1 mL, 0.54% w/v pH > 12)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "SiO2 coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "coating with SiO2 and octyl groups",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "TMOS",
+     "volume_mL": 0.2,
+     "concentration_mM": 2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mM freshly prepared trimethoxy(octyl)silane (TMOS) aqueous solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium silicate",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.54,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "freshly prepared sodium silicate solution (1 mL, 0.54% w/v pH > 12)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "SiO2 coating with octyl (C8) groups"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper does not report specific sizes for the synthesized nanoparticles in the synthesis sections. TEM images are mentioned but no numerical values are given. The 'tem_diameter_nm' field is left as null. The 'post_synthesis_modification' fields for S2 and S3 are filled based on the text describing the coating processes.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

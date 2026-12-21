@@ -1,0 +1,63 @@
+{
+ "doi": "10.3390/bios12080657",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Custom synthesis involving HAuCl4 and β-CD",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 1.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.1 M PBS containing 1.25 mM HAuCl4"
+    },
+    {
+     "role": "other",
+     "name": "β-CD",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.15,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.15 mg/mL β-CD"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "deposition was performed in a stirred 0.1 M PBS at a fixed potential of −1.4 V"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "deposition time was also optimized (detailed in Section 3.3)"
+   },
+   "pH": {
+    "value": 7.4,
+    "evidence": "electrode at every step was cleaned by 0.01 M PBS (pH = 7.4)"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 65,
+     "sd": 5,
+     "evidence": "homogeneously covered by closely packed nanoparticles with a diameter of 60~70 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "β-CD coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of AuNPs is part of a larger electrodeposition process involving β-CD. The size of the AuNPs is derived from TEM observations. The pH value used in the final cleaning step is reported as 7.4, but the actual pH during synthesis is not specified.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

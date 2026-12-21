@@ -1,0 +1,25 @@
+{
+  "doi": "10.34172/apb.025.43945",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich",
+      "route_reason": "trisodium citrate added to boiling HAuCl4 solution",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 15, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.3, "mass_mg": null, "evidence": "15 mL (0.3 mmol) of gold salt (HAuCl4) was dissolved in 5 mL distilled water"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 0.4, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "0.4 mL of 1% (w/v) trisodium citrate was added"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "till it reached the boiling temperature, at which point 0.4 mL of 1% (w/v) trisodium citrate was added"},
+      "time_min": {"value": 5, "evidence": "After 5 minutes, the reaction was continued on a cold stirrer"},
+      "pH": null,
+      "product": {
+        "shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null,
+        "zeta_mV": {"value": -11.7, "evidence": "increased zeta potential from -11.7 mV to + 27.8 mV"},
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "MUA ligand (pH 8, dialysis), then PEI coating via EDC/NHS and mPEG-Azo conjugation (Au-PEI-Azo-mPEG, APAP NPs); final APAP size about 79.76 nm"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "The excerpt says 15 mL (0.3 mmol) of gold salt dissolved in 5 mL water; volumes recorded as written. Zeta potential -11.7 mV is the value before PEI modification (taken to be for the MUA-treated AuNPs). Tirapazamine/doxorubicin loading numbers are not given in the excerpt."
+}

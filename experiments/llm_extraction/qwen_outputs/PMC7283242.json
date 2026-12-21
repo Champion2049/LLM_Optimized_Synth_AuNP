@@ -1,0 +1,100 @@
+{
+ "doi": "10.1038/s41598-020-66419-6",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "uses GSH and NaBH4 for reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an aqueous solution of tetrachloroauric acid (0.025 M of HAuCl4.3H2O, 1 mL)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "GSH",
+     "volume_mL": 8,
+     "concentration_mM": 19,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an aqueous solution of GSH (0.019 M, 8 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 2,
+     "evidence": "a freshly prepared solution of NaBH4 (2 mg mL−1 in water)"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": null,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "NaOH (0.1 M) was used to bring the pH of the mixture to 8"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "the solution was stirred and left overnight at room temperature for further reaction"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "stirred vigorously for 30 min... after 30 min... stirred and left overnight at room temperature for further reaction"
+   },
+   "pH": {
+    "value": 8,
+    "evidence": "NaOH (0.1 M) was used to bring the pH of the mixture to 8"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": "the image of FESEM exhibited relatively a spherical shape of the gold nanoparticle that were formed with a diameter in the range of 15 to 30 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": "the size of Hsp-AuNPs averaged about 40 nm"
+    },
+    "zeta_mV": {
+     "value": -29.4,
+     "evidence": "the zeta potential reading was −29.40 mV"
+    },
+    "spr_nm": {
+     "value": 533,
+     "evidence": "the absorption spectra of AuNPs at λmax ~533 nm"
+    }
+   },
+   "post_synthesis_modification": "GSH coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "hesperidin",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 40,
+   "surface_chemistry": "GSH-coated AuNPs with electrostatic binding of hesperidin",
+   "evidence": "Hsp was successfully loaded on AuNPs due to the fact that cationic amine group of Hsp and the anionic carboxyl groups of GSH are electrostatically attracted to each other"
+  }
+ ],
+ "notes": "The paper describes a synthesis of GSH-coated AuNPs and their modification with hesperidin. The AuNPs are characterized by FESEM, TEM, DLS, and zeta potential. The drug loading is described as electrostatic binding of hesperidin to GSH-coated AuNPs. The route is labeled as 'Other' because it uses a combination of GSH and NaBH4 for reduction, which is not a standard route like Turkevich or Citrate-NaBH4.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

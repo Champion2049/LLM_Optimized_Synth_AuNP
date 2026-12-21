@@ -1,0 +1,70 @@
+{
+ "doi": "10.1186/s12879-022-07835-z",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_mM": 0.7,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a 50 mL solution containing 0.7 mM of HAuCl4 was prepared"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 5,
+     "concentration_mM": 25.9,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 25.9 mM trisodium citrate were added"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "heated under reflux"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "which was continued for 30 min"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": 5,
+     "evidence": "The single particles size diameter included 20 ± 5 nm using DLS analysis"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 20,
+     "evidence": "The single particles size diameter included 20 ± 5 nm using DLS analysis"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 524,
+     "evidence": "the extinction coefficient of 20 nm AuNPs at 524 nm wavelength"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AuNPs were synthesized using a citrate reduction method and characterized using DLS and TEM. The SPR was reported at 524 nm. The particle size was reported as 20 ± 5 nm via DLS and ~20 nm via TEM. The paper also mentions the use of AuNPs in DNA detection assays, but no drug loading was reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,66 @@
+{
+ "doi": "10.1038/s41598-024-53747-0",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of HAuCl4 under reflux",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_mM": 0.7,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a 50 mL solution containing 0.7 mM of HAuCl4 was heated under reflux."
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 5,
+     "concentration_mM": 25.9,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 25.9 mM trisodium citrate was quickly added to the solution once it reached the boiling point."
+    }
+   ],
+   "temperature_C": {
+    "boiling_or_reflux": true,
+    "evidence": "heated under reflux"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "reflux was continued for 30 min."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": 5,
+     "evidence": "The transmission electron microscopy (TEM) image of the synthesized AuNPs with a mean of diameter 20 nm has been illustrated in Fig. 1A."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 20,
+     "evidence": "The single particles size diameter included 20 ± 5 nm using DLS analysis that shown in Fig. 1B."
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The mixture of AuNPs and AuNP-probe are red with a relatively narrow surface plasmon absorption band at 520 nm in UV–vis spectrum"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper mentions conjugation of AuNPs with probes but does not provide details on drug loading or encapsulation efficiency.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

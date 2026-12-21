@@ -1,0 +1,60 @@
+{
+  "doi": "10.3390/pharmaceutics15030742",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of boiling HAuCl4 solution",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 250,
+          "concentration_mM": 1.0,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "250 mL boiling solution of 1mM HAuCl4"
+        },
+        {
+          "role": "reducer",
+          "name": "sodium citrate",
+          "volume_mL": 25,
+          "concentration_mM": 38.8,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "25 mL of 38.8 mM sodium citrate was added to a 250 mL boiling solution of 1mM HAuCl4"
+        }
+      ],
+      "temperature_C": {
+        "value": null,
+        "boiling_or_reflux": true,
+        "evidence": "250 mL boiling solution of 1mM HAuCl4"
+      },
+      "time_min": {
+        "value": 30,
+        "evidence": "After boiling for 30 min, the solution was cooled to room temperature (RT)"
+      },
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {
+          "value": 30.5,
+          "sd": 0.2,
+          "evidence": "the presence of 30.5 ± 0.2 nm (Figure S1) AuNPs"
+        },
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "PEG coating (AuNP@PEG), then antisense hairpin oligonucleotide conjugation (AuNP@RAB11A)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "The paper refers to protocols in ref. [28] but gives the recipe in the text. The 30.5 ± 0.2 nm AuNP size is stated in a sentence about a peak deviation without naming the measurement technique (UV-Vis/DLS were used for characterization), so it is recorded as tem_diameter_nm with that ambiguity. Particle shape is not named."
+}

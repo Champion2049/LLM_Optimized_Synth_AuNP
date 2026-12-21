@@ -1,0 +1,270 @@
+{
+ "doi": "10.1186/s12951-021-01139-1",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed growth method with CTAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.125,
+     "concentration_pct_wv": 1,
+     "evidence": "125 µL of 1% HAuCl4 was added to cetyltrimethylammonium bromide (CTAB) (0.1 M, 7 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.3,
+     "concentration_mM": 10,
+     "evidence": "300 µL of 0.01 M NaBH4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 7,
+     "concentration_mM": 100,
+     "evidence": "cetyltrimethylammonium bromide (CTAB) (0.1 M, 7 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "it was kept at 30 ℃ for 2 h"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "it was kept at 30 ℃ for 2 h"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5,
+     "evidence": "the average length and width of the prepared GNRs were 75 ± 5 and 5 ± 5 nm, respectively (~ 7:1 aspect ratio)"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed growth method with CTAB",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.3,
+     "concentration_pct_wv": 1,
+     "evidence": "300 µL of 1% HAuCl4 solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 7,
+     "concentration_mM": 100,
+     "evidence": "7 mL of 0.1 M CTAB"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.01,
+     "concentration_mM": 100,
+     "evidence": "10 μL of 0.1 M AgNO3"
+    },
+    {
+     "role": "reducer",
+     "name": "hydroquinone",
+     "volume_mL": 0.12,
+     "concentration_mM": 330,
+     "evidence": "120 μL of 0.33 M hydroquinone"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "allowed to be kept static at 30 ℃ for 12 h"
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "allowed to be kept static at 30 ℃ for 12 h"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 5,
+     "evidence": "the average length and width of the prepared GNRs were 75 ± 5 and 5 ± 5 nm, respectively (~ 7:1 aspect ratio)"
+    },
+    "rod_length_nm": {
+     "value": 75,
+     "evidence": "the average length and width of the prepared GNRs were 75 ± 5 and 5 ± 5 nm, respectively (~ 7:1 aspect ratio)"
+    }
+   },
+   "post_synthesis_modification": "MSN coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Stober method for mesoporous silica coating",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "solvent",
+     "name": "NH3·H2O",
+     "concentration_pct_wv": 28,
+     "evidence": "using 28 wt% NH3·H2O"
+    },
+    {
+     "role": "solvent",
+     "name": "TEOS",
+     "volume_mL": 0.017,
+     "evidence": "addition of 17 μL of TEOS every 30 min four times in total"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "the reaction was performed at room temperature for 12 h"
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "the reaction was performed at room temperature for 12 h"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 135,
+     "evidence": "the average diameter of GNR@MSN was 135 ± 5 nm"
+    }
+   },
+   "post_synthesis_modification": "amino modification with APTES"
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "APTES modification",
+   "uses_seed_from": "S3",
+   "reagents": [
+    {
+     "role": "modifier",
+     "name": "APTES",
+     "volume_mL": 0.015,
+     "evidence": "15 μL of 3-aminopropyltriethoxysilane (APTES) and 85 μL of methanol"
+    }
+   ],
+   "temperature_C": {
+    "value": 75,
+    "evidence": "refluxed at 75 ℃ for 6 h"
+   },
+   "time_min": {
+    "value": 360,
+    "evidence": "refluxed at 75 ℃ for 6 h"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 135,
+     "evidence": "the average diameter of GNR@MSN was 135 ± 5 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG modification with EDC/NHS"
+  },
+  {
+   "id": "S5",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "EDC/NHS coupling for PEG modification",
+   "uses_seed_from": "S4",
+   "reagents": [
+    {
+     "role": "modifier",
+     "name": "NH2-PEG-COOH",
+     "mass_mg": 10,
+     "evidence": "10 mg of NH2-PEG-COOH"
+    },
+    {
+     "role": "catalyst",
+     "name": "EDC",
+     "mass_mg": 68,
+     "evidence": "68 mg of EDC"
+    },
+    {
+     "role": "catalyst",
+     "name": "NHS",
+     "mass_mg": 38,
+     "evidence": "38 mg of NHS"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "the activation reaction proceeded at room temperature (RT) for 24 h"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "the activation reaction proceeded at room temperature (RT) for 24 h"
+   },
+   "product": {
+    "shape": "rod",
+    "hydrodynamic_nm": {
+     "value": 488.9,
+     "evidence": "the hydrodynamic diameter distributions of the prepared NPs were 255.7, 398.7, 488.9, 802.2, and 929.7 nm respectively, corresponding to GNRs, GNR@MSN, GNR@MSN-NH2, pGNR@MSN, and HA-pGNR@MSN"
+    }
+   },
+   "post_synthesis_modification": "HA modification with EDC/NHS"
+  },
+  {
+   "id": "S6",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "EDC/NHS coupling for HA modification",
+   "uses_seed_from": "S5",
+   "reagents": [
+    {
+     "role": "modifier",
+     "name": "HA",
+     "mass_mg": 10,
+     "evidence": "10 mg of HA"
+    },
+    {
+     "role": "catalyst",
+     "name": "EDC/NHS",
+     "concentration_mM": 2,
+     "evidence": "5 mL EDC/NHS (2 mg/mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "the activation reaction proceeded for 12 h"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "the activation reaction proceeded for 12 h"
+   },
+   "product": {
+    "shape": "rod",
+    "hydrodynamic_nm": {
+     "value": 929.7,
+     "evidence": "the hydrodynamic diameter distributions of the prepared NPs were 255.7, 398.7, 488.9, 802.2, and 929.7 nm respectively, corresponding to GNRs, GNR@MSN, GNR@MSN-NH2, pGNR@MSN, and HA-pGNR@MSN"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "PTX",
+   "carrier_synthesis_id": "S6",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 3.82,
+   "particle_size_nm": 929.7,
+   "surface_chemistry": "HA-pGNR@MSN",
+   "evidence": "the drug loading was 3.82%"
+  }
+ ],
+ "notes": "The paper describes a multi-step synthesis involving gold nanorods (GNRs), mesoporous silica (MSN) coating, amino modification, PEGylation, and HA modification. The drug loading of PTX was reported as 3.82% for the final HA-pGNR@MSN nanocomposite. The TEM and hydrodynamic sizes were reported for each step. The zeta potential and FT-IR data were also provided but not extracted here.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

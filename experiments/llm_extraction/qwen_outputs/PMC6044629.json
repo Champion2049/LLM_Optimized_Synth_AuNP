@@ -1,0 +1,73 @@
+{
+ "doi": "10.1021/acsomega.8b00265",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction with boiling",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 50.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.8,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "500 μL and 8 mg/mL of HAuCl4·3H2O"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 6,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "6 mL of 10 mg/mL sodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "boiled under constant stirring"
+   },
+   "time_min": {
+    "value": 4,
+    "evidence": "2 min to achieve particles nucleation. After that, the stirring of the boiling solution was continued for 2 min."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 40,
+     "sd": null,
+     "evidence": "SEM images are reported in Figure 2a, which highlights the presence of quite regular spherical monodisperse nanoparticles with a diameter of approximately 40 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 40,
+     "evidence": "DLS measurements confirmed the AuNP size, providing a hydrodynamic diameter of about 40 nm"
+    },
+    "zeta_mV": {
+     "value": -32,
+     "evidence": "The mean ζ potential has been measured to be −32 ± 1 mV"
+    },
+    "spr_nm": {
+     "value": 530.2,
+     "evidence": "UV–vis absorption spectra of the same AuNPs (solid black line) that reveal an LSPR band centered at 530.2 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves two stages: nucleation and growth. The total time is 4 minutes (2 min for nucleation and 2 min for growth). The temperature is boiling. The shape is explicitly stated as spherical. The DLS and SEM diameters are both reported as 40 nm. The zeta potential and SPR are also reported. The paper discusses protein functionalization and IgG binding, but no drug loading is described.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,73 @@
+{
+ "doi": "10.1557/s43580-022-00262-x",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of AuCl4- with trisodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "immersed into a 10 mM HAuCl4 aqueous solution"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": null,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "immersed into a 100 mM trisodium citrate aqueous solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PEI",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.0,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.0 wt.% PEI aqueous solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 95,
+    "evidence": "heated to 95 °C"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "the temperature was kept between 95 and 100 °C for 60 min to reduction of AuCl4−"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 70,
+     "sd": null,
+     "evidence": "AuNPs with the size of 60–70 nm are observed on the cotton fiber"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 550,
+     "evidence": "the spectrum of C-PEI-Au has a broad peak between 450 and 900 nm with the center at 550 nm due to LSPR of the immobilized AuNPs"
+    }
+   },
+   "post_synthesis_modification": "PEI coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves electrostatic adsorption of AuCl4- on PEI-coated cotton fibers followed by reduction with trisodium citrate. The size of AuNPs is reported as 60–70 nm, and the SPR peak is at 550 nm. The PEI coating is considered a post-synthesis modification.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

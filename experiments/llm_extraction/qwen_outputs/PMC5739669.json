@@ -1,0 +1,161 @@
+{
+ "doi": "10.18632/oncotarget.22387",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "chloroauric acid was reduced by trisodium citrate and NaBH4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "chloroauric acid was reduced by trisodium citrate and NaBH4 to obtain gold nanospheres"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "chloroauric acid was reduced by trisodium citrate and NaBH4 to obtain gold nanospheres"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "chloroauric acid was reduced by trisodium citrate and NaBH4 to obtain gold nanospheres"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": null,
+     "evidence": null
+    }
+   },
+   "post_synthesis_modification": "hollow structure formed by etching with HF"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "monodispersed silica spheres as Stober method described",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "monodispersed silica spheres",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "prepared monodispersed silica spheres as Stober method described"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": null,
+     "evidence": null
+    }
+   },
+   "post_synthesis_modification": "used as template for hollow gold nanoparticles"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "licochalcone A",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": {
+    "value": 300,
+    "evidence": "formed as pherical appearance of diameters of 300 nm nanoparticle with smooth surface instead of its own tiny gold particles"
+   },
+   "surface_chemistry": null,
+   "evidence": "licochalcone A would be attached on the surface of gold nanoparticles homogeneously and tightly like a membranous state, formed as pherical appearance of diameters of 300 nm nanoparticle with smooth surface instead of its own tiny gold particles"
+  },
+  {
+   "drug": "licochalcone A",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": {
+    "value": 800,
+    "evidence": "the diameter sharply increased for about 800nm"
+   },
+   "surface_chemistry": null,
+   "evidence": "licochalcone A was not only loaded on the wall of hollow gold nanoparticles by a stable structure, but also formed the original drug's crystal out of gold nanoparticles and the diameter sharply increased for about 800nm"
+  }
+ ],
+ "notes": "The paper describes the synthesis of hollow gold nanoparticles using a template method with silica spheres. The drug licochalcone A is loaded onto the hollow gold nanoparticles, but the exact loading content or efficiency is not quantified. The particle sizes of the drug-loaded nanoparticles are reported as 300 nm and 800 nm based on SEM imaging. The synthesis of the drug licochalcone A is described but not relevant to the nanoparticle synthesis.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,73 @@
+{
+ "doi": "10.3390/pharmaceutics13040513",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "Turkevich method stated, citrate added to refluxing HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.474,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Here, 0.474 mL of HAuCl4 was added with 18 mL of water."
+    },
+    {
+     "role": "solvent",
+     "name": "water",
+     "volume_mL": 18,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Here, 0.474 mL of HAuCl4 was added with 18 mL of water."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 2.0,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 22.8,
+     "evidence": "Sodium citrate (22.8 mg) was dissolved in 2.0 mL of water"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "When aqueous solution of HAuCl4 was refluxed"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "The reflux was continued under constant agitation (6× g) for 30 min"
+   },
+   "pH": {
+    "value": 5.5,
+    "evidence": "AuNPs were synthesized following the Turkevich method at pH 5.5."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 18,
+     "sd": 4,
+     "evidence": "representative TEM micrograph of spherical AuNPs with an average diameter of 18 ± 4 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "Adjusted to pH 8.8 and immobilised on drug-loaded beta-cyclodextrin nanosponges"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Reflux reported at 186 C gas-liquid equilibrium; not recorded as the value looks unlike water reflux. HAuCl4 concentration not given. Excerpt truncated before drug loading results; nanosponge synthesis is not gold."
+}

@@ -1,0 +1,79 @@
+{
+ "doi": "10.3390/v11121111",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "The synthesis was performed according to the Turkevich method.",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 1 mM HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "garlic extract",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.1 mg/mL of garlic extract"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The pH of the resulting solution was adjusted with NaOH at 1 N until reaching a pH of 9"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated to 100 ± 5 °C"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "heated to 100 ± 5 °C with constant agitation for 20 min"
+   },
+   "pH": {
+    "value": 9,
+    "evidence": "until reaching a pH of 9"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 11,
+     "evidence": "the histogram of particle size distribution from TEM obtained was 11 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 6,
+     "evidence": "the average size was of 6 nm"
+    },
+    "zeta_mV": {
+     "value": 21.2,
+     "evidence": "The zeta potential was of +21.2 mV"
+    },
+    "spr_nm": {
+     "value": 537,
+     "evidence": "The ultraviolet-visible spectroscopy of AuNPs-As showed a characteristic resonance plasmon at 537 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis uses garlic extract as a reducing agent. The particle size was measured by both DLS and TEM. The zeta potential and SPR are reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

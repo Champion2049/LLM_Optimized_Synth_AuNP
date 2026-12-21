@@ -1,0 +1,166 @@
+{
+ "doi": "10.1177/1559325818789841",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method by El-Sayed",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2.5,
+     "concentration_mM": 1.0,
+     "evidence": "2.5 mL of HAuCl4 (1 mmol/L)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10.0,
+     "evidence": "0.6 mL freshly prepared 10 mmol/L NaBH4 solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 7.5,
+     "concentration_mM": 100.0,
+     "evidence": "7.5 mL of CTAB (0.1 mol/L)"
+    }
+   ],
+   "temperature_C": {
+    "value": 28,
+    "evidence": "under vigorous stirring at 28°C"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "After 2 hours"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 10.8,
+     "evidence": "the average aspect ratio of the GNRs were around 4.2 (length 44.3 nm and width 10.8 nm)"
+    },
+    "rod_length_nm": {
+     "value": 44.3,
+     "evidence": "the average aspect ratio of the GNRs were around 4.2 (length 44.3 nm and width 10.8 nm)"
+    },
+    "spr_nm": {
+     "value": 810,
+     "evidence": "The 810 nm was for CTAB-GNRs"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method by El-Sayed",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 12,
+     "concentration_mM": 1.0,
+     "evidence": "12 mL of 1 mmo/L HAuCl4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 13.2,
+     "concentration_mM": 100.0,
+     "evidence": "13.2 mL of 0.1 mol/L CTAB"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.24,
+     "concentration_mM": 10.0,
+     "evidence": "240μL of 10 mmol/L silver nitrate aqueous solution"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": 0.22,
+     "concentration_mM": 2000.0,
+     "evidence": "220 μL of 2 mol/L hydrochloric acid"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.192,
+     "concentration_mM": 100.0,
+     "evidence": "192 μL of 0.1 mol/L ascorbic acid"
+    }
+   ],
+   "temperature_C": {
+    "value": 28,
+    "evidence": "aged for 5 hours to ensure full growth at 28°C"
+   },
+   "time_min": {
+    "value": 300,
+    "evidence": "aged for 5 hours"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 10.8,
+     "evidence": "the average aspect ratio of the GNRs were around 4.2 (length 44.3 nm and width 10.8 nm)"
+    },
+    "rod_length_nm": {
+     "value": 44.3,
+     "evidence": "the average aspect ratio of the GNRs were around 4.2 (length 44.3 nm and width 10.8 nm)"
+    },
+    "spr_nm": {
+     "value": 813,
+     "evidence": "the 813 nm was for the GNRs@PAA"
+    }
+   },
+   "post_synthesis_modification": "PAA coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "polyacrylic acid (PAA) coating via layer-by-layer approach",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "PAA-450000g/mol",
+     "mass_mg": 2,
+     "evidence": "2 mg/mL PAA-450 000g/moL"
+    },
+    {
+     "role": "solvent",
+     "name": "NaCl",
+     "concentration_mM": 10,
+     "evidence": "in a 10 mmol/L NaCl solution"
+    }
+   ],
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 10.8,
+     "evidence": "the average aspect ratio of the GNRs were around 4.2 (length 44.3 nm and width 10.8 nm)"
+    },
+    "rod_length_nm": {
+     "value": 44.3,
+     "evidence": "the average aspect ratio of the GNRs were around 4.2 (length 44.3 nm and width 10.8 nm)"
+    },
+    "spr_nm": {
+     "value": 813,
+     "evidence": "the 813 nm was for the GNRs@PAA"
+    }
+   }
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The PAA coating was applied to GNRs@PAA in a separate step (S3) and is considered a post-synthesis modification. The PAA-15000g/mol was also mentioned but no specific synthesis details were provided.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,73 @@
+{
+ "doi": "10.3389/fmolb.2023.1340212",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 1,
+     "concentration_mM": 10,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of a 1% AuHCl4·3H2O solution"
+    },
+    {
+     "role": "reducer",
+     "name": "tri-sodium citrate",
+     "volume_mL": 4,
+     "concentration_mM": 10,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 mL of 1% tri-sodium citrate"
+    },
+    {
+     "role": "stabilizer",
+     "name": "tannic acid",
+     "volume_mL": 0.5,
+     "concentration_mM": 10,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 mL of tannic acid 1%"
+    }
+   ],
+   "temperature_C": {
+    "value": 60,
+    "evidence": "The mixture was then agitated at 60°C for a few minutes"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "a few minutes"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13,
+     "sd": null,
+     "evidence": "observed to have spherical structures with average sizes of 13 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "the typical characteristic peak of PeGylated-AuNPs near 520 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The PEGylation step is described as a post-synthesis modification. The TEM size of 13 nm is reported after PEGylation and conjugation with ZnPcS4 and anti-GCC antibody. The SPR peak at 520 nm is consistent with spherical AuNPs. The paper does not provide details on the amount of PEG or ZnPcS4 loaded.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

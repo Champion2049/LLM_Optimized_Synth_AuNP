@@ -1,0 +1,75 @@
+{
+ "doi": "10.1002/advs.202001864",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "bPEI-mediated reduction of HAuCl4 at 95 C, pH 9.5",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 0.068,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "6.8 × 10−2 × 10−3 m HAuCl4 was mixed with 10 mL 25 kDa bPEI solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "branched PEI (25 kDa)",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL 25 kDa bPEI solution at a concentration of 10 mg mL−1"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The reaction pH was adjusted to 9.5 with 0.5 m sodium hydroxide"
+    }
+   ],
+   "temperature_C": {
+    "value": 95,
+    "evidence": "placed in an oil bath at 95 °C"
+   },
+   "time_min": {
+    "value": 35,
+    "evidence": "stirred with a mechanical stirrer at a constant speed of 350 rmp for 35 min"
+   },
+   "pH": {
+    "value": 9.5,
+    "evidence": "The reaction pH was adjusted to 9.5 with 0.5 m sodium hydroxide"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 7.56,
+     "sd": 0.05,
+     "evidence": "PEI) coated Au NPs with spherical shape and an average size of 7.56 ± 0.05 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 535,
+     "evidence": "surface plasmon absorption band located at 535 nm"
+    }
+   },
+   "post_synthesis_modification": "coated with bPEI; later mixed with CNTs and TiO2"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "HAuCl4 concentration given as '6.8 × 10−2 × 10−3 m' (0.068 mM). CdSe QD syntheses ignored."
+}

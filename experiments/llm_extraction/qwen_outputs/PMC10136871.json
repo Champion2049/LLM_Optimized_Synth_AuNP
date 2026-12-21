@@ -1,0 +1,70 @@
+{
+ "doi": "10.3390/bios13040467",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed-mediated growth method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 25,
+     "concentration_mM": 2.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "25 mL of 2 mM HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "Na2S2O3",
+     "volume_mL": 30,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "30 mL of 0.5 mM Na2S2O3"
+    },
+    {
+     "role": "reducer",
+     "name": "Na2S2O3",
+     "volume_mL": 12.5,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "12.5 mL of 0.5 mM Na2S2O3"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 54,
+    "evidence": "9 min and, during this time, it changes its color from an initial pale yellow, to light brown, dark brown, and, finally, deep red. After that time, a second addition of 12.5 mL of 0.5 mM Na2S2O3 promotes the growth of the seeds, and thus, the formation of the AuNTs. The previous mixture is kept under stirring for 45 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "nanotube",
+    "tem_diameter_nm": {
+     "value": 80,
+     "sd": null,
+     "evidence": "present an average side length of 80 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 970,
+     "evidence": "LSPR band presented a maximum absorbance centered at ca. 970 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis is described as a seed-mediated growth method, but the text does not explicitly state that a separate seed synthesis was used. The growth step is described as part of the same process. The shape is inferred as 'nanotube' from the text, which is not a standard shape in the schema, but the most accurate description.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,55 @@
+{
+  "doi": "10.1021/acsomega.1c02327",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "in situ reduction of HAuCl4 by sodium ascorbate with calixarene-diazonium C1",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.15, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "150 μL of an aqueous solution of AgNO3 (10 mM) or HAuCl4 (10 mM)"},
+        {"role": "stabilizer", "name": "calix[4]arene-diazonium C1", "volume_mL": 0.36, "concentration_mM": 5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "360 μL of an aqueous solution of C1 (5 mM) or C2 (5 mM)"},
+        {"role": "reducer", "name": "sodium ascorbate", "volume_mL": 0.41, "concentration_mM": 15, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "410 μL of an aqueous solution of sodium ascorbate (15 mM) was added"}
+      ],
+      "temperature_C": {"value": 60, "evidence": "the resulting solution was stirred for 16 h at 60 °C"},
+      "time_min": {"value": 960, "evidence": "the resulting solution was stirred for 16 h at 60 °C"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 15, "sd": 2, "evidence": "core sizes of 18 ± 3 and 15 ± 2 nm for AgNPs-C1 and AuNPs-C1, respectively"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 32, "evidence": "average hydrodynamic diameters of 37 and 32 nm for AgNPs-C1 and AuNPs-C1, respectively"},
+        "zeta_mV": null,
+        "spr_nm": {"value": 525, "evidence": "maximum of absorbance at 418, 421, 525, and 538 nm, respectively"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "in situ reduction of HAuCl4 by sodium ascorbate with calixarene-diazonium C2 (PEG)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.15, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "150 μL of an aqueous solution of AgNO3 (10 mM) or HAuCl4 (10 mM)"},
+        {"role": "stabilizer", "name": "calix[4]arene-diazonium C2", "volume_mL": 0.36, "concentration_mM": 5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "360 μL of an aqueous solution of C1 (5 mM) or C2 (5 mM)"},
+        {"role": "reducer", "name": "sodium ascorbate", "volume_mL": 0.41, "concentration_mM": 15, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "410 μL of an aqueous solution of sodium ascorbate (15 mM) was added"}
+      ],
+      "temperature_C": {"value": 60, "evidence": "the resulting solution was stirred for 16 h at 60 °C"},
+      "time_min": {"value": 960, "evidence": "the resulting solution was stirred for 16 h at 60 °C"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 12, "sd": 2, "evidence": "core sizes of 11 ± 2 and 12 ± 2 nm were observed for AgNPs-C2 and AuNPs-C2"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 46, "evidence": "Hydrodynamic diameters of 46 and 50 nm were measured for AuNPs-C2 and AgNPs-C2"},
+        "zeta_mV": null,
+        "spr_nm": {"value": 538, "evidence": "maximum of absorbance at 418, 421, 525, and 538 nm, respectively"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "One general recipe for AuNPs-C1 and AuNPs-C2 (pH 7-9 by NaOH, range so left null). Silver and Ag/Au alloy particles ignored. NaBH4 variant gave ~6 nm but only for AgNPs."
+}

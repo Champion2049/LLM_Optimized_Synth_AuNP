@@ -1,0 +1,103 @@
+{
+ "doi": "10.1021/acs.langmuir.6c00514",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom synthesis using oleylamine and tert-butylamine borane complex",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "tetrachloroauric(III) acid trihydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 100,
+     "evidence": "100 mg of tetrachloroauric(III) acid trihydrate HAuCl4·3H2O."
+    },
+    {
+     "role": "solvent",
+     "name": "n-pentane",
+     "volume_mL": 9,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a mixture of 9 mL of n-pentane (Carl Roth, 99%) and 9 mL oleylamine (Sigma Alrich, technical grade, 80–90%) was added to 100 mg of tetrachloroauric(III) acid trihydrate HAuCl4·3H2O."
+    },
+    {
+     "role": "stabilizer",
+     "name": "oleylamine",
+     "volume_mL": 9,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a mixture of 9 mL of n-pentane (Carl Roth, 99%) and 9 mL oleylamine (Sigma Alrich, technical grade, 80–90%) was added to 100 mg of tetrachloroauric(III) acid trihydrate HAuCl4·3H2O."
+    },
+    {
+     "role": "reducer",
+     "name": "tert-butylamine borane complex",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 40,
+     "evidence": "40 mg tert-butylamine borane complex (Fluka, 97%) was added to the gold precursor solution."
+    },
+    {
+     "role": "solvent",
+     "name": "n-pentane",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a mixture of 1 mL n-pentane, 1 mL of oleylamine and 40 mg tert-butylamine borane complex (Fluka, 97%) was added to the gold precursor solution."
+    },
+    {
+     "role": "stabilizer",
+     "name": "oleylamine",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a mixture of 1 mL n-pentane, 1 mL of oleylamine and 40 mg tert-butylamine borane complex (Fluka, 97%) was added to the gold precursor solution."
+    }
+   ],
+   "temperature_C": {
+    "value": 22,
+    "evidence": "The mixture was stirred (with a magnetic stirrer bar) for 21 min at 22 °C under an argon atmosphere."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "The mixture was stirred for 21 min at 22 °C under an argon atmosphere. Then, a mixture of 1 mL n-pentane, 1 mL of oleylamine and 40 mg tert-butylamine borane complex (Fluka, 97%) was added to the gold precursor solution. The mixture was stirred for 60 min."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 4,
+     "sd": null,
+     "evidence": "Gold nanoparticles (AuNPs) with a core diameter of 4 nm were synthesized following a method described previously."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes a synthesis of 4 nm AuNPs using oleylamine and tert-butylamine borane complex. The synthesis is described in detail. The paper also mentions other AuNPs with diameters of 8.1 nm and 3.8 nm, but these are not synthesized in the described method and are not included in the syntheses array. The 3.8 nm AuNPs are synthesized using 'well-established methods' and are not described in detail.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

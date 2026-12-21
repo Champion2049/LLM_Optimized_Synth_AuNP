@@ -1,0 +1,173 @@
+{
+ "doi": "10.1016/j.jpha.2025.101234",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom synthesis of Cu-NMOF@AuPt nanoparticles",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·4H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "chloroauric acid tetrahydrate (HAuCl4·4H2O)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "sodium borohydride (NaBH4)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PVP",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "polyvinyl pyrrolidone (PVP)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": null,
+     "evidence": "HRTEM images revealed a crystalline distribution of AuPt NPs on Cu-NMOF with an average size of ∼15 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 175.6,
+     "evidence": "the average diameter of Cu-NMOF@AuPt was 175.6 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "HRP conjugation and aptamer functionalization"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom synthesis of NiCo-M (Cu/Fe/Zn) MOFs",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "metal",
+     "name": "Ni(CH3COO)2·4H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.6,
+     "mass_mg": null,
+     "evidence": "Ni (CH3COO)2·4H2O (0.6 mmol)"
+    },
+    {
+     "role": "metal",
+     "name": "Co(CH3COO)2·4H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.3,
+     "mass_mg": null,
+     "evidence": "Co (CH3COO)2·4H2O (0.3 mmol)"
+    },
+    {
+     "role": "metal",
+     "name": "Cu(CH3COO)2·H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.1,
+     "mass_mg": null,
+     "evidence": "Cu (CH3COO)2·H2O (0.1 mmol)"
+    },
+    {
+     "role": "ligand",
+     "name": "terephthalic acid (PTA)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 1,
+     "mass_mg": null,
+     "evidence": "pure terephthalic acid (PTA) (1 mmol)"
+    },
+    {
+     "role": "solvent",
+     "name": "N,N-dimethylformamide (DMF)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL N, N-dimethylformamide (DMF) solution and 5 mL of DMF"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirred at room temperature for 1 h"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "stirred at room temperature for 1 h"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "nanosheet",
+    "tem_diameter_nm": {
+     "value": 0.5,
+     "sd": null,
+     "evidence": "atomic force microscopy (AFM) image of the ultrathin nanosheet structure (∼0.5 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": null,
+   "metric": "other",
+   "definition_given": null,
+   "value": 1000,
+   "particle_size_nm": null,
+   "surface_chemistry": null,
+   "evidence": "However, cell viability decreased after 48 h of culture in the presence of DOX, especially in the group treated with 1000 nM DOX."
+  }
+ ],
+ "notes": "The synthesis of Cu-NMOF@AuPt nanoparticles is described but not fully detailed. The NiCo-M (Cu/Fe/Zn) MOFs are synthesized using a one-pot method. Drug loading data for doxorubicin is reported but not in the context of a specific carrier synthesis.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

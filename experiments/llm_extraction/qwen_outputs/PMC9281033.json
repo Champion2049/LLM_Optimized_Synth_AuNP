@@ -1,0 +1,217 @@
+{
+ "doi": "10.1186/s12951-022-01535-1",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.25,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "250 μL HAuCl4 (0.1 M) was mixed with 100 mL of deionized water"
+    },
+    {
+     "role": "reducer",
+     "name": "NaCit",
+     "volume_mL": 2.5,
+     "concentration_mM": 10000,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "adding 2.5 mL of 1% NaCit"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heating to boiling"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "further heating for 20 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15.26,
+     "sd": 0.22,
+     "evidence": "an average diameter of 15.26 ± 0.22 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 24.63,
+     "evidence": "zeta potential values of AuNPs@Van, NiO NPs and NAV were 24.63 ± 0.31, -5.42 ± 0.47 and 12.67 ± 1.36 mV"
+    },
+    "spr_nm": {
+     "value": 512,
+     "evidence": "the absorption peak at 512 nm was the typical absorption peak of AuNPs@Van"
+    }
+   },
+   "post_synthesis_modification": "Van modification via Au–S bonds"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "thermal hydrolysis method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "NiCl2",
+     "volume_mL": 4.0,
+     "concentration_mM": 4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4.0 mM NiCl2"
+    },
+    {
+     "role": "stabilizer",
+     "name": "NaCit",
+     "volume_mL": 1.7,
+     "concentration_mM": 1700,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.7 mM NaCit"
+    },
+    {
+     "role": "solvent",
+     "name": "DEG",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 mL DEG"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": 6.0,
+     "concentration_mM": 15000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "15 mM of NaOH was added to 6.0 mL of DEG solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 200,
+    "evidence": "heating to 200 °C"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "After 2 h of reaction"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 177.45,
+     "sd": 5.43,
+     "evidence": "an average diameter of 177.45 ± 5.43 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -5.42,
+     "evidence": "zeta potential values of AuNPs@Van, NiO NPs and NAV were 24.63 ± 0.31, -5.42 ± 0.47 and 12.67 ± 1.36 mV"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "AuNPs@Van self-assembled via electrostatic interaction"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "electrostatic self-assembly",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "AuNPs@Van",
+     "volume_mL": 75,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "adding the above prepared AuNPs (75 mL) and incubation for another 8 h"
+    },
+    {
+     "role": "other",
+     "name": "Van",
+     "volume_mL": 1.0,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 10,
+     "evidence": "10 mg of Van was dissolved in 1.0 mL of deionized water"
+    },
+    {
+     "role": "other",
+     "name": "NH2-PEG-SH",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "mixed with NH2-PEG-SH (MW: 2000 Da)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 16,
+    "evidence": "slowly shaken at room temperature for 8 h to thiolate the Van, followed by adding the above prepared AuNPs (75 mL) and incubation for another 8 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 193.08,
+     "sd": 1.61,
+     "evidence": "the size of NAV was 193.08 ± 1.61 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 12.67,
+     "evidence": "zeta potential values of AuNPs@Van, NiO NPs and NAV were 24.63 ± 0.31, -5.42 ± 0.47 and 12.67 ± 1.36 mV"
+    },
+    "spr_nm": {
+     "value": 512,
+     "evidence": "the absorption peak at 512 nm was the typical absorption peak of AuNPs@Van"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "vancomycin",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 15.26,
+   "surface_chemistry": "Van modification via Au–S bonds",
+   "evidence": "the load of Van on AuNPs@Van was calculated according to the standard absorption curve of Van"
+  }
+ ],
+ "notes": "The synthesis of AuNPs@Van involves two steps: first the synthesis of AuNPs via citrate reduction, then the modification with vancomycin via EDC/NHS coupling and Au–S bonding. The final NAV synthesis involves electrostatic self-assembly of AuNPs@Van and NiO NPs. The drug loading of vancomycin on AuNPs@Van was calculated but the exact value is not provided in the text.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

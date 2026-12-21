@@ -1,0 +1,69 @@
+{
+ "doi": "10.7150/thno.11679",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "GC-coated gold nanoparticles synthesized via a custom method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 100,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of HAuCl4·3H2O solution (1 mM) was added quickly."
+    },
+    {
+     "role": "stabilizer",
+     "name": "GC",
+     "volume_mL": 300,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.1,
+     "amount_mmol": null,
+     "mass_mg": 300,
+     "evidence": "GC (300 mg) was dissolved in 300 mL of water (0.1 wt/wt %)."
+    }
+   ],
+   "temperature_C": {
+    "value": 70,
+    "evidence": "The solution was kept at 70oC under stirring until the color of solution changed from light yellow to deep red in 8 hours."
+   },
+   "time_min": {
+    "value": 480,
+    "evidence": "The solution was kept at 70oC under stirring until the color of solution changed from light yellow to deep red in 8 hours."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 30,
+     "sd": null,
+     "evidence": "Transmission electron microscopic images of fib-GC-AuNPs showed that the diameter in a desiccated state was approximately 30 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 127.4,
+     "evidence": "The hydrodynamic diameter of GC-AuNPs and fib-GC-AuNPs measured in aqueous condition with dynamic light scattering were 119.9 ± 2.8 nm (PDI 0.0005) and 127.4 ± 2.7 nm (PDI 0.0004), respectively."
+    },
+    "zeta_mV": {
+     "value": 16,
+     "evidence": "GC-AuNPs showed positive ζ- potential value (16 ± 0.3 mV)."
+    },
+    "spr_nm": {
+     "value": 525,
+     "evidence": "The surface plasmon resonance peak of fib-GC-AuNPs was not changed at about 525 nm for 2 days."
+    }
+   },
+   "post_synthesis_modification": "fibrin-targeting peptides conjugated"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of fib-GC-AuNPs involved conjugation of fibrin-targeting peptides, which is considered a post-synthesis modification. The TEM diameter refers to the desiccated state, while the hydrodynamic diameter is measured in aqueous conditions.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

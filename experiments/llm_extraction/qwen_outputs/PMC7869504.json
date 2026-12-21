@@ -1,0 +1,179 @@
+{
+ "doi": "10.1186/s12951-020-00754-8",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated template-assisted protocol",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Chloroauric acid (HAuCl4·3H2O), sodium borohydride (NaBH4), cetyltrimethyl ammonium bromide (CTAB), silver nitrate (AgNO3), tetraethylorthsilicate (TEOS), 3-(Methacryloxy) propyl triethoxysilane (MPS), N-isopropylacrylamide (NIPAM), N,N’-Methylenebis (acrylamide) (MBA), sodium dodecyl sulfate (SDS), potassium persulfate (KPS), poly(vinylpyrrolidone) (PVP, 24,000) were purchased from Sigma-Aldrich."
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Chloroauric acid (HAuCl4·3H2O), sodium borohydride (NaBH4), cetyltrimethyl ammonium bromide (CTAB), silver nitrate (AgNO3), tetraethylorthsilicate (TEOS), 3-(Methacryloxy) propyl triethoxysilane (MPS), N-isopropylacrylamide (NIPAM), N,N’-Methylenebis (acrylamide) (MBA), sodium dodecyl sulfate (SDS), potassium persulfate (KPS), poly(vinylpyrrolidone) (PVP, 24,000) were purchased from Sigma-Aldrich."
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Chloroauric acid (HAuCl4·3H2O), sodium borohydride (NaBH4), cetyltrimethyl ammonium bromide (CTAB), silver nitrate (AgNO3), tetraethylorthsilicate (TEOS), 3-(Methacryloxy) propyl triethoxysilane (MPS), N-isopropylacrylamide (NIPAM), N,N’-Methylenebis (acrylamide) (MBA), sodium dodecyl sulfate (SDS), potassium persulfate (KPS), poly(vinylpyrrolidone) (PVP, 24,000) were purchased from Sigma-Aldrich."
+    },
+    {
+     "role": "stabilizer",
+     "name": "PVP",
+     "volume_mL": 4,
+     "concentration_mM": null,
+     "concentration_pct_wv": 25,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 mL of a 25 mg/mL PVP aqueous solution was added to 20 mL of the AuNR solution under gentle stirring for 15 h."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": "The mixture reacted for 3 days at 28 °C."
+   },
+   "time_min": {
+    "value": 4320,
+    "evidence": "The mixture reacted for 3 days at 28 °C."
+   },
+   "pH": {
+    "value": 10.0,
+    "evidence": "100 µL of 0.1 M NaOH solution was added under stirring."
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 9.3,
+     "sd": 1.2,
+     "evidence": "AuNRs exhibit good uniformity with a length of 59 ± 3.6 nm and a width of 9.3 ± 1.2 nm."
+    },
+    "rod_length_nm": {
+     "value": 59.0,
+     "sd": 3.6,
+     "evidence": "AuNRs exhibit good uniformity with a length of 59 ± 3.6 nm and a width of 9.3 ± 1.2 nm."
+    },
+    "hydrodynamic_nm": {
+     "value": 200.9,
+     "evidence": "Dynamic light scattering (DLS) further revealed that Nanocom-ICG has a narrow size distribution with an average diameter of 200.9 nm."
+    },
+    "spr_nm": {
+     "value": 790,
+     "evidence": "The AuNR has two adsorption bands: a weak transverse surface plasmon resonance wavelength (TSPRW) at approximately 520 nm and a strong longitudinal surface plasmon resonance wavelength (LSPRW) at approximately 790 nm."
+    }
+   },
+   "post_synthesis_modification": "mesoporous silica coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "seeded precipitation polymerization method",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "monomer",
+     "name": "NIPAM",
+     "volume_mL": 4.5,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an aqueous solution of 4.5 mL of 100 mM NIPAM, 0.5 mL of 100 mM acrylic acid, 0.8 mL of 50 mM MBA, 0.1 mL of 100 mM SDS and the MPS-modified Au@SiO2 solution was added to a flask."
+    },
+    {
+     "role": "monomer",
+     "name": "acrylic acid",
+     "volume_mL": 0.5,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an aqueous solution of 4.5 mL of 100 mM NIPAM, 0.5 mL of 100 mM acrylic acid, 0.8 mL of 50 mM MBA, 0.1 mL of 100 mM SDS and the MPS-modified Au@SiO2 solution was added to a flask."
+    },
+    {
+     "role": "crosslinker",
+     "name": "MBA",
+     "volume_mL": 0.8,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an aqueous solution of 4.5 mL of 100 mM NIPAM, 0.5 mL of 100 mM acrylic acid, 0.8 mL of 50 mM MBA, 0.1 mL of 100 mM SDS and the MPS-modified Au@SiO2 solution was added to a flask."
+    },
+    {
+     "role": "surfactant",
+     "name": "SDS",
+     "volume_mL": 0.1,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an aqueous solution of 4.5 mL of 100 mM NIPAM, 0.5 mL of 100 mM acrylic acid, 0.8 mL of 50 mM MBA, 0.1 mL of 100 mM SDS and the MPS-modified Au@SiO2 solution was added to a flask."
+    },
+    {
+     "role": "initiator",
+     "name": "KPS",
+     "volume_mL": 1,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 10 mM KPS solution was rapidly added; the polymerization was allowed to proceed for an additional 4 h at 70 °C."
+    }
+   ],
+   "temperature_C": {
+    "value": 70,
+    "boiling_or_reflux": false,
+    "evidence": "The mixture was heated to 70 °C and bubbled with nitrogen for 30 min to remove residual oxygen."
+   },
+   "time_min": {
+    "value": 240,
+    "evidence": "the polymerization was allowed to proceed for an additional 4 h at 70 °C."
+   },
+   "product": {
+    "shape": "rod",
+    "hydrodynamic_nm": {
+     "value": 200.9,
+     "evidence": "Dynamic light scattering (DLS) further revealed that Nanocom-ICG has a narrow size distribution with an average diameter of 200.9 nm."
+    }
+   },
+   "post_synthesis_modification": "PNIPAM coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "ICG",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": "weight of drug in Nanocom-ICG/weight of Nanocom-ICG",
+   "value": 15,
+   "particle_size_nm": 200.9,
+   "surface_chemistry": "PNIPAM layer",
+   "evidence": "The amount of ICG loaded into nanoplatform was determined by a UV/vis spectrophotometer at 780 nm, and the loading content of ICG was estimated to be 15 wt %."
+  }
+ ],
+ "notes": "The synthesis of AuNRs is described as seed-mediated template-assisted. The mesoporous silica coating and PNIPAM polymer layer are post-synthesis modifications. The drug loading of ICG is reported as 15 wt%.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

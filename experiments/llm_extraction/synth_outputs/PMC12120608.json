@@ -1,0 +1,33 @@
+{
+  "doi": "10.1021/acsomega.5c00688",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "text says Turkevich method, citrate added to boiling HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 200, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 80,
+         "evidence": "A solution of 80 mg of gold\u00ad(III) chloride trihydrate (HAuCl4·3H2O) in 200 mL of deionized water (dH2O) was heated to boiling"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 20, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 228.22,
+         "evidence": "228.22 mg of sodium citrate dissolved in 20 mL of dH2O was rapidly added to the mixture"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "was heated to boiling with continuous stirring at 1000 rpm using a magnetic stirrer on a hot plate"},
+      "time_min": {"value": 15, "evidence": "The resulting solution was stirred for an additional 15 min."},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 13, "sd": null, "evidence": "The TEM image reveals an average particle size of 13 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 519, "evidence": "The characteristic SPR bands of the suspensions of naked AuNPs, AuNP-CRGD-NH2, and AuNP-CRGD-COOH conjugates are observed at 519, 520, and 522 nm, respectively"}
+      },
+      "post_synthesis_modification": "conjugated with CRGD peptides (NH2 or COOH terminated)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Gold amount given as mass (80 mg in 200 mL) and citrate as mass (228.22 mg in 20 mL); no molarities stated."
+}

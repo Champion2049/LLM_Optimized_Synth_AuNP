@@ -1,0 +1,126 @@
+{
+ "doi": "10.1007/s11274-022-03365-7",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_pct_wv": 0.02,
+     "amount_mmol": null,
+     "evidence": "50 ml of 0.02% chloroauric acid"
+    },
+    {
+     "role": "reducer",
+     "name": "Na3C6H5O7",
+     "volume_mL": 1,
+     "concentration_pct_wv": null,
+     "concentration_mM": null,
+     "amount_mmol": null,
+     "evidence": "1 ml of tri-sodium citrate (0.5 mg/ml)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "boiled on a hot-plate for 10 min"
+   },
+   "time_min": {
+    "value": 25,
+    "evidence": "10 min after which 1 ml of tri-sodium citrate (0.5 mg/ml) was added followed by heating for 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 11.94,
+     "sd": 1.8,
+     "evidence": "11.94 ± 1.8 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 23.71,
+     "sd": 4.21,
+     "evidence": "23.71 ± 4.21 nm"
+    },
+    "zeta_mV": {
+     "value": -40.36,
+     "evidence": "average zeta potential of GNPs was − 40.36 mV"
+    },
+    "spr_nm": {
+     "value": 526,
+     "evidence": "526 nm"
+    }
+   },
+   "post_synthesis_modification": "conjugated with Pal-α-MSH(11–13)"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "electrostatic conjugation",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "Pal-α-MSH(11–13)",
+     "volume_mL": null,
+     "concentration_pct_wv": null,
+     "concentration_mM": 600,
+     "amount_mmol": null,
+     "evidence": "GNPs and the peptide were mixed in a ratio of 1.9 nM: 600 nM"
+    }
+   ],
+   "temperature_C": {
+    "value": 10,
+    "evidence": "overnight incubation at 10 °C with shaking at 100 rpm"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "overnight incubation"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 11.9,
+     "sd": 1.05,
+     "evidence": "11.9 ± 1.05 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 172.99,
+     "sd": 15.89,
+     "evidence": "172.99 ± 15.89 nm"
+    },
+    "zeta_mV": {
+     "value": -26.91,
+     "evidence": "the value of which was recorded as -26.91 mV"
+    },
+    "spr_nm": {
+     "value": 632,
+     "evidence": "λmax was shifted to 632 nm for GNP-Pal-α-MSH(11–13)"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "Pal-α-MSH(11–13)",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 600,
+   "particle_size_nm": 11.9,
+   "surface_chemistry": "electrostatic interaction",
+   "evidence": "GNPs and the peptide were mixed in a ratio of 1.9 nM: 600 nM"
+  }
+ ],
+ "notes": "The conjugation process involved electrostatic interaction between the cationic Pal-α-MSH(11–13) and anionic GNPs. The zeta potential changed from -40.36 mV to -26.91 mV after conjugation. The hydrodynamic diameter increased significantly from 23.71 nm to 172.99 nm, indicating aggregation or surface modification. The UV-Vis spectrum showed a red shift from 526 nm to 632 nm, indicating a change in surface plasmon resonance.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

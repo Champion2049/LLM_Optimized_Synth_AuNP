@@ -1,0 +1,117 @@
+{
+ "doi": "10.3762/bjnano.13.46",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 0.24,
+     "evidence": "100 mL of HAuCl4 solution (0.24 mM) was boiled and stirred vigorously."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 3.5,
+     "concentration_mM": 0.34,
+     "evidence": "3.5 mL of sodium citrate solution (0.34 mM) was swiftly added."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "The mixture was boiled."
+   },
+   "time_min": {
+    "value": 0,
+    "evidence": "The mixture was brought to room temperature."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13,
+     "evidence": "The TEM image in Figure 2a shows that pure GNPs were well dispersed with a diameter of about 13 nm according to DLS measurements."
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 518,
+     "evidence": "The strong absorption peak of 13 nm GNPs with the typical plasmon band of gold nanoparticles at 518 nm."
+    }
+   },
+   "post_synthesis_modification": "GSH coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "GSH and Rh6G2 conjugation via Schiff base reaction",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "GSH",
+     "volume_mL": 0.15,
+     "concentration_mM": 1,
+     "evidence": "150 μL of GSH stock solution (1 mM) prepared in deionized water was added into 300 μL of 13 nm GNPs solution for 0.5 h."
+    },
+    {
+     "role": "functional",
+     "name": "Rh6G2",
+     "volume_mL": 2,
+     "concentration_mM": 0.075,
+     "evidence": "2 mL of Rh6G2 stock solution (75 μM) were added to the reaction mixture at room temperature for 2 h to acquire GNPs-GSH-Rh6G2."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "at room temperature"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "for 2 h"
+   },
+   "pH": {
+    "value": 7,
+    "evidence": "adjusted to pH 7 with NaOH (1 M)"
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 13,
+     "evidence": "The TEM image in Figure 2a shows that pure GNPs were well dispersed with a diameter of about 13 nm according to DLS measurements."
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -8,
+     "evidence": "After further modifying with Rh6G2, the zeta potential increased to −8 mV."
+    },
+    "spr_nm": {
+     "value": 536,
+     "evidence": "the absorption peaks of GNPs-GSH and GNPs-GSH-Rh6G2 were slightly redshifted from 518 to 522 and 536 nm, respectively"
+    }
+   },
+   "post_synthesis_modification": "Rh6G2 conjugation via Schiff base"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "Rh6G2",
+   "carrier_synthesis_id": "S2",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 13,
+   "surface_chemistry": "GSH-Rh6G2 conjugation via Schiff base",
+   "evidence": "GNPs-GSH-Rh6G2 were prepared by a similar process, in which 150 μL of GSH stock solution (1 mM) was added into 2 mL Rh6G2 stock solution (75 μM), which was adjusted to pH 7 with NaOH (1 M)."
+  }
+ ],
+ "notes": "The synthesis of GNPs-GSH-Rh6G2 involves multiple steps and conditions optimized for fluorescence properties. The fluorescence behavior is highly dependent on pH and excitation wavelength. The GSH-Rh6G2 conjugation is confirmed by TOF-MS and FTIR. The fluorescence intensity is measured at 560 nm with excitation at 516 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

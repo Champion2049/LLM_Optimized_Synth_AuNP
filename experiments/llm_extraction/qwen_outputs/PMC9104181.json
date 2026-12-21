@@ -1,0 +1,62 @@
+{
+ "doi": "10.3390/s22093252",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4 and trisodium citrate solutions were prepared with the concentrations of 0.01% (w/v) and 1% (w/v), separately."
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 3.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4 and trisodium citrate solutions were prepared with the concentrations of 0.01% (w/v) and 1% (w/v), separately."
+    }
+   ],
+   "temperature_C": {
+    "boiling_or_reflux": true,
+    "evidence": "Then, 3.5 mL of trisodium citrate was added to 100 mL of refluxing HAuCl4 solution under stirring and boiling for 15 min."
+   },
+   "time_min": {
+    "value": 45,
+    "evidence": "Then, 3.5 mL of trisodium citrate was added to 100 mL of refluxing HAuCl4 solution under stirring and boiling for 15 min. Subsequently, the heat was removed and the mixture was stirred for another 30 min."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13,
+     "evidence": "The diameter of the synthesized AuNPs is about 13 nm, the morphology of which show sphere structures."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The one at 520 nm is ascribed to the localized surface plasmon resonance absorbance (LSPR) of AuNPs."
+    }
+   },
+   "post_synthesis_modification": "thiolated DNA Probe A"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes a DNA modification process for AuNPs, but no drug loading was reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

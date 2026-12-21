@@ -1,0 +1,230 @@
+{
+ "doi": "10.1021/acsomega.1c05529",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method with CTAB and 5-bromosalicylic acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 0.025,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4·3H2O (0.025 mL, 0.1 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "NaBH4 (0.6 mL, 0.01 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 10,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "CTAB (10 mL, 0.1 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "aged at room temperature for 30 min before use"
+   },
+   "time_min": {
+    "value": 2,
+    "evidence": "stirred vigorously (1000 rpm) for 2 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 14,
+     "sd": null,
+     "evidence": "average size of ∼14 × 58 nm (width × length) (Figure S1a,c,d)."
+    },
+    "rod_length_nm": {
+     "value": 58,
+     "sd": null,
+     "evidence": "average size of ∼14 × 58 nm (width × length) (Figure S1a,c,d)."
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 800,
+     "evidence": "strong localized surface plasmon resonance (LSPR) peak at ∼800 nm."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "growth solution with CTAB and 5-bromosalicylic acid",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 100,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of 1 mM HAuCl4·3H2O solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 100,
+     "concentration_mM": 360,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 3600,
+     "evidence": "CTAB (3.6 g) and 5-bromosalicylic acid (0.44 g) in 100 mL of warm water (55 °C)."
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.512,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.512 mL of 0.1 M ascorbic acid"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 1.92,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AgNO3 (1.92 mL; 0.01 M) was added to this solution,"
+    },
+    {
+     "role": "stabilizer",
+     "name": "5-bromosalicylic acid",
+     "volume_mL": 100,
+     "concentration_mM": 4.4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 440,
+     "evidence": "5-bromosalicylic acid (0.44 g) in 100 mL of warm water (55 °C)."
+    }
+   ],
+   "temperature_C": {
+    "value": 27,
+    "evidence": "left undisturbed at 27 °C for 12 h."
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "left undisturbed at 27 °C for 12 h."
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 14,
+     "sd": null,
+     "evidence": "average size of ∼14 × 58 nm (width × length) (Figure S1a,c,d)."
+    },
+    "rod_length_nm": {
+     "value": 58,
+     "sd": null,
+     "evidence": "average size of ∼14 × 58 nm (width × length) (Figure S1a,c,d)."
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 800,
+     "evidence": "strong localized surface plasmon resonance (LSPR) peak at ∼800 nm."
+    }
+   },
+   "post_synthesis_modification": "PVP coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "core-shell synthesis with ZIF-8",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "PVP",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of methanol solution of the PVP-stabilized AuNRs"
+    },
+    {
+     "role": "shape_director",
+     "name": "2-MIM",
+     "volume_mL": 4,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 7.125,
+     "evidence": "4 mL of methanol solution of 2-MIM (7.125 mg) were mixed and stirred for 2 min."
+    },
+    {
+     "role": "shape_director",
+     "name": "Zn(NO3)2·6H2O",
+     "volume_mL": 4,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 15.191,
+     "evidence": "4 mL of methanol solution of Zn(NO3)2·6H2O (15.191 mg) was added into the mixed solution."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "At room temperature"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "standing for 1 h at room temperature"
+   },
+   "pH": null,
+   "product": {
+    "shape": "core-shell",
+    "tem_diameter_nm": {
+     "value": 175,
+     "sd": null,
+     "evidence": "average particle size of 175 nm (Figure S2b and Figure 1c–e)."
+    },
+    "hydrodynamic_nm": {
+     "value": 242.7,
+     "evidence": "hydrodynamic particle size of about 242.7 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 820,
+     "evidence": "broad LSPR absorption centered at ∼820 nm."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of AuNRs, PVP-capped AuNRs, and AuNR@ZIF-8 core-shell nanostructures. The AuNR@ZIF-8 synthesis uses PVP-stabilized AuNRs as a seed. The sizes of AuNRs and AuNR@ZIF-8 were measured by TEM and DLS. The ZIF-8 shell caused a small bathochromic shift in the LSPR peak.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,66 @@
+{
+ "doi": "10.1186/1556-276x-9-248",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "biological synthesis using mushroom mycelia extract",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mM HAuCl4 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "mushroom mycelia extract",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mg/mL of freeze-dried hot aqueous mushroom mycelia extract"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "kept at room temperature for 24 h"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "kept at room temperature for 24 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": null,
+     "evidence": "the average size of homogeneous, spherical AuNPs was 20 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 20,
+     "evidence": "the average size (20 nm) is within the expected range of particle sizes between 15 to 30 nm and is very similar to the size that was observed in TEM (20 nm)"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "the spectra of AuNP synthesis showed a gradual increase in the surface plasmon resonance (SPR) excitation peak centered at 520 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis uses a mushroom mycelia extract as a reducing and stabilizing agent. The particle size was confirmed by both TEM and DLS. The SPR peak at 520 nm corresponds to a 20 nm particle size.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

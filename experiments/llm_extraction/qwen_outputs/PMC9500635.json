@@ -1,0 +1,63 @@
+{
+ "doi": "10.3390/ijms231810566",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction process",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 mL of tetrachloroauric acid (HAuCl4) (0.01 wt. %)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 3,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.0,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3 mL of 1.0 wt. % sodium citrate solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "50 mL of tetrachloroauric acid (HAuCl4) (0.01 wt. %) in a 250 mL round-bottom flask was heated up to 100 °C under continuous stirring."
+   },
+   "time_min": {
+    "value": 18,
+    "evidence": "the solution color changed into red after 8 min. After boiling for an additional 10 min, the flask was moved to a stirrer at room temperature and the solution was stirred for 2 h."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 19.1,
+     "sd": 0.3,
+     "evidence": "The TEM image and DLS result in Figure S2a,b showed the monodisperse distribution of spherical AuNPs with 19.1 ± 0.3 nm diameter."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The UV-vis spectra of Au, Au + TX100, and Au + CELP samples at all three different concentrations of AuNPs showed the characteristic surface plasmon resonance peak at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "CTAB coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of AuNPs using the citrate reduction method and their subsequent modification with CTAB. The AuNPs are used in a colorimetric sensing system involving cysteine-encapsulated liposomes. The TEM diameter of the AuNPs is reported as 19.1 ± 0.3 nm, and the SPR peak is at 520 nm. The CTAB coating is applied after the citrate-stabilized AuNPs are synthesized.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

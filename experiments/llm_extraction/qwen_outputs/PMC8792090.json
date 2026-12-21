@@ -1,0 +1,69 @@
+{
+ "doi": "10.1016/j.heliyon.2022.e08805",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mM HAuCl4 and AG leaf extract were mixed in the ratio of 10:0.5"
+    },
+    {
+     "role": "reducer",
+     "name": "AG leaf extract",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mM HAuCl4 and AG leaf extract were mixed in the ratio of 10:0.5"
+    }
+   ],
+   "temperature_C": {
+    "value": 40,
+    "evidence": "warmed in a water bath (40–45 °C; 15 min)"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "sonicated (135 W & 40 kHz; 30 min)"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10,
+     "sd": 5.5,
+     "evidence": "The TEM micrographs of AG-AuNPs depicted a spherical morphology & sizes 4–15 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 69.98,
+     "evidence": "the average hydrodynamic size of AG-AuNPs was found to be 69.98 nm"
+    },
+    "zeta_mV": {
+     "value": -19.5,
+     "evidence": "the zeta charge of -19.5 mV for the synthesized AG-AuNPs"
+    },
+    "spr_nm": {
+     "value": 534,
+     "evidence": "the reaction of HAuCl4 with the aqueous fresh leaf extract of AG produced cherry red color after 24 h, which showed a characteristic absorption at 534 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis uses AG leaf extract as a reducing agent. The particle size varies between TEM (4–15 nm) and DLS (69.98 nm). The zeta potential is reported as -19.5 mV. The SPR is at 534 nm. The paper mentions that the size variation could be due to the physical nature of the sample and the reducing agent. The synthesis is plant-mediated and not a standard route like Turkevich or Citrate-NaBH4.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

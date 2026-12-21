@@ -1,0 +1,144 @@
+{
+ "doi": "10.1039/c9ra04852a",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "uses BSA and AA as reductant",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5.0,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The concentration of HAuCl4 solutions was fixed to be 0.25 mM"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.02,
+     "concentration_mM": 31.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 μL aqueous solution of AA (31.25 mM) was added into the mixtures"
+    },
+    {
+     "role": "stabilizer",
+     "name": "BSA",
+     "volume_mL": 5.0,
+     "concentration_mM": 0.004,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "that of BSA varied from 0 to 4.0 μM"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "kept at room temperature (25 ± 2 °C)"
+   },
+   "time_min": {
+    "value": 90,
+    "evidence": "After 1 h incubation, 20 μL aqueous solution of AA (31.25 mM) was added into the mixtures under magnetic stirring (400 rpm). After 30 min"
+   },
+   "pH": {
+    "value": 3.3,
+    "evidence": "The solution of HAuCl4 presented a pH of ca. 3.3"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 27,
+     "sd": null,
+     "evidence": "Spherical Au particles with average size of 27 nm were obtained in absence of BSA"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 525,
+     "evidence": "the resulting hydrosol was red in colour, corresponding to a SPR peak at 525 nm"
+    }
+   },
+   "post_synthesis_modification": "BSA coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "uses BSA and AA as reductant",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5.0,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The concentration of HAuCl4 solutions was fixed to be 0.25 mM"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.02,
+     "concentration_mM": 31.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 μL aqueous solution of AA (31.25 mM) was added into the mixtures"
+    },
+    {
+     "role": "stabilizer",
+     "name": "BSA",
+     "volume_mL": 5.0,
+     "concentration_mM": 0.003,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Au NPs prepared with 3.0 μM BSA"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "kept at room temperature (25 ± 2 °C)"
+   },
+   "time_min": {
+    "value": 90,
+    "evidence": "After 1 h incubation, 20 μL aqueous solution of AA (31.25 mM) was added into the mixtures under magnetic stirring (400 rpm). After 30 min"
+   },
+   "pH": {
+    "value": 3.2,
+    "evidence": "which decreased slightly to ca. 3.2 after the addition of 5.0 μM BSA"
+   },
+   "product": {
+    "shape": "flower-like",
+    "tem_diameter_nm": {
+     "value": 64,
+     "sd": null,
+     "evidence": "When the concentrations of BSA were 2.0, 3.0 and 4.0 μM, the resulting Au particles became flower-like in shape, with average sizes of 47, 64 and 120 nm respectively"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 610,
+     "evidence": "Correspondingly, the SPR peak became broad and experienced a red-shift from 546 nm to 565, 589, 610 and 635 nm"
+    }
+   },
+   "post_synthesis_modification": "BSA coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Multiple Au NP syntheses were performed with varying BSA concentrations. The shape and size of the Au NPs changed with BSA concentration. The SPR peak shifted with increasing BSA concentration. TEM images showed spherical particles at low BSA and flower-like at higher BSA. Zeta-potential measurements indicated an isoelectric point around 4.7. BSA was identified as the stabilizer and ligand.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

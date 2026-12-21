@@ -1,0 +1,183 @@
+{
+ "doi": "10.1021/acsanm.1c03640",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "gold seeds were synthesized and used for growth",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 97,
+     "concentration_mM": 0.3,
+     "evidence": "chloroauric acid (97 mL, 0.3 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "citric acid",
+     "volume_mL": 3,
+     "evidence": "adding a citric acid solution (3 mL) to chloroauric acid (97 mL, 0.3 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "citric acid",
+     "volume_mL": 680,
+     "concentration_mM": 50,
+     "evidence": "citric acid (50 mM, 680 μL)"
+    },
+    {
+     "role": "reducer",
+     "name": "hydroquinone",
+     "volume_mL": 454,
+     "concentration_mM": 50,
+     "evidence": "hydroquinone (50 mM, 454 μL)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 1,
+     "concentration_mM": 100,
+     "evidence": "CTAB (0.1 M, 1 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "at 100 °C under reflux"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "The reaction was continued for 15 min until a deep ruby red color was achieved."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 22,
+     "evidence": "22 nm seeds were synthesized"
+    }
+   }
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "gold seeds were used for growth",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": 0.025,
+     "evidence": "chloroauric acid solution (2.5 × 10–5 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "citric acid",
+     "volume_mL": 0.68,
+     "concentration_mM": 50,
+     "evidence": "citric acid (50 mM, 680 μL)"
+    },
+    {
+     "role": "reducer",
+     "name": "hydroquinone",
+     "volume_mL": 0.454,
+     "concentration_mM": 50,
+     "evidence": "hydroquinone (50 mM, 454 μL)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 1,
+     "concentration_mM": 100,
+     "evidence": "CTAB (0.1 M, 1 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "left to stir at room temperature overnight"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "the solution was left to react for 1 h"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 60,
+     "evidence": "60 nm AuNPs"
+    },
+    "zeta_mV": {
+     "value": 22.8,
+     "evidence": "22.8 ± 5.8 mV"
+    }
+   }
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "mesoporous silica coating via Stöber process",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "solvent",
+     "name": "ethanol",
+     "volume_mL": 75,
+     "evidence": "75 mL of absolute ethanol"
+    },
+    {
+     "role": "solvent",
+     "name": "water",
+     "volume_mL": 170,
+     "evidence": "170 mL of H2O"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "mass_mg": 273,
+     "evidence": "CTAB (0.273 g, 7.5 × 10–4 mol)"
+    },
+    {
+     "role": "pH",
+     "name": "NH3",
+     "volume_mL": 0.1,
+     "concentration_pct_wv": 25,
+     "evidence": "NH3 (100 μL, 25% vol)"
+    },
+    {
+     "role": "silica precursor",
+     "name": "TEOS",
+     "volume_mL": 0.175,
+     "evidence": "175 μL of TEOS"
+    },
+    {
+     "role": "post_synthesis_modification",
+     "name": "mesoporous silica coating",
+     "evidence": "coated with mesoporous silica"
+    }
+   ],
+   "temperature_C": {
+    "value": 35,
+    "evidence": "stirred at 35 °C"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 62.5,
+     "evidence": "average sizes determined from TEM analysis of 30 NPs were 62.5 ± 6.4 nm"
+    },
+    "zeta_mV": {
+     "value": 22.8,
+     "evidence": "22.8 ± 5.8 mV"
+    },
+    "post_synthesis_modification": "mesoporous silica coating"
+   }
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of AuMS involves multiple steps and variations in silica thickness. The RITC-doped silica matrix is synthesized via co-condensation and delayed multistep approach. The AuMS batches differ in size and RITC concentration. The zeta potential values vary with particle size. The fluorescence intensity increases with RITC concentration.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

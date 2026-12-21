@@ -1,0 +1,50 @@
+{
+ "doi": "10.3390/ijms26168089",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "commercial",
+   "route": "Other",
+   "route_reason": "purchased from supplier",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 0.01,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Three batches of 20 nm AuNPs, containing 0.01% HAuCl4 and stabilized in citrate buffer, were purchased from Merck Life Science Sp. z o.o. (Poznań, Poland)."
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": null,
+     "evidence": "These observations suggest the precise control of the particle size, with values of 10 nm and 20 nm, respectively."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 20,
+     "evidence": "The volumetric particle size distribution was determined using dynamic light scattering (DLS) measurements with a Zetasizer Nano ZS analyzer (Malvern Instruments, Worcestershire, UK)."
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 527,
+     "evidence": "The plasmon resonance at 392 and 527 nm is due to the collective oscillation of the free electrons in the conduction band of the nanoparticles."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AuNPs were purchased as 20 nm particles. The paper does not describe a synthesis of AuNPs but only their commercial source and characterization.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

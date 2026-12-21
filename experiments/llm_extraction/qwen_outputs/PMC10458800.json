@@ -1,0 +1,84 @@
+{
+ "doi": "10.3390/pharmaceutics15082162",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "uses citrate and sodium borohydride for reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": 0.017,
+     "concentration_mM": 1.6,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "17 µL of chloroauric acid (1.6 × 10−3 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "volume_mL": 1.5,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 5.67,
+     "evidence": "5.67 mg of sodium borohydride (0.1 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": 50,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 7.35,
+     "evidence": "7.35 mg of trisodium citrate dihydrate (5.0 × 10−4 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "with stirring"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "Stirring was continued for one hour"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 7.53,
+     "sd": 0.61,
+     "evidence": "Size distributions of 7.53 ± 0.61 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "For the neat Au nanoparticles (AuNPs) in water, the maximum peak at 520 nm points to small nanoparticles of around 5–10 nm size"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "bLf",
+   "carrier_synthesis_id": "S1",
+   "metric": "encapsulation_efficiency_pct",
+   "definition_given": "obtained through measurements of fluorescence emission",
+   "value": 96,
+   "particle_size_nm": 200,
+   "surface_chemistry": "positively charged",
+   "evidence": "The encapsulation of bLf exhibited an efficiency value of 96 ± 1%"
+  }
+ ],
+ "notes": "The gold nanoparticle synthesis is described in section 2.2. The drug loading refers to bLf encapsulation in PMLs, which use AuNPs in the membrane. The AuNPs are synthesized separately and then incorporated into the liposomes. The TEM diameter of AuNPs is derived from the size distribution in the text.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

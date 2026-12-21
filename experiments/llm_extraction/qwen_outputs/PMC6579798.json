@@ -1,0 +1,100 @@
+{
+ "doi": "10.1186/s11671-019-3021-z",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "commercial",
+   "route": null,
+   "route_reason": null,
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "hydrogen tetrachloroaurate (III) hydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Biopure™ 40 and 80 nm spherical AuNP functionalized with cationic branched polyethylenimine (BPEI), anionic lipoic acid (LA), and neutral polyethylene glycol (PEG) were purchased from nanoComposix (San Diego, CA). Core materials were synthesized via the reduction of hydrogen tetrachloroaurate (III) hydrate (HAuCl4 3H2O) in potassium carbonate aqueous solution and underwent the aging process and tangential flow filtration (TFF)."
+    },
+    {
+     "role": "reducer",
+     "name": "potassium carbonate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Core materials were synthesized via the reduction of hydrogen tetrachloroaurate (III) hydrate (HAuCl4 3H2O) in potassium carbonate aqueous solution and underwent the aging process and tangential flow filtration (TFF)."
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 40,
+     "sd": null,
+     "evidence": "Biopure™ 40 and 80 nm spherical AuNP functionalized with cationic branched polyethylenimine (BPEI), anionic lipoic acid (LA), and neutral polyethylene glycol (PEG) were purchased from nanoComposix (San Diego, CA)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "lipoic acid (LA), polyethylene glycol (PEG), and BPEI functionalization"
+  },
+  {
+   "id": "S2",
+   "source": "commercial",
+   "route": null,
+   "route_reason": null,
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "hydrogen tetrachloroaurate (III) hydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Biopure™ 40 and 80 nm spherical AuNP functionalized with cationic branched polyethylenimine (BPEI), anionic lipoic acid (LA), and neutral polyethylene glycol (PEG) were purchased from nanoComposix (San Diego, CA). Core materials were synthesized via the reduction of hydrogen tetrachloroaurate (III) hydrate (HAuCl4 3H2O) in potassium carbonate aqueous solution and underwent the aging process and tangential flow filtration (TFF)."
+    },
+    {
+     "role": "reducer",
+     "name": "potassium carbonate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Core materials were synthesized via the reduction of hydrogen tetrachloroaurate (III) hydrate (HAuCl4 3H2O) in potassium carbonate aqueous solution and underwent the aging process and tangential flow filtration (TFF)."
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 80,
+     "sd": null,
+     "evidence": "Biopure™ 40 and 80 nm spherical AuNP functionalized with cationic branched polyethylenimine (BPEI), anionic lipoic acid (LA), and neutral polyethylene glycol (PEG) were purchased from nanoComposix (San Diego, CA)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "lipoic acid (LA), polyethylene glycol (PEG), and BPEI functionalization"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper reports that AuNP (4 and 13 nm) were accumulated in the liver and spleen in mice and altered gene expression, but these are not synthesized in the paper. The 40 and 80 nm AuNP are commercial and pre-functionalized. The paper does not report drug loading or synthesis of AuNP smaller than 40 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

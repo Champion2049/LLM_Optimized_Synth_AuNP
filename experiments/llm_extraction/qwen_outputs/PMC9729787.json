@@ -1,0 +1,73 @@
+{
+ "doi": "10.1016/j.aca.2022.340716",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A solution containing 50 mL of 1 mmol L−1 HAuCl4 (dissolved in the deionized water (DI water) water with the desired quality (resistivity = 18.2 MΩ cm)) was prepared"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": 5,
+     "concentration_mM": 66.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 66 mmol L−1 trisodium citrate dehydrate was injected into the reflux system"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "transferred to the reflux system and heated until boiling"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 26,
+     "evidence": "The average size of the generated AuNPs was confirmed by zetasizer analysis, which was about 26 nm"
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The visible absorbance wavelength for AuNPs was found at ∼520 nm"
+    }
+   },
+   "post_synthesis_modification": "aptamer conjugation"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AuNPs were characterized by zetasizer (hydrodynamic diameter) and UV-Vis (SPR). The aptamer conjugation did not significantly change the size of the AuNPs but altered their distribution and network structure.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

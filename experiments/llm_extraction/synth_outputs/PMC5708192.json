@@ -1,0 +1,82 @@
+{
+  "doi": "10.2147/ijn.s145326",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "cited",
+      "route": "Brust-Schiffrin",
+      "route_reason": "two-phase HAuCl4/TOAB reduction with NaBH4 in presence of tetradecanethiol",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 20, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.4, "mass_mg": null, "evidence": "0.4 mmol of HAuCl4 was dissolved in 20 mL of water"},
+        {"role": "surfactant", "name": "tetraoctylammonium bromide", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 1.5, "mass_mg": null, "evidence": "using 1.5 mmol of tetraoctylammonium bromide (Sigma-Aldrich) as the surfactant"},
+        {"role": "stabilizer", "name": "tetradecanethiol", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.2, "mass_mg": null, "evidence": "in the presence of 0.2 mmol tetradecanethiol"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 4.0, "mass_mg": null, "evidence": "by 4.0 mmol of sodium borohydride"},
+        {"role": "solvent", "name": "toluene", "volume_mL": 40, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "transferred into 40 mL of toluene"}
+      ],
+      "temperature_C": {"value": 25, "evidence": "allowed to stir for 2 hours at 25°C to yield AuNPs"},
+      "time_min": {"value": 120, "evidence": "allowed to stir for 2 hours at 25°C to yield AuNPs"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 3.3, "sd": 1.9, "evidence": "The 3, 10, and 17 nm AuNP preparations revealed average diameters of 3.3±1.9, 10.5±1.5, and 17.4±1.4 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "cited",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of refluxing HAuCl4, then phase transfer with tetradecanethiol",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "boiling 1 mM (for 10 nm AuNP) and 0.3 mM (for 17 nm AuNP) HAuCl4 solution to a reflux"},
+        {"role": "reducer", "name": "citrate", "volume_mL": null, "concentration_mM": 39, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "with 39 mM (for 10 nm AuNP) and 24 mM (for 17 nm AuNP) citrate"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "boiling 1 mM (for 10 nm AuNP) and 0.3 mM (for 17 nm AuNP) HAuCl4 solution to a reflux"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 10.5, "sd": 1.5, "evidence": "The 3, 10, and 17 nm AuNP preparations revealed average diameters of 3.3±1.9, 10.5±1.5, and 17.4±1.4 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 520, "evidence": "distinct surface plasmon bands (SPBs) at 520 nm for the citrate-capped samples"}
+      },
+      "post_synthesis_modification": "Phase transfer to chloroform with tetradecanethiol/Tween 20; later incorporated into rHDL (apoE3/DMPC)"
+    },
+    {
+      "id": "S3",
+      "source": "cited",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of refluxing HAuCl4, then phase transfer with tetradecanethiol",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 0.3, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "boiling 1 mM (for 10 nm AuNP) and 0.3 mM (for 17 nm AuNP) HAuCl4 solution to a reflux"},
+        {"role": "reducer", "name": "citrate", "volume_mL": null, "concentration_mM": 24, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "with 39 mM (for 10 nm AuNP) and 24 mM (for 17 nm AuNP) citrate"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "boiling 1 mM (for 10 nm AuNP) and 0.3 mM (for 17 nm AuNP) HAuCl4 solution to a reflux"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 17.4, "sd": 1.4, "evidence": "The 3, 10, and 17 nm AuNP preparations revealed average diameters of 3.3±1.9, 10.5±1.5, and 17.4±1.4 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 520, "evidence": "distinct surface plasmon bands (SPBs) at 520 nm for the citrate-capped samples"}
+      },
+      "post_synthesis_modification": "Phase transfer to chloroform with tetradecanethiol/Tween 20; later incorporated into rHDL (apoE3/DMPC)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S1 = 3 nm, S2 = 10 nm, S3 = 17 nm AuNPs; all described as 'described previously'/'established protocols' but recipe details given. Volumes for S2/S3 citrate synthesis not stated. Zeta potentials are for rHDL-AuNP composites, not bare AuNPs, so omitted."
+}

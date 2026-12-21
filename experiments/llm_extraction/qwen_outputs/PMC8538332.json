@@ -1,0 +1,210 @@
+{
+ "doi": "10.3390/nano11102656",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth with CTAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 24,
+     "evidence": "100 μL of 24 mM HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "evidence": "0.6 mL of ice-cold NaBH4 (0.01 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 7.5,
+     "concentration_mM": 100,
+     "evidence": "7.5 mL of CTAB solution (0.1 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "seed suspension was kept at 30 °C for 2 h"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "seed suspension was kept at 30 °C for 2 h"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 15.0,
+     "sd": 2.5,
+     "evidence": "average length and diameter of AuNRs were 66.7 ± 10.0 nm and 15.0 ± 2.5 nm"
+    },
+    "rod_length_nm": {
+     "value": 66.7,
+     "sd": 10.0,
+     "evidence": "average length and diameter of AuNRs were 66.7 ± 10.0 nm and 15.0 ± 2.5 nm"
+    },
+    "spr_nm": {
+     "value": 868,
+     "evidence": "longitudinal surface plasmon maximum was 868 nm"
+    },
+    "zeta_mV": {
+     "value": 37.7,
+     "evidence": "Zeta potential of these two kinds of nanorods in water was 37.7 ± 1.6 mV (AuNRs)"
+    }
+   }
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth with CTAB",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1.96,
+     "concentration_mM": 25.5,
+     "evidence": "HAuCl4 (25.5 mM, 1.96 mL)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.98,
+     "concentration_mM": 25.5,
+     "evidence": "0.98 mL of HAuCl4 (25.5 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "AA",
+     "volume_mL": 0.8,
+     "concentration_mM": 100,
+     "evidence": "AA (0.1 M, 0.8 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "AA",
+     "volume_mL": 0.4,
+     "concentration_mM": 100,
+     "evidence": "0.4 mL of AA (0.1 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 100,
+     "concentration_mM": 100,
+     "evidence": "CTAB (0.1 M, 100 mL)"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 1.2,
+     "concentration_mM": 10,
+     "evidence": "AgNO3 (0.01 M, 1.2 mL)"
+    },
+    {
+     "role": "pH",
+     "name": "H2SO4",
+     "volume_mL": 2,
+     "concentration_mM": 500,
+     "evidence": "H2SO4 (0.5 M, 2 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "After 12 h, AuNRs with longitudinal surface plasmon resonance (LSPR) at ~870 nm were obtained"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 15.0,
+     "sd": 2.5,
+     "evidence": "average length and diameter of AuNRs were 66.7 ± 10.0 nm and 15.0 ± 2.5 nm"
+    },
+    "rod_length_nm": {
+     "value": 66.7,
+     "sd": 10.0,
+     "evidence": "average length and diameter of AuNRs were 66.7 ± 10.0 nm and 15.0 ± 2.5 nm"
+    },
+    "spr_nm": {
+     "value": 870,
+     "evidence": "AuNRs with longitudinal surface plasmon resonance (LSPR) at ~870 nm"
+    }
+   }
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth with CTAB",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "AgNO3",
+     "volume_mL": 1.5,
+     "concentration_mM": 100,
+     "evidence": "AgNO3 (0.1 M, 1.5 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "AA",
+     "volume_mL": 15,
+     "concentration_mM": 100,
+     "evidence": "AA (0.1 M, 15 mL)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 10,
+     "concentration_mM": 100,
+     "evidence": "CTAB (0.1 M, 10 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 70,
+    "evidence": "mixed solution was kept stirring at 70 °C for 8 h"
+   },
+   "time_min": {
+    "value": 480,
+    "evidence": "mixed solution was kept stirring at 70 °C for 8 h"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 26.2,
+     "sd": 3.0,
+     "evidence": "average of diameter of 26.2 ± 3.0 nm"
+    },
+    "rod_length_nm": {
+     "value": 72.7,
+     "sd": 8.9,
+     "evidence": "length of 72.7 ± 8.9 nm"
+    },
+    "spr_nm": {
+     "value": 682,
+     "evidence": "longitudinal surface plasmon maximum was 682 nm"
+    },
+    "zeta_mV": {
+     "value": 52.5,
+     "evidence": "Zeta potential of these two kinds of nanorods in water was 52.5 ± 1.4 mV (Au@Ag NRs)"
+    }
+   },
+   "post_synthesis_modification": "CTAB/PSS"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of AuNRs and Au@Ag NRs. The AuNRs are synthesized via a seed-mediated method using CTAB as a stabilizer and NaBH4 as a reducer. The Au@Ag NRs are synthesized by adding AgNO3 and AA to the AuNRs solution. The paper also mentions the characterization of the particles using TEM, DLS, and UV-Vis spectroscopy. The sizes and zeta potentials of the particles are reported. The post-synthesis modification for Au@Ag NRs is CTAB/PSS.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

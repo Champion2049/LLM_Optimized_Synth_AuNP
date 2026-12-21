@@ -1,0 +1,23 @@
+{"doi":"10.1039/d6na00497k","syntheses":[
+{"id":"S1","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"third (tertiary) CTAB/KBr/ascorbic acid growth step of gold nanorods","uses_seed_from":null,
+"reagents":[
+{"role":"surfactant","name":"CTAB","volume_mL":10,"concentration_mM":91,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"10 mL of tertiary growth solution containing 91 mM CTAB, 0.93 mM HAuCl4, 9.1 mM KBr, and 0.992 mM ascorbic acid"},
+{"role":"gold","name":"HAuCl4","volume_mL":10,"concentration_mM":0.93,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"10 mL of tertiary growth solution containing 91 mM CTAB, 0.93 mM HAuCl4, 9.1 mM KBr, and 0.992 mM ascorbic acid"},
+{"role":"other","name":"KBr","volume_mL":10,"concentration_mM":9.1,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"10 mL of tertiary growth solution containing 91 mM CTAB, 0.93 mM HAuCl4, 9.1 mM KBr, and 0.992 mM ascorbic acid"},
+{"role":"reducer","name":"ascorbic acid","volume_mL":10,"concentration_mM":0.992,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"10 mL of tertiary growth solution containing 91 mM CTAB, 0.93 mM HAuCl4, 9.1 mM KBr, and 0.992 mM ascorbic acid"},
+{"role":"seed","name":"unpurified CTAB-GNRs (760 nm LSPR)","volume_mL":20,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"20 mL of the unpurified CTAB-GNRs were mixed with 10 mL of tertiary growth solution"}],
+"temperature_C":null,"time_min":{"value":120,"evidence":"aged for 2 hours to achieve the final dimensions and LSPR wavelength"},"pH":null,
+"product":{"shape":"rod","tem_diameter_nm":null,"rod_length_nm":{"value":74,"sd":null,"evidence":"LSPR of 736 nm and dimensions of 74 nm × 26 nm"},"rod_width_nm":{"value":26,"sd":null,"evidence":"LSPR of 736 nm and dimensions of 74 nm × 26 nm"},"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":{"value":736,"evidence":"CTAB-GNRs with a LSPR of 736 nm"}},
+"post_synthesis_modification":"BSA overcoating (BSA-GNRs), then PEI-Fe3O4 or PEI-GNP satellite assembly"},
+{"id":"S2","source":"cited","route":"Seed-Mediated (CTAB rods)","route_reason":"larger BSA-GNRs prepared by a published overgrowth procedure","uses_seed_from":null,
+"reagents":[],"temperature_C":null,"time_min":null,"pH":null,
+"product":{"shape":"rod","tem_diameter_nm":null,"rod_length_nm":{"value":153,"sd":null,"evidence":"Larger BSA-GNRs with dimensions of 153 nm × 46 nm"},"rod_width_nm":{"value":46,"sd":null,"evidence":"Larger BSA-GNRs with dimensions of 153 nm × 46 nm"},"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":"BSA overcoating"},
+{"id":"S3","source":"described","route":"Other","route_reason":"hot-injection of HAuCl4 into oleylamine","uses_seed_from":null,
+"reagents":[
+{"role":"solvent","name":"oleylamine (hot)","volume_mL":4,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"First, 4 mL of oleylamine was degassed at room temperature for 30 min and then heated to 150 °C"},
+{"role":"gold","name":"HAuCl4·xH2O","volume_mL":2,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":150,"evidence":"A solution of 2 mL of oleylamine containing 150 mg of HAuCl4·xH2O was injected"}],
+"temperature_C":{"value":150,"evidence":"then heated to 150 °C under N2"},"time_min":{"value":7,"evidence":"injected in the hot stirring oleylamine and allowed to react for 7 min"},"pH":null,
+"product":{"shape":null,"tem_diameter_nm":{"value":8.1,"sd":null,"evidence":"Oleylamine-stabilized GNPs with an average diameter of 8.1 nm"},"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":"PEI functionalization (ligand exchange) to PEI-GNPs"}],
+"drug_loading":[],"notes":"First growth steps of S1 (260 min ascorbic acid injection, 760 nm LSPR) follow an established method and are not detailed. 153x46 nm rods follow a cited overgrowth procedure. Fe3O4 nanoparticle synthesis is not gold and was ignored. Measurement technique for S3 diameter not named in the excerpt."}

@@ -1,0 +1,87 @@
+{
+ "doi": "10.1039/c8ra03545h",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-growth procedure",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 0.1,
+     "concentration_mM": 25,
+     "evidence": "HAuCl4·3H2O (25 mM, 0.1 mL)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 10,
+     "concentration_mM": 100,
+     "evidence": "CTAB (0.1 M, 10 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "evidence": "NaBH4 (0.01 M, 600 μL)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 2,
+     "concentration_mM": 25,
+     "evidence": "aqueous HAuCl4·3H2O (19.69 mg, 25 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 100,
+     "concentration_mM": 100,
+     "evidence": "CTAB (3.6445 g, 0.1 M) solution"
+    },
+    {
+     "role": "reducer",
+     "name": "l-ascorbic acid",
+     "volume_mL": 0.7,
+     "concentration_mM": 78.8,
+     "evidence": "AA (9.72 mg, 78.8 mM)"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 1.2,
+     "concentration_mM": 10,
+     "evidence": "AgNO3 (16.987 mg, 10 mM) solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 28,
+    "evidence": "kept at 28 °C in a water bath"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "left undisturbed at 28 °C overnight"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 16,
+     "sd": 3,
+     "evidence": "the average width of 16 ± 3 nm"
+    },
+    "rod_length_nm": {
+     "value": 60,
+     "sd": 8,
+     "evidence": "the average length of 60 ± 8 nm"
+    }
+   }
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of AuNRs using a seed-growth method with CTAB as the stabilizer. The seed solution was prepared by reducing HAuCl4 with NaBH4, and the growth solution included AgNO3, HAuCl4, CTAB, and ascorbic acid. The final AuNRs were characterized by TEM and DLS. The paper also describes the preparation of a polymer-coated AuNRs, but no drug loading data was provided.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

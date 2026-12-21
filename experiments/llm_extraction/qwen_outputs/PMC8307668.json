@@ -1,0 +1,210 @@
+{
+ "doi": "10.3390/foods10071488",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Hydrophobic AuNPs synthesized using oleylamine and chloroform",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "gold(III) chloride hydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.3,
+     "mass_mg": null,
+     "evidence": "gold(III) chloride hydrate (0.3 mmol) was dissolved in a mixed solution of oleylamine (7.4 mmol) and chloroform (1.0 mL)"
+    },
+    {
+     "role": "surfactant",
+     "name": "oleylamine",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 7.4,
+     "mass_mg": null,
+     "evidence": "gold(III) chloride hydrate (0.3 mmol) was dissolved in a mixed solution of oleylamine (7.4 mmol) and chloroform (1.0 mL)"
+    },
+    {
+     "role": "solvent",
+     "name": "chloroform",
+     "volume_mL": 1.0,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "gold(III) chloride hydrate (0.3 mmol) was dissolved in a mixed solution of oleylamine (7.4 mmol) and chloroform (1.0 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "The above-mentioned mixture was quickly added to 49 mL boiling chloroform solution containing 35.3 mmol oleylamine."
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "After continuous reaction for 3 h, the synthesized AuNPs were then collected by adding 50 mL ethanol."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10,
+     "sd": null,
+     "evidence": "Hydrophobic AuNPs with a size of 10 nm were prepared following a previous report"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Carboxylated GNBs synthesized using microemulsion and PMAO",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "hydrophobic AuNPs",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 10,
+     "evidence": "A 50 µL chloroform solution containing hydrophobic AuNPs (10 mg) and PMAO (2 mg) was added into 500 µL sodium dodecyl sulfate (SDS) solution (12 mg/mL)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PMAO",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 2,
+     "evidence": "A 50 µL chloroform solution containing hydrophobic AuNPs (10 mg) and PMAO (2 mg) was added into 500 µL sodium dodecyl sulfate (SDS) solution (12 mg/mL)"
+    },
+    {
+     "role": "surfactant",
+     "name": "sodium dodecyl sulfate",
+     "volume_mL": 500,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 6000,
+     "evidence": "A 50 µL chloroform solution containing hydrophobic AuNPs (10 mg) and PMAO (2 mg) was added into 500 µL sodium dodecyl sulfate (SDS) solution (12 mg/mL)"
+    },
+    {
+     "role": "solvent",
+     "name": "chloroform",
+     "volume_mL": 50,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A 50 µL chloroform solution containing hydrophobic AuNPs (10 mg) and PMAO (2 mg) was added into 500 µL sodium dodecyl sulfate (SDS) solution (12 mg/mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 60,
+    "evidence": "After the evaporation of chloroform at 60 °C for 2 h, the synthesized GNB129 was centrifuged and then re-suspended in 0.01 M phosphate buffer (PB, pH 10) for 24 h"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "After the evaporation of chloroform at 60 °C for 2 h, the synthesized GNB129 was centrifuged and then re-suspended in 0.01 M phosphate buffer (PB, pH 10) for 24 h"
+   },
+   "pH": {
+    "value": 10,
+    "evidence": "the synthesized GNB129 was centrifuged and then re-suspended in 0.01 M phosphate buffer (PB, pH 10) for 24 h"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 129,
+     "sd": 17,
+     "evidence": "The TEM images (Figure 1b) showed that all three assembled GNBs exhibited regular spheres measuring 94 ± 13, 129 ± 17, and 237 ± 21 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 144,
+     "evidence": "the hydrodynamic diameters measured by DLS (inset in Figure 1b), which were 98 ± 8, 144 ± 12, and 253 ± 16 nm, respectively"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 556,
+     "evidence": "A red shift of GNBs from 542 nm to 556 nm was also observed"
+    }
+   },
+   "post_synthesis_modification": "carboxylated"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "GNB129–mAbs synthesized via EDC coupling",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "antibody",
+     "name": "anti-FB1 monoclonal antibodies",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 6.4,
+     "evidence": "Approximately 1 µL anti-FB1 mAbs (6.4 mg/mL) was added into 400 µL 0.01 M pH 6.5 phosphate buffer (PB) solution containing GNB129 (0.14 pM) and EDC (1 µg)"
+    },
+    {
+     "role": "crosslinker",
+     "name": "EDC",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1,
+     "evidence": "Approximately 1 µL anti-FB1 mAbs (6.4 mg/mL) was added into 400 µL 0.01 M pH 6.5 phosphate buffer (PB) solution containing GNB129 (0.14 pM) and EDC (1 µg)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "BSA",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 10,
+     "evidence": "10 mg BSA was added into the mixture solution for another 1 h of reaction"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 100,
+    "evidence": "The mixed solution was incubated for 90 min at room temperature. Subsequently, 10 mg BSA was added into the mixture solution for another 1 h of reaction."
+   },
+   "pH": {
+    "value": 6.5,
+    "evidence": "Approximately 1 µL anti-FB1 mAbs (6.4 mg/mL) was added into 400 µL 0.01 M pH 6.5 phosphate buffer (PB) solution containing GNB129 (0.14 pM) and EDC (1 µg)"
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "anti-FB1 monoclonal antibody conjugated"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of hydrophobic AuNPs (S1), carboxylated GNBs (S2), and GNB129–mAbs (S3). The GNBs are synthesized using a microemulsion-based self-assembly strategy. The GNB129–mAbs are prepared via EDC coupling. The paper does not report drug loading data.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,179 @@
+{
+  "doi": "10.1021/acsomega.3c00079",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "CTAB-stabilized Au seed reduced with NaBH4",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 10,
+          "concentration_mM": 0.5,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "HAuCl4 solution (10 mL, 0.5 mM)"
+        },
+        {
+          "role": "surfactant",
+          "name": "CTAB",
+          "volume_mL": null,
+          "concentration_mM": 100,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "0.1 M CTAB in HAuCl4 solution (10 mL, 0.5 mM)"
+        },
+        {
+          "role": "reducer",
+          "name": "NaBH4",
+          "volume_mL": 0.46,
+          "concentration_mM": 10,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "0.46 mL of fresh 0.01 M NaBH4 solution"
+        }
+      ],
+      "temperature_C": null,
+      "time_min": {
+        "value": 120,
+        "evidence": "under rapid stirring until the color switched from yellow to light brown (about 2 h)"
+      },
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "AuNR growth from Au seeds with CTAB/NaOL, AgNO3 and ascorbic acid",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {
+          "role": "surfactant",
+          "name": "CTAB",
+          "volume_mL": null,
+          "concentration_mM": 50,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": 1820,
+          "evidence": "1.82 g of 0.05 M CTAB and 0.304 g of 0.01 M NaOL in the end growth solution were dissolved in 50 mL of ultrapure water"
+        },
+        {
+          "role": "surfactant",
+          "name": "sodium oleate (NaOL)",
+          "volume_mL": null,
+          "concentration_mM": 10,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": 304,
+          "evidence": "1.82 g of 0.05 M CTAB and 0.304 g of 0.01 M NaOL in the end growth solution were dissolved in 50 mL of ultrapure water"
+        },
+        {
+          "role": "solvent",
+          "name": "ultrapure water",
+          "volume_mL": 50,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "were dissolved in 50 mL of ultrapure water"
+        },
+        {
+          "role": "shape_director",
+          "name": "AgNO3",
+          "volume_mL": 0.15,
+          "concentration_mM": 100,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "0.15 mL of 0.1 M AgNO3 solution"
+        },
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 50,
+          "concentration_mM": 1,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "50 mL of 1 mM HAuCl4 solution"
+        },
+        {
+          "role": "pH",
+          "name": "HCl (37 wt %)",
+          "volume_mL": 0.25,
+          "concentration_mM": null,
+          "concentration_pct_wv": 37,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "the pH value of 1.5 was regulated by adding 0.25 mL of HCl (37 wt %)"
+        },
+        {
+          "role": "reducer",
+          "name": "ascorbic acid (AA)",
+          "volume_mL": 0.25,
+          "concentration_mM": 64,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "0.25 mL of 0.064 M AA"
+        },
+        {
+          "role": "seed",
+          "name": "Au seed solution (S1)",
+          "volume_mL": 0.04,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "0.04 mL of seed solution were added to the prepared growth solution"
+        }
+      ],
+      "temperature_C": {
+        "value": 30,
+        "evidence": "kept in an oven at 30 °C for 12 h"
+      },
+      "time_min": {
+        "value": 720,
+        "evidence": "kept in an oven at 30 °C for 12 h"
+      },
+      "pH": {
+        "value": 1.5,
+        "evidence": "the pH value of 1.5 was regulated by adding 0.25 mL of HCl (37 wt %)"
+      },
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {
+          "value": 70,
+          "evidence": "The concentrated size is ∼70 nm long and ∼17 nm wide (thickness) having an aspect ratio of (length/width) ∼4.4."
+        },
+        "rod_width_nm": {
+          "value": 17,
+          "evidence": "The concentrated size is ∼70 nm long and ∼17 nm wide (thickness) having an aspect ratio of (length/width) ∼4.4."
+        },
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "SiO2 shell coating (10 mL AuNR solution, 200 μL 0.1 M NaOH to pH 10–11, 30 μL TEOS/methanol 20 wt %, 48 h), then carbon dots (CDs) attachment (100 μL CDs, 20 μL 0.1 M NaOH, 4 h at room temperature, then another 100 μL CDs for 4 h)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S1: stirring for about 2 h was followed by keeping the seed solution at RT for 30 min; RT is not a numeric temperature so temperature_C is null. S2: timing has multiple stages (stirring at 30 °C, 15 min static, 90 min stirring, then 12 h in oven at 30 °C); time_min reports the final 12 h oven stage. The text reports two SPR peaks for AuNRs (∼834 nm longitudinal and ∼520 nm transverse) so single spr_nm field is null. The AuNR@SiO2 and AuNR@SiO2-CDs steps are recorded as post_synthesis_modification of S2 rather than separate gold syntheses. The reported CTAB/NaOL masses and molarities were copied as stated. TEM size ∼70 × ∼17 nm is for the AuNRs in the final hybrid. The carbon dot synthesis from citric acid is not a gold synthesis and was omitted."
+}

@@ -1,0 +1,86 @@
+{
+ "doi": "10.3389/fpls.2025.1621007",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "uses IAA or IBA as reducing agents and stabilizers",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 1.0,
+     "evidence": "AuNPs were prepared using 1 mL of gold chloride (HAuCl4) solution 1mM as the source of gold"
+    },
+    {
+     "role": "reducer",
+     "name": "IAA",
+     "evidence": "the addition of IAA or IBA commenced the reaction"
+    },
+    {
+     "role": "reducer",
+     "name": "IBA",
+     "evidence": "the addition of IAA or IBA commenced the reaction"
+    },
+    {
+     "role": "stabilizer",
+     "name": "IAA",
+     "evidence": "the stabilisation with IAA or IBA creating the colloidal AuNPs"
+    },
+    {
+     "role": "stabilizer",
+     "name": "IBA",
+     "evidence": "the stabilisation with IAA or IBA creating the colloidal AuNPs"
+    },
+    {
+     "role": "pH",
+     "name": "KOH",
+     "volume_mL": 0.86,
+     "concentration_mM": 10.0,
+     "evidence": "860ul of potassium hydroxide (KOH) solution 10mM with IAA or IBA"
+    },
+    {
+     "role": "solvent",
+     "name": "deionised water",
+     "volume_mL": 50,
+     "evidence": "the final volume was adjusted to 50 mL using deionised water"
+    }
+   ],
+   "temperature_C": {
+    "value": 60,
+    "evidence": "43 mL of deionised water was heated to 60°C in a magnetic stirrer"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "the addition of IAA or IBA commenced the reaction, and following almost 1 hour, the wine-red colour was the endpoint of the reaction"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": 130,
+     "evidence": "the characteristic red-wine colour of the colloidal solution was indicative of the presence of gold nanoparticles in the 20 to 150 nm range, as confirmed by SEM observations"
+    },
+    "hydrodynamic_nm": {
+     "value": 364,
+     "evidence": "IBA-stabilised AuNPs exhibited particle sizes between 10 and 100 nm, with an average diameter of 364 nm"
+    },
+    "zeta_mV": {
+     "value": -28.9,
+     "evidence": "IBA-stabilised AuNPs showed a slightly higher value of -28.9 mV"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "An absorption band with a maximum between 520-540 nm indicates spherical or near-spherical nanoparticles"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Two types of AuNPs were synthesised using either IAA or IBA as reducing agents and stabilizers. The IAA-stabilised AuNPs had a broader size distribution (20-150 nm) compared to IBA-stabilised AuNPs (6-70 nm). The zeta potential values for both types were above the ±25 mV threshold for stability. The SPR peak at 520-540 nm indicates spherical nanoparticles. The DLS results showed different average sizes for IAA and IBA-stabilised AuNPs.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

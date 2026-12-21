@@ -1,0 +1,271 @@
+{
+ "doi": "10.7150/thno.46568",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of HAuCl4 with NaBH4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 0.25,
+     "evidence": "To 10 mL of aqueous solution was added HAuCl4 (a final concentration of 0.25 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.2,
+     "concentration_mM": 100,
+     "evidence": "NaBH4 solution (0.1 M, 200 µL) was freshly prepared and dropwise added to the solution while stirring for 10 min"
+    },
+    {
+     "role": "stabilizer",
+     "name": "trisodium citrate",
+     "volume_mL": 10,
+     "concentration_mM": 0.25,
+     "evidence": "trisodium citrate (a final concentration of 0.25 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "stirring for 10 min"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "stirring for 10 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 2,
+     "evidence": "2 nm AuNPs were prepared through the reduction of HAuCl4 with NaBH4"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "citrate-capping"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "Au growth of 2 nm AuNPs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 9,
+     "concentration_mM": 0.25,
+     "evidence": "growth solution of HAuCl4 (0.25 mM, 9 mL)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "cetyltrimethylammoniumbromide",
+     "volume_mL": 10,
+     "concentration_mM": 80,
+     "evidence": "cetyltrimethylammoniumbromide (a final concentration of 80 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.05,
+     "concentration_mM": 100,
+     "evidence": "ascorbic acid solution (50 μL, 100 mM) was added"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirring at room temperature"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "stirring for 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 8,
+     "evidence": "8 nm AuNPs were synthesized via Au growth of 2 nm AuNPs"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "reduction of HAuCl4 with citrates",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4•3H2O",
+     "mass_mg": 39.4,
+     "evidence": "HAuCl4•3H2O (39.4 mg) was added into a round-bottom flask containing 100 mL deionized water"
+    },
+    {
+     "role": "stabilizer",
+     "name": "trisodium citrate",
+     "mass_mg": 118,
+     "concentration_mM": 40,
+     "evidence": "trisodium citrate (118 mg, 40 mM) was rapidly added to this system"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "The mixture was left to boil with vigorous stirring"
+   },
+   "time_min": {
+    "value": 25,
+    "evidence": "After boiling for 10 min, the heater was removed while stirring was continued for an additional 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13,
+     "evidence": "13 nm AuNPs were fabricated through the reduction of HAuCl4 with citrates"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed-mediated growth protocol",
+   "uses_seed_from": "S3",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 2,
+     "evidence": "HAuCl4 (2 mM, 10 mL) was added dropwise for 10 min"
+    },
+    {
+     "role": "reducer",
+     "name": "NH2OH",
+     "volume_mL": 1,
+     "concentration_mM": 200,
+     "evidence": "NH2OH (0.2 M, 1 mL) was added aqueous solution rapidly"
+    },
+    {
+     "role": "stabilizer",
+     "name": "trisodium citrate",
+     "volume_mL": 125,
+     "concentration_pct_wv": 5,
+     "evidence": "stabilized with 5% trisodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "synthesized by seed-mediated growth protocol at room temperature"
+   },
+   "time_min": {
+    "value": 35,
+    "evidence": "stirring for 5 min, then HAuCl4 added dropwise for 10 min, and stirring for 30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 30,
+     "evidence": "30 nm AuNPs were synthesized by seed-mediated growth protocol at room temperature"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S5",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed growth method and reduction reaction between HAuCl4 with NH2OH",
+   "uses_seed_from": "S3",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 40,
+     "concentration_mM": 2,
+     "evidence": "HAuCl4 (2 mM, 40 mL) was added slowly to the mixture"
+    },
+    {
+     "role": "reducer",
+     "name": "NH2OH",
+     "volume_mL": 4,
+     "concentration_mM": 200,
+     "evidence": "NH2OH (0.2 M, 4 mL) was added rapidly"
+    },
+    {
+     "role": "stabilizer",
+     "name": "trisodium citrate",
+     "volume_mL": 125,
+     "concentration_pct_wv": 5,
+     "evidence": "stabilized with 5% trisodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirring for 5 min at room temperature"
+   },
+   "time_min": {
+    "value": 35,
+    "evidence": "stirring for 5 min, then HAuCl4 added slowly, and stirring for 30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 60,
+     "evidence": "60 nm AuNPs were synthesized based on seed growth method and reduction reaction between HAuCl4 with NH2OH"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "2 nm AuNPs",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 3500,
+   "particle_size_nm": 106,
+   "surface_chemistry": "DSPE-PEG-SH, then AuNPs via NaBH4",
+   "evidence": "The average number (N) of AuNPs on each Exo was estimated to be around 3500"
+  }
+ ],
+ "notes": "Multiple AuNP syntheses with different sizes (2, 8, 13, 30, 60 nm) were described. Each synthesis is distinct and uses different reagents and conditions. The 2 nm AuNPs were used to decorate exosomes (Exo@Au), and the number of AuNPs per exosome was calculated using absorbance and Avogadro's number.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

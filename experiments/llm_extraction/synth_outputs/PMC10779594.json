@@ -1,0 +1,62 @@
+{
+  "doi": "10.3390/molecules29010121",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich", "route_reason": "boiling HAuCl4 reduced by sodium citrate", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "chloroauric acid", "volume_mL": 143, "concentration_mM": 0.28, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "143 mL of 0.28 mM of chloroauric acid aqueous solution was brought to boiling"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 7, "concentration_mM": 38.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "7 mL of 38.8 mM of sodium citrate was added"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "was brought to boiling"},
+      "time_min": {"value": 15, "evidence": "The resulting mixture was stirred for 15 min, at 350 rpm"},
+      "pH": null,
+      "product": {"shape": null,
+        "tem_diameter_nm": {"value": 20, "sd": 4, "evidence": "smaller than the TEM value estimated below for the AuNPs (20 ± 4 nm)"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 32, "evidence": "an increase in the hydrodynamic diameter from 32 nm to 45 nm"},
+        "zeta_mV": null,
+        "spr_nm": {"value": 523, "evidence": "the citrate-capped AuNPs (523 nm)"}},
+      "post_synthesis_modification": "functionalized with 2-thiouracil (2-TU)"
+    },
+    {
+      "id": "S2", "source": "described", "route": "Citrate-NaBH4", "route_reason": "room temperature reduction with citrate and sodium borohydride", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "chloroauric acid", "volume_mL": 0.5, "concentration_mM": 25.4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.5 mL of 25.4 mM of chloroauric acid solution was diluted in 50 mL of distilled water"},
+        {"role": "stabilizer", "name": "sodium citrate", "volume_mL": 0.5, "concentration_mM": 3.4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.5 mL of 3.4 mM sodium citrate solution was added"},
+        {"role": "reducer", "name": "sodium borohydride", "volume_mL": 0.5, "concentration_mM": 19.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.5 mL of 19.8 mM of sodium borohydride solution was added as a reducing agent"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 10, "evidence": "the resulting mixture was stirred for ~10 min"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 552, "evidence": "The LSPR peak of the borohydride-citrate-capped AuNPs (552 nm)"}},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3", "source": "described", "route": "Citrate-NaBH4", "route_reason": "NaBH4 reduction of HAuCl4 with citrate to make Au seeds", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "chloroauric acid", "volume_mL": 20, "concentration_mM": 0.25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "reducing 20 mL of 0.25 mM of chloroauric acid solution with 0.6 mL of 0.1 M of sodium borohydride solution"},
+        {"role": "reducer", "name": "sodium borohydride", "volume_mL": 0.6, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "reducing 20 mL of 0.25 mM of chloroauric acid solution with 0.6 mL of 0.1 M of sodium borohydride solution"},
+        {"role": "stabilizer", "name": "sodium citrate", "volume_mL": null, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Both solutions contained 25 mM of sodium citrate"}
+      ],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S4", "source": "described", "route": "Seed-Mediated (spheres)", "route_reason": "seed growth in SDS with ascorbic acid", "uses_seed_from": "S3",
+      "reagents": [
+        {"role": "seed", "name": "Au seed solution", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of Au seed solution was added to 9 mL of 0.25 mM of chloroauric acid solution containing 1 mM of SDS"},
+        {"role": "gold", "name": "chloroauric acid", "volume_mL": 9, "concentration_mM": 0.25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "9 mL of 0.25 mM of chloroauric acid solution containing 1 mM of SDS"},
+        {"role": "surfactant", "name": "SDS", "volume_mL": null, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.25 mM of chloroauric acid solution containing 1 mM of SDS"},
+        {"role": "reducer", "name": "L-ascorbic acid", "volume_mL": 0.1, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.1 mL of 0.05 M of L-ascorbic acid solution was added drop by drop"}
+      ],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 522, "evidence": "the SDS-capped AuNPs (522 nm)"}},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S2 and S4 at room temperature (temperature field left null). S4 time: 10 min stirring after seed addition, then 10 min after ascorbic acid; stages not summed. 25 +/- 2 nm TEM and 45 nm DLS belong to 2-TU-functionalized S1 and were not attached. 20 +/- 4 nm TEM attributed to citrate-capped AuNPs (S1) from a later sentence. Stated zeta/size for S2 and S4 not in excerpt."
+}

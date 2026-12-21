@@ -1,0 +1,211 @@
+{
+ "doi": "10.2147/ijn.s90887",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated wet chemical approach with CTAB as surfactant",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 7.5,
+     "concentration_mM": 100,
+     "evidence": "7.5 mL of CTAB solution (0.100 M)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.25,
+     "evidence": "0.25 mL HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "evidence": "0.60 mL sodium borohydride (0.010 M)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 1,
+     "evidence": "10 mL of HAuCl4 (0.001 M) solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 100,
+     "concentration_mM": 100,
+     "evidence": "100 mL CTAB (0.10 M)"
+    },
+    {
+     "role": "shape_director",
+     "name": "silver nitrate",
+     "volume_mL": 1,
+     "concentration_mM": 10,
+     "evidence": "1 mL silver nitrate (0.01 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.6,
+     "concentration_mM": 100,
+     "evidence": "0.6 mL of 0.1 M ascorbic acid"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The solution was then stirred at 25°C for 2 hours."
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "The solution was then stirred at 25°C for 2 hours."
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 40,
+     "evidence": "TEM confirmed that all AuNPs exhibited uniform rod-like structures; three cylinders with increased dimensions of 40–60/10–20 nm (AuNPs)"
+    },
+    "rod_length_nm": {
+     "value": 60,
+     "evidence": "TEM confirmed that all AuNPs exhibited uniform rod-like structures; three cylinders with increased dimensions of 40–60/10–20 nm (AuNPs)"
+    },
+    "rod_width_nm": {
+     "value": 10,
+     "evidence": "TEM confirmed that all AuNPs exhibited uniform rod-like structures; three cylinders with increased dimensions of 40–60/10–20 nm (AuNPs)"
+    },
+    "spr_nm": {
+     "value": 600,
+     "evidence": "the core–shell Au@mSiO2NPs were red-shifted by almost 110 nm (approximately 70 nm higher than Janus Au@mSiO2NPs)"
+    },
+    "zeta_mV": {
+     "value": 34.2,
+     "evidence": "bare AuNPs and core–shell Au@mSiO2NPs exhibited positive zeta potentials of +34.2 mV and +14.7 mV, respectively"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "modified sol-gel process with TEOS as silica source",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 20,
+     "concentration_mM": 0.8,
+     "evidence": "A solution of 0.8 mM CTAB was dispersed into 20 mL water"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "mass_mg": 50,
+     "evidence": "A solution of 50 mg of CTAB was dispersed into 10 mL water"
+    },
+    {
+     "role": "shape_director",
+     "name": "TEOS",
+     "evidence": "TEOS was used as a silica source"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": 0.2,
+     "concentration_mM": 100,
+     "evidence": "200 µL of 0.1 M NaOH was rapidly added"
+    },
+    {
+     "role": "pH",
+     "name": "ammonia water",
+     "volume_mL": 0.5,
+     "evidence": "0.5 mL of ammonia water was rapidly added"
+    }
+   ],
+   "temperature_C": {
+    "value": 40,
+    "evidence": "The temperature was maintained at 40°C under stirring."
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 80,
+     "evidence": "TEM confirmed that all AuNPs exhibited uniform rod-like structures; three cylinders with increased dimensions of 40–60/10–20 nm (AuNPs), 80–100/40–60 nm (core–shell Au@mSiO2NPs)"
+    },
+    "rod_length_nm": {
+     "value": 100,
+     "evidence": "TEM confirmed that all AuNPs exhibited uniform rod-like structures; three cylinders with increased dimensions of 40–60/10–20 nm (AuNPs), 80–100/40–60 nm (core–shell Au@mSiO2NPs)"
+    },
+    "rod_width_nm": {
+     "value": 40,
+     "evidence": "TEM confirmed that all AuNPs exhibited uniform rod-like structures; three cylinders with increased dimensions of 40–60/10–20 nm (AuNPs), 80–100/40–60 nm (core–shell Au@mSiO2NPs)"
+    },
+    "zeta_mV": {
+     "value": 14.7,
+     "evidence": "bare AuNPs and core–shell Au@mSiO2NPs exhibited positive zeta potentials of +34.2 mV and +14.7 mV, respectively"
+    }
+   },
+   "post_synthesis_modification": "silica coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "modified sol-gel process with TEOS as silica source",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "mass_mg": 50,
+     "evidence": "A solution of 50 mg of CTAB was dispersed into 10 mL water"
+    },
+    {
+     "role": "shape_director",
+     "name": "TEOS",
+     "evidence": "TEOS was used as a silica source"
+    },
+    {
+     "role": "pH",
+     "name": "ammonia water",
+     "volume_mL": 0.5,
+     "evidence": "0.5 mL of ammonia water was rapidly added"
+    }
+   ],
+   "temperature_C": {
+    "value": 40,
+    "evidence": "The temperature was maintained at 40°C under stirring."
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 200,
+     "evidence": "TEM confirmed that all AuNPs exhibited uniform rod-like structures; three cylinders with increased dimensions of 40–60/10–20 nm (AuNPs), 80–100/40–60 nm (core–shell Au@mSiO2NPs), and 200–300/100–150 nm (Janus Au@mSiO2NPs)"
+    },
+    "rod_length_nm": {
+     "value": 300,
+     "evidence": "TEM confirmed that all AuNPs exhibited uniform rod-like structures; three cylinders with increased dimensions of 40–60/10–20 nm (AuNPs), 80–100/40–60 nm (core–shell Au@mSiO2NPs), and 200–300/100–150 nm (Janus Au@mSiO2NPs)"
+    },
+    "rod_width_nm": {
+     "value": 100,
+     "evidence": "TEM confirmed that all AuNPs exhibited uniform rod-like structures; three cylinders with increased dimensions of 40–60/10–20 nm (AuNPs), 80–100/40–60 nm (core–shell Au@mSiO2NPs), and 200–300/100–150 nm (Janus Au@mSiO2NPs)"
+    },
+    "zeta_mV": {
+     "value": 2.1,
+     "evidence": "Janus Au@mSiO2NP exhibited a neutral zeta potential of +2.1 mV in deionized water."
+    }
+   },
+   "post_synthesis_modification": "silica coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes three types of AuNPs (bare, core–shell, and Janus) with different sizes and surface properties. The synthesis of the AuNPs is described in detail, and the characterization includes TEM, SPR, and zeta potential measurements. The paper also discusses the cytotoxicity of the AuNPs in MCF-7 cells, but no drug loading data is reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

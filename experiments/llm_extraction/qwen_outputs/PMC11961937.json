@@ -1,0 +1,154 @@
+{
+ "doi": "10.3389/fmed.2025.1557611",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Brust-Schiffrin",
+   "route_reason": "modified Brust–Schiffrin synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.25,
+     "concentration_mM": 100.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.06,
+     "mass_mg": null,
+     "evidence": "250 μL of an aqueous solution of 0.1 g/mL of gold chloride trihydrate (0.06 mmol)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 10,
+     "concentration_mM": 74.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.74,
+     "mass_mg": 28,
+     "evidence": "0.028 g of NaBH4 (0.74 mmol) in 10 mL of ice-cold water"
+    },
+    {
+     "role": "stabilizer",
+     "name": "HS-PEG2000",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.005,
+     "mass_mg": 9.9,
+     "evidence": "0.0099 g of a HS-PEG2000"
+    },
+    {
+     "role": "stabilizer",
+     "name": "HS-PEG2000-Nap",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.005,
+     "mass_mg": 14.8,
+     "evidence": "0.0148 g of a HS-PEG2000-Nap"
+    }
+   ],
+   "temperature_C": {
+    "value": 22,
+    "evidence": "The mixture was kept at 22°C"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "The mixture was then stirred at 400 rpm for 3 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 6.0,
+     "sd": 3.0,
+     "evidence": "The TEM observations showed that the gold core diameters were 6.0 ± 3.0 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 29,
+     "evidence": "DLS measurements showed hydrodynamic diameters of 29 ± 1 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 517.5,
+     "evidence": "The UV–visible spectra showed that the surface plasmon resonance absorbance peaks for AuNPs-PEG2000-Nap 1% are centered at 517.5 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Brust-Schiffrin",
+   "route_reason": "modified Brust–Schiffrin synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.25,
+     "concentration_mM": 100.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.06,
+     "mass_mg": null,
+     "evidence": "250 μL of an aqueous solution of 0.1 g/mL of gold chloride trihydrate (0.06 mmol)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 10,
+     "concentration_mM": 74.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.74,
+     "mass_mg": 28,
+     "evidence": "0.028 g of NaBH4 (0.74 mmol) in 10 mL of ice-cold water"
+    },
+    {
+     "role": "stabilizer",
+     "name": "HS-PEG2000-Nap",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.06,
+     "mass_mg": 148,
+     "evidence": "7.5 mL of the previously synthesized HS-PEG2000-Nap"
+    }
+   ],
+   "temperature_C": {
+    "value": 22,
+    "evidence": "The mixture was kept at 22°C"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "The mixture was then stirred at 400 rpm for 3 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 4.8,
+     "sd": 2.4,
+     "evidence": "The TEM observations showed that the gold core diameters were 4.8 ± 2.4 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 34.0,
+     "evidence": "DLS measurements showed hydrodynamic diameters of 34.0 ± 0.6 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 519.0,
+     "evidence": "The UV–visible spectra showed that the surface plasmon resonance absorbance peaks for AuNPs-PEG2000-Nap 100% are centered at 519.0 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Two syntheses of AuNPs-PEG2000-Nap were performed with different proportions of HS-PEG2000-Nap ligands (1% and 100%). The 1% version used 99% monofunctional HS-PEG2000 and 1% HS-PEG2000-Nap, while the 100% version used only HS-PEG2000-Nap. Both were synthesized using a modified Brust-Schiffrin method. The 1% version had a larger hydrodynamic diameter (29 nm) and a slightly higher SPR peak (517.5 nm) compared to the 100% version (34 nm and 519.0 nm).",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

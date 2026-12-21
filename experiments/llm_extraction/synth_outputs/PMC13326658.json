@@ -1,0 +1,31 @@
+{
+  "doi": "10.1039/d6ra02822e",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "in situ NaBH4 reduction of HAuCl4 in the presence of myoglobin protein",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.5, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.5 mL of HAuCl4 solution (∼10 mM)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "100 µL of freshly prepared ice-cold NaBH4 aqueous solution (∼0.001 g mL−1)"},
+        {"role": "stabilizer", "name": "equine skeletal myoglobin (EMb)", "volume_mL": 9.5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 16.9, "evidence": "0.1 µM EMb (16.9 mg) in 9.5 mL of 20 mM PBS buffer (pH 7.4)"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 120, "evidence": "The reaction mixture was stirred for 2 hours"},
+      "pH": {"value": 7.4, "evidence": "9.5 mL of 20 mM PBS buffer (pH 7.4)"},
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 36, "evidence": "revealed a hydrodynamic diameter of 36 ± 0.35 nm"},
+        "zeta_mV": {"value": 29, "evidence": "Zeta potential measurements yielded a surface charge of +29 mV"},
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "TEM core size reported as a range (~20-25 nm in one place, ~10-20 nm in another), so not recorded. Volume 9.5 mL is the PBS volume containing EMb."
+}

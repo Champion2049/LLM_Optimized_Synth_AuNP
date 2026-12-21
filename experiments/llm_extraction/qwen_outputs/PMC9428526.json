@@ -1,0 +1,229 @@
+{
+ "doi": "10.1098/rsos.211004",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated method with CTAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4 · xH2O",
+     "volume_mL": 0.25,
+     "concentration_mM": 10,
+     "evidence": "0.25 ml of 0.01 M HAuCl4 · xH2O was dispersed in 9.75 ml of 0.01 M CTAB"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "evidence": "0.6 ml of 0.01 M NaBH4 (NaBH4 solution prepared with ice water and kept fresh) was added"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 9.75,
+     "concentration_mM": 10,
+     "evidence": "0.25 ml of 0.01 M HAuCl4 · xH2O was dispersed in 9.75 ml of 0.01 M CTAB"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "the solution was stood for 3 h at room temperature"
+   },
+   "time_min": {
+    "value": 70,
+    "evidence": "kept stirring continuously for 10 min... stood for 3 h at room temperature"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_length_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_width_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": null,
+     "evidence": null
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth with CTAB",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 10,
+     "evidence": "10 ml of HAuCl4 (0.01 M) was mixed with 190 ml of CTAB (0.1 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 190,
+     "concentration_mM": 100,
+     "evidence": "10 ml of HAuCl4 (0.01 M) was mixed with 190 ml of CTAB (0.1 M)"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 2,
+     "concentration_mM": 10,
+     "evidence": "2 ml of AgNO3 (0.01 M) until mixed evenly"
+    },
+    {
+     "role": "reducer",
+     "name": "L-AA",
+     "volume_mL": 1.1,
+     "concentration_mM": null,
+     "evidence": "After adding 1.1 ml of L-AA, the colour of the solution changed from yellow to colourless"
+    },
+    {
+     "role": "seed",
+     "name": "GNR seed solution",
+     "volume_mL": 0.24,
+     "evidence": "0.24 ml of as-prepared seed solution was added into the above mixture"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "kept slightly oscillating for 24 h at 30°C"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "kept slightly oscillating for 24 h at 30°C"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_length_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_width_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": null,
+     "evidence": null
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "mesoporous silica coating on GNR",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "solvent",
+     "name": "TEOS",
+     "volume_mL": 0.4,
+     "concentration_pct_wv": 20,
+     "evidence": "400 µl of 20% TEOS–methanol mixture solution (VTEOS: Vmethanol) was injected"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": 0.2,
+     "evidence": "pH of the solution was controlled by dropping in 200 µl of NaOH solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 0.2,
+     "concentration_mM": 100,
+     "evidence": "200 µl of CTAB (0.1 M) was injected into a concentrated GNR solution to make the concentration of CTAB at 1 mM"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The solution was stirred overnight to achieve equilibrium on the surface of GNR"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "kept stirring for 24 h to get the final sample"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_length_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_width_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": null,
+     "evidence": null
+    }
+   },
+   "post_synthesis_modification": "mesoporous silica coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S3",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 3.1,
+   "particle_size_nm": null,
+   "surface_chemistry": null,
+   "evidence": "The drug loading efficiency of both was 3.1% by weight."
+  }
+ ],
+ "notes": "The paper describes multiple steps involving drug loading and surface modification, but only the synthesis of GNR and GNR@mSiO2 is relevant for the gold nanoparticle synthesis. The drug loading is reported as 3.1% by weight. No specific sizes are reported for the GNR or GNR@mSiO2 in the synthesis section.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

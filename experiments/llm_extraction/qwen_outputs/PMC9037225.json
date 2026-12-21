@@ -1,0 +1,170 @@
+{
+ "doi": "10.1039/d1ra04637c",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate",
+   "route_reason": "addition of sodium citrate to boiling HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": 0.01,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.01% w/w HAuCl4·3H2O"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "38.8 mM of sodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "boiling"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "boiled for 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12,
+     "sd": null,
+     "evidence": "initial colloidal batch (∼12 nm Au colloid nanoparticles)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "mixing reagent α with diluted colloidal suspension and adding reagent β",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "reducer",
+     "name": "hydroxylamine hydrochloride",
+     "volume_mL": null,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.2 M hydroxylamine hydrochloride"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": 10,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.0% w/w HAuCl4·3H2O solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "room temperature"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "stirred vigorously for 10 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 44,
+     "sd": 8,
+     "evidence": "TEM images of the Au–D and Au–E nanoparticles, which have an almost spherical shape and an average diameter of 44 ± 8 and 60 ± 5 nm, respectively, are shown in Fig."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 530,
+     "evidence": "λmax (maximum absorbance) was red-shifted from 519 to 530 nm for Au–D nanoparticles and to 536 nm for Au–E nanoparticles as a result of the increase in the size of the nanoparticles, Fig."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "mixing reagent α with diluted colloidal suspension and adding reagent β",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 100,
+     "concentration_mM": 0.4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 × 10−4 M ascorbic acid"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": 10,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.0% w/w HAuCl4·3H2O solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "room temperature"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "stirred vigorously for 10 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 60,
+     "sd": 5,
+     "evidence": "TEM images of the Au–D and Au–E nanoparticles, which have an almost spherical shape and an average diameter of 44 ± 8 and 60 ± 5 nm, respectively, are shown in Fig."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 536,
+     "evidence": "λmax (maximum absorbance) was red-shifted from 519 to 530 nm for Au–D nanoparticles and to 536 nm for Au–E nanoparticles as a result of the increase in the size of the nanoparticles, Fig."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes multiple syntheses of Au nanoparticles using the hydroxylamine seeding method and ascorbic acid method. The sizes of the nanoparticles were characterized using TEM and UV-vis spectroscopy. The paper also discusses the use of these nanoparticles for gas-phase detection of explosives, but no drug loading data was found.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

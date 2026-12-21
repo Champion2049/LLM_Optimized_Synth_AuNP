@@ -1,0 +1,38 @@
+{
+  "doi": "10.2147/ijn.s433316",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich", "route_reason": "modified Turkevich, boiling HAuCl4 with trisodium citrate", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.05, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "50 μL of HAuCl4 (1%, w/v) and 150 μL of TSC (1%, w/v) were mixed in 5 mL boiling deionized water"},
+        {"role": "reducer", "name": "trisodium citrate (TSC)", "volume_mL": 0.15, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "50 μL of HAuCl4 (1%, w/v) and 150 μL of TSC (1%, w/v) were mixed in 5 mL boiling deionized water"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "were mixed in 5 mL boiling deionized water"},
+      "time_min": {"value": 15, "evidence": "boiling deionized water, stirred for 15 min"},
+      "pH": null,
+      "product": {"shape": null,
+        "tem_diameter_nm": {"value": 20, "sd": null, "evidence": "Initially, Au cores with an average size of 20 nm were synthesized through the sodium citrate reduction method"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 526, "evidence": "from 526 nm to 596 nm"}},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Other", "route_reason": "seed-mediated growth of gold nanostars with SDS and hydroquinone", "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.15, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "150 μL of seed solution was mixed with 100 μL of 1% HAuCl4 and 10 mL of deionized water"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.1, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "150 μL of seed solution was mixed with 100 μL of 1% HAuCl4 and 10 mL of deionized water"},
+        {"role": "surfactant", "name": "SDS", "volume_mL": 0.2, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "200 μL of 1% SDS, 50 μL of 1% TSC, and 500 μL of 60 mM hydroquinone"},
+        {"role": "stabilizer", "name": "trisodium citrate (TSC)", "volume_mL": 0.05, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "200 μL of 1% SDS, 50 μL of 1% TSC, and 500 μL of 60 mM hydroquinone"},
+        {"role": "reducer", "name": "hydroquinone", "volume_mL": 0.5, "concentration_mM": 60, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "200 μL of 1% SDS, 50 μL of 1% TSC, and 500 μL of 60 mM hydroquinone"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 20, "evidence": "the mixture was stirred at room temperature for 20 min"},
+      "pH": null,
+      "product": {"shape": "star", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 596, "evidence": "from 526 nm to 596 nm"}},
+      "post_synthesis_modification": "DTNB labeling and WGA conjugation (WGA-SERS tags)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Room temperature for S2 not recorded as numeric. Star diameters (120 to 50 nm across 50-200 uL seed; 65 nm chosen) not mapped to this recipe (150 uL seed). Magnetic Au nanoshell particles (MGNPs) described only by reference, no recipe, not recorded."
+}

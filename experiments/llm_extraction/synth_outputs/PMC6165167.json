@@ -1,0 +1,42 @@
+{
+  "doi": "10.3390/nano8090706",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/HAuCl4 seed reduced with ice-cold NaBH4 (Nikoobakht method)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "ice-cold aqueous NaBH4 solution (0.01 M, 0.6 mL)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.25, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4 (0.01 M, 0.25 mL)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 9.75, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "CTAB (0.1 M, 9.75 mL)"}
+      ],
+      "temperature_C": {"value": 27, "evidence": "the seed solution was kept at 27 °C for 2 h"},
+      "time_min": {"value": 120, "evidence": "the seed solution was kept at 27 °C for 2 h"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB growth solution with AgNO3, HCl and ascorbic acid seeded with S1",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 200, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "CTAB (0.1 M, 200 mL)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 10, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4 (0.01 M, 10 mL)"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 2.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "AgNO3 (0.01 M, 2.6 mL)"},
+        {"role": "pH", "name": "HCl", "volume_mL": 5, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HCl (1 M, 5 mL)"},
+        {"role": "reducer", "name": "L-ascorbic acid", "volume_mL": 2.4, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "L-ascorbic acid (0.1 M, 2.4 mL)"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.24, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "240 µL seed solution was injected into the growth solution"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "incubate at 30 °C for a period of 24 h"},
+      "time_min": {"value": 1440, "evidence": "incubate at 30 °C for a period of 24 h"},
+      "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null,
+        "zeta_mV": {"value": 45.8, "evidence": "The potential of GNRs was 45.8 mV"},
+        "spr_nm": {"value": 776, "evidence": "the SPR peak of the GNRs is centered at 776 nm"}},
+      "post_synthesis_modification": "PEGylation (mPEG-SH/SH-PEG-COOH), then carbon dots (CDs) coupled via EDC/NHS"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Only aspect ratio (~3.5) given for GNRs, no length/width. HCl concentration added but no pH value stated. Carbon dots synthesis (p-phenylenediamine) is not gold and omitted."
+}

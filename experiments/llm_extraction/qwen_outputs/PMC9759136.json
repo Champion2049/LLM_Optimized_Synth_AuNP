@@ -1,0 +1,84 @@
+{
+ "doi": "10.1002/brb3.2810",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction method using NaBH4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "gold nanoparticles inside the G5.NH2 were wrapped by using HAuCl4 solution according to the NaBH4 reduction method."
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "gold nanoparticles inside the G5.NH2 were wrapped by using HAuCl4 solution according to the NaBH4 reduction method."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": "Under ice bath conditions, gold nanoparticles inside the G5.NH2 were wrapped by using HAuCl4 solution according to the NaBH4 reduction method."
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "the reaction mixture was mixed uniformly for 3 h"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 2.36,
+     "sd": null,
+     "evidence": "the gold nanoparticles had a spherical shape with a mean diameter of 2.36 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 151.5,
+     "evidence": "the particle size of Au‐G5.NHAc‐PS was found to be 151.5 nm"
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "Au‐G5.NHAc‐PS displayed a typical surface plasmon resonance peak at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "GAS",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 151.5,
+   "surface_chemistry": "Au-G5.NHAc-PS",
+   "evidence": "we calculated differences in UV absorption at 278 nm between Au‐G5.NHAc‐PS and Au‐G5.NHAc‐PS/GAS before and after the incubation with BSA protein."
+  }
+ ],
+ "notes": "The synthesis of Au-G5.NH2-PS is based on a modified NaBH4 reduction method. The particle size of 151.5 nm is a hydrodynamic size measured by DLS. The drug loading content of GAS is not quantified in the provided text.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

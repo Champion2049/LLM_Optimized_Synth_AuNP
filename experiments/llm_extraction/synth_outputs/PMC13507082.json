@@ -1,0 +1,251 @@
+{
+ "doi": "10.1038/s41467-026-75712-3",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of HAuCl4 in boiling water",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 0.6,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4·3H2O aqueous solution (0.6 mL, 50 mg mL−1) was added to boiling water (150 mL)"
+    },
+    {
+     "role": "solvent",
+     "name": "water",
+     "volume_mL": 150,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4·3H2O aqueous solution (0.6 mL, 50 mg mL−1) was added to boiling water (150 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 9,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "sodium citrate aqueous solution (9 mL, 1 wt%)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "The mixture was refluxed for 40 min and cooled to room temperature"
+   },
+   "time_min": {
+    "value": 40,
+    "evidence": "The mixture was refluxed for 40 min and cooled to room temperature"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 14,
+     "sd": null,
+     "evidence": "cooled to room temperature, yielding ≈14 nm AuNPs"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "citrate/ascorbic acid seeded growth on 14 nm AuNPs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "seed",
+     "name": "14 nm AuNPs (S1)",
+     "volume_mL": 60,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a seed solution of 14 nm AuNPs/deionized water (60/60 mL) was prepared"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 0.4,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4·3H2O aqueous solution (0.4 mL, 50 mg mL−1) and deionized water (12.1 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 1.25,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "sodium citrate aqueous solution (1.25 mL, 1 wt%), ascorbic acid aqueous solution (2.5 mL, 1 wt%) and deionized water (8.75 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 2.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "sodium citrate aqueous solution (1.25 mL, 1 wt%), ascorbic acid aqueous solution (2.5 mL, 1 wt%) and deionized water (8.75 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "The mixture was refluxed for 30 min and cooled to room temperature"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "The mixture was refluxed for 30 min and cooled to room temperature"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 18,
+     "sd": null,
+     "evidence": "For 18 nm AuNPs, a seed solution of 14 nm AuNPs/deionized water (60/60 mL) was prepared"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "same seeded growth with 14 nm seed/water ratio 40/80 mL",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "seed",
+     "name": "14 nm AuNPs (S1)",
+     "volume_mL": 40,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AuNPs with diameters of 20 and 25 nm were synthesized using 14 nm AuNPs/deionized water ratios of 40/80 mL and 20/100 mL, respectively"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": null,
+     "evidence": "AuNPs with diameters of 20 and 25 nm were synthesized using 14 nm AuNPs/deionized water ratios of 40/80 mL and 20/100 mL, respectively"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "same seeded growth with 14 nm seed/water ratio 20/100 mL",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "seed",
+     "name": "14 nm AuNPs (S1)",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AuNPs with diameters of 20 and 25 nm were synthesized using 14 nm AuNPs/deionized water ratios of 40/80 mL and 20/100 mL, respectively"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 25,
+     "sd": null,
+     "evidence": "AuNPs with diameters of 20 and 25 nm were synthesized using 14 nm AuNPs/deionized water ratios of 40/80 mL and 20/100 mL, respectively"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S5",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seeded growth using 25 nm AuNPs as seeds",
+   "uses_seed_from": "S4",
+   "reagents": [
+    {
+     "role": "seed",
+     "name": "25 nm AuNPs (S4)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "30 nm AuNPs were synthesized using the 25 nm AuNP solution as seeds"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 30,
+     "sd": null,
+     "evidence": "30 nm AuNPs were synthesized using the 25 nm AuNP solution as seeds"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PAA-SH or PEG-SH grafting for assembly"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Sizes are the stated target/nominal diameters (14-30 nm), not an explicit TEM measurement. S3-S5: other reagent amounts are not repeated in the text, assumed the same as S2 but not recorded. HAuCl4 given as 50 mg/mL, not converted. Seed ratios: S3 40/80 mL, S4 20/100 mL (seed/water). Polymer synthesis (PAA-SH) ignored."
+}

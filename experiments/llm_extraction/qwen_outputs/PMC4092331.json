@@ -1,0 +1,192 @@
+{
+ "doi": "10.1038/srep05669",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of gold salt with sodium borohydride",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "tetrachloroauric acid trihydrate",
+     "volume_mL": 1200,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "An aqueous solution of 0.1 mM tetrachloroauric acid trihydrate (HAuCl4) (1200 ml) was reduced with 600 ml of a freshly prepared aqueous solution containing 51.6 mg of sodium borohydride (NaBH4)."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "volume_mL": 600,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 51.6,
+     "evidence": "An aqueous solution of 0.1 mM tetrachloroauric acid trihydrate (HAuCl4) (1200 ml) was reduced with 600 ml of a freshly prepared aqueous solution containing 51.6 mg of sodium borohydride (NaBH4)."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The solution spun vigorously overnight at room temperature."
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "The solution spun vigorously overnight at room temperature."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5,
+     "sd": null,
+     "evidence": "TEM analysis further confirms the absence of aggregation in ACG44, AIG44 and ACG44p2k, as well as the formation of ~5 nm spherical nanoparticles (ACG44p2k is shown in Figure 1B, ACG44 and AIG44 were previously published18)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 5,
+     "evidence": "The HD increases from 5 nm for the unmodified GNP, to approximately 32 nm for ACG44 and 88 nm for AIG44, further demonstrating the binding of C225 and IgG to GNP."
+    },
+    "zeta_mV": {
+     "value": -30,
+     "evidence": "The ζ-potential measurements, also previously reported18, followed a similar trend; the GNP was most negative, with an average of approximately −30 mV."
+    },
+    "spr_nm": {
+     "value": 512,
+     "evidence": "The UV-vis spectra of unmodified GNPs exhibit a distinctive surface plasmon resonance (SPR) band for ~5 nm spherical gold nanoparticles at a λmax of 512 nm as previously reported61821."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "spontaneous binding of amine/thiol-containing molecules to gold",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "cetuximab (C225)",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 μg/ml of antibody (C225 or IgG, respectively) with the core GNP solution."
+    },
+    {
+     "role": "stabilizer",
+     "name": "gemcitabine",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 μg/ml of gemcitabine, also diluted in 1 ml of water was added dropwise"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "These solutions were stirred vigorously at ambient temperature for 1 hr."
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "These solutions were stirred vigorously at ambient temperature for 1 hr."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5,
+     "sd": null,
+     "evidence": "TEM analysis further confirms the absence of aggregation in ACG44, AIG44 and ACG44p2k, as well as the formation of ~5 nm spherical nanoparticles (ACG44p2k is shown in Figure 1B, ACG44 and AIG44 were previously published18)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 32,
+     "evidence": "The HD increases from 5 nm for the unmodified GNP, to approximately 32 nm for ACG44 and 88 nm for AIG44, further demonstrating the binding of C225 and IgG to GNP."
+    },
+    "zeta_mV": {
+     "value": -25,
+     "evidence": "The ζ-potential starts to become less negative with the addition of C225 and IgG due to the binding and the large size of the antibody."
+    },
+    "spr_nm": {
+     "value": 518,
+     "evidence": "The λmax value increases from 512 nm of unmodified GNP to 518 nm for Au-C225 (AC4) and Au-IgG (AI4) conjugates621, respectively."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "spontaneous binding of amine/thiol-containing molecules to gold",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "poly(ethylene glycol) dithiol",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Poly (ethylene glycol) dithiol (1500 average molecular weight) was added in a 5 μg/ml concentration, also diluted in 1 ml of water and added dropwise to the ACG44 solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "and continued to stir vigorously at room temperature for another hour."
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "and continued to stir vigorously at room temperature for another hour."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5,
+     "sd": null,
+     "evidence": "TEM analysis further confirms the absence of aggregation in ACG44, AIG44 and ACG44p2k, as well as the formation of ~5 nm spherical nanoparticles (ACG44p2k is shown in Figure 1B, ACG44 and AIG44 were previously published18)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 32,
+     "evidence": "The addition of PEG, does not greatly alter the HD of ACG44p2k from ACG44; this observation was expected due to the small relative size of the PEG in comparison to the antibodies; and our previous observations of the HD with the addition of the gemcitabine."
+    },
+    "zeta_mV": {
+     "value": -25,
+     "evidence": "There is only a minor change in ζ-potential with the addition of the PEG."
+    },
+    "spr_nm": {
+     "value": 514,
+     "evidence": "The addition of the PEG to the surface of the ACG44 resulted in a blue shift in the SPR band and a λmax value of 514 nm."
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "gemcitabine",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 4,
+   "particle_size_nm": 30,
+   "surface_chemistry": "Au-S/Au-NH2 bond",
+   "evidence": "4 μg/ml of gemcitabine, also diluted in 1 ml of water was added dropwise"
+  }
+ ],
+ "notes": "The paper describes a multi-step synthesis of gold nanoconjugates with antibodies and drugs. The core gold nanoparticles are synthesized using the Citrate-NaBH4 method. The subsequent steps involve spontaneous binding of amine/thiol-containing molecules to the gold surface. The final PEGylation step is a post-synthesis modification. The drug loading is reported as 4 μg/ml gemcitabine, but the exact definition of the metric is not provided.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

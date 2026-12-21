@@ -1,0 +1,121 @@
+{
+ "doi": "10.2147/ijn.s60648",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth using CTAB and silver nitrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4 · 3H2O",
+     "volume_mL": 2.5,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2.5 mL of 1 mM HAuCl4 ·3H2O"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4 · 3H2O",
+     "volume_mL": 20,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 mL of 1 mM HAuCl4 ·3H2O"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.6 mL of ice-cold 10 mM NaBH4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 200.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 200 mM CTAB"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 20,
+     "concentration_mM": 200.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 mL of 200 mM CTAB"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": null,
+     "concentration_mM": 32.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "32 mM AgNO3"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": 78.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "78.8 mM ascorbic acid"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "incubated at room temperature (25°C)"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "incubated at room temperature (25°C) for 2 hours"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 10,
+     "sd": null,
+     "evidence": "averaged ~40 nm × 10 nm in size"
+    },
+    "rod_length_nm": {
+     "value": 40,
+     "sd": null,
+     "evidence": "averaged ~40 nm × 10 nm in size"
+    },
+    "rod_width_nm": {
+     "value": 10,
+     "sd": null,
+     "evidence": "averaged ~40 nm × 10 nm in size"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 784,
+     "evidence": "maximum peak of plasmon resonance absorption for different batches of AuNRs averaged at λ=784 nm"
+    }
+   },
+   "post_synthesis_modification": "PEGylation"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The PEGylation process is described but not linked to a specific synthesis ID as it is a post-synthesis modification.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

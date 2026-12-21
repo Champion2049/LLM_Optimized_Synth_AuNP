@@ -1,0 +1,72 @@
+{
+ "doi": "10.3390/bios12111002",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.2,
+     "concentration_mM": 5000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 µL of 5% HAuCl4 and 93 mL of Milli-Q water were mixed in the glass vessel and maintained at boiling point."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 6,
+     "concentration_mM": 10000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "6 mL of 1% sodium citrate solution in water was added to the solution, and the boiling was continued for the next 5 min."
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.2,
+     "concentration_mM": 5000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 µL of 5% HAuCl4 was dropped and kept boiling for 15 min."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "maintained at boiling point"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "the boiling was continued for the next 5 min. After this, 200 µL of 5% HAuCl4 was dropped and kept boiling for 15 min."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 11.8,
+     "sd": 1.3,
+     "evidence": "The average diameter was 11.8 ± 1.3 nm (n = 105, minimum value–8.76 nm, maximum value–14.86 nm)"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 525,
+     "evidence": "the initial GNPs (525 nm)"
+    }
+   },
+   "post_synthesis_modification": "conjugated with anti-DBP antibody"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of gold nanoparticles is described in detail, and their conjugation with antibody is also described. The size and optical properties are characterized using TEM and UV-Vis spectrophotometry.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

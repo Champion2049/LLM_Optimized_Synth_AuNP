@@ -1,0 +1,25 @@
+{
+  "doi": "10.1021/jacs.5c05189",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich",
+      "route_reason": "Turkevich-Frens citrate reduction of boiling HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 50, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 20.0, "evidence": "dissolving 20.0 mg in 50 mL of Milli-Q water"},
+        {"role": "reducer", "name": "citrate (described as citric acid solution)", "volume_mL": 5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 76.0, "evidence": "added a citric acid solution (76.0 mg in 5 mL of Milli-Q water)"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "We then brought it to boiling temperature"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 12, "evidence": "Cryo-EM imaging for ∼12 nm citrate-stabilized AuNPs"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": "Assembled onto liposome surfaces (AuNP clusters); not a modification of the particle itself"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "The text says citric acid solution but the Materials list trisodium citrate dihydrate. The 12 nm size is from Cryo-EM imaging, quoted as approximate."
+}

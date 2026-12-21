@@ -1,0 +1,269 @@
+{
+ "doi": "10.1021/acsnano.2c07896",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom synthesis using oleylamine and t-BuNH2BH3",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": 31.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": 1.0,
+     "mass_mg": null,
+     "evidence": "gold salt (HAuCl4·3H2O; 1 mmol) was dissolved in 32 mL of oleylamine"
+    },
+    {
+     "role": "reducer",
+     "name": "t-BuNH2BH3",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 2.0,
+     "mass_mg": null,
+     "evidence": "t-butylamine-borane complex (t-BuNH2BH3; 2 mmol) dissolved in 8 mL of oleylamine"
+    },
+    {
+     "role": "solvent",
+     "name": "oleylamine",
+     "volume_mL": 40.0,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "gold salt (HAuCl4·3H2O; 1 mmol) was dissolved in 32 mL of oleylamine and 40 mL of n-octane"
+    },
+    {
+     "role": "solvent",
+     "name": "n-octane",
+     "volume_mL": 40.0,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "gold salt (HAuCl4·3H2O; 1 mmol) was dissolved in 32 mL of oleylamine and 40 mL of n-octane"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The reaction was continued for an additional 2 h at room temperature (RT)"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "The reaction was continued for an additional 2 h at room temperature (RT)"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 4.5,
+     "sd": 1.0,
+     "evidence": "TEM images showed that the synthesis did not alter the size of the nanoparticles, which remained in a range of 4.5 ± 1.0 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "oleylamine coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "ligand exchange from oleylamine to 11-amino-1-undecanethiol",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "11-amino-1-undecanethiol",
+     "volume_mL": 30.0,
+     "concentration_mM": 0.95,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.095,
+     "mass_mg": 28.6,
+     "evidence": "28.6 mg of 11-amino-1-undecanethiol ligand was dissolved in 30 mL of 1 mM HCl aqueous solution"
+    },
+    {
+     "role": "solvent",
+     "name": "dichloromethane",
+     "volume_mL": 30.0,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 mg of oleylamine-coated nanoparticles (NP-oleylamine) were dissolved in 30 mL of dichloromethane"
+    },
+    {
+     "role": "solvent",
+     "name": "HCl",
+     "volume_mL": 30.0,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "28.6 mg of 11-amino-1-undecanethiol ligand was dissolved in 30 mL of 1 mM HCl aqueous solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "Both solutions were stirred together for 2 days at RT"
+   },
+   "time_min": {
+    "value": 2880,
+    "evidence": "Both solutions were stirred together for 2 days at RT"
+   },
+   "pH": {
+    "value": 3,
+    "evidence": "28.6 mg of 11-amino-1-undecanethiol ligand was dissolved in 30 mL of 1 mM HCl aqueous solution (pH 3)"
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 4.5,
+     "sd": 1.0,
+     "evidence": "TEM images showed that the synthesis did not alter the size of the nanoparticles, which remained in a range of 4.5 ± 1.0 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "11-amino-1-undecanethiol coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "ligand exchange from oleylamine to HS-EG4-NH2",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "HS-EG4-NH2",
+     "volume_mL": 30.0,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 52.0,
+     "evidence": "52 mg of HS-EG4-NH2 dissolved in 30 mL of Milli-Q water was used as ligand solution"
+    },
+    {
+     "role": "solvent",
+     "name": "Milli-Q water",
+     "volume_mL": 30.0,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "52 mg of HS-EG4-NH2 dissolved in 30 mL of Milli-Q water was used as ligand solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "Both solutions were stirred together for 2 days at RT"
+   },
+   "time_min": {
+    "value": 2880,
+    "evidence": "Both solutions were stirred together for 2 days at RT"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 4.5,
+     "sd": 1.0,
+     "evidence": "TEM images showed that the synthesis did not alter the size of the nanoparticles, which remained in a range of 4.5 ± 1.0 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "HS-EG4-NH2 coating"
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "peptide conjugation to amine-coated nanoparticles",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "peptide SG",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 22.6,
+     "evidence": "22.6 mg of peptide SG"
+    },
+    {
+     "role": "crosslinker",
+     "name": "EDC",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 7.0,
+     "evidence": "7.0 mg of 1-ethyl-3-(3-(dimethylamino)propyl)carbodiimide (EDC)"
+    },
+    {
+     "role": "crosslinker",
+     "name": "NHS",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 4.2,
+     "evidence": "4.2 mg of N-hydroxysuccinimide (NHS)"
+    },
+    {
+     "role": "solvent",
+     "name": "DMSO",
+     "volume_mL": 1.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "15 mg of amine-coated nanoparticles (NP-C11-NH2), 22.6 mg of peptide SG, 7.0 mg of EDC, and 4.2 mg of NHS were dissolved in 1.5 mL of dimethyl sulfoxide"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The solution of peptides, nanoparticles, EDC, and NHS was mixed for 24 h at RT"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "The solution of peptides, nanoparticles, EDC, and NHS was mixed for 24 h at RT"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 4.5,
+     "sd": 1.0,
+     "evidence": "TEM images showed that the synthesis did not alter the size of the nanoparticles, which remained in a range of 4.5 ± 1.0 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "peptide SG conjugation"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes multiple syntheses involving ligand exchange and conjugation to peptides, but no drug loading data was explicitly reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

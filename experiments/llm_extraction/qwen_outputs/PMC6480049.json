@@ -1,0 +1,90 @@
+{
+ "doi": "10.3390/ma12071131",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "collagen and hydrogen peroxide used as reducing agents",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "hydrogen tetrachloroaurate(III) hydrate",
+     "volume_mL": 50,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1000,
+     "evidence": "1 g of hydrogen tetrachloroaurate(III) hydrate metal basis (Alfa Aesar, Ward Hill, MA, USA; 99.9% purity) in 50 mL ultrapure water."
+    },
+    {
+     "role": "reducer",
+     "name": "hydrogen peroxide",
+     "volume_mL": 0.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 3,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3% hydrogen peroxide solution (AppliChem, Darmstadt, Germany)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "collagen type I",
+     "volume_mL": 0.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 20,
+     "evidence": "0.02 g collagen type I from bovine Achilles tendon (Sigma-Aldrich, St. Louis, MI, USA) in the presence of 500 µL, 37% hydrochloric acid"
+    },
+    {
+     "role": "pH",
+     "name": "sodium hydroxide",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1% Sodium hydroxide (Fluka, Munich, Germany)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirring at room temperature"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "After fews, the solution turned blue"
+   },
+   "pH": {
+    "value": 9,
+    "evidence": "had a pH value of 9"
+   },
+   "product": {
+    "shape": "other",
+    "tem_diameter_nm": {
+     "value": 60,
+     "sd": null,
+     "evidence": "their diameter distribution peaks around 60 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 70,
+     "evidence": "the mean hydrodynamic diameter was around 70 nm"
+    },
+    "zeta_mV": {
+     "value": -47,
+     "evidence": "The Zeta potential value was found to be −47 mV"
+    },
+    "spr_nm": {
+     "value": 582,
+     "evidence": "The UV-Vis absorption profile of clg-AuNPs nanoparticles shows a maximum of absorption at 582 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis uses collagen and hydrogen peroxide as reducing agents, which is not a standard route. The shape is described as anisotropic and raspberry-like, but not a standard shape like sphere or rod. The time is reported as 'fews' and is left as null.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

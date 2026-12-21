@@ -1,0 +1,63 @@
+{
+ "doi": "10.3390/molecules28041769",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "HAuCl4 added to preheated DMF and refluxed",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The Au nanoparticles were prepared via the addition of an aqueous solution of HAuCl4 to preheated DMF, followed by reflux at 150 °C for 2 h."
+    },
+    {
+     "role": "solvent",
+     "name": "DMF",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The Au nanoparticles were prepared via the addition of an aqueous solution of HAuCl4 to preheated DMF, followed by reflux at 150 °C for 2 h."
+    }
+   ],
+   "temperature_C": {
+    "value": 150,
+    "evidence": "reflux at 150 °C for 2 h"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "reflux at 150 °C for 2 h"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 2.5,
+     "sd": null,
+     "evidence": "the mean particle diameter was 2.5 nm, as revealed by HRTEM measurements."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of Au nanoparticles is described in the text. The route is not a standard one like Turkevich or Citrate-NaBH4, so it is labeled as 'Other'. The temperature and time are derived from the reflux conditions. The particle size is from HRTEM measurements.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

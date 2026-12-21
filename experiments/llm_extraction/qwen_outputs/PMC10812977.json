@@ -1,0 +1,69 @@
+{
+ "doi": "10.3390/bios14010034",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "chitosan reduction in chloroauric acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Chloroauric acid (HAuCl4) used without further purification and medium molecular weight chitosan poly (D-glucosamine) with a degree of deacetylation of 75–85%, were employed for the synthesis of AuNPs."
+    },
+    {
+     "role": "reducer",
+     "name": "chitosan",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Chloroauric acid (HAuCl4) used without further purification and medium molecular weight chitosan poly (D-glucosamine) with a degree of deacetylation of 75–85%, were employed for the synthesis of AuNPs."
+    }
+   ],
+   "temperature_C": {
+    "value": 80,
+    "evidence": "AuNPs were prepared by chitosan reduction in chloroauric acid in a ratio of 7:3 by mixing for 3 h at 80 °C and 650 rpm."
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "AuNPs were prepared by chitosan reduction in chloroauric acid in a ratio of 7:3 by mixing for 3 h at 80 °C and 650 rpm."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 16,
+     "sd": null,
+     "evidence": "TEM image of Ch-AuNPs (Figure 1C) illustrates that most particles have a spherical shape, with an average diameter of 16 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 50,
+     "evidence": "Hence, the hydrodynamic size of Ch-AuNPs was 50 nm, correlating with those reported by other works [32,45], also the polydispersity index was 0.413."
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 522,
+     "evidence": "Chitosan-capped gold nanoparticles (Ch-AuNPs) were successfully synthesized according to the obtained UV-Vis spectra, displayed by a characteristic ruby red color and a maximum absorption band around 522 nm."
+    }
+   },
+   "post_synthesis_modification": "lectin conjugation"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The hydrodynamic size of the SNA biosensor (100 nm) is not attributed to the same synthesis as the Ch-AuNPs (50 nm) and is likely a different sample. The 50 nm hydrodynamic size is reported for Ch-AuNPs, while the 100 nm is for the conjugated SNA biosensor. Only the Ch-AuNPs synthesis is included here.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

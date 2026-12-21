@@ -1,0 +1,23 @@
+{
+  "doi": "10.1038/srep45837",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of boiling HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 100, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 10, "evidence": "a 100 mL solution containing 0.01 g of HAuCl4 was boiled"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 2.5, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "2.5 mL of a 1% trisodium citrate solution was quickly added"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "the mixture solution was kept boiling for 30 min"},
+      "time_min": {"value": 30, "evidence": "the mixture solution was kept boiling for 30 min"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": {"value": 13, "sd": null, "evidence": "The size of the citrate-capped AuNPs determined by TEM image was about 13 nm"}, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": {"value": 15.2, "evidence": "the mean hydrodynamic diameters of bare AuNPs, AuNPs/self-assembled targets, AuNPs/non-assembled targets, AuNPs/thiolated probes and AuNPs/unmodified probes were approximately 15.2, 68.7, 23.2, 40.4, 28.1 (r.nm)"}, "zeta_mV": null, "spr_nm": {"value": 520, "evidence": "the absorption band of bare AuNPs at 520 nm"}},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Hydrodynamic 15.2 is reported as r.nm (radius, per text label) for bare AuNPs. AFM sizes of DNA-covered particles omitted."
+}

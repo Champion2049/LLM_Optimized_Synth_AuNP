@@ -1,0 +1,85 @@
+{
+ "doi": "10.1021/acsmeasuresciau.5c00164",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "uses sodium citrate and sodium borohydride as reagents",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Chloroauric acid (HAuCl4)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "sodium borohydride"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "sodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": "All this information is reported in the Supporting Information."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "All this information is reported in the Supporting Information."
+   },
+   "pH": {
+    "value": null,
+    "evidence": "All this information is reported in the Supporting Information."
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": "All this information is reported in the Supporting Information."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "LNA-anti-miR-155",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": null,
+   "surface_chemistry": "AuNPs-coated electrode with thiolated RNA probe and MCH passivation",
+   "evidence": "The detection platform was designed to link the decrease in MB-based current to the increase in concentrations of the target LNA-anti-miR-155"
+  }
+ ],
+ "notes": "AuNPs synthesis details are reported in the Supporting Information and not in the main text. The AuNPs are used to modify the electrode surface for biosensing, not for drug delivery. The drug loading is inferred from the electrochemical signal response to LNA-anti-miR-155, but no explicit loading percentage is given.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

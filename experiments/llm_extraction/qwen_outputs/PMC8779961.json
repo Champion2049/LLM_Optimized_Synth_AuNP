@@ -1,0 +1,117 @@
+{
+ "doi": "10.3390/ma15020483",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "Sodium citrate is used as a reducing agent and stabilizer for gold nanoparticles.",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 50,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 62,
+     "evidence": "62 mg of HAuCl4·3H2O was dissolved in 50 mL of milliQ-water"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate tribasic",
+     "volume_mL": null,
+     "concentration_mM": 0.105,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "citrate-stabilized gold nanoparticles at 0.105 mM"
+    }
+   ],
+   "temperature_C": {
+    "value": 60,
+    "evidence": "dissolved in 50 mL of milliQ-water with stirring at 60 °C under reflux"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "kept stirring at 60 °C overnight"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 14,
+     "sd": null,
+     "evidence": "TEM data showed slightly smaller particles, around 14 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 19.5,
+     "evidence": "AuNPs of 19.5 ± 0.2 nm diameter"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "Citrate stabilized AuNPs exhibited a surface plasmon resonance (SPR) at 520 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Au-DCF synthesis involves conjugation of gold nanoparticles with a DCF network.",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "citrate-stabilized gold nanoparticles",
+     "volume_mL": 0.75,
+     "concentration_mM": 0.21,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "750 µL of 0.21 mM freshly prepared citrate-stabilized gold nanoparticles"
+    },
+    {
+     "role": "other",
+     "name": "BTA/PEG/SH-PEG-NH2",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "BTA/PEG/SH-PEG-NH2 (1:1.5:0.5 molar ratio) DCF"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The mixture was stirred (200× g rpm) overnight at room temperature"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "The mixture was stirred (200× g rpm) overnight at room temperature"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 415,
+     "evidence": "the size significantly increasing, the higher the Au/DCF ratios (see Figure 1a). The size of the assembly was related to the amount of dynamer added in a way that it reached a high value of 415 nm at 1/5 gold to dynamer molar ratio"
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The Au-DCF synthesis is a conjugation of gold nanoparticles with a DCF network. The DCF network is formed from BTA, PEG1500, and SH-PEG2000-NH2. The Au-DCF network is characterized by DLS and TEM. The size of the Au-DCF network is dependent on the Au/DCF molar ratio.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

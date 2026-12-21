@@ -1,0 +1,275 @@
+{
+ "doi": "10.1039/d0ra08689d",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method with CTAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 0.5,
+     "evidence": "5 mL of 0.5 mM HAuCl4 was mixed with 5 mL of 0.2 M CTAB"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 0.01,
+     "evidence": "0.6 mL of 0.01 M ice-cold NaBH4 was injected into the above mixture"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 200,
+     "evidence": "5 mL of 0.5 mM HAuCl4 was mixed with 5 mL of 0.2 M CTAB"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 1,
+     "evidence": "CTAB (100 mL, 0.2 M), HAuCl4 (100 mL, 1 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 1.4,
+     "concentration_mM": 78.8,
+     "evidence": "1.4 mL of 0.0788 M ascorbic acid was injected into the above mixture"
+    },
+    {
+     "role": "gold seed",
+     "name": "gold seed solution",
+     "volume_mL": 0.24,
+     "evidence": "gold seed solution (240 μL) was added to the growth solution"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 1,
+     "concentration_mM": 40,
+     "evidence": "AgNO3 (1 mL, 0.04 M) and H2SO4 (1 mL, 0.5 M) were mixed"
+    }
+   ],
+   "temperature_C": {
+    "value": 28,
+    "evidence": "the gold seed solution was kept at 28 °C for further use"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "the growth solution was kept at 28 °C overnight with gentle stirring"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_length_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_width_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 808,
+     "evidence": "the GNRs had an LSPR wavelength of 808 nm"
+    }
+   },
+   "post_synthesis_modification": "mesoporous silica shell"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "mesoporous silica shell coating",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "solvent",
+     "name": "ultrapure water",
+     "volume_mL": 40,
+     "evidence": "the dispersion was resuspended in 40 mL ultrapure water"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": null,
+     "concentration_pct_wv": null,
+     "evidence": "the pH was adjusted to 10 with 0.1 M NaOH aqueous"
+    },
+    {
+     "role": "solvent",
+     "name": "TEOS",
+     "volume_mL": 1.8,
+     "evidence": "1.8 mL of TEOS was injected into the dispersion as a silica source three times (0.6 mL per time) with gentle stirring at 30 min intervals"
+    },
+    {
+     "role": "solvent",
+     "name": "methanol",
+     "volume_mL": null,
+     "evidence": "the GMs were washed with methanol"
+    },
+    {
+     "role": "solvent",
+     "name": "HCl",
+     "volume_mL": null,
+     "evidence": "the obtained GMs were refluxed in a mixed solution (methanol : HCl = 16 : 1) at 80 °C for 12 h"
+    }
+   ],
+   "temperature_C": {
+    "value": 33,
+    "evidence": "the dispersion was incubated at 33 °C for 0.5 h"
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "the obtained GMs were refluxed in a mixed solution (methanol : HCl = 16 : 1) at 80 °C for 12 h"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_length_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_width_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 833,
+     "evidence": "the LSPR of GMs exhibited a red-shift of 25 nm"
+    }
+   },
+   "post_synthesis_modification": "CTAB removal"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "functionalization with folic acid via EDC-NHS",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "functional_group",
+     "name": "APTES",
+     "volume_mL": 0.1,
+     "evidence": "100 μL of APTES was injected into 40 mL ethanol suspension of the GMs"
+    },
+    {
+     "role": "functional_group",
+     "name": "folic acid",
+     "mass_mg": 20,
+     "evidence": "20 mg folic acid (FA) was dissolved in 20 mL anhydrous DMF"
+    },
+    {
+     "role": "functional_group",
+     "name": "EDC",
+     "mass_mg": 10,
+     "evidence": "10 mg EDC was dissolved in 20 mL anhydrous DMF"
+    },
+    {
+     "role": "functional_group",
+     "name": "NHS",
+     "mass_mg": 8,
+     "evidence": "8 mg NHS was dissolved in 20 mL anhydrous DMF"
+    },
+    {
+     "role": "solvent",
+     "name": "DMF",
+     "volume_mL": 20,
+     "evidence": "20 mg folic acid (FA), 10 mg EDC and 8 mg NHS were dissolved in 20 mL anhydrous DMF"
+    },
+    {
+     "role": "solvent",
+     "name": "ethanol",
+     "volume_mL": 40,
+     "evidence": "100 μL of APTES was injected into 40 mL ethanol suspension of the GMs"
+    },
+    {
+     "role": "solvent",
+     "name": "methanol",
+     "volume_mL": null,
+     "evidence": "the FAGMs were washed with methanol three times"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "the size and zeta potential of GNRs, GMs, GMs-NH2 and FAGMs were analyzed at 25 °C with a Malvern Zetasizer Nano ZS90"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "the suspension was stirred gently for 24 h at room temperature"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_length_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_width_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": null,
+     "evidence": null
+    }
+   },
+   "post_synthesis_modification": "folic acid functionalization"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "MTX",
+   "carrier_synthesis_id": "S3",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 27.58,
+   "particle_size_nm": null,
+   "surface_chemistry": "mesoporous silica with folic acid functionalization",
+   "evidence": "The DL of MTX was 27.58%"
+  }
+ ],
+ "notes": "The paper describes a multi-step synthesis involving gold nanorods (GNRs), mesoporous silica shell coating, and folic acid functionalization. The drug loading of MTX is reported as 27.58%. The SPR of GNRs is 808 nm, and the GMs show a red-shift to 833 nm. The mesoporous structure is characterized with pore size, surface area, and pore volume. The post-synthesis modification includes CTAB removal and folic acid grafting.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

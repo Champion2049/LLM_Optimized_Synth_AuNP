@@ -1,0 +1,67 @@
+{
+  "doi": "10.3390/polym9030093",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "improved Turkevich citrate reduction with AgNO3, 3 mL citrate gives small particles",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 2, "concentration_mM": null, "concentration_pct_wv": 0.5, "amount_mmol": null, "mass_mg": null,
+         "evidence": "First, 0.5 wt % HAuCl4, 1 wt % trisodium citrate, and 0.1 wt % AgNO3 were prepared in aqueous solution"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 3, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "First, 0.5 wt % HAuCl4, 1 wt % trisodium citrate, and 0.1 wt % AgNO3 were prepared in aqueous solution"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.085, "concentration_mM": null, "concentration_pct_wv": 0.1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "First, 0.5 wt % HAuCl4, 1 wt % trisodium citrate, and 0.1 wt % AgNO3 were prepared in aqueous solution"},
+        {"role": "solvent", "name": "boiling deionized water", "volume_mL": 95, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "This solution was subsequently added to boiling deionized water (95 mL) with active stirring in a 250 mL two-neck flask."}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "This solution was subsequently added to boiling deionized water (95 mL) with active stirring in a 250 mL two-neck flask."},
+      "time_min": {"value": 60, "evidence": "various sizes of AuNPs were obtained after the one-hour reaction"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 12, "sd": null, "evidence": "TEM and HR-TEM images (the insert) also showed the diameters of AuNPs in Figure 1b (12 nm), and Figure 1c (67 nm)."},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 11.8, "evidence": "The diameter of AuNPs decreased from 67.3 ± 3.3 to 11.8 ± 1.3 nm with increasing concentration of the reducing agent from 0.4 to 3 mL"},
+        "zeta_mV": null,
+        "spr_nm": {"value": 516, "evidence": "the characteristic surface plasmon resonance (SPR) of AuNPs was found to be located at 516 and 534 nm in UV–Visible spectrum (Figure 1e)"}
+      },
+      "post_synthesis_modification": "immobilized on honeycomb-like PU-PAZ polymer films for SERS"
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "improved Turkevich citrate reduction with AgNO3, 0.4 mL citrate gives large particles",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 2, "concentration_mM": null, "concentration_pct_wv": 0.5, "amount_mmol": null, "mass_mg": null,
+         "evidence": "First, 0.5 wt % HAuCl4, 1 wt % trisodium citrate, and 0.1 wt % AgNO3 were prepared in aqueous solution"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 0.4, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "First, 0.5 wt % HAuCl4, 1 wt % trisodium citrate, and 0.1 wt % AgNO3 were prepared in aqueous solution"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.085, "concentration_mM": null, "concentration_pct_wv": 0.1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "First, 0.5 wt % HAuCl4, 1 wt % trisodium citrate, and 0.1 wt % AgNO3 were prepared in aqueous solution"},
+        {"role": "solvent", "name": "boiling deionized water", "volume_mL": 95, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "This solution was subsequently added to boiling deionized water (95 mL) with active stirring in a 250 mL two-neck flask."}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "This solution was subsequently added to boiling deionized water (95 mL) with active stirring in a 250 mL two-neck flask."},
+      "time_min": {"value": 60, "evidence": "various sizes of AuNPs were obtained after the one-hour reaction"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 67, "sd": null, "evidence": "TEM and HR-TEM images (the insert) also showed the diameters of AuNPs in Figure 1b (12 nm), and Figure 1c (67 nm)."},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 67.3, "evidence": "The diameter of AuNPs decreased from 67.3 ± 3.3 to 11.8 ± 1.3 nm with increasing concentration of the reducing agent from 0.4 to 3 mL"},
+        "zeta_mV": null,
+        "spr_nm": {"value": 534, "evidence": "the characteristic surface plasmon resonance (SPR) of AuNPs was found to be located at 516 and 534 nm in UV–Visible spectrum (Figure 1e)"}
+      },
+      "post_synthesis_modification": "immobilized on honeycomb-like PU-PAZ polymer films for SERS"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Two samples split by citrate volume (3 mL -> 12 nm, 0.4 mL -> 67 nm). DLS values 67.3 and 11.8 nm are mapped to 0.4 and 3 mL by the order in the sentence; SPR 516 and 534 nm are mapped to 12 and 67 nm by order, not explicitly. Aqueous solutions are given in wt %; HAuCl4 2 mL and AgNO3 85 uL are mixed then diluted to 5 mL before adding to boiling water."
+}

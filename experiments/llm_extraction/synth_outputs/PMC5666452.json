@@ -1,0 +1,33 @@
+{
+  "doi": "10.3390/nano7100287",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "casein peptide acts as reducer and capping agent in alkaline solution",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "stabilizer", "name": "casein peptide", "volume_mL": 2, "concentration_mM": null, "concentration_pct_wv": 0.6, "amount_mmol": null, "mass_mg": null, "evidence": "2 mL of 0.6% (w/v) peptide solution"},
+        {"role": "pH", "name": "NaOH", "volume_mL": 0.1, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.1 mL of NaOH (1 M)"},
+        {"role": "solvent", "name": "water", "volume_mL": 15.9, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "mixed in 15.9 mL distilled water"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 2, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "2 mL of HAuCl4 (10 mM)"}
+      ],
+      "temperature_C": {"value": 95, "evidence": "added to preheated alkaline casein peptide mixture at 95 °C"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 530, "evidence": "The absorbance maxima of AuNPs (530 nm)"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "TEM size given only as a range (5 to 20 nm); 14 nm is an XRD crystallite size, so tem_diameter_nm left null. Shape sphere from 'nanospheres morphology'."
+}

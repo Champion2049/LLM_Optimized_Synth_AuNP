@@ -1,0 +1,115 @@
+{
+ "doi": "10.3390/bios13050536",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom synthesis with PAMAM dendrimer",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 30,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 30 mM HAuCL4 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 1,
+     "concentration_mM": 500,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 0.5 mol/L NaBH4 solution"
+    },
+    {
+     "role": "shape_director",
+     "name": "PAMAM",
+     "volume_mL": 1.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.5 mL of PAMAM (1.0 wt%)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "with vigorous stirring"
+   },
+   "time_min": {
+    "value": 90,
+    "evidence": "stirred for 60 min with vigorous stirring and another 30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 6.5,
+     "sd": 1.5,
+     "evidence": "AuNPs/PAMAM showed an average size of 5~8 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PAMAM coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom synthesis with citrate not mentioned",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "prepared according to the previous experiment"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "reacted at 25 °C for 0.5 h"
+   },
+   "time_min": {
+    "value": 0.5,
+    "evidence": "reacted at 25 °C for 0.5 h"
+   },
+   "pH": {
+    "value": 8.0,
+    "evidence": "AuNPs solution was adjusted to pH 8.0"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": null,
+     "evidence": "AuNPs with an average size of 20 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "BSA coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The first synthesis (S1) is a custom synthesis using PAMAM dendrimer as a shape director. The second synthesis (S2) is also a custom synthesis, but the exact method is not detailed beyond stating it was prepared according to a previous experiment. The TEM size for S1 is given as a range (5~8 nm), so the average is estimated as 6.5 nm with an SD of 1.5 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

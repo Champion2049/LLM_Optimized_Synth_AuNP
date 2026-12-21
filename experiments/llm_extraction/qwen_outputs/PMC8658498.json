@@ -1,0 +1,100 @@
+{
+ "doi": "10.3390/ma14237272",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "commercial",
+   "route": "Other",
+   "route_reason": "nanostars supplied by Immagina Biotechnology",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of a 1 mM HAuCl4 solution in water"
+    },
+    {
+     "role": "reducer",
+     "name": "hydroxylamine",
+     "volume_mL": null,
+     "concentration_mM": 100000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mM hydroxylamine solution in 0.01 M sodium hydroxide"
+    },
+    {
+     "role": "stabilizer",
+     "name": "thiol-terminated-PEG",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 0.1 mg/mL thiol-terminated-PEG solution in water"
+    },
+    {
+     "role": "drug",
+     "name": "Doxorubicin",
+     "volume_mL": null,
+     "concentration_mM": 1e-05,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10−5 M Doxorubicin solution"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "overnight"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "star",
+    "tem_diameter_nm": {
+     "value": 60,
+     "sd": null,
+     "evidence": "60 nm Gold nanostars"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 63,
+     "evidence": "The statistical size distribution calculated by Dynamic Light Scattering indicates an average size of 63 ± 8 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 710,
+     "evidence": "The spectrum displays a broad absorption band centered at about 710 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "Doxorubicin",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_efficiency_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 60,
+   "surface_chemistry": "PEG-thiol, then DOX via hydrazone",
+   "evidence": "PEG-capped gold nanostars were incubated with 10−5 M Doxorubicin solution under magnetic stirring for 5 h"
+  }
+ ],
+ "notes": "The nanostars were supplied commercially but modified with PEG and doxorubicin. The size was reported as 60 nm (tip to tip) and 63 ± 8 nm by DLS. The SPR was reported as 710 nm. The drug loading efficiency was not quantified.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

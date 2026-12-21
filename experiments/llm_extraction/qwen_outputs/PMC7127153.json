@@ -1,0 +1,61 @@
+{
+ "doi": "10.1016/j.snb.2017.12.028",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "one-pot hydrothermal method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 1.0,
+     "concentration_pct_wv": 1,
+     "evidence": "1.0 mL of the HAuCl4 solution (1%, wt%) was added to the above GO/GEL suspension under magnetic stirring."
+    },
+    {
+     "role": "stabilizer",
+     "name": "GEL",
+     "volume_mL": 10,
+     "concentration_pct_wv": 3,
+     "evidence": "the as-prepared aqueous solution of GEL (10 mL, 3%, wt%) was added to the GO suspension."
+    },
+    {
+     "role": "solvent",
+     "name": "Millipore water",
+     "evidence": "GO was redispersed in Millipore water and stirred for 1 h to obtain a fully exfoliated GO suspension."
+    }
+   ],
+   "temperature_C": {
+    "value": 80,
+    "evidence": "stirred vigorously for 6 h at 80 °C."
+   },
+   "time_min": {
+    "value": 360,
+    "evidence": "stirred vigorously for 6 h at 80 °C."
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 7,
+     "evidence": "the size of Au NPs was observed in the wide range from ∼2 to 20 nm with the average size of ∼7 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 530,
+     "evidence": "the absorption spectrum of rGO/Au exhibits the strong absorption band in the UV and visible regions (200–650 nm) with a prominent peak at ∼530 nm."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves a one-pot hydrothermal method for rGO/Au nanohybrid. The Au NPs are described as being uniformly dispersed on rGO with an average size of ~7 nm. The SPR peak is at ~530 nm. The paper does not report drug loading or encapsulation metrics.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

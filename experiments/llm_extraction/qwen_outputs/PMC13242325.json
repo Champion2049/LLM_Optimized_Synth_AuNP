@@ -1,0 +1,73 @@
+{
+ "doi": "10.1186/s11671-026-04672-w",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Turkevich",
+   "route_reason": "citrate-reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "hydrogen tetrachloroaurate",
+     "volume_mL": null,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1mM hydrogen tetrachloroaurate (Sigma, St Louis, USA) was added into boiling distilled water under continuous stirring at 650 rpm."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.0,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1% (w/v) solution of sodium citrate (Sigma-Aldrich) was added into the boiling solution."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "added into boiling distilled water under continuous stirring at 650 rpm."
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "The heat was turned off after the solution changed colour from pale yellow to ruby red and continued to stir for 60 min. Heating was discontinued once a visible colour change was observed, and the mixture was stirred for an additional 60 min at room temperature to ensure complete nanoparticle formation."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 14.2,
+     "sd": null,
+     "evidence": "HRTEM confirmed that the cAuNPs were spherical, with a core diameter of 14.20 nm (Fig. 1d, e)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 16.14,
+     "evidence": "The DLS measurements indicated a slightly higher average hydrodynamic diameter of 16.14 nm (Fig. 1b),"
+    },
+    "zeta_mV": {
+     "value": -28.7,
+     "evidence": "The cAuNPs had a good colloidal stability in aqueous solution with a zeta potential (ζ-potential) or surface charge of − 28.7 mV (Fig. 1c)."
+    },
+    "spr_nm": {
+     "value": 521,
+     "evidence": "The UV-vis absorption spectrum revealed maximum absorbance of the cAuNPs at 521 nm (Fig. 1a."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis is cited from a previous study. The particle size and characterization data are reported in the text.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

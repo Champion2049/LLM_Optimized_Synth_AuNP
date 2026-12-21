@@ -1,0 +1,102 @@
+{
+ "doi": "10.1002/marc.202400497",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth technique with CTAB, silver nitrate, and ascorbic acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4.3H2O",
+     "volume_mL": 0.25,
+     "concentration_mM": 1.0,
+     "evidence": "0.250 mL 0.01 m hydrogen tetrachloroaurate (HAuCl4.3H2O, Merck, 99%) solution"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 1.0,
+     "evidence": "600 µL, 0.01 m ice‐cold NaBH4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 4.75,
+     "concentration_mM": 100.0,
+     "evidence": "4.75 mL 0.1 M Cetyl‐trimethylammonium bromide (CTAB, Sigma Aldrich ≥ 99%)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4.3H2O",
+     "volume_mL": 0.2,
+     "concentration_mM": 1.0,
+     "evidence": "0.2 mL 0.01 m HAuCl4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 4.75,
+     "concentration_mM": 100.0,
+     "evidence": "4.75 mL 0.1 m CTAB"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.03,
+     "concentration_mM": 1.0,
+     "evidence": "30 µL 0.01:0.1 m silver nitrate (AgNO3, Sigma Aldrich, Cryst. extra pure, >99%)"
+    },
+    {
+     "role": "reducer",
+     "name": "Ascorbic acid",
+     "volume_mL": 0.032,
+     "concentration_mM": 100.0,
+     "evidence": "32 µL, 0.1 m, L(+)‐Ascorbic acid"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "incubated at 30 °C in the water bath for 1 h"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "kept undisturbed for 3 h in a 30 °C water bath"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_length_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_width_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": 26.8,
+     "evidence": "zeta potential of CTAB@AuNR is +26.8 ± 3.0 mV at pH 11"
+    },
+    "spr_nm": {
+     "value": null,
+     "evidence": null
+    }
+   },
+   "post_synthesis_modification": "CTAB replaced with BSA:Dextran and BSA:Guar Gum"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes a seed-mediated growth method for CTAB-capped gold nanorods. The synthesis includes multiple AgNO3 concentrations (0.01 to 0.1 m) to control aspect ratio and LSPR. The product is characterized by STEM, UV-Vis, and ELS. The CTAB is later replaced with biopolymer conjugates (BSA:Dextran and BSA:Guar Gum). The final product is used in photothermal therapy experiments. The paper does not report specific sizes (length, width) for the AuNRs in the main text, only that the aspect ratio was optimized to >3.5 for LSPR in the NIR region.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

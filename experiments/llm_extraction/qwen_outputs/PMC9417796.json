@@ -1,0 +1,73 @@
+{
+ "doi": "10.1039/d1na00392e",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "Classic Turkevich method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 mL of 1 mM HAuCl4 was brought to a boil under stirring."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 5,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "By the addition of 5 mL 38.8 mM sodium citrate, the colour of the mixture changes from pale yellow to burgundy."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "50 mL of 1 mM HAuCl4 was brought to a boil under stirring."
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "Boiling was continued for 10 min and then the solution was cooled to room temperature under stirring."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 25,
+     "sd": null,
+     "evidence": "The AuNP volume, mass, and surface area are calculated assuming an ideal spherical shape with a diameter of 25 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 28.4,
+     "evidence": "The DH in water is 28.4 nm while, in the presence of salt, a first signal at 29 nm accompanied by a second one of much higher value (∼720 nm) that should correspond to these aggregates of bigger size (Fig."
+    },
+    "zeta_mV": {
+     "value": -44,
+     "evidence": "Compared to the c-AuNPs that show a negative value of −44 mV due to the presence of citrate anions protecting the surface, the zeta-potential values are increasing from the shorter to the higher chain, as expected for the neutral characteristics of the EGn molecules."
+    },
+    "spr_nm": {
+     "value": 522,
+     "evidence": "The LSPR band centred at 522 nm for the dispersion in water shifts to a longer wavelength at NaCl concentrations higher than 0.2 M."
+    }
+   },
+   "post_synthesis_modification": "EGn–SH coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of c-AuNPs is described using the Turkevich method. The surface modification with EGn–SH ligands is considered a post-synthesis modification. The hydrodynamic diameter and zeta potential are reported based on DLS measurements. The TEM diameter is derived from calculations assuming a spherical shape. The post-synthesis modification involves multiple washing steps and ligand exchange.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

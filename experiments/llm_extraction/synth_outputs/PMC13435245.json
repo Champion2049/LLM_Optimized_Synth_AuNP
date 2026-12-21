@@ -1,0 +1,63 @@
+{
+ "doi": "10.1016/j.biomaterials.2025.123947",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "Frens citrate reduction at reflux",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4 trihydrate",
+     "volume_mL": 99,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 39.4,
+     "evidence": "HAuCl4 trihydrate (39.4 mg) was dissolved in water (99 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 114.1,
+     "evidence": "A solution of sodium citrate (114.1 mg) was dissolved in water (1 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "The solution was heated to reflux."
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "After 15 min, the reaction was removed from the heat"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 13,
+     "sd": null,
+     "evidence": "AuNPs (13 nm) were synthesized using the Frens method"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -36.6,
+     "evidence": "The zeta potential was measured to be −36.6 mV for citrate AuNPs"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "ligand exchange with Gd chelates (Gd-828) and/or ssDNA, forming GdAuNP Types A-D"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "13 nm is the nominal size in the recipe sentence. TEM core diameters of the functionalized particles were 12.2 (Type A), 12.0 (B), 11.7 (C), 11.9 nm (D); DLS 13.54 to 19.32 nm for Types A-D. These belong to the modified particles and are not attached."
+}

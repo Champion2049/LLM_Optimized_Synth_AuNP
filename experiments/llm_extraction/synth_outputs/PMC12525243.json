@@ -1,0 +1,34 @@
+{
+  "doi": "10.3390/ma18194464",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich", "route_reason": "HAuCl4 heated and reduced with sodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 20, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "A 20 mL 0.001 M solution of chloroauric acid (HAuCl4) was prepared"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 2, "concentration_mM": 39, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "2 mL of a 1% (0.039 M) solution of sodium citrate (Na3C6H5O7) was added"}
+      ],
+      "temperature_C": {"value": null, "evidence": "The solution was heated to 80–90 °C with continuous stirring"},
+      "time_min": {"value": 15, "evidence": "until the solution turned a ruby-red color (approximately 15 min)"},
+      "pH": null,
+      "product": {"shape": "sphere", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Other", "route_reason": "one-pot citrate co-reduction of HAuCl4 and graphene oxide",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 40, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 12.5, "evidence": "To 40 mL of the GO suspension, add 0.0125 g of HAuCl4"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 4, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 100, "evidence": "To 10 mL of the GO suspension, add 0.1 g of Na3C6H5O7"},
+        {"role": "other", "name": "graphene oxide", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 50, "evidence": "50 mg of GO and 100 mL of distilled water were added"}
+      ],
+      "temperature_C": {"value": 85, "evidence": "Upon reaching 85 °C, 4 mL of Solution 1 was added dropwise to Solution 2"},
+      "time_min": {"value": 10, "evidence": "After maintaining these conditions for 10 min, the solution is slowly cooled to room temperature"},
+      "pH": null,
+      "product": {"shape": "sphere", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S1 temperature is a range (80-90 C) so value null. S1 TEM size given only as a range ('about 9-12 nm'), so no single value recorded. S2 (RGO/AuNPs composite): 4 mL of Solution 1 (0.1 g citrate in 10 mL GO suspension) added to Solution 2; only ranges given for AuNP size (below 10 nm, 2-10 nm, aggregates 10-60 nm); composite DLS apparent size 248-589 nm is a range. Other composites with varying RGO:AuNP ratios (Table 1) not described in text."
+}

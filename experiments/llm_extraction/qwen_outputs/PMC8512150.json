@@ -1,0 +1,83 @@
+{
+ "doi": "10.3390/molecules26195930",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Et–HAuCl4 reaction with CDN as catalyst",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.14,
+     "concentration_mM": 700,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "140 μL of 1 mg/mL HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "ethanol",
+     "volume_mL": 0.4,
+     "concentration_mM": null,
+     "concentration_pct_wv": 49.85,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "400 μL of 49.85% Et"
+    },
+    {
+     "role": "stabilizer",
+     "name": "citric acid",
+     "volume_mL": 0.07,
+     "concentration_mM": 700,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "70 μL of 84 μg/mL CDN solution"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": 0.1,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 μL of 0.01 mol/L HCl"
+    }
+   ],
+   "temperature_C": {
+    "value": 85,
+    "evidence": "reacted in an 85 °C water bath for 20 min"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "reacted in an 85 °C water bath for 20 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 8,
+     "sd": null,
+     "evidence": "the CDN has spherical nanoparticles with a particle size of about 8 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 575,
+     "evidence": "an absorption peak is produced at 575 nm, which belongs to the SPR absorption peak of AuNPs"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis is catalyzed by CDN, which is itself prepared from citric acid and ethylenediamine. The CDN is used as a stabilizer in the AuNP synthesis. The particle size of CDN is reported as 8 nm, but it is unclear if this refers to the CDN itself or the AuNPs. The AuNPs are described as spherical with a SPR peak at 575 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

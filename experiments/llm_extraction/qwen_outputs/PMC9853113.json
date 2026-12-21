@@ -1,0 +1,79 @@
+{
+ "doi": "10.5702/massspectrometry.a0107",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "uses MPyCA as a stabilizer and hydrazine as a reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.5,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A 0.5 mL portion of a 0.2M HAuCl4 aqueous solution at pH 10 was added to 10 mL of an aqueous solution at pH 10 including 5 mg of MPyCA."
+    },
+    {
+     "role": "reducer",
+     "name": "N2H4",
+     "volume_mL": 1.5,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mM N2H4 aqueous solution was then slowly added dropwise into solution A with stirring at 1400 rpm. The total volume of N2H4 aqueous solution added was 1.5 mL."
+    },
+    {
+     "role": "stabilizer",
+     "name": "MPyCA",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 5,
+     "evidence": "5 mg of MPyCA"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "temperature: 25°C"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "The mixture was further stirred for 24 h."
+   },
+   "pH": {
+    "value": 10,
+    "evidence": "A 0.5 mL portion of a 0.2M HAuCl4 aqueous solution at pH 10 was added to 10 mL of an aqueous solution at pH 10 including 5 mg of MPyCA."
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 70.8,
+     "evidence": "The Z average particle size and polydispersity index (PDI) of the MPyCA-Au NPs in water at pH 10 were estimated by DLS, and found to be 70.8 nm and 0.422, respectively."
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 550,
+     "evidence": "As shown in Fig. 1a, the MPyCA-Au NPs show a strong LSPR absorbance at around 550 nm, indicating the formation of Au NPs."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The TEM images indicate polydisperse particle size distributions of less than 100 nm and irregular shaped Au NPs in addition to spherical NPs. The particle size was measured by DLS, and the shape was not explicitly defined in the text.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

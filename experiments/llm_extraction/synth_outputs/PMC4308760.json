@@ -1,0 +1,33 @@
+{
+  "doi": "10.1021/ja511843w",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "citrate reduction of HAuCl4 directly on nitrogen-doped carbon nanocups at 70 °C",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.25, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "250 μL of HAuCl4 aqueous solution (1 mg/mL) was added into 5 mL of ∼0.01 mg/mL separated NCNC aqueous solution"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 0.15, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "150 μL of 1 wt % trisodium citrate solution was added dropwise"}
+      ],
+      "temperature_C": {"value": 70, "evidence": "when stirring on a hot plate at 70 °C"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 30, "sd": null, "evidence": "almost every nanocup was evenly decorated with 1–2 GNPs of about 30 nm in diameter"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 538, "evidence": "red-shift of the gold surface plasmon resonance (SPR) band from 526 to 538 nm"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Gold particles grown on nitrogen-doped carbon nanocups (NCNC/GNP corks). Heating stages: 20 min incubation after HAuCl4, then citrate and 2 h more, so time_min is null. HAuCl4 given as 1 mg/mL, not molar. spr 538 nm is the red-shifted band of the NCNC/GNP conjugate (526 nm for supernatant). Paclitaxel and Rh123 loading discussed without numeric values."
+}

@@ -1,0 +1,146 @@
+{
+ "doi": "10.3390/pathogens12020327",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Stöber method for SiO2",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "solvent",
+     "name": "ethanol",
+     "volume_mL": 100,
+     "evidence": "a mixture of ethanol/deionized water (100/6 mL)"
+    },
+    {
+     "role": "solvent",
+     "name": "deionized water",
+     "volume_mL": 6,
+     "evidence": "a mixture of ethanol/deionized water (100/6 mL)"
+    },
+    {
+     "role": "reagent",
+     "name": "ammonia solution",
+     "volume_mL": 3.5,
+     "concentration_pct_wv": 28,
+     "evidence": "3.5 mL of ammonia solution (~28%)"
+    },
+    {
+     "role": "reagent",
+     "name": "tetraethyl orthosilicate (TEOS)",
+     "volume_mL": 4,
+     "evidence": "4 mL of TEOS was rapidly injected"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "the mixture was vigorously stirred at room temperature"
+   },
+   "time_min": {
+    "value": 240,
+    "evidence": "the reaction was kept for 4 h"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 180,
+     "evidence": "The fabricated 180 nm SiO2 presented a spherical morphology"
+    }
+   }
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "trisodium citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_pct_wv": 1,
+     "evidence": "1 mL of 1% HAuCl4 solution (w/v)"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 1.7,
+     "concentration_pct_wv": 1,
+     "evidence": "1.7 mL of trisodium citrate aqueous solution (1%)"
+    },
+    {
+     "role": "solvent",
+     "name": "deionized water",
+     "volume_mL": 100,
+     "evidence": "1 mL of 1% HAuCl4 solution (w/v) was added to 100 mL deionized water"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "the solution was heated to boiling"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "After reaction for 15 min"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "evidence": "the negatively charged AuNPs with an average diameter of 20 nm"
+    }
+   }
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "PEI-mediated electrostatic adsorption",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "polyethyleneimine (PEI)",
+     "volume_mL": 10,
+     "concentration_pct_wv": 0.5,
+     "evidence": "10 mL of PEI aqueous solution (0.5%, v/v)"
+    },
+    {
+     "role": "solvent",
+     "name": "deionized water",
+     "volume_mL": 10,
+     "evidence": "1 mg of SiO2 NPs was dissolved in 10 mL deionized water"
+    },
+    {
+     "role": "reagent",
+     "name": "AuNPs",
+     "volume_mL": 50,
+     "concentration_mM": 0.01,
+     "evidence": "50 mL of 20 nm AuNPs (~10 nM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "under sonication for 30 min"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "under sonication for 30 min"
+   },
+   "product": {
+    "shape": "core-shell",
+    "tem_diameter_nm": {
+     "value": 180,
+     "evidence": "the fabricated 180 nm SiO2"
+    }
+   },
+   "post_synthesis_modification": "AuNP shell"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The SiO2@20Au nanocomposites are a core-shell structure with SiO2 core and AuNP shell. The SiO2 NPs are synthesized separately and then used as a core for the AuNP shell. The SiO2@20Au is modified with DTNB and anti-S. pneumoniae antibodies for SERS tag application. The SiO2@20Au SERS tags are used in an ICA for S. pneumoniae detection.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

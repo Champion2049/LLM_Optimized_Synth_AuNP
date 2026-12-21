@@ -1,0 +1,47 @@
+{
+  "doi": "10.1016/j.biotno.2026.01.004",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "green synthesis with onion bulb extract at room temperature",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "onion bulb extract (OBE)", "volume_mL": 25, "evidence": "mixing 25 mL of onion peel extract (OPE) or onion bulb extract (OBE) with 200 mL of 1 mM chloroauric acid"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 200, "concentration_mM": 1, "evidence": "with 200 mL of 1 mM chloroauric acid (HAuCl4; Sigma-Aldrich)"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 1440, "evidence": "The reaction mixtures were incubated for 24 h with continuous stirring"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "green synthesis with onion peel extract at room temperature",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "onion peel extract (OPE)", "volume_mL": 25, "evidence": "mixing 25 mL of onion peel extract (OPE) or onion bulb extract (OBE) with 200 mL of 1 mM chloroauric acid"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 200, "concentration_mM": 1, "evidence": "with 200 mL of 1 mM chloroauric acid (HAuCl4; Sigma-Aldrich)"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 1440, "evidence": "The reaction mixtures were incubated for 24 h with continuous stirring"},
+      "pH": null,
+      "product": {
+        "shape": "plate",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "One recipe run with two extracts (bulb OBNPs as S1, peel OPNPs as S2). Only size ranges are given (OBNP nanodots 5-15 nm; OPNP spheres about 5-20 nm to nanoplates about 200 nm), so no mean TEM diameter was recorded. S1 shape is 'irregular, roughly spherical'; S2 is a polydisperse mix dominated by nanoplates in SEM."
+}

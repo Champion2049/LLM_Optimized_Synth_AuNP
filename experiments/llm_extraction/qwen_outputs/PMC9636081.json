@@ -1,0 +1,69 @@
+{
+ "doi": "10.1007/s13346-022-01163-0",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Biosynthesis using D. viscosa leaf extract",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The extract was then added to 1 mM aqueous HAuCl4 solution at a volume ratio of 1:5"
+    },
+    {
+     "role": "reducer",
+     "name": "D. viscosa leaf extract",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The extract was then added to 1 mM aqueous HAuCl4 solution at a volume ratio of 1:5"
+    }
+   ],
+   "temperature_C": {
+    "value": 37,
+    "evidence": "Leaves of D. viscosa were dried in an oven at 37 °C overnight"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "measurement of absorbance at a resolution of 2 nm and wavelength range between 240 and 800 nm at 4-h intervals in a quartz cuvette with a path length of 1 cm"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": "The TEM image of the formed nanoparticles with approximate size between 20 and 50 nm in diameter"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": -29.3,
+     "evidence": "Zeta potential measurements indicated that the surface charge of NPs was − 29.3 mV"
+    },
+    "spr_nm": {
+     "value": 536,
+     "evidence": "The UV–vis spectra showed peak absorbance at 536 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis uses a plant extract as a reducing agent. The size range is reported as 20-50 nm, but no average or standard deviation is given explicitly.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

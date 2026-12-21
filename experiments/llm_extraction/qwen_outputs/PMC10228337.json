@@ -1,0 +1,181 @@
+{
+ "doi": "10.1039/d3na00114h",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "sodium citrate reduction of chloroauric acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Naked AuNPs (∼20 nm) were first prepared by sodium citrate reduction of chloroauric acid according to the previously reported method."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Naked AuNPs (∼20 nm) were first prepared by sodium citrate reduction of chloroauric acid according to the previously reported method."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "Naked AuNPs (∼20 nm) were first prepared by sodium citrate reduction of chloroauric acid according to the previously reported method."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "Naked AuNPs (∼20 nm) were first prepared by sodium citrate reduction of chloroauric acid according to the previously reported method."
+   },
+   "pH": {
+    "value": null,
+    "evidence": "Naked AuNPs (∼20 nm) were first prepared by sodium citrate reduction of chloroauric acid according to the previously reported method."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 21,
+     "sd": null,
+     "evidence": "Accordingly, their sizes were also measured by transmission electron microscopy (TEM) to be 21 and 23 nm (Fig. S3†)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 33.5,
+     "evidence": "Dynamic light scattering (DLS) results indicate that the hydrodynamic diameters of AuNPs-NH2 and tm-AuNPs are 33.5 and 34 nm, respectively."
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "the maximal absorption peak of the isolated tm-AuNPs was initially located at around 520 nm"
+    }
+   },
+   "post_synthesis_modification": "PEGylation with NH2-functionalized PEG"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "PEGylation and conjugation of Tz and Ma groups",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "CH3O-PEG5000-SH",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 20,
+     "evidence": "CH3O-PEG5000-SH (20 mg) and NH2-PEG5000-SH (20 mg) were then added into 100 mL of AuNP aqueous solution and agitated for 12 h to afford NH2-functionalized PEGylated AuNPs (AuNPs-PEG-NH2)."
+    },
+    {
+     "role": "stabilizer",
+     "name": "NH2-PEG5000-SH",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 20,
+     "evidence": "CH3O-PEG5000-SH (20 mg) and NH2-PEG5000-SH (20 mg) were then added into 100 mL of AuNP aqueous solution and agitated for 12 h to afford NH2-functionalized PEGylated AuNPs (AuNPs-PEG-NH2)."
+    },
+    {
+     "role": "other",
+     "name": "EDC",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 6,
+     "evidence": "EDC (6 mg) and NHS (10 mg) were dissolved in a DMSO solution containing 2,5-diphenyltetrazole acid (7 mg) and methacrylic acid (2 mg) and the solution was agitated for 20 min to activate the carboxylic group."
+    },
+    {
+     "role": "other",
+     "name": "NHS",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 10,
+     "evidence": "EDC (6 mg) and NHS (10 mg) were dissolved in a DMSO solution containing 2,5-diphenyltetrazole acid (7 mg) and methacrylic acid (2 mg) and the solution was agitated for 20 min to activate the carboxylic group."
+    },
+    {
+     "role": "other",
+     "name": "2,5-diphenyltetrazole acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 7,
+     "evidence": "EDC (6 mg) and NHS (10 mg) were dissolved in a DMSO solution containing 2,5-diphenyltetrazole acid (7 mg) and methacrylic acid (2 mg) and the solution was agitated for 20 min to activate the carboxylic group."
+    },
+    {
+     "role": "other",
+     "name": "methacrylic acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 2,
+     "evidence": "EDC (6 mg) and NHS (10 mg) were dissolved in a DMSO solution containing 2,5-diphenyltetrazole acid (7 mg) and methacrylic acid (2 mg) and the solution was agitated for 20 min to activate the carboxylic group."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "AuNPs-PEG-NH2 aqueous solution (1 mL, 2.48 mg mL−1) was added into the reaction mixture followed by agitating at room temperature overnight"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "AuNPs-PEG-NH2 aqueous solution (1 mL, 2.48 mg mL−1) was added into the reaction mixture followed by agitating at room temperature overnight"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "AuNPs-PEG-NH2 aqueous solution (1 mL, 2.48 mg mL−1) was added into the reaction mixture followed by agitating at room temperature overnight"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 23,
+     "sd": null,
+     "evidence": "Accordingly, their sizes were also measured by transmission electron microscopy (TEM) to be 21 and 23 nm (Fig. S3†)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 34,
+     "evidence": "Dynamic light scattering (DLS) results indicate that the hydrodynamic diameters of AuNPs-NH2 and tm-AuNPs are 33.5 and 34 nm, respectively."
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "the maximal absorption peak of the isolated tm-AuNPs was initially located at around 520 nm"
+    }
+   },
+   "post_synthesis_modification": "conjugation of Tz and Ma groups"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": null,
+   "surface_chemistry": "PEG-NH2 with Tz and Ma groups",
+   "evidence": "Additionally, to investigate whether HT can enhance the chemotherapeutic efficacy, the mice were i.v. injected with tm-AuNPs (30 mg kg−1) and DOX (2 mg kg−1), and then exposed to 405 and 808 nm laser, respectively."
+  }
+ ],
+ "notes": "The paper describes a two-step synthesis: first, AuNPs are prepared via citrate reduction, then PEGylated and conjugated with Tz and Ma groups. The drug loading of DOX is mentioned but not quantified.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

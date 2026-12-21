@@ -1,0 +1,181 @@
+{
+ "doi": "10.3390/molecules28145291",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed growth method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.425,
+     "concentration_mM": 5000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "add 425 μL of HAuCl4 (5 g/L) solution"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 0.15,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "add 150 μL of trisodium citrate solution with a mass fraction of 1%"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heat to boiling state"
+   },
+   "time_min": {
+    "value": 2,
+    "evidence": "hold for 2 min under the condition of magnetic stirring at 1200 rpm"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 80,
+     "sd": null,
+     "evidence": "the synthesized AuNPs are uneven in size, with particle sizes of 80 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 535,
+     "evidence": "The LSPR band is located at 535 nm for the 80 nm AuNPs"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed growth method",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.425,
+     "concentration_mM": 5000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "add 425 μL of HAuCl4 (5 g/L) solution"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 0.25,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "add 250 μL of trisodium citrate solution with a mass fraction of 1%"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heat to boiling state"
+   },
+   "time_min": {
+    "value": 2,
+    "evidence": "hold for 2 min under the condition of magnetic stirring at 1200 rpm"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 34,
+     "sd": null,
+     "evidence": "AuNPs (34 nm) synthesized with a volume of 250 μL trisodium citrate"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 523,
+     "evidence": "The LSPR band is located at 523 nm for the 19 nm AuNPs"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed growth method",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.075,
+     "concentration_mM": 10000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "add 75 μL of ascorbic acid solution with a concentration of 10 mmoL/L"
+    },
+    {
+     "role": "metal",
+     "name": "AgNO3",
+     "volume_mL": 0.075,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "add the same concentration of AgNO3 solution"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 7,
+    "evidence": "Refrigerate at 4 °C after 7 min of continuous shaking"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 45,
+     "sd": null,
+     "evidence": "The diameter of a single core–shell Au@AgNP is about 45 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 374,
+     "evidence": "The peak at 374 nm is the Ag shell peak"
+    }
+   },
+   "post_synthesis_modification": "attached to aminated PDMS membrane"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "dicofol",
+   "carrier_synthesis_id": "S3",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 45,
+   "surface_chemistry": "core–shell Au@AgNPs/PDMS",
+   "evidence": "the Raman spectra of the gradient concentration of the tea samples added with dicofol standard substance on a Au@AgNPs/PDMS substrate were acquired, and a linear relationship was established"
+  }
+ ],
+ "notes": "Multiple AuNP syntheses were performed with varying volumes of trisodium citrate and ascorbic acid/AgNO3. The 34 nm AuNPs were selected for further experiments due to the highest Raman intensity. The Au@AgNPs/PDMS substrate was used for SERS detection of dicofol in tea samples.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

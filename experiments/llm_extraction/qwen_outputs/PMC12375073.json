@@ -1,0 +1,52 @@
+{
+ "doi": "10.1038/s41598-025-16871-z",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "wet chemical method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.1 mM, 1 mM and 10 mM of gold precursor solution was prepared by dissolving HAuCl4·3H2O with deionized water at room temperature."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "at room temperature"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 540,
+     "evidence": "Au/ZnO-coated sample exhibits a significantly higher absorbance with a distinct peak at ~ 540 nm, corresponding to the localized surface plasmon resonance (LSPR) of the gold nanoparticles."
+    }
+   },
+   "post_synthesis_modification": "ZnO coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of ZnO nanostructures and Au/ZnO-coated optical fiber sensors. The gold nanoparticles are prepared as a precursor solution and used in the coating process. The ZnO synthesis is not a gold nanoparticle synthesis and is not included. The Au/ZnO-coated optical fiber is considered a synthesis of gold nanoparticles with post-synthesis modification (ZnO coating).",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

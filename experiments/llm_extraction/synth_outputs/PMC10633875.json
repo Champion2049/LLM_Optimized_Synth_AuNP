@@ -1,0 +1,114 @@
+{
+ "doi": "10.1021/acsomega.3c05795",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "aqueous CBDEB quaternary ammonium surfactant acts as reductant and stabilizer, 50:1 surfactant:Au, conventional heating (sample E)",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.02,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 μL of 100 mM aqueous HAuCl4 was added"
+    },
+    {
+     "role": "surfactant",
+     "name": "CBDEB",
+     "volume_mL": 1.0,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.00 mL of aqueous CBDEB (concentration varied)"
+    }
+   ],
+   "temperature_C": {
+    "value": 80,
+    "evidence": "1.00 mL of aqueous CBDEB (concentration varied) maintained at 80 °C"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "The solution was stirred for 10 min before the assessment of AuNP formation"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13.4,
+     "sd": 3.8,
+     "evidence": "average particle size and distribution of 13.4 ± 3.8 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "same CBDEB 50:1 recipe with microwave heating (sample N)",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.02,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 μL of 100 mM aqueous HAuCl4 was transferred to a microwave vial"
+    },
+    {
+     "role": "surfactant",
+     "name": "CBDEB",
+     "volume_mL": 1.0,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.00 mL of CBDEB surfactant"
+    }
+   ],
+   "temperature_C": {
+    "value": 60,
+    "evidence": "a 50:1 molar ratio of CBDEB/Au and a max temperature of 60 °C, a th of 30 s"
+   },
+   "time_min": {
+    "value": 0.5,
+    "evidence": "a 50:1 molar ratio of CBDEB/Au and a max temperature of 60 °C, a th of 30 s"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 14.7,
+     "sd": 4.5,
+     "evidence": "slightly larger spherical particle size (14.7 ± 4.5 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 525,
+     "evidence": "LSPR peak at 525 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "TEM shows mixed morphologies (circular, triangular, hexagonal etc.); 13.4 and 14.7 nm refer to the spherical population. Hold time is 30 s at max temperature after a ramp. Other samples (A-D, F-O) have sizes only in supplementary tables."
+}

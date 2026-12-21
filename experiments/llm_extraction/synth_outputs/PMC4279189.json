@@ -1,0 +1,103 @@
+{
+  "doi": "10.7150/thno.10396",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB-capped HAuCl4 reduced with ice-cold NaBH4 to make seeds",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.6 ml of 0.01 M ice-cold sodium borohydride was quickly injected into a 10 ml stirring (1200 rpm) aqueous solution"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 10, "concentration_mM": 0.25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "10 ml stirring (1200 rpm) aqueous solution containing 0.25 mM HAuCl4 and 0.1 M CTAB"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 10, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "10 ml stirring (1200 rpm) aqueous solution containing 0.25 mM HAuCl4 and 0.1 M CTAB"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 2, "evidence": "After stirring the solution vigorously for 2 min, the solution was kept for 30 min at room temperature"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "conventional CTAB/AgNO3/ascorbic acid seeded growth for short rods (760GNRs)",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.2, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "adding 0.2 ml of 25 mM HAuCl4 to 5 ml of 0.2 M CTAB"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "adding 0.2 ml of 25 mM HAuCl4 to 5 ml of 0.2 M CTAB"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.09, "concentration_mM": 16, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "the amount of AgNO3 was tuned to 40 μl and 90 μl and ascorbic acid was tuned to 60 μl and 75 μl, respectively"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.075, "concentration_mM": 80, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "the amount of AgNO3 was tuned to 40 μl and 90 μl and ascorbic acid was tuned to 60 μl and 75 μl, respectively"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.012, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "12 μl of previously prepared seed solution was injected into it"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 65, "sd": null, "evidence": "760GNRs (Figure 1d) were ~ 20×65 nm with aspect ratio (AR) ~ 3.2"},
+        "rod_width_nm": {"value": 20, "sd": null, "evidence": "760GNRs (Figure 1d) were ~ 20×65 nm with aspect ratio (AR) ~ 3.2"},
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 760, "evidence": "We chose two kinds of GNRs with longitudinal LSPR peaks at 760 nm (760GNRs)"}
+      },
+      "post_synthesis_modification": "PEG-SH (MW5000) displacement of CTAB"
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "improved binary CTAB/sodium oleate seeded growth for long rods (1000GNRs)",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 3500,
+         "evidence": "A long GNR growth solution containing 3.5 g CTAB and 0.617 g NaOL was prepared in warm water"},
+        {"role": "surfactant", "name": "sodium oleate (NaOL)", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 617,
+         "evidence": "A long GNR growth solution containing 3.5 g CTAB and 0.617 g NaOL was prepared in warm water"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 12, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "12 ml of 4 mM AgNO3 solution and 125 ml of 1 mM HAuCl4 were added"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 125, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "12 ml of 4 mM AgNO3 solution and 125 ml of 1 mM HAuCl4 were added"},
+        {"role": "pH", "name": "HCl (37 wt. %)", "volume_mL": 2.4, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "2.4 ml of HCl (37 wt. % in water) and 0.625 ml of 64 mM ascorbic acid were added"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.625, "concentration_mM": 64, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "2.4 ml of HCl (37 wt. % in water) and 0.625 ml of 64 mM ascorbic acid were added"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.4, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.4 ml of seed solution was injected into the growth solution"}
+      ],
+      "temperature_C": {"value": 37, "evidence": "left undisturbed at 37 °C for 12 h to let the GNRs grow"},
+      "time_min": {"value": 720, "evidence": "left undisturbed at 37 °C for 12 h to let the GNRs grow"},
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 100, "sd": null, "evidence": "1000GNRs (Figure 1f) were ~ 15×100 nm, with aspect ratio (AR) ~ 6.5"},
+        "rod_width_nm": {"value": 15, "sd": null, "evidence": "1000GNRs (Figure 1f) were ~ 15×100 nm, with aspect ratio (AR) ~ 6.5"},
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 1000, "evidence": "The obtained GNRs have a longitudinal LSPR peak at about 1000 nm."}
+      },
+      "post_synthesis_modification": "PEG-SH (MW5000) displacement of CTAB/NaOL"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Seed protocol is shared by both methods. S2 temperature/time not given in the excerpt. Growth solution for S2 is final volume about 10 ml. Only the 760 nm and 1000 nm samples have recipes and TEM sizes; other rods (650, 840, 900, 1036, 1060, 1100 nm) have no full recipe."
+}

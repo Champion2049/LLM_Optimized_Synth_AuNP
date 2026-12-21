@@ -1,0 +1,177 @@
+{
+ "doi": "10.1039/d4na00008k",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed-mediated growth using CTAB and NaBH4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 0.5,
+     "evidence": "5 mL aqueous solution of 0.5 mM HAuCl4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 100,
+     "evidence": "5 mL of 0.1 M CTAB solution"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 0.01,
+     "evidence": "0.6 mL of 0.01 M NaBH4"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "All the aqueous solutions have been prepared in 18.2 MΩ Milli-Q water at 25 °C to avoid any metal contamination."
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "The growth solution was shaken well and kept overnight."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 22,
+     "evidence": "The prepared GNSs were spherical with an average size of 22 nm, Fig. S1b and c.† The HRTEM analysis in Fig. S1d† shows the surface states with a lattice planar distance of 0.235 nm corresponding to the plane (111) of Au."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed-mediated growth using CTAB and NaBH4",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 500,
+     "concentration_mM": 5,
+     "evidence": "500 mL growth solution comprising 5 mM HAuCl4 and 0.1 M CTAB in 500 mL water was prepared."
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 500,
+     "concentration_mM": 100,
+     "evidence": "500 mL growth solution comprising 5 mM HAuCl4 and 0.1 M CTAB in 500 mL water was prepared."
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 3,
+     "concentration_mM": 79,
+     "evidence": "3 mL of 0.079 M ascorbic acid was added till the solution became colorless due to partial reduction of Au3+ to Au+, and then 0.8 mL of Au seed was added swiftly to the growth solution."
+    },
+    {
+     "role": "seed",
+     "name": "Au seed",
+     "volume_mL": 0.8,
+     "evidence": "0.8 mL of Au seed was added swiftly to the growth solution."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "All the aqueous solutions have been prepared in 18.2 MΩ Milli-Q water at 25 °C to avoid any metal contamination."
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "The growth solution was shaken well and kept overnight."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 22,
+     "evidence": "The prepared GNSs were spherical with an average size of 22 nm, Fig. S1b and c.† The HRTEM analysis in Fig. S1d† shows the surface states with a lattice planar distance of 0.235 nm corresponding to the plane (111) of Au."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "bimetallic Au–Ag NPs synthesis using CTAB–I",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.05,
+     "concentration_mM": 10,
+     "evidence": "50 μL of 10 mM HAuCl4 (aq. soln)."
+    },
+    {
+     "role": "silver",
+     "name": "AgNO3",
+     "volume_mL": 5,
+     "concentration_mM": 1,
+     "evidence": "5 mL of 1 mM AgNO3."
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 10,
+     "evidence": "Aqueous solution of 0.01 M CTAB (5 mL) was mixed with 0.1 M NaHCO3 (0.5 mL) at room temperature (25 °C) followed by 120 μL of 0.1 M KI and 5 mL of 1 mM AgNO3."
+    },
+    {
+     "role": "pH",
+     "name": "NaHCO3",
+     "volume_mL": 0.5,
+     "concentration_mM": 10,
+     "evidence": "0.1 M NaHCO3 (0.5 mL) at room temperature (25 °C) followed by 120 μL of 0.1 M KI and 5 mL of 1 mM AgNO3."
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 2,
+     "concentration_mM": 100,
+     "evidence": "2 mL of 0.1 M freshly prepared ice-cold, aqueous solution of NaBH4 was added to the reaction mixture to produce a yellowish-brown solution of Au–Ag bimetallic NPs."
+    },
+    {
+     "role": "other",
+     "name": "KI",
+     "volume_mL": 0.12,
+     "concentration_mM": 10,
+     "evidence": "120 μL of 0.1 M KI"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The mixture was stirred continuously for 2 minutes followed by the addition of 4 mL of clean GNSs and 50 μL of 10 mM HAuCl4 (aq. soln). Finally, 2 mL of 0.1 M freshly prepared ice-cold, aqueous solution of NaBH4 was added to the reaction mixture to produce a yellowish-brown solution of Au–Ag bimetallic NPs."
+   },
+   "time_min": {
+    "value": 300,
+    "evidence": "This reaction mixture was left undisturbed for 5 hours at room temperature without stirring."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "evidence": "Particles embedded in the sheets are spherical with an average size of 15 ± 3.2 nm (Fig. 3c)."
+    },
+    "hydrodynamic_nm": {
+     "value": 38,
+     "evidence": "Initial DLS measurements show the average size of GNSs as 38 nm."
+    }
+   },
+   "post_synthesis_modification": "CTAB–I sheets"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes a two-step synthesis of Au–Ag bimetallic NPs embedded in CTAB–I sheets. The first step involves the synthesis of Au nanospheres (S1 and S2), and the second step involves the embedding of these NPs into CTAB–I sheets (S3). The CTAB–I sheets are considered a post-synthesis modification. The paper also reports that the Au–Ag NPs have an average size of 15 nm when embedded in CTAB–I sheets.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,155 @@
+{
+ "doi": "10.2147/ijn.s385269",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated and silver (I)-assisted growth method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.25,
+     "concentration_mM": 100,
+     "evidence": "HAuCl4 (0.1 mol L−1, 0.25 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "evidence": "NaBH4 solution (0.01 mol L−1, 0.6 mL)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 10,
+     "concentration_mM": 100,
+     "evidence": "CTAB solution (0.1 mol L−1)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 3.5,
+     "concentration_mM": 100,
+     "evidence": "HAuCl4 (0.1 mol L−1, 3.5 mL)"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.8,
+     "concentration_mM": 10,
+     "evidence": "AgNO3 (0.01 mol L−1, 0.8 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.64,
+     "concentration_mM": 100,
+     "evidence": "AA (0.1 mol L−1, 0.64 mL)"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": 1.5,
+     "concentration_mM": 1000,
+     "evidence": "HCl (1.0 mol L−1, 1.5 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 27,
+    "evidence": "incubated at 27°C overnight"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "incubated at 27°C overnight"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_length_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_width_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 39.3,
+     "evidence": "increased to 39.3±1.8 mV"
+    },
+    "spr_nm": {
+     "value": 814,
+     "evidence": "specific longitudinal absorption of NRs at 814 nm"
+    }
+   },
+   "post_synthesis_modification": "PSS-PAH coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "BSA-stabilized AuNCs",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 1,
+     "evidence": "HAuCl4 (0.01 mol L−1)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "BSA",
+     "volume_mL": 10,
+     "concentration_pct_wv": 0.5,
+     "evidence": "BSA solution (50 mg mL−1)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaOH",
+     "volume_mL": 0.5,
+     "concentration_mM": 1000,
+     "evidence": "NaOH (1.0 mol L−1, 0.5 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 37,
+    "evidence": "stirred at 37°C overnight"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "stirred at 37°C overnight"
+   },
+   "pH": null,
+   "product": {
+    "shape": "cluster",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 610,
+     "evidence": "red fluorescence at ~610 nm wavelength"
+    }
+   },
+   "post_synthesis_modification": "BSA coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the preparation of Au nanorods and Au nanoclusters for modification of bacterial spores. The Au nanorods were synthesized using a seed-mediated method with CTAB, HAuCl4, AgNO3, and ascorbic acid. The Au nanoclusters were synthesized using BSA as a stabilizer. The spores were modified with both types of nanoheaters. The TEM images showed the surface morphology of the spores before and after modification. The zeta potential of the modified Au nanorods was measured. The fluorescence emission of the Au nanoclusters was observed at ~610 nm. The absorption spectra of the modified spores showed the longitudinal absorption of the nanorods at 814 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

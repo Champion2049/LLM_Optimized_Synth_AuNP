@@ -1,0 +1,24 @@
+{
+  "doi": "10.1038/s41598-025-17835-z",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich", "route_reason": "boiling HAuCl4 reduced by trisodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 25, "concentration_mM": 0.24, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "25 mL of an aqueous solution of chloroauric acid (HAuCl₄, 0.24 mM) was heated to 100 °C"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 0.94, "concentration_mM": 340, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.94 mL of freshly prepared trisodium citrate (Na₃Cit, 0.34 M) was rapidly added"}
+      ],
+      "temperature_C": {"value": 100, "evidence": "25 mL of an aqueous solution of chloroauric acid (HAuCl₄, 0.24 mM) was heated to 100 °C"},
+      "time_min": null, "pH": null,
+      "product": {"shape": "sphere",
+        "tem_diameter_nm": {"value": 20, "sd": null, "evidence": "revealed a spherical morphology with an average diameter of approximately 20 nm"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 23.4, "sd": 2.4, "evidence": "mean hydrodynamic particle diameter of 23.4 ± 2.4 nm"},
+        "zeta_mV": {"value": -21, "evidence": "surface charge of − 21 mV"},
+        "spr_nm": {"value": 520, "evidence": "surface plasmon resonance (SPR) peak around 520 nm"}},
+      "post_synthesis_modification": "plasma protein corona (hard corona)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Text also states an average size of approximately 25 nm from color; TEM value of about 20 nm used. Corona-coated particles (28.3 nm core) are not a new synthesis."
+}

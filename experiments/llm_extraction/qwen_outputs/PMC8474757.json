@@ -1,0 +1,102 @@
+{
+ "doi": "10.1186/s12951-021-01039-4",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of 0.01% (w/w) HAuCl4 solution was boiled with vigorous stirring"
+    },
+    {
+     "role": "reducer",
+     "name": "Na3C6H5O7·2H2O",
+     "volume_mL": 1.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.5 mL of 1% (w/w) trisodium citrate aqueous solution was rapidly added to the boiling solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "100 mL of 0.01% (w/w) HAuCl4 solution was boiled with vigorous stirring"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "The reaction solution was boiled for 30 more minutes to guarantee the complete reduction of the gold nanoparticles"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13.2,
+     "sd": null,
+     "evidence": "Next, TEM images (Fig. 2E, F) show the successfully binding of nucleic acid probe on gold nanoparticles"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "thiol-modified DNA probe, BSA passivation"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "in situ gold deposition via HAuCl4/NH2OH·HCl reaction",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1% HAuCl4 and 10 mM NH2OH·HCl"
+    },
+    {
+     "role": "reducer",
+     "name": "NH2OH·HCl",
+     "volume_mL": null,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1% HAuCl4 and 10 mM NH2OH·HCl"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "in situ reduction HAuCl4 to generate gold deposits"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The second amplification step (S2) is a post-synthesis modification of the AuNPs from S1. The TEM image evidence for S1 is not specific to the particle size but is used as evidence of successful DNA probe binding. The paper does not explicitly state the diameter of the AuNPs, but the TEM image is used as evidence of successful synthesis.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

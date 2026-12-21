@@ -1,0 +1,118 @@
+{
+ "doi": "10.1021/acsomega.0c05245",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom synthesis involving CTAB, HAuCl4, NaBH4, AgNO3, ascorbic acid, and H2SO4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·4H2O",
+     "volume_mL": 5,
+     "concentration_mM": 0.05,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of chloroauric acid (HAuCl4·4H2O, 0.05 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.6 mL of NaBH4 (0.01 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 1.5,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.5 mL of cetyltrimethylammonium bromide (CTAB, 0.2 M)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4·4H2O",
+     "volume_mL": 10,
+     "concentration_mM": 0.01,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of HAuCl4·4H2O (0.01 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 1.6,
+     "concentration_mM": 17600,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.6 mL of ascorbic acid (17.6 mg/mL)"
+    },
+    {
+     "role": "other",
+     "name": "AgNO3",
+     "volume_mL": 2,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of AgNO3 (0.01 M)"
+    },
+    {
+     "role": "other",
+     "name": "H2SO4",
+     "volume_mL": 4,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 mL of H2SO4 solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "maintained at 25 °C for 2 h"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "maintained at 25 °C for 2 h"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 101.1,
+     "sd": 8.5,
+     "evidence": "The diameter of the fabricated Au-MSN was 101.1 ± 8.5 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "coating with mesoporous silica (MSN)"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "vanillic acid",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_efficiency_pct",
+   "definition_given": null,
+   "value": 18.56,
+   "particle_size_nm": 116.7,
+   "surface_chemistry": null,
+   "evidence": "The TGA analysis showed that the loading efficiency of Au-MSN was 18.56%"
+  }
+ ],
+ "notes": "The Au-MSN synthesis involves multiple steps, including a standby solution and a growth step. The final product is a core-shell Au-MSN with a mesoporous silica shell. The drug loading is reported for vanillic acid.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

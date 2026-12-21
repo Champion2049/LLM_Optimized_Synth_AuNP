@@ -1,0 +1,66 @@
+{
+ "doi": "10.1039/d3ra02647g",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "reduction of HAuCl4 with sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 0.786,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "786 μL of 10% HAuCl4 dissolved in 100 mL distilled water"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 10,
+     "concentration_mM": 77.6,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 0.228,
+     "evidence": "0.228 g of sodium citrate was dissolved in 10 mL of distilled water to obtain a concentration of 77.6 mM"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "boiling HAuCl4 solution"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "the mixture was boiled for 10 min"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13,
+     "sd": null,
+     "evidence": "AuNPs reduced by sodium citrate had a homogeneous dispersion with an average size of about 13 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "the characteristic absorption wavelength of AuNPs was monitored to be 520 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper discusses fluorescence quenching and recovery by AuNPs but does not describe any drug loading or encapsulation process.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

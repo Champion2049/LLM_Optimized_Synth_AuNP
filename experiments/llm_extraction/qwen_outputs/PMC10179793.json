@@ -1,0 +1,126 @@
+{
+ "doi": "10.3390/nano13091466",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seeded growth with CTAB, AgNO3, and hydroquinone",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 47,
+     "concentration_mM": 250,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "47 mL mixture of 0.1 M CTAB and 0.25 mM HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 3,
+     "concentration_mM": 10000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3 mL of a freshly prepared 0.01 M NaBH4 solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 47,
+     "concentration_mM": 100000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "47 mL mixture of 0.1 M CTAB and 0.25 mM HAuCl4"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 5,
+     "concentration_mM": 500,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 0.1 M HAuCl4 solution (fc.: 0.5 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 1000,
+     "concentration_mM": 100000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 L of 0.1 M CTAB solution"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 4,
+     "concentration_mM": 400,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 mL of 0.1 M AgNO3 (f.c.: 0.4 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "hydroquinone",
+     "volume_mL": 50,
+     "concentration_mM": 5000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 mL of 0.1 M hydroquinone solution (f.c.: 5 mM)"
+    },
+    {
+     "role": "pH",
+     "name": "HBr",
+     "volume_mL": 0.5,
+     "concentration_mM": 100000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "500 µL of 0.1 M HBr"
+    }
+   ],
+   "temperature_C": {
+    "value": 32,
+    "evidence": "kept at 32 °C for at least 48 h"
+   },
+   "time_min": {
+    "value": 2880,
+    "evidence": "kept at 32 °C for at least 48 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 16,
+     "sd": 1,
+     "evidence": "width of 16 ± 1 nm derived from the TEM images"
+    },
+    "rod_length_nm": {
+     "value": 118,
+     "sd": 16,
+     "evidence": "length of 118 ± 16 nm derived from the TEM images"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 1107,
+     "evidence": "plasmonic modes of the AuNRs in the UV-vis spectrum at 1107 nm (longitudinal)"
+    }
+   },
+   "post_synthesis_modification": "CTAC coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis includes a seed preparation step and a growth step. The seed preparation is part of the same synthesis (S1) as the growth step. The post-synthesis modification from CTAB to CTAC is included in the product.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

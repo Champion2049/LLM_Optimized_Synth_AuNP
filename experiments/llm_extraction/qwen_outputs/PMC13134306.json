@@ -1,0 +1,146 @@
+{
+ "doi": "10.1186/s12951-026-04204-9",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "classic sodium citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 100,
+     "concentration_mM": 0.23,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of 0.23 mM HAuCl4·3H2O"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 1% sodium citrate solution"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "heated to boiling under reflux"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "The reaction was maintained for an additional 10 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20.17,
+     "sd": 1.47,
+     "evidence": "AuNPs synthesized by the conventional citrate reduction method exhibited an average diameter of 20.17 ± 1.47 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -39.2,
+     "evidence": "Zeta potential measurements revealed values of -39.2 ± 1.84 mV for AuNPs"
+    },
+    "spr_nm": {
+     "value": 530,
+     "evidence": "the surface plasmon resonance (SPR) peak of the AuNPs appeared around 530 nm"
+    }
+   },
+   "post_synthesis_modification": "LL37 conjugation and PUE loading"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "PUE loading and LL37 conjugation",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "PUE",
+     "volume_mL": 1.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 0.3,
+     "evidence": "PUE (MCE, HY-N0145) was dissolved in DMSO (1.5 mL, 0.2 mg/mL)"
+    },
+    {
+     "role": "other",
+     "name": "LL37",
+     "volume_mL": 0.02,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 µL of 0.1 mM LL37 solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirred at ambient temperature"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "stirred for 3 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 43.57,
+     "sd": 4.44,
+     "evidence": "LL37-AuNPs@PUE showed a slightly larger mean diameter of 43.57 ± 4.44 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -12.47,
+     "evidence": "− 12.47 ± 0.42 mV for LL37-AuNPs@PUE"
+    },
+    "spr_nm": {
+     "value": 680,
+     "evidence": "an additional absorption peak appeared around 680 nm"
+    }
+   },
+   "post_synthesis_modification": "LL37 conjugation and PUE loading"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "PUE",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 20.16,
+   "particle_size_nm": 43.57,
+   "surface_chemistry": "LL37 conjugation and PUE loading",
+   "evidence": "the LC and EE were 20.16 ± 0.81% and 87.16 ± 1.63%, respectively"
+  },
+  {
+   "drug": "PUE",
+   "carrier_synthesis_id": "S2",
+   "metric": "encapsulation_efficiency_pct",
+   "definition_given": null,
+   "value": 87.16,
+   "particle_size_nm": 43.57,
+   "surface_chemistry": "LL37 conjugation and PUE loading",
+   "evidence": "the LC and EE were 20.16 ± 0.81% and 87.16 ± 1.63%, respectively"
+  }
+ ],
+ "notes": "AuNPs@PUE and LL37-AuNPs@PUE are distinct formulations. LL37-AuNPs@PUE is the drug-loaded version. The PUE loading and LL37 conjugation are considered post-synthesis modifications of the citrate-reduced AuNPs.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

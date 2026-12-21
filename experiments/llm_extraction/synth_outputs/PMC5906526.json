@@ -1,0 +1,21 @@
+{
+  "doi": "10.1186/s40580-018-0142-5",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other",
+      "route_reason": "green synthesis, Nerium oleander bark extract reduces HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "Au(III) (HAuCl4)", "volume_mL": 0.2, "concentration_mM": 11.6, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Aliquots of Au(III) solution (0.2 mL, 11.6 mM each)"},
+        {"role": "reducer", "name": "Nerium oleander stem bark extract", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "concentration of the bark extract varied from 200, 400, 600, 800, 1200–4000 mg/L"}
+      ],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": "sphere", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null,
+        "zeta_mV": {"value": -16.3, "evidence": "zeta potential value of − 16.3 mV"},
+        "spr_nm": null},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Series of extract concentrations (200-4000 mg/L) with Au(III) fixed at 0.58 mM; sizes given only as ranges (20-40 nm HRTEM at 800 mg/L, DLS 10-100 nm at 400 mg/L, SPR 534-553 nm), so no single values. Zeta potential measured on the 400 mg/L sample presumably. UV-vis taken after 7 h of mixing."
+}

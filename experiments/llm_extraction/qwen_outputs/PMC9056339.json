@@ -1,0 +1,144 @@
+{
+ "doi": "10.1039/d0ra05271j",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction with boiling",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 100,
+     "concentration_mM": 1.0,
+     "evidence": "A flask containing 100 mL of 1 mM HAuCl4 and 200 μL of 1 M NaOH equipped with a condenser was heated up to 100 °C while undergoing gentle mixing with a stir bar at 250 rpm."
+    },
+    {
+     "role": "reducer",
+     "name": "Na3Ctr",
+     "volume_mL": 10,
+     "concentration_mM": 38800,
+     "evidence": "Then, 10 mL of 38.8 M Na3Ctr was quickly added."
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": 0.2,
+     "concentration_mM": 1000,
+     "evidence": "A flask containing 100 mL of 1 mM HAuCl4 and 200 μL of 1 M NaOH equipped with a condenser was heated up to 100 °C while undergoing gentle mixing with a stir bar at 250 rpm."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "A flask containing 100 mL of 1 mM HAuCl4 and 200 μL of 1 M NaOH equipped with a condenser was heated up to 100 °C while undergoing gentle mixing with a stir bar at 250 rpm."
+   },
+   "time_min": {
+    "value": 17,
+    "evidence": "A visible color change of the Au NP solution to a wine-red color occurred, which takes around 2 min from the time of addition, and the reaction was kept stable for 15 min more before shutting it down and cooling down to room temperature (RT)."
+   },
+   "product": {
+    "shape": "sphere",
+    "spr_nm": {
+     "value": 522.2,
+     "evidence": "The optical properties showed the monodispersity of the Au nanoseeds, with a well-defined optical extinction band located at 522.2 nm from a single Au NP plasmon mode."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed-mediated growth using citrate",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.277,
+     "concentration_mM": 1.0,
+     "evidence": "277 μL of 1 mM HAuCl4 was added to 10 mL of 38.8 mM sodium citrate, Au nanoseeds, and deionized water (DI) water at room temperature, and growth proceeded via two synthesis methods."
+    },
+    {
+     "role": "stabilizer",
+     "name": "Na3Ctr",
+     "volume_mL": 10,
+     "concentration_mM": 38.8,
+     "evidence": "277 μL of 1 mM HAuCl4 was added to 10 mL of 38.8 mM sodium citrate, Au nanoseeds, and deionized water (DI) water at room temperature, and growth proceeded via two synthesis methods."
+    },
+    {
+     "role": "seed",
+     "name": "Au nanoseeds",
+     "volume_mL": 3.377,
+     "evidence": "The 40 mL of total solution that was stirred included 3.377 mL of Au NP seeds, 227 μL of 1 mM HAuCl4, 176 μL of 38.8 mM Na3Ctr, and 36.22 mL of DI water, and stirring occurred at a speed of 250 rpm at room temperature."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirring occurred at a speed of 250 rpm at room temperature."
+   },
+   "time_min": {
+    "value": 40,
+    "evidence": "the mixing time in both methods was varied to 10, 20, 30, and 40 min"
+   },
+   "product": {
+    "shape": "sphere",
+    "spr_nm": {
+     "value": 543,
+     "evidence": "the optimum conditions for the absorbance of Au nanoparticles being obtained at 543 nm."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed-mediated growth using citrate and ultrasound",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.227,
+     "concentration_mM": 1.0,
+     "evidence": "An ultrasonic bath approach replaced Au NP dispersion in the liquid under magnetic stirring. An ultrasonic bath (Elmasonic EASY 60H, 220–240 V, Germany) was used for the mixing step with the same volumes of ingredients."
+    },
+    {
+     "role": "stabilizer",
+     "name": "Na3Ctr",
+     "volume_mL": 0.176,
+     "concentration_mM": 38.8,
+     "evidence": "An ultrasonic bath approach replaced Au NP dispersion in the liquid under magnetic stirring. An ultrasonic bath (Elmasonic EASY 60H, 220–240 V, Germany) was used for the mixing step with the same volumes of ingredients."
+    },
+    {
+     "role": "seed",
+     "name": "Au nanoseeds",
+     "volume_mL": 3.377,
+     "evidence": "An ultrasonic bath approach replaced Au NP dispersion in the liquid under magnetic stirring. An ultrasonic bath (Elmasonic EASY 60H, 220–240 V, Germany) was used for the mixing step with the same volumes of ingredients."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "An ultrasonic bath approach replaced Au NP dispersion in the liquid under magnetic stirring."
+   },
+   "time_min": {
+    "value": 40,
+    "evidence": "the mixing time in both methods was varied to 10, 20, 30, and 40 min"
+   },
+   "product": {
+    "shape": "sphere",
+    "spr_nm": {
+     "value": 527.6,
+     "evidence": "the maximum wavelength of the resulting Au NPs in the visible spectral region tends to decrease as the growth time increases. ... the maximum absorbance wavelength was almost saturated after an optimal sonication time of 40 min using the ultrasonic bath method, also obtaining the required wavelength for the LSPR effect."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes two growth methods (magnetic stirrer and ultrasonic bath) for Au NPs using the same seed solution. The ultrasonic method is reported to produce a lower SPR wavelength (527.6 nm) compared to the magnetic stirrer method (543 nm). The paper also mentions that the size of Au NPs is in the range of 10–70 nm with an LSPR band centered at 525 nm, but no direct TEM or DLS measurements are given for the synthesized particles.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

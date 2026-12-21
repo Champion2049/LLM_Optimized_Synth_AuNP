@@ -1,0 +1,21 @@
+{"doi":"10.2147/ijn.s445990","syntheses":[
+{"id":"S1","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB-NaBH4 seed solution for gold nanorods","uses_seed_from":null,
+"reagents":[
+{"role":"gold","name":"HAuCl4","volume_mL":5,"evidence":"mixing 5 mL of a HAuCl4 solution to 5 mL of a 200 mM CTAB solution"},
+{"role":"surfactant","name":"CTAB","volume_mL":5,"concentration_mM":200,"evidence":"mixing 5 mL of a HAuCl4 solution to 5 mL of a 200 mM CTAB solution"},
+{"role":"reducer","name":"NaBH4","volume_mL":0.6,"concentration_mM":10,"evidence":"0.6 mL of NaBH4 solution (10 mM prepared with ice water)"}],
+"temperature_C":null,"time_min":null,"pH":null,
+"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":null},
+{"id":"S2","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB growth solution with AgNO3 and ascorbic acid plus seed","uses_seed_from":"S1",
+"reagents":[
+{"role":"gold","name":"HAuCl4","volume_mL":5,"concentration_mM":1,"evidence":"5 mL of a 1 mM HAuCl4 solution with 5 mL of a 200 mM CTAB solution"},
+{"role":"surfactant","name":"CTAB","volume_mL":5,"concentration_mM":200,"evidence":"5 mL of a 1 mM HAuCl4 solution with 5 mL of a 200 mM CTAB solution"},
+{"role":"shape_director","name":"AgNO3","volume_mL":0.75,"evidence":"750 μL of AgNO3 (final concentration: 4 mM)"},
+{"role":"reducer","name":"ascorbic acid","volume_mL":0.35,"evidence":"350 μL of ascorbic acid (final concentration: 80 mM)"},
+{"role":"seed","name":"seed solution","volume_mL":0.05,"evidence":"The seed solution (50 μL) was then introduced dropwise into the growth medium"}],
+"temperature_C":null,"time_min":{"value":720,"evidence":"this mixture was stirred continuously for 12 hours"},"pH":null,
+"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":"loaded into OCMC-liposome/PFP nanocomplex"}],
+"drug_loading":[],
+"notes":"Final concentrations of AgNO3 and ascorbic acid as stated were not recorded as concentrations. The 203 nm size and -26.44 mV zeta belong to the GNR@OCMC-liposome/PFP composite, not the gold particles, so are omitted. Seed HAuCl4 concentration not given."}

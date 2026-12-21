@@ -1,0 +1,83 @@
+{
+ "doi": "10.1021/acsami.0c02781",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated method with CTAB and ascorbic acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.83,
+     "concentration_mM": 3,
+     "evidence": "3 mM hydrogen tetrachloroauric(III) acid (HAuCl4, 0.83 mL, Sigma-Aldrich)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "evidence": "0.60 mL of freshly prepared ice-cold 10 mM NaBH4 (99%, Sigma-Aldrich) aqueous solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 4.2,
+     "concentration_mM": 200,
+     "evidence": "4.2 mL of aqueous solution with 200 mM cetyltrimethylammonium bromide (CTAB, 5.0 mL, 99%, Sigma-Aldrich)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 3.1,
+     "concentration_mM": 50,
+     "evidence": "50 mM ascorbic acid (3.1 mL, 99%, Sigma-Aldrich)"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 150,
+     "concentration_mM": 200,
+     "evidence": "200 mM CTAB (150 mL)"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 3.3,
+     "concentration_mM": 8,
+     "evidence": "8 mM AgNO3 (3.3 mL, 99.99%, Sigma-Aldrich)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The temperature of the growth solution was kept at 25 °C in a water bath."
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "30 min of stirring"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 15.4,
+     "evidence": "an average diameter of 15.4 nm"
+    },
+    "rod_length_nm": {
+     "value": 60.0,
+     "evidence": "a length of 60.0 nm"
+    },
+    "spr_nm": {
+     "value": 791,
+     "evidence": "the longitudinal absorption band maximum at 791 nm (UV–vis spectrum, V-630, JASCO)"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of gold nanorods (AuNRs) using a seed-mediated method with CTAB and ascorbic acid. The AuNRs were PEGylated and characterized with a longitudinal absorption band at 791 nm, a diameter of 15.4 nm, and a length of 60.0 nm. The other sections describe polymer synthesis and fabrication of PNIPAm gels, which do not involve gold nanoparticle synthesis.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

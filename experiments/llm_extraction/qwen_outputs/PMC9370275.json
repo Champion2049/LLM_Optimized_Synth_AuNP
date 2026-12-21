@@ -1,0 +1,74 @@
+{
+ "doi": "10.3390/nano12152655",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "reduction of Au ions in a mixture of D-g-PNIPAM and HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "reduction of Au ions took place in a mixture of aqueous solutions of the D-g-PNIPAM polymer as a matrix and HAuCl4 as a source of gold"
+    },
+    {
+     "role": "matrix",
+     "name": "D-g-PNIPAM",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "reduction of Au ions took place in a mixture of aqueous solutions of the D-g-PNIPAM polymer as a matrix and HAuCl4 as a source of gold"
+    }
+   ],
+   "temperature_C": {
+    "value": 20,
+    "evidence": "aqueous stock solutions of D-g-PNIPAM (cD-g-PNIPAM = 1 g/L) and D-g-PNIPAM/AuNPs (cD-g-PNIPAM = 0.8696 g/L and cAu = 0.8529 g/L) were diluted by water at 20 °C"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 6,
+     "sd": null,
+     "evidence": "Au NPs have spherical shape and a mean radius of 3 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 25,
+     "evidence": "This estimation gives the radius of D-g-PNIPAM/AuNPs hybrid macromolecule of about 25 nm, which agrees with the DLS data"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "the aqueous solution of ZnTPP/D-g-PNIPAM/AuNPs has a LSPR absorption band of AuNPs with a maximum at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "ZnTPP conjugation"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "ZnTPP",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": 0.001,
+   "particle_size_nm": 39,
+   "surface_chemistry": null,
+   "evidence": "0.001 g/L of ZnTPP and various concentrations of D-g-PNIPAM and/or Au"
+  }
+ ],
+ "notes": "The synthesis of D-g-PNIPAM is cited from previous work. The AuNPs are synthesized in a matrix of D-g-PNIPAM. ZnTPP is added to form a nanocomposite. TEM and DLS data are provided for AuNPs and the hybrid system. The ZnTPP/D-g-PNIPAM/AuNPs system shows plasmonic enhancement of singlet oxygen generation under 553 nm excitation.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

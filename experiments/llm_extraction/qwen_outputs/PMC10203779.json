@@ -1,0 +1,90 @@
+{
+ "doi": "10.1016/j.jsps.2023.04.016",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "aqueous reduction of HAuCl4 in the presence of trisodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 1% HAuCl4 solution was rapidly added."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 7,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "7 mL of 1% sodium citrate solution were boiled together"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 7,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "in the presence of trisodium citrate"
+    },
+    {
+     "role": "solvent",
+     "name": "MilliQ water",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of MilliQ water"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "boiled together on a silicon oil bath"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "The reaction was stopped when the solution changed to a wine red colour."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10,
+     "sd": null,
+     "evidence": "monodispersed spherical AuNPs with a mean size of ∼ 10 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 9.7,
+     "evidence": "The DLS results show that the particle size of AuNPs particles was 9.7 nm ± 0.024"
+    },
+    "zeta_mV": {
+     "value": -20,
+     "evidence": "Zeta potential was measured to be around − 20 mV"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "UV–VIS spectrum of the prepared AuNPs solution displayed a single absorption peak at 520 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis was based on the method of Liang et al., 2010. The particle size was measured using both DLS and TEM. The zeta potential and SPR were also reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

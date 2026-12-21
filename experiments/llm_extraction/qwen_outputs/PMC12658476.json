@@ -1,0 +1,63 @@
+{
+ "doi": "10.1039/d5ra04934b",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 µL of HAuCl4 were mixed."
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 5,
+     "concentration_mM": 34,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 0.034 M trisodium citrate solution was infused into the refluxing reaction system."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "The reaction mixture was vigorously stirred at 600 rpm with magnetic agitation and heated to boiling."
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "The reaction was kept under vigorous ebullition for 10 min until the color of the reaction mixture altered from pale yellow to wine-red."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 14.8,
+     "evidence": "The TEM image and particle size distribution (Fig. 4a and b) revealed that the synthesized AuNPs were uniformly spherical, and the average size was approximately 14.80 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The AuNPs have significant surface plasmon resonance absorption peaks in the 450–600 nm range, whereas the UCNPs exhibit strong UCL in the 500–600 nm band."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper primarily focuses on the synthesis and modification of upconversion nanoparticles (UCNPs) and their application in a ratiometric fluorescent biosensor. The only gold nanoparticle synthesis described is the citrate reduction method for AuNPs, which is well-characterized with TEM and SPR data.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

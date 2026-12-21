@@ -1,0 +1,185 @@
+{
+ "doi": "10.1186/s12951-015-0113-5",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated template-assisted protocol",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.5,
+     "mass_mg": null,
+     "evidence": "reduction of chlorozuric acid (5 ml, 0.5 mmol)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 10,
+     "mass_mg": null,
+     "evidence": "ice-cold NaBH4 (0.6 ml, 10 mmol)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": 1,
+     "mass_mg": null,
+     "evidence": "CTAB (5 ml, 0.2 mol) solution"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "ice-cold"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "incubated at 30 °C over a period of 20 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 15.6,
+     "sd": null,
+     "evidence": "the width 15.6 nm"
+    },
+    "rod_length_nm": {
+     "value": 44.4,
+     "sd": null,
+     "evidence": "the length of the GNRs was about 44.4 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 805,
+     "evidence": "the LSPRs of GNRs located at 805 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": null,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.01,
+     "mass_mg": null,
+     "evidence": "0.01 mol chloroauric acid"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 100,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": 10,
+     "mass_mg": null,
+     "evidence": "100 ml of 0.1 mol CTAB"
+    },
+    {
+     "role": "reducer",
+     "name": "AA",
+     "volume_mL": null,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.1,
+     "mass_mg": null,
+     "evidence": "0.1 mol AA"
+    },
+    {
+     "role": "other",
+     "name": "AgNO3",
+     "volume_mL": null,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.01,
+     "mass_mg": null,
+     "evidence": "0.01 mol AgNO3"
+    },
+    {
+     "role": "other",
+     "name": "H2SO4",
+     "volume_mL": null,
+     "concentration_mM": 500,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.5,
+     "mass_mg": null,
+     "evidence": "0.5 mol H2SO4"
+    },
+    {
+     "role": "seed",
+     "name": "gold nanorod seed solution",
+     "volume_mL": 0.25,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "250 μl of seed solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "incubated at 30 °C"
+   },
+   "time_min": {
+    "value": 1200,
+    "evidence": "incubated at 30 °C over a period of 20 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 15.6,
+     "sd": null,
+     "evidence": "the width 15.6 nm"
+    },
+    "rod_length_nm": {
+     "value": 44.4,
+     "sd": null,
+     "evidence": "the length of the GNRs was about 44.4 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 805,
+     "evidence": "the LSPRs of GNRs located at 805 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "RGD peptides",
+   "carrier_synthesis_id": "S2",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": null,
+   "surface_chemistry": "PEG-thiol, then RGD via amide bonds",
+   "evidence": "RGD peptides were covalently attached to the outer ends of the PEG-GNRs via amide bonds"
+  }
+ ],
+ "notes": "The synthesis of gold nanorods is described in two steps: seed synthesis (S1) and growth (S2). The PEGylation and RGD conjugation are post-synthesis modifications. The TEM and SPR data are reported for the final RGD-GNRs.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

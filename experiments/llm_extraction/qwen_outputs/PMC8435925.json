@@ -1,0 +1,77 @@
+{
+ "doi": "10.1016/j.tranon.2021.101210",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4 × 3H2O",
+     "volume_mL": 45,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4 × 3H2O (45 mL, 1 mm)"
+    },
+    {
+     "role": "reducer",
+     "name": "(COONa) (CH2COOONa)2 × 3H2O",
+     "volume_mL": 5,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "(COONa) (CH2COOONa)2 × 3H2O solution (5 mL, 38.8 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "boiling solution"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "stirred well for 20 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12.78,
+     "sd": 0.29,
+     "evidence": "Under TEM images, AuNPs-si-SP1 was spherical with a diameter of 12.78 ± 0.29 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -39.01,
+     "evidence": "the charge of the main part (≈ 90% of the average zeta potential) of AuNPs-si-SP1 was −39.01 ± 2.46 mV"
+    },
+    "spr_nm": {
+     "value": 513,
+     "evidence": "The UV–Vis absorption spectrum (Fig. 1C) showed that there was a characteristic absorption peak of AuNPs at 513 nm"
+    }
+   },
+   "post_synthesis_modification": "siRNA coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "siRNA-SP1",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_efficiency_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 12.78,
+   "surface_chemistry": "siRNA-SP1 adsorbed",
+   "evidence": "The synthesized AuNP suspension (135 μL) was added into siRNA solution (4 μL, 25 μM). The reaction mixture was stirred at 1000 rpm and 25 °C for 24 h and centrifuged at 16,000 g and 25 °C for 30 min. Then, the unbound siRNA was washed with sodium citrate."
+  }
+ ],
+ "notes": "The synthesis of AuNPs-si-SP1 involves coating the AuNPs with siRNA-SP1. The drug loading is inferred from the procedure but no explicit efficiency percentage is given. The zeta potential includes a second peak at -105.27 mV, but this is not included in the main product description.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

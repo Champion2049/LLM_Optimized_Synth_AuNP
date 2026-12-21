@@ -1,0 +1,42 @@
+{
+  "doi": "10.3390/ma18133076",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other",
+      "route_reason": "H2/Ar cold plasma (SDBD) reduction of HAuCl4 in ethanol-water, no added reductant",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "treating 0.5 mM HAuCl4 ethanol aqueous solution containing 50% ethanol with SDBD cold plasma"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 7, "evidence": "the plasma treatment was sustained for 7 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 15.0, "sd": 6.2, "evidence": "the average particle size of gold nanoparticles is about 15.0 ± 6.2 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": "Mixed with 10 mg multi-walled carbon nanotubes and Nafion (AuNPs-P-MWCNTs)"
+    },
+    {
+      "id": "S2", "source": "described", "route": "Turkevich",
+      "route_reason": "boiling HAuCl4 reduced by 1% sodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1.25, "concentration_mM": 20, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1.25 mL of HAuCl4 solution (20 mM) was placed in a round-bottomed flask, adjusted to 95 mL with deionized water"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 5, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "5 mL of 1% sodium citrate solution was added to the boiling solution"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "heated to boiling, and 5 mL of 1% sodium citrate solution was added to the boiling solution"},
+      "time_min": {"value": 5, "evidence": "After continuous stirring for 5 min, a final 0.25 mM of gold colloids were obtained"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 16.3, "sd": 3.4, "evidence": "the average particle size of Au nanoparticles is 16.3 ± 3.4 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": "Mixed with 5 mg multi-walled carbon nanotubes and Nafion (AuNPs-C-MWCNTs)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Plasma volume lost was topped up with ethanol to 2 mL. TEM sizes are for gold nanoparticles on MWCNTs. Plasma conditions: 6.0 kV, 10.4 kHz, H2/Ar 1:1, 100 SCCM."
+}

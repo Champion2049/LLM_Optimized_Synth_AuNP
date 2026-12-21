@@ -1,0 +1,55 @@
+{
+  "doi": "10.3390/bios10120198",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of HAuCl4 in boiling water (30 nm)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of 1% HAuCl4 was added to 97.5 mL of ultrapure water"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 1.5, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "1.5 mL of 1% sodium citrate was added immediately to the boiling solution"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "heated to boiling"},
+      "time_min": {"value": 25, "evidence": "The mixture was left to boil for 25 min and then cooled"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 29.5, "sd": 7.4, "evidence": "size distribution in the range of 29.5 ± 7.4 nm and 39.5 ± 5.0 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 523, "evidence": "localized surface plasmon resonance at 523 and 527 nm for AuNPs of 30 and 40 nm"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of HAuCl4 in boiling water (40 nm)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 100, "concentration_mM": null, "concentration_pct_wv": 0.01, "amount_mmol": null, "mass_mg": null, "evidence": "100 mL of boiling 0.01% HAuCl4 aqueous solution"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 1.5, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "1.5 mL of 1% sodium citrate was added to 100 mL of boiling"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "100 mL of boiling 0.01% HAuCl4 aqueous solution"},
+      "time_min": {"value": 15, "evidence": "The solution was then boiled for another 15 min"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 39.5, "sd": 5.0, "evidence": "size distribution in the range of 29.5 ± 7.4 nm and 39.5 ± 5.0 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 527, "evidence": "localized surface plasmon resonance at 523 and 527 nm for AuNPs of 30 and 40 nm"}
+      },
+      "post_synthesis_modification": "4-MBA Raman reporter and anti-LIN antibody conjugation"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "The two TEM sizes are given together in one sentence in order 30 nm then 40 nm."
+}

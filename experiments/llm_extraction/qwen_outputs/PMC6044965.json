@@ -1,0 +1,190 @@
+{
+ "doi": "10.1021/acsomega.7b00738",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate stabilized method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "gold(III) chloride",
+     "volume_mL": 0.125,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "125 μL of gold(III) chloride was dissolved in 9.8 mL of water."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 0.1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 μL of 1 w/w % sodium citrate was added rapidly."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "The solution was then heated to boil under stirring."
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "The colloid was boiled for 5 min to ensure complete reduction."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 40,
+     "sd": null,
+     "evidence": "TEM images show a uniform distribution of AuNPs with an average size of ∼40 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -30,
+     "evidence": "The zeta potentials were found to be −30 mV for AuNPs"
+    },
+    "spr_nm": {
+     "value": 530,
+     "evidence": "AuNP@BCP has a strong peak at ∼530 nm, typical for AuNPs of the similar size."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "polymer-stabilized",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "poly(NIPAAm-b-styrene)",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 10,
+     "evidence": "10.0 mg of poly(NIPAAm-b-styrene) was dissolved in 1.00 mL of THF."
+    },
+    {
+     "role": "solvent",
+     "name": "THF",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10.0 mg of poly(NIPAAm-b-styrene) was dissolved in 1.00 mL of THF."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The mixture was stirred for 1 h at room temperature."
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "The mixture was stirred for 1 h at room temperature."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "poly(NIPAAm-b-styrene) coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "adsorption",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "Ce6",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 10,
+     "evidence": "10.0 mg of Ce6 was dissolved in 2.00 mL of ethanol."
+    },
+    {
+     "role": "solvent",
+     "name": "ethanol",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10.0 mg of Ce6 was dissolved in 2.00 mL of ethanol."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The mixture was stirred overnight at room temperature."
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "The mixture was stirred overnight at room temperature."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 100,
+     "sd": null,
+     "evidence": "TEM images show a uniform distribution of AuNPs with an average size of ∼40 nm, whereas AuNP@BCP@Ce6 hybrids show an average size of ∼100 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -34,
+     "evidence": "The zeta potentials were found to be −34 mV for AuNP@BCP@Ce6 hybrids"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "Ce6 adsorption"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "Ce6",
+   "carrier_synthesis_id": "S3",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 100,
+   "surface_chemistry": "poly(NIPAAm-b-styrene) coating",
+   "evidence": "The absorbance at 400 nm of a known amount of the Au@BCP@Ce6 hybrid was measured, and the loading amount of Ce6 in the Au@BCP@Ce6 hybrid was calculated using the calibration curve."
+  }
+ ],
+ "notes": "The AuNP@BCP@Ce6 hybrids are different from another hybrid photosensitizer shown in a previous report. The AuNPs in AuNP@BCP@Ce6 can be synthesized independently, not necessarily limited by the citrate method adopted in this study.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,151 @@
+{
+ "doi": "10.3390/ma14216390",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "chemical reduction with sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 18,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "18 mL of chloroauric acid (HAuCl4·3H2O 0.5 mM"
+    },
+    {
+     "role": "reducer",
+     "name": "Na3C6H5O7·2H2O",
+     "volume_mL": 2,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of sodium citrate at 38.8 mM"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "The solution was heated to boiling point."
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "12,000 rpm × 10 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13,
+     "sd": 2,
+     "evidence": "AuNPs synthesized by chemical reduction have an average diameter of 13 nm ± 2 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 13.07,
+     "evidence": "The particle size obtained by DLS (13.07 ± 1.3 nm)"
+    },
+    "zeta_mV": {
+     "value": -15.3,
+     "evidence": "The zeta potential of the Au nanoparticle was −15.3 ± 1.3 mV at pH = 7."
+    },
+    "spr_nm": {
+     "value": 525,
+     "evidence": "The absorption peak for the surface plasmon at 525 nm is characteristic for AuNPs of this particle size"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "coating with fluorescein isothiocyanate",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 18,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "18 mL of chloroauric acid at 0.5 mM"
+    },
+    {
+     "role": "reducer",
+     "name": "Na3C6H5O7·2H2O",
+     "volume_mL": 2,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of sodium citrate at 38.8 mM"
+    },
+    {
+     "role": "other",
+     "name": "C21H11NO5S",
+     "mass_mg": 6,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 1.18e-05,
+     "volume_mL": null,
+     "evidence": "0.006 g (1.18 × 10−5 M) of fluorescein isothiocyanate"
+    }
+   ],
+   "temperature_C": {
+    "value": 75,
+    "evidence": "heated to 75 °C for 30 min"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "heated to 75 °C for 30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10,
+     "evidence": "slightly large particles when the fluorophore is added (10–27 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 30,
+     "evidence": "The hydrodynamic size obtained by DLS was 30 ± 2 nm."
+    },
+    "zeta_mV": {
+     "value": -25.7,
+     "evidence": "FI changed the zeta potential to −25.7 ± 1.3 mV at pH = 7."
+    },
+    "spr_nm": {
+     "value": 527,
+     "evidence": "the absorption peak of AuNPs shifts to λ = 527 nm"
+    }
+   },
+   "post_synthesis_modification": "fluorescein isothiocyanate coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "fluorescein isothiocyanate",
+   "carrier_synthesis_id": "S2",
+   "metric": "other",
+   "definition_given": null,
+   "value": 210,
+   "particle_size_nm": 13,
+   "surface_chemistry": "citrate-stabilized, then FI via isothiocyanate group",
+   "evidence": "approximately 210 fluorophores are added for each nanoparticle."
+  }
+ ],
+ "notes": "AuNPs-FI has a second population of agglomerates (1000-10,000 nm) but these are not considered as the main product. The zeta potential and SPR shift indicate successful FI coupling. The hydrodynamic size is larger than the TEM size due to the organic coating.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

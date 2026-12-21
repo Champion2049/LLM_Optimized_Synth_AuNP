@@ -1,0 +1,33 @@
+{
+  "doi": "10.3390/molecules21111444",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate added to boiling HAuCl4 (Turkevich method)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 100, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "100 mL of an aqueous HAuCl4 solution (1 mM) was brought to boil, under vigorous stirring"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 10, "concentration_mM": 38.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "10 mL of Na3C6H5O7 solution (38.8 mM) was added to the solution under continuous stirring"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "100 mL of an aqueous HAuCl4 solution (1 mM) was brought to boil, under vigorous stirring"},
+      "time_min": {"value": 30, "evidence": "The solution was heated for an additional 30 min and then allowed to cool to room temperature."},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 12, "sd": 1.3, "evidence": "The histogram, which was obtained from a population of 100 particles, indicates an average diameter of 12 ± 1.3 nm."},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 520, "evidence": "For the colloidal AuNPs, an absorption maximum is observed at 520 nm"}
+      },
+      "post_synthesis_modification": "adhered onto alpha-cyclodextrin/octylamine inclusion compound crystals"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Shape 'spherical' comes from the sentence about the plasmon band, which cites literature for spherical particles close to 10 nm; TEM size (12 +/- 1.3 nm) was measured on particles adhered to the IC crystal."
+}

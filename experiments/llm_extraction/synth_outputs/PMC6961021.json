@@ -1,0 +1,33 @@
+{
+  "doi": "10.3390/polym11121918",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "AuNPs formed in situ in electroactive polyimide by HAuCl4 reduction at room temperature",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "adding aqueous HAuCl4 solution (1 mM) at room temperature, then stirring for 6 h"},
+        {"role": "solvent", "name": "DMAc", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "prepared by dissolving PI in DMAc, and adding aqueous HAuCl4 solution (1 mM)"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 360, "evidence": "adding aqueous HAuCl4 solution (1 mM) at room temperature, then stirring for 6 h"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 60, "evidence": "TEM and FE-SEM micrographs reveal the presence of well-dispersed Au nanoparticles with an average diameter of about 60 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "embedded in electroactive polyimide (PI/AuNPs) for H2S sensor"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Reducing agent is not named explicitly (presumably the electroactive PI); no HAuCl4 volume given. Polyimide/ACAT syntheses are not gold syntheses."
+}

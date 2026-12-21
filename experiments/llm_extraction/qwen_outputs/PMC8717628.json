@@ -1,0 +1,219 @@
+{
+ "doi": "10.1021/acsnano.1c06947",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed-mediated growth of nanospheres",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 0.25,
+     "evidence": "HAuCl4 (5 mL, 0.25 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.3,
+     "concentration_mM": 10,
+     "evidence": "NaBH4 (0.3 mL, 10 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": 100,
+     "evidence": "aqueous CTAB solution (100 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 27,
+    "evidence": "kept undisturbed at 27 °C for 30 min to ensure complete decomposition of sodium borohydride."
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "kept undisturbed at 27 °C for 30 min to ensure complete decomposition of sodium borohydride."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 1.5,
+     "evidence": "gold seeds (∼1.5 nm)"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed-mediated growth of nanospheres",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.36,
+     "concentration_mM": 50,
+     "evidence": "HAuCl4 (0.36 mL, 50 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAC",
+     "volume_mL": 100,
+     "concentration_mM": 100,
+     "evidence": "CTAC (100 mL, 100 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.36,
+     "concentration_mM": 100,
+     "evidence": "ascorbic acid (0.36 mL, 100 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "left undisturbed for 12 h at 25 °C"
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "left undisturbed for 12 h at 25 °C"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12.3,
+     "sd": 0.3,
+     "evidence": "AuNS have average diameters of 12.3 ± 0.3 nm"
+    },
+    "spr_nm": {
+     "value": 521,
+     "evidence": "extinction spectra show characteristic surface plasmon resonance (SPR) bands centered at 521 and 523 nm, respectively."
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed-mediated growth of nanospheres",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.25,
+     "concentration_mM": 0.25,
+     "evidence": "HAuCl4 (0.25 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "BDAC",
+     "volume_mL": 100,
+     "concentration_mM": 100,
+     "evidence": "benzyldimethylhexadecylammonium chloride (BDAC, 100 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": 0.5,
+     "evidence": "ascorbic acid (0.5 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "left undisturbed for 30 min at 30 °C"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "left undisturbed for 30 min at 30 °C"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 28.2,
+     "sd": 0.4,
+     "evidence": "AuNS have average diameters of 28.2 ± 0.4 nm"
+    },
+    "spr_nm": {
+     "value": 523,
+     "evidence": "extinction spectra show characteristic surface plasmon resonance (SPR) bands centered at 521 and 523 nm, respectively."
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth of nanorods with CTAB",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 50,
+     "evidence": "HAuCl4 (1 mL, 50 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 100,
+     "concentration_mM": 100,
+     "evidence": "CTAB (100 mL, 100 mM)"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 1.4,
+     "concentration_mM": 10,
+     "evidence": "AgNO3 (1.4 mL, 10 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "hydroquinone",
+     "volume_mL": 15,
+     "concentration_mM": 100,
+     "evidence": "HQ (15 mL, 100 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "left undisturbed for 2 h at 30 °C"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "left undisturbed for 2 h at 30 °C"
+   },
+   "product": {
+    "shape": "rod",
+    "rod_length_nm": {
+     "value": 36.1,
+     "sd": 0.6,
+     "evidence": "AuNRs have a mean length of 36.1 ± 0.6 nm"
+    },
+    "rod_width_nm": {
+     "value": 10.7,
+     "sd": 0.4,
+     "evidence": "AuNRs have a mean diameter of 10.7 ± 0.4 nm"
+    },
+    "spr_nm": {
+     "value": 694,
+     "evidence": "longitudinal absorption band was located at 694 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Multiple syntheses for AuNS and AuNR were performed with different sizes and conditions. The ligand exchange step is considered a post-synthesis modification. The sizes reported in TEM and SAXS are consistent. The paper does not report drug loading.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

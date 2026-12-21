@@ -1,0 +1,126 @@
+{
+ "doi": "10.3390/pharmaceutics13070942",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "used the Turkevich method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "prepared an acid solution of chitosan (CH, 2% w/w in acetic acid 0.4 M) by dissolving CH (medium molecular weight, 300,000 g/mol, with 75–85% of deacetylation) in 2 mM hydrochloroauric acid solution (HAuCl4)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "chitosan",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 2,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "prepared an acid solution of chitosan (CH, 2% w/w in acetic acid 0.4 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "homogenized the solution on a magnetic plate at room temperature for 15 min at 80–90 rpm"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "homogenized the solution on a magnetic plate at room temperature for 15 min at 80–90 rpm"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 7.78,
+     "sd": null,
+     "evidence": "corroborated the size and shape of the CH-AuNPs by transmission electron microscopy (TEM), and the average size was 7.78 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 3.75,
+     "evidence": "CH-AuNPs showed an average size of 3–10 nm, with a mean value of 3.75 nm"
+    },
+    "zeta_mV": {
+     "value": 36.7,
+     "evidence": "CH-AuNPs exhibited a positive ZP of +36.7 mV"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "SC-AuNPs and CH-AuNPs showed a typical surface plasmon resonance of around 520 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "used the Turkevich method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mM HAuCl4 solution was mixed with sodium citrate and placed in a water bath for 15 min at 100 °C ± 2 °C, to a ratio of 1:1 (HAuCl4/sodium citrate) volume/volume"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "sodium citrate was dissolved in distilled water to obtain a 1% solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "placed in a water bath for 15 min at 100 °C ± 2 °C"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "placed in a water bath for 15 min at 100 °C ± 2 °C"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 3.5,
+     "evidence": "SC-AuNPs revealed a size of 3–10 nm, with a mean value of 3.5 nm"
+    },
+    "zeta_mV": {
+     "value": -10,
+     "evidence": "SC-AuNPs revealed a zeta potential (ZP) of −10 mV"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "SC-AuNPs and CH-AuNPs showed a typical surface plasmon resonance of around 520 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes two syntheses: CH-AuNPs (using chitosan and HAuCl4) and SC-AuNPs (using sodium citrate and HAuCl4). Both are synthesized using the Turkevich method. The sizes are reported via DLS and TEM. The zeta potential and SPR are also reported. No drug loading is described.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

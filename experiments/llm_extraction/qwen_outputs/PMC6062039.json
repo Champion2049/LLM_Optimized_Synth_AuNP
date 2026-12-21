@@ -1,0 +1,73 @@
+{
+ "doi": "10.1038/lsa.2017.80",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed-mediated growth method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 ml of 25 mM HAuCl4 was injected as a precursor."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 150,
+     "concentration_mM": 2.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A solution of 2.2 mM sodium citrate in 150 ml of filtered distilled water in a 250 ml glass bottle was heated in a mantle for 15 min with vigorous stirring."
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 2,
+     "concentration_mM": 60,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "55 ml of the sample was extracted and diluted with 53 ml of distilled water and 2 ml of 60 mM sodium citrate."
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "the temperature was maintained at 90 °C."
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "the reaction was allowed to proceed for another 30 min. This precursor injection and reaction process was repeated twice more."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 80,
+     "sd": null,
+     "evidence": "the deposited AuNPs had an average diameter of 80 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 551,
+     "evidence": "The prepared spherical AuNPs had an optical absorption peak at 551 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper reports additional size measurements (e.g., height ~50 nm, diameter ~258 nm) but these are not associated with the synthesis recipe and are likely from characterization of the deposited particles. The optical absorption peak at 551 nm is included as SPR.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

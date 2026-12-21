@@ -1,0 +1,30 @@
+{
+  "doi": "10.3390/ma17061267",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich", "route_reason": "citrate reduction of HAuCl4 made from e-waste gold, microwave reactor", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4 (from e-waste gold)", "volume_mL": 5, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 mL of the prepared 1 mM HAuCl4 solution was reacted with 0.5 mL of 38.8 mM sodium citrate"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 0.5, "concentration_mM": 38.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 mL of the prepared 1 mM HAuCl4 solution was reacted with 0.5 mL of 38.8 mM sodium citrate"}
+      ],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": "sphere",
+        "tem_diameter_nm": {"value": 20.8, "sd": 5.1, "evidence": "unsupported Aue-w NPs (Figure 3a) predominantly exhibit a spherical morphology with an average particle size of 20.8 ± 5.1 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 525, "evidence": "at 525 nm for those derived from electronic waste (Aue-w NPs)"}},
+      "post_synthesis_modification": "supported on Vulcan XC-72 carbon (~20 wt%)"
+    },
+    {
+      "id": "S2", "source": "described", "route": "Turkevich", "route_reason": "same procedure as S1 using commercial HAuCl4", "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": "sphere",
+        "tem_diameter_nm": {"value": 18.5, "sd": 2.7, "evidence": "the unsupported Aucom NPs appear spherical (Figure 3b), with a slightly smaller average particle size of 18.5 ± 2.7 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 526, "evidence": "a resonance peak at 526 nm for commercially synthesized gold nanoparticles (Aucom NPs)"}},
+      "post_synthesis_modification": "supported on Vulcan XC-72 carbon"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Citrate reaction run 'under conditions identical to those used for HAuCl4 synthesis' (microwave ramp to 160 C for 10 min plus 2 min hold); temperature and time left null because the evidence for the citrate step itself is indirect. S2 quantities not restated ('same synthesis conditions')."
+}

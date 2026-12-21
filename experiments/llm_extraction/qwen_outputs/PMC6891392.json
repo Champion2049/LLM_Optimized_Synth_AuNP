@@ -1,0 +1,70 @@
+{
+ "doi": "10.3390/molecules24224145",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "warfarin used as reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4*4H2O",
+     "volume_mL": 50,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "different amounts of warfarin 1% solution (500–1500 μL) were added to 50 mL of 0.1 mM HAuCl4 at boiling"
+    },
+    {
+     "role": "reducer",
+     "name": "warfarin",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "different amounts of warfarin 1% solution (500–1500 μL) were added to 50 mL of 0.1 mM HAuCl4 at boiling"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "at boiling"
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "the solution was further boiled for 5 min"
+   },
+   "pH": {
+    "value": 8,
+    "evidence": "the protocol resulted in the formation of purple-red colloidal solutions with pH 8"
+   },
+   "product": {
+    "shape": "polygonal",
+    "tem_diameter_nm": {
+     "value": 54,
+     "sd": 10,
+     "evidence": "the obtained AuNPs had a polygonal shape, mean size of 54 ± 10 nm measured with transmission electron microscopy (TEM)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -37.7,
+     "evidence": "the measured zeta potential of the AuNPs was −37.7 ± 4.1 mV"
+    },
+    "spr_nm": {
+     "value": 540,
+     "evidence": "at saturation, narrow peaks were obtained with absorption maxima at 540 nm"
+    }
+   },
+   "post_synthesis_modification": "warfarin-capping"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis uses warfarin as a reducing agent. The shape is described as polygonal, with a mean size of 54 ± 10 nm. The zeta potential is reported as -37.7 ± 4.1 mV. The SPR is at 540 nm. The pH of the colloidal solution is 8. The temperature is boiling, and the time is 5 minutes.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

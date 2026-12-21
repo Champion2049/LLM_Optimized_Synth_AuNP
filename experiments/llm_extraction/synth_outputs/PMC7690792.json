@@ -1,0 +1,75 @@
+{
+ "doi": "10.3390/nano10112112",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "citrate/BSPP/H2O2 slow HAuCl4 addition for nanostars",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 50,
+     "concentration_mM": 6.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 mL of a 6.8 × 10−3 M aqueous sodium citrate solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "BSPP",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 2,
+     "evidence": "2 mg bis(psulfonatophenyl) phenylphosphine dihydrate dipotassium (BSPP"
+    },
+    {
+     "role": "other",
+     "name": "H2O2",
+     "volume_mL": 0.1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 μL H2O2 (30% v/v"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.1,
+     "concentration_mM": 75,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 μL of 0.075 M HAuCl4 (Acros Organics) was added slowly"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "star",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 66.3,
+     "evidence": "average diameter of 66.3 ± 7.8 nm for the synthesized nanostars"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 670,
+     "evidence": "plasmon absorption band around 670 nm and 679 nm"
+    }
+   },
+   "post_synthesis_modification": "disulfide-PEG-maleimide functionalization"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "HAuCl4 added at 12.5 uL/min at room temperature (no numeric temperature). 679 nm SPR is for the functionalized nanostars."
+}

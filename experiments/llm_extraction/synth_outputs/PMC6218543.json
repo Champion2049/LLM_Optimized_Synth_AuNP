@@ -1,0 +1,33 @@
+{
+  "doi": "10.1038/s41598-018-34670-7",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate added to boiling HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 4, "concentration_mM": 19.4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "4 mL sodium citrate solution (19.4 mM) was added rapidly into a boiling 40 mL HAuCl4 solution (0.5 mM)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 40, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "4 mL sodium citrate solution (19.4 mM) was added rapidly into a boiling 40 mL HAuCl4 solution (0.5 mM)"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "added rapidly into a boiling 40 mL HAuCl4 solution (0.5 mM) with vigorous stirring"},
+      "time_min": {"value": 30, "evidence": "The reaction maintained 30 min until the color of the solution gradually turned to deep red."},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 13, "sd": null, "evidence": "AuNPs with an average diameter of 13 nm were prepared by citrate reduction method45,46"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 21.9, "evidence": "the hydrodynamic diameter of AuNP-MPs was 38.3 nm, which of AuNPs was 21.9 nm"},
+        "zeta_mV": null,
+        "spr_nm": {"value": 520, "evidence": "was red-shifted from 520 nm to 523 nm"}
+      },
+      "post_synthesis_modification": "thiolated hairpin DNA and PEG-SH functionalization (AuNP-MPs), then Dox loading (Dox-AuNP-MPs)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Dox incubation with AuNP-MPs described (20 uM) but no loading content/efficiency number given. AuNP-MP hydrodynamic size 38.3 nm belongs to the functionalized probe, omitted."
+}

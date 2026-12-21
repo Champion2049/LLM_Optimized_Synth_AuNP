@@ -1,0 +1,67 @@
+{
+ "doi": "10.3390/nano13010078",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "sodium citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 43.6,
+     "concentration_mM": 17.3,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.095 mL of 17.3 mM HAuCl4 was added to 43.6 mL of Milli-Q water"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate dehydrate",
+     "volume_mL": 0.3,
+     "concentration_mM": 245,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "300 μL of 245 mM of trisodium citrate dehydrate was added rapidly"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "brought to boil with vigorous stirring on a magnetic stirrer hotplate"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "stirring was continued for additional 20 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 17.3,
+     "sd": 1.4,
+     "evidence": "TEM micrographs, which revealed an average particle diameter of 17.3 ± 1.4 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 23,
+     "evidence": "DH of the AuNPs increases progressively, starting from the average particle diameter of the naked particles of 23 ± 5 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "characteristic surface plasmon resonance (SPR) band of prepared AuNPs exhibited a maximum absorption at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "citrate coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The DLS-reported hydrodynamic diameter (23 nm) is larger than the TEM-measured diameter (17.3 nm), as expected due to hydration shell. The paper describes multiple functionalization steps with DNA and nanobodies, but these are not considered drug loading in the context of this schema.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

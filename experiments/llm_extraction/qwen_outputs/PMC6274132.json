@@ -1,0 +1,62 @@
+{
+ "doi": "10.3390/molecules21101377",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "Chloroauric acid reduced with sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "Chloroauric Acid",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of 0.01 g/100 mL chloroauric acid solution"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 4,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 mL of 1 g/100 mL trisodium citrate solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "The resulting solution was heated for 10 min"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "The resulting solution was heated for 10 min"
+   },
+   "pH": {
+    "value": 7.0,
+    "evidence": "0.01 g/100 mL chloroauric acid solution (about pH 7.0)"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": null,
+     "evidence": "the average particle size of the GNPs synthesized in this research is 15~20 nm"
+    },
+    "spr_nm": {
+     "value": 521,
+     "evidence": "a strong absorption peak noted at 521 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of GNPs is described in section 3.3. The UV-Vis and TEM characterization is mentioned. The particle size is reported as 15~20 nm based on TEM and SPR. The pH of the chloroauric acid solution is stated as approximately 7.0.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,223 @@
+{
+ "doi": "10.1186/s13046-021-02105-3",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated template-assisted protocol",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 250,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.2 mL of 25 M HAuCl4 was added to 10 mL of 0.1 M CTAB"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.6 mL of 10 mM ice-cold NaBH4 was injected into a 10 mL aqueous solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 10,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL aqueous solution containing 0.1 M CTAB"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.04,
+     "concentration_mM": 16000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "40 μL of AgNO3 (16 mM) and 90 μL of ascorbic acid (80 mM) were added to the solution"
+    },
+    {
+     "role": "reducer",
+     "name": "L-ascorbic acid",
+     "volume_mL": 0.09,
+     "concentration_mM": 80000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "40 μL of AgNO3 (16 mM) and 90 μL of ascorbic acid (80 mM) were added to the solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 37,
+    "evidence": "The mixture was allowed to stand at 37 °C for 12 h to promote GNRs growth"
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "The mixture was allowed to stand at 37 °C for 12 h to promote GNRs growth"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": null,
+     "evidence": "TEM images indicated that the formed Au NRs have a nice rod shape with an average length of ∼50 nm and an average width of ∼20 nm"
+    },
+    "rod_length_nm": {
+     "value": 50,
+     "sd": null,
+     "evidence": "TEM images indicated that the formed Au NRs have a nice rod shape with an average length of ∼50 nm and an average width of ∼20 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 808,
+     "evidence": "GNRs with long-wavelength LSPR peaks at 808 nm were synthesized"
+    }
+   },
+   "post_synthesis_modification": "CTAB"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "conjugation with thiolated PAMAM dendrimers",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "PAMAM-G3-SH",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 20,
+     "amount_mmol": null,
+     "mass_mg": 20,
+     "evidence": "The aqueous solution of G3-SH (20 mg in 1 mL of water) and Au NSs (10 mL) were mixed"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 1440,
+    "evidence": "and then stirred at room temperature for another 24 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 74,
+     "sd": null,
+     "evidence": "Au NR@PAMAM and Au NR@PAMAM-GX1 have a narrower size distribution with hydrodynamic diameter (Dh) of 74 nm and 102 nm, respectively"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 74,
+     "evidence": "Au NR@PAMAM and Au NR@PAMAM-GX1 have a narrower size distribution with hydrodynamic diameter (Dh) of 74 nm and 102 nm, respectively"
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 720,
+     "evidence": "The formed Au NR@PAMAM-GX1 has a clear surface plasmon resonance (SPR) peak at 720 nm"
+    }
+   },
+   "post_synthesis_modification": "PAMAM-SH"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "conjugation with GX1 peptide",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "EDC",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 1.6,
+     "mass_mg": null,
+     "evidence": "1.6 M equivalents of EDC and NHS were added to 1 mL of GX1 (20 mg/mL, DMSO) solution"
+    },
+    {
+     "role": "other",
+     "name": "NHS",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 1.6,
+     "mass_mg": null,
+     "evidence": "1.6 M equivalents of EDC and NHS were added to 1 mL of GX1 (20 mg/mL, DMSO) solution"
+    },
+    {
+     "role": "other",
+     "name": "GX1",
+     "volume_mL": 1,
+     "concentration_mM": 20000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 20,
+     "evidence": "1.6 M equivalents of EDC and NHS were added to 1 mL of GX1 (20 mg/mL, DMSO) solution"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 1440,
+    "evidence": "Then, the above solution was added to the Au NR@PAMAM dispersion under continuous stirring overnight"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 102,
+     "sd": null,
+     "evidence": "Au NR@PAMAM and Au NR@PAMAM-GX1 have a narrower size distribution with hydrodynamic diameter (Dh) of 74 nm and 102 nm, respectively"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 102,
+     "evidence": "Au NR@PAMAM and Au NR@PAMAM-GX1 have a narrower size distribution with hydrodynamic diameter (Dh) of 74 nm and 102 nm, respectively"
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 720,
+     "evidence": "The formed Au NR@PAMAM-GX1 has a clear surface plasmon resonance (SPR) peak at 720 nm"
+    }
+   },
+   "post_synthesis_modification": "GX1"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "FAM172A",
+   "carrier_synthesis_id": "S3",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 102,
+   "surface_chemistry": "Au NR@PAMAM-GX1",
+   "evidence": "To obtain Au NR@PAMAM-GX1/ FAM172A complexes, 50 μL of Au NR@PAMAM-GX1 solution and 50 μL of FAM172A at 4 different concentrations of N/P"
+  }
+ ],
+ "notes": "The PAMAM-G3-SH was synthesized separately and used as a stabilizer for Au NRs. The Au NR@PAMAM-GX1 was further modified with FAM172A for gene delivery. The SPR peak of Au NR@PAMAM-GX1 is at 720 nm, indicating potential for photothermal therapy.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

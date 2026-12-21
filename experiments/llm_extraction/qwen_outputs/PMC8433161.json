@@ -1,0 +1,140 @@
+{
+ "doi": "10.1038/s41378-020-0168-9",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed-mediated growth method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 0.25,
+     "evidence": "100 ml boiling 0.25 mM HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate tribasic dihydrate",
+     "volume_mL": 1,
+     "concentration_pct_wv": 3,
+     "evidence": "1 ml 3% (w/v) sodium citrate"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate tribasic dihydrate",
+     "evidence": "citrate-stabilized 30 and 100 nm GNP spheres"
+    },
+    {
+     "role": "reducer",
+     "name": "hydroquinone",
+     "evidence": "addition of hydroquinone for the reduction of ionic gold"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "boiling 0.25 mM HAuCl4"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "incubated at 4 °C for 2 h"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 28.6,
+     "sd": 0.8,
+     "evidence": "Analysis from TEM images revealed the GNP size to be 28.6 ± 0.8 nm"
+    },
+    "spr_nm": {
+     "value": 534,
+     "evidence": "The peak extinction (shown in Fig. 1d as absorbance) wavelengths are 534 nm, 565 nm and 810 nm for 30 nm spheres, 100 nm spheres and 150 nm shells, respectively."
+    }
+   }
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed-mediated growth method",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 0.25,
+     "evidence": "100 ml boiling 0.25 mM HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate tribasic dihydrate",
+     "volume_mL": 1,
+     "concentration_pct_wv": 3,
+     "evidence": "1 ml 3% (w/v) sodium citrate"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate tribasic dihydrate",
+     "evidence": "citrate-stabilized 30 and 100 nm GNP spheres"
+    },
+    {
+     "role": "reducer",
+     "name": "hydroquinone",
+     "evidence": "addition of hydroquinone for the reduction of ionic gold"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "boiling 0.25 mM HAuCl4"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "incubated at 4 °C for 2 h"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 98.2,
+     "sd": 2.4,
+     "evidence": "Analysis from TEM images revealed the GNP size to be 98.2 ± 2.4 nm"
+    },
+    "spr_nm": {
+     "value": 565,
+     "evidence": "The peak extinction (shown in Fig. 1d as absorbance) wavelengths are 534 nm, 565 nm and 810 nm for 30 nm spheres, 100 nm spheres and 150 nm shells, respectively."
+    }
+   }
+  },
+  {
+   "id": "S3",
+   "source": "commercial",
+   "route": null,
+   "route_reason": null,
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "other",
+     "name": "carboxyl gold nanoshells",
+     "evidence": "Carboxyl gold nanoshells (150 nm) with a silica core were purchased from nanoComposix (San Diego, CA)."
+    }
+   ],
+   "product": {
+    "shape": "shell",
+    "tem_diameter_nm": {
+     "value": 146,
+     "sd": 4.7,
+     "evidence": "The size of nanoshells purchased from nanoComposix is 146 ± 4.7 nm"
+    },
+    "spr_nm": {
+     "value": 810,
+     "evidence": "The peak extinction (shown in Fig. 1d as absorbance) wavelengths are 534 nm, 565 nm and 810 nm for 30 nm spheres, 100 nm spheres and 150 nm shells, respectively."
+    }
+   }
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The 150 nm nanoshells are commercial and not synthesized in the paper. The 30 and 100 nm spheres are synthesized using a seed-mediated growth method with 15 nm seeds, but the seed synthesis is not described in detail.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

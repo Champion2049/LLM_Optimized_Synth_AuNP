@@ -1,0 +1,306 @@
+{
+ "doi": "10.1021/acsomega.2c01306",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth using CTAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.25,
+     "concentration_mM": 10.0,
+     "evidence": "250 μL of (0.01 M) HAuCl4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 7.5,
+     "concentration_mM": 100.0,
+     "evidence": "7.5 mL of CTAB (0.1 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10.0,
+     "evidence": "0.6 mL of ice-cold NaBH4 (0.01 M) solution"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5.0,
+     "concentration_mM": 10.0,
+     "evidence": "5 mL of HAuCl4 (0.01 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 100.0,
+     "concentration_mM": 100.0,
+     "evidence": "100 mL of CTAB (0.1 M)"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.8,
+     "concentration_mM": 10.0,
+     "evidence": "0.8 mL of AgNO3 (0.01 M)"
+    },
+    {
+     "role": "pH",
+     "name": "H2SO4",
+     "volume_mL": 2.0,
+     "concentration_mM": 500.0,
+     "evidence": "2 mL of H2SO4 (0.5 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.8,
+     "concentration_mM": 100.0,
+     "evidence": "800 μL of ascorbic acid (0.1 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "reaction was carried on for 15 h at 30 °C"
+   },
+   "time_min": {
+    "value": 900,
+    "evidence": "reaction was carried on for 15 h"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 55.0,
+     "evidence": "mean length and width of GNRs was shown to be 14 and 55 nm"
+    },
+    "rod_length_nm": {
+     "value": 14.0,
+     "evidence": "mean length and width of GNRs was shown to be 14 and 55 nm"
+    },
+    "spr_nm": {
+     "value": 758.0,
+     "evidence": "GNRs showed the longitudinal LSPR maximum at 758 nm"
+    }
+   },
+   "post_synthesis_modification": "mesoporous silica coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "mesoporous silica coating",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 20.0,
+     "evidence": "20 mL of synthesized GNRs"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": 0.1,
+     "concentration_mM": 100.0,
+     "evidence": "100 μL of NaOH (0.1 M) solution"
+    },
+    {
+     "role": "solvent",
+     "name": "TEOS",
+     "volume_mL": 0.06,
+     "concentration_pct_wv": 20.0,
+     "evidence": "30 μL of 20% TEOS (in methanol)"
+    },
+    {
+     "role": "solvent",
+     "name": "APTES",
+     "volume_mL": 0.03,
+     "concentration_pct_wv": 20.0,
+     "evidence": "30 μL of 20% APTES"
+    }
+   ],
+   "temperature_C": {
+    "value": 28,
+    "evidence": "permitted to react for 24 h at ∼28 °C"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "permitted to react for 24 h"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 88.0,
+     "evidence": "overall length and width was increased to 57 and 88 nm"
+    },
+    "rod_length_nm": {
+     "value": 57.0,
+     "evidence": "overall length and width was increased to 57 and 88 nm"
+    },
+    "spr_nm": {
+     "value": 768.0,
+     "evidence": "red-shifted to 768 nm after mSiO2 coating"
+    }
+   },
+   "post_synthesis_modification": "ICG loading"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "GO reduction to rGO",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "GO",
+     "volume_mL": 5.0,
+     "concentration_mg_mL": 0.05,
+     "evidence": "5 mL of NGO solution (0.05 mg/mL)"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": 0.01,
+     "evidence": "10 μL of NaOH"
+    },
+    {
+     "role": "reducer",
+     "name": "hydrazine",
+     "volume_mL": 0.05,
+     "concentration_pct_wv": 35.0,
+     "evidence": "50 μL of hydrazine (35%)"
+    }
+   ],
+   "temperature_C": {
+    "value": 80,
+    "evidence": "heated for 2–5 min at 80 °C"
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "heated for 2–5 min at 80 °C"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 60.0,
+     "evidence": "overall size of the nanocomposite also remained same after the modification of PEG and DOX (width ∼60 nm and length ∼90 nm)"
+    },
+    "rod_length_nm": {
+     "value": 90.0,
+     "evidence": "overall size of the nanocomposite also remained same after the modification of PEG and DOX (width ∼60 nm and length ∼90 nm)"
+    },
+    "spr_nm": {
+     "value": 780.0,
+     "evidence": "LSPR peak of GNRs-MS was again red-shifted to 780 nm"
+    }
+   },
+   "post_synthesis_modification": "rGO coating"
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "PEGylation",
+   "uses_seed_from": "S3",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "EDC",
+     "mass_mg": 4.0,
+     "evidence": "Four mg of EDC"
+    },
+    {
+     "role": "stabilizer",
+     "name": "6-arm PEG amine",
+     "mass_mg": 25.0,
+     "evidence": "Twenty-five mg of 6-arm PEG amine"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "stirred for 5 min"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "reaction was continued for 2 h"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 60.0,
+     "evidence": "overall size of the nanocomposite also remained same after the modification of PEG and DOX (width ∼60 nm and length ∼90 nm)"
+    },
+    "rod_length_nm": {
+     "value": 90.0,
+     "evidence": "overall size of the nanocomposite also remained same after the modification of PEG and DOX (width ∼60 nm and length ∼90 nm)"
+    },
+    "spr_nm": {
+     "value": 780.0,
+     "evidence": "LSPR peak of GNRs-MS was again red-shifted to 780 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S5",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "DOX loading",
+   "uses_seed_from": "S4",
+   "reagents": [
+    {
+     "role": "drug",
+     "name": "DOX",
+     "volume_mL": 0.05,
+     "concentration_mg_mL": 1.0,
+     "evidence": "50 μL of DOX (1 mg/mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "overnight at room temperature"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "continued overnight at room temperature"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 60.0,
+     "evidence": "overall size of the nanocomposite also remained same after the modification of PEG and DOX (width ∼60 nm and length ∼90 nm)"
+    },
+    "rod_length_nm": {
+     "value": 90.0,
+     "evidence": "overall size of the nanocomposite also remained same after the modification of PEG and DOX (width ∼60 nm and length ∼90 nm)"
+    },
+    "spr_nm": {
+     "value": 780.0,
+     "evidence": "LSPR peak of GNRs-MS was again red-shifted to 780 nm"
+    }
+   },
+   "post_synthesis_modification": "DOX loading"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "DOX",
+   "carrier_synthesis_id": "S5",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 31.89,
+   "particle_size_nm": 90,
+   "surface_chemistry": "PEG amine",
+   "evidence": "loading capacity = 31.89%"
+  }
+ ],
+ "notes": "Multiple syntheses are described in the paper, including seed-mediated growth of GNRs, mesoporous silica coating, ICG loading, rGO coating, PEGylation, and DOX loading. Each step is treated as a separate synthesis. The final product is a hybrid material with multiple modifications.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

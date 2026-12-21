@@ -1,0 +1,182 @@
+{
+ "doi": "10.1371/journal.pone.0272396",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate-mediated synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2.7,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "heating 1mM HAucl4 (3μl of 1 Molar stock) solution in 2.7 ml of double-distilled water"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 0.3,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "addition of 300 μl trisodium citrate solution (0.01 g/ml stock)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heating ... at 100°C on a hot plate"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "stirring up to 400 rpm for 30 min"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15.6,
+     "sd": null,
+     "evidence": "transmission electron microscopy (15.6 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 46.3,
+     "evidence": "dynamic light scattering (46.3 nm)"
+    },
+    "zeta_mV": {
+     "value": -14.5,
+     "evidence": "zeta potential (-14.5 mV)"
+    },
+    "spr_nm": {
+     "value": 521,
+     "evidence": "UV-visible spectroscopy (λMax -521 nm)"
+    }
+   },
+   "post_synthesis_modification": "survivin antibodies immobilization"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "functionalization of CtGNPs with survivin antibodies",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "survivin antibodies",
+     "volume_mL": 0.01,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 0.01,
+     "evidence": "mixing 10μg/ml (10 μl of 1 mg/ml stock -PBS pH 7.4) survivin antibodies"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "at room temperature"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "2 h at pH 7.6"
+   },
+   "pH": {
+    "value": 7.6,
+    "evidence": "at pH 7.6 which is more than the isoelectric point of survivin antibodies"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 17,
+     "sd": null,
+     "evidence": "TEM was used to measure the inorganic core (which was found to be ~17 nm) of SvGNPs"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 49.53,
+     "evidence": "hydrodynamic diameter (inorganic core with immobilized survivin antibodies and two layers of solvent) of SvGNPs was found to be 49.53 nm"
+    },
+    "zeta_mV": {
+     "value": -12.1,
+     "evidence": "SvGNPs showed −12.1 mV zeta potential"
+    },
+    "spr_nm": {
+     "value": 524,
+     "evidence": "functionalized nanoparticles (SvGNPs) at 524 nm"
+    }
+   },
+   "post_synthesis_modification": "abiraterone bioconjugation"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "abiraterone bioconjugation to SvGNPs",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "drug",
+     "name": "abiraterone",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "abira was bioconjugated with survivin antibodies immobilized citrate mediated synthesized gold nanoparticles"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 28,
+     "sd": null,
+     "evidence": "estimated average sizes of AbSvGNPs were obtained to be ~28 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 88,
+     "evidence": "hydrodynamic diameter of AbSvGNPs was found to be 88 nm"
+    },
+    "zeta_mV": {
+     "value": -18.93,
+     "evidence": "AbSvGNPs emulsion was found to be highly stable with a zeta potential of -18.93 mV"
+    },
+    "spr_nm": {
+     "value": 530,
+     "evidence": "bioconjugation of abira drug shifted λmax for AbSvGNPs from 524nm to 530 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "abiraterone",
+   "carrier_synthesis_id": "S3",
+   "metric": "loading_efficiency_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 88,
+   "surface_chemistry": "survivin antibodies immobilized on citrate-mediated gold nanoparticles",
+   "evidence": "The change in the absorption intensity of supernatant before and after the completion of the coupling reaction of abira with SvGNPs at 255 nm (λ255 nm) wavelength were used to calculate the percentage loading of abira."
+  }
+ ],
+ "notes": "The drug loading efficiency was calculated using a standard graph at 255 nm, but the exact value is not provided in the text. The particle size of AbSvGNPs is reported as 88 nm by DLS. The surface chemistry involves survivin antibodies immobilized on citrate-mediated gold nanoparticles.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

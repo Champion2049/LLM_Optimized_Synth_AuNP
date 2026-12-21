@@ -1,0 +1,126 @@
+{
+ "doi": "10.1002/psc.70117",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "uses Os-C(W5) as a reducing and capping agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl3 •2H2O",
+     "volume_mL": 0.035,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "35 μL of 1 mM HAuCl3 •2H2O was added to the Os‐C(W5) solution to achieve a final concentration of 150 μM."
+    },
+    {
+     "role": "reducer",
+     "name": "Os-C(W5)",
+     "volume_mL": 0.105,
+     "concentration_mM": 500,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "210 μL ddH2O was added to 105 μL of 500 μM Os‐C(W5)."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": null
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "The tube was wrapped in aluminum foil and placed on a Pelco R2 rotary mixer (Pelco; Fresno, California, USA) at a speed of 50 rpm overnight."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "quasi-spherical",
+    "tem_diameter_nm": {
+     "value": 14.22,
+     "sd": 0.32,
+     "evidence": "GNP@Os‐C(W5) exhibited an average particle diameter of 14.22 ± 0.32 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 535,
+     "evidence": "The SPR maximum at 535 nm was 0.18 ± 0.02"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "uses L-tyrosine as a reducing and capping agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl3·2H2O",
+     "volume_mL": 0.025,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "25 μL of 100 mM HAuCl3·2H2O was added."
+    },
+    {
+     "role": "reducer",
+     "name": "L-tyrosine",
+     "volume_mL": 0.475,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "To 10 mM L‐tyrosine in 475 μL ddH2O"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": null
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "The tube was wrapped in aluminum foil and placed on a Pelco R2 rotary mixer (Pelco, California, USA) at a speed of 50 rpm overnight."
+   },
+   "pH": {
+    "value": 11,
+    "evidence": "adjusting the pH to 11 using sodium hydroxide"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 16.2,
+     "sd": 0.32,
+     "evidence": "GNP@Tyr (16.20 ± 0.32 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 535,
+     "evidence": "used to calculate the GNP concentration using the Lambert–Beer law as described above for GNPs of 14 nm."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes two syntheses: GNP@Os-C(W5) and GNP@Tyr. The GNP@Os-C(W5) synthesis uses Os-C(W5) as a reducing and capping agent, while GNP@Tyr uses L-tyrosine. The particle sizes were measured by TEM. The SPR peak for GNP@Os-C(W5) is at 535 nm. The coupling efficiency of Os-C(W5) to GNP is 76.59%. The paper also mentions that (W5)Os-C alone cannot produce stable GNPs.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

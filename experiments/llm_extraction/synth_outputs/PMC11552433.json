@@ -1,0 +1,101 @@
+{
+  "doi": "10.3762/bjnano.15.106",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "cited",
+      "route": "Other",
+      "route_reason": "CTAB-capped gold nanospheres, recipe not given in the excerpt (modified protocols cited)",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": {"value": 30.9, "evidence": "The CTAB-capped AgNS, AuNS, AuNR1, and AuNR2 showed positive zeta potential values of 30.2 ± 4.3, 30.9 ± 9.6, 36.2 ± 9.6, and 31.9 ± 9.1 mV, respectively"},
+        "spr_nm": {"value": 525, "evidence": "plasmon bands at 410 nm (AgNS) and 525 nm (AuNS)"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/NaBH4 gold seed solution for nanorods",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 0.2, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "200 µL of HAuCl4·3H2O (25 mM) with 2 mL of 0.1 M CTAB at 80 °C"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 2, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "200 µL of HAuCl4·3H2O (25 mM) with 2 mL of 0.1 M CTAB at 80 °C"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.8, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "800 µL freshly prepared ice-cold NaBH4 (10 mM)"}
+      ],
+      "temperature_C": {"value": 80, "evidence": "200 µL of HAuCl4·3H2O (25 mM) with 2 mL of 0.1 M CTAB at 80 °C"},
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB growth solution with AgNO3, HCl, ascorbic acid and seed (AuNR1, shorter rods)",
+      "uses_seed_from": "S2",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "The Growth solution of 5 mL of CTAB (100 mM) was placed on a hot plate (80 °C)"},
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 0.5, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "500 μL of HAuCl4·3H2O (10 mM)"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.05, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "50 μL/120 μL (for shorter and longer nanorods, respectively) AgNO3 (10 mM)"},
+        {"role": "pH", "name": "HCl", "volume_mL": 0.2, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "200 μL of HCl (1 M)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.08, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "80 μL of AA (100 mM)"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.05, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "50 μL of freshly prepared seed solution was added to the growth solution"}
+      ],
+      "temperature_C": {"value": 80, "evidence": "The Growth solution of 5 mL of CTAB (100 mM) was placed on a hot plate (80 °C)"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 20.8, "sd": 9.5, "evidence": "The CTAB molecules on the shorter gold nanorods (20.8 ± 9.5 nm) are densely packed"},
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": {"value": 36.2, "evidence": "The CTAB-capped AgNS, AuNS, AuNR1, and AuNR2 showed positive zeta potential values of 30.2 ± 4.3, 30.9 ± 9.6, 36.2 ± 9.6, and 31.9 ± 9.1 mV, respectively"},
+        "spr_nm": {"value": 630, "evidence": "longitudinal plasmon bands at 630 nm (AuNR1) and 770 nm (AuNR2)"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S4",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB growth solution with 120 uL AgNO3 (AuNR2, longer rods)",
+      "uses_seed_from": "S2",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "The Growth solution of 5 mL of CTAB (100 mM) was placed on a hot plate (80 °C)"},
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 0.5, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "500 μL of HAuCl4·3H2O (10 mM)"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.12, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "50 μL/120 μL (for shorter and longer nanorods, respectively) AgNO3 (10 mM)"},
+        {"role": "pH", "name": "HCl", "volume_mL": 0.2, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "200 μL of HCl (1 M)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.08, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "80 μL of AA (100 mM)"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.05, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "50 μL of freshly prepared seed solution was added to the growth solution"}
+      ],
+      "temperature_C": {"value": 80, "evidence": "The Growth solution of 5 mL of CTAB (100 mM) was placed on a hot plate (80 °C)"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 36.5, "sd": 7.3, "evidence": "compared to longer nanorods (36.5 ± 7.3 nm)"},
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": {"value": 31.9, "evidence": "The CTAB-capped AgNS, AuNS, AuNR1, and AuNR2 showed positive zeta potential values of 30.2 ± 4.3, 30.9 ± 9.6, 36.2 ± 9.6, and 31.9 ± 9.1 mV, respectively"},
+        "spr_nm": {"value": 770, "evidence": "longitudinal plasmon bands at 630 nm (AuNR1) and 770 nm (AuNR2)"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Silver nanospheres ignored. The 20.8 and 36.5 nm values are given as 'shorter/longer nanorods' sizes without saying length or width; recorded as rod length. DLS reported as radius (29.60 nm for AuNS), not recorded. AuNR1 = 50 uL AgNO3 (shorter), AuNR2 = 120 uL (longer); mapping inferred from the sentence order."
+}

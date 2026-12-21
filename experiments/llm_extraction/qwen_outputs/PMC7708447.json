@@ -1,0 +1,153 @@
+{
+ "doi": "10.1038/s41467-020-19755-0",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "reverse micelle method using diblock copolymer in toluene",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H20",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 15.7,
+     "evidence": "15.7 mg of HAuCl4·3H20 was loaded in the solution"
+    },
+    {
+     "role": "solvent",
+     "name": "toluene",
+     "volume_mL": 15,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "29.2 mg of diblock copolymer P18226-S2VP was added into 15 mL of toluene"
+    },
+    {
+     "role": "stabilizer",
+     "name": "P18226-S2VP",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 29.2,
+     "evidence": "29.2 mg of diblock copolymer P18226-S2VP was added into 15 mL of toluene"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": null
+   },
+   "time_min": {
+    "value": 4320,
+    "evidence": "72 h achieving homogeneously dispersed reverse micelle"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10.4,
+     "sd": 1.4,
+     "evidence": "The size distribution of the AuNPs before the gold growth process (blue columns) is peaked at approximately 10.4 nm with a full width at half maximum (FWHM) of 1.4 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "CTAB-mediated gold growth"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "gold growth on pre-synthesized AuNPs using CTAB, HAuCl4, AgNO3, and ascorbic acid",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": 42,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL gold growth solution (CTAB 190 mM, HAuCl4·3H2O 42 mM, AgNO3 8 mM, ascorbic acid 100 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL gold growth solution (CTAB 190 mM, HAuCl4·3H2O 42 mM, AgNO3 8 mM, ascorbic acid 100 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": 190,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL gold growth solution (CTAB 190 mM, HAuCl4·3H2O 42 mM, AgNO3 8 mM, ascorbic acid 100 mM)"
+    },
+    {
+     "role": "other",
+     "name": "AgNO3",
+     "volume_mL": null,
+     "concentration_mM": 8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL gold growth solution (CTAB 190 mM, HAuCl4·3H2O 42 mM, AgNO3 8 mM, ascorbic acid 100 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 48,
+     "sd": 6,
+     "evidence": "that after nanoparticle growth (red columns) has a mean of ~48 nm and a FWHM of 6 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 650,
+     "evidence": "plasmonic resonance (green continuous line) occurring at approximately 650 nm"
+    }
+   },
+   "post_synthesis_modification": "antibody and aptamer functionalization"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes a fabrication process involving a gold growth step on pre-synthesized AuNPs. The first synthesis (S1) involves reverse micelle formation using a diblock copolymer and HAuCl4 in toluene. The second synthesis (S2) is a seed-mediated growth process using CTAB, HAuCl4, AgNO3, and ascorbic acid. The paper also mentions antibody and aptamer functionalization but does not provide details on drug loading. The time for the gold growth step was stated as '2 h' in the input, but the exact verbatim span was not found.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

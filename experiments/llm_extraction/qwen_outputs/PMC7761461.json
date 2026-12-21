@@ -1,0 +1,76 @@
+{
+ "doi": "10.3390/nano10122340",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Chitosan-mediated reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4 ·3H2O",
+     "volume_mL": 30,
+     "concentration_mM": 130,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A stock aqueous solution of 20 mg/mL of HAuCl4 was freshly prepared."
+    },
+    {
+     "role": "stabilizer",
+     "name": "chitosan",
+     "volume_mL": 30,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Chitosan solutions with concentrations of 0.1 or 0.4 % (w/v) (depending on the experiment) were prepared using 1% v/v aqueous acetic acid solutions under magnetic stirring for 24 h, until the solution was clearly homogeneous."
+    },
+    {
+     "role": "solvent",
+     "name": "acetic acid",
+     "volume_mL": 30,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Chitosan solutions with concentrations of 0.1 or 0.4 % (w/v) (depending on the experiment) were prepared using 1% v/v aqueous acetic acid solutions under magnetic stirring for 24 h, until the solution was clearly homogeneous."
+    }
+   ],
+   "temperature_C": {
+    "value": 80,
+    "evidence": "All glassware was carefully cleaned with aqua regia and then rinsed thoroughly with water before use. Chitosan solutions with concentrations of 0.1 or 0.4 % (w/v) (depending on the experiment) were prepared using 1% v/v aqueous acetic acid solutions under magnetic stirring for 24 h, until the solution was clearly homogeneous. After filtration through a 0.22 µm filter, 30 mL of the solution were poured into a glass reactor previously heated to 80 °C."
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "The mixtures were continuously stirred magnetically at 80 °C for 3 h."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 27.98,
+     "sd": 4.91,
+     "evidence": "The TEM images showed the size of the Au cores to be: 27.98 ± 4.91 nm (experiment 3), 27.67 ± 5.01 nm (experiment 4), 28.93 ± 5.98 nm (experiment 11), 23.08 ± 4.50 nm (experiment 12), 36.81 ± 7.61 nm (experiment 13)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 175,
+     "evidence": "These five parameters showed the following ranges in all the active Cs-AuNPs: Au Concentration (0.4 w/v %), Cs:Au molar ratio (160:1), Z-average (175−194 nm) and zeta potential (49−75 mV)."
+    },
+    "zeta_mV": {
+     "value": 50,
+     "evidence": "In both cases, a cut-off of 1 nm was applied. The zeta potential values are higher than those found in previous works [6] reflecting higher stability and preventing Cs-AuNP aggregation because of the sufficiently high repulsive forces between the individual particles [59]."
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper reports multiple experiments with varying chitosan and gold concentrations, but only one synthesis is described in detail. The TEM diameter values vary across experiments, but only one is included here. The hydrodynamic diameter is reported as a range.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

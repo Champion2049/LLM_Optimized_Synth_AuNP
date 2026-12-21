@@ -1,0 +1,86 @@
+{
+ "doi": "10.1039/d4ra03858d",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction of gold salt",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 1,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "evidence": "1 mL of 1% AuHCl4·3H2O"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 4,
+     "concentration_pct_wv": 1,
+     "evidence": "4 mL of 1% tri-sodium citrate"
+    },
+    {
+     "role": "stabilizer",
+     "name": "trisodium citrate",
+     "volume_mL": 4,
+     "concentration_pct_wv": 1,
+     "evidence": "4 mL of 1% tri-sodium citrate"
+    },
+    {
+     "role": "other",
+     "name": "tannic acid",
+     "volume_mL": 0.5,
+     "concentration_pct_wv": 1,
+     "evidence": "0.5 mL of tannic acid 1%"
+    }
+   ],
+   "temperature_C": {
+    "value": 60,
+    "evidence": "stirred at 60 °C"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "a few minutes"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 14,
+     "evidence": "TEM revealed that the NBC had a size of 14 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 215.6,
+     "evidence": "hydrodynamic size (215.6 nm) increased after attaching anti-MIA Ab"
+    },
+    "zeta_mV": {
+     "value": -19.1,
+     "evidence": "zeta potential, however, was −19.1 mV"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "they demonstrated a distinctive absorption peak at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "PEGylation"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "ZnPcS4",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_capacity",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 215.6,
+   "surface_chemistry": "PEGylated citrate-AuNPs",
+   "evidence": "Increasing concentrations of free ZnPcS4 (10–60 μM) were spectrophotometrically measured at 673 nm, and a standard curve was plotted to estimate the amount of the PS bound to ZnPcS4-AuNP-S-PEG-NH2-anti-MIA Ab and the loading capacity."
+  }
+ ],
+ "notes": "The drug loading section refers to a standard curve for estimating loading capacity, but no specific value is given in the text. The PEGylation step is described as a post-synthesis modification.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

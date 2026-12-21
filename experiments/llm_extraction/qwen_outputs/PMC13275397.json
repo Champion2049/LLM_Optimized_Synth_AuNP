@@ -1,0 +1,72 @@
+{
+ "doi": "10.3389/fcimb.2026.1804374",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "trisodium citrate reduction of chloroauric acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A 100 mL solution of 0.01% HAuCl4 was heated to boiling with magnetic stirring."
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Then, 2 mL of 1% trisodium citrate solution (w/v) was quickly added under continuous stirring."
+    },
+    {
+     "role": "stabilizer",
+     "name": "BSA",
+     "volume_mL": 0.1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 10,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "To stabilize the gold particles, 100 μL of 10% BSA was added to achieve a final concentration of 1% (w/v)."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "A 100 mL solution of 0.01% HAuCl4 was heated to boiling with magnetic stirring."
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "heating continued for 5 min before cooling to room temperature (RT)."
+   },
+   "pH": {
+    "value": 6.0,
+    "evidence": "The pH was adjusted to 6.0 using 0.2 M K2CO3."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12.7,
+     "sd": null,
+     "evidence": "TEM revealing spherical, monodisperse particles with an average diameter of 12.7 nm"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "UV-vis spectroscopy showed a characteristic absorption maximum at 520 nm for the pristine gold nanoparticles"
+    }
+   },
+   "post_synthesis_modification": "SPG conjugation"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes a synthesis of colloidal gold nanoparticles using trisodium citrate reduction. The particles are then conjugated with SPG and stabilized with BSA. Characterization includes TEM and UV-vis data. No drug loading is reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

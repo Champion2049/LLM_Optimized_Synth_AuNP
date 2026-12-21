@@ -1,0 +1,76 @@
+{
+ "doi": "10.3390/antiox9080697",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "mixing HAuCl4 with sodium citrate and NaBH4 for reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an aqueous solution of tetrachloroauric acid (HAuCl4; precursor) was mixed with sodium citrate solution (stabilizer)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "mixed with sodium citrate solution (stabilizer)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "freshly prepared sodium borohydride solution (NaBH4) was added rapidly for chemical reduction of gold (III) to elemental gold (0) nanoparticles (AuNPs)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "After complete reaction, the hydrosols were purified using the dialysis technique."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "After complete reaction, the hydrosols were purified using the dialysis technique."
+   },
+   "pH": {
+    "value": null,
+    "evidence": "After complete reaction, the hydrosols were purified using the dialysis technique."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5,
+     "sd": null,
+     "evidence": "spherical particles with a diameter ranging from 3 to 23 nm, and a mode of distribution at 5 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 5,
+     "evidence": "Particle size ranged from 2 to 21 nm, with a major distribution at 5 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis is described as modified from prior work, but the specific modifications are not detailed in the provided text. The particle size distribution is reported as a range with a mode at 5 nm. The hydrodynamic diameter is also reported as a range with a major distribution at 5 nm. The text mentions that the AuNPs were dialyzed but does not specify the dialysis conditions.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

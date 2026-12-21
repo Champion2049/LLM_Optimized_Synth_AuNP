@@ -1,0 +1,124 @@
+{
+ "doi": "10.3389/fmicb.2022.866849",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Biological synthesis using pyoverdine",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 ml aqueous solutions of chloroauric acid (HAuCl4) and AgNO3 at a final concentration of 10–3 M respectively."
+    },
+    {
+     "role": "reducer",
+     "name": "pyoverdine",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "either 0.01 or 0.1 mg/ml of pyoverdine and pyocyanin were mixed and reacted separately with the 10 ml aqueous solutions of chloroauric acid (HAuCl4) and AgNO3 at a final concentration of 10–3 M respectively."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The reaction was continued for 1 h, and the formation of Pv-PNPs and Py-PNPs was confirmed visually as a color change of the reaction solution."
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "The reaction was continued for 1 h, and the formation of Pv-PNPs and Py-PNPs was confirmed visually as a color change of the reaction solution."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "triangle",
+    "tem_diameter_nm": {
+     "value": 50,
+     "sd": 1950,
+     "evidence": "The edge length of the triangular and hexagonal particles varied between 50 nm and 2 μm, depending on the concentration of pyoverdine used for the reduction of chloroaurate ions."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 550,
+     "evidence": "A strong absorption band at 550 nm is due to the transverse surface plasmon oscillations and indicated the formation of gold nanoparticles."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Biological synthesis using pyocyanin",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "either 0.01 or 0.1 mg/ml of pyoverdine and pyocyanin were mixed and reacted separately with the 10 ml aqueous solutions of chloroauric acid (HAuCl4) and AgNO3 at a final concentration of 10–3 M respectively."
+    },
+    {
+     "role": "reducer",
+     "name": "pyocyanin",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "either 0.01 or 0.1 mg/ml of pyoverdine and pyocyanin were mixed and reacted separately with the 10 ml aqueous solutions of chloroauric acid (HAuCl4) and AgNO3 at a final concentration of 10–3 M respectively."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The reaction was continued for 1 h, and the formation of Pv-PNPs and Py-PNPs was confirmed visually as a color change of the reaction solution."
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "The reaction was continued for 1 h, and the formation of Pv-PNPs and Py-PNPs was confirmed visually as a color change of the reaction solution."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12,
+     "sd": 0.92,
+     "evidence": "The high magnification image (Figure 3D) of Py-AuNPs indicated that the average diameter of gold nanoparticles was around 12 nm with a standard deviation of ±0.92 nm and suggested that the particles were highly monodisperse (Supplementary Figure 3B)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 540,
+     "evidence": "After completion of the reaction, a strong and well-defined absorption peak at 540 nm suggested the formation of Py-AuNPs (Figure 3A)."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Two syntheses were extracted: one using pyoverdine (S1) and one using pyocyanin (S2). The pyoverdine synthesis produced triangular and hexagonal gold nanoparticles with a range of sizes, while the pyocyanin synthesis produced spherical gold nanoparticles with a narrow size distribution. The paper also describes the synthesis of silver nanoparticles, but these were not included as they are not gold-based.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

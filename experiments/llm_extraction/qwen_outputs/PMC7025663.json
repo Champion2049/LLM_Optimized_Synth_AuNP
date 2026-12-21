@@ -1,0 +1,77 @@
+{
+ "doi": "10.2147/ijn.s234112",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of HAuCl4 with NaBH4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "tetrachloroauric acid trihydrate (HAuCl4)",
+     "volume_mL": 100,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "core nanoparticles were prepared by reducing 100mL of 0.1 mM tetrachloroauric acid trihydrate (HAuCl4) by the addition of 50mL of a freshly prepared aqueous solution containing 4.3 mg of sodium borohydride (NaBH4);"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride (NaBH4)",
+     "volume_mL": 50,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 4.3,
+     "evidence": "core nanoparticles were prepared by reducing 100mL of 0.1 mM tetrachloroauric acid trihydrate (HAuCl4) by the addition of 50mL of a freshly prepared aqueous solution containing 4.3 mg of sodium borohydride (NaBH4);"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "the mixture was stirred constantly overnight at room temperature."
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "the mixture was stirred constantly overnight at room temperature."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5,
+     "sd": null,
+     "evidence": "TEM analysis showed fine spherical shapes with an average size of 5nm for both modified and unmodified particles indicating that the shape of the nanoconjugate is retained after all conjugating steps till PEGylation (Figure 1C)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 6.5,
+     "evidence": "The core nanoparticles had a 6.5nm hydrodynamic size whereas the other targeted and non-targeted PEGylated conjugates were approximately 100–200 nm (Table 1)."
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 512,
+     "evidence": "Unmodified core 5nm nanoconjugates showed the characteristic surface plasma resonance (SPR) peak of spherical gold nanoparticles i.e., at λmax value of 512nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "gemcitabine",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 5,
+   "surface_chemistry": "Au-S/Au-NH2 bonding",
+   "evidence": "Conjugate adsorption to gold is probably due to Au-S/Au-NH2 bonding as reported previously."
+  }
+ ],
+ "notes": "The synthesis of the core nanoparticles is described as a Citrate-NaBH4 method. The drug gemcitabine is conjugated to the gold nanoparticles, but the exact loading percentage is not provided. The PEGylation step is described but not detailed in terms of reagent amounts.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

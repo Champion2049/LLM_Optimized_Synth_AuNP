@@ -1,0 +1,27 @@
+{
+  "doi": "10.7150/thno.42661",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other", "route_reason": "seedless CTAB/hydroquinone nanorod synthesis",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 mL HAuCl4 (1 mM) was added into 5 mL CTAB solution (0.2 M)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 mL HAuCl4 (1 mM) was added into 5 mL CTAB solution (0.2 M)"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.125, "concentration_mM": 8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "125 μL AgNO3 solution (8 mM)"},
+        {"role": "reducer", "name": "hydroquinone", "volume_mL": 1, "concentration_mM": 30, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL HQ (30 mM)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.015, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "15 μL freshly prepared ice-cold NaBH4 (10 mM)"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "left in a 30 °C water bath under darkness. After 3 h incubation"},
+      "time_min": {"value": 180, "evidence": "left in a 30 °C water bath under darkness. After 3 h incubation"},
+      "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 32, "evidence": "average dimensions (length×width) of 32×8 nm with an aspect ratio of ~4"},
+        "rod_width_nm": {"value": 8, "evidence": "average dimensions (length×width) of 32×8 nm with an aspect ratio of ~4"},
+        "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 807, "evidence": "longitudinal LSPR of the as-prepared GNRs was at 807 nm"}},
+      "post_synthesis_modification": "mesoporous SiO2 shell with -SH, silane-PEG2000, S-nitrosothiol and TPP (GSNP-TPP)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Silica coating, PEGylation, SNO and TPP steps are modifications of the nanorods, not new gold syntheses. TPP (targeting ligand) loading content 2.05% not recorded as drug loading."
+}

@@ -1,0 +1,63 @@
+{
+ "doi": "10.1021/acsnano.5c02092",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of HAuCl4 by NaBH4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 33,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1.5,
+     "evidence": "1.5 mg of HAuCl4·3H2O was dissolved in 33 mL of water under constant stirring."
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1.5,
+     "evidence": "One mL of freshly prepared NaBH4 solution (1.5 mg/mL) was added dropwise to the solution."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The reaction mixture was stirred for 1 h at room temperature"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "The reaction mixture was stirred for 1 h at room temperature"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 4.2,
+     "sd": 0.7,
+     "evidence": "High-angle annular dark-field scanning transmission electron microscopy (HAADF-STEM) image shows that the synthesized Au NPs appear relatively well dispersed with an average diameter of 4.2 ± 0.7 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 514,
+     "evidence": "Colloidal Au NPs with particle sizes less than 5 nm exhibited a characteristic surface plasmon resonance (SPR) peak at 514 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of Au-SiO2 nanorobots is not a gold nanoparticle synthesis and is not included. The Au NPs are described as 'naked' and stabilized by ionic interactions, not by citrate or other stabilizers. The HAADF-STEM image confirms the spherical shape. The SPR peak is reported at 514 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

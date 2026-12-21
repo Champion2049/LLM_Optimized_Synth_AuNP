@@ -1,0 +1,136 @@
+{
+ "doi": "10.1021/acsabm.2c00975",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "Sodium citrate used as reducing and stabilizing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.961,
+     "concentration_mM": 13.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.961 mL of HAuCl4 (13 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 0.625,
+     "concentration_mM": 100.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.625 mL of sodium citrate (0.1 M)"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": 100.0,
+     "concentration_mM": 100.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of NaOH (0.1 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 95,
+    "evidence": "48 mL of deionized water at 95 °C"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "The solution was kept under gentle stirring for another 30 min after the color stabilized (deep red-wine)."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 24,
+     "sd": 5,
+     "evidence": "Image J software analysis of the AuNPs-citrate SEM image (scale bar 1 μm) revealed an AuNPs-citrate particle size of 24 ± 5 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 25,
+     "sd": 0.6,
+     "evidence": "DLS size distribution by number measurements further confirmed the 25 ± 0.6 nm size of AuNPs-citrate"
+    },
+    "zeta_mV": {
+     "value": -45,
+     "evidence": "zeta potential measurements revealed an AuNPs charge of ∼−45 mV"
+    },
+    "spr_nm": {
+     "value": 525,
+     "evidence": "The UV–vis spectra measurement of the obtained AuNPs-citrate colloidal solution peaked at 525 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Coating of pre-synthesized AuNPs with D2B antibodies",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "post_synthesis_modification",
+     "name": "D2B",
+     "volume_mL": 0.4,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 0.0396,
+     "evidence": "400 μL of D2B solution (0.099 mg/mL)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 60,
+    "evidence": "The color of the solution changed gradually from deep red-wine to pink-violet within an hour"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 62,
+     "sd": 1.5,
+     "evidence": "an increase in the size of AuNPs from 25 ± 0.6 to 62 ± 1.5 nm was obtained by DLS size distribution by number measurements"
+    },
+    "zeta_mV": {
+     "value": -23,
+     "evidence": "zeta potential measurements revealed an AuNPs charge shift from ∼−45 mV for AuNPs-citrate to ∼−23 mV for AuNPs-D2B"
+    },
+    "spr_nm": {
+     "value": 540,
+     "evidence": "the UV–vis spectra ... (Figure 1c) ... peaking at 540 nm"
+    }
+   },
+   "post_synthesis_modification": "D2B coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "D2B",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": 10610000000000.0,
+   "particle_size_nm": 25,
+   "surface_chemistry": "Citrate, then D2B via non-covalent and covalent adsorption",
+   "evidence": "the number of ∼25 nm AuNPs was estimated at ∼3.19 × 1011 AuNPs/mL, while D2B was used at ∼1.061 × 1013 molecules/mL"
+  }
+ ],
+ "notes": "The D2B coating is considered a post-synthesis modification of the AuNPs-citrate. The drug loading metric is based on the number of D2B molecules per mL, not a conventional loading efficiency or content.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

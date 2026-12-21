@@ -1,0 +1,23 @@
+{"doi":"10.1186/s12951-024-02617-y","syntheses":[
+{"id":"S1","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB-NaBH4 seed solution for gold nanorods","uses_seed_from":null,
+"reagents":[
+{"role":"surfactant","name":"CTAB","volume_mL":5,"concentration_mM":200,"evidence":"5 mL of 0.2 M CTAB aqueous solution and 5 mL of 0.5 mM chloroauric acid aqueous solution"},
+{"role":"gold","name":"chloroauric acid","volume_mL":5,"concentration_mM":0.5,"evidence":"5 mL of 0.2 M CTAB aqueous solution and 5 mL of 0.5 mM chloroauric acid aqueous solution"},
+{"role":"reducer","name":"NaBH4","volume_mL":0.6,"concentration_mM":10,"evidence":"600 µL of 0.01 M sodium borohydride solution were added"}],
+"temperature_C":null,"time_min":null,"pH":null,
+"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":null},
+{"id":"S2","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB/sodium oleate growth solution with AgNO3 and ascorbic acid plus seed","uses_seed_from":"S1",
+"reagents":[
+{"role":"surfactant","name":"CTAB","mass_mg":1800,"evidence":"1.8 g of CTAB and 0.245 g of sodium oleate were dissolved in 50 mL water"},
+{"role":"surfactant","name":"sodium oleate","mass_mg":245,"evidence":"1.8 g of CTAB and 0.245 g of sodium oleate were dissolved in 50 mL water"},
+{"role":"shape_director","name":"AgNO3","volume_mL":0.48,"concentration_mM":40,"evidence":"480 µL of 40 mM silver nitrate aqueous solution were added"},
+{"role":"gold","name":"chloroauric acid","volume_mL":50,"concentration_mM":1,"evidence":"50 mL of 1 mM chlorauric acid solution was added"},
+{"role":"pH","name":"HCl","volume_mL":3.6,"concentration_mM":1000,"evidence":"3.6 mL,1 M of HCl solution was added to adjust the pH"},
+{"role":"reducer","name":"ascorbic acid","volume_mL":0.4,"concentration_mM":40,"evidence":"400 µL of 40 mM ascorbic acid solution was added"},
+{"role":"seed","name":"seed solution","volume_mL":0.16,"evidence":"160 µL of seed solution was injected into the growth solution"}],
+"temperature_C":null,"time_min":{"value":720,"evidence":"kept at room temperature for 12 h"},"pH":null,
+"product":{"shape":"rod","tem_diameter_nm":null,"rod_length_nm":{"value":130,"evidence":"The length of AuNR is about 130 nm, diameter is about 16 nm"},"rod_width_nm":{"value":16,"evidence":"The length of AuNR is about 130 nm, diameter is about 16 nm"},"hydrodynamic_nm":null,"zeta_mV":{"value":39.48,"evidence":"The zeta potential of AuNR is about 39.48 mV"},"spr_nm":null},
+"post_synthesis_modification":"PNIPAM-VAA nanogel shell"}],
+"drug_loading":[],
+"notes":"Rod dimensions sentence follows DLS description but says consistent with TEM; taken as rod dimensions."}

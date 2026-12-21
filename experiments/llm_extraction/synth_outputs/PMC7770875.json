@@ -1,0 +1,31 @@
+{
+  "doi": "10.1007/s40820-020-00459-5",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "in situ reduction of HAuCl4 by wool keratin at alkaline pH",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 mL aqueous solution of HAuCl4 (10 × 10−3 M)"},
+        {"role": "stabilizer", "name": "wool keratin (WK)", "volume_mL": 5, "concentration_mM": null, "concentration_pct_wv": 2.5, "amount_mmol": null, "mass_mg": null, "evidence": "5 mL WK solution (2.5 wt%)"}
+      ],
+      "temperature_C": {"value": 45, "evidence": "retained at 45 °C for 12 h to form gold nanoparticles"},
+      "time_min": {"value": 720, "evidence": "retained at 45 °C for 12 h to form gold nanoparticles"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "carbonised with nitrogen-doped porous carbon at 400-800 °C"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "pH given as range 10-12 so left null. TEM size 20-40 nm is a range for particles after carbonisation, so left null."
+}

@@ -1,0 +1,182 @@
+{
+ "doi": "10.1039/d2na00542e",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "synthesis via plasma irradiation (PLIs)",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 15,
+     "concentration_mM": 0.051,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "15 mL solutions of 5.1 × 10−2 mM HAuCl4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "TA",
+     "volume_mL": null,
+     "concentration_mM": 5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "adding TA to the precursor solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "Glu",
+     "volume_mL": null,
+     "concentration_mM": 0.025,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "adding Glu to the precursor solution to 25 μM"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "After 10 minutes of plasma irradiation"
+   },
+   "pH": {
+    "value": 10,
+    "evidence": "The pH of all precursors was adjusted to pH 10."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 11,
+     "sd": null,
+     "evidence": "GNPs synthesized in the solution containing 5 mM TA (Fig. 2d) are close to fine spherical shapes with a diameter of around 11 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -41,
+     "evidence": "The increase in the zeta potential of GNPs from −41 mV to close to 0 mV upon increasing the ligand concentration added in the precursor solutions."
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "synthesis via plasma irradiation (PLIs)",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 15,
+     "concentration_mM": 0.051,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "15 mL solutions of 5.1 × 10−2 mM HAuCl4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "Glu",
+     "volume_mL": null,
+     "concentration_mM": 0.75,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "upon increasing the concentration of Glu up to 750 μM"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "After 10 minutes of plasma irradiation"
+   },
+   "pH": {
+    "value": 10,
+    "evidence": "The pH of all precursors was adjusted to pH 10."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10,
+     "sd": null,
+     "evidence": "the size of GNPs decreased to 10 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -41,
+     "evidence": "The increase in the zeta potential of GNPs from −41 mV to close to 0 mV upon increasing the ligand concentration added in the precursor solutions."
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "synthesis via plasma irradiation (PLIs)",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 15,
+     "concentration_mM": 0.051,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "15 mL solutions of 5.1 × 10−2 mM HAuCl4"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "After 10 minutes of plasma irradiation"
+   },
+   "pH": {
+    "value": 10,
+    "evidence": "The pH of all precursors was adjusted to pH 10."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 56.6,
+     "sd": null,
+     "evidence": "The average size of GNPs synthesized in the solution without TA was about 56.6 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -41,
+     "evidence": "The increase in the zeta potential of GNPs from −41 mV to close to 0 mV upon increasing the ligand concentration added in the precursor solutions."
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Multiple syntheses were performed with different ligand concentrations (TA and Glu) to control GNP size. The route is classified as 'Other' due to the use of plasma irradiation (PLIs). The zeta potential is reported as -41 mV for all syntheses, but the evidence is the same across all. The TEM diameters vary based on ligand concentration.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

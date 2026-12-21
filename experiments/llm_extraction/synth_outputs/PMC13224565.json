@@ -1,0 +1,22 @@
+{
+  "doi": "10.1186/s12906-026-05383-6",
+  "syntheses": [
+    {"id": "S1", "source": "described", "route": "Other", "route_reason": "green synthesis with Syrian citrus bee bread (SBB) extract as reducer and capping agent", "uses_seed_from": null,
+     "reagents": [
+      {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 20, "concentration_mM": 2, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "an aqueous solution of HAuCl4·3H2O (2mM) into a (1%) aqueous extract of SBB"},
+      {"role": "reducer", "name": "bee bread extract", "volume_mL": 20, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "(20 mL HAuCl4·3H2O solution:20 mL extract)"}
+     ],
+     "temperature_C": {"value": 25, "evidence": "at room temperature (~ 25 °C)"},
+     "time_min": null,
+     "pH": {"value": 9.5, "evidence": "alkaline conditions (pH 9.5)"},
+     "product": {"shape": "sphere",
+      "tem_diameter_nm": {"value": 28.69, "evidence": "with an average size of 28.69 nm (Fig. 9a)"},
+      "rod_length_nm": null, "rod_width_nm": null,
+      "hydrodynamic_nm": {"value": 46.38, "evidence": "favorable average size of 46.38 nm"},
+      "zeta_mV": {"value": -29.7, "evidence": "ζ-potential = − 29.7 mV initially"},
+      "spr_nm": {"value": 524, "evidence": "single peak at 524 nm"}},
+     "post_synthesis_modification": null}
+  ],
+  "drug_loading": [],
+  "notes": "28.69 nm is from FESEM (dry state); shape inferred from the paper's UV-Vis statement of spherical particles. Another average size of about 33 nm is given without a clear method and was omitted. Color change within about 30 min; synthesis stated as completed within 48 h, so time left null. Extract 1% is w/v-like, as given."
+}

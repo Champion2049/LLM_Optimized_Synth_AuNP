@@ -1,0 +1,64 @@
+{
+ "doi": "10.1021/acs.jpcc.1c08914",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "synthesized according to the Turkevich–Frens method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 20,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 mL of a 1 mM HAuCl4 aqueous solution"
+    },
+    {
+     "role": "reducer",
+     "name": "citric acid",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of a 1% citric acid solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "brought to the boiling temperature"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "The solution was further boiled for 10 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12,
+     "sd": null,
+     "evidence": "Anionic gold nanospheres 12 nm in size"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "peaked at 520 nm for the reference of AuNP dispersion in the same medium"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper discusses interactions between AuNPs and liposomes, but no drug loading is reported. The AuNPs are citrate-capped and used in hybrid systems with liposomes. The synthesis of AuNPs is described in detail, but no further modification is mentioned.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

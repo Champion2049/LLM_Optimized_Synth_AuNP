@@ -1,0 +1,324 @@
+{
+ "doi": "10.1021/acsomega.4c00722",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "added 1 mL of a 25 mM chloroauric acid solution to the boiling mixture"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate dihydrate",
+     "volume_mL": 150,
+     "concentration_mM": 2.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "stirred 150 mL of 2.2 mM sodium citrate dihydrate solution"
+    },
+    {
+     "role": "reducer",
+     "name": "citric acid dihydrate",
+     "volume_mL": 1,
+     "concentration_mM": 60,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "added 1 mL of 60 mM citric acid dihydrate"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "brought to a boil"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "allowed the reaction to proceed for 30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 22.5,
+     "sd": null,
+     "evidence": "the average sizes of the G5, G4, and G3 nanoparticles (which were not coated with platinum) were 34.5, 28.4, and 22.5 nm, respectively"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 22,
+     "evidence": "the peaks observed for G3, G4, and G5 were at 22, 28, and 34 nm, respectively"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "growth of gold nanoparticles",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "added 1 mL of 25 mM chloroauric acid consecutively"
+    },
+    {
+     "role": "reducer",
+     "name": "citric acid dihydrate",
+     "volume_mL": 1,
+     "concentration_mM": 60,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "added 1 mL of 60 mM citric acid dihydrate"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "reduced the temperature to 90 °C"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 28.4,
+     "sd": null,
+     "evidence": "the average sizes of the G5, G4, and G3 nanoparticles (which were not coated with platinum) were 34.5, 28.4, and 22.5 nm, respectively"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 28,
+     "evidence": "the peaks observed for G3, G4, and G5 were at 22, 28, and 34 nm, respectively"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "growth of gold nanoparticles",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "added 1 mL of 25 mM chloroauric acid consecutively"
+    },
+    {
+     "role": "reducer",
+     "name": "citric acid dihydrate",
+     "volume_mL": 1,
+     "concentration_mM": 60,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "added 1 mL of 60 mM citric acid dihydrate"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "reduced the temperature to 90 °C"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 34.5,
+     "sd": null,
+     "evidence": "the average sizes of the G5, G4, and G3 nanoparticles (which were not coated with platinum) were 34.5, 28.4, and 22.5 nm, respectively"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 34,
+     "evidence": "the peaks observed for G3, G4, and G5 were at 22, 28, and 34 nm, respectively"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "platinum coating",
+   "uses_seed_from": "S3",
+   "reagents": [
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 2,
+     "concentration_mM": 56.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "added 2 mL of 56.8 mM ascorbic acid solution"
+    },
+    {
+     "role": "metal",
+     "name": "chloroplatinic acid",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "added 1 mL of 25 mM chloroplatinic acid solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "stirred the previously synthesized gold nanoparticles at a high temperature"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 39.1,
+     "sd": null,
+     "evidence": "the G5Pt, G4Pt, and G3Pt nanoparticles having sizes of 39.1, 28.3, and 25.5 nm, respectively"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "platinum coating"
+  },
+  {
+   "id": "S5",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "platinum coating",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 2,
+     "concentration_mM": 56.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "added 2 mL of 56.8 mM ascorbic acid solution"
+    },
+    {
+     "role": "metal",
+     "name": "chloroplatinic acid",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "added 1 mL of 25 mM chloroplatinic acid solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "stirred the previously synthesized gold nanoparticles at a high temperature"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 28.3,
+     "sd": null,
+     "evidence": "the G5Pt, G4Pt, and G3Pt nanoparticles having sizes of 39.1, 28.3, and 25.5 nm, respectively"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "platinum coating"
+  },
+  {
+   "id": "S6",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "platinum coating",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 2,
+     "concentration_mM": 56.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "added 2 mL of 56.8 mM ascorbic acid solution"
+    },
+    {
+     "role": "metal",
+     "name": "chloroplatinic acid",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "added 1 mL of 25 mM chloroplatinic acid solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "stirred the previously synthesized gold nanoparticles at a high temperature"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 25.5,
+     "sd": null,
+     "evidence": "the G5Pt, G4Pt, and G3Pt nanoparticles having sizes of 39.1, 28.3, and 25.5 nm, respectively"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "platinum coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes multiple generations of gold nanoparticles (G3, G4, G5) and their platinum-coated counterparts (G3Pt, G4Pt, G5Pt). Each generation is treated as a separate synthesis. The sizes of the gold nanoparticles and their platinum-coated versions are reported in TEM measurements. The absorption peaks for the gold nanoparticles are reported in the UV-Vis spectra.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

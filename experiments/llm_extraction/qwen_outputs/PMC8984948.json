@@ -1,0 +1,82 @@
+{
+ "doi": "10.1039/d1ra08908k",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "reduction of graphene oxide with ascorbic acid and decoration with AuNPs",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 40,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "40 mL of aqueous solution of HAuCl4 (1 mg mL−1) was slowly added to the prepared suspension on a magnetic stirrer."
+    },
+    {
+     "role": "reducer",
+     "name": "l-ascorbic acid",
+     "volume_mL": 20,
+     "concentration_mM": 20,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 mL of ascorbic acid solution (20 mM) was added, and GO reduced well on a magnetic stirrer at 90 °C for 12 h."
+    },
+    {
+     "role": "stabilizer",
+     "name": "graphene oxide",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.1 g of GO was dispersed in 100 mL of DI water (1 mg mL−1)."
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "GO reduced well on a magnetic stirrer at 90 °C for 12 h."
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "The resulting mixture was then continually stirred for 24 h under reflux conditions."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": null,
+     "evidence": null
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves the reduction of graphene oxide with ascorbic acid and subsequent decoration with AuNPs. The paper mentions a 60 nm-thick Au anode deposited onto the rGO–Au layer, but this is a separate step and not part of the synthesis of the rGO–Au composite. No drug loading data is reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

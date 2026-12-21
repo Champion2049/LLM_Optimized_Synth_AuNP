@@ -1,0 +1,155 @@
+{
+ "doi": "10.3390/nano9060879",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "synthesized as described in the Supplementary material",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "tetrachloroauric acid",
+     "volume_mL": 50,
+     "concentration_mM": 2.93,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.1465,
+     "mass_mg": 58,
+     "evidence": "A solution of tetrachloroauric acid (0.058 g, 0.1465 mmol) was dissolved in 50 mL of deoxygenated water"
+    },
+    {
+     "role": "stabilizer",
+     "name": "HS-C6OF-PEG",
+     "volume_mL": 50,
+     "concentration_mM": 5.86,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.293,
+     "mass_mg": 310,
+     "evidence": "the thiol HS-C6OF-PEG (0.310 g, 0.293 mmol) dissolved in 50 mL deoxygenated methanol was added to the solution"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 1.6115,
+     "mass_mg": 61,
+     "evidence": "a freshly prepared solution of NaBH4 (0.061 g, 1.6115 mmol) was rapidly added"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The mixture was stirred for 30 min at room temperature and for 30 min at 0 °C"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "The reaction mixture was stirred for 1 h at 0 °C and 2 h at room temperature"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 1.5,
+     "sd": 0.3,
+     "evidence": "TEM: D = 1.5 nm; σ = 0.3 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 15,
+     "evidence": "Hydrodynamic diameter (water): 15 ± 12 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 540,
+     "evidence": "UV-VIS λmax: 540 nm (weak)"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "functionalization of NP-C6OF-PEG with HS-C6OF-DO3AGd",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "NP-C6OF-PEG",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 25,
+     "evidence": "NP-C6OF-PEG (25 mg) was dissolved in 2 mL of deoxygenated milliQ water"
+    },
+    {
+     "role": "stabilizer",
+     "name": "HS-C6OF-DO3AGd",
+     "volume_mL": null,
+     "concentration_mM": 0.016,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.032,
+     "mass_mg": null,
+     "evidence": "0.032 mmol of HS-C6OF-DO3AGd corresponding to a ligand ratio of 2/1 between the incoming ligand and the ligands on the nanoparticles monolayer"
+    }
+   ],
+   "temperature_C": {
+    "value": 40,
+    "evidence": "the reaction mixture was stirred at 40 °C for 3 days"
+   },
+   "time_min": {
+    "value": 4320,
+    "evidence": "the reaction mixture was stirred at 40 °C for 3 days"
+   },
+   "pH": {
+    "value": 7.4,
+    "evidence": "0.1 M HEPES buffer pH 7.4"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 1.5,
+     "sd": 0.3,
+     "evidence": "TEM: D = 1.5 nm, σ = 0.3 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 540,
+     "evidence": "UV-VIS λmax: 540 nm (weak)"
+    }
+   },
+   "post_synthesis_modification": "C6OF-DO3AGd coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "Gd",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 73,
+   "particle_size_nm": 1.5,
+   "surface_chemistry": "C6OF-PEG, then C6OF-DO3AGd",
+   "evidence": "TGA: 73%"
+  },
+  {
+   "drug": "Gd",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 68.5,
+   "particle_size_nm": 1.5,
+   "surface_chemistry": "C6OF-PEG",
+   "evidence": "TGA: 68.5%"
+  }
+ ],
+ "notes": "The paper describes multiple syntheses, but only NP-C6OF-PEG and its functionalized version NP-C6OF-PEG/C6OF-DO3AGd are considered here. The other syntheses (NP-C8TEG/C8-DO3AGd-a and NP-C8TEG/C8-DO3AGd-b) are not gold nanoparticle syntheses but functionalizations of pre-synthesized gold nanoparticles, which are not described in the provided text. The TEM diameter is reported as 1.5 nm for both S1 and S2. The hydrodynamic diameter is only reported for S1. The TGA values are used as loading content percentages.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

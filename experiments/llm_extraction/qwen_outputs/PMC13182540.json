@@ -1,0 +1,243 @@
+{
+ "doi": "10.1039/d5ra10095j",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method with CTAB as surfactant",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.125,
+     "concentration_mM": 10000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.01 M of HAuCl4 solution (0.125 mL) was introduced into 4.75 mL of CTAB (0.1 M) aqueous dispersion in a plastic tube."
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.3,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.3 mL of ice-chilled freshly prepared NaBH4 (0.01 M) was added all at once."
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 4.75,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.01 M of HAuCl4 solution (0.125 mL) was introduced into 4.75 mL of CTAB (0.1 M) aqueous dispersion in a plastic tube."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The solution underwent rapid inversion for 2 minutes and was then left to stand without disturbance for 2 hours."
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "The solution underwent rapid inversion for 2 minutes and was then left to stand without disturbance for 2 hours."
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 13,
+     "sd": 2,
+     "evidence": "an average length of 87 ± 6 nm, a width of 13 ± 2 nm, and an aspect ratio of 6.76"
+    },
+    "rod_length_nm": {
+     "value": 87,
+     "sd": 6,
+     "evidence": "an average length of 87 ± 6 nm, a width of 13 ± 2 nm, and an aspect ratio of 6.76"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 1028,
+     "evidence": "the maximum absorption peak of Au NRs is observed at 513 nm and 1028 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method with CTAB as surfactant",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.5,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "In a plastic tube containing 10 mL of CTAB (10 mM) aqueous solution, 0.5 mL of HAuCl4 (10 mM) and 80 µL of AgNO3 (10 mM) were sequentially incorporated for each aliquot."
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 10,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "In a plastic tube containing 10 mL of CTAB (10 mM) aqueous solution, 0.5 mL of HAuCl4 (10 mM) and 80 µL of AgNO3 (10 mM) were sequentially incorporated for each aliquot."
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.08,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "In a plastic tube containing 10 mL of CTAB (10 mM) aqueous solution, 0.5 mL of HAuCl4 (10 mM) and 80 µL of AgNO3 (10 mM) were sequentially incorporated for each aliquot."
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.08,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "80 µL of freshly formulated 100 mM l-ascorbic acid solution and subsequent thorough mixing."
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 1440,
+    "evidence": "each reaction mixture was gently agitated for 10 seconds before being left to rest without disturbance overnight."
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 13.28,
+     "sd": 1.41,
+     "evidence": "average length of 87.84 ± 6.19 nm, width of 13.28 ± 1.41 nm"
+    },
+    "rod_length_nm": {
+     "value": 87.84,
+     "sd": 6.19,
+     "evidence": "average length of 87.84 ± 6.19 nm, width of 13.28 ± 1.41 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -35,
+     "evidence": "The zeta potential of Au NRs and Au NRs@PEG shifted from positive to negative, with stable properties over 7 days"
+    },
+    "spr_nm": {
+     "value": 1028,
+     "evidence": "the maximum absorption peak of Au NRs is observed at 513 nm and 1028 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method with CTAB as surfactant",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 10,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "In a plastic tube containing 10 mL of CTAB (10 mM) aqueous solution, 0.5 mL of HAuCl4 (10 mM) and 80 µL of AgNO3 (10 mM) were sequentially incorporated for each aliquot."
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.5,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "In a plastic tube containing 10 mL of CTAB (10 mM) aqueous solution, 0.5 mL of HAuCl4 (10 mM) and 80 µL of AgNO3 (10 mM) were sequentially incorporated for each aliquot."
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.08,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "In a plastic tube containing 10 mL of CTAB (10 mM) aqueous solution, 0.5 mL of HAuCl4 (10 mM) and 80 µL of AgNO3 (10 mM) were sequentially incorporated for each aliquot."
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.08,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "80 µL of freshly formulated 100 mM l-ascorbic acid solution and subsequent thorough mixing."
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 1440,
+    "evidence": "each reaction mixture was gently agitated for 10 seconds before being left to rest without disturbance overnight."
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 13.28,
+     "sd": 1.41,
+     "evidence": "average length of 87.84 ± 6.19 nm, width of 13.28 ± 1.41 nm"
+    },
+    "rod_length_nm": {
+     "value": 87.84,
+     "sd": 6.19,
+     "evidence": "average length of 87.84 ± 6.19 nm, width of 13.28 ± 1.41 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -35,
+     "evidence": "The zeta potential of Au NRs and Au NRs@PEG shifted from positive to negative, with stable properties over 7 days"
+    },
+    "spr_nm": {
+     "value": 1028,
+     "evidence": "the maximum absorption peak of Au NRs is observed at 513 nm and 1028 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "ICG",
+   "carrier_synthesis_id": "S3",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 87.84,
+   "surface_chemistry": "PEG-thiol",
+   "evidence": "For the synthesis of ICG-loaded Au NRs@PEG, simply add both ICG and SH-PEG-5000 simultaneously, and allow the mixture to stir overnight in the dark."
+  }
+ ],
+ "notes": "The paper describes a seed-mediated growth method for Au NRs with CTAB as a surfactant. The Au NRs are then modified with PEG to replace CTAB for biocompatibility. The PEGylation is described as a post-synthesis modification. The drug loading of ICG is mentioned but no specific metric is given. The synthesis of Au NRs@PEG is described in multiple steps, with S2 and S3 representing the same process with slight variations in description.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

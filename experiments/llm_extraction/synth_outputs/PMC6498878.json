@@ -1,0 +1,37 @@
+{
+  "doi": "10.3389/fchem.2019.00281",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate-capped AuNPs by citrate reduction in boiling water (with a little AgNO3)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 2, "concentration_mM": null, "concentration_pct_wv": 0.5, "amount_mmol": null, "mass_mg": null,
+         "evidence": "individual aqueous solutions of 0.5 wt % HAuCl4, 1 wt % TSC, and 0.1 wt % AgNO3 were stored at 4°C for at least 30 min; (2) the HAuCl4 (2 mL) and AgNO3 (85 μL) solutions were mixed, and then the TSC solution (1.8 mL) was added"},
+        {"role": "other", "name": "AgNO3", "volume_mL": 0.085, "concentration_mM": null, "concentration_pct_wv": 0.1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "individual aqueous solutions of 0.5 wt % HAuCl4, 1 wt % TSC, and 0.1 wt % AgNO3 were stored at 4°C for at least 30 min; (2) the HAuCl4 (2 mL) and AgNO3 (85 μL) solutions were mixed, and then the TSC solution (1.8 mL) was added"},
+        {"role": "reducer", "name": "trisodium citrate (TSC)", "volume_mL": 1.8, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "individual aqueous solutions of 0.5 wt % HAuCl4, 1 wt % TSC, and 0.1 wt % AgNO3 were stored at 4°C for at least 30 min; (2) the HAuCl4 (2 mL) and AgNO3 (85 μL) solutions were mixed, and then the TSC solution (1.8 mL) was added"},
+        {"role": "solvent", "name": "boiling DI water", "volume_mL": 95, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "then boiling deionized (DI) water (95 mL) was added into the 250-mL two-neck flask under stirring"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "then boiling deionized (DI) water (95 mL) was added into the 250-mL two-neck flask under stirring"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 14.5, "sd": 1.4, "evidence": "TEM analysis confirmed that the Au spheres were highly monodisperse, with a uniform size of ~14.5 ± 1.4 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 519, "evidence": "featured a strong absorption peak near 519 nm, arising from surface plasmon resonance"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Method is a modified literature procedure (Hsiao et al., 2012); the recipe text is given in the sentence listing; reaction time after boiling water addition is not stated. Zeta potentials in the text are for films, not AuNPs."
+}

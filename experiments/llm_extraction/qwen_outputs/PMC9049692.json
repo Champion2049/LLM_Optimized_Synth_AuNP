@@ -1,0 +1,66 @@
+{
+ "doi": "10.1039/c9ra07147d",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of HAuCl4 with sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A volume of 100 mL of an aqueous solution of HAuCl4 (1.0 mmol L−1) was heated and stirred gently with a magnetic Teflon-coated bar."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 1.0,
+     "concentration_mM": 300,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.0 mL of a 0.3 mol L−1 solution of sodium citrate preheated to 90 °C was added"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "When the temperature of the HAuCl4 solution reached 90 °C, 1.0 mL of a 0.3 mol L−1 solution of sodium citrate preheated to 90 °C was added"
+   },
+   "time_min": {
+    "value": 8,
+    "evidence": "After 8 minutes of reaction, the reaction mixture was removed from the heat and cooled to room temperature"
+   },
+   "pH": {
+    "value": 3.5,
+    "evidence": "the pH of the mixture, measured at room temperature, was maintained at 3 to 4"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 24,
+     "sd": null,
+     "evidence": "The average particle size of the formed Au NPs measured by transmission electron microscopy (TEM) was 24 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 530,
+     "evidence": "UV-vis analysis (Fig. 1d) showed the decreased red color intensity of the gold colloid in aqueous solution by absorption of the plasmon peak surface (530 nm)"
+    }
+   },
+   "post_synthesis_modification": "dibutyl-dichalcogenide coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of dibutyl-dichalcogenides and hybrid materials is not a gold nanoparticle synthesis and is not included. The post-synthesis modification is inferred from the description of functionalization with dibutyl-dichalcogenides.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

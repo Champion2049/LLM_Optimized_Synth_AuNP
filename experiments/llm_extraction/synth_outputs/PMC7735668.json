@@ -1,0 +1,34 @@
+{
+  "doi": "10.1021/acsami.0c15430",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "nonseeded CTAB/AgNO3/ascorbic acid/NaBH4 gold nanorod synthesis",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 1200, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1.2 L of an aqueous solution of cetyltrimethylammonium bromide (CTAB; 0.1 M)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "mixed with HAuCl4 (1 mM)"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 1.2, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1.2 mL of AgNO3 (0.2 M)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 2.4, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "ascorbic acid (1 M, 2.4 mL)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 1.2, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "NaBH4 (0.01 M, 1.2 mL)"}
+      ],
+      "temperature_C": {"value": 25, "evidence": "the reaction vessel was moved to a water bath (25 °C)"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "mesoporous silica coating, Gd2O(CO3)2 shell, then PLGA-PEG grafting"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Reaction time: 1 h then overnight, so time left null. Only aspect ratio (about 4.5) given, no rod dimensions. Reported sizes/LSPR peaks belong to the silica/Gd-coated composite, not the bare rods."
+}

@@ -1,0 +1,24 @@
+{
+  "doi": "10.2147/ijn.s527082",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich", "route_reason": "boiling HAuCl4 reduced with trisodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 20, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "dissolved in 20 mL of water in a beaker on a stirring hotplate to achieve a final concentration of 1 mM"},
+        {"role": "reducer", "name": "trisodium citrate dihydrate", "volume_mL": 2, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "2 mL of a 1% solution of trisodium citrate dihydrate"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "rapidly added to the vigorously stirred boiling solution"},
+      "time_min": null, "pH": null,
+      "product": {"shape": "sphere",
+        "tem_diameter_nm": {"value": 12, "sd": null, "evidence": "This preparation resulted in particles of approximately 12 nm in diameter"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 20, "evidence": "the bare GNPs have a hydrodynamic size (dH) of approximately 20 nm"},
+        "zeta_mV": {"value": -54.5, "evidence": "the surface charge of the bare gold nanoparticles is negative (ζ= −54.5 mV)"},
+        "spr_nm": {"value": 518, "evidence": "with a plasmonic peak at 518 nm"}},
+      "post_synthesis_modification": "peptide functionalisation ((GC)2-FITC and RGD(GC)2-FITC)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Spherical shape from UV-vis statement 'characteristic of spherical nanoparticles with a 12 nm diameter'. The 12 nm size is stated without naming the technique."
+}

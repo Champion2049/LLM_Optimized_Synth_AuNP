@@ -1,0 +1,166 @@
+{
+ "doi": "10.3390/nano11112775",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Turkevich",
+   "route_reason": "citrate-stabilized AuNPs",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": 4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 mM citrate–stabilized AuNPs"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate dihydrate",
+     "volume_mL": null,
+     "concentration_mM": 4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 mM citrate–stabilized AuNPs"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "citrate–stabilized AuNPs"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "citrate–stabilized AuNPs"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12,
+     "sd": 1,
+     "evidence": "size 12 ± 1 nm according to transmission electron microscopy [TEM]"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 17.3,
+     "sd": 2.1,
+     "evidence": "17.3 ± 2.1 nm according to dynamic light scattering [DLS] analysis"
+    },
+    "zeta_mV": {
+     "value": -33.6,
+     "sd": 2.0,
+     "evidence": "a zeta potential of −33.6 ± 2.0 mV according to DLS"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "the surface plasmon resonance maximum at 520 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "noncovalent siRNA coating",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate dihydrate",
+     "volume_mL": 1,
+     "concentration_mM": 4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "washed with 1 mL of 4 mM sodium citrate dihydrate"
+    },
+    {
+     "role": "other",
+     "name": "siRNA",
+     "volume_mL": null,
+     "concentration_mM": 0.72,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "incubated with 0.72 μM siRNA"
+    },
+    {
+     "role": "other",
+     "name": "NaCl",
+     "volume_mL": null,
+     "concentration_mM": 5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "in the presence of either 5 or 10 mM NaCl"
+    },
+    {
+     "role": "other",
+     "name": "Mg(CH3COO)2",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "in the presence of either 5 or 10 mM NaCl and either Mg(CH3COO)2 or MgSO4"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "22 h at room temperature"
+   },
+   "time_min": {
+    "value": 1320,
+    "evidence": "incubated with 0.72 μM siRNA for 22 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13,
+     "sd": 1,
+     "evidence": "the size and monodispersity of the obtained core nanoparticles were determined using TEM (13 ± 1 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 25,
+     "sd": 9,
+     "evidence": "DLS (25 ± 9 nm)"
+    },
+    "zeta_mV": {
+     "value": -44,
+     "sd": 1,
+     "evidence": "the zeta potential of the core nanoparticles proved to be −44 ± 1 mV"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "the surface plasmon resonance maximum at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "siRNA coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "siRNA",
+   "carrier_synthesis_id": "S2",
+   "metric": "surface_density",
+   "definition_given": null,
+   "value": 29,
+   "particle_size_nm": 13,
+   "surface_chemistry": "noncovalent",
+   "evidence": "the density of siRNA molecules on the AuNP surface was 29 ± 6"
+  }
+ ],
+ "notes": "The AuNP-siRNA synthesis is a modification of a previously published technique. The lipid film and peptide conjugate are not gold nanoparticle syntheses. The TEM and DLS data for MLNCs are not directly attributable to a single synthesis but are part of a complex multi-step process involving lipid envelopes and fractionation.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

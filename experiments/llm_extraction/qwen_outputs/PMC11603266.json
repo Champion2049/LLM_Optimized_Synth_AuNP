@@ -1,0 +1,63 @@
+{
+ "doi": "10.1021/acsomega.4c07608",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 0.3,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of 300 nM HAuCl4 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 1.8,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.153,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.8 mL of sodium citrate solution (0.0153 g/mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated to boiling"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "reacted for 10 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10.95,
+     "sd": null,
+     "evidence": "AuNPs with a mean particle size of 10.95 nm were watched via particle size distribution map"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -8.44,
+     "evidence": "the zeta potential of the AuNPs converted from −5.42 to −8.44 mV after being coupled with the oligonucleotide DNA2-SH"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "DNA2 conjugation"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Only the AuNPs synthesis is described in detail. The UCNPs synthesis is also described but they are not gold nanoparticles.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

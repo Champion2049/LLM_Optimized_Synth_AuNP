@@ -1,0 +1,221 @@
+{
+ "doi": "10.1039/d4na00280f",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth process with CTAB and ascorbic acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 0.2 M CTAB solution mixed with HAuCl4 (0.5 mM, 5 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Freshly prepared 600 μL of 0.1 M ice cold NaBH4 is added to the solution under vigorous stirring."
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 45,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "For growth solution, 45 mL of 0.2 M CTAB and HAuCl4 (5 mM, 9 mL) are mixed with 112.5 μL of both 0.1 M AgNO3 and 1.22 M HCl, in that order."
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 5.5,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Freshly made ascorbic acid (10 mM, 5.5 mL) is added to the growth solution under vigorous stirring"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 9,
+     "concentration_mM": 5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "For growth solution, 45 mL of 0.2 M CTAB and HAuCl4 (5 mM, 9 mL) are mixed with 112.5 μL of both 0.1 M AgNO3 and 1.22 M HCl, in that order."
+    },
+    {
+     "role": "other",
+     "name": "AgNO3",
+     "volume_mL": 0.1125,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "112.5 μL of both 0.1 M AgNO3 and 1.22 M HCl"
+    },
+    {
+     "role": "other",
+     "name": "HCl",
+     "volume_mL": 0.1125,
+     "concentration_mM": 1220,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "112.5 μL of both 0.1 M AgNO3 and 1.22 M HCl"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "The temperature is kept at 30 °C for the growth."
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "The growth solution is incubated overnight at 30 °C"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 15.4,
+     "sd": 1.6,
+     "evidence": "The length (L) and diameter (D) of colloidal AuNRs are ∼63.5 ± 4.0 nm and ∼15.4 ± 1.6 nm, respectively"
+    },
+    "rod_length_nm": {
+     "value": 63.5,
+     "sd": 4.0,
+     "evidence": "The length (L) and diameter (D) of colloidal AuNRs are ∼63.5 ± 4.0 nm and ∼15.4 ± 1.6 nm, respectively"
+    },
+    "hydrodynamic_nm": {
+     "value": 61,
+     "evidence": "For non-spherical particles, DLS can only approximate one dimension (a peak at ∼61 nm)"
+    },
+    "zeta_mV": {
+     "value": 49,
+     "evidence": "The zeta potential estimates for AuNRs and AuNPs were obtained as ∼+49 mV and ∼+38 mV, respectively."
+    },
+    "spr_nm": {
+     "value": 819,
+     "evidence": "S2(a)†] at 508 nm and 819 nm, corresponding to the surface plasmon oscillations along transverse and longitudinal axes, respectively."
+    }
+   },
+   "post_synthesis_modification": "CTAB coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed-mediated growth process with citrate and CTAB ligand exchange",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "freshly prepared 300 μL of ice cold NaBH4 (0.1 M) is added to a 10 mL solution of 0.25 mM HAuCl4 and sodium citrate."
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.3,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "freshly prepared 300 μL of ice cold NaBH4 (0.1 M) is added to a 10 mL solution of 0.25 mM HAuCl4 and sodium citrate."
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "freshly prepared 300 μL of ice cold NaBH4 (0.1 M) is added to a 10 mL solution of 0.25 mM HAuCl4 and sodium citrate."
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 45,
+     "concentration_mM": 80,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a growth solution containing 80 mM CTAB and 0.25 mM gold is prepared."
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 45,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a growth solution containing 80 mM CTAB and 0.25 mM gold is prepared."
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.25,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.25 mL of 100 mM freshly prepared ascorbic acid is added to 45 mL of growth solution under vigorous stirring"
+    }
+   ],
+   "temperature_C": {
+    "value": 50,
+    "evidence": "The temperature can be raised up to 50 °C to dissolve the CTAB faster"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "Stirring is continued for 10 minutes until the solution turns dark red."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 16.1,
+     "sd": 1.5,
+     "evidence": "The average size of spherical particles is calculated to be 16.1 ± 1.5 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 31,
+     "evidence": "the hydrodynamic size of CTAB capped AuNPs is ∼31 nm"
+    },
+    "zeta_mV": {
+     "value": 38,
+     "evidence": "The zeta potential estimates for AuNRs and AuNPs were obtained as ∼+49 mV and ∼+38 mV, respectively."
+    },
+    "spr_nm": {
+     "value": 525,
+     "evidence": "The plasmon absorption band for CTAB capped AuNPs is 525 nm"
+    }
+   },
+   "post_synthesis_modification": "CTAB coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Two syntheses for AuNRs and AuNPs are described. The AuNRs synthesis uses CTAB and ascorbic acid with AgNO3 and HCl. The AuNPs synthesis uses citrate capped seeds and CTAB ligand exchange. Both syntheses include centrifugation steps. The TEM and DLS sizes are reported for both shapes. Zeta potentials are reported for both. The AuNRs have an aspect ratio of ~4. The AuNPs have a TEM size of 16.1 nm and a DLS size of 31 nm, indicating CTAB coating. The AuNRs have a DLS size of ~61 nm. The zeta potentials are +49 mV for AuNRs and +38 mV for AuNPs. The SPR for AuNPs is 525 nm and for AuNRs is 819 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

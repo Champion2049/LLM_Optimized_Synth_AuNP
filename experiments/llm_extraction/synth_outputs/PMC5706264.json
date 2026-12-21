@@ -1,0 +1,70 @@
+{
+  "doi": "10.3390/ma10111317",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "sodium citrate added to boiling HAuCl4 (Frens method)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 100, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a 1 mM HAuCl4 solution (100 mL) was brought to a rolling boil"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 10, "concentration_mM": 38.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Rapid addition of 38.8 mM sodium citrate solution (10 mL)"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "a 1 mM HAuCl4 solution (100 mL) was brought to a rolling boil"},
+      "time_min": {"value": 10, "evidence": "Boiling was continued for 10 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 14.1, "sd": null, "evidence": "TEM analysis indicated a particle size of 14.1 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 520, "evidence": "had a 520 nm absorption maximum"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate-reduced Au seeds in boiling citrate solution (first step of stepwise growth)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 150, "concentration_mM": 2.2, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a solution of 2.2 mM sodium citrate in Milli-Q water (150 mL)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of 25 mM HAuCl4 was injected"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "After boiling had commenced, 1 mL of 25 mM HAuCl4 was injected"},
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "stepwise citrate growth on seeds at 90 °C (Bastus method)",
+      "uses_seed_from": "S2",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of 25 mM HAuCl4 solution was injected"}
+      ],
+      "temperature_C": {"value": 90, "evidence": "cooled in the same vessel until the temperature was 90 °C and 1 mL of 25 mM HAuCl4 solution was injected"},
+      "time_min": {"value": 30, "evidence": "After 30 min, the reaction was complete."},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 31, "sd": null, "evidence": "cAuNPs with average diameters of 31 nm (cAuNP31, determined by TEM)"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S3 is cAuNP31: injection repeated twice, then dilution (55 mL removed, 53 mL water and 2 mL of 60 mM citrate added) and the whole process repeated three times. S2 is the first seed step of that process. Liposome composite preparation not treated as a gold synthesis."
+}

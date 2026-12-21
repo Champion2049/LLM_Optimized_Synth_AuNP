@@ -1,0 +1,160 @@
+{
+ "doi": "10.3390/pharmaceutics18040504",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction with sodium citrate and sodium borohydride",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_mM": 29.4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 mL of a 29.4 mM tetrachloroauric acid solution was prepared in a flask"
+    },
+    {
+     "role": "reducer",
+     "name": "Na3C6H5O7",
+     "volume_mL": 2,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of 38.8 mM sodium citrate was added dropwise while stirring at 600 rpm"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.075,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of sodium borohydride solution (0.075% w/v in sodium citrate) was added dropwise"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": null,
+     "concentration_mM": 500,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The pH was then adjusted to 8 by adding 0.5 M sodium hydroxide"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "kept at room temperature in ambient air"
+   },
+   "time_min": {
+    "value": 2,
+    "evidence": "After 2 min, 1 mL of sodium borohydride solution was added"
+   },
+   "pH": {
+    "value": 8,
+    "evidence": "The pH was then adjusted to 8 by adding 0.5 M sodium hydroxide"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5.7,
+     "sd": 1.1,
+     "evidence": "STEM showed a uniform population with an average core diameter of 5.7 ± 1.1 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 35,
+     "evidence": "DLS analysis indicated a hydrodynamic diameter of 35 ± 10 nm"
+    },
+    "zeta_mV": {
+     "value": 10,
+     "evidence": "Functionalized sAuNPs exhibited a positive zeta potential of +10 ± 1 mV"
+    },
+    "spr_nm": {
+     "value": 517.5,
+     "evidence": "revealed a strong absorption band centered at 517.5 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "BSA-based nanoparticle synthesis using ethanol precipitation and cross-linking",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "other",
+     "name": "BSA",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 50,
+     "evidence": "50 mg of bovine serum albumin (BSA) was dissolved in 2 mL of Milli-Q water"
+    },
+    {
+     "role": "other",
+     "name": "ethanol",
+     "volume_mL": 8,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "8 mL of cold absolute ethanol was added dropwise while stirring continuously"
+    },
+    {
+     "role": "other",
+     "name": "glutaraldehyde",
+     "volume_mL": 0.012,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.08,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "add 12 μL of 0.08% glutaraldehyde"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirred at 500 rpm for 5 min at room temperature"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "stir the mixture in the dark for 24 h to promote cross-linking"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 209,
+     "evidence": "The average hydrodynamic diameter was approximately 209 nm"
+    },
+    "zeta_mV": {
+     "value": -10.7,
+     "evidence": "The average zeta potential across three replicates was −10.7 ± 0.8 mV"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "f-sAuNPs",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_efficiency_pct",
+   "definition_given": null,
+   "value": 85,
+   "particle_size_nm": 209,
+   "surface_chemistry": "BSA",
+   "evidence": "The encapsulation efficiency of f-sAuNPs within the f-sAuNPs-BSANPs nanosystem was 85 ± 5% (n = 3)"
+  }
+ ],
+ "notes": "The synthesis of sAuNPs is described in detail, including PEGylation. The BSANPs are synthesized separately and characterized. The drug loading refers to the encapsulation of f-sAuNPs within BSANPs. The D3 peptide is synthesized but not used in a gold nanoparticle synthesis. The paper discusses the integration of sAuNPs into BSA-based nanosystems, but the synthesis of the final nanosystem is not described in detail.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

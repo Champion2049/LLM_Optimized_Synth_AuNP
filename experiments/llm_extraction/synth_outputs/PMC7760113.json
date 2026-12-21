@@ -1,0 +1,118 @@
+{
+  "doi": "10.3390/nano10122404",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "cited",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of chloroauric acid, no recipe given",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 521, "evidence": "strong localized plasmon resonance (LSPR) absorption peaks were observed at 521 nm"}
+      },
+      "post_synthesis_modification": "used to make AuNP/PANI composite"
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "CTAB step 1: citrate/NaBH4 seed",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "equal volumes of 0.5 mM HAuCl4 and trisodium citrate"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": null, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "ice-cold aqueous solution of 100 mM sodium borohydride"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 10, "evidence": "were stirred for 10 min followed by dropwise addition"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "CTAB growth solution with ascorbic acid and seed addition",
+      "uses_seed_from": "S2",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 1500, "evidence": "dissolving 1.5 g of CTAB solid powder in 100 mL of 0.5 mM chloroauric acid aqueous solution"},
+        {"role": "gold", "name": "chloroauric acid", "volume_mL": 100, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "100 mL of 0.5 mM chloroauric acid aqueous solution"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": null, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "100 mM ascorbic acid was added into the growth solution"}
+      ],
+      "temperature_C": {"value": 50, "evidence": "The resulting solution was heated at 50 °C with continuous stirring"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 526, "evidence": "The analogous peak was observed at 526 nm for CTAB-capped AuNPs"}
+      },
+      "post_synthesis_modification": "used to make AuNP/PANI composite"
+    },
+    {
+      "id": "S4",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "glutathione-capped AuNPs by NaBH4 reduction",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "chloroauric acid", "volume_mL": null, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "aqueous solutions of 25 mM chloroauric acid and 19 mM GSH"},
+        {"role": "stabilizer", "name": "GSH", "volume_mL": null, "concentration_mM": 19, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "aqueous solutions of 25 mM chloroauric acid and 19 mM GSH"},
+        {"role": "reducer", "name": "sodium borohydride", "volume_mL": null, "concentration_mM": 52.86, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "addition of 52.86 mM sodium borohydride"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": {"value": 8.0, "evidence": "The pH of the solution was adjusted to 8.0"},
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 521, "evidence": "strong localized plasmon resonance (LSPR) absorption peaks were observed at 521 nm"}
+      },
+      "post_synthesis_modification": "used to make AuNP/PANI composite"
+    },
+    {
+      "id": "S5",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "ascorbic acid reduction of chloroauric acid at pH 7-8",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": null, "concentration_mM": 39, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "39 mM aqueous solution of ascorbic acid"},
+        {"role": "gold", "name": "chloroauric acid", "volume_mL": null, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "adding and stirring 1 M aqueous solution of chloroauric acid"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 521, "evidence": "strong localized plasmon resonance (LSPR) absorption peaks were observed at 521 nm"}
+      },
+      "post_synthesis_modification": "used to make AuNP/PANI composite"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "The 521 nm LSPR is stated jointly for citrate-, GSH- and ascorbate-capped AuNPs. CTAB step 3 has several time stages (15 min stirring, 30 min standing), so time left null. Ascorbate pH given as range 7-8 so left null."
+}

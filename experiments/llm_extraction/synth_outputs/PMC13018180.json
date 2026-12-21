@@ -1,0 +1,30 @@
+{
+  "doi": "10.1038/s41467-026-69204-7",
+  "syntheses": [
+    {"id": "S1", "source": "described", "route": "Citrate-NaBH4", "route_reason": "NaBH4 reduction of HAuCl4 in water giving 3-5 nm Au nanoseeds (Martin method)", "uses_seed_from": null,
+     "reagents": [
+      {"role": "reducer", "name": "NaBH4 in NaOH", "volume_mL": 3, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 5.67, "evidence": "5.67 mg of NaBH4 in a 50 mM NaOH solution (3 mL)"},
+      {"role": "gold", "name": "HAuCl4·3H2O in HCl", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 19.6, "evidence": "19.6 mg of HAuCl4·3H2O in a 50 mM HCl solution (1 mL)"},
+      {"role": "solvent", "name": "deionized water", "volume_mL": 96, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "added to 96 mL of D.W. while stirring"}
+     ],
+     "temperature_C": null,
+     "time_min": {"value": 60, "evidence": "the reaction continued for an additional 1 h"},
+     "pH": null,
+     "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+     "post_synthesis_modification": "Attached to aminated SiO2 NPs with PVP to give SiO2@Au"},
+    {"id": "S2", "source": "described", "route": "Seed-Mediated (spheres)", "route_reason": "iterative HAuCl4/ascorbic acid growth of Au seeds on SiO2 in PVP", "uses_seed_from": "S1",
+     "reagents": [
+      {"role": "seed", "name": "SiO2@Au", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 0.2, "evidence": "0.2 mg of SiO2@Au was added to 9.8 mL of 2% (w/v) PVP solution"},
+      {"role": "stabilizer", "name": "PVP", "volume_mL": 9.8, "concentration_mM": null, "concentration_pct_wv": 2, "amount_mmol": null, "mass_mg": null, "evidence": "9.8 mL of 2% (w/v) PVP solution"},
+      {"role": "gold", "name": "HAuCl4", "volume_mL": 0.02, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "20 μL of a 10 mM HAuCl4 solution"},
+      {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.04, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "40 μL of a 10 mM ascorbic acid solution"}
+     ],
+     "temperature_C": null,
+     "time_min": null,
+     "pH": null,
+     "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+     "post_synthesis_modification": null}
+  ],
+  "drug_loading": [],
+  "notes": "S2: HAuCl4 and ascorbic acid added every 5 min for 1, 3, 5, 7, 9 or 11 cycles (SiO2@Au@Au1 to Au11), then 10 min extra stirring; time left null. Au nanoseed size given only as 3-5 nm range. Reported gap sizes (GAu) are not particle diameters. SiO2 core (about 145 nm) is not gold."
+}

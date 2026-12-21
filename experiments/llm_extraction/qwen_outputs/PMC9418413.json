@@ -1,0 +1,152 @@
+{
+ "doi": "10.1039/d1na00120e",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "In situ synthesis of AuNPs on polymer nanoparticles via ultrasound and coordination-reduction mechanism",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The tertiary amine group in the PEG113-b-PDMAEMA24-b-PHPMAn can effectively bind with Au ions due to the chemisorption effect."
+    },
+    {
+     "role": "reducer",
+     "name": "ultrasound",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "ultrasound can provide a “green” alternative method to reduce metal ions to metal nanoparticles without the addition of any reducing agents."
+    },
+    {
+     "role": "stabilizer",
+     "name": "PEG113-b-PDMAEMA24-b-PHPMA1170",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The immobilization of AuNPs on polymeric nanoparticles is confirmed by TEM, UV-Vis and high-angle annular dark-field imaging (HAADF)."
+    },
+    {
+     "role": "other",
+     "name": "NH2OH",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "reducing agent NH2OH was added to reduce the Au precursor and to form larger AuNPs."
+    },
+    {
+     "role": "other",
+     "name": "PVP",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": "0.2",
+     "evidence": "A small quantity of poly(N-vinylpyrrolidone) (PVP) was added to improve the stability of nanocomposites as they can attach to the AuNPs."
+    }
+   ],
+   "temperature_C": {
+    "value": 80,
+    "evidence": "The reactions were conducted in water at 80 °C by fixing the reaction time to 2 hours and varying the catalyst quantities."
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "The reactions were conducted in water at 80 °C by fixing the reaction time to 2 hours and varying the catalyst quantities."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5,
+     "sd": 1,
+     "evidence": "the size of AuNPs was measured as 4–6 nm when TA : Au = 1 : 7"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 115.9,
+     "evidence": "the average hydrodynamic size increased from 56.0 ± 0.9 nm at the DP of 290 to 115.9 ± 1.2 nm at the DP of 1170"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 529,
+     "evidence": "the absorption spectra exhibited a surface plasmon resonance (SPR) band shifting from λmax = 529 nm to 542 nm when the TA : Au ratio changed from 1 : 7 to 1 : 20."
+    }
+   },
+   "post_synthesis_modification": "PEG113-b-PDMAEMA24-b-PHPMA1170 coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "In situ synthesis of PdNPs on polymer nanoparticles via ultrasound and coordination-reduction mechanism",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "Pd ions",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The presence of TA groups in the shell of polymer nanoparticles also allows the immobilization of Pd nanoparticles (PdNPs) through the coordination between the amino groups with Pd ions and subsequent reduction by ultrasound generated reducing species."
+    },
+    {
+     "role": "reducer",
+     "name": "ultrasound",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The successful immobilization of PdNPs on the polymer matrix was confirmed by TEM, UV-Vis spectroscopy and SAED."
+    },
+    {
+     "role": "stabilizer",
+     "name": "PEG113-b-PDMAEMA24-b-PHPMA1170",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The immobilization of PdNPs on the polymer matrix was confirmed by TEM, UV-Vis spectroscopy and SAED."
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 1,
+     "sd": 3,
+     "evidence": "PdNPs with a size of 1–4 nm (TA : Pd: tertiary amine = 1 : 7) and 3–5 nm (TA : Pd: tertiary amine = 1 : 20) were uniformly dispersed on the shell layer of the polymeric nanoparticles."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PEG113-b-PDMAEMA24-b-PHPMA1170 coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of Au and Pd nanocomposites on polymer nanoparticles. The Au synthesis includes growth steps and reusability tests. The Pd synthesis is described but not as detailed as the Au synthesis. The paper also includes catalytic tests for both nanocomposites.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,138 @@
+{
+ "doi": "10.1039/d5ra02274f",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "Classic citrate reduction method for gold nanoparticles",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL 1% (w/v) HAuCl4·3H2O solution"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 4,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 mL 1% (w/v) sodium citrate solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "water was heated to boiling"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Palladium synthesis using PVP, ascorbic acid, and KBr",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "Na2PdCl4",
+     "volume_mL": 3,
+     "concentration_mM": 19,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3 mL aqueous solution of 19 mg mL−1 Na2PdCl4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PVP",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 105,
+     "evidence": "105 mg PVP"
+    },
+    {
+     "role": "reducer",
+     "name": "l-ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 60,
+     "evidence": "60 mg AA"
+    },
+    {
+     "role": "other",
+     "name": "KBr",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 600,
+     "evidence": "600 mg KBr"
+    }
+   ],
+   "temperature_C": {
+    "value": 80,
+    "evidence": "80 °C"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "3 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "tetrahedral",
+    "tem_diameter_nm": {
+     "value": 17.9,
+     "sd": 1.46,
+     "evidence": "17.90 ± 1.46 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 72.5,
+     "evidence": "hydrodynamic diameter of PdNPs shifted from 72.5 nm"
+    },
+    "zeta_mV": {
+     "value": -18.3,
+     "evidence": "zeta potential of PdNPs shifted from −18.3 eV"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "conjugated with Lp-PLA2 mAb1"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AuNP synthesis is described in the 'Synthesis of AuNPs' section. The PdNP synthesis is described in the 'Synthesis of PdNPs' section. The AuNP size is not explicitly stated in the text, but the PdNP size is given as 17.90 ± 1.46 nm. The AuNP hydrodynamic diameter is not explicitly stated, but the PdNP hydrodynamic diameter is given as 72.5 nm before antibody conjugation and 254.4 nm after. The zeta potential of PdNPs is given as -18.3 eV before conjugation and 20.6 eV after. The AuNP zeta potential is given as -21.5 eV before conjugation and 9.3 eV after.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

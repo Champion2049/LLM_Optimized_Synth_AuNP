@@ -1,0 +1,69 @@
+{
+ "doi": "10.1016/j.jsps.2022.06.028",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 4,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "C.myrrh stock solution prepared and mixed with 4 ml volume of (1×10-3) M of HAu Cl4. 3 H2 O."
+    },
+    {
+     "role": "reducer",
+     "name": "C.myrrh extract",
+     "volume_mL": 6,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "when C.myrrh extract (6 ml) was added to 1 mM HAuCl4·3H2O (4 ml) and after 80 min at 25 °C and pH 4.5."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "when C.myrrh extract (6 ml) was added to 1 mM HAuCl4·3H2O (4 ml) and after 80 min at 25 °C and pH 4.5."
+   },
+   "time_min": {
+    "value": 80,
+    "evidence": "when C.myrrh extract (6 ml) was added to 1 mM HAuCl4·3H2O (4 ml) and after 80 min at 25 °C and pH 4.5."
+   },
+   "pH": {
+    "value": 4.5,
+    "evidence": "when C.myrrh extract (6 ml) was added to 1 mM HAuCl4·3H2O (4 ml) and after 80 min at 25 °C and pH 4.5."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 4,
+     "sd": null,
+     "evidence": "The size of C.myrrh@GNPs found in TEM images ranges from 1.68 − 7.86 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -10.8,
+     "evidence": "The analysis of the zeta potential study found (-10.8) mV that indicated the stability of C.myrrh@GNPs at 25 °C."
+    },
+    "spr_nm": {
+     "value": 532,
+     "evidence": "Studying the UV–VIS spectroscopy of C.myrrh@GNPs showed various absorbance peaks, it is found that the surface plasma resonance (SPR) for GNPs strong, and the best peak for the highest absorption λmax=532nm."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes a plant extract-mediated synthesis of GNPs using C.myrrh extract. The synthesis conditions were optimized for extract volume (6 ml), HAuCl4 volume (4 ml), temperature (25 °C), and pH (4.5). The product was characterized by TEM, UV-Vis, and zeta potential. The particle size from TEM is reported as a range (1.68–7.86 nm), but a histogram confirmed 4 nm as the dominant size. The SPR peak is at 532 nm. Zeta potential is -10.8 mV. The paper also mentions DLS size discrepancy due to organic compounds surrounding the GNPs, but no DLS size is reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

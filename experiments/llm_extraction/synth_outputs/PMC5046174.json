@@ -1,0 +1,80 @@
+{
+  "doi": "10.1021/acsomega.6b00184",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/NaBH4 seeds for nanorod growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.025, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "25 μL of a 0.05 M HAuCl4 solution was added to 4.7 mL of a 0.1 M CTAB solution"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 4.7, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "25 μL of a 0.05 M HAuCl4 solution was added to 4.7 mL of a 0.1 M CTAB solution"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.3, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "300 μL of a freshly prepared 0.01 M NaBH4 solution was then injected under vigorous stirring"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 30, "evidence": "keeping the seed solution for 30 min at room temperature before use"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/5-bromosalicylic acid, AgNO3 and ascorbic acid seeded rod growth (L-LSPR 803 nm)",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 50, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "45 mg of 5-bromosalicylic acid was added to 50 mL of 0.05 M CTAB"},
+        {"role": "shape_director", "name": "5-bromosalicylic acid", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 45, "evidence": "45 mg of 5-bromosalicylic acid was added to 50 mL of 0.05 M CTAB"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.48, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "480 μL of 0.01 M AgNO3 and 500 μL of 0.05 M HAuCl4 were added to the mixture"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.5, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "480 μL of 0.01 M AgNO3 and 500 μL of 0.05 M HAuCl4 were added to the mixture"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.13, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "130 μL of a 0.1 M ascorbic acid solution was added under vigorous stirring"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.08, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "followed by 80 μL of the seed solution"}
+      ],
+      "temperature_C": {"value": 25, "evidence": "After 30 min at 25 °C, 130 μL of a 0.1 M ascorbic acid solution was added"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 56, "sd": 4, "evidence": "presented a length and diameter of 56 ± 4 and 16 ± 2 nm, respectively, with an aspect ratio of 3.6, as determined from TEM images"},
+        "rod_width_nm": {"value": 16, "sd": 2, "evidence": "presented a length and diameter of 56 ± 4 and 16 ± 2 nm, respectively, with an aspect ratio of 3.6, as determined from TEM images"},
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 803, "evidence": "The resulting Au NRs displayed an L-LSPR with an absorption maximum at 803 nm"}
+      },
+      "post_synthesis_modification": "lipoic acid and/or PEG-SH ligand exchange of CTAB-stabilised rods"
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "two-step rod growth then 90 C reshaping to blue-shift L-LSPR to 604 nm",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 50, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "45 mg of 5-bromosalicylic acid was added to 50 mL of 0.05 M CTAB"},
+        {"role": "shape_director", "name": "5-bromosalicylic acid", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 45, "evidence": "45 mg of 5-bromosalicylic acid was added to 50 mL of 0.05 M CTAB"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.48, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "480 μL of 0.01 M AgNO3 and 500 μL of 0.05 M HAuCl4 were added to the mixture"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.5, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "480 μL of 0.01 M AgNO3 and 500 μL of 0.05 M HAuCl4 were added to the mixture"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.13, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "130 μL of a 0.1 M ascorbic acid solution was added under vigorous stirring"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.08, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "followed by 80 μL of the seed solution"}
+      ],
+      "temperature_C": {"value": 25, "evidence": "After 2 h at 25 °C, 130 μL of a 0.1 M ascorbic acid solution was added"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 58, "sd": 4, "evidence": "presented a length and diameter of 58 ± 4 nm and 34 ± 4 nm, respectively, with an aspect ratio of 1.7, as determined from TEM images"},
+        "rod_width_nm": {"value": 34, "sd": 4, "evidence": "presented a length and diameter of 58 ± 4 nm and 34 ± 4 nm, respectively, with an aspect ratio of 1.7, as determined from TEM images"},
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 604, "evidence": "the temperature was maintained until the L-LSPR band of the Au NRs blue-shifted to 604 nm"}
+      },
+      "post_synthesis_modification": "second step: pelleted rods redispersed in CTAB/5-bromosalicylic acid with 700 uL 0.01 M AgNO3, 500 uL 0.05 M HAuCl4 and 250 uL ascorbic acid and heated slowly to 90 C until the L-LSPR blue-shifted to 604 nm; later lipoic acid and/or PEG-SH ligand exchange"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S3 uses the S2 recipe with a 2 h (not 30 min) wait at 25 C, giving a 660 nm L-LSPR, followed by a heated overgrowth step at 90 C; the stated reaction times are 'at least 4 h' so time_min left null for both. Seeds for S3 are 'described previously for the 803 nm rods' (S1)."
+}

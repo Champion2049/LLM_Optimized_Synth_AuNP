@@ -1,0 +1,34 @@
+{
+  "doi": "10.2147/ijn.s513628",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB seed-mediated procedure with NaBH4 seeds and ascorbic acid/AgNO3 growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4 (seed)", "volume_mL": null, "concentration_mM": 0.3, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a 0.3 mm HAuCl4 solution in a matrix of 0.1 M CTAB"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": null, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a 0.3 mm HAuCl4 solution in a matrix of 0.1 M CTAB"},
+        {"role": "reducer", "name": "NaBH4 (ice-cold)", "volume_mL": null, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "reduced in ice-cold 10 mm NaBH4 to generate the seed solution"},
+        {"role": "gold", "name": "HAuCl4 (growth)", "volume_mL": null, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "reducing 0.5 mm HAuCl4 solution in a 0.1 M CTAB matrix using ascorbic acid"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.12, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "120 μL of the seed solution were added to the growth solution"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "allowed to rest for 30 min at 30 °C"},
+      "time_min": {"value": 30, "evidence": "allowed to rest for 30 min at 30 °C"},
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": {"value": 41, "evidence": "the Z potential was found to be +41 mV for the AuNRs-CTAB"},
+        "spr_nm": {"value": 799, "evidence": "characteristic plasmon peak at 799 nm"}
+      },
+      "post_synthesis_modification": "CTAB replaced by HS-PEG-OMe and HS-PEG-COOH, then MTX-containing Diels-Alder adduct, then loaded onto exosomes"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Hydrodynamic sizes reported as two peaks (2 and 43 nm), so not recorded. Seed and growth are one-pot descriptions in a single synthesis (seed volume 120 uL added to growth solution). No TEM size of AuNRs in the excerpt."
+}

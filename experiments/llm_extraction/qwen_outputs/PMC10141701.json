@@ -1,0 +1,108 @@
+{
+ "doi": "10.3390/pharmaceutics15041298",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.0414,
+     "concentration_mM": null,
+     "concentration_pct_wv": 50,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "41.4 µL of 50% (w/v) HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 0.404,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "404 µL of trisodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated to boiling"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "a few minutes"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 30,
+     "sd": null,
+     "evidence": "average diameter of 30 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -38.5,
+     "evidence": "zeta potential increased from −38.5 to −10 ± 3 mV"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "UV/Vis spectrum showed a strong absorption at 520 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "coating with GdL",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "GdL",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "aqueous solution of GdL"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 240,
+    "evidence": "stirring was continued for 4 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 181,
+     "sd": 21,
+     "evidence": "particle size increased to 181 ± 21 nm"
+    },
+    "zeta_mV": {
+     "value": -10,
+     "evidence": "zeta potential increased from −38.5 to −10 ± 3 mV"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "Gd coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The Gd-AuNP synthesis is a modification of the AuNP synthesis, using the same AuNPs as a base. The Gd-AuNP is a coated version of the AuNP. The hydrodynamic size is reported from DLS, while the TEM size is for the core. The zeta potential is reported for both AuNP and Gd-AuNP.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

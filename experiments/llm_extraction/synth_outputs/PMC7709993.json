@@ -1,0 +1,31 @@
+{
+  "doi": "10.1002/advs.202000763",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of HAuCl4 at boiling",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 100, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 10, "evidence": "HAuCl4·3H2O (10 mg) was dissolved in 100 mL of ultrapure water"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "10 mg mL−1 sodium citrate solution was added"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "heated until boiling"},
+      "time_min": {"value": 15, "evidence": "The solution was boiled with stirring for 15 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Citrate volume adjusted to give 20 and 40 nm GNPs; the text says these sizes were produced (TEM in supplementary) but does not state a measured TEM size, so not recorded. Gold film nanotriangle array is not a nanoparticle synthesis."
+}

@@ -1,0 +1,50 @@
+{
+  "doi": "10.1021/acsnano.3c07475",
+  "syntheses": [
+    {
+      "id": "S1", "source": "cited", "route": "Seed-Mediated (spheres)", "route_reason": "Au nano-octahedra by seed-mediated growth cited from earlier work", "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": "other", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Other", "route_reason": "glutathione-directed overgrowth of chiral cubes on octahedra in CTAB", "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": null, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "containing CTAB (0.1 M), ascorbic acid (0.1 M)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": null, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "CTAB (0.1 M), ascorbic acid (0.1 M), HAuCl4 (0.01 M)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.6, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "The volumes of the HAuCl4 solution were 600, 800, and 1000 μL for the synthesis of the CGNCs with L values of 150, 170, and 190 nm, respectively."},
+        {"role": "shape_director", "name": "GSH", "volume_mL": null, "concentration_mM": 2.75, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4 (0.01 M), GSH (2.75 mM), and DI water"}
+      ],
+      "temperature_C": {"value": 35, "evidence": "After 3 h of storage at 35 °C"},
+      "time_min": {"value": 180, "evidence": "After 3 h of storage at 35 °C"},
+      "pH": null,
+      "product": {"shape": "cube", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3", "source": "described", "route": "Other", "route_reason": "same as S2 with 800 uL HAuCl4", "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.8, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "The volumes of the HAuCl4 solution were 600, 800, and 1000 μL for the synthesis of the CGNCs with L values of 150, 170, and 190 nm, respectively."}
+      ],
+      "temperature_C": {"value": 35, "evidence": "After 3 h of storage at 35 °C"},
+      "time_min": {"value": 180, "evidence": "After 3 h of storage at 35 °C"},
+      "pH": null,
+      "product": {"shape": "cube", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S4", "source": "described", "route": "Other", "route_reason": "same as S2 with 1000 uL HAuCl4", "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1.0, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "The volumes of the HAuCl4 solution were 600, 800, and 1000 μL for the synthesis of the CGNCs with L values of 150, 170, and 190 nm, respectively."}
+      ],
+      "temperature_C": {"value": 35, "evidence": "After 3 h of storage at 35 °C"},
+      "time_min": {"value": 180, "evidence": "After 3 h of storage at 35 °C"},
+      "pH": null,
+      "product": {"shape": "cube", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Chiral gold nanocubes (CGNC); sizes are edge lengths L (150, 170, 190 nm for 600, 800, 1000 uL HAuCl4), not diameters, so no TEM diameter recorded. HAuCl4 stock is 0.01 M, CTAB 0.1 M, ascorbic acid 0.1 M, GSH 2.75 mM; volumes of the other reagents not given. Volumes of S3/S4 share the S2 sentence as evidence. Octahedra edge ~30 nm."
+}

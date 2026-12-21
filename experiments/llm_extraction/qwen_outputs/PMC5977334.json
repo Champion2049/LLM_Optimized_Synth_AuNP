@@ -1,0 +1,173 @@
+{
+ "doi": "10.3390/nano8050320",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "synthesis using tea extract as reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 0.1,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.1 mL of a tetrachloroauric acid (HAuCl4∙3H2O) solution (0.1 M) was added"
+    },
+    {
+     "role": "reducer",
+     "name": "black tea extract",
+     "volume_mL": 6,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "6 mL of each tea solution was transferred to a glass vial"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirring for 20 min at room temperature"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "stirring for 20 min at room temperature"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 16,
+     "sd": 8,
+     "evidence": "the average particle sizes being in the 8–24 nm and 57–113 nm ranges, respectively"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 538,
+     "evidence": "the characteristic surface plasmon resonance (SPR) band of AuNPs (538 nm)"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "synthesis using tea extract as reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 0.1,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.1 mL of a tetrachloroauric acid (HAuCl4∙3H2O) solution (0.1 M) was added"
+    },
+    {
+     "role": "reducer",
+     "name": "black tea extract",
+     "volume_mL": 6,
+     "concentration_mM": null,
+     "concentration_pct_wv": 5,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "6 mL of each tea solution was transferred to a glass vial"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirring for 20 min at room temperature"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "stirring for 20 min at room temperature"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 83,
+     "sd": 25,
+     "evidence": "the average particle sizes being in the 8–24 nm and 57–113 nm ranges, respectively"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 566,
+     "evidence": "the absorption band at 566 nm observed for the AuNPs 5% tea solution"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "synthesis using tea extract as reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 0.1,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.1 mL of a tetrachloroauric acid (HAuCl4∙3H2O) solution (0.1 M) was added"
+    },
+    {
+     "role": "reducer",
+     "name": "black tea extract",
+     "volume_mL": 6,
+     "concentration_mM": null,
+     "concentration_pct_wv": 10,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "6 mL of each tea solution was transferred to a glass vial"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirring for 20 min at room temperature"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "stirring for 20 min at room temperature"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 85,
+     "sd": 28,
+     "evidence": "the average particle sizes being in the 8–24 nm and 57–113 nm ranges, respectively"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 602,
+     "evidence": "that at ca. 602 nm for the larger-sized AuNPs 10% tea (57–113 nm)"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes three different syntheses using tea extracts with varying concentrations (1%, 5%, and 10% w/v). Each synthesis is associated with a different particle size and SPR band. The tea extract acts as both a reducing and stabilizing agent. The TEM sizes are derived from the size distribution histograms. The SPR bands are reported for each sample. The paper also discusses catalytic activity of the AuNPs in the reduction of 4-nitrophenol, but no drug loading data is provided.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

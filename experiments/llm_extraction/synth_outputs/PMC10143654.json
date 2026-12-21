@@ -1,0 +1,220 @@
+{
+  "doi": "10.3390/nano13081312",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of HAuCl4 (Frens method) to make 30 nm spherical seeds",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 2.5, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "2.5 mL of 1% HAuCl4"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 3.5, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "3.5 mL of 1% sodium citrate"},
+        {"role": "solvent", "name": "water", "volume_mL": 244, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "244 mL of water was boiled"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "244 mL of water was boiled in an Erlenmeyer flask while stirring on a magnetic stirrer"},
+      "time_min": {"value": 15, "evidence": "The solution was mixed for 15 min."},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 30, "sd": null, "evidence": "gold nanospheres with an average diameter of 30 nm were synthesized"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "growth of 30 nm citrate seeds into nanostars with AgNO3 and ascorbic acid",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "seed", "name": "30 nm gold nanosphere colloid", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of a colloid of 30 nm gold nanospheres"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.6, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "600 µL of 4 mM AgNO3"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.6, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "600 µL of 100 mM ascorbic acid"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of 1% HAuCl4"},
+        {"role": "pH", "name": "HCl", "volume_mL": 0.12, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "120 µL of 1 M HCl"},
+        {"role": "solvent", "name": "water", "volume_mL": 40, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "40 mL of water"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "star",
+        "tem_diameter_nm": {"value": 144.2, "sd": 12.3, "evidence": "core diameter of 144.2 ± 12.3 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 900, "evidence": "The main LPR peaks of AuNRs, AuNSTs, and AuNAs were tuned to laser wavelength 900 nm"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "NaBH4 reduction of HAuCl4 in Triton X-100 to make nanoantenna seeds",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "600 µL of a fresh ice solution of 0.01 M NaBH4"},
+        {"role": "surfactant", "name": "Triton X-100", "volume_mL": 10, "concentration_mM": 150, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 mL 0.15 M Triton X-100"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.085, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "85 µL of 1% HAuCl4"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 60, "evidence": "the seeds were kept for 1 h without stirring"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S4",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "seed-mediated growth of gold nanoantennas in Triton X-100 with ascorbic acid and AgNO3",
+      "uses_seed_from": "S3",
+      "reagents": [
+        {"role": "seed", "name": "gold nanoantenna seeds", "volume_mL": 0.006, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "6 µL of seeds"},
+        {"role": "surfactant", "name": "Triton X-100", "volume_mL": 10, "concentration_mM": 150, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 mL of 0.15 M Triton X-100"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.17, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "170 µL of 1% HAuCl4"},
+        {"role": "pH", "name": "HCl", "volume_mL": 0.03, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "30 µL of 1M HCl"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.0205, "concentration_mM": 788, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "20.5 µL of 0.788 M ascorbic acid"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.102, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "102 µL of 10 mM AgNO3"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 30, "evidence": "The solution was stirred for 30 min while it acquired a blue-green color."},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 28.3, "sd": 2.5, "evidence": "core diameter and spike length of AuNAs were 28.3 ± 2.5 nm and 78.4 ± 10.4 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 900, "evidence": "The main LPR peaks of AuNRs, AuNSTs, and AuNAs were tuned to laser wavelength 900 nm"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S5",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "Duff method: THPC/NaOH reduction of HAuCl4 to make 2 nm gold seeds",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.42, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "420 µL of 1% HAuCl4"},
+        {"role": "solvent", "name": "water", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 mL of water"},
+        {"role": "pH", "name": "NaOH", "volume_mL": 0.055, "concentration_mM": 2000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "55 µL of 2M NaOH"},
+        {"role": "reducer", "name": "THPC", "volume_mL": 0.22, "concentration_mM": null, "concentration_pct_wv": 80, "amount_mmol": null, "mass_mg": null, "evidence": "220 µL of THPC solution (12 µL of 80% THPC dissolved in 1 mL of water)"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 1440, "evidence": "and was kept for 24 h"},
+      "pH": {"value": 4, "evidence": "the pH of the gold seed solution was adjusted to 4"},
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 2, "sd": null, "evidence": "Gold seeds with an average diameter of 2 nm were synthesized"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S6",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "gold shell growth on seed-decorated silica cores with aged HAuCl4, K2CO3 and hydrogen peroxide",
+      "uses_seed_from": "S5",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 0.9, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "one-day aged 0.9 mM HAuCl4"},
+        {"role": "other", "name": "K2CO3", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.5 mg/mL K2CO3 growth solution"},
+        {"role": "reducer", "name": "hydrogen peroxide", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": 0.004, "amount_mmol": null, "mass_mg": null, "evidence": "hydrogen peroxide (0.004%)"},
+        {"role": "seed", "name": "seed-decorated silica cores", "volume_mL": 0.22, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "220 µL of seed-decorated silica cores"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "shell",
+        "tem_diameter_nm": {"value": 141.7, "sd": 5.2, "evidence": "the total particle diameter was 141.7 ± 5.2 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 700, "evidence": "with a maximum near 700 nm"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S7",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "NaBH4 reduction of HAuCl4 in CTAB to make nanorod seeds",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "600 µL of ice-cold 0.5 mM NaBH4"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 mL of 0.2 M CTAB"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 mL of 0.5 mM HAuCl4"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 120, "evidence": "The solution was kept for 2 h."},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S8",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/NaOL seed-mediated growth of gold nanorods with AgNO3 and ascorbic acid",
+      "uses_seed_from": "S7",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 8400, "evidence": "8.4 g CTAB and 1.481 g NaOL were mixed with 300 mL of water"},
+        {"role": "surfactant", "name": "NaOL", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 1481, "evidence": "8.4 g CTAB and 1.481 g NaOL were mixed with 300 mL of water"},
+        {"role": "solvent", "name": "water", "volume_mL": 300, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "8.4 g CTAB and 1.481 g NaOL were mixed with 300 mL of water"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 21.6, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "21.6 mL of 4 mM AgNO3"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 300, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "300 mL of 1 mM HAuCl4"},
+        {"role": "pH", "name": "HCl", "volume_mL": 2.52, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "2.52 mL of fresh concentrated HCl"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.958, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "958 µL of 100 mM ascorbic acid"},
+        {"role": "seed", "name": "gold nanorod seeds", "volume_mL": 0.4806, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "480.6 µL of seeds"}
+      ],
+      "temperature_C": {"value": 28, "evidence": "placed in a thermostat for 12 h at a temperature of 28 °C"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 102.7, "sd": 7.3, "evidence": "the length and thickness of AuNRs are 102.7 ± 7.3 nm and 22.6 ± 1.5 nm, respectively."},
+        "rod_width_nm": {"value": 22.6, "sd": 1.5, "evidence": "the length and thickness of AuNRs are 102.7 ± 7.3 nm and 22.6 ± 1.5 nm, respectively."},
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 900, "evidence": "The main LPR peaks of AuNRs, AuNSTs, and AuNAs were tuned to laser wavelength 900 nm"}
+      },
+      "post_synthesis_modification": "silica shell (24, 30, 57 nm)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Silica core synthesis (l-arginine/TEOS/Stober, 24/45/70 nm SiNPs) is silica, not gold, and is omitted. Gold nanoshell S6 uses 2 nm Duff seeds (S5) adsorbed on silica cores; shell thickness 14.9 nm, silica core 112 nm. S8 growth has multiple time stages (90 min stir, 15 min, 12 h at 28 °C) so time_min is null; CTAB/NaOL solution was preheated to 50 °C. S3 seeds kept on ice (no °C stated). PEG-SH was purchased but no PEG coating step is described. AuNRs additionally received post-synthesis silica shells of 24/30/57 nm thickness (recorded in S8.post_synthesis_modification)."
+}

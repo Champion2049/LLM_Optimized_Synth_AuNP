@@ -1,0 +1,132 @@
+{
+ "doi": "10.3390/s22010311",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5.0,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5.0 mL of boiling and intensively stirred precursor solution (1 mM HAuCl4)"
+    },
+    {
+     "role": "reducer",
+     "name": "strawberry leaf extract",
+     "volume_mL": 0.25,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "different volumes of plant extract (Vextr = 0.25–1.0 mL) were mixed with 5.0 mL of boiling and intensively stirred precursor solution (1 mM HAuCl4)"
+    },
+    {
+     "role": "reducer",
+     "name": "black currant leaf extract",
+     "volume_mL": 0.25,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "different volumes of plant extract (Vextr = 0.25–1.0 mL) were mixed with 5.0 mL of boiling and intensively stirred precursor solution (1 mM HAuCl4)"
+    },
+    {
+     "role": "reducer",
+     "name": "gooseberry leaf extract",
+     "volume_mL": 0.25,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "different volumes of plant extract (Vextr = 0.25–1.0 mL) were mixed with 5.0 mL of boiling and intensively stirred precursor solution (1 mM HAuCl4)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "5.0 mL of boiling and intensively stirred precursor solution"
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "After 5 min the phytosynthesis was stopped"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 14,
+     "evidence": "14 nm according to TEM results"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 30,
+     "evidence": "30 nm according to DLS results"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 525,
+     "evidence": "The optical properties of gold sols are characterized by a surface plasmon resonance (SPR) band at 525–560 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 15.0,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "15 mL of a boiling 1 mM HAuCl4 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 0.75,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "750 µL of 0.1 M sodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "boiling 1 mM HAuCl4 solution"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of gold nanoparticles using plant extracts (strawberry, black currant, and gooseberry) and a citrate-based method (Turkevich). The sizes of the phyto-AuNPs are reported via UV–vis, TEM, and DLS. The pH of the plant extract affects the size and stability of the nanoparticles. The cit-AuNPs are synthesized using the Turkevich method but no specific size or characterization is provided for them.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

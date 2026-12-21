@@ -1,0 +1,211 @@
+{
+ "doi": "10.1039/d1na00473e",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 93,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 9.85,
+     "evidence": "9.85 mg HAuCl4·3H2O (0.25 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "Na3C6H5O7",
+     "volume_mL": 7,
+     "concentration_mM": 0.875,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 25.7,
+     "evidence": "25.7 mg of Na3C6H5O7 (0.875 mM) dissolved in 7 mL of water"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "heated on a hotplate until boiling under vigorous stirring"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "left to boil under vigorous stirring for 15 minutes"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -44,
+     "evidence": "zeta-potentials of −44 mV for the initial citrate-coated AuNP stock"
+    },
+    "spr_nm": {
+     "value": 545,
+     "evidence": "localised surface plasmon resonance (LSPR) λmax was observed at 545 nm"
+    }
+   },
+   "post_synthesis_modification": "MUA coating, PDDA@PSS coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "growth of larger AuNPs using citrate capped seeds",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 80,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4·3H2O (0.25 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "Na3C6H5O7",
+     "volume_mL": null,
+     "concentration_mM": 0.375,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Na3C6H5O7 (0.375 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": "stirred at a moderate speed for 3 hours"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "stirred at a moderate speed for 3 hours"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": -36,
+     "evidence": "zeta-potentials of −36 mV for the AuNP@MUA particles"
+    },
+    "spr_nm": {
+     "value": 549,
+     "evidence": "red-shifted to 549 nm upon the formation of the MUA monolayer"
+    }
+   },
+   "post_synthesis_modification": "MUA coating, PDDA@PSS coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "surfactant-free synthesis method",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 20,
+     "concentration_mM": 125,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "40 μL of HAuCl4·3H2O (125 mM) was diluted in 20 mL Milli-Q water"
+    },
+    {
+     "role": "reducer",
+     "name": "C6H8O6",
+     "volume_mL": null,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "400 μL of 100 mM ascorbic acid"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": null,
+     "concentration_mM": 3,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 μL of 3 mM AgNO3"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": null,
+     "concentration_mM": 5000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 μL of 5 M HCl"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": "solution was stirred at medium speed"
+   },
+   "time_min": {
+    "value": 1,
+    "evidence": "reaction mixture was then left to stir for a minute"
+   },
+   "pH": null,
+   "product": {
+    "shape": "star",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 790,
+     "evidence": "LSPR λmax was observed at 790 nm"
+    }
+   },
+   "post_synthesis_modification": "MUA coating, PDDA@PSS coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AuNP SHIN and AuNS SHIN particles were fabricated using a layer-by-layer (LbL) approach with MUA, PDDA, and PSS coatings. The zeta-potential data indicates successful coatings. The SHIN fabrication was found to be very reproducible and the colloidal stability was improved with the passivating layers. The AuNP SHIN particles showed long-term stability with minimal changes in the UV-Vis spectrum after over a year of storage.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

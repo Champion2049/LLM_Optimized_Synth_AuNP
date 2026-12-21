@@ -1,0 +1,61 @@
+{
+  "doi": "10.3390/nano15030211",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "in situ Au formation by acetylacetone/acetone reduction during polymerisation of nanoMIP",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.2, "concentration_mM": 0.08, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "HAuCl4 (200 μL 0.08mM)"},
+        {"role": "other", "name": "H2O2 (initiator)", "volume_mL": 0.3, "concentration_mM": 651, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "H2O2 (300 μL, 651mM)"},
+        {"role": "reducer", "name": "Acetylacetone/Acetone (2:1)", "volume_mL": 0.5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "500 μL of Acetylacetone/Acetone (2:1)"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 10, "evidence": "were allowed to undergo a polymerisation reaction under N2 flow for 10 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 550, "evidence": "an LSPR peak of nanoMIP-capped AuNPs appeared at 550 nm"}
+      },
+      "post_synthesis_modification": "AuNPs embedded in gluconic acid-imprinted polymer nanoparticles (nanoMIPs, ~250 nm spherical)"
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of HAuCl4 under heating",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.4, "concentration_mM": 125, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "94.6 mL of MilliQ water and 400 µL of 0.125 mol L−1 HAuCl4 were mixed on the heater"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 5, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "then 5 mL of 10 mg/mL sodium citrate was added under stirring"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S2 is the plain citrate AuNPs for electrode tests; 10 mg/mL entered as 1 % w/v. nanoMIP sizes (~250 nm TEM, 100-300 nm DLS) belong to the polymer particles, not gold, so omitted."
+}

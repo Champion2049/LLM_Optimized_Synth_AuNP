@@ -1,0 +1,233 @@
+{
+ "doi": "10.1038/s41598-017-05939-0",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "chemical reduction with sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a 50 ml 0.01% HAuCl4 solution was heated to boil."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a 1% sodium citrate solution was added quickly into the heated HAuCl4 solution."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "a 50 ml 0.01% HAuCl4 solution was heated to boil."
+   },
+   "time_min": {
+    "value": 8,
+    "evidence": "After a reaction period of 8 minutes"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 25,
+     "sd": 7,
+     "evidence": "The average sizes in diameter are 25 nm, 29 nm, and 74 nm for gold spherical nanoparticles, silver spherical nanoparticles, and star-shaped gold/silver nanoparticles, and the corresponding standard deviations of size are 7 nm, 9 nm, and 25 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 524,
+     "evidence": "absorption peaks are 524 and 416 nm for gold and silver spherical nanoparticles, respectively."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "silver seed-mediated growth",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "AgNO3",
+     "volume_mL": 0.5,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 μl 100 mM AgNO3"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 7.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "600 μl 7.5 mM NaBH4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 0.05,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 μl 100 M sodium citrate"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 2,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 ml 50 mM sodium citrate"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 2,
+     "concentration_mM": 20,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 ml 20 mM ascorbic acid"
+    },
+    {
+     "role": "gold",
+     "name": "AgNO3",
+     "volume_mL": 10,
+     "concentration_mM": 0.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 ml 0.2 mM AgNO3"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "in cold water bath and stirring for 30 minutes"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "It was then stirred over 2 hours."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 29,
+     "sd": 9,
+     "evidence": "The average sizes in diameter are 25 nm, 29 nm, and 74 nm for gold spherical nanoparticles, silver spherical nanoparticles, and star-shaped gold/silver nanoparticles, and the corresponding standard deviations of size are 7 nm, 9 nm, and 25 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 416,
+     "evidence": "absorption peaks are 524 and 416 nm for gold and silver spherical nanoparticles, respectively."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "star-shaped gold/silver synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.02,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 μl 10 mM HAuCl4"
+    },
+    {
+     "role": "gold",
+     "name": "AgNO3",
+     "volume_mL": 0.002,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 μl 10 mM AgNO3"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.004,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 μl 100 mM ascorbic acid"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": 0.33,
+    "evidence": "the solution was pipetted and shaken for 20 seconds."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "star",
+    "tem_diameter_nm": {
+     "value": 74,
+     "sd": 25,
+     "evidence": "The average sizes in diameter are 25 nm, 29 nm, and 74 nm for gold spherical nanoparticles, silver spherical nanoparticles, and star-shaped gold/silver nanoparticles, and the corresponding standard deviations of size are 7 nm, 9 nm, and 25 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 974,
+     "evidence": "While for the star-shaped gold/silver nanoparticle, there are two absorption peaks: 664 and 974 nm."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The star-shaped gold/silver nanoparticle has a tip-to-tip size of 62 nm, but the average diameter is reported as 74 nm. The route for S3 is labeled as 'Other' because the synthesis is described as following a previous literature method without a standard route name.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

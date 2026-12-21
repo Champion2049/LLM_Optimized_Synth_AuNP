@@ -1,0 +1,103 @@
+{
+ "doi": "10.3390/ph13090254",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "green synthesis, EGCG reduces HAuCl4 (formulation F2 characterized)",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4 aqueous solution (2 mL, 0.5 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "EGCG",
+     "volume_mL": 8,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "EGCG aqueous solution (8 mL, 0.109–2.618 mM)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13.6,
+     "sd": 5.1,
+     "evidence": "The size obtained from TEM measurements was 13.6 ± 5.1 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 33.8,
+     "evidence": "dynamic light scattering (DLS) measurements (33.8 ± 2.2 nm, Table 1)"
+    },
+    "zeta_mV": {
+     "value": -24.9,
+     "evidence": "Freshly prepared EGCG-GNPs formulation F2 had a zeta potential of −24.9 ± 0.3 mV"
+    },
+    "spr_nm": {
+     "value": 531,
+     "evidence": "centered at λmax of 531 nm for F1, F2, and F3"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "EGCG",
+   "carrier_synthesis_id": "S1",
+   "metric": "encapsulation_efficiency_pct",
+   "definition_given": null,
+   "value": 92.6,
+   "particle_size_nm": 13.6,
+   "surface_chemistry": "EGCG-capped (F2, EGCG/HAuCl4 0.4:1)",
+   "evidence": "highest drug encapsulation efficiency (92.6 ± 0.6%)"
+  },
+  {
+   "drug": "EGCG",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 31.7,
+   "particle_size_nm": 13.6,
+   "surface_chemistry": "EGCG-capped (F2, EGCG/HAuCl4 0.4:1)",
+   "evidence": "relatively high drug loading capacity (31.7 ± 0.1%)"
+  },
+  {
+   "drug": "EGCG",
+   "carrier_synthesis_id": null,
+   "metric": "encapsulation_efficiency_pct",
+   "definition_given": null,
+   "value": 72,
+   "particle_size_nm": null,
+   "surface_chemistry": "EGCG-capped (F1, EGCG/HAuCl4 0.2:1)",
+   "evidence": "encapsulation efficiency and loading capacity of 72 ± 7.7% and 26.4 ± 2.1%, respectively were obtained at molar ratio of 0.2:1 (F1)"
+  },
+  {
+   "drug": "EGCG",
+   "carrier_synthesis_id": null,
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 26.4,
+   "particle_size_nm": null,
+   "surface_chemistry": "EGCG-capped (F1, EGCG/HAuCl4 0.2:1)",
+   "evidence": "encapsulation efficiency and loading capacity of 72 ± 7.7% and 26.4 ± 2.1%, respectively were obtained at molar ratio of 0.2:1 (F1)"
+  }
+ ],
+ "notes": "Six formulations F1-F6 differ in EGCG concentration (0.109-2.618 mM) but per-formulation concentrations are in Table 1, not text; only F2 recorded as a synthesis. Time: color change 'within 15 min', not a stated reaction time. Loading capacity mapped to loading_content_pct; equations not in text. F1 size only DLS."
+}

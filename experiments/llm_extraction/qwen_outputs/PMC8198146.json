@@ -1,0 +1,134 @@
+{
+ "doi": "10.3390/molecules26113180",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "NaBH4 reduction method with sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.4,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4 (0.5 mL, 4.0 g/L)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.6 mL NaBH4 (0.1 mol/L) solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 2.0,
+     "concentration_mM": 0.025,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "sodium citrate (2.0 mL, 0.025 mmol/L)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "under magnetic stirring"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "the mixture was stirred thoroughly"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "not mentioned"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5.0,
+     "sd": null,
+     "evidence": "AuNPs (5.0 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "strong characteristic absorption peaks at 498 nm and 520 nm of small AuNPs (5 nm) and AuNPs (15 nm)"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "trisodium citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of 0.01% HAuCl4 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 2.0,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.0,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of 1% trisodium citrate solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated to a boil"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "kept boiling for 5 min... boiling for 10 min"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "not mentioned"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": null,
+     "evidence": "AuNPs (15 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "strong characteristic absorption peaks at 498 nm and 520 nm of small AuNPs (5 nm) and AuNPs (15 nm)"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "AuNPs (5 nm) and AuNPs (15 nm) are synthesized separately. Fe3O4@AuNPs and FITC–AuNPs are not gold nanoparticle syntheses but composites. The Fe3O4@AuNPs synthesis uses AuNPs (5 nm) as a component. FITC–AuNPs uses AuNPs (15 nm).",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

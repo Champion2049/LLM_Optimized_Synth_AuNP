@@ -1,0 +1,73 @@
+{
+ "doi": "10.3390/bios12060360",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "in situ chemical reduction of HAuCl4 using methanol",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "synthesized by in situ chemical reduction of HAuCl4 using methanol"
+    },
+    {
+     "role": "reducer",
+     "name": "methanol",
+     "volume_mL": null,
+     "concentration_mM": 24740,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the same volume of 24.74 M of methanol"
+    },
+    {
+     "role": "stabilizer",
+     "name": "GOQDs",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "GOQDs and the HAuCl4 solution were mixed in a volume ratio of 1:5"
+    }
+   ],
+   "temperature_C": {
+    "value": 70,
+    "evidence": "the reaction mixture was heated at 70 °C for 30 min"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "heated at 70 °C for 30 min"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 2,
+     "sd": null,
+     "evidence": "a gold nanoparticle of average diameter size, ~2 nm of stabilized GOQDs"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of GOQDs is described in section 2.3 but is not a gold nanoparticle synthesis and is therefore not included. The synthesis of AuNPs@GOQDs is described in section 2.4 and is included as a gold nanoparticle synthesis.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

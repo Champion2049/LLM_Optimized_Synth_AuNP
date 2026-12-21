@@ -1,0 +1,140 @@
+{
+ "doi": "10.1038/s41598-018-24664-w",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "reduction of AuCl3 using THPC",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Au NPs (1 mM, 10 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "Tetrakis (hydroxymethyl) phosphonium chloride (THPC)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "reducing AuCl3 using THPC"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "not specified"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "not specified"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "not specified"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 2,
+     "sd": 1,
+     "evidence": "Colloidal AuNPs (2–3 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "modified on the surface of aminated SiO2"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "reduction of AgNO3 using ascorbic acid in the presence of PVP",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "SiO2@Au NPs",
+     "volume_mL": 0.1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 100,
+     "evidence": "100 µg SiO2@Au NPs (100 µL)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.1,
+     "concentration_mM": 10000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mM ascorbic acid (100 µL)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PVP",
+     "volume_mL": 0.7,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 µg SiO2@Au NPs (100 µL) were dispersed in 0.7 mL PVP (1 mg/mL)"
+    },
+    {
+     "role": "metal",
+     "name": "AgNO3",
+     "volume_mL": 0.1,
+     "concentration_mM": 10000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AgNO3 (10 mM, 100 µL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "incubated at room temperature"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "incubated for 1 h"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "not specified"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": "not specified"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 430,
+     "evidence": "UV-Vis spectra of the resulting SiO2@Au@Ag solution are shown in Fig. 2, which match well with their corresponding TEM images."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of SiO2@Au NPs involves Au NPs being modified on the surface of aminated SiO2. The SiO2@Au@Ag NPs are formed by depositing Ag on the SiO2@Au NPs. The Au NPs are 2–3 nm in diameter, and the SiO2 NPs are approximately 150 nm in diameter. The Ag shell thickness is adjusted by ascorbic acid concentration.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

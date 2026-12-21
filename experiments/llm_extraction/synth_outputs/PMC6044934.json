@@ -1,0 +1,44 @@
+{
+  "doi": "10.1021/acsomega.7b01335",
+  "syntheses": [
+    {
+      "id": "S1", "source": "cited", "route": "Other",
+      "route_reason": "8 nm AuNPs prepared by an unspecified NaBH4 procedure",
+      "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": null,
+        "tem_diameter_nm": {"value": 8, "sd": null, "evidence": "AuNPs with size of 8 nm were prepared by the NaBH4 procedure"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Other",
+      "route_reason": "GO-catalyzed H2O2 reduction of HAuCl4 (nanoreaction) without HCG",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 0.0063, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "When the HAuCl4 concentration was 6.3 μmoL/L"}
+      ],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": null,
+        "tem_diameter_nm": {"value": 25, "sd": null, "evidence": "the gold nanoparticles in solution were less in the absence of HCG, with an average size of 25 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3", "source": "described", "route": "Other",
+      "route_reason": "GO-catalyzed H2O2 reduction of HAuCl4 (nanoreaction) with HCG added",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 0.0063, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "When the HAuCl4 concentration was 6.3 μmoL/L"}
+      ],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": null,
+        "tem_diameter_nm": {"value": 15, "sd": null, "evidence": "the generated gold nanoparticles with size of 15 nm increased"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Analytical (SERS/RRS) nanoreaction paper, not a preparative synthesis; gold forms in situ. Reagent concentrations for H2O2 and GO in the main system are not stated; conditions for the TCA (60 C, 10 min) and glucose systems are listed but no sizes, so omitted. S2 and S3 refer to the RHCG-HCG-GO-H2O2-HAuCl4 system without and with HCG; sizes are approximate."
+}

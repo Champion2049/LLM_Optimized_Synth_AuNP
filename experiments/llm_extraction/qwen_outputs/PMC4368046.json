@@ -1,0 +1,60 @@
+{
+ "doi": "10.1002/adfm.201302411",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "AuNP quasi-hexagonal patterns prepared by diblock-copolymer micelle nanolithography",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "polystyrene(1056)-block-poly[2-vinylpyridine(HAuCl4)0.25](495)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AuNP quasi-hexagonal patterns were prepared on glass coverslips by means of diblock-copolymer micelle nanolithography as previously described.19 Briefly, substrates were dip-coated with a solution of polystyrene(1056)-block-poly[2-vinylpyridine(HAuCl4)0.25](495) (Polymer Source Inc., Canada) diblock copolymer micelles in o-xylene at a constant pulling rate of 1 mm/s"
+    },
+    {
+     "role": "solvent",
+     "name": "o-xylene",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "substrates were dip-coated with a solution of polystyrene(1056)-block-poly[2-vinylpyridine(HAuCl4)0.25](495) (Polymer Source Inc., Canada) diblock copolymer micelles in o-xylene at a constant pulling rate of 1 mm/s"
+    }
+   ],
+   "temperature_C": {
+    "value": 500,
+    "evidence": "thermally in an oven at 500 °C for 48 h"
+   },
+   "time_min": {
+    "value": 5400,
+    "evidence": "thermally in an oven at 500 °C for 48 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "quasi-hexagonal",
+    "tem_diameter_nm": {
+     "value": 8,
+     "sd": null,
+     "evidence": "nanopatterns consisting of 8 nm high AuNPs (as measured by atomic force microscopy)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "mPEG-triethoxysilane passivation"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of gold nanoparticles is described as part of a nanopatterning process using diblock-copolymer micelle nanolithography. The AuNPs are formed as part of a larger micelle structure and are not synthesized via traditional nanoparticle synthesis routes like Turkevich or seed-mediated growth.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

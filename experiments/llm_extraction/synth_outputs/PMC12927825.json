@@ -1,0 +1,28 @@
+{
+  "doi": "10.2147/ijn.s565641",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "refluxing HAuCl4 reduced by sodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 50, "evidence": "50 mL of an aqueous HAuCl4·3H2O solution (1 mg/mL) to a boil under reflux"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 5.6, "evidence": "5.6 mL of a sodium citrate solution (10 mg/mL) was quickly injected"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "bringing 50 mL of an aqueous HAuCl4·3H2O solution (1 mg/mL) to a boil under reflux and stirring (1300 rpm)"},
+      "time_min": {"value": 15, "evidence": "The mixture was refluxed for another 15 min after the appearance of a wine-red color"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 50, "sd": 5, "evidence": "the average diameter of Au NPs was 50 ± 5 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 542, "evidence": "characteristic UV absorption peak of AuNPs at 542 nm"}
+      },
+      "post_synthesis_modification": "Mixed with tyramine-functionalized MWCNTs and PEDOT:PSS on a screen-printed electrode"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Precursor and citrate given in mg/mL only (1 and 10 mg/mL). TEM size and 542 nm peak are measured on the Au NPs attached to MWCNTs-tyr."
+}

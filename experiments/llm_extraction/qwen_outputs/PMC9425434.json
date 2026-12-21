@@ -1,0 +1,63 @@
+{
+ "doi": "10.1021/acsanm.2c01904",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction process",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 250,
+     "concentration_mM": 0.4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 25,
+     "evidence": "25 mg of dry HAuCl4·3H2O were dissolved in 250 mL MilliQ water to obtain the Au stock solution."
+    },
+    {
+     "role": "reducer",
+     "name": "citrate",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of 1 wt% citrate solution were added with a pipette."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated to boil under reflux in an oil bath."
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "boiling was continued for another 25 min to complete the reduction of all gold ions."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 17,
+     "sd": null,
+     "evidence": "The size of the AuNPs was determined to be around 17 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 525,
+     "evidence": "The UV–Vis spectrum of the wet sample (blue curve) shows an intense extinction peak at ca. 525 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of AuNPs using the citrate reduction method. The AuNPs are characterized as having an average diameter of 17 nm and an SPR peak at 525 nm. The paper also discusses the optical properties of the AuNPs when bound to SiNW arrays, but no drug loading data is provided.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

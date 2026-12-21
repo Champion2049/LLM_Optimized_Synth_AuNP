@@ -1,0 +1,21 @@
+{"doi":"10.3390/pharmaceutics16050669","syntheses":[
+{"id":"S1","source":"described","route":"Turkevich","route_reason":"citrate reduction of refluxing HAuCl4 to make seeds","uses_seed_from":null,
+"reagents":[
+{"role":"gold","name":"HAuCl4·3H2O","volume_mL":100,"concentration_mM":0.3,"evidence":"100 mL of 0.3 mM (0.04%) HAuCl4·3H2O aq. was heated under reflux for 20 min"},
+{"role":"reducer","name":"sodium citrate dihydrate","volume_mL":0.3,"concentration_mM":388,"evidence":"300 µL of 0.388 M (11.4%) sodium citrate dihydrate then added under continuous stirring"}],
+"temperature_C":{"value":null,"boiling_or_reflux":true,"evidence":"was heated under reflux for 20 min"},
+"time_min":null,"pH":null,
+"product":{"shape":"sphere","tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":{"value":20.0,"sd":0.5,"evidence":"with the seeds being ~20.0 ± 0.5 nm in size"},"zeta_mV":{"value":-22.9,"sd":1.0,"evidence":"the zeta potential was −22.9 ± 1.0 mV according to DLS measurements"},"spr_nm":{"value":517,"evidence":"compared to the initial seeds at 517 nm"}},
+"post_synthesis_modification":null},
+{"id":"S2","source":"described","route":"Other","route_reason":"seed-mediated growth of gold urchin-like nanocrystals with dopamine or hydroquinone, Ag and mPEG thiol","uses_seed_from":"S1",
+"reagents":[
+{"role":"gold","name":"HAuCl4·3H2O","volume_mL":0.02,"concentration_mM":100,"evidence":"20 µL of 0.1 M gold salt HAuCl4·3H2O"},
+{"role":"shape_director","name":"AgNO3","volume_mL":0.1,"concentration_mM":0.1,"evidence":"100 µL of 0.1 mM AgNO3"},
+{"role":"seed","name":"citrate capped seeds","volume_mL":0.06,"evidence":"60 µL of citrate capped seeds"},
+{"role":"stabilizer","name":"mPEG thiol","volume_mL":0.08,"concentration_mM":1.7,"evidence":"80 µL of 1.7 mM mPEG thiol"},
+{"role":"reducer","name":"dopamine or hydroquinone","concentration_mM":15,"evidence":"different volumes of either 15 mM HQ (100, 300, 500 and 1000 µL) or 15 mM DA (300, 600, 800 and 1000 µL)"}],
+"temperature_C":{"value":30,"evidence":"maintained at 30 ± 1 °C in an oil bath"},"time_min":{"value":120,"evidence":"allowed to react for 2 h"},"pH":null,
+"product":{"shape":"other","tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":{"value":98.6,"sd":0.6,"evidence":"the average hydrodynamic size for the GNUs was 98.6 ± 0.6 nm"},"zeta_mV":null,"spr_nm":{"value":602,"evidence":"red-shifted to 616 nm and 602 nm before and after purification"}},
+"post_synthesis_modification":"lyophilised with pectin cryoprotectant"}],
+"drug_loading":[],
+"notes":"Shape is urchin-like (branched). Reducer volume varied across samples (100-1000 uL), so no single volume given. Ag:Au ratio 1:1000 was adopted for the optimised GNUs. spr 602 nm is after purification (616 nm before). Seed size measurement method ambiguous (DLS and TEM, TEM range 15-25 nm)."}

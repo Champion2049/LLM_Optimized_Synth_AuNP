@@ -1,0 +1,76 @@
+{
+ "doi": "10.1021/acsomega.0c01795",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "trisodium citrate reduction of boiling HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.42,
+     "concentration_mM": 48.17,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A solution of HAuCl4 (0.42 mL, 48.17 mM)"
+    },
+    {
+     "role": "solvent",
+     "name": "DI water",
+     "volume_mL": 9.58,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "DI water (9.58 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 1,
+     "concentration_mM": 57.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "trisodium citrate (1 mL, 57.80 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "was boiled for 10 min with vigorous stirring"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "rapidly added, stirred, and boiled for 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 15.2,
+     "sd": 2.2,
+     "evidence": "the diameter was found to range from 8.8 to 24.6 nm giving an average of 15.2 ± 2.2 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -59.8,
+     "evidence": "citrate reduced-AuNPs (−59.8 ± 3.2 mV)"
+    },
+    "spr_nm": {
+     "value": 524,
+     "evidence": "characteristic plasmon absorption peak at 524 nm"
+    }
+   },
+   "post_synthesis_modification": "ligand exchange with thiol aptamer (Apt-AuNPs)"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Iron oxide MNP synthesis ignored."
+}

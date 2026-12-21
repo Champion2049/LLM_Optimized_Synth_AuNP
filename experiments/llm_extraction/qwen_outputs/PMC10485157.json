@@ -1,0 +1,79 @@
+{
+ "doi": "10.1016/j.sjbs.2023.103782",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Plant extract-mediated synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mM HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "Kinnow mandarin aqueous peel extract",
+     "volume_mL": 0.05,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 µl of extract obtained from Kinnow mandarin aqueous peel"
+    },
+    {
+     "role": "solvent",
+     "name": "PBS",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "PBS (pH 7.4)"
+    }
+   ],
+   "temperature_C": {
+    "value": 40,
+    "evidence": "incubated in Eppendorf tubes at a temperature of 40 °C"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "period ranging from 24 to 72 h"
+   },
+   "pH": {
+    "value": 7.4,
+    "evidence": "PBS (pH 7.4)"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 30,
+     "sd": null,
+     "evidence": "spherical nanoparticles with a uniform size distribution, ranging from 10 to 50 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 30,
+     "evidence": "hydrodynamic diameter was found to be approximately 30 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 527,
+     "evidence": "UV–Vis spectroscopy revealed a distinctive peak in the absorption spectrum of K-AuNPs, corresponding to the surface plasmon resonance (SPR) of gold nanoparticles. The peak appeared at approximately 527 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the biosynthesis of gold nanoparticles using Kinnow mandarin peel extract. The UV-Vis spectrum shows an SPR peak at 527 nm, indicating spherical nanoparticles. TEM and DLS confirm a size range of 10-50 nm with an average of ~30 nm. The synthesis is plant extract-mediated and is categorized as 'Other' since it does not fit into the standard routes.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

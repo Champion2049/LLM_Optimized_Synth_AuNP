@@ -1,0 +1,348 @@
+{
+ "doi": "10.1038/s41467-024-53407-x",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Polyol",
+   "route_reason": "synthesized by using a polyol-reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the concentrations of HAucl4, PDDA and AgNO3 aqueous were 0.0005 M, 0.0025 M and 0.000025 M respectively."
+    },
+    {
+     "role": "stabilizer",
+     "name": "PDDA",
+     "volume_mL": null,
+     "concentration_mM": 2.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the concentrations of HAucl4, PDDA and AgNO3 aqueous were 0.0005 M, 0.0025 M and 0.000025 M respectively."
+    },
+    {
+     "role": "reducer",
+     "name": "ethylene glycol",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAucl4, PDDA, AgNO3 aqueous solution were added EG in turn"
+    },
+    {
+     "role": "solvent",
+     "name": "ethylene glycol",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAucl4, PDDA, AgNO3 aqueous solution were added EG in turn"
+    }
+   ],
+   "temperature_C": {
+    "value": 220,
+    "evidence": "the precursor solution was placed in an oil bath at 220 °C for 2 h."
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "the precursor solution was placed in an oil bath at 220 °C for 2 h."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 60,
+     "sd": 3.4,
+     "evidence": "aqueous colloidal gold nanoparticles with 60 ± 3.4 nm in diameter were used as the gold source for self-assembly"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Polyol",
+   "route_reason": "synthesized by using a polyol-reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "EG (60 mL), HAuCl4 (1 M, 30 µL), PDDA (1.2 mL) were added to the glass vial in turn."
+    },
+    {
+     "role": "stabilizer",
+     "name": "PDDA",
+     "volume_mL": 1.2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "EG (60 mL), HAuCl4 (1 M, 30 µL), PDDA (1.2 mL) were added to the glass vial in turn."
+    },
+    {
+     "role": "reducer",
+     "name": "ethylene glycol",
+     "volume_mL": 60,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "EG (60 mL), HAuCl4 (1 M, 30 µL), PDDA (1.2 mL) were added to the glass vial in turn."
+    },
+    {
+     "role": "solvent",
+     "name": "ethylene glycol",
+     "volume_mL": 60,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "EG (60 mL), HAuCl4 (1 M, 30 µL), PDDA (1.2 mL) were added to the glass vial in turn."
+    }
+   ],
+   "temperature_C": {
+    "value": 220,
+    "evidence": "the mixed solution was stirred vigorously for 3 min at room temperature and immediately put into the oil bath at 220 °C for 2 h without any disturbing."
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "the mixed solution was stirred vigorously for 3 min at room temperature and immediately put into the oil bath at 220 °C for 2 h without any disturbing."
+   },
+   "pH": null,
+   "product": {
+    "shape": "octahedron",
+    "tem_diameter_nm": {
+     "value": 60,
+     "sd": null,
+     "evidence": "the final products were centrifuged at 27,975 × g for 20 min and rinsed repeatedly with DI water for three times after cooling to room temperature."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "synthesized by seed growth method",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1,4-benzenediol (0.25 M, 480 µL) and HAuCl4 (0.1 M, 600 µL) were added into the gold decahedron seeds colloid solution."
+    },
+    {
+     "role": "reducer",
+     "name": "1,4-benzenediol",
+     "volume_mL": null,
+     "concentration_mM": 250,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1,4-benzenediol (0.25 M, 480 µL) and HAuCl4 (0.1 M, 600 µL) were added into the gold decahedron seeds colloid solution."
+    },
+    {
+     "role": "stabilizer",
+     "name": "PDDA",
+     "volume_mL": null,
+     "concentration_mM": 2.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the concentrations of HAucl4, PDDA and AgNO3 aqueous were 0.0005 M, 0.0025 M and 0.000025 M respectively."
+    },
+    {
+     "role": "gold",
+     "name": "AgNO3",
+     "volume_mL": null,
+     "concentration_mM": 2.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the concentrations of HAucl4, PDDA and AgNO3 aqueous were 0.0005 M, 0.0025 M and 0.000025 M respectively."
+    }
+   ],
+   "temperature_C": {
+    "value": 50,
+    "evidence": "the mixture solution was reacted at 50 °C for several hours."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "the mixture solution was reacted at 50 °C for several hours."
+   },
+   "pH": null,
+   "product": {
+    "shape": "bipyramid",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "synthesized by growing Ag nanoshell on the surface of the Au nanosphere seeds",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "AgNO3",
+     "volume_mL": null,
+     "concentration_mM": 2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "NaHCO3, AgNO3 and AA were added to the colloidal solution of gold nanoparticles in the state of agitation, the final concentration was 10 mM, 2 mM and 10 mM, respectively."
+    },
+    {
+     "role": "reducer",
+     "name": "L-ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "NaHCO3, AgNO3 and AA were added to the colloidal solution of gold nanoparticles in the state of agitation, the final concentration was 10 mM, 2 mM and 10 mM, respectively."
+    },
+    {
+     "role": "stabilizer",
+     "name": "PDDA",
+     "volume_mL": null,
+     "concentration_mM": 2.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the concentrations of HAucl4, PDDA and AgNO3 aqueous were 0.0005 M, 0.0025 M and 0.000025 M respectively."
+    }
+   ],
+   "temperature_C": {
+    "value": 60,
+    "evidence": "The evenly mixed solution was placed in the oven at 60 °C for 1 h, and then cooled to room temperature."
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "The evenly mixed solution was placed in the oven at 60 °C for 1 h, and then cooled to room temperature."
+   },
+   "pH": null,
+   "product": {
+    "shape": "nanocube",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "Pt6+ selective etching"
+  },
+  {
+   "id": "S5",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "synthesized by growing Pd nanoparticles on the surface of the Au nanosphere cores",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "K2PdCl6",
+     "volume_mL": null,
+     "concentration_mM": 2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "NaHCO3, K2PdCl6 and AA were added to the colloidal solution of gold nanoparticles in the state of agitation, the final concentration was 10 mM, 2 mM and 10 mM, respectively."
+    },
+    {
+     "role": "reducer",
+     "name": "L-ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "NaHCO3, K2PdCl6 and AA were added to the colloidal solution of gold nanoparticles in the state of agitation, the final concentration was 10 mM, 2 mM and 10 mM, respectively."
+    },
+    {
+     "role": "stabilizer",
+     "name": "PDDA",
+     "volume_mL": null,
+     "concentration_mM": 2.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the concentrations of HAucl4, PDDA and AgNO3 aqueous were 0.0005 M, 0.0025 M and 0.000025 M respectively."
+    }
+   ],
+   "temperature_C": {
+    "value": 60,
+    "evidence": "The evenly mixed solution was placed in the oven at 60 °C for 12 h."
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "The evenly mixed solution was placed in the oven at 60 °C for 12 h."
+   },
+   "pH": null,
+   "product": {
+    "shape": "nanoparticle",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes a laser-induced ripening process of gold colloidosomes into microspheres, but this is not a synthesis method for gold nanoparticles. The syntheses extracted are for the gold nanoparticles used as building blocks in the colloidosomes.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

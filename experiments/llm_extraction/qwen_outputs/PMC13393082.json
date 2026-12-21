@@ -1,0 +1,158 @@
+{
+ "doi": "10.1021/acs.analchem.6c00075",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method with CTAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of HAuCl4 at 0.5 mM"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of CTAB at 0.2 M"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.6 mL of cold and fresh NaBH4 at 10 mM"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "under vigorous stirring at room temperature"
+   },
+   "time_min": {
+    "value": 45,
+    "evidence": "The solution was incubated for 45 min."
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 40,
+     "sd": 7,
+     "evidence": "the resulting AuNRs showed a length of 40 ± 7 nm"
+    },
+    "rod_width_nm": {
+     "value": 11,
+     "sd": 1,
+     "evidence": "a width of 11 ± 1 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method with CTAB",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of HAuCl4 at 1 Mm"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 100,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of CTAB concentrated at 0.2 M"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 1.8,
+     "concentration_mM": 78,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.8 mL of ascorbic acid at 78 mM"
+    },
+    {
+     "role": "other",
+     "name": "AgNO3",
+     "volume_mL": 3.5,
+     "concentration_mM": 4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3.5 mL of AgNO3 at 4 mM"
+    },
+    {
+     "role": "seed",
+     "name": "AuNR seed solution",
+     "volume_mL": 0.45,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "450 μL of the seed solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "incubated for 3 h at room temperature"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "incubated for 3 h at room temperature"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 40,
+     "sd": 7,
+     "evidence": "the resulting AuNRs showed a length of 40 ± 7 nm"
+    },
+    "rod_width_nm": {
+     "value": 11,
+     "sd": 1,
+     "evidence": "a width of 11 ± 1 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of AuNRs using a seed-mediated growth method with CTAB. The seed solution (S1) is prepared first, followed by the growth solution (S2) using the seed solution. The final AuNRs are characterized by SEM as having a length of 40 ± 7 nm and a width of 11 ± 1 nm. The paper also discusses the fabrication of plasmonic membranes using AuNRs, but this is not a synthesis of AuNRs and is not included in the syntheses list.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

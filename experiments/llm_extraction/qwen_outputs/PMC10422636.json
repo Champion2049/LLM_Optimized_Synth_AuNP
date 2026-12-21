@@ -1,0 +1,73 @@
+{
+ "doi": "10.3390/s23156877",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·4H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Chloroauric acid (HAuCl4·4H2O) was obtained from the Shanghai Chemical Reagent Company (Shanghai, China)."
+    },
+    {
+     "role": "reducer",
+     "name": "Trisodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Trisodium citrate was provided by the Sinopharm Chemical Reagent Co., Ltd. (Shanghai, China)."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13,
+     "sd": null,
+     "evidence": "The TEM image illustrated that the spherical AuNPs were monodispersed in the aqueous phase, with a diameter of approximately 13 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 22.32,
+     "evidence": "The characteristic absorbance band of the AuNPs appeared from 520 to 529 nm, and its hydrodynamic diameter changed from 22.32 to 321.67 nm"
+    },
+    "zeta_mV": {
+     "value": -14.2,
+     "evidence": "As shown in Figure 1G, the citrate-coated AuNPs were −14.2 ± 1.2 mV"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The characteristic absorbance band of the AuNPs appeared from 520 to 529 nm"
+    }
+   },
+   "post_synthesis_modification": "DNA modification"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of AuNPs is described as citrate-coated spherical nanoparticles with a diameter of ~13 nm. The post-synthesis modification involves DNA strands, including aptamers and linkers, to form GAPs. The hydrodynamic diameter increases significantly after DNA modification and hybridization with HCR products.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

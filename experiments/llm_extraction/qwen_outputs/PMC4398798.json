@@ -1,0 +1,71 @@
+{
+ "doi": "10.1016/j.pacs.2015.02.001",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Oxidation and polymerization of dopamine with KMnO4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "other",
+     "name": "dopamine hydrochloride",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 50,
+     "evidence": "A total of 50 mg dopamine hydrochloride was dissolved in 20 mL of deionized water."
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": 0.2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The experiments were conducted with 200 μL of sodium hydroxide."
+    },
+    {
+     "role": "other",
+     "name": "KMnO4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Water-dispersible MNP were prepared according to the protocol described originally described in [29] by an oxidation and polymerization of 3,4-dihydroxy-phenylalanin (DOPA) with KMnO4 [32]."
+    }
+   ],
+   "temperature_C": {
+    "value": 60,
+    "evidence": "Under vigorous stirring, 40 to 400 μL of 1 N NaOH was added to a dopamine hydrochloride solution at 60 °C."
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "Instead of originally proposed 4 hours [29], we kept the reaction overnight at pH=10 and achieved a more homogeneous distribution of MNPs."
+   },
+   "pH": {
+    "value": 10,
+    "evidence": "Instead of originally proposed 4 hours [29], we kept the reaction overnight at pH=10 and achieved a more homogeneous distribution of MNPs."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 48,
+     "sd": 12,
+     "evidence": "TEM images showed the size of 48±12 nm and spherical shape of generated melanin-like nanoparticles before (Figure 3a) and after PEGylation (Figure 3b)."
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves dopamine hydrochloride and KMnO4, but the paper does not report any drug loading or encapsulation metrics. The PEGylation is described as a post-synthesis modification.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,93 @@
+{
+ "doi": "10.3390/mi9120664",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "one-step synthesis without seed or surfactant",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of 0.25 mM chloroauric acid (HAuCl4) solution"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.05,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 μL of AA solution of 100 mM concentration"
+    },
+    {
+     "role": "reducer",
+     "name": "AgNO3",
+     "volume_mL": 0.1,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 μL of AgNO3 solution of 1 mM concentration"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PVP",
+     "volume_mL": 5,
+     "concentration_mM": 2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of polyvinylpyrrolidone (PVP) solution at a 2 mM concentration"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": 0.01,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 μL of 1 M HCl solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "at room temperature"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "the solution was kept for another 3 h at room temperature at rest"
+   },
+   "pH": null,
+   "product": {
+    "shape": "star",
+    "tem_diameter_nm": {
+     "value": 60,
+     "sd": null,
+     "evidence": "the average diameter of the core was almost 60 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 1060,
+     "evidence": "FEM investigation on the extinction properties for the AuNSs with an 88 nm spike length and a 60 nm core shows that the LSPR occurs at 1060 nm"
+    }
+   },
+   "post_synthesis_modification": "centrifugal wash with PVP"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of gold nanostars was performed in a one-step, surfactant-free method. The shape is described as 'star' based on the TEM images. The core diameter is reported as 60 nm, and the LSPR is at 1060 nm. The post-synthesis modification includes a centrifugal wash to remove excess PVP.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

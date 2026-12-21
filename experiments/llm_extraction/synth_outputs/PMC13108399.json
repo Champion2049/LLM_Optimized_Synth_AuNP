@@ -1,0 +1,23 @@
+{
+  "doi": "10.1039/d6ra00153j",
+  "syntheses": [
+    {"id": "S1", "source": "described", "route": "Other", "route_reason": "curcumin reduction of Au(III)/Cu(II) giving Au-Cu nanoalloy", "uses_seed_from": null,
+     "reagents": [
+      {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 2.5, "concentration_mM": 2, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "2.5 mL of 2 mM HAuCl4·3H2O"},
+      {"role": "other", "name": "CuSO4", "volume_mL": 2.5, "concentration_mM": 2, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "2.5 mL of 2 mM CuSO4 solutions"},
+      {"role": "reducer", "name": "curcumin", "volume_mL": 20, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 4.6, "evidence": "0.0046 g of curcumin was dissolved in 20 mL of distilled water"}
+     ],
+     "temperature_C": {"value": 80, "evidence": "10–15 min at 80 °C"},
+     "time_min": null,
+     "pH": {"value": 9, "evidence": "the pH of the solution was adjusted to 9 using Na2CO3"},
+     "product": {"shape": null,
+      "tem_diameter_nm": {"value": 7, "evidence": "average core particle size was estimated to be approximately 7 nm"},
+      "rod_length_nm": null, "rod_width_nm": null,
+      "hydrodynamic_nm": {"value": 17, "evidence": "average hydrodynamic diameter of approximately 17 nm"},
+      "zeta_mV": {"value": -27.9, "evidence": "a zeta potential of −27.9 mV"},
+      "spr_nm": {"value": 550, "evidence": "red-shifted SPR peak at approximately 550 nm"}},
+     "post_synthesis_modification": null}
+  ],
+  "drug_loading": [],
+  "notes": "Au-Cu bimetallic nanoalloy, not pure gold. Reaction time given as a 10-15 min range; metal precursors were first heated 5 min at 80 C. Core size assumed from TEM/HRTEM section but method not explicit."
+}

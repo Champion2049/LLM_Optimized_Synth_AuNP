@@ -1,0 +1,75 @@
+{
+  "doi": "10.3390/polym12112625",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "one-pot microwave reduction of HAuCl4 with KOH in polymer solution",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.33, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.33 mL of HAuCl4 (C = 100 mg·mL−1)"},
+        {"role": "pH", "name": "KOH", "volume_mL": 4, "concentration_mM": 500, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "4 mL of 0.5 M KOH"}
+      ],
+      "temperature_C": {"value": 100, "evidence": "heated up to 100 °C for 3–5 min in a microwave reactor"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 7, "sd": 1, "evidence": "the shape of AuNPs stabilized by PVP 40 kDa was spherical, with an average size 7 ± 1 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 8, "evidence": "which is in good agreement with the results of DLS (d = 8 ± 1 nm)"},
+        "zeta_mV": null,
+        "spr_nm": {"value": 525, "evidence": "which is centered at approximately 525 ± 2 nm"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/HAuCl4/NaBH4 seed solution for rod growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 mL of 0.2 M cetyl trimethylammonium bromide (CTAB) solution"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 mL of 0.5 mM HAuCl4"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.6 mL of freezing 0.01 M NaBH4"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/AgNO3/ascorbic acid growth solution with seed addition",
+      "uses_seed_from": "S2",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 30, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "CTAB (30 mL, 0.2 M)"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 1.5, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "AgNO3 (1.5 mL, 4 mM)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 30, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4 (30 mL, 1 mM)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.42, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.42 mL of 78.8 M ascorbic acid"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.072, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "the first seed solution (72 µL) was added"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "the mixture was incubated at 30 °C overnight"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 770, "evidence": "Absorption spectra of polymer-coated AuNRs are placed in the NIR region at 770 nm"}
+      },
+      "post_synthesis_modification": "centrifuged and resuspended in polymer solutions (PVCL etc.)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S1 is the generic one-pot polymer-stabilised recipe (PVP, PEG, gellan, welan, pectin, kappa-carrageenan, 0.05-4 wt%); the TEM size is for the PVP 40 kDa sample. Rod length given only as a range (40-50 nm) so left null. SPR 525 nm is the typical band for polymer-stabilised AuNPs."
+}

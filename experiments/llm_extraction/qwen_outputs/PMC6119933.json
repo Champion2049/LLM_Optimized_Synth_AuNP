@@ -1,0 +1,121 @@
+{
+ "doi": "10.3390/ma11081363",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 125,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 49,
+     "evidence": "An aqueous solution (125 mL) containing 49 mg of tetrachloroauric (III) acid (HAuCl4·3H2O) was heated until boiling point"
+    },
+    {
+     "role": "reducer",
+     "name": "C6H5Na3O7·2H2O",
+     "volume_mL": 12.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 147,
+     "evidence": "a pre-boiled aqueous solution (12.5 mL) containing 147 mg of sodium citrate tribasic (C6H5Na3O7·2H2O) was added rapidly"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated until boiling point"
+   },
+   "time_min": {
+    "value": 25,
+    "evidence": "The reaction mixture was heated to boiling for an additional 15 min, and then allowed to cool to ~25 °C and left with magnetic stirring overnight"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 14.4,
+     "sd": 1.3,
+     "evidence": "TEM analysis shows that the spherical AuNPs@Citrate have an average size 14.4 nm (SD = 1.3)"
+    },
+    "hydrodynamic_nm": {
+     "value": 18.8,
+     "evidence": "DLS experiments indicated that the AuNPs@Citrate measured 18.80 nm in Z-average"
+    },
+    "zeta_mV": {
+     "value": -43.6,
+     "evidence": "Zeta Potential equal to −43.6 mV/cm"
+    },
+    "spr_nm": {
+     "value": 519,
+     "evidence": "the ruby red colloidal solution of AuNPs@Citrate presents a Localized Surface Plasmon Resonance (LSPR) band at 519 nm"
+    }
+   },
+   "post_synthesis_modification": "EHL conjugation"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "protein conjugation to AuNPs@Citrate",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "EHL",
+     "volume_mL": 0.1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 µL of EHL solution were used"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 120,
+    "evidence": "left under vigorous stirring at room temperature for 2 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 14.4,
+     "sd": 1.3,
+     "evidence": "TEM images confirm lack of aggregation and the stability of the resulting colloidal solution"
+    },
+    "hydrodynamic_nm": {
+     "value": 54.4,
+     "evidence": "The Z-average increased from 18.8 nm (for AuNPs@Citrate) to 54.4 nm for AuNPs@EHL-3"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 528,
+     "evidence": "UV-Vis spectra show a redshift in the LSPR band from 519 nm to 528 nm"
+    }
+   },
+   "post_synthesis_modification": "EHL conjugation"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "EHL",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 17.7,
+   "particle_size_nm": 54.4,
+   "surface_chemistry": "EHL conjugated to AuNPs@Citrate",
+   "evidence": "The AuNPs@EHL obtained (sample AuNPs@EHL-3) show a high percentage of protein functionalized (17.7 g/mL)"
+  }
+ ],
+ "notes": "The synthesis of AuNPs@EHL-3 was selected for biological studies. The conjugation process was optimized by testing different volumes of EHL. The optimal functionalization was achieved with 100 µL of EHL (1090 ± 40 µg/mL) added to 5 mL of AuNPs@Citrate. The conjugated AuNPs@EHL-3 showed no aggregation and a redshift in the LSPR band. The zeta potential was not reported for AuNPs@EHL-3.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

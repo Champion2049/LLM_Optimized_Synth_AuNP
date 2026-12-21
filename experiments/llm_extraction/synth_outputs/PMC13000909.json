@@ -1,0 +1,32 @@
+{
+  "doi": "10.1039/d6ra00281a",
+  "syntheses": [
+    {"id": "S1", "source": "described", "route": "Seed-Mediated (CTAB rods)", "route_reason": "CTAB/NaBH4 seed for gold nanorods", "uses_seed_from": null,
+     "reagents": [
+      {"role": "surfactant", "name": "CTAB", "volume_mL": 1, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.2 M CTAB (1 mL)"},
+      {"role": "gold", "name": "chloroauric acid", "volume_mL": 1, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.5 mM chloroauric acid (1 mL)"},
+      {"role": "reducer", "name": "NaBH4", "volume_mL": 0.12, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "ice-cold 10 mM sodium borohydride 0.12 mL"}
+     ],
+     "temperature_C": null,
+     "time_min": {"value": 2, "evidence": "were mixed for 2 min"},
+     "pH": null,
+     "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+     "post_synthesis_modification": null},
+    {"id": "S2", "source": "described", "route": "Seed-Mediated (CTAB rods)", "route_reason": "CTAB/AgNO3/ascorbic acid growth with seed", "uses_seed_from": "S1",
+     "reagents": [
+      {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.25, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "4 mM silver nitrate (250 µL)"},
+      {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.2 M CTAB (5 mL)"},
+      {"role": "gold", "name": "chloroauric acid trihydrate", "volume_mL": 5, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mM chloroauric acid trihydrate (5 mL)"},
+      {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.07, "concentration_mM": 78.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "78.8 mM ascorbic acid (70 µL)"},
+      {"role": "seed", "name": "seed solution", "volume_mL": 0.024, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "the seed solution (24 µL) was added"}
+     ],
+     "temperature_C": {"value": 30, "evidence": "The final mixture was incubated at 30 °C for 1 h"},
+     "time_min": {"value": 60, "evidence": "The final mixture was incubated at 30 °C for 1 h"},
+     "pH": null,
+     "product": {"shape": "rod", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+      "spr_nm": {"value": 830, "evidence": "∼510 nm (transverse) and ∼830 nm (longitudinal)"}},
+     "post_synthesis_modification": "PEG ligand exchange, azide/alkyne PEG-SH end functionalization and click assembly into nanochains"}
+  ],
+  "drug_loading": [],
+  "notes": "SPR is the longitudinal band; transverse band ~510 nm. No rod dimensions in excerpt."
+}

@@ -1,0 +1,125 @@
+{
+ "doi": "10.1039/d2ra03027f",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 0.5,
+     "evidence": "mixing CTAB (5 mL, 0.20 M), and HAuCl4 (5 mL, 0.50 mM) with ice-cold NaBH4 (0.60 mL, 10 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "evidence": "mixing CTAB (5 mL, 0.20 M), and HAuCl4 (5 mL, 0.50 mM) with ice-cold NaBH4 (0.60 mL, 10 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 200,
+     "evidence": "mixing CTAB (5 mL, 0.20 M), and HAuCl4 (5 mL, 0.50 mM) with ice-cold NaBH4 (0.60 mL, 10 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "intensely stirring at room temperature"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "the solution was left undisturbed at room temperature for 2 hours"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15.0,
+     "sd": 1.4,
+     "evidence": "mean diameters were 15.0 ± 1.4 nm (n = 185)"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -30,
+     "evidence": "Zeta potential values of as-synthesised citrate-capped GNPs and amphiphile-coated GNPs showed that particles had a negative surface charge (up to −30 mV"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "citrate"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "two-step seed-mediated approach",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_mM": 1.0,
+     "evidence": "HAuCl4 (50 mL, 1.0 mM) and AgNO3 (200 μL, 100 mM) were gently mixed with CTAB (50 mL, 0.20 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.55,
+     "concentration_mM": 100,
+     "evidence": "ascorbic acid (550 μL, 100 mM) was added"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 50,
+     "concentration_mM": 200,
+     "evidence": "HAuCl4 (50 mL, 1.0 mM) and AgNO3 (200 μL, 100 mM) were gently mixed with CTAB (50 mL, 0.20 M)"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.2,
+     "concentration_mM": 100,
+     "evidence": "HAuCl4 (50 mL, 1.0 mM) and AgNO3 (200 μL, 100 mM) were gently mixed with CTAB (50 mL, 0.20 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "at room temperature"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "after 6 hours the rods were washed with MilliQ to remove the excess CTAB"
+   },
+   "product": {
+    "shape": "rod",
+    "rod_length_nm": {
+     "value": 44.0,
+     "sd": 4.0,
+     "evidence": "average dimensions determined using TEM were 44.0 (±4.0) by 14.8 (±1.9) nm"
+    },
+    "rod_width_nm": {
+     "value": 14.8,
+     "sd": 1.9,
+     "evidence": "average dimensions determined using TEM were 44.0 (±4.0) by 14.8 (±1.9) nm"
+    },
+    "zeta_mV": {
+     "value": -30,
+     "evidence": "GNRs showed a zeta potential change from positive to negative, indicative of CTAB displacement from the GNR surface by the peptide amphiphiles"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "CTAB"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of 15 nm and 40 nm GNPs and 40 by 15 nm GNRs. The 15 nm GNPs are used as seeds for the 40 nm GNPs and GNRs. The post-synthesis modification for GNPs is citrate, and for GNRs is CTAB. The zeta potential values are reported as up to -30 mV for GNPs and a change from positive to negative for GNRs. The particle sizes are confirmed by TEM and DLS. The peptide amphiphile coating is applied post-synthesis.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,114 @@
+{
+ "doi": "10.1080/10717544.2022.2092238",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "green synthesis using PCSP and HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.002,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 μL, 1 M of HAuCl4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PCSP",
+     "volume_mL": 1.2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 2,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.2 mL, 2 mg/mL of PCSP"
+    }
+   ],
+   "temperature_C": {
+    "value": 80,
+    "evidence": "at 80 °C"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "for 15 minutes"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 30.4,
+     "sd": 3.36,
+     "evidence": "the diameter of 30.4 ± 3.36 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 85.4,
+     "evidence": "analyzed by the DLS method as 85.4 ± 2.2 nm"
+    },
+    "zeta_mV": {
+     "value": -35.7,
+     "evidence": "zeta potential of PCSP-AuNPs was −35.7 ± 0.2 mV"
+    },
+    "spr_nm": {
+     "value": 540,
+     "evidence": "the classical surface plasmon resonance (SPR) band is around 540 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "synthesis with trisodium citrate dihydrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "synthesized gold nanoparticles with trisodium citrate dihydrate (AuNPs)"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "synthesized gold nanoparticles with trisodium citrate dihydrate (AuNPs)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 540,
+     "evidence": "one peak was at ∼540 nm for AuNPs"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The PCSP-AuNPs synthesis was optimized with specific parameters. The AuNPs (Turkevich method) were synthesized for comparison. The zeta potential and hydrodynamic size were measured, but the AuNPs without PCSP were not characterized in detail.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

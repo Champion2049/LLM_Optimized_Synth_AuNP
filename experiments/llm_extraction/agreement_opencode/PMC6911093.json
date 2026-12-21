@@ -1,0 +1,71 @@
+{
+  "doi": "10.1038/s41598-019-55555-3",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "one-pot reaction of HAuCl4 with tryptone at pH 12 with heating; tryptone-stabilized gold nanoparticles",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "HAuCl4.3H2O",
+          "volume_mL": null,
+          "concentration_mM": 1,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "Gold (III) chloride trihydrate (1 mM) was mixed with tryptone (1 mg/mL; pH 12) by continuous stirring at 25 °C."
+        },
+        {
+          "role": "stabilizer",
+          "name": "tryptone",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "Gold (III) chloride trihydrate (1 mM) was mixed with tryptone (1 mg/mL; pH 12) by continuous stirring at 25 °C."
+        }
+      ],
+      "temperature_C": {
+        "value": 100,
+        "evidence": "The solution was then heated on a hot plate for 15 min at 100 °C with continuous stirring."
+      },
+      "time_min": {
+        "value": 15,
+        "evidence": "The solution was then heated on a hot plate for 15 min at 100 °C with continuous stirring."
+      },
+      "pH": {
+        "value": 12,
+        "evidence": "Gold (III) chloride trihydrate (1 mM) was mixed with tryptone (1 mg/mL; pH 12) by continuous stirring at 25 °C."
+      },
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {
+          "value": 25,
+          "sd": null,
+          "evidence": "Transmission electron microscopy (TEM) images of the nanoparticles confirmed their spherical shape and their average size distribution (~25 nm)"
+        },
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {
+          "value": 269,
+          "evidence": "exhibited hydrodynamic sizes with a mean value for the intensity distribution (Z average), 269 ± 10.0 nm"
+        },
+        "zeta_mV": {
+          "value": -18.5,
+          "evidence": "the T-GNPs exhibited a negative zeta potential of −18.5 ± 5 mV"
+        },
+        "spr_nm": {
+          "value": 540,
+          "evidence": "The formation of the T-GNPs and their possible spherical shape were indicated by the absorbance peak at 540 nm"
+        }
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Single synthesis (T-GNPs). Reagents are mixed at 25 °C before heating at 100 °C for 15 min; the 25 °C stirring step has no stated duration and the heating temperature/time are recorded in temperature_C and time_min. Trytone concentration is given as 1 mg/mL, for which the schema has no concentration field, so concentration fields for tryptone are null. No reagent volumes are stated. TEM size is reported as '~25 nm' (approximate, no SD). DLS Z-average is 269 ± 10.0 nm (SD 10.0 nm noted here since hydrodynamic_nm holds only value/evidence); zeta potential is −18.5 ± 5 mV (SD 5 mV noted here). The text says absorbance at 540 nm indicated 'possible spherical shape', while TEM 'confirmed their spherical shape'. Taxol is listed among materials but no drug loading onto the nanoparticles is described."
+}

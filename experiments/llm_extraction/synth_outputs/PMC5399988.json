@@ -1,0 +1,119 @@
+{
+  "doi": "10.2147/ijn.s128844",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/NaBH4 seed solution",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.5, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.5 mL of HAuCl4 (0.5 mM) was added drop by drop to 5 mL of CTAB solution (0.2 M)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.5 mL of HAuCl4 (0.5 mM) was added drop by drop to 5 mL of CTAB solution (0.2 M)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "chilled NaBH4 (0.6 mL, 0.01 M) was added"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 30, "evidence": "kept at room temperature for 30 min away from light for further use"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB, AgNO3, ascorbic acid growth with seed; AuNR sample 1 (AR 1.48), AgNO3 20 μL",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 8.0, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "8.0 mL of HAuCl4 (0.5 mM) was mixed with 5.0 mL CTAB (0.20 M)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5.0, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "8.0 mL of HAuCl4 (0.5 mM) was mixed with 5.0 mL CTAB (0.20 M)"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.02, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "different volumes of 0.004 M AgNO3 solution (20, 40, 100, 280, and 360 μL)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.14, "concentration_mM": 78.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Then, 140 μL AA of 0.0788 M was added drop by drop"},
+        {"role": "seed", "name": "gold seed solution", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "First, 1 mL of gold seed solution was added into the growth solution"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 60, "evidence": "The mixture was kept for 1 h at room temperature"},
+      "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "same growth recipe; AuNR sample 2 (AR 2.34), AgNO3 40 μL",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 8.0, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "8.0 mL of HAuCl4 (0.5 mM) was mixed with 5.0 mL CTAB (0.20 M)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5.0, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "8.0 mL of HAuCl4 (0.5 mM) was mixed with 5.0 mL CTAB (0.20 M)"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.04, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "different volumes of 0.004 M AgNO3 solution (20, 40, 100, 280, and 360 μL)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.14, "concentration_mM": 78.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Then, 140 μL AA of 0.0788 M was added drop by drop"},
+        {"role": "seed", "name": "gold seed solution", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "First, 1 mL of gold seed solution was added into the growth solution"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 60, "evidence": "The mixture was kept for 1 h at room temperature"},
+      "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S4",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "same growth recipe; AuNR sample 3 (AR 3.14), AgNO3 100 μL",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 8.0, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "8.0 mL of HAuCl4 (0.5 mM) was mixed with 5.0 mL CTAB (0.20 M)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5.0, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "8.0 mL of HAuCl4 (0.5 mM) was mixed with 5.0 mL CTAB (0.20 M)"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.1, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "different volumes of 0.004 M AgNO3 solution (20, 40, 100, 280, and 360 μL)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.14, "concentration_mM": 78.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Then, 140 μL AA of 0.0788 M was added drop by drop"},
+        {"role": "seed", "name": "gold seed solution", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "First, 1 mL of gold seed solution was added into the growth solution"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 60, "evidence": "The mixture was kept for 1 h at room temperature"},
+      "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S5",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "same growth recipe; AuNR sample 4 (AR 3.52), AgNO3 280 μL",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 8.0, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "8.0 mL of HAuCl4 (0.5 mM) was mixed with 5.0 mL CTAB (0.20 M)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5.0, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "8.0 mL of HAuCl4 (0.5 mM) was mixed with 5.0 mL CTAB (0.20 M)"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.28, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "different volumes of 0.004 M AgNO3 solution (20, 40, 100, 280, and 360 μL)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.14, "concentration_mM": 78.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Then, 140 μL AA of 0.0788 M was added drop by drop"},
+        {"role": "seed", "name": "gold seed solution", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "First, 1 mL of gold seed solution was added into the growth solution"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 60, "evidence": "The mixture was kept for 1 h at room temperature"},
+      "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S6",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "same growth recipe; AuNR sample 5 (AR 4.20), AgNO3 360 μL",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 8.0, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "8.0 mL of HAuCl4 (0.5 mM) was mixed with 5.0 mL CTAB (0.20 M)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5.0, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "8.0 mL of HAuCl4 (0.5 mM) was mixed with 5.0 mL CTAB (0.20 M)"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.36, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "different volumes of 0.004 M AgNO3 solution (20, 40, 100, 280, and 360 μL)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.14, "concentration_mM": 78.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Then, 140 μL AA of 0.0788 M was added drop by drop"},
+        {"role": "seed", "name": "gold seed solution", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "First, 1 mL of gold seed solution was added into the growth solution"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 60, "evidence": "The mixture was kept for 1 h at room temperature"},
+      "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Five AuNR samples (AR 1.48, 2.34, 3.14, 3.52, 4.20) differ in AgNO3 volume (20, 40, 100, 280, 360 μL); the pairing of AgNO3 volume to AR is assumed from listing order. A single zeta of 27.4±2.2 mV is reported for the AuNRs generally (not tied to one AR) and is not assigned. No rod dimensions given. PLGA/AuNR/DTX loading values not in this excerpt."
+}

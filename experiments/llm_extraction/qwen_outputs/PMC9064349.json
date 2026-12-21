@@ -1,0 +1,113 @@
+{
+ "doi": "10.1039/c9ra02106j",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth using CTAB and BSA",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 0.29,
+     "concentration_mM": 8.6,
+     "evidence": "HAuCl4·3H2O (290 μL, 8.6 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "evidence": "NaBH4 (600 μL, 0.01 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 9.71,
+     "concentration_mM": 100,
+     "evidence": "CTAB (9.71 mL, 0.1 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "aged at room temperature for 30 min"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "aged at room temperature for 30 min"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 16.0,
+     "sd": 1.7,
+     "evidence": "16.0 ± 1.7 nm"
+    },
+    "rod_length_nm": {
+     "value": 55.0,
+     "sd": 6.1,
+     "evidence": "55.0 ± 6.1 nm"
+    },
+    "spr_nm": {
+     "value": 792,
+     "evidence": "LSPR wavelength of the resulting AuNRs in water is 792 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "overgrowth using CTAB and BSA",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 0.633,
+     "concentration_mM": 10,
+     "evidence": "HAuCl4·3H2O (633 μL, 0.01 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.1,
+     "concentration_mM": 100,
+     "evidence": "ascorbic acid (100 μL, 0.1 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 27,
+    "evidence": "left undisturbed at 27 °C overnight"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "left undisturbed at 27 °C overnight"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 36.8,
+     "sd": 2.7,
+     "evidence": "36.8 ± 2.7 nm"
+    },
+    "rod_length_nm": {
+     "value": 66.6,
+     "sd": 6.2,
+     "evidence": "66.6 ± 6.2 nm"
+    },
+    "spr_nm": {
+     "value": 722,
+     "evidence": "blue shift is as large as 70 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper discusses multiple variations of AuNR synthesis with different BSA concentrations and volume ratios, but only two distinct syntheses are described in detail. The first is the seed synthesis, and the second is the overgrowth using the seeds. Other variations are mentioned but not fully described.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

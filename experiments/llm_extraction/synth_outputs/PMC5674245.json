@@ -1,0 +1,31 @@
+{
+  "doi": "10.4155/fsoa-2017-0062",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "green synthesis with plant extract as reducer and capper",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 10, "concentration_mM": 1.0, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "mixing 10 ml (1.0 mM HAuCl4) with 90 ml (volume/volume) (1:9) of PEs"},
+        {"role": "reducer", "name": "plant extract (basil, neem, mentha, orange peel)", "volume_mL": 90, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "mixing 10 ml (1.0 mM HAuCl4) with 90 ml (volume/volume) (1:9) of PEs"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 15, "evidence": "magnetically stirred at 350 r.p.m. for 15 min"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 535, "evidence": "verified by UV-Vis absorption peak at 535 nm"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Same recipe used with five plant extracts (BF, BL, NF, ML, OP); one record made. Reaction temperature only given as room temperature (RT), no number. TEM size given as '≤20 nm' and '≈20–30 nm' (ranges/bounds), so tem_diameter_nm left null; DLS and AFM sizes omitted."
+}

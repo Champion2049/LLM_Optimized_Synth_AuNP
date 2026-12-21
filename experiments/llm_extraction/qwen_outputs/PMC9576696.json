@@ -1,0 +1,63 @@
+{
+ "doi": "10.1038/s41467-022-33818-4",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "hydrothermal method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.5,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "500 µL HAuCl4 (10 mmol L−1) (Sigma-Aldrich) were added into 19 mL water."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 0.75,
+     "concentration_mM": 40.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "750 µL sodium citrate (40 mmol L−1) (International Laboratory USA) and 500 µL HAuCl4 (10 mmol L−1) (Sigma-Aldrich) were added into 19 mL water."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "the solution was heated to reach boiling point for several minutes (around 10–12 min) under vigorous stirring to obtain the Au/BaTiO3 NPs (until the color the solution turns to be purplish red)."
+   },
+   "time_min": {
+    "value": 12,
+    "evidence": "the solution was heated to reach boiling point for several minutes (around 10–12 min) under vigorous stirring to obtain the Au/BaTiO3 NPs (until the color the solution turns to be purplish red)."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 18,
+     "evidence": "The in situ synthesized Au NPs possess a nanosphere morphology with an average size of around 18 nm (Supplementary Fig. 4)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 532,
+     "evidence": "The characteristic absorption peak of Au NPs was found to locate at around 532 nm."
+    }
+   },
+   "post_synthesis_modification": "Au decorated on BaTiO3"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The BaTiO3 synthesis is not a gold nanoparticle synthesis and is omitted. The Au/BaTiO3 synthesis is reported as a gold nanoparticle synthesis with decoration on BaTiO3. The Au NPs are described as nanospheres with an average size of 18 nm. The SPR is reported at 532 nm. The synthesis uses a citrate reduction method.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

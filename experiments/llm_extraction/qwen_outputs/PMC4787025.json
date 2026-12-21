@@ -1,0 +1,109 @@
+{
+ "doi": "10.1088/0957-4484/24/2/025605",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "GNPs are citrate-stabilized",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "For electroless gold deposition, VLPs were incubated with chloroauric acid and hydroxylamine for 10 min."
+    },
+    {
+     "role": "reducer",
+     "name": "hydroxylamine",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "For electroless gold deposition, VLPs were incubated with chloroauric acid and hydroxylamine for 10 min."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "For electroless gold deposition, VLPs were incubated with chloroauric acid and hydroxylamine for 10 min."
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "For electroless gold deposition, VLPs were incubated with chloroauric acid and hydroxylamine for 10 min."
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 50,
+     "sd": null,
+     "evidence": "The apparently continuous nano-wires found after such treatments have average diameters of ~30–40 nm (for UV photoreduction) or ~50–60 nm (for electroless deposition)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "coated on VLPs"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "GNPs are citrate-stabilized",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "citrate-stabilized GNPs",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "WT and 6His virus-like particles (VLPs) were incubated with citrate-stabilized 2 or 5 nm GNPs for 1 h."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "Treatment with citrate-stabilized GNPs (2 or 5 nm diameter) for 1 h at room temperature and pH 5, resulted in extensive decoration of the rods with GNPs (figures 2(A) and (B))."
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "Treatment with citrate-stabilized GNPs (2 or 5 nm diameter) for 1 h at room temperature and pH 5, resulted in extensive decoration of the rods with GNPs (figures 2(A) and (B))."
+   },
+   "pH": {
+    "value": 5,
+    "evidence": "Treatment with citrate-stabilized GNPs (2 or 5 nm diameter) for 1 h at room temperature and pH 5, resulted in extensive decoration of the rods with GNPs (figures 2(A) and (B))."
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 25,
+     "sd": null,
+     "evidence": "The GNP-coated rods appear slightly wider than the initial VLPs (25–30 nm versus 20 nm diameter) but had similar lengths (300–1200 nm) to the starting material, implying that they act as rigid templates for binding."
+    },
+    "rod_length_nm": {
+     "value": 300,
+     "sd": null,
+     "evidence": "The GNP-coated rods appear slightly wider than the initial VLPs (25–30 nm versus 20 nm diameter) but had similar lengths (300–1200 nm) to the starting material, implying that they act as rigid templates for binding."
+    },
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "coated on VLPs"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the preparation of genetically engineered TMV coat protein and its use in assembling virus-like particles (VLPs) for GNP decoration. The GNP-coated VLPs are used as templates for gold wire formation. The GNP syntheses are described as citrate-stabilized GNPs (2 or 5 nm) and electroless gold deposition. The paper does not describe a gold nanoparticle synthesis from scratch but rather the use of pre-synthesized GNPs. The GNP-coated VLPs are used as templates for gold wire formation, which is a post-synthesis modification.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

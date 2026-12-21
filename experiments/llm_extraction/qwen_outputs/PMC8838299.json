@@ -1,0 +1,223 @@
+{
+ "doi": "10.3390/molecules27030807",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "modified Ghosh protocol with NaBH3CN",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 0.3,
+     "concentration_mM": 635,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 75,
+     "evidence": "0.3 mL aqueous solution of HAuCl4·3 H2O (0.635 M, 75 mg) was added."
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH3CN",
+     "volume_mL": 2.25,
+     "concentration_mM": 220,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "slow dropwise addition of 2.25 mL methanolic solution of NaBH3CN (220 mM)."
+    },
+    {
+     "role": "stabilizer",
+     "name": "GSH",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 150,
+     "evidence": "150 mg of GSH were gently mixed in 25 mL round flask for 10 min."
+    },
+    {
+     "role": "solvent",
+     "name": "MeOH",
+     "volume_mL": 0.6,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.6 mL of MeOH, 0.6 mL of water, and 150 mg of GSH were gently mixed in 25 mL round flask for 10 min."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "not specified"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "After 2 h of vigorous stirring, the precipitate was collected and washed with MeOH three times through centrifugal precipitation (10 min, 7000 rcf)."
+   },
+   "pH": {
+    "value": null,
+    "evidence": "not specified"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 1.75,
+     "sd": 0.03,
+     "evidence": "revealing average size distribution equal to 1.75 ± 0.03 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 465,
+     "evidence": "The extinction spectra of Au18(SG)14 obtained after synthesis revealed characteristic bands at 465, 515, and 590 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Tsukuda protocol with NaBH4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 0.197,
+     "concentration_mM": 635,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.197 mL of aqueous solution of HAuCl4·3H2O (0.635 M) was added"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 6.25,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "freshly prepared cold NaBH4 (6.25 mL, 0.2 M) was rapidly injected into vigorously stirred mixture."
+    },
+    {
+     "role": "stabilizer",
+     "name": "GSH",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 153,
+     "evidence": "25 mL of MeOH was carefully stirred with 153 mg of GSH for 10 min in 50 mL round flask."
+    },
+    {
+     "role": "solvent",
+     "name": "MeOH",
+     "volume_mL": 25,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "25 mL of MeOH was carefully stirred with 153 mg of GSH for 10 min in 50 mL round flask."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "not specified"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "After 1 h of vigorous stirring, precipitate was collected and washed repeatedly with MeOH through centrifugal precipitation (10 min, 7000 rcf) to remove the remaining precursors."
+   },
+   "pH": {
+    "value": null,
+    "evidence": "not specified"
+   },
+   "product": {
+    "shape": "other",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "commercial",
+   "route": null,
+   "route_reason": null,
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "AuNRs",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Aqueous suspension of gold nanorods purchased from Sigma Aldrich were stabilized by cetyltrimethylammonium bromide (CTAB)."
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Aqueous suspension of gold nanorods purchased from Sigma Aldrich were stabilized by cetyltrimethylammonium bromide (CTAB)."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "not specified"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "not specified"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "not specified"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 17.4,
+     "sd": 3.8,
+     "evidence": "average size of 42.2 ± 7.6 nm × 17.4 ± 3.8 nm"
+    },
+    "rod_length_nm": {
+     "value": 42.2,
+     "sd": 7.6,
+     "evidence": "average size of 42.2 ± 7.6 nm × 17.4 ± 3.8 nm"
+    },
+    "rod_width_nm": {
+     "value": 17.4,
+     "sd": 3.8,
+     "evidence": "average size of 42.2 ± 7.6 nm × 17.4 ± 3.8 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 770,
+     "evidence": "λLSPR = 770 nm"
+    }
+   },
+   "post_synthesis_modification": "CTAB coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Au18(SG)14 synthesis is described in 4.2 and 2.1. Au:SG synthesis is described in 4.3. Gold nanorods are commercial. TEM size for Au18(SG)14 is 1.75 ± 0.03 nm. SPR for Au18(SG)14 is at 465 nm. No drug loading data.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

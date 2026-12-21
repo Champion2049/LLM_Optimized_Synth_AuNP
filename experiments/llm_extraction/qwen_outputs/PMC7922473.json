@@ -1,0 +1,81 @@
+{
+ "doi": "10.3390/ijms22041976",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "thermal reduction with trisodium citrate dihydrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 38.8 mM sodium citrate dihydrate solution was added rapidly to 10 mL of 1 mM HAuCl4 boiling solution."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate dihydrate",
+     "volume_mL": 1,
+     "concentration_mM": 38800,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 38.8 mM sodium citrate dihydrate solution was added rapidly to 10 mL of 1 mM HAuCl4 boiling solution."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "1 mL of 38.8 mM sodium citrate dihydrate solution was added rapidly to 10 mL of 1 mM HAuCl4 boiling solution."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "The reaction was stopped when the color of the solution changed from yellow to deep red."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13,
+     "sd": null,
+     "evidence": "A transmission electron microscopy image of AuNPs revealed that the AuNPs have spherical shapes with 13 nm of diameter suggesting successful synthesis of AuNPs (Supplemental Figure S1)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 20,
+     "evidence": "PrPC-Apt-conjugated AuNPs synthesized in this study were spherical nanoparticles with an average diameter of 20 nm."
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "All absorption spectra of AuNPs showed a similar shape and λmax of 520 nm, which indicated that the AuNPs had a diameter of 13 nm without aggregation, owing to electrostatic repulsive forces [35,36]."
+    }
+   },
+   "post_synthesis_modification": "PrPC-Apt conjugation"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 798.25,
+   "particle_size_nm": 20,
+   "surface_chemistry": "PrPC-Apt conjugation",
+   "evidence": "The amount of Dox loaded onto complementary drug loading DNA (cDL-DNA), cDL-DNA/PrPC Apt, and cDL-DNA/PrPC Apt-AuNPs were determined to be 5.27, 7.97, and 798.25 molar equivalents (Dox/cDL-DNA, Dox/cDL-DNA/PrPC Apt, Dox/cDL-DNA/PrPC Apt-AuNPs), respectively (Figure 1D)."
+  }
+ ],
+ "notes": "The synthesis of PrPC-Apt DOA involves multiple steps including conjugation of PrPC-Apt and cDL-DNA to AuNPs, and loading of Dox. The AuNPs were synthesized first, then modified with PrPC-Apt and cDL-DNA, and finally loaded with Dox. The drug loading was measured as molar equivalents of Dox per cDL-DNA/PrPC Apt-AuNPs.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

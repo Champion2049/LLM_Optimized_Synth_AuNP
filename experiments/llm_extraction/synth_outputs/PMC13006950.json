@@ -1,0 +1,22 @@
+{
+  "doi": "10.1021/acsami.6c01215",
+  "syntheses": [
+    {"id": "S1", "source": "described", "route": "Turkevich", "route_reason": "citrate reduction of HAuCl4 at reflux", "uses_seed_from": null,
+     "reagents": [
+      {"role": "gold", "name": "HAuCl4", "volume_mL": 50, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4 (1 mM, 50 mL)"},
+      {"role": "reducer", "name": "trisodium citrate", "volume_mL": 6, "concentration_mM": 38.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "trisodium citrate solution (38.8 mM, 6 mL)"}
+     ],
+     "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "was heated to reflux"},
+     "time_min": {"value": 7, "evidence": "maintained under reflux for 7 min"},
+     "pH": null,
+     "product": {"shape": "sphere",
+      "tem_diameter_nm": {"value": 15, "evidence": "gold core size remained consistent at approximately 15 nm"},
+      "rod_length_nm": null, "rod_width_nm": null,
+      "hydrodynamic_nm": {"value": 37.7, "evidence": "Au@Citrate (37.7 nm)"},
+      "zeta_mV": {"value": -31.0, "evidence": "Au@Citrate exhibited a highly negative surface charge (−31.0 mV)"},
+      "spr_nm": null},
+     "post_synthesis_modification": "Ligand exchange with alkyne (ANT), PEG and other ligands, then protein conjugation"}
+  ],
+  "drug_loading": [],
+  "notes": "TEM size of ~15 nm also stated for the particles after ANT modification; ICP-MS-derived 15.2 nm not used."
+}

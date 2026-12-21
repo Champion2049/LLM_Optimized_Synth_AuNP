@@ -1,0 +1,154 @@
+{
+ "doi": "10.1021/acsomega.9b00701",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "nucleoside-templated synthesis with ascorbic acid and citrate buffer",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 5.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The concentration of various nucleotide was different (final concentration: 5 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": 5.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an ascorbic acid solution (final concentration: 5 mM) was added into the resulting solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "citrate buffer",
+     "volume_mL": null,
+     "concentration_mM": 40.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "citrate buffer (final concentration: 40 mM, pH 7)"
+    },
+    {
+     "role": "shape_director",
+     "name": "nucleoside",
+     "volume_mL": null,
+     "concentration_mM": 5.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The concentration of various nucleotide was different (final concentration: 5 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "the Au NPs reacted in a water bath at 90 °C for 4 h"
+   },
+   "time_min": {
+    "value": 240,
+    "evidence": "the Au NPs reacted in a water bath at 90 °C for 4 h"
+   },
+   "pH": {
+    "value": 7,
+    "evidence": "citrate buffer (final concentration: 40 mM, pH 7)"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13,
+     "sd": 0.5,
+     "evidence": "The sizes of A-Au NPs, C-Au NPs, G-Au NPs, and T-Au NPs were respectively estimated to be 40 ± 0.6 nm, 13 ± 0.5 nm, 50 ± 0.3 nm, and 30 ± 0.4 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "nucleoside-templated synthesis with ascorbic acid and citrate buffer",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "AgNO3",
+     "volume_mL": null,
+     "concentration_mM": 5.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Silver nitrate solution (final concentration: 5 mM) was mixed with various nucleoside solution (final concentration: 10 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": 5.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an ascorbic acid solution (final concentration: 5 mM) was added into the resulting solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "citrate buffer",
+     "volume_mL": null,
+     "concentration_mM": 40.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "citrate buffer (final concentration: 40 mM, pH 7)"
+    },
+    {
+     "role": "shape_director",
+     "name": "nucleoside",
+     "volume_mL": null,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Silver nitrate solution (final concentration: 5 mM) was mixed with various nucleoside solution (final concentration: 10 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 80,
+    "evidence": "the mixture was heated under 80 °C water bath for 3 h to form fluorescent Ag NPs solution"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "the mixture was heated under 80 °C water bath for 3 h to form fluorescent Ag NPs solution"
+   },
+   "pH": {
+    "value": 7,
+    "evidence": "citrate buffer (final concentration: 40 mM, pH 7)"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 25,
+     "sd": 0.7,
+     "evidence": "the sizes of A-Ag NPs, C-Ag NPs, G-Ag NPs, and T-Ag NPs were respectively estimated to be 25 ± 0.7 nm, 22 ± 0.3 nm, 15 ± 0.4 nm, and 40 ± 0.5 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of both Ag NPs and Au NPs using a nucleoside-templated method with ascorbic acid and citrate buffer. The synthesis conditions for Ag NPs and Au NPs differ in temperature, time, and nucleoside concentration. The TEM sizes are reported for multiple samples, but the synthesis parameters are varied, so two syntheses are recorded. The paper does not mention drug loading.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

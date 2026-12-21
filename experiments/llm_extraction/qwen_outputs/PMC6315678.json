@@ -1,0 +1,249 @@
+{
+ "doi": "10.3390/nano8120963",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Stöber method for silica",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "solvent",
+     "name": "ethanol",
+     "volume_mL": 50,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 mL ethanol, 1 mL deionized water, and 1.8 mL NH3·H2O were added into a 100 mL round-bottomed flask and stirred violently for 20 min."
+    },
+    {
+     "role": "solvent",
+     "name": "NH3·H2O",
+     "volume_mL": 1.8,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 mL ethanol, 1 mL deionized water, and 1.8 mL NH3·H2O were added into a 100 mL round-bottomed flask and stirred violently for 20 min."
+    },
+    {
+     "role": "precursor",
+     "name": "TEOS",
+     "volume_mL": 1.2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.2 mL of TEOS was added into the solution, and the resulting mixture was stirred for 5 h."
+    },
+    {
+     "role": "modifier",
+     "name": "MPS",
+     "volume_mL": 0.07,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.07 mL of MPS was put into the mixture to introduce the double bonds on the surface of SiO2 microspheres over a reaction period of 19 h."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": "stirred violently for 20 min"
+   },
+   "time_min": {
+    "value": 19,
+    "evidence": "introduce the double bonds on the surface of SiO2 microspheres over a reaction period of 19 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 70,
+     "sd": null,
+     "evidence": "SiO2 microspheres with a diameter of 70 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "polymerization of PMBA",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "monomer",
+     "name": "MBA",
+     "mass_mg": 50,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "volume_mL": 20,
+     "amount_mmol": null,
+     "evidence": "0.05 g of MBA was dispersed in 20 mL of acetonitrile"
+    },
+    {
+     "role": "initiator",
+     "name": "AIBN",
+     "mass_mg": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "volume_mL": 20,
+     "amount_mmol": null,
+     "evidence": "AIBN (0.001 g, 2 wt% relative to the monomer) was dispersed in 20 mL of acetonitrile"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "heated from the room temperature to a boiling state within 12 min"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 28,
+     "sd": null,
+     "evidence": "The diameters of the SiO2@PMBA microspheres were 28 nm larger than those of the SiO2-MPS microspheres"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "in-situ reduction of AuCl4− with NaBH4",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.7,
+     "concentration_mM": 24,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.7 mL of HAuCl4 (0.024 mol·L−1) acetonitrile solution was added into the suspension, followed by dispersing for 5 min with ultrasonic, and then stirring for 12 h."
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.05,
+     "concentration_mM": 510,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.05 mL of 0.51 mol·L−1 NaBH4 was added into the mixture, accompanied with the color of the mixture gradually changing from light yellow to purple red."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": "stirring for 12 h"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "stirring for 12 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 7,
+     "sd": null,
+     "evidence": "The average diameter of the AuNPs was about 7 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 523,
+     "evidence": "a new absorbance band appeared at 523 nm due to the surface plasmon resonance of AuNPs"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "seeding distillation precipitation polymerization of PNIPAM",
+   "uses_seed_from": "S3",
+   "reagents": [
+    {
+     "role": "monomer",
+     "name": "NIPAM",
+     "mass_mg": 50,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "volume_mL": 20,
+     "amount_mmol": null,
+     "evidence": "0.05 g of NIPAM were dispersed in 20 mL of acetonitrile"
+    },
+    {
+     "role": "monomer",
+     "name": "MBA",
+     "mass_mg": 50,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "volume_mL": 20,
+     "amount_mmol": null,
+     "evidence": "0.05 g of MBA and 0.05 g of NIPAM were dispersed in 20 mL of acetonitrile"
+    },
+    {
+     "role": "initiator",
+     "name": "AIBN",
+     "mass_mg": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "volume_mL": 20,
+     "amount_mmol": null,
+     "evidence": "AIBN (0.002 g, 2 wt% relative to the monomer) was dispersed in 20 mL of acetonitrile"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "heated from room temperature to a boiling state within 13 min"
+   },
+   "time_min": {
+    "value": 50,
+    "evidence": "the reaction was stopped after 14 mL of the acetonitrile was distilled from the reaction system within 50 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PNIPAM coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of SiO2@PMBA@Au@PNIPAM microspheres involves multiple steps with different reagents and conditions. The gold nanoparticles are synthesized in step S3 using HAuCl4 and NaBH4. The final product is a thermosensitive nanoreactor with a hierarchical structure.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

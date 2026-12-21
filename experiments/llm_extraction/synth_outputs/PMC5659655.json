@@ -1,0 +1,78 @@
+{
+  "doi": "10.1126/sciadv.1701183",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/NaBH4 seed solution for rod growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.25, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "aqueous HAuCl4 solution (0.25 ml, 10 mM)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 10, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "cetyltrimethylammonium bromide (CTAB) solution (10 ml, 0.1 M)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "NaBH4 (0.6 ml, 10 mM)"}
+      ],
+      "temperature_C": {"value": 27, "evidence": "aged for 30 min at 27°C before use"},
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/sodium oleate growth solution with Ag+ and ascorbic acid, seeded",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "sodium oleate", "volume_mL": 100, "concentration_mM": 20, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "100 ml of sodium oleate (NaOL) solution (20 mM)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 74, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "74 ml of CTAB solution (0.1 M)"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 3.84, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "3.84 ml of AgNO3 (10 mM)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 10, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4 solution (10 ml, 10 mM)"},
+        {"role": "pH", "name": "HCl", "volume_mL": 1.2, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1.2 ml of HCl (37 weight %, ~12.1 M)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 1.2, "concentration_mM": 20, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "ascorbic acid (AA) solution (1.2 ml, 20 mM)"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.08, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "adding 0.08 ml of the seed solution"}
+      ],
+      "temperature_C": {"value": 27, "evidence": "left undisturbed overnight at 27°C"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 102, "evidence": "GNRs (~102 nm in length and ~23 nm in diameter"},
+        "rod_width_nm": {"value": 23, "evidence": "GNRs (~102 nm in length and ~23 nm in diameter"},
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAC/Ag+/ascorbic acid overgrowth of rod seeds into arrow-shaped particles",
+      "uses_seed_from": "S2",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 3, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a certain volume of 10 mM HAuCl4 solution (typically, 3 ml)"},
+        {"role": "surfactant", "name": "CTAC", "volume_mL": 100, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "CTAC solution (100 ml, 0.1 M)"},
+        {"role": "seed", "name": "GNR seed solution", "volume_mL": 5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 ml of 20-fold concentrated GNR seed solution"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 240, "evidence": "GNAs grown for 4 hours at a HAuCl4 concentration of 0.27 mM"},
+      "pH": null,
+      "product": {
+        "shape": "other",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 120, "evidence": "~120 nm in overall length and ~60 nm in head width"},
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S3 gold nanoarrows (GNAs); the 4 h time and sizes are from the SEM image at 0.27 mM HAuCl4, which may differ from the typical 3 mL recipe. Length 120 nm is from SEM. Aspect ratio is tuned by HAuCl4/AA (table S1) without values in the text. Ag+ and AA amounts for S3 not given."
+}

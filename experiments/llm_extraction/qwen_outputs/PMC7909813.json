@@ -1,0 +1,105 @@
+{
+ "doi": "10.3390/bios11020029",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mM of HAuCl4 was dissolved in MilliQ water"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": null,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "38.8 mM trisodium citrate dihydrate was rapidly added to the boiling mixture"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "constantly stirred while it was brought to a rolling boil"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "allowed to stir for 2 h until the colloidal gold sol reached room temperature"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": null,
+     "evidence": "TEM revealed homogeneous spherical morphology with an average size of ~15 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "maximum absorbance of 520 nm was observed"
+    }
+   },
+   "post_synthesis_modification": "aptamer coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "gentamicin",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": 225,
+   "particle_size_nm": 15,
+   "surface_chemistry": "aptamer-coated",
+   "evidence": "The limit of detection of this sensor was calculated to be 225 nM"
+  },
+  {
+   "drug": "gentamicin",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": 210,
+   "particle_size_nm": 15,
+   "surface_chemistry": "aptamer-coated",
+   "evidence": "The LOD for gentamicin spiked samples using Vis-spec studies was calculated to be 210 nM"
+  },
+  {
+   "drug": "gentamicin",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": 150,
+   "particle_size_nm": 15,
+   "surface_chemistry": "aptamer-coated",
+   "evidence": "The LOD was calculated to be 150 nM"
+  },
+  {
+   "drug": "gentamicin",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": 300,
+   "particle_size_nm": 15,
+   "surface_chemistry": "aptamer-coated",
+   "evidence": "resulting in an LOD of 300 nM"
+  }
+ ],
+ "notes": "Multiple LOD values reported for gentamicin detection using the aptamer-coated AuNPs. The sensor sensitivity was tested in different matrices (TE and milk) and under different conditions. The particle size was measured by TEM as ~15 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,59 @@
+{
+  "doi": "10.3390/pharmaceutics11020052",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "poloxamine Tetronic 1307 reduces HAuCl4 in situ, no added reducer (low T1307 -> spheres)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.2, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Then, HAuCl4 aqueous solution (0.2 mL; 0.5 or 5 mM) was added to the vials and mixed with vortex for 2 min."},
+        {"role": "reducer", "name": "Tetronic 1307", "volume_mL": 2, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Aliquots of each T1307 solution (2 mL) in every medium were placed in glass vials."}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 540, "evidence": "showed LPSR peaks centered at ~540 nm, which is typical of the LSPR of spherical AuNPs"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "poloxamine Tetronic 1307 reduces HAuCl4 in situ (higher T1307 -> nanoplates)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.2, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Then, HAuCl4 aqueous solution (0.2 mL; 0.5 or 5 mM) was added to the vials and mixed with vortex for 2 min."},
+        {"role": "reducer", "name": "Tetronic 1307", "volume_mL": 2, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Aliquots of each T1307 solution (2 mL) in every medium were placed in glass vials."}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "plate",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 1000, "evidence": "after increasing the T1307 concentration, the LSPRs were centered at ~1000 nm"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "One recipe grid: T1307 0.25-30 mM in water or 0.154/1.0 M NaCl, HAuCl4 stock 0.5 or 5 mM giving final 0.05 or 0.5 mM; split here into a sphere outcome (S1, T1307 < 10 mM, 0.05 mM Au, water) and a nanoplate outcome (S2, higher T1307). Stock concentration 0.5 mM entered (5 mM also used). Stages: 2 min vortex, 4 h in fridge, then 24 h at 20 C, so time and temperature left null. Nanoprism sizes (140-200 nm) not entered as no method named."
+}

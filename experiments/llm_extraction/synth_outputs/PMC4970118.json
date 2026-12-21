@@ -1,0 +1,31 @@
+{
+  "doi": "10.3390/s16071071",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "trisodium citrate reduction of HAuCl4 at 100 C",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 250, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mmol/L of HAuCl4·3H2O was dissolved in 250 mL water"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 25, "concentration_mM": 38.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "25 mL of 38.8 mmol/L trisodium citrate was added to the solution"}
+      ],
+      "temperature_C": {"value": 100, "evidence": "then stirred with a magnet and heated up to 100 °C"},
+      "time_min": {"value": 15, "evidence": "was added to the solution and stirred again for 15 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 31.9, "evidence": "The DLS also determined that the average size of GNPs was ~31.9 nm."},
+        "zeta_mV": null,
+        "spr_nm": {"value": 527, "evidence": "the synthesized GNPs have an absorption maximum at 527 nm wavelength"}
+      },
+      "post_synthesis_modification": "electrodeposited on ITO and aptamer-functionalised"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "The SEM size (about 22.5 nm) belongs to GNPs electrodeposited on ITO, a different preparation whose recipe is not given here, so it is not attached to S1. Zeta potential value not stated in the excerpt."
+}

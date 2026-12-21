@@ -1,0 +1,69 @@
+{
+ "doi": "10.1039/d3ra05410a",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "sodium citrate reduction of boiling HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.02,
+     "concentration_mM": null,
+     "concentration_pct_wv": 14.3,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4 (20 μL, 14.3 wt%) was added to boiled DI water (40 mL)"
+    },
+    {
+     "role": "solvent",
+     "name": "DI water",
+     "volume_mL": 40,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "boiled DI water (40 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 7.2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "sodium citrate (7.2 mL, 1 wt%)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "boiled DI water (40 mL) with refluxing"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 25,
+     "evidence": "average particle size of about 25 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 522,
+     "evidence": "maximum absorption peak was located at 522 nm"
+    }
+   },
+   "post_synthesis_modification": "F2 oligonucleotide modification"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "HAuCl4 given as 14.3 wt%, stored in concentration_pct_wv. Heating time not stated. Carbon dot synthesis ignored."
+}

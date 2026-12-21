@@ -1,0 +1,132 @@
+{
+ "doi": "10.1039/c7ra10374c",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate stabilised AuNPs",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "hydrogen tetrachloroaurate(iii) trihydrate (HAuCl4·3H2O)"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "trisodium citrate dihydrate (C6H5Na3O7·2H2O)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13.1,
+     "sd": 1.3,
+     "evidence": "Au-MOA nanoparticles with a mean diameter of 13.1 nm ± 1.3 nm were synthesized from citrate stabilised AuNPs"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -69.8,
+     "evidence": "a zeta-potential change from −69.8 ± 7.9 mV for citrate stabilised AuNP"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "single AuNPs show a maximum plasmon resonance at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "ligand exchange with MOA"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate stabilised AuNPs",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "hydrogen tetrachloroaurate(iii) trihydrate (HAuCl4·3H2O)"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "trisodium citrate dihydrate (C6H5Na3O7·2H2O)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 14.9,
+     "sd": 1.2,
+     "evidence": "Au-AOT (mean diameter 14.9 nm ± 1.2 nm) a solid phase supported approach was applied"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 60.7,
+     "evidence": "to +60.7 ± 8.5 mV for Au-AOT at pH 3"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "single AuNPs show a maximum plasmon resonance at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "ligand exchange with AOT"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of Au-MOA and Au-AOT nanoparticles from citrate-stabilized AuNPs via ligand exchange. The original citrate-stabilized AuNPs are not described in detail in the provided text.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

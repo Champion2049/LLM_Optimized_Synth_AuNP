@@ -1,0 +1,90 @@
+{
+ "doi": "10.1038/s41598-025-01613-y",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "curcumin-stabilized synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "curcumin",
+     "volume_mL": 40,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 4.6,
+     "evidence": "A total of 0.0046 g of purified curcumin was dissolved in 40 mL of distilled water"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of a 4 mM aqueous solution of gold (III) chloride was added dropwise"
+    },
+    {
+     "role": "pH",
+     "name": "Na2CO3",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the pH was adjusted to 9.5 using Na₂CO₃"
+    },
+    {
+     "role": "solvent",
+     "name": "distilled water",
+     "volume_mL": 40,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A total of 0.0046 g of purified curcumin was dissolved in 40 mL of distilled water"
+    }
+   ],
+   "temperature_C": {
+    "value": 60,
+    "evidence": "The solution was transferred to a round-bottom flask, placed on a magnetic stirrer, and heated to 60 °C"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "A colour change from pale yellow to black and finally to burgundy red was observed within 15 min"
+   },
+   "pH": {
+    "value": 9.5,
+    "evidence": "the pH was adjusted to 9.5 using Na₂CO₃"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": null,
+     "evidence": "Transmission electron microscopy (TEM) analysis revealed that the synthesized Cur-AuNPs were predominantly spherical with a uniform morphology and average particle diameter of approximately 15 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 17,
+     "evidence": "Dynamic light scattering (DLS) analysis revealed an average particle size of approximately 17 nm"
+    },
+    "zeta_mV": {
+     "value": -28.2,
+     "evidence": "a zeta potential of − 28.2 mV"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The UV–Vis spectrum of Cur-AuNPs exhibited a surface plasmon resonance (SPR) band with a maximum absorption at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "dialysis"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis was optimized at various pH levels (8.0, 9.0, 9.5, and 10.0). The SPR peak was sharp for pH 9.0 to 10.0. The particle size from TEM (15 nm) and DLS (17 nm) are both reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

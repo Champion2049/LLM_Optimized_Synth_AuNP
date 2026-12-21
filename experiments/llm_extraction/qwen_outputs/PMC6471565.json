@@ -1,0 +1,188 @@
+{
+ "doi": "10.3390/ijms20061258",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Au seed-mediated Ag growth on silica template",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "colloidal Au NPs were prepared by reducing HAuCl4, using NaBH4 as a reducing agent."
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "colloidal Au NPs were prepared by reducing HAuCl4, using NaBH4 as a reducing agent."
+    },
+    {
+     "role": "stabilizer",
+     "name": "PVP",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 10,
+     "evidence": "0.2 mg of SiO2@Au@RLC was dispersed in 9.8 mL of water containing 10 mg PVP"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.02,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 µL of 10 mM ascorbic acid"
+    },
+    {
+     "role": "gold",
+     "name": "AgNO3",
+     "volume_mL": 0.02,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 microliters of 10 mM silver nitrate was added to the solution"
+    },
+    {
+     "role": "solvent",
+     "name": "EtOH",
+     "volume_mL": 4,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The silica NPs (50 mg mL−1, 4 mL) were dispersed in 4 mL of absolute EtOH"
+    },
+    {
+     "role": "stabilizer",
+     "name": "APTS",
+     "volume_mL": 0.25,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "250 μL of APTS"
+    },
+    {
+     "role": "pH",
+     "name": "NH4OH",
+     "volume_mL": 0.04,
+     "concentration_mM": null,
+     "concentration_pct_wv": 27,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "40 μL of NH4OH"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The mixture was stirred vigorously for 6 h at 25 °C"
+   },
+   "time_min": {
+    "value": 360,
+    "evidence": "The mixture was stirred vigorously for 6 h at 25 °C"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 150,
+     "sd": null,
+     "evidence": "silica NPs (~150 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -55.4,
+     "evidence": "the zeta potential of SiO2@Au was −55.4 ± 6.1 mV"
+    },
+    "spr_nm": {
+     "value": 530,
+     "evidence": "the maximum peak of SiO2@Au was red-shifted to 530 nm"
+    }
+   },
+   "post_synthesis_modification": "RLC coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Ag shell deposition on SiO2@Au@RLC",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "AgNO3",
+     "volume_mL": 0.02,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 microliters of 10 mM silver nitrate was added to the solution"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.02,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 µL of 10 mM ascorbic acid"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PVP",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 10,
+     "evidence": "0.2 mg of SiO2@Au@RLC was dispersed in 9.8 mL of water containing 10 mg PVP"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 15,
+    "evidence": "This solution was incubated for 15 min to reduce the Ag+ ion to Ag"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 50,
+     "sd": null,
+     "evidence": "Ag NPs (ca. 50–100 nm) appeared separately at higher concentrations of AgNO3 (>300 µM)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 450,
+     "evidence": "the absorbance band of the SiO2@Au@RLC@Ag prepared with 4-ATP, 4-MBA, and 4-MBT appeared at 430–450 nm at low concentrations of AgNO3 (50 µM)"
+    }
+   },
+   "post_synthesis_modification": "Ag shell"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of SiO2@Au@RLC@Ag involves multiple steps and multiple RLCs. The SiO2@Au NPs are prepared first, then modified with RLCs, and finally coated with Ag. The Ag shell is deposited using ascorbic acid and PVP. The zeta potential of SiO2@Au@RLC@Ag varies depending on the RLC used. The Raman signal of SiO2@Au@4-MBA@Ag is the strongest among the three RLCs.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

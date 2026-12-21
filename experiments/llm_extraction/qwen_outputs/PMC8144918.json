@@ -1,0 +1,193 @@
+{
+ "doi": "10.3762/bjnano.12.37",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seedless-growth method with CTAB and NaBH4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.208,
+     "concentration_mM": 24.0,
+     "evidence": "208 μL of 24 mM HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.055,
+     "concentration_mM": 100.0,
+     "evidence": "55 μL of 100 mM ascorbic acid solution"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.015,
+     "concentration_mM": 1.0,
+     "evidence": "15 μL of 1 mM NaBH4 solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 10.0,
+     "concentration_mM": 100.0,
+     "evidence": "10 mL of 100 mM CTAB"
+    },
+    {
+     "role": "other",
+     "name": "AgNO3",
+     "volume_mL": 0.1,
+     "concentration_mM": 10.0,
+     "evidence": "100 μL of 10 mM AgNO3"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "After remaining at a constant temperature of 30 °C for 6 h"
+   },
+   "time_min": {
+    "value": 360,
+    "evidence": "After remaining at a constant temperature of 30 °C for 6 h"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 26.8,
+     "sd": 3.2,
+     "evidence": "the average length of the prepared particles is 26.8 ± 3.2 nm"
+    },
+    "rod_width_nm": {
+     "value": 6.8,
+     "sd": 1.1,
+     "evidence": "the average width is 6.8 ± 1.1 nm"
+    },
+    "spr_nm": {
+     "value": 778,
+     "evidence": "AuNRs with this aspect ratio showed a longitudinal LSPR peak at around 778 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "Pt deposition on AuNRs with CTAB and ascorbic acid",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": 8.8,
+     "evidence": "The concentration of CTAB in the reaction solution was 8.8 mM"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": null,
+     "evidence": "ascorbic acid was added as reducing agent"
+    },
+    {
+     "role": "metal",
+     "name": "K2PtCl4",
+     "volume_mL": null,
+     "evidence": "CTAB and K2PtCl4 were added to the cleaned AuNRs solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 40,
+    "evidence": "The reaction solution was heated to 40 °C and kept at this temperature for 3 h"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "kept at this temperature for 3 h"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 32.6,
+     "sd": 2.9,
+     "evidence": "the length of the synthesized products (Au@Pt−Ag+) increased to 32.6 ± 2.9 nm"
+    },
+    "rod_width_nm": {
+     "value": 9.4,
+     "sd": 1.4,
+     "evidence": "the width increased to 9.4 ± 1.4 nm"
+    },
+    "spr_nm": {
+     "value": 738,
+     "evidence": "the longitudinal LSPR peak of Au@Pt−Ag+ is blueshifted to 738 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "Pt deposition on AuNRs with CTAB and ascorbic acid in presence of Ag+",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": 8.8,
+     "evidence": "The concentration of CTAB in the reaction solution was 8.8 mM"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": null,
+     "evidence": "ascorbic acid was added as reducing agent"
+    },
+    {
+     "role": "metal",
+     "name": "K2PtCl4",
+     "volume_mL": null,
+     "evidence": "CTAB and K2PtCl4 were added to the cleaned AuNRs solution"
+    },
+    {
+     "role": "other",
+     "name": "AgNO3",
+     "volume_mL": 0.005,
+     "concentration_mM": 5.0,
+     "evidence": "adding 5 μL AgNO3 solution of 5, 10, 20, and 40 mM concentration"
+    }
+   ],
+   "temperature_C": {
+    "value": 40,
+    "evidence": "The reaction solution was heated to 40 °C and kept at this temperature for 3 h"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "kept at this temperature for 3 h"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 29.2,
+     "sd": 2.8,
+     "evidence": "the length to 29.2 ± 2.8 nm"
+    },
+    "rod_width_nm": {
+     "value": 10.6,
+     "sd": 1.5,
+     "evidence": "the width of the tips increased to 10.6 ± 1.5 nm"
+    },
+    "spr_nm": {
+     "value": 836,
+     "evidence": "redshifting the longitudinal LSPR peak to 836 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes multiple variations of Au@Pt NRs synthesis with different Ag+ and K2PtCl4 concentrations. Only three representative syntheses are extracted here. The paper does not report drug loading data.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

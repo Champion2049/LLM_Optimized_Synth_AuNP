@@ -1,0 +1,107 @@
+{
+ "doi": "10.3389/fbioe.2019.00299",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of HAuCl4 at 100 °C (seed step)",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 150,
+     "concentration_mM": 2.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "First, 150 mL of 2.2 mM sodium citrate solution was heated to 100°C under rapid stirring for 15 min."
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "When the solution began to boil, 1 mL of 25 mM HAuCl4 was added, and 3 mL of the solution was removed after 10 min."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "First, 150 mL of 2.2 mM sodium citrate solution was heated to 100°C under rapid stirring for 15 min."
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "When the solution began to boil, 1 mL of 25 mM HAuCl4 was added, and 3 mL of the solution was removed after 10 min."
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "stepwise HAuCl4 additions to seed solution at 90 °C with extra citrate",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "After adding 1 mL of 25 mM HAuCl4 and stirring for 30 min, 55 mL of the solution was removed"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 2,
+     "concentration_mM": 60,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "53 mL of distilled water and 2 mL of 60 mM sodium citrate solution were added to the remaining solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "After Au seed synthesis, the temperature was lowered to 90°C."
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 16,
+     "sd": 1.16,
+     "evidence": "it was confirmed by TEM analysis that AuNPs with a size of 16 ± 1.16 nm were synthesized"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The synthesized AuNPs showed an intrinsic absorption spectrum (λmax) at 520 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "S2 combines several steps: 1 mL of 25 mM HAuCl4 added three more times (30, 30, 30 min stirring) with 55 mL removed and 53 mL water plus 2 mL 60 mM citrate added in between (20 min). No total time. Final particles 16 nm."
+}

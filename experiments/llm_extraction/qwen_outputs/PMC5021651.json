@@ -1,0 +1,184 @@
+{
+ "doi": "10.1186/s11671-016-1620-5",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed-mediated route",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "silver",
+     "name": "AgNO3",
+     "volume_mL": 1.7,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.7 mL of 1 % (w/v) AgNO3 solution was introduced to the mixture"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of 0.1 % (w/v) freshly prepared NaBH4 solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "citrate",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 mL of 1 % (w/v) citrate solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 70,
+    "evidence": "the mixture was heated to 70 °C"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "stirring continued for 1 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 4,
+     "sd": null,
+     "evidence": "silver nanoparticles (average 4 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed-mediated route",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "silver",
+     "name": "AgNO3",
+     "volume_mL": 1.7,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.7 mL of 1 % AgNO3 solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "citrate",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of 1 % citrate solution"
+    },
+    {
+     "role": "seed",
+     "name": "silver nanoparticles",
+     "volume_mL": 3,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3 mL of the seeds solution was added"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "brought to boiling"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "stirring continued for 1 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 30,
+     "sd": null,
+     "evidence": "silver nanoparticles synthesized in this way with an average size of 30 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "galvanic replacement",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2,
+     "concentration_mM": 2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2.0 mL of 2 mM HAuCl4 was added dropwisely"
+    },
+    {
+     "role": "seed",
+     "name": "silver nanoparticles",
+     "volume_mL": 30,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a 30 mL of as-obtained silver nanoparticles"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "brought to boiling"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "hollow",
+    "tem_diameter_nm": {
+     "value": 35.6,
+     "sd": 3.6,
+     "evidence": "the average diameter of hollow gold nanoshells is 35.6 ± 3.6 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -38.9,
+     "evidence": "the hollow gold nanoshells showed an average zeta potential of −38.9 mv"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of silver nanoparticles (S1), their growth to larger silver nanoparticles (S2), and their use as a template for galvanic replacement to form hollow gold nanoshells (S3). The zeta potential and TEM diameter of the final hollow gold nanoshells are reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,70 @@
+{
+ "doi": "10.1039/c9na00569b",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "reduction with glucose and PVP",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl3·3H2O",
+     "volume_mL": 1.5,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.015,
+     "mass_mg": null,
+     "evidence": "gold(iii) chloride trihydrate (1.5 mL; 10 mM; 15 μmol) were added under vigorous stirring"
+    },
+    {
+     "role": "silver",
+     "name": "AgNO3",
+     "volume_mL": 1.5,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.015,
+     "mass_mg": null,
+     "evidence": "silver nitrate (1.5 mL; 10 mM; 15 μmol) and gold(iii) chloride trihydrate (1.5 mL; 10 mM; 15 μmol) were added under vigorous stirring"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": 3.0,
+     "concentration_mM": 58.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.174,
+     "mass_mg": null,
+     "evidence": "a trisodium citrate dihydrate solution (3 mL; 58 mM; 174 μmol)"
+    }
+   ],
+   "temperature_C": {
+    "value": 70,
+    "evidence": "the temperature was lowered to 70 °C in order to slow down the crystal growth"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "the in situ SAXS measurements were carried out for up to 157 minutes at 1 min intervals"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": null,
+     "evidence": "resulting in final particle diameters of ∼20 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of AgAu bimetallic nanoparticles with a 50:50 molar ratio of Ag: Au. The synthesis was adapted from Ristig et al. and involved the co-reduction of silver nitrate and gold chloride with trisodium citrate. The temperature was lowered to 70°C to slow down the crystal growth. The final particle diameter was approximately 20 nm as measured by SAXS. The paper also references other studies on silver and gold nanoparticle synthesis, but only the AgAu synthesis is described in detail here.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

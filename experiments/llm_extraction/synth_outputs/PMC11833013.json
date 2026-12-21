@@ -1,0 +1,135 @@
+{
+  "doi": "10.1186/s11671-025-04189-8",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "text states method adapted from Turkevich, citrate reduction of boiling HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 199, "concentration_mM": 0.25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "199 mL of a 0.25 mM HAuCl4 solution was added"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 1, "concentration_mM": 500, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "a one-milliliter aliquot of a freshly prepared 500 mM sodium citrate solution was swiftly added"}
+      ],
+      "temperature_C": {"value": 125, "evidence": "The solution was then subjected to reflux at 125 °C until a vigorous boil was achieved"},
+      "time_min": {"value": 15, "evidence": "The reflux was continued for 15 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 19, "sd": 2, "evidence": "The resulting NPs exhibited mean size of 19 ± 2 nm (S19) and 26 ± 3 (S26)"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 519, "evidence": "the LSPR maxima showed increasing values of 519 nm and 525 nm, respectively"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "same Turkevich recipe with half the HAuCl4 concentration",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 0.125, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "synthesized from varying concentrations of HAuCl₄ of 0.25 and 0.125 mM, respectively"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 26, "sd": 3, "evidence": "The resulting NPs exhibited mean size of 19 ± 2 nm (S19) and 26 ± 3 (S26)"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 525, "evidence": "the LSPR maxima showed increasing values of 519 nm and 525 nm, respectively"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "semi-continuous seeded growth of Turkevich seeds with HAuCl4 pumped in, citrate residue as reductant",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "seed", "name": "Au NP seed solution", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "10 mL of previously synthesized Au NP seed solution was transferred into a two-necked (100 mL) round-bottom flask"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 10, "concentration_mM": 0.25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "at 0.25 (D1-D4), 0.5 (D9-D12), and 1.0 (D17-D20) mM HAuCl₄ concentrations, respectively"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 22, "sd": 3, "evidence": "On average the dry diameter of Au NPs increased from 22 ± 3 to 27 ± 4 and 32 ± 5 for incrementing concentrations of HAuCl₄."},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S4",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "semi-continuous seeded growth, 0.5 mM HAuCl4 feed",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "seed", "name": "Au NP seed solution", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "10 mL of previously synthesized Au NP seed solution was transferred into a two-necked (100 mL) round-bottom flask"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 10, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "at 0.25 (D1-D4), 0.5 (D9-D12), and 1.0 (D17-D20) mM HAuCl₄ concentrations, respectively"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 27, "sd": 4, "evidence": "On average the dry diameter of Au NPs increased from 22 ± 3 to 27 ± 4 and 32 ± 5 for incrementing concentrations of HAuCl₄."},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S5",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "semi-continuous seeded growth, 1.0 mM HAuCl4 feed",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "seed", "name": "Au NP seed solution", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "10 mL of previously synthesized Au NP seed solution was transferred into a two-necked (100 mL) round-bottom flask"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 10, "concentration_mM": 1.0, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "at 0.25 (D1-D4), 0.5 (D9-D12), and 1.0 (D17-D20) mM HAuCl₄ concentrations, respectively"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 32, "sd": 5, "evidence": "On average the dry diameter of Au NPs increased from 22 ± 3 to 27 ± 4 and 32 ± 5 for incrementing concentrations of HAuCl₄."},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S3-S5 are averages over DOE runs (D1-D4, D9-D12, D17-D20) at 0.25, 0.5, 1.0 mM HAuCl4 feed; temperature (70-125 C) and flow rate (335-670 uL/min) varied across runs, seed identity (S19 or S26) not stated per run. Reaction temperature for S2 not separately stated (same method as S1 presumably)."
+}

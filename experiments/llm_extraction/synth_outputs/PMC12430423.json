@@ -1,0 +1,46 @@
+{
+  "doi": "10.3390/molecules30173551",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich",
+      "route_reason": "citrate reduction of boiling HAuCl4 giving 10 nm seeds",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 150, "concentration_mM": 2.2, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "an aqueous solution of sodium citrate (150 mL, 2.2 mM) was added to a 250 mL round-bottomed flask"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "After boiling, 1 mL of HAuCl4 (25 mM) was rapidly injected"}
+      ],
+      "temperature_C": {"value": 100, "evidence": "the mixture was then kept at 100 °C for 10 min with stirring"},
+      "time_min": {"value": 10, "evidence": "the mixture was then kept at 100 °C for 10 min with stirring"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 10, "evidence": "which indicated the formation of 10 nm-sized Au seeds"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Seed-Mediated (spheres)",
+      "route_reason": "repeated sodium citrate and HAuCl4 additions at 90 C onto the seeds",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 1, "concentration_mM": 60, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Sodium citrate (60 mM, 1 mL) and HAuCl4 (25 mM, 1 mL) were added sequentially with an interval of 2 min"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Sodium citrate (60 mM, 1 mL) and HAuCl4 (25 mM, 1 mL) were added sequentially with an interval of 2 min"}
+      ],
+      "temperature_C": {"value": 90, "evidence": "the reaction solution was cooled to 90 °C and remained at this temperature for 5 min"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 38, "evidence": "nearly spherical and narrow in size with an average diameter of 38 nm"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 56, "evidence": "The hydrodynamic diameter of AuNPs is around 56 nm"},
+        "zeta_mV": null,
+        "spr_nm": {"value": 526, "evidence": "maximum absorbance at 526 nm"}
+      },
+      "post_synthesis_modification": "Coated with polydopamine (PDA) shell by ultrasonic-assisted dopamine self-polymerization (Au@PDA), then Cy5-ssDNA adsorbed"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Growth step has multiple stages: addition cycles of sodium citrate and HAuCl4 repeated five times with 30 min stirring between, so total time not recorded as a single value. 38 nm was measured by SEM. Au@PDA core-shell size (50 nm, SEM) not attached to the gold core."
+}

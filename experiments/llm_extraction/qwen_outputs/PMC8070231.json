@@ -1,0 +1,59 @@
+{
+ "doi": "10.3390/bios11040117",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "modified citrate method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of HAuCl4 (0.01%)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium tris-citrate",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of sodium tris-citrate solution (1%)"
+    }
+   ],
+   "temperature_C": {
+    "boiling_or_reflux": true,
+    "evidence": "heated to boiling under vigorous stirring"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The absorption peak of pure AuNPs is centered at 520 nm as expected."
+    }
+   },
+   "post_synthesis_modification": "casein coating, then MCH"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AuNPs were modified with β-casein and MCH, but no drug was loaded. The SPR peak shifted from 520 to 525 nm after β-casein modification and further shifted after MCH modification. The absorbance at 280 nm was also observed after β-casein modification. The AuNPs were used in a trypsin detection assay, but no drug was involved.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,70 @@
+{
+ "doi": "10.1186/s12906-026-05574-1",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Quercetin used as both reducing and stabilizing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mM auric (III) chloride (HAuCl4) solution was prepared."
+    },
+    {
+     "role": "reducer",
+     "name": "quercetin",
+     "volume_mL": null,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mM quercetin solution in ethanol 50% and 1 mM auric (III) chloride (HAuCl4) solution was prepared."
+    }
+   ],
+   "temperature_C": {
+    "value": 55,
+    "evidence": "at a controlled temperature of 55 ± 5 °C"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "ranging from 5 min to 2 h"
+   },
+   "pH": {
+    "value": 4.3,
+    "evidence": "pH values of 4.3, 7, and 10"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 21.93,
+     "sd": null,
+     "evidence": "the average size of the QU-GNPs derived from TEM data was also reported to be approximately 21.93 nm."
+    },
+    "hydrodynamic_nm": {
+     "value": 59.85,
+     "evidence": "The mean hydrodynamic diameters of QU-GNPs at pHs 4.3, 7, and 10 were ascertained to be 59.85 nm"
+    },
+    "zeta_mV": {
+     "value": -26.9,
+     "evidence": "the zeta potential measurements of these QU-GNPs were recorded at -26.9 mV"
+    },
+    "spr_nm": {
+     "value": 532,
+     "evidence": "a pronounced and sharp surface SPR band at 532 nm"
+    }
+   },
+   "post_synthesis_modification": "quercetin coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Multiple pH conditions tested (4.3, 7, 10) with different outcomes. Particle size measurements vary by technique (XRD, FE-SEM, TEM, DLS). The synthesis at pH 4.3 was selected for further study due to its favorable properties. The zeta potential indicates colloidal stability. The SPR band at 532 nm is associated with spherical GNPs. The discrepancy in particle sizes across techniques is explained in the text.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

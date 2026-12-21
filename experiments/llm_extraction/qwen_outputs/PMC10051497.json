@@ -1,0 +1,66 @@
+{
+ "doi": "10.3390/nano13061101",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a boiling 1 mM solution of HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "Cornelian cherry fruit extract",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the Cornelian cherry fruit extract as the source of reducing and capping bioactive compounds"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "the alkalinized fruit extract was slowly added to a boiling 1 mM solution of HAuCl4"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "the resulted mixture was stirred at room temperature. After 30 min"
+   },
+   "pH": {
+    "value": 7.5,
+    "evidence": "the alkalinized fruit extract (brought at pH = 7.5 using a 0.1 M solution of NaOH)"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 19,
+     "sd": 1.5,
+     "evidence": "a TEM image of the investigated AuNPs, which proved that they were spherical and had a mean diameter of 19 nm ± 1.5 nm"
+    },
+    "zeta_mV": {
+     "value": -33.7,
+     "evidence": "the synthesized nanoparticles presented a zeta potential of −33.7 ± 3.03 mV"
+    },
+    "spr_nm": {
+     "value": 527,
+     "evidence": "a maximum at 527 nm could be observed, which is the characteristic value for the surface plasmon resonance of metallic gold"
+    }
+   },
+   "post_synthesis_modification": "Cornus mas L. extract functionalization"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis uses a plant extract as both reducing and capping agent. The TEM image confirms spherical shape and size. Zeta potential and SPR are reported. Post-synthesis modification is described as functionalization with Cornus mas L. extract.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

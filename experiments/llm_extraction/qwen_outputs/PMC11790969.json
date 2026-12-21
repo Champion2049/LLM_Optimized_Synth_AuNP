@@ -1,0 +1,189 @@
+{
+ "doi": "10.1038/s41598-025-88342-4",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "three-step seed-mediated method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.125,
+     "concentration_mM": 10,
+     "evidence": "0.125 mL of HAuCl4 (0.01 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 5.0,
+     "concentration_mM": 100,
+     "evidence": "5.0 mL of CTAB (0.10 M) solution"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.3,
+     "concentration_mM": 10,
+     "evidence": "0.30 mL of fresh NaBH4 (0.01 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "stirred at laboratory temperature"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "Stirring was stopped immediately after 2 h."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10,
+     "evidence": "NPs with dimensions of 10 nm were synthesized"
+    },
+    "spr_nm": {
+     "value": 524,
+     "evidence": "absorption peak at 524 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "three-step seed-mediated method",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.167,
+     "concentration_mM": 10,
+     "evidence": "0.167 mL of HAuCl4 (0.01 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 15,
+     "concentration_mM": 100,
+     "evidence": "15 mL of CTAB (0.10 M) solution"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.1,
+     "concentration_mM": 100,
+     "evidence": "0.10 mL of 0.1 M solution"
+    },
+    {
+     "role": "seed",
+     "name": "AuNPs",
+     "volume_mL": 5.0,
+     "evidence": "5.0 mL of the primary seed mixture was added"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "stirred at laboratory temperature"
+   },
+   "time_min": {
+    "value": 2,
+    "evidence": "Two minutes later"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 25,
+     "evidence": "NPs with a diameter of 25 nm"
+    },
+    "spr_nm": {
+     "value": 524,
+     "evidence": "absorption peak at 524 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated protocol with 5-BrSA and AgNO3",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.125,
+     "concentration_mM": 10,
+     "evidence": "0.125 mL of HAuCl4 (0.01 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 4.7,
+     "concentration_mM": 100,
+     "evidence": "4.7 mL of CTAB solution (0.10 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.3,
+     "concentration_mM": 10,
+     "evidence": "0.30 mL of fresh NaBH4 (0.01 M)"
+    },
+    {
+     "role": "shape_director",
+     "name": "5-BrSA",
+     "mass_mg": 10,
+     "evidence": "10 mg of 5-BrSA"
+    },
+    {
+     "role": "gold",
+     "name": "AgNO3",
+     "volume_mL": 0.096,
+     "concentration_mM": 10,
+     "evidence": "96 μL of 0.01 M AgNO3"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.026,
+     "concentration_mM": 100,
+     "evidence": "26 μL of 0.1 M ascorbic acid solution"
+    },
+    {
+     "role": "seed",
+     "name": "AuNPs",
+     "volume_mL": 0.016,
+     "evidence": "16 μL of seed mixture was injected"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "stirred at laboratory temperature"
+   },
+   "time_min": {
+    "value": 150,
+    "evidence": "stirring was stopped immediately after 30 s"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "spr_nm": {
+     "value": 683,
+     "evidence": "AuNRs possess the characteristic of longitudinal and transversal LSPR bands at 683 and 513 nm, respectively."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The TEM diameter of 20 nm for AuNSs is reported in the text but not directly linked to a synthesis step. The 25 nm diameter is explicitly stated in the synthesis step. The 10 nm diameter is from the primary seed synthesis. The 30 nm and 25 nm sizes refer to AuNSs with Ag shells and are not directly linked to a synthesis step.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

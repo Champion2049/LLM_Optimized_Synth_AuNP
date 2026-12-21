@@ -1,0 +1,23 @@
+{
+  "doi": "10.1186/s12985-025-02949-7",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich", "route_reason": "boiling HAuCl4 reduced with trisodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.0375, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "37.5 µL of 0.1 molar HAuCl4 solution was added to 9 mL of boiling distilled water"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": 2, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of 2% trisodium citrate solution was quickly added as a reducing and stabilizing agent"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "37.5 µL of 0.1 molar HAuCl4 solution was added to 9 mL of boiling distilled water"},
+      "time_min": {"value": 20, "evidence": "stirred vigorously using a magnetic stirrer at the same temperature for 20 min until the color changed from light yellow to red"},
+      "pH": {"value": 6.1, "evidence": "a pH of 6.1 was measured for the synthesized AuNPs"},
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 29.54, "evidence": "average hydrodynamic radius of AuNPs was 29.54 nm"},
+        "zeta_mV": {"value": -14.33, "evidence": "negatively charged citrate groups (−14.33 mV; Fig. S2a)"},
+        "spr_nm": {"value": 520, "evidence": "strong absorption peak at 520 nm with an absorbance of 0.521"}},
+      "post_synthesis_modification": "aptamer coating (HSV gD aptamer)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "The text calls 29.54 nm the 'hydrodynamic radius' but treats it as a particle size of approximately 30 nm; recorded as hydrodynamic_nm as stated. No TEM data. pH was measured for the synthesized AuNPs, not a controlled parameter."
+}

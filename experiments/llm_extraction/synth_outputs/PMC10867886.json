@@ -1,0 +1,33 @@
+{
+  "doi": "10.1021/acsnano.3c10959",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich", "route_reason": "boiling HAuCl4 with citrate and tannic acid", "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 20, "concentration_mM": null, "concentration_pct_wv": 0.2, "amount_mmol": null, "mass_mg": null, "evidence": "mixing 20 mL of trisodium citrate (0.2% w/v) and 16 μL of tannic acid (1% w/v)"},
+        {"role": "reducer", "name": "tannic acid", "volume_mL": 0.016, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "16 μL of tannic acid (1% w/v) with 294 μL of HAuCl4 (0.1 M) in 80 mL of Milli-Q"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.294, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "294 μL of HAuCl4 (0.1 M) in 80 mL of Milli-Q"}
+      ],
+      "temperature_C": {"value": 120, "evidence": "boiling it in the oil bath at 120 °C, and maintaining it for 10 min"},
+      "time_min": {"value": 10, "evidence": "boiling it in the oil bath at 120 °C, and maintaining it for 10 min"},
+      "pH": null,
+      "product": {"shape": null,
+        "tem_diameter_nm": {"value": 15.4, "sd": 2.2, "evidence": "The AuNP sizes for IS-ATA and RS-ATA after ozone cleaning were 15.4 ± 2.2 nm and 14.3 ± 1.2 nm, respectively"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 520, "evidence": "both IS-AuNP and RS-AuNP colloidal solutions showed an LSPR peak at 520 nm"}},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "commercial", "route": "Other", "route_reason": "commercial 15 nm regular spherical AuNPs (RS-AuNPs)", "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": "sphere",
+        "tem_diameter_nm": {"value": 14.3, "sd": 1.2, "evidence": "The AuNP sizes for IS-ATA and RS-ATA after ozone cleaning were 15.4 ± 2.2 nm and 14.3 ± 1.2 nm, respectively"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 520, "evidence": "both IS-AuNP and RS-AuNP colloidal solutions showed an LSPR peak at 520 nm"}},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Sizes are SEM measurements of particles on d-ATA substrates after ozone cleaning (IS = irregular spherical, RS = regular spherical). Shape sphere for S2 from 'regular spherical AuNPs'."
+}

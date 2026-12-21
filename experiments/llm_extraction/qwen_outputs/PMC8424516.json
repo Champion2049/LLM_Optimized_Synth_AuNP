@@ -1,0 +1,113 @@
+{
+ "doi": "10.1016/j.bioactmat.2021.06.026",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of Au3+ with NaBH4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 20,
+     "concentration_mM": 0.48,
+     "evidence": "The Au3+ was reduced with the addition of 4 mL of NaBH4 (0.25 M). The reduction of Au was allowed to proceed for 24 h at 100 °C with constant stirring."
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 4,
+     "concentration_mM": 250,
+     "evidence": "The Au3+ was reduced with the addition of 4 mL of NaBH4 (0.25 M)."
+    },
+    {
+     "role": "stabilizer",
+     "name": "GSH",
+     "volume_mL": 20,
+     "concentration_mM": 37.8,
+     "evidence": "HAuCl4 (11.1 × 10−3 м), GSH (37.8 × 10−3 м), and NaOH (178 × 10−3 м) were dissolved in 20 mL of methanol/water solution (1.3:1 v/v)."
+    },
+    {
+     "role": "solvent",
+     "name": "methanol/water",
+     "volume_mL": 124,
+     "evidence": "The Au3+ was reduced with the addition of 4 mL of NaBH4 (0.25 M). The reduction of Au was allowed to proceed for 24 h at 100 °C with constant stirring."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "The reduction of Au was allowed to proceed for 24 h at 100 °C with constant stirring."
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "The reduction of Au was allowed to proceed for 24 h at 100 °C with constant stirring."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5,
+     "evidence": "The diameters of the AuNP (about 5 nm) were measured by high-resolution TEM (HR-TEM; JEM-2100, JEOL, Matsudo, Japan)."
+    },
+    "spr_nm": {
+     "value": 532,
+     "evidence": "Using UV–Vis spectrophotometry, we observed peaks in the same 532-nm wavelength band in both AuNP and Lf-PEG-AuNP, verifying that the unique SPR effect of AuNP was maintained in the Lf-PEG-AuNP produced through various synthetic processes."
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "conjugation of Lf-PEG to AuNP",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "SH-PEG-COOH",
+     "volume_mL": null,
+     "concentration_mM": 12.5,
+     "evidence": "A solution of 1-ethyl-3-(3-dimethylaminopropyl) carbodiimide (EDC; 250 × 10−3 м) and of n-hydroxysuccinimide (NHS; 500 × 10−3 м) were dissolved in PBS containing SH-PEG-COOH (12.5 × 10−3 м) during constant stirring."
+    },
+    {
+     "role": "protein",
+     "name": "human lactoferrin (hLf)",
+     "volume_mL": null,
+     "concentration_mM": 0.125,
+     "evidence": "Lf (0.125 × 10−3 м) was further added in the solution and reacted at 4 °C with constant stirring for 24 h."
+    },
+    {
+     "role": "solvent",
+     "name": "PBS",
+     "volume_mL": null,
+     "evidence": "A solution of 1-ethyl-3-(3-dimethylaminopropyl) carbodiimide (EDC; 250 × 10−3 м) and of n-hydroxysuccinimide (NHS; 500 × 10−3 м) were dissolved in PBS containing SH-PEG-COOH (12.5 × 10−3 м) during constant stirring."
+    }
+   ],
+   "temperature_C": {
+    "value": 4,
+    "evidence": "Lf (0.125 × 10−3 м) was further added in the solution and reacted at 4 °C with constant stirring for 24 h."
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "Lf (0.125 × 10−3 м) was further added in the solution and reacted at 4 °C with constant stirring for 24 h."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5,
+     "evidence": "Transmission electron microscopy (TEM) images show that the actual size of the AuNP and Lf-PEG-AuNP particles was 5 nm in diameter."
+    },
+    "spr_nm": {
+     "value": 532,
+     "evidence": "Using UV–Vis spectrophotometry, we observed peaks in the same 532-nm wavelength band in both AuNP and Lf-PEG-AuNP, verifying that the unique SPR effect of AuNP was maintained in the Lf-PEG-AuNP produced through various synthetic processes."
+    }
+   },
+   "post_synthesis_modification": "Lf-PEG conjugation"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AuNP synthesis is a modified citrate-NaBH4 method with GSH as a stabilizer. The Lf-PEG-AuNP synthesis is a conjugation process using SH-PEG-COOH and EDC/NHS chemistry. The AuNP and Lf-PEG-AuNP have the same SPR peak at 532 nm and TEM diameter of 5 nm. The Lf-PEG-AuNP is considered a post-synthesis modification of the AuNP.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

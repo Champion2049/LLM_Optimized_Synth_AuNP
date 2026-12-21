@@ -1,0 +1,184 @@
+{
+ "doi": "10.1107/s2052252524001064",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "Turkevich–Frens reaction system",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 ml of HAuCl4·3H2O (25 mM) was added to the flask."
+    },
+    {
+     "role": "stabilizer",
+     "name": "Na3Cit",
+     "volume_mL": 150,
+     "concentration_mM": 2.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "150 ml of 2.2 mM Na3Cit solution was first added to a 500 ml three-necked round-bottomed flask"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "After reaching 373 K"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "The color of the solution changed from yellow to pink after about 10 min."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12,
+     "sd": null,
+     "evidence": "the distribution range of first AuNPs is 8–16 nm with an average size of 12 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "synthesized based on the first AuNPs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 ml of HAuCl4·3H2O (25 mM) was added to the flask."
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 2,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 ml of HAuCl4·3H2O (25 mM) was added to the solution."
+    },
+    {
+     "role": "stabilizer",
+     "name": "Na3Cit",
+     "volume_mL": 150,
+     "concentration_mM": 2.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The remaining solution in the three-neck flask was cooled to 363 K before adding 1 ml of HAuCl4·3H2O (25 mM)."
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "The remaining solution in the three-neck flask was cooled to 363 K"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "After 30 min, 2 ml of HAuCl4·3H2O (25 mM) was added to the solution."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 22,
+     "sd": null,
+     "evidence": "the estimated average size of second AuNPs is 22 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "synthesized based on the second AuNPs",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 ml of HAuCl4·3H2O (25 mM) was added when the solution was stabilized at 363 K."
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 2,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 ml HAuCl4·3H2O (25 mM) was added."
+    },
+    {
+     "role": "stabilizer",
+     "name": "Na3Cit",
+     "volume_mL": 2,
+     "concentration_mM": 2.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "53 ml ultrapure water and 2 ml of Na3Cit (2.2 mM) was added."
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "when the solution was stabilized at 363 K"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "The solution reaction took 30 min and then 2 ml HAuCl4·3H2O (25 mM) was added."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 31,
+     "sd": null,
+     "evidence": "the estimated average size of third AuNPs is 31 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes three generations of AuNPs synthesized using the Turkevich method and seed-mediated growth. TEM sizes are reported for each generation. No drug loading or other post-synthesis modifications are mentioned.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

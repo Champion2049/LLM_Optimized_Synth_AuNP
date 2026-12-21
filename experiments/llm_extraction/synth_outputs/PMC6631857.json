@@ -1,0 +1,35 @@
+{
+  "doi": "10.3390/pharmaceutics11060258",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "HAuCl4 heated in 0.4 M NaOH, then sodium citrate added",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 19.4, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 2.5, "mass_mg": null,
+         "evidence": "HAuCl4 (2.5 mmoL) in 0.4 M NaOH (19.4 mL) was heated to 110 °C (for 30 min) and then 85 °C (for 10 min)"},
+        {"role": "pH", "name": "NaOH", "volume_mL": 19.4, "concentration_mM": 400, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "HAuCl4 (2.5 mmoL) in 0.4 M NaOH (19.4 mL) was heated to 110 °C (for 30 min) and then 85 °C (for 10 min)"},
+        {"role": "stabilizer", "name": "sodium citrate", "volume_mL": 0.6, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "The obtained AuNP solution was mixed with sodium citrate (0.1 mol; 0.6 mL) for 10 min."}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "Coated with dopamine-DMMA via catechol binding to give AuDD (approximately 24.4 nm, spherical), later attached to chitosan nanofibers"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Heating has two stages (110 C for 30 min, then 85 C for 10 min), so temperature and time left null. The 24.4 nm size is for the dopamine-DMMA-coated AuDD and the technique (TEM vs DLS) is not stated for it, so no tem_diameter_nm recorded. Sodium citrate '0.1 mol' is as written in the text."
+}

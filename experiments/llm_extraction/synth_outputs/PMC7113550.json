@@ -1,0 +1,33 @@
+{
+  "doi": "10.3762/bjnano.11.39",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "Frens citrate reduction of refluxing HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 242.5, "concentration_mM": null, "concentration_pct_wv": 0.01, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.01% aqueous tetrachloroauric acid (242.5 mL, HAuCl4; Sigma-Aldrich)"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 7.75, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Then 1% aqueous sodium citrate (7.75 mL, Fluka) was added to the flask."}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "was brought to reflux with stirring on a magnetic stirrer"},
+      "time_min": {"value": 30, "evidence": "Reflux was continued for 30 min to give a bright red sol"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 15, "evidence": "Gold nanoparticles (GNPs, average diameter d = 15 nm, Figure 2) were prepared by the citrate method of Frens"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 520, "evidence": "localized surface plasmon resonance (LSPR) around 520 nm"}
+      },
+      "post_synthesis_modification": "amino-functionalized Ara6 glycosides conjugated to the citrate-stabilised GNP surface (glyco-GNPs 3 and 4)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Size of 15 nm is also confirmed by TEM for the glycoside-conjugated particles. Glycoside content stated only as 'no more than 100 glycoside molecules on each nanoparticle'; not recorded as loading."
+}

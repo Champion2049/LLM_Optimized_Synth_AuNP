@@ -1,0 +1,124 @@
+{
+ "doi": "10.1038/s41598-022-10495-3",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Hydrogel-mediated green synthesis using C. oblonga seeds",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10.0,
+     "concentration_mM": 10000.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": 100.0,
+     "mass_mg": 393.0,
+     "evidence": "The solution (100 mmol) of the gold precursor was prepared by dissolving 0.393 g of HAuCl4 in deionized water (10.0 mL)."
+    },
+    {
+     "role": "reducer",
+     "name": "C. oblonga hydrogel",
+     "volume_mL": 10.0,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.0,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The freshly prepared hydrogel suspension (10 mL) was then mixed with HAuCl4 solution (10 mL, 100 mmol) and stirred at room temperature."
+    }
+   ],
+   "temperature_C": {
+    "value": 25.0,
+    "evidence": "The freshly prepared hydrogel suspension (10 mL) was then mixed with HAuCl4 solution (10 mL, 100 mmol) and stirred at room temperature."
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "The progress of the reaction was monitored by colour variation from yellow to reddish-brown and the localized surface plasmon resonance (LSPR) absorption bands for 2 h using a UV–Vis spectrophotometer."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 25.0,
+     "sd": null,
+     "evidence": "It is supposed that there are many particles with a size distribution of 25 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": null,
+     "evidence": null
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Sunlight-assisted green synthesis using C. oblonga hydrogel",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": null
+    },
+    {
+     "role": "reducer",
+     "name": "C. oblonga hydrogel",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": null
+    }
+   ],
+   "temperature_C": {
+    "value": 25.0,
+    "evidence": "The reaction proceeded by nucleation of gold atoms in the presence of hydrogel extracted from C. oblonga seeds and resulted in the formation of NPs."
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "The progress of the reaction was monitored by colour variation from yellow to reddish-brown and the localized surface plasmon resonance (LSPR) absorption bands for 2 h using a UV–Vis spectrophotometer."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 25.0,
+     "sd": null,
+     "evidence": "It is supposed that there are many particles with a size distribution of 25 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": null,
+     "evidence": null
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Two syntheses (S1 and S2) are described, both using C. oblonga hydrogel as a reducing and stabilizing agent. S1 is a hydrogel-mediated synthesis, while S2 is a sunlight-assisted method. The TEM diameter is reported as 25 nm, but the text also mentions a range of 20–30 nm and 74 ± 4.57 nm for cubic and rectangular-shaped Au NPs. The 74 nm particles are not clearly linked to a specific synthesis and are omitted.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

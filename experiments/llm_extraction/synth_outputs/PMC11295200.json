@@ -1,0 +1,21 @@
+{"doi":"10.1021/acs.langmuir.4c01531","syntheses":[
+{"id":"S1","source":"described","route":"Other","route_reason":"peptide-conjugate directed Au NP helices in HEPES with HAuCl4","uses_seed_from":null,
+"reagents":[
+{"role":"gold","name":"HAuCl4 / TEAA precursor","volume_mL":0.002,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"2 μL of the gold precursor solution was added to the peptide conjugate solution"},
+{"role":"shape_director","name":"C18-(PEPAuM-ox)2","volume_mL":null,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":2e-5,"mass_mg":null,"evidence":"20 nmol of lyophilized C18-(PEPAuM-ox)2 was dissolved in 200 μL 0.1 M HEPES"}],
+"temperature_C":null,"time_min":{"value":1080,"evidence":"the reaction vial was vortexed and left at room temperature for 18 h"},"pH":null,
+"product":{"shape":"other","tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":null},
+{"id":"S2","source":"described","route":"Other","route_reason":"helices I made in HEPES/citrate, then secondary gold deposition with hydroquinone","uses_seed_from":null,
+"reagents":[
+{"role":"gold","name":"HAuCl4","volume_mL":0.001,"concentration_mM":100,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"A 1 μL amount of 0.1 M HAuCl4 was added to the solution"},
+{"role":"reducer","name":"hydroquinone","volume_mL":0.1,"concentration_mM":100,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"100 μL of 0.1 M hydroquinone, 0.08 M HEPES, and 0.02 M citrate buffer was added"}],
+"temperature_C":null,"time_min":null,"pH":null,
+"product":{"shape":"other","tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":null},
+{"id":"S3","source":"described","route":"Other","route_reason":"additional secondary gold deposition on II","uses_seed_from":"S2",
+"reagents":[],"temperature_C":null,"time_min":null,"pH":null,
+"product":{"shape":"other","tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":null}],
+"drug_loading":[],
+"notes":"Chiral helical Au assemblies on peptide fibers; no particle sizes in the excerpt. A fourth colloidal-suspension variant (C16 conjugate, 1.5 uL precursor) was not recorded separately. II is made by repeating the I procedure in HEPES/citrate buffer, so the seed link is left null."}

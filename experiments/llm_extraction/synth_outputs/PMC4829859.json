@@ -1,0 +1,32 @@
+{
+  "doi": "10.1038/srep24150",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "H2O2 reduction of HAuCl4 catalysed by added nanoparticles in dilute HCl at 60 C",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.08, "concentration_mM": 0.084, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "A 80 μL 0.1% HAuCl4 (84 μmol/L)"},
+        {"role": "pH", "name": "HCl", "volume_mL": 0.1, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "100 μL 0.01 mol/L HCl"},
+        {"role": "reducer", "name": "H2O2", "volume_mL": 0.05, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "50 μL 0.3% (0.1 mol/L) H2O2"}
+      ],
+      "temperature_C": {"value": 60, "evidence": "The mixture was heated at 60 °C for 15 min"},
+      "time_min": {"value": 15, "evidence": "The mixture was heated at 60 °C for 15 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Analytical (RRS/SERS) paper; the only gold synthesis with a recipe is the catalytic HAuCl4-H2O2 reaction, which is diluted to 1.5 mL and has no reported size. The catalyst nanoparticles (AuNPB, AuNPc, AuNR) have no recipe given; AuNR1-3 diameters (32, 37, 43 nm) are stated without recipe differences."
+}

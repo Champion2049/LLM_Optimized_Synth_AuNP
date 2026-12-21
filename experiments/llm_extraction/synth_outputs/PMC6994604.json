@@ -1,0 +1,155 @@
+{
+  "doi": "10.1186/s11671-019-3232-3",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "one-pot reduction of chloroauric acid by doxorubicin under basic reflux",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "chloroauric acid", "volume_mL": 1.0, "concentration_mM": 0.86, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "DOX solution (0.2 mg/mL, 1.0 mL) was added into the chloroauric acid solution (0.86 mM, 1.0 mL)"},
+        {"role": "reducer", "name": "doxorubicin (DOX)", "volume_mL": 1.0, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "DOX solution (0.2 mg/mL, 1.0 mL) was added into the chloroauric acid solution (0.86 mM, 1.0 mL)"},
+        {"role": "pH", "name": "NaOH", "volume_mL": 0.005, "concentration_mM": 2000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "NaOH (2 M, 5 μL) was added to adjust pH"}
+      ],
+      "temperature_C": {"value": 100, "evidence": "All of the reactions continued for 30 min at 100 °C in a reflux system"},
+      "time_min": {"value": 30, "evidence": "All of the reactions continued for 30 min at 100 °C in a reflux system"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 6, "evidence": "DOX-GNPs’ particle size is about 6 nm from the TEM results"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 520, "evidence": "a characteristic peak at 520 nm characteristic surface plasmon resonance (SPR) absorption peak of the GNPs arose"}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "reduction of chloroauric acid by tyrosine-containing NLS peptide under basic reflux",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "chloroauric acid", "volume_mL": 1.0, "concentration_mM": 3.44, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "CCYNLS peptides solution (0.5 mM, 1.0 mL) was added into the chloroauric acid solution (3.44 mM, 1.0 mL)"},
+        {"role": "reducer", "name": "CCYNLS peptide", "volume_mL": 1.0, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "CCYNLS peptides solution (0.5 mM, 1.0 mL) was added into the chloroauric acid solution (3.44 mM, 1.0 mL)"},
+        {"role": "pH", "name": "NaOH", "volume_mL": 0.02, "concentration_mM": 2000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "NaOH (2 M, 20 μL) was added to adjust pH. For the preparation of DR-GNPs"}
+      ],
+      "temperature_C": {"value": 100, "evidence": "All of the reactions continued for 30 min at 100 °C in a reflux system"},
+      "time_min": {"value": 30, "evidence": "All of the reactions continued for 30 min at 100 °C in a reflux system"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 10, "evidence": "the particle size of NLS-GNPs and DRN-GNPs was about 10 nm and 5 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "reduction of chloroauric acid by DOX and RGD peptide under basic reflux",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "chloroauric acid", "volume_mL": 2.0, "concentration_mM": 1.72, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "RGD peptides solution (1.0 mM, 1.0 mL) was added into the chloroauric acid solution (1.72 mM, 2.0 mL)"},
+        {"role": "reducer", "name": "doxorubicin (DOX)", "volume_mL": 1.0, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "For the preparation of DR-GNPs, DOX solution (0.2 mg/mL, 1.0 mL)"},
+        {"role": "reducer", "name": "RGD peptide", "volume_mL": 1.0, "concentration_mM": 1.0, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "RGD peptides solution (1.0 mM, 1.0 mL) was added into the chloroauric acid solution (1.72 mM, 2.0 mL)"},
+        {"role": "pH", "name": "NaOH", "volume_mL": 0.015, "concentration_mM": 2000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "NaOH (2 M, 15 μL) was added to adjust pH"}
+      ],
+      "temperature_C": {"value": 100, "evidence": "All of the reactions continued for 30 min at 100 °C in a reflux system"},
+      "time_min": {"value": 30, "evidence": "All of the reactions continued for 30 min at 100 °C in a reflux system"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S4",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "reduction of chloroauric acid by DOX and NLS peptide under basic reflux",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "chloroauric acid", "volume_mL": 2.0, "concentration_mM": 1.72, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "CCYNLS peptides solution (0.5 mM, 1.0 mL) was added into the chloroauric acid solution (1.72 mM, 2.0 mL) under magnetic stirring, then NaOH (2 M, 20 μL)"},
+        {"role": "reducer", "name": "doxorubicin (DOX)", "volume_mL": 1.0, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "For the preparation of DN-GNPs, DOX solution (0.2 mg/mL, 1.0 mL)"},
+        {"role": "reducer", "name": "CCYNLS peptide", "volume_mL": 1.0, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "CCYNLS peptides solution (0.5 mM, 1.0 mL) was added into the chloroauric acid solution (1.72 mM, 2.0 mL)"},
+        {"role": "pH", "name": "NaOH", "volume_mL": 0.02, "concentration_mM": 2000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "(1.72 mM, 2.0 mL) under magnetic stirring, then NaOH (2 M, 20 μL) was added to adjust pH"}
+      ],
+      "temperature_C": {"value": 100, "evidence": "All of the reactions continued for 30 min at 100 °C in a reflux system"},
+      "time_min": {"value": 30, "evidence": "All of the reactions continued for 30 min at 100 °C in a reflux system"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S5",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "reduction of chloroauric acid by DOX, NLS and RGD peptides under basic reflux",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "chloroauric acid", "volume_mL": 3.0, "concentration_mM": 1.72, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "was added into the chloroauric acid solution (1.72 mM, 3.0 mL) under magnetic stirring"},
+        {"role": "reducer", "name": "doxorubicin (DOX)", "volume_mL": 1.0, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "solutions of DOX (0.2 mg/mL, 1.0 mL), CCYNLS peptides (0.5 mM, 1.0 mL), and RGD peptides (1.0 mM, 1.0 mL)"},
+        {"role": "reducer", "name": "CCYNLS peptide", "volume_mL": 1.0, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "solutions of DOX (0.2 mg/mL, 1.0 mL), CCYNLS peptides (0.5 mM, 1.0 mL), and RGD peptides (1.0 mM, 1.0 mL)"},
+        {"role": "reducer", "name": "RGD peptide", "volume_mL": 1.0, "concentration_mM": 1.0, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "solutions of DOX (0.2 mg/mL, 1.0 mL), CCYNLS peptides (0.5 mM, 1.0 mL), and RGD peptides (1.0 mM, 1.0 mL)"},
+        {"role": "pH", "name": "NaOH", "volume_mL": 0.035, "concentration_mM": 2000, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "NaOH (2 M, 35 μL) was added to adjust pH"}
+      ],
+      "temperature_C": {"value": 100, "evidence": "All of the reactions continued for 30 min at 100 °C in a reflux system"},
+      "time_min": {"value": 30, "evidence": "All of the reactions continued for 30 min at 100 °C in a reflux system"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 5, "evidence": "the particle size of NLS-GNPs and DRN-GNPs was about 10 nm and 5 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Five peptide/drug-reduced syntheses (DOX-GNPs, NLS-GNPs, DR-GNPs, DN-GNPs, DRN-GNPs). DOX concentration given in mg/mL only (0.2 mg/mL), so no mM recorded. pH stated only as a range (10-12) for all reactions, so pH value left null. SPR of all GNPs stated as 520-530 nm; 520 nm recorded only for DOX-GNPs. No drug loading values in this excerpt."
+}

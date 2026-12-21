@@ -1,0 +1,146 @@
+{
+ "doi": "10.1021/jacs.0c06446",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB/NaBH4 seed",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.025,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "25 μL of a 0.05 M HAuCl4 solution was added to 4.7 mL of 0.1 M CTAB solution"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 4.7,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "25 μL of a 0.05 M HAuCl4 solution was added to 4.7 mL of 0.1 M CTAB solution"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.3,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "300 μL of a 0.01 M NaBH4 (freshly prepared) solution was injected"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB/AgNO3/ascorbic acid growth",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "seed",
+     "name": "seed solution",
+     "volume_mL": 0.12,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "120 μL of seed solution was injected to the growth solution"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "growth solution containing CTAB 100 mM, HAuCl4 0.5 mM, AgNO3 0.04 mM and ascorbic acid 0.75 mM (total volume: 10 mL)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "growth solution containing CTAB 100 mM, HAuCl4 0.5 mM, AgNO3 0.04 mM and ascorbic acid 0.75 mM (total volume: 10 mL)"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": null,
+     "concentration_mM": 0.04,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "growth solution containing CTAB 100 mM, HAuCl4 0.5 mM, AgNO3 0.04 mM and ascorbic acid 0.75 mM (total volume: 10 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": 0.75,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "growth solution containing CTAB 100 mM, HAuCl4 0.5 mM, AgNO3 0.04 mM and ascorbic acid 0.75 mM (total volume: 10 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "The reaction was allowed to proceed undisturbed for 2 h at 30 °C"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "The reaction was allowed to proceed undisturbed for 2 h at 30 °C"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": {
+     "value": 52,
+     "evidence": "As-obtained AuNRs, 52 × 16 nm (Supporting Information, Figure S1)"
+    },
+    "rod_width_nm": {
+     "value": 16,
+     "evidence": "As-obtained AuNRs, 52 × 16 nm (Supporting Information, Figure S1)"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 707,
+     "evidence": "with maxima at 511 and 707 nm, respectively"
+    }
+   },
+   "post_synthesis_modification": "CTAB to MUDOL ligand exchange"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Experimental section gives 51 x 15 nm; main text gives 52 x 16 nm (used). SPR 707 nm is the longitudinal band."
+}

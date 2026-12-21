@@ -1,0 +1,70 @@
+{
+  "doi": "10.1002/cphc.202500164",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other",
+      "route_reason": "oleylamine/tetralin HAuCl4 reduced by TBAB at 40 C (smallest seeds)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.254, "mass_mg": 287, "evidence": "10 mL tetralin, 287 mg (0.254 mmol) HAuCl4, and 10 mL of oleylamine"},
+        {"role": "solvent", "name": "tetralin", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 mL tetralin, 287 mg (0.254 mmol) HAuCl4, and 10 mL of oleylamine"},
+        {"role": "stabilizer", "name": "oleylamine", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 mL tetralin, 287 mg (0.254 mmol) HAuCl4, and 10 mL of oleylamine"},
+        {"role": "reducer", "name": "tert-butylamine borane (TBAB)", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.5, "mass_mg": 44, "evidence": "44 mg (0.5 mmol) TBAB, 1.0 mL tetralin, and 1.0 mL oleylamine"}
+      ],
+      "temperature_C": {"value": 40, "evidence": "temperatures of 40, 20, and 0 °C were used to produce Au NPs of ≈2, 6, and 10 nm, respectively"},
+      "time_min": {"value": 60, "evidence": "kept under stirring at 0 °C for 1 h"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 2.6, "sd": 0.4, "evidence": "(2.6 ± 0.4, 6.4 ± 0.9 and 10.6 ± 0.6 nm)"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 530, "evidence": "characteristic Au surface plasmon absorption band at near 530 nm"}
+      },
+      "post_synthesis_modification": "Immobilized on TiO2, then Pd shell deposited from Pd(OAc)2 under 4 bar H2 at 100 C for 30 min (Au@Pd/TiO2)"
+    },
+    {
+      "id": "S2", "source": "described", "route": "Other",
+      "route_reason": "oleylamine/tetralin HAuCl4 reduced by TBAB at 20 C (medium seeds)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.254, "mass_mg": 287, "evidence": "10 mL tetralin, 287 mg (0.254 mmol) HAuCl4, and 10 mL of oleylamine"},
+        {"role": "solvent", "name": "tetralin", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 mL tetralin, 287 mg (0.254 mmol) HAuCl4, and 10 mL of oleylamine"},
+        {"role": "stabilizer", "name": "oleylamine", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 mL tetralin, 287 mg (0.254 mmol) HAuCl4, and 10 mL of oleylamine"},
+        {"role": "reducer", "name": "tert-butylamine borane (TBAB)", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.5, "mass_mg": 44, "evidence": "44 mg (0.5 mmol) TBAB, 1.0 mL tetralin, and 1.0 mL oleylamine"}
+      ],
+      "temperature_C": {"value": 20, "evidence": "temperatures of 40, 20, and 0 °C were used to produce Au NPs of ≈2, 6, and 10 nm, respectively"},
+      "time_min": {"value": 60, "evidence": "kept under stirring at 0 °C for 1 h"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 6.4, "sd": 0.9, "evidence": "(2.6 ± 0.4, 6.4 ± 0.9 and 10.6 ± 0.6 nm)"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 530, "evidence": "characteristic Au surface plasmon absorption band at near 530 nm"}
+      },
+      "post_synthesis_modification": "Immobilized on TiO2, then Pd shell deposited from Pd(OAc)2 under 4 bar H2 at 100 C for 30 min (Au@Pd/TiO2)"
+    },
+    {
+      "id": "S3", "source": "described", "route": "Other",
+      "route_reason": "oleylamine/tetralin HAuCl4 reduced by TBAB at 0 C (largest seeds)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.254, "mass_mg": 287, "evidence": "10 mL tetralin, 287 mg (0.254 mmol) HAuCl4, and 10 mL of oleylamine"},
+        {"role": "solvent", "name": "tetralin", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 mL tetralin, 287 mg (0.254 mmol) HAuCl4, and 10 mL of oleylamine"},
+        {"role": "stabilizer", "name": "oleylamine", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 mL tetralin, 287 mg (0.254 mmol) HAuCl4, and 10 mL of oleylamine"},
+        {"role": "reducer", "name": "tert-butylamine borane (TBAB)", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.5, "mass_mg": 44, "evidence": "44 mg (0.5 mmol) TBAB, 1.0 mL tetralin, and 1.0 mL oleylamine"}
+      ],
+      "temperature_C": {"value": 0, "evidence": "kept under stirring at 0 °C for 1 h"},
+      "time_min": {"value": 60, "evidence": "kept under stirring at 0 °C for 1 h"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 10.6, "sd": 0.6, "evidence": "(2.6 ± 0.4, 6.4 ± 0.9 and 10.6 ± 0.6 nm)"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 530, "evidence": "characteristic Au surface plasmon absorption band at near 530 nm"}
+      },
+      "post_synthesis_modification": "Immobilized on TiO2, then Pd shell deposited from Pd(OAc)2 under 4 bar H2 at 100 C for 30 min (Au@Pd/TiO2)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "One recipe at three temperatures; the paper states the sizes 2.6, 6.4, 10.6 nm correspond to 40, 20, 0 C respectively. The detailed recipe is given for 0 C and 'repeated at 20 and 40 C'. The 1 h stirring is stated at 0 C and assumed to apply to the repeats. SPR 'near 530 nm' is stated for all three sizes together (position slightly red-shifted with size)."
+}

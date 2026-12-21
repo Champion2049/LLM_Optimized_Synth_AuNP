@@ -1,0 +1,129 @@
+{
+ "doi": "10.1038/s41598-025-17459-3",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-assisted binary surfactant method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 0.5,
+     "evidence": "5 ml of 0.5 mM HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.3,
+     "concentration_mM": 20,
+     "evidence": "0.3 ml of 20 mM NaBH4"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 200,
+     "evidence": "5 ml of 0.2 M CTAB"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 250,
+     "concentration_mM": 1,
+     "evidence": "250 ml of 1 mM HAuCl4"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "mass_mg": 7000,
+     "evidence": "7 g of CTAB"
+    },
+    {
+     "role": "surfactant",
+     "name": "Sodium Oleate",
+     "mass_mg": 1234,
+     "evidence": "1.234 g of Sodium Oleate"
+    },
+    {
+     "role": "gold",
+     "name": "AgNO3",
+     "volume_mL": 18,
+     "concentration_mM": 4,
+     "evidence": "18 ml of 4 mM AgNO3"
+    },
+    {
+     "role": "reducer",
+     "name": "L-ascorbic acid",
+     "volume_mL": 1.25,
+     "concentration_mM": 100,
+     "evidence": "1.25 ml freshly prepared 0.1 M L-ascorbic acid"
+    },
+    {
+     "role": "seed",
+     "name": "gold seed solution",
+     "volume_mL": 0.2,
+     "evidence": "0.2 ml gold seed solution"
+    },
+    {
+     "role": "solvent",
+     "name": "water",
+     "evidence": "250 ml water"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": 3,
+     "concentration_pct_wv": 32,
+     "evidence": "3 ml (32%) of HCl"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "The mixture was set to 30 ℃"
+   },
+   "time_min": {
+    "value": 105,
+    "evidence": "stirring for 90 min until the mixture became colorless"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "3 ml (32%) of HCl were then added to adjust the pH"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_length_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_width_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 980,
+     "evidence": "the longitudinal resonant peak position was assumed to be located close to 980 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes a synthesis of AuNR6 nanorods with a longitudinal SPR at 980 nm. The synthesis involves a seed-mediated method with CTAB and sodium oleate as surfactants, and PEGylation as a post-synthesis modification. The final product is used in experiments for photothermal therapy. No drug loading data is reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

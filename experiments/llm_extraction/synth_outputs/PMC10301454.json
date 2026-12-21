@@ -1,0 +1,41 @@
+{
+  "doi": "10.3390/nano13121878",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich", "route_reason": "citrate reduction of HAuCl4 at 100 C", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 0.25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 mL of 0.25 mM HAuCl4 was heated to 100 °C under constant stirring"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": null, "concentration_mM": 34, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "different amounts of 34 mM Na3Cit were added"}
+      ],
+      "temperature_C": {"value": 100, "evidence": "5 mL of 0.25 mM HAuCl4 was heated to 100 °C under constant stirring"},
+      "time_min": {"value": 5, "evidence": "a synthesis temperature of 100 °C at 250 rpm and reaction duration of 5 min"},
+      "pH": {"value": 3.3, "evidence": "a molar ratio of Na3Cit:HAuCl4 of 3.7:1 at pH 3.3"},
+      "product": {
+        "shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 17.65, "sd": 0.38, "evidence": "a monomodal size distribution with a dh of 17.65 ± 0.38 nm was achieved with the reducing agent Na3Cit"},
+        "zeta_mV": {"value": -22.8, "evidence": "were −22.80 ± 2.50 mV and −37.60 ± 1.30 mV, respectively"},
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "dialysis"
+    },
+    {
+      "id": "S2", "source": "described", "route": "Other", "route_reason": "ascorbic acid reduction of HAuCl4 at room temperature", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 mL of 0.5 mM HAuCl4 were mixed with different amounts of 0.1 M AA"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": null, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 mL of 0.5 mM HAuCl4 were mixed with different amounts of 0.1 M AA"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 2, "evidence": "pH 3.5 and 250 rpm and a reaction duration of 2 min"},
+      "pH": {"value": 3.5, "evidence": "pH 3.5 and 250 rpm and a reaction duration of 2 min"},
+      "product": {
+        "shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 56.02, "sd": 0.58, "evidence": "When AA was used as the reductant, 56.02 ± 0.58 nm sized particles were obtained."},
+        "zeta_mV": {"value": -37.6, "evidence": "were −22.80 ± 2.50 mV and −37.60 ± 1.30 mV, respectively"},
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "dialysis"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Optimized conditions from a DoE study (molar ratios Na3Cit:HAuCl4 3.7:1 and AA:HAuCl4 1.2:1); reagent volumes of reductants vary and are not stated for the optimized batches. Reaction at RT for AA."
+}

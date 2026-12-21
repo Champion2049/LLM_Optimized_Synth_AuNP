@@ -1,0 +1,33 @@
+{
+  "doi": "10.1038/s41598-025-02450-9",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "green synthesis, Equisetum diffusum extract reduces HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 100, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 33.97,
+         "evidence": "1 mM chloroauric acid (HAuCl4) was prepared by dissolving 33.97 mg in 100 mL DH2O"},
+        {"role": "reducer", "name": "Equisetum diffusum extract", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "E. diffusum D extract and HAuCl4 solution were subjected to assessment in combination ratio 2:8"}
+      ],
+      "temperature_C": {"value": 60, "evidence": "The reaction mixture was stirrer for 10 min on hotplate at 60 °C."},
+      "time_min": {"value": 10, "evidence": "The reaction mixture was stirrer for 10 min on hotplate at 60 °C."},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 68.85, "sd": 0.96, "evidence": "the average diameter is 68.85 ± 0.96 nm, as shown in Fig. 5B"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 98.27, "evidence": "The measurement of an average particle size of 98.27 ± 2.8 nm suggests"},
+        "zeta_mV": {"value": -28.89, "evidence": "The Zeta potential of the gold nanoparticles is recorded as − 28.89 ± 0.78 mV"},
+        "spr_nm": {"value": 523, "evidence": "A distinctive peak at 523 nm was observed in the UV–Vis absorption spectra of green synthesized ED@AuNPs"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Histogram diameter (68.85 nm, 60-80 nm) is from the SEM/TEM image analysis (Fig 5B); SEM size range 20-70 nm also stated and XRD crystallite size 42.66 nm. Extract:HAuCl4 ratio 2:8 (volumes not given). Shape 'nearly spherical' from SEM."
+}

@@ -1,0 +1,145 @@
+{
+ "doi": "10.1186/s41181-025-00367-2",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "reduction of HAuCl4 with trisodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.1,
+     "concentration_mM": 250,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 µL of 0.25 mM HAuCl4 (> 99.9%, Sigma-Aldrich) was mixed with 4–5 MBq (50 µL) of [197Hg]HgCl2 in 40 mL of autoclaved 18.2 MQ water in a 250 mL round-bottom glass flask."
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 0.4,
+     "concentration_mM": 500000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "400 µL of 500 mM trisodium citrate (> 99%, Sigma-Aldrich, St Louis, MO, USA) was added."
+    },
+    {
+     "role": "other",
+     "name": "[197Hg]HgCl2",
+     "volume_mL": 0.05,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4–5 MBq (50 µL) of [197Hg]HgCl2 in 40 mL of autoclaved 18.2 MQ water in a 250 mL round-bottom glass flask."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "After 20 min of heating at 100 °C, 400 µL of 500 mM trisodium citrate (> 99%, Sigma-Aldrich, St Louis, MO, USA) was added. The solution was refluxed at 100 °C for 10 min."
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "After 20 min of heating at 100 °C, 400 µL of 500 mM trisodium citrate (> 99%, Sigma-Aldrich, St Louis, MO, USA) was added. The solution was refluxed at 100 °C for 10 min."
+   },
+   "pH": {
+    "value": 4.0,
+    "evidence": "The pH was 4.0 after addition of [197Hg]HgCl2 measured by pH Test Strips (VWR Chemicals BDH, Mississauga, ON, Canada)."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 26.8,
+     "sd": 6.4,
+     "evidence": "Analysis of the shape and size of [197Hg]Hg-AuNPs by TEM revealed a mostly spherical or slightly oval shape with an average diameter of 26.8 ± 6.4 nm (n = 288) (Additional file 1: Fig. S4a,b)."
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "panitumumab conjugation"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "reduction of HAuCl4 with trisodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.1,
+     "concentration_mM": 250,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 µL of 0.25 mM HAuCl4 (> 99.9%, Sigma-Aldrich) was mixed with 4–5 MBq (50 µL) of [197Hg]HgCl2 in 40 mL of autoclaved 18.2 MQ water in a 250 mL round-bottom glass flask."
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 0.4,
+     "concentration_mM": 500000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "400 µL of 500 mM trisodium citrate (> 99%, Sigma-Aldrich, St Louis, MO, USA) was added."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "After 20 min of heating at 100 °C, 400 µL of 500 mM trisodium citrate (> 99%, Sigma-Aldrich, St Louis, MO, USA) was added. The solution was refluxed at 100 °C for 10 min."
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "After 20 min of heating at 100 °C, 400 µL of 500 mM trisodium citrate (> 99%, Sigma-Aldrich, St Louis, MO, USA) was added. The solution was refluxed at 100 °C for 10 min."
+   },
+   "pH": {
+    "value": 4.0,
+    "evidence": "The pH was 4.0 after addition of [197Hg]HgCl2 measured by pH Test Strips (VWR Chemicals BDH, Mississauga, ON, Canada)."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 18.2,
+     "sd": 2.7,
+     "evidence": "TEM showed that AuNPs synthesized without incorporation of 197Hg were almost all spherical in shape with an average size of 18.2 ± 2.7 nm (n = 288) (Additional file 1: Fig. S4c,d)."
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "panitumumab conjugation"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "panitumumab",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_efficiency_pct",
+   "definition_given": null,
+   "value": 0.4,
+   "particle_size_nm": 26.8,
+   "surface_chemistry": "conjugated to AuNPs",
+   "evidence": "Reaction of [197Hg]Hg-AuNPs with a tenfold excess of panitumumab resulted in 0.4 ± 0.05 panitumumab conjugated per AuNP (n = 4) (see SI)."
+  },
+  {
+   "drug": "panitumumab",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_efficiency_pct",
+   "definition_given": null,
+   "value": 0.4,
+   "particle_size_nm": 18.2,
+   "surface_chemistry": "conjugated to AuNPs",
+   "evidence": "Reaction of [197Hg]Hg-AuNPs with a tenfold excess of panitumumab resulted in 0.4 ± 0.05 panitumumab conjugated per AuNP (n = 4) (see SI)."
+  }
+ ],
+ "notes": "Two syntheses are described: one with [197Hg]HgCl2 incorporated (S1) and one without (S2). The drug loading is reported as 0.4 ± 0.05 panitumumab per AuNP for both. The size of panitumumab-[197Hg]Hg-AuNPs was not directly measured by TEM, but an estimate is provided based on IgG dimensions.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

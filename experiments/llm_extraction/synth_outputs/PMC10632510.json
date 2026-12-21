@@ -1,0 +1,233 @@
+{
+ "doi": "10.1038/s41467-023-42943-7",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB/NaBH4 seed",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "NaBH4 solution (0.6 mL, 10 mM)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.25,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4 (0.25 mL, 10 mM)"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 9.75,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "CTAB (9.75 mL, 100 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "kept at 30 °C for 2 h. In the following step"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "kept at 30 °C for 2 h. In the following step"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB/AgNO3 rod growth, batch R1",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 100,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "CTAB (100 mL, 0.1 M)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4 (5 mL, 10 mM)"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 1,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AgNO3 - 1 mL (for batch R1)"
+    },
+    {
+     "role": "other",
+     "name": "HCl",
+     "volume_mL": 2,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HCl (2 mL, 1 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.8,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "ascorbic acid (0.8 mL, 100 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "then kept at 30 °C for 2 h. The solution turned red"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "then kept at 30 °C for 2 h. The solution turned red"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": {
+     "value": 63.4,
+     "evidence": "63.4 nm x 20.5 nm (batch R1)"
+    },
+    "rod_width_nm": {
+     "value": 20.5,
+     "evidence": "63.4 nm x 20.5 nm (batch R1)"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "thiolated DNA functionalization"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB/AgNO3 rod growth, batch R2",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 100,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "CTAB (100 mL, 0.1 M)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4 (5 mL, 10 mM)"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.75,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "or 0.75 mL (for batch R2) with 10 mM"
+    },
+    {
+     "role": "other",
+     "name": "HCl",
+     "volume_mL": 2,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HCl (2 mL, 1 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.8,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "ascorbic acid (0.8 mL, 100 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "then kept at 30 °C for 2 h. The solution turned red"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "then kept at 30 °C for 2 h. The solution turned red"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": {
+     "value": 62.7,
+     "evidence": "62.7 nm x 24.0 nm (batch R2)"
+    },
+    "rod_width_nm": {
+     "value": 24.0,
+     "evidence": "62.7 nm x 24.0 nm (batch R2)"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "thiolated DNA functionalization"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Seeds diluted 10x (0.1 mL seeds + 0.9 mL CTAB) then added to the growth solution; volume of diluted seed not stated. Batches differ in AgNO3 volume (1 vs 0.75 mL)."
+}

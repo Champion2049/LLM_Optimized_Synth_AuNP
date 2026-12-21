@@ -1,0 +1,184 @@
+{
+ "doi": "10.1186/s12989-022-00465-y",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "DEG-mediated solvothermal reaction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": 4,
+     "concentration_mM": 12.7,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 mL of 12.7 mM chloroauric acid was added to 49 mL of boiling water"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 5,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "followed by the addition of trisodium citrate solution (5 mL, 38.8 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "added to 49 mL of boiling water"
+   },
+   "time_min": {
+    "value": 0.25,
+    "evidence": "15 s later, the solution turned to be red"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 11,
+     "sd": null,
+     "evidence": "to obtain 11 nm Au NPs"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "borohydride reduction of the gold salt",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": 1.968,
+     "concentration_mM": 12.7,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.968 mL of 12.7 mM chloroauric acid was added to 96.432 mL of H2O"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "volume_mL": 0.6,
+     "concentration_mM": 500,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.6 mL of 0.5 M iced sodium borohydride solution was added"
+    },
+    {
+     "role": "stabilizer",
+     "name": "trisodium citrate",
+     "volume_mL": 1,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 50 mM trisodium citrate solution was added"
+    }
+   ],
+   "temperature_C": {
+    "value": 0,
+    "evidence": "The solution was kept in ice bath for 10 min"
+   },
+   "time_min": {
+    "value": 1.1,
+    "evidence": "1 min later, 0.6 mL of 0.5 M iced sodium borohydride solution was added"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 4.1,
+     "sd": null,
+     "evidence": "to generate 4.1 nm Au NPs"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction with β-cyclodextrin",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "hydrogen tetrachloroaurate (III) trihydrate",
+     "volume_mL": 20,
+     "concentration_mM": 5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 mL of 5 mM hydrogen tetrachloroaurate (III) trihydrate was added into a 3-neck flask"
+    },
+    {
+     "role": "stabilizer",
+     "name": "β-cyclodextrin",
+     "volume_mL": null,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "After adding β-cyclodextrin at final concentration of 25 mM"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 10,
+     "concentration_mM": 40,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "sodium citrate (40 mM, 10 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "the solution was heated to boiling"
+   },
+   "time_min": {
+    "value": 2,
+    "evidence": "Within 2 min, Au NPs were formed"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 7.2,
+     "sd": null,
+     "evidence": "to synthesize 7.2 nm Au NPs"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper synthesizes Fe3O4, SiO2, and Au NPs. Only the Au NPs syntheses are included here. The Fe3O4 and SiO2 syntheses are not gold nanoparticle syntheses and are excluded. The Au NPs are synthesized using three different methods: Frens method (S1), citrate-borohydride method (S2), and citrate method with β-cyclodextrin (S3).",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,69 @@
+{
+ "doi": "10.1080/10717544.2022.2056664",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "reduction by PAP-1a",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.0015,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.5 μL chloroauric acid (1 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "PAP-1a",
+     "volume_mL": 1.0,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.3,
+     "amount_mmol": null,
+     "mass_mg": 3.0,
+     "evidence": "3 mg/mL PAP-1a solution was prepared by dissolving 3 mg PAP-1a in 1 mL distilled water"
+    }
+   ],
+   "temperature_C": {
+    "value": 80,
+    "evidence": "kept at 80 °C"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "kept at 80 °C for 30 minutes"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 70,
+     "sd": null,
+     "evidence": "TEM picture of PAP-AuNPs (Figure 3(A)) revealed a spherical nanoparticle with a diameter of 70 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 95.07,
+     "evidence": "Dynamic light scattering (DLS) was used to determine the size of PAP-AuNPs, which was estimated as 95.07 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 540,
+     "evidence": "There was an absorbance peak at 540 nm due to the surface plasmon resonance of AuNPs"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The PAP-AuNPs were synthesized using PAP-1a as a reducing agent. The size distribution was noted to be uneven, possibly due to the viscosity of PAP-1a. The TEM and DLS results were comparable.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

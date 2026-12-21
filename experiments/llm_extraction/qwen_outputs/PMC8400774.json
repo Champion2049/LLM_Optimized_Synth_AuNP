@@ -1,0 +1,105 @@
+{
+ "doi": "10.3390/pharmaceutics13081319",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "prepared using CTAB and seed-mediated growth method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "gold(III) chloride trihydrate (HAuCl4·3H2O)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "prepared according to the well-known seed-mediated growth method using CTAB"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "prepared according to the well-known seed-mediated growth method using CTAB"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": "The TEM images (Figure 1a,b) show that the GNRs retained their rod shape"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 20.1,
+     "evidence": "The zeta potential (Figure 1d) value of CTAB-GNRs was measured at 20.1 ± 1.3 mV"
+    },
+    "spr_nm": {
+     "value": 722,
+     "evidence": "The UV-Vis spectrum (Figure 1c) of the CTAB–GNRs solution was confirmed to have specific peaks at 513 nm and 722 nm"
+    }
+   },
+   "post_synthesis_modification": "TMA ligand exchange"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "prepared using CTAB and seed-mediated growth method",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "TMA",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "CTAB attached on the surface of the GNRs was exchanged with TMA through the ligand exchange process"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": "The TEM images (Figure 1a,b) show that the GNRs retained their rod shape even after exchanging the surface functionality from CTAB to TMA"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 35.6,
+     "evidence": "The zeta potential (Figure 1d) value of CTAB-GNRs was measured at 20.1 ± 1.3 mV, whereas that of TMA-GNRs increased to 35.6 ± 2.6 mV"
+    },
+    "spr_nm": {
+     "value": 765,
+     "evidence": "Furthermore, in the UV-vis spectrum of TMA–GNRs, the peaks corresponding to TMA–GNRs appeared at 519 nm and 765 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the preparation of TMA-GNRs from CTAB-GNRs via ligand exchange. The CTAB-GNRs are prepared using the seed-mediated growth method. The TMA-GNRs are characterized by TEM, UV-Vis, and zeta potential. The electrospinning process is described but does not involve a gold nanoparticle synthesis.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

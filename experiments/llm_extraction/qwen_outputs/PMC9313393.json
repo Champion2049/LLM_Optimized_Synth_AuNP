@@ -1,0 +1,78 @@
+{
+ "doi": "10.3390/bios12070482",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "reduction of HAuCl4 with sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AuNP was prepared by reduction of HAuCl4 salt to Au using sodium citrate according to the Turkevich method"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate tribasic dehydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AuNP was prepared by reduction of HAuCl4 salt to Au using sodium citrate according to the Turkevich method"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 41.14,
+     "sd": 1.31,
+     "evidence": "The estimated diameter was 41.14 ± 1.31 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 58.8,
+     "evidence": "The average size of AuNP was determined as 58.8 nm by measurements repeated three times."
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "MAH-AuNP complex"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "cortisol",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": 0.05,
+   "particle_size_nm": 41.14,
+   "surface_chemistry": "MAH-AuNP complex",
+   "evidence": "0.05 mmol of cortisol was mixed with the MAH-AuNP complex on a rotator at 20 rpm for 1 h to form the MAH-AuNP-cortisol pre-complex"
+  }
+ ],
+ "notes": "The synthesis of MAH is referenced from a previous procedure and not detailed here. The AuNP synthesis is described as per the Turkevich method. The drug loading of cortisol is inferred from the pre-complex formation step.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

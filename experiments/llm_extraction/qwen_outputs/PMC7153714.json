@@ -1,0 +1,168 @@
+{
+ "doi": "10.3390/nano10030590",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "modified colloidal seed-mediated growth method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 0.45,
+     "evidence": "5 mL of 1% citrate solution was added to 100 mL of boiling 0.45 mM HAuCl4 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 5,
+     "concentration_pct_wv": 1,
+     "evidence": "5 mL of 1% citrate solution was added to 100 mL of boiling 0.45 mM HAuCl4 solution"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 20,
+     "concentration_mM": 0.25,
+     "evidence": "100 µL of the seed solution was added under gentle stirring to 20 mL of HAuCl4 (0.25 mM) solution"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 100,
+     "concentration_mM": 100,
+     "evidence": "100 μL of 100 mM ascorbic acid solutions were added simultaneously"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 200,
+     "concentration_mM": 3,
+     "evidence": "200 μL of 3 mM AgNO3 and 100 μL of 100 mM ascorbic acid solutions were added simultaneously"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PEG-SH",
+     "volume_mL": 0.5,
+     "concentration_mM": 0.1,
+     "evidence": "500 μL of 0.1 mM PEG-SH (6 kDa) solution was added and mixed during 30 min"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": 20,
+     "concentration_mM": 1000,
+     "evidence": "20 μL of 1.0 M HCl solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "boiling 0.45 mM HAuCl4 solution"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "15 min of boiling"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 14.0,
+     "sd": 1.0,
+     "evidence": "14.0 ± 1.0 nm determined by TEM"
+    },
+    "hydrodynamic_nm": {
+     "value": 14.9,
+     "sd": 1.0,
+     "evidence": "14.9 ± 1 nm measured by Dynamic Light Scattering (DLS)"
+    },
+    "zeta_mV": {
+     "value": -11.8,
+     "sd": 0.6,
+     "evidence": "zeta potential of −11.8 ± 0.6 mV"
+    }
+   },
+   "post_synthesis_modification": "PEG-SH coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "colloidal seed-mediated growth method",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 20,
+     "concentration_mM": 0.25,
+     "evidence": "100 µL of the seed solution was added under gentle stirring to 20 mL of HAuCl4 (0.25 mM) solution"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 100,
+     "concentration_mM": 100,
+     "evidence": "100 μL of 100 mM ascorbic acid solutions were added simultaneously"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 200,
+     "concentration_mM": 3,
+     "evidence": "200 μL of 3 mM AgNO3 and 100 μL of 100 mM ascorbic acid solutions were added simultaneously"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PEG-SH",
+     "volume_mL": 0.5,
+     "concentration_mM": 0.1,
+     "evidence": "500 μL of 0.1 mM PEG-SH (6 kDa) solution was added and mixed during 30 min"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": 20,
+     "concentration_mM": 1000,
+     "evidence": "20 μL of 1.0 M HCl solution"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "mixed during 30 min"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "mixed during 30 min"
+   },
+   "product": {
+    "shape": "nanostar",
+    "tem_diameter_nm": {
+     "value": 50.2,
+     "sd": 4.0,
+     "evidence": "Au NSs (50.2 ± 4.0 nm analyzed by TEM"
+    },
+    "hydrodynamic_nm": {
+     "value": 56,
+     "sd": 6,
+     "evidence": "Au NSs (56 ± 6 nm measured by DLS"
+    },
+    "zeta_mV": {
+     "value": -21,
+     "sd": 1,
+     "evidence": "zeta potential of −21 ± 1 mV"
+    },
+    "spr_nm": {
+     "value": 800,
+     "evidence": "LSPR band centered at ca. 800 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG-SH coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes two syntheses: S1 for the seed solution and S2 for the growth of Au NSs. The shape of the final product is described as 'nanostar' based on the context of LSPR and the use of AgNO3 and ascorbic acid. The PEG-SH coating is included as a post-synthesis modification.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

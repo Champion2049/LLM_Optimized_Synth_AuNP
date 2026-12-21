@@ -1,0 +1,36 @@
+{"doi":"10.3390/molecules29194540","syntheses":[
+{"id":"S1","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB/NaBH4 gold seeds","uses_seed_from":null,
+"reagents":[
+{"role":"surfactant","name":"CTAB","volume_mL":5,"concentration_mM":200,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"CTAB (0.2 M, 5 mL), HAuCl4 (0.5 mM, 5 mL) and NaBH4 (10 mM, 0.6 mL)"},
+{"role":"gold","name":"HAuCl4","volume_mL":5,"concentration_mM":0.5,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"CTAB (0.2 M, 5 mL), HAuCl4 (0.5 mM, 5 mL) and NaBH4 (10 mM, 0.6 mL)"},
+{"role":"reducer","name":"NaBH4","volume_mL":0.6,"concentration_mM":10,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"CTAB (0.2 M, 5 mL), HAuCl4 (0.5 mM, 5 mL) and NaBH4 (10 mM, 0.6 mL)"}],
+"temperature_C":null,"time_min":null,"pH":null,
+"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":null},
+{"id":"S2","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"growth solution with CTAB, HAuCl4 and ascorbic acid, 45 nm rods","uses_seed_from":"S1",
+"reagents":[
+{"role":"surfactant","name":"CTAB","volume_mL":5,"concentration_mM":200,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"CTAB (0.2 M, 5 mL), HAuCl4 (0.5 mM, 2.5 mL or 5 mL, for forming gold nanorods with a length of 45 nm and 65 nm, respectively) and ascorbic acid (78 mM, 70 μL)"},
+{"role":"gold","name":"HAuCl4","volume_mL":2.5,"concentration_mM":0.5,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"HAuCl4 (0.5 mM, 2.5 mL or 5 mL, for forming gold nanorods with a length of 45 nm and 65 nm, respectively)"},
+{"role":"reducer","name":"ascorbic acid","volume_mL":0.07,"concentration_mM":78,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"ascorbic acid (78 mM, 70 μL)"},
+{"role":"seed","name":"seed sol","volume_mL":0.015,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"15 μL of the seed sol was added to the growth solution"}],
+"temperature_C":null,"time_min":null,"pH":null,
+"product":{"shape":"rod","tem_diameter_nm":null,"rod_length_nm":{"value":45,"evidence":"for forming gold nanorods with a length of 45 nm and 65 nm, respectively"},"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":null},
+{"id":"S3","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"growth solution with CTAB, HAuCl4 and ascorbic acid, 65 nm rods","uses_seed_from":"S1",
+"reagents":[
+{"role":"surfactant","name":"CTAB","volume_mL":5,"concentration_mM":200,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"CTAB (0.2 M, 5 mL), HAuCl4 (0.5 mM, 2.5 mL or 5 mL, for forming gold nanorods with a length of 45 nm and 65 nm, respectively) and ascorbic acid (78 mM, 70 μL)"},
+{"role":"gold","name":"HAuCl4","volume_mL":5,"concentration_mM":0.5,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"HAuCl4 (0.5 mM, 2.5 mL or 5 mL, for forming gold nanorods with a length of 45 nm and 65 nm, respectively)"},
+{"role":"reducer","name":"ascorbic acid","volume_mL":0.07,"concentration_mM":78,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"ascorbic acid (78 mM, 70 μL)"},
+{"role":"seed","name":"seed sol","volume_mL":0.015,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"15 μL of the seed sol was added to the growth solution"}],
+"temperature_C":null,"time_min":null,"pH":null,
+"product":{"shape":"rod","tem_diameter_nm":null,"rod_length_nm":{"value":65,"evidence":"for forming gold nanorods with a length of 45 nm and 65 nm, respectively"},"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":null},
+{"id":"S4","source":"described","route":"Other","route_reason":"galvanic replacement of Ag nanorods with HAuCl4 giving hollow AuAg rods","uses_seed_from":null,
+"reagents":[
+{"role":"gold","name":"HAuCl4","volume_mL":0.09,"concentration_mM":0.25,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"90 μL of 0.25 mM HAuCl4 solution were added dropwise"},
+{"role":"other","name":"NH2OH","volume_mL":0.03,"concentration_mM":2,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"30 μL of 2 mM NH2OH solution"}],
+"temperature_C":{"value":60,"evidence":"heated under gentle stirring to 60 °C"},"time_min":null,"pH":null,
+"product":{"shape":"rod","tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":null}],
+"drug_loading":[],
+"notes":"S2/S3 differ only in growth HAuCl4 volume (2.5 vs 5 mL), giving 45 and 65 nm rods. S4 is the hollow AuAg nanorod from Ag nanorod templates (silver rod synthesis not recorded). AuAg extinction maxima (617, 642 nm) belong to different template batches, so not recorded."}

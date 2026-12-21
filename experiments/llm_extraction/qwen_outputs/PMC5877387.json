@@ -1,0 +1,60 @@
+{
+ "doi": "10.1186/s12951-018-0354-1",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "reaction in methanolic/acetic acid mixture with HAuCl4 and tiopronin",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "dissolving HAuCl4 and tiopronin to give a stable solution."
+    },
+    {
+     "role": "reducer",
+     "name": "tiopronin",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "dissolving HAuCl4 and tiopronin to give a stable solution."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The reaction was executed in a methanolic/acetic acid mixture"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 2.8,
+     "sd": null,
+     "evidence": "TEM images showed a mean diameter of 2.8 nm for the Au core"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": null,
+     "evidence": "The UV/Vis absorption spectra showed an almost non-detectable surface plasmon band"
+    }
+   },
+   "post_synthesis_modification": "carbodiimide chemistry with DBPs sequences"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves tiopronin as a stabilizer and reducer. The UV/Vis spectrum indicates an almost non-detectable surface plasmon band due to the small NP size. The zeta-potential and fluorescence data are referenced in supplementary files but not included in the main text.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

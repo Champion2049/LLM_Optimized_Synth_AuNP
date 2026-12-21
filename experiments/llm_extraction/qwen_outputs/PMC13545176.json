@@ -1,0 +1,70 @@
+{
+ "doi": "10.1186/s11671-026-04894-y",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "green synthesis using plant extract as reducing and stabilizing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·0.3 H2O",
+     "volume_mL": 50,
+     "concentration_mM": 0.075,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Chloroauric acid trihydrate (HAuCl₄0.3 H₂O) solutions were freshly prepared in deionized water at three different concentrations (0.05, 0.075, and 0.1 mM)."
+    },
+    {
+     "role": "reducer",
+     "name": "Rubus caesius L. fruit extract",
+     "volume_mL": 0.4,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "varying volumes of the fruit extract (0.2, 0.4, and 0.8 mL) were added dropwise to 50 mL of the gold precursor solution under continuous stirring at room temperature."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "For each experiment, varying volumes of the fruit extract (0.2, 0.4, and 0.8 mL) were added dropwise to 50 mL of the gold precursor solution under continuous stirring at room temperature."
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "From the 10th minute onward, a well-defined, intense, and symmetric SPR band was observed, reaching maximum intensity at 20 min and remaining clearly detectable throughout the monitoring period."
+   },
+   "pH": {
+    "value": 7.0,
+    "evidence": "The pH of the reaction medium was measured in three independent synthesis experiments and ranged from 6.8 to 7.2."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 11.6,
+     "sd": 3.2,
+     "evidence": "TEM analysis showed that the nanoparticles exhibited heterogeneous morphologies, including mainly spherical particles together with triangular and hexagonal forms, with an average core size of 11.6 ± 3.2 nm."
+    },
+    "hydrodynamic_nm": {
+     "value": 71.92,
+     "evidence": "DLS analysis revealed a substantially larger average hydrodynamic diameter of 71.92 ± 4.12 nm"
+    },
+    "zeta_mV": {
+     "value": -0.287,
+     "evidence": "The measured zeta potential value (− 0.287 mV) was close to neutral"
+    },
+    "spr_nm": {
+     "value": 527,
+     "evidence": "producing a well-defined and reproducible SPR band around 527 nm."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis uses a plant extract as both reducing and stabilizing agent. The study tested multiple conditions, but only the selected condition (0.075 mM HAuCl₄0.3 H₂O, 0.4 mL fruit extract, 180 W microwave) is reported here. The TEM diameter is reported as 11.6 ± 3.2 nm, while DLS reports a much larger hydrodynamic diameter of 71.92 ± 4.12 nm. The zeta potential is near neutral, indicating limited colloidal stability.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

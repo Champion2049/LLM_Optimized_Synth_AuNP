@@ -1,0 +1,196 @@
+{
+ "doi": "10.1016/j.bios.2016.11.001",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "traditional sodium citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Gold (III) chloride (Hill and Mirkin, 2006, Turkevich, 1985a, Turkevich, 1985b)."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "traditional sodium citrate reduction method"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": null,
+     "evidence": "average diameter of ~20 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -48,
+     "evidence": "average charge of −48 mv"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "λmax at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "alkanethiol modified RNA probe"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "sodium borohydride reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 µl of 1 mM gold chloride"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "volume_mL": 1,
+     "concentration_mM": 10000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 ml of ice-cold 10 mM sodium borohydride"
+    },
+    {
+     "role": "stabilizer",
+     "name": "cysteamine",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Cysteamine AuNPs"
+    }
+   ],
+   "temperature_C": {
+    "value": 50,
+    "evidence": "50 °C"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "3 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 40,
+     "sd": null,
+     "evidence": "approximate size of 40 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 39,
+     "evidence": "average positive charge of +39"
+    },
+    "spr_nm": {
+     "value": 528,
+     "evidence": "λmax of ~528 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "single-phase reaction without growth solution",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.02,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 µl of 1 mM gold chloride"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "volume_mL": 1,
+     "concentration_mM": 10000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 ml of ice-cold 10 mM sodium borohydride"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 3.7,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3.7 ml of 0.2 M aqueous solution of CTAB"
+    }
+   ],
+   "temperature_C": {
+    "value": 50,
+    "evidence": "50 °C"
+   },
+   "time_min": {
+    "value": 1920,
+    "evidence": "stored at room temperature for 2 days"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 30,
+     "sd": null,
+     "evidence": "30 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 100,
+     "evidence": "average charge of +100 mv"
+    },
+    "spr_nm": {
+     "value": 526,
+     "evidence": "λmax at 526 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The CTAB AuNPs TEM image suggests a core/shell structure, possibly due to CTAB micelle encapsulation. The synthesis of CTAB AuNPs was done in a single-phase reaction without a growth solution, which is unusual for seed-mediated growth. The cysteamine AuNPs were synthesized using a sodium borohydride reduction method, but the exact role of cysteamine is unclear from the text.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,87 @@
+{
+ "doi": "10.3390/pharmaceutics14091941",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "uses NaBH4 as reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.3,
+     "concentration_mM": 23.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "300 μL of aqueous solution of HAuCl4 23 mM"
+    },
+    {
+     "role": "stabilizer",
+     "name": "16-3-16",
+     "volume_mL": 30.0,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "30 mL of 16-3-16 surfactant 10−4 M"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.1,
+     "concentration_mM": 400.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 μL of a freshly prepared 0.4 M NaBH4"
+    }
+   ],
+   "temperature_C": {
+    "value": 25.0,
+    "evidence": "24 h of incubation time at 25.0 °C"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "24 h of incubation time at 25.0 °C"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 3.2,
+     "sd": null,
+     "evidence": "a mean size of 3.2 nm for the gold core is expected"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": null,
+     "evidence": "the zeta potential of Au@16-3-16 nanoparticles is highly positive in connection with the charge of the gemini surfactant micelles that stabilize the nanosystem"
+    },
+    "spr_nm": {
+     "value": 519.0,
+     "evidence": "the UV–visible plot for free 16-3-16 nanoparticles is shown in Figure 3 (in black), exhibiting a well-defined surface plasmon resonance (SPR) band with a maximum at λSPR = 519 nm"
+    }
+   },
+   "post_synthesis_modification": "DNA-TC complex"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "tetracycline",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 50.0,
+   "particle_size_nm": 50.0,
+   "surface_chemistry": "DNA/TC complex",
+   "evidence": "the DNA/TC complexes were prepared by mixing them for 2 min at room temperature, working under saturation conditions in order to transport the maximum amount of drug per nanocomplex (X = CTC/CDNA = 0.5)"
+  }
+ ],
+ "notes": "The zeta potential is described as highly positive but no exact value is given in the input. The particle size in the x-y direction varies significantly with the R ratio, but no specific value is given for the average. The SPR peak shifts slightly to 521–522 nm after complexation with DNA/TC.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

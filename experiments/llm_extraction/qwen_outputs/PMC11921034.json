@@ -1,0 +1,177 @@
+{
+ "doi": "10.1021/acsabm.4c01675",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-growth method with CTAB and AgNO3",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.25,
+     "concentration_mM": 10.0,
+     "evidence": "0.25 mL of a 10 mM HAuCl4 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10.0,
+     "evidence": "10 mM (0.60 mL) NaBH4 solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 10,
+     "concentration_mM": 100.0,
+     "evidence": "10 mL of a 0.1 M CTAB solution"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.1,
+     "concentration_mM": 10.0,
+     "evidence": "0.1 mL of AgNO3 (10 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "l-ascorbic acid",
+     "volume_mL": 0.08,
+     "concentration_mM": 10.0,
+     "evidence": "0.08 mL (0.1 M) l-ascorbic acid"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": 0.2,
+     "concentration_mM": 1000.0,
+     "evidence": "0.2 mL (1.0 M) of HCl"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "The seed solution was mixed at 30 °C."
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "under gentle stirring for 2 h"
+   },
+   "pH": {
+    "value": 3,
+    "evidence": "reducing the pH to 3–4"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 10.2,
+     "sd": 3.34,
+     "evidence": "the width was found to be 10.2 ± 3.34 nm"
+    },
+    "rod_length_nm": {
+     "value": 59.5,
+     "sd": 28.94,
+     "evidence": "The longitudinal length of the AuNRs was determined to be 59.5 ± 28.94 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 156.17,
+     "evidence": "measured 156.17 ± 58.95 nm in length"
+    }
+   },
+   "post_synthesis_modification": "centrifugation to remove excess CTAB"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "NLC preparation using melt-emulsification method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "lipid",
+     "name": "stearic acid",
+     "mass_mg": 95,
+     "evidence": "a combination of stearic acid and OA weighing 95 mg"
+    },
+    {
+     "role": "lipid",
+     "name": "OA",
+     "mass_mg": 95,
+     "evidence": "a combination of stearic acid and OA weighing 95 mg"
+    },
+    {
+     "role": "surfactant",
+     "name": "Pluronic F-127",
+     "mass_mg": 98.4,
+     "evidence": "98.4 mg of Pluronic F-127"
+    }
+   ],
+   "temperature_C": {
+    "value": 75,
+    "evidence": "both solutions attained a temperature of 75 °C"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 43.69,
+     "sd": 16.14,
+     "evidence": "an average particle size of 43.69 ± 16.14 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 72.02,
+     "evidence": "DLS measurements showed that NLCs with 30% OA had particle sizes of 72.02 ± 31.39 nm"
+    },
+    "zeta_mV": {
+     "value": -30,
+     "evidence": "the zeta potential was measured at −30 mV"
+    }
+   }
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "DOX-OA",
+   "carrier_synthesis_id": "S2",
+   "metric": "encapsulation_efficiency_pct",
+   "definition_given": "encapsulation efficiency (EE) was calculated as the ratio of the amount of drug encapsulated to the total amount of drug used",
+   "value": 96.15,
+   "particle_size_nm": 402.5,
+   "surface_chemistry": "DOX-OA ion pair",
+   "evidence": "the encapsulation efficiencies of DOX-OA and VERA were calculated as 96.15 ± 2.16 and 73.42 ± 1.84% for the 1:114 (drug:lipid) ratio"
+  },
+  {
+   "drug": "VERA",
+   "carrier_synthesis_id": "S2",
+   "metric": "encapsulation_efficiency_pct",
+   "definition_given": "encapsulation efficiency (EE) was calculated as the ratio of the amount of drug encapsulated to the total amount of drug used",
+   "value": 73.42,
+   "particle_size_nm": 342.8,
+   "surface_chemistry": "none",
+   "evidence": "the encapsulation efficiencies of DOX-OA and VERA were calculated as 96.15 ± 2.16 and 73.42 ± 1.84% for the 1:114 (drug:lipid) ratio"
+  },
+  {
+   "drug": "DOX-OA",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": "drug loading (DL%) was calculated as the ratio of the amount of drug encapsulated to the total amount of lipid used",
+   "value": 6.21,
+   "particle_size_nm": 502.4,
+   "surface_chemistry": "DOX-OA ion pair",
+   "evidence": "for DOX-OA at a ratio of 1:15 (drug:lipid), the DL% was calculated as 6.21 ± 0.24%"
+  },
+  {
+   "drug": "VERA",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": "drug loading (DL%) was calculated as the ratio of the amount of drug encapsulated to the total amount of lipid used",
+   "value": 5.82,
+   "particle_size_nm": 502.4,
+   "surface_chemistry": "none",
+   "evidence": "for VERA, DL% was calculated as 0.96 ± 0.32 and 5.82 ± 0.21% at the ratios of 1:144 (drug:lipid) and 1:15 (drug:lipid) ratios, respectively"
+  }
+ ],
+ "notes": "The paper describes a complex system involving AuNRs encapsulated in NLCs with drug loading. The AuNR synthesis is clearly described and extracted. The NLC synthesis is also described and extracted. Drug loading data is reported for DOX-OA and VERA in NLCs. The paper also describes the preparation of FA-CS, but it is not a gold nanoparticle synthesis and is not included in the syntheses list.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

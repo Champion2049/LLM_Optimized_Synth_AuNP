@@ -1,0 +1,127 @@
+{
+ "doi": "10.3390/foods11040595",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of HAuCl4 solution (1%, wt/wt)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 2.2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2.2 mL of sodium citrate solution (1%, wt/wt)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "heated to boiling"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "boiled and stirred for 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 17,
+     "evidence": "their size was about 17 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 518,
+     "evidence": "absorption peak at approximately 518 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "DNA-templated synthesis of AgNCs",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "DNA",
+     "volume_mL": 0.089,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 1.5,
+     "mass_mg": null,
+     "evidence": "89 μL of PB solution containing 1.5 nmol DNA"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.005,
+     "concentration_mM": 1.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "75 μM NaBH4 (5 μL, 1.5 mM)"
+    },
+    {
+     "role": "gold",
+     "name": "AgNO3",
+     "volume_mL": 0.006,
+     "concentration_mM": 1.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "90 μM AgNO3 (6 μL, 1.5 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 4,
+    "evidence": "incubated in the dark at 4 °C"
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "incubated in the dark at 4 °C for 12 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 3.5,
+     "evidence": "mean diameter was 2~5 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 576,
+     "evidence": "characteristic absorption band at 576 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AuNPs-cDNA2 probe is mentioned but not synthesized in detail. The AuNPs are synthesized via the Turkevich method. The DNA-AgNCs are synthesized using a DNA template and NaBH4 reduction. The AuNPs are used in a fluorescence quenching system with aptamers and DNA probes.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

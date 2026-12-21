@@ -1,0 +1,191 @@
+{
+ "doi": "10.1039/d0ra00579g",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed-mediated method for GNR synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 8,
+     "concentration_mM": 0.25,
+     "evidence": "0.00025 M HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.048,
+     "concentration_mM": 10,
+     "evidence": "48 μL of ice-cold 0.010 M NaBH4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 8,
+     "concentration_mM": 100,
+     "evidence": "8 mL solution containing 0.1 M CTAB"
+    }
+   ],
+   "temperature_C": {
+    "value": 28,
+    "evidence": "kept at 28 °C for at least 2 hours"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "kept at 28 °C for at least 2 hours"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 3,
+     "evidence": "small spherical gold nanoparticles with a diameter of around 3 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth of GNRs using CTAB",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.412,
+     "concentration_mM": 24.28,
+     "evidence": "412 μL of 24.28 mM HAuCl4"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.5,
+     "concentration_mM": 4,
+     "evidence": "0.5 mL of 4 mM AgNO3"
+    },
+    {
+     "role": "reducer",
+     "name": "AA",
+     "volume_mL": 0.105,
+     "concentration_mM": 100,
+     "evidence": "105 μL of 0.1 M AA"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 20,
+     "concentration_mM": 100,
+     "evidence": "20 mL 0.1 M CTAB solution"
+    },
+    {
+     "role": "seed",
+     "name": "GNR seed",
+     "volume_mL": 0.06,
+     "evidence": "60 μl of the nanoparticle solution was further injected"
+    }
+   ],
+   "temperature_C": {
+    "value": 28,
+    "evidence": "kept at 28 °C for 4 h"
+   },
+   "time_min": {
+    "value": 240,
+    "evidence": "kept at 28 °C for 4 h"
+   },
+   "product": {
+    "shape": "rod",
+    "rod_length_nm": {
+     "value": 56.9,
+     "sd": 5.5,
+     "evidence": "the length of GNRs increased from 56.9 ± 5.5 nm to 89.9 ± 7.6 nm"
+    },
+    "rod_width_nm": {
+     "value": 13.6,
+     "sd": 0.7,
+     "evidence": "the diameter of GNRs increased from 13.6 ± 0.7 nm to 37.5 ± 4.5 nm"
+    },
+    "spr_nm": {
+     "value": 650,
+     "evidence": "GNRs with LLSPR of 650 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "overgrowth of GNRs with controlled LLSPR",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.072,
+     "concentration_mM": 24.28,
+     "evidence": "72 μL of 24.28 mM HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "AA",
+     "volume_mL": 0.0267,
+     "concentration_mM": 100,
+     "evidence": "26.7 μL of 0.1 M AA"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 3,
+     "concentration_mM": 100,
+     "evidence": "3 mL 0.1 M CTAB solution"
+    },
+    {
+     "role": "seed",
+     "name": "GNR seed",
+     "volume_mL": 0.375,
+     "evidence": "375 μL GNR-seed solution"
+    },
+    {
+     "role": "other",
+     "name": "HCl",
+     "volume_mL": 0.03,
+     "evidence": "30 μL of HCl"
+    },
+    {
+     "role": "other",
+     "name": "Na2S",
+     "volume_mL": 0.14,
+     "evidence": "140 μL of 0.1 M Na2S"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "product": {
+    "shape": "rod",
+    "rod_length_nm": {
+     "value": 89.9,
+     "sd": 7.6,
+     "evidence": "the length of GNRs increased from 56.9 ± 5.5 nm to 89.9 ± 7.6 nm"
+    },
+    "rod_width_nm": {
+     "value": 37.5,
+     "sd": 4.5,
+     "evidence": "the diameter of GNRs increased from 13.6 ± 0.7 nm to 37.5 ± 4.5 nm"
+    },
+    "spr_nm": {
+     "value": 850,
+     "evidence": "GNRs with LLSPR of 850 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Multiple GNRs with different LLSPR values were synthesized using the same seed and varying conditions. The paper mentions that the overgrowth method allows for precise tuning of LLSPR with a deviation of less than 3 nm. The GNRs were characterized using TEM and UV-Vis spectroscopy. The reproducibility of the synthesis was tested by three researchers with the same recipe.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

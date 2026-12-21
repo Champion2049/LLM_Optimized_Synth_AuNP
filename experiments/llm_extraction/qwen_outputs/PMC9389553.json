@@ -1,0 +1,168 @@
+{
+ "doi": "10.1039/d2ra03121c",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "polymer conjugate synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "PVP",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": 10,
+     "amount_mmol": null,
+     "mass_mg": 10,
+     "evidence": "20 mL of 10 mg PVP was added in 100 mL of 38.8 mM trisodium citrate"
+    },
+    {
+     "role": "other",
+     "name": "trisodium citrate",
+     "volume_mL": 100,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 mL of 10 mg PVP was added in 100 mL of 38.8 mM trisodium citrate"
+    },
+    {
+     "role": "drug",
+     "name": "Quercetin",
+     "volume_mL": 25,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 40,
+     "evidence": "40 mg of Q was dissolved in 25 mL of acetone"
+    }
+   ],
+   "temperature_C": {
+    "value": 60,
+    "evidence": "The reaction mixture was stirred continuously for 3 h at 60 °C"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "The reaction mixture was stirred continuously for 3 h at 60 °C"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 300,
+     "sd": 100,
+     "evidence": "well assembled and well-structured Q-PVP nanorods were formed in 3 h with an average diameter of 300–400 nm"
+    },
+    "rod_length_nm": {
+     "value": 6000,
+     "sd": 2000,
+     "evidence": "length of 6–8 μm"
+    },
+    "hydrodynamic_nm": {
+     "value": 1024,
+     "evidence": "Q-PVP, Q-PVP-Au, and AuNP exhibited HD sizes of 1024 nm, 1087 nm, and 27 nm, respectively"
+    },
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate-capped gold nanoparticles",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "pre-synthesized AuNP colloidal solution, size 27 nm"
+    },
+    {
+     "role": "stabilizer",
+     "name": "PVP",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": 10,
+     "amount_mmol": null,
+     "mass_mg": 10,
+     "evidence": "20 mL of 10 mg PVP was added to preheated citrate-capped gold nanoparticles"
+    },
+    {
+     "role": "drug",
+     "name": "Quercetin",
+     "volume_mL": 25,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 40,
+     "evidence": "40 mg of Q was dissolved in 25 mL of acetone"
+    }
+   ],
+   "temperature_C": {
+    "value": 60,
+    "evidence": "The reaction mixture was stirred continuously for 2 h at 60 °C"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "The reaction mixture was stirred continuously for 2 h at 60 °C"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 300,
+     "sd": 100,
+     "evidence": "well assembled and well-structured Q-PVP nanorods were formed in 3 h with an average diameter of 300–400 nm"
+    },
+    "rod_length_nm": {
+     "value": 6000,
+     "sd": 2000,
+     "evidence": "length of 6–8 μm"
+    },
+    "hydrodynamic_nm": {
+     "value": 1087,
+     "evidence": "Q-PVP, Q-PVP-Au, and AuNP exhibited HD sizes of 1024 nm, 1087 nm, and 27 nm, respectively"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 534,
+     "evidence": "AuNP decorated Q-PVP-Au conjugate exhibits three bands, one at 534 nm attributed to AuNP"
+    }
+   },
+   "post_synthesis_modification": "AuNP decoration"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "Quercetin",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_efficiency_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 300,
+   "surface_chemistry": null,
+   "evidence": "The concentration of Q in the supernatant was determined by measuring the absorbance at 372 nm for Q in Q-PVP and Q-PVP-Au to evaluate the drug loading efficiency using a UV-visible spectrophotometer"
+  },
+  {
+   "drug": "Quercetin",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_efficiency_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 300,
+   "surface_chemistry": null,
+   "evidence": "The concentration of Q in the supernatant was determined by measuring the absorbance at 372 nm for Q in Q-PVP and Q-PVP-Au to evaluate the drug loading efficiency using a UV-visible spectrophotometer"
+  }
+ ],
+ "notes": "The synthesis of Q-PVP-Au is a modification of Q-PVP with AuNP decoration. The AuNP used in Q-PVP-Au are pre-synthesized and not described in detail in the main text. The drug loading efficiency was measured but the exact value is not provided in the text.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

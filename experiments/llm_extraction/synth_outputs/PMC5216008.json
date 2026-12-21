@@ -1,0 +1,31 @@
+{
+  "doi": "10.1186/s11671-016-1776-z",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "caffeic acid reduction of HAuCl4 in a dry oven at 85 C (0.24 mM caffeic acid sample)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 1, "concentration_mM": 0.2, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a fixed final concentration of hydrochloroauric acid trihydrate (0.2 mM) in a final volume of 1 mL"},
+        {"role": "reducer", "name": "caffeic acid", "volume_mL": null, "concentration_mM": 0.24, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Final concentrations of caffeic acid for the synthesis of CA-AuNPs in the present study were 0.08, 0.12, 0.16, 0.20, 0.24, 0.28, 0.32, 0.36, and 0.40 mM"}
+      ],
+      "temperature_C": {"value": 85, "evidence": "An incubation was performed in an 85 °C dry oven for 12 hrs."},
+      "time_min": {"value": 720, "evidence": "An incubation was performed in an 85 °C dry oven for 12 hrs."},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 23.73, "sd": 3.2, "evidence": "The smallest size (23.73 ± 3.20 nm) was obtained at a caffeic acid concentration of 0.24 mM"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "centrifugation and redispersion in water to remove free caffeic acid (cf-CA-AuNPs)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Nine caffeic acid concentrations (0.08-0.40 mM) were prepared with the same recipe; only the 0.24 mM sample has an individually reported TEM size (the other sizes are given only as a range of 23.73 to 32.61 nm and SPR as 537.5 to 587.0 nm, in a table not in the excerpt), so one synthesis is recorded. The cf-CA-AuNPs size of 38.61 +/- 6.21 nm is not tied to a caffeic acid concentration and is left out. Shape goes from spherical to sea-urchin-like as caffeic acid increases."
+}

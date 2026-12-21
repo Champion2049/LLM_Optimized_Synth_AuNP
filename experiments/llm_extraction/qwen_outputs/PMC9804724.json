@@ -1,0 +1,138 @@
+{
+ "doi": "10.1002/chem.202201575",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of Au(I) NHC complexes with NaBH4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "AuNHC-1 or AuNHC-2",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 50,
+     "evidence": "Each Au(I) NHC complex, AuNHC-1 or AuNHC-2 (50 mg, 1 equiv), was dissolved in deionized H2O (5 mL) at room temperature under stirring."
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A freshly prepared aqueous NaBH4 solution (10 equiv, 1 mL) was added quickly resulting in a darkening of the solution."
+    },
+    {
+     "role": "solvent",
+     "name": "deionized H2O",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Each Au(I) NHC complex, AuNHC-1 or AuNHC-2 (50 mg, 1 equiv), was dissolved in deionized H2O (5 mL) at room temperature under stirring."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "Samples were left under stirring for 24 h at room temperature."
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "Samples were left under stirring for 24 h at room temperature."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 2.3,
+     "sd": 1.1,
+     "evidence": "AuNP-1 (2.3±1.1 nm, Figure S6) and AuNP-2 (2.6±1.2 nm, Figures 1C and S7), respectively."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "confirming the presence of the typical surface plasmon resonance (SPR) band between 510–520 nm for metallic AuNPs"
+    }
+   },
+   "post_synthesis_modification": "dialysis"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of Au(I) NHC complexes with NaBH4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "AuNHC-1 or AuNHC-2",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 50,
+     "evidence": "Each Au(I) NHC complex, AuNHC-1 or AuNHC-2 (50 mg, 1 equiv), was dissolved in deionized H2O (5 mL) at room temperature under stirring."
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A freshly prepared aqueous NaBH4 solution (10 equiv, 1 mL) was added quickly resulting in a darkening of the solution."
+    },
+    {
+     "role": "solvent",
+     "name": "deionized H2O",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Each Au(I) NHC complex, AuNHC-1 or AuNHC-2 (50 mg, 1 equiv), was dissolved in deionized H2O (5 mL) at room temperature under stirring."
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "Samples were left under stirring for 24 h at room temperature."
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "Samples were left under stirring for 24 h at room temperature."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 2.6,
+     "sd": 1.2,
+     "evidence": "AuNP-1 (2.3±1.1 nm, Figure S6) and AuNP-2 (2.6±1.2 nm, Figures 1C and S7), respectively."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "confirming the presence of the typical surface plasmon resonance (SPR) band between 510–520 nm for metallic AuNPs"
+    }
+   },
+   "post_synthesis_modification": "dialysis"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Two distinct NHC@AuNPs (AuNP-1 and AuNP-2) were synthesized using the same method but different NHC ligands. The synthesis was performed using the 'bottom-up' approach with NaBH4 as the reducing agent. The particle sizes were measured by TEM. The post-synthesis modification was dialysis. The SPR band was observed at 510–520 nm. The paper also references other NHC@AuNP syntheses in the literature but does not provide full details for them.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

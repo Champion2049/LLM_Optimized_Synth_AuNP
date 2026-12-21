@@ -1,0 +1,73 @@
+{
+ "doi": "10.3390/ijms23010260",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of HAuCl4 with sodium citrate and ascorbic acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The gold precursor solution was reduced with the help of sodium citrate, a reducing agent, and ascorbic acid, a stabilizer, in the presence of fibers to produce the Au-PCL nanocomposites"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The gold precursor solution was reduced with the help of sodium citrate, a reducing agent, and ascorbic acid, a stabilizer, in the presence of fibers to produce the Au-PCL nanocomposites"
+    },
+    {
+     "role": "stabilizer",
+     "name": "ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The gold precursor solution was reduced with the help of sodium citrate, a reducing agent, and ascorbic acid, a stabilizer, in the presence of fibers to produce the Au-PCL nanocomposites"
+    }
+   ],
+   "temperature_C": {
+    "value": 37,
+    "evidence": "After 4 h of incubation at 37 °C, the absorbance of the solution was measured using a Spark multimode microplate reader"
+   },
+   "time_min": {
+    "value": 240,
+    "evidence": "After 4 h of incubation at 37 °C, the absorbance of the solution was measured using a Spark multimode microplate reader"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15.65,
+     "sd": 6.41,
+     "evidence": "Their mean diameter was estimated at 15.65 ± 6.41 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "EDS spectrometer analysis of the Au NP solution showed a peak at 520 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of gold nanoparticles is described as occurring in the presence of PCL nanofiber mats, but no specific concentrations or volumes of reagents are provided. The color change from white to purple is noted as an indicator of nanoparticle formation.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

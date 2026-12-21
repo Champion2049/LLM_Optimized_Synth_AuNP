@@ -1,0 +1,61 @@
+{
+ "doi": "10.1039/d0na00141d",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Turkevich",
+   "route_reason": "uses HAuCl4 and trisodium citrate dihydrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "For this purpose, 1.25 mL of 10 mM HAuCl4 solution was completely dissolved in 50 mL of deionized water."
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Next, we added 2 mL of 1% trisodium citrate dihydrate to the boiling solution."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "Next, we added 2 mL of 1% trisodium citrate dihydrate to the boiling solution."
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 25,
+     "sd": 5,
+     "evidence": "Fig. 1A shows the transmission electron microscopy (TEM) image which indicates that the size of the 0D-GNPs is ∼25 ± 5 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "Fig. 1F shows the absorption spectra of 0D-GNPs, which clearly show a strong plasmon band at 520 nm."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis is cited from previous work by the group. The TEM image and absorption spectra confirm the synthesis of 0D-GNPs. The paper also discusses the formation of a heterostructure with 2D-WS2, but this is not a gold nanoparticle synthesis.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

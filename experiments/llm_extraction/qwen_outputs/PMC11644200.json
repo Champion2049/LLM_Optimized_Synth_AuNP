@@ -1,0 +1,99 @@
+{
+ "doi": "10.3390/polym16233293",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.25,
+     "concentration_mM": 10.0,
+     "evidence": "0.25 mL, 10 mM"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10.0,
+     "evidence": "0.6 mL, 10 mM"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 7.5,
+     "concentration_mM": 100.0,
+     "evidence": "7.5 mL, 100 mM"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5.0,
+     "concentration_mM": 10.0,
+     "evidence": "5 mL, 10 mM"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 100.0,
+     "concentration_mM": 10.0,
+     "evidence": "100 mL, 10 mM"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 1.0,
+     "concentration_mM": 10.0,
+     "evidence": "1 mL, 10 mM"
+    },
+    {
+     "role": "solvent",
+     "name": "H2SO4",
+     "volume_mL": 1.0,
+     "concentration_mM": 1000.0,
+     "evidence": "1 mL, 1 M"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.8,
+     "concentration_mM": 100.0,
+     "evidence": "0.8 mL, 100 mM"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "at 30 °C"
+   },
+   "time_min": {
+    "value": 360,
+    "evidence": "left undisturbed for 6 h"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 14.08,
+     "sd": 1.4,
+     "evidence": "14.08 ± 1.40 nm in width"
+    },
+    "rod_length_nm": {
+     "value": 56.18,
+     "sd": 5.38,
+     "evidence": "56.18 ± 5.38 nm in length"
+    },
+    "spr_nm": {
+     "value": 820,
+     "evidence": "longitudinal surface plasmon resonance (LSPR) in the near-infrared (NIR) range at ca. λmax = 820 nm"
+    }
+   },
+   "post_synthesis_modification": "P(DEGMA-co-OEGMA)-b-PNIPAAm-SH coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of gold nanorods (GNRDs) using a seed-mediated growth method with CTAB as a stabilizer. The GNRDs were then modified with thiol end-functionalized block copolymers. The synthesis of the block copolymers is detailed but not considered a gold nanoparticle synthesis. The GNRDs were characterized by TEM and UV-Vis spectroscopy. The post-synthesis modification is noted as a coating with the block copolymers.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

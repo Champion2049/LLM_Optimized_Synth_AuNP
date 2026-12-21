@@ -1,0 +1,210 @@
+{
+ "doi": "10.1080/14686996.2025.2504867",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "NaBH4 used to reduce HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3 H2O",
+     "volume_mL": 3,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 2.06,
+     "evidence": "2.06 mg HAuCl4·3 H2O"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 4,
+     "evidence": "NaBH4 (4 mg/mL, 0.6 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 4,
+    "evidence": "NaBH4 (4 mg/mL, 0.6 mL) with 4 °C cold water"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "the mixture was stirred for 30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10,
+     "sd": null,
+     "evidence": "TEM indicated that the AIG particles were spherical with a diameter of approximately 10 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 22,
+     "evidence": "The hydrodynamic diameter of Au NPs was about 22 nm"
+    },
+    "zeta_mV": {
+     "value": -4.95,
+     "evidence": "the surface charge of the nanoparticles also changed from −4.95 ± 0.54 mV"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "AuNPs functionalized with ICG-SH",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "ICG-SH",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The ICG-SH methanol solution was added to the AuNPs solution"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 120,
+    "evidence": "the mixture was stirred for 2 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 64,
+     "evidence": "the hydrodynamic diameter of the nanoparticles increased to approximately 64 nm"
+    },
+    "zeta_mV": {
+     "value": -19.73,
+     "evidence": "the surface charge of the nanoparticles also changed from −4.95 ± 0.54 mV to −19.73 ± 0.67 mV"
+    },
+    "spr_nm": {
+     "value": 805,
+     "evidence": "AI and AIG exhibited a significant absorption peak at 805 nm"
+    }
+   },
+   "post_synthesis_modification": "ICG-SH coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "AuNPs functionalized with GSNO",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "GSNO",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The GSNO aqueous solution was added to the AuNPs solution"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 120,
+    "evidence": "the mixture was stirred for 2 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "GSNO coating"
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "AuNPs functionalized with ICG-SH and GSNO",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "GSNO",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "GSNO was added to the aforementioned AI aqueous solution"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 120,
+    "evidence": "the mixture was stirred for 2 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 64,
+     "evidence": "the hydrodynamic diameter of the nanoparticles increased to approximately 64 nm"
+    },
+    "zeta_mV": {
+     "value": -19.73,
+     "evidence": "the surface charge of the nanoparticles also changed from −4.95 ± 0.54 mV to −19.73 ± 0.67 mV"
+    },
+    "spr_nm": {
+     "value": 805,
+     "evidence": "AI and AIG exhibited a significant absorption peak at 805 nm"
+    }
+   },
+   "post_synthesis_modification": "GSNO coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "ICG",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 33.83,
+   "particle_size_nm": 64,
+   "surface_chemistry": "ICG-SH coating",
+   "evidence": "the loading percentages of ICG and GSNO were individually 33.83% and 10.33% by subtraction method"
+  },
+  {
+   "drug": "GSNO",
+   "carrier_synthesis_id": "S3",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 10.33,
+   "particle_size_nm": null,
+   "surface_chemistry": "GSNO coating",
+   "evidence": "the loading percentages of ICG and GSNO were individually 33.83% and 10.33% by subtraction method"
+  }
+ ],
+ "notes": "Multiple syntheses for AuNPs with different functionalizations. The final AIG synthesis is a two-step process involving ICG-SH and GSNO. The drug loading percentages were calculated using a subtraction method based on UV-vis spectroscopy.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

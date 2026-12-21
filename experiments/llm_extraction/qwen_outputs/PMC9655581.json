@@ -1,0 +1,110 @@
+{
+ "doi": "10.3390/nano12213917",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "iron",
+     "name": "FeCl2",
+     "mass_mg": 860,
+     "evidence": "A quantity of 0.86 g of FeCl2 and 2.33 g of FeCl3 were added to the 25 mL of degassed ultrapure water"
+    },
+    {
+     "role": "iron",
+     "name": "FeCl3",
+     "mass_mg": 2330,
+     "evidence": "A quantity of 0.86 g of FeCl2 and 2.33 g of FeCl3 were added to the 25 mL of degassed ultrapure water"
+    },
+    {
+     "role": "reducer",
+     "name": "ammonia solution",
+     "volume_mL": 40,
+     "concentration_pct_wv": 25,
+     "evidence": "40 mL of 25% ammonia solution was added to the solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "NH4Cl",
+     "mass_mg": 30000,
+     "evidence": "30 g of NH4Cl was dissolved in 150 mL of ultrapure water"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "This solution was placed on a heating mantel at 90 °C with mechanical stirring under argon"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "The mixed solution was further heated for 2 h at 90 °C under argon"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10,
+     "evidence": "The TEM images showed that the IONPs are spherical with a diameter of 10 nm"
+    }
+   },
+   "post_synthesis_modification": "citric acid coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed growth method",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.4,
+     "concentration_mM": 10,
+     "evidence": "400 μL of 10 mmol/L HAuCl4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 0.2,
+     "concentration_mM": 800,
+     "evidence": "0.2 mL of 800 μmol/L sodium citrate solution"
+    },
+    {
+     "role": "reducer",
+     "name": "hydroquinone",
+     "volume_mL": 1.5,
+     "concentration_mM": 400,
+     "evidence": "1.5 mL of 400 mmol/L hydroquinone solution"
+    },
+    {
+     "role": "seed",
+     "name": "IONPs–COOH",
+     "volume_mL": 0.5,
+     "evidence": "0.5 mL diluted IONPs–COOH"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "allowed to react at room temperature"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "allowed to react at room temperature for 30 min"
+   },
+   "product": {
+    "shape": "other",
+    "tem_diameter_nm": {
+     "value": 30,
+     "evidence": "ICGNP is presented as individual flower/spikes shaped particles with dimensions of ~30 nm"
+    }
+   },
+   "post_synthesis_modification": "citric acid coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The ICGNPs are heterogeneous and the citrate plays a role in the growth of the surface. The sizes after conjugation are reported but not directly linked to a synthesis. The ICGNPs are described as flower/spike shaped, but no specific shape is defined in the shape field.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

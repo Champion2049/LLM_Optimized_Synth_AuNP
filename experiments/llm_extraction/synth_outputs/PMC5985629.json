@@ -1,0 +1,48 @@
+{
+  "doi": "10.1016/j.apsb.2017.09.005",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/HAuCl4 seed reduced with ice-cold NaBH4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "the HAuCl4 (0.5 mmol/L, 5 mL) aqueous solution"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "the CTAB solution (0.2 mol/L, 5 mL)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "ice-cold NaBH4 solution (10 mmol/L, 0.6 mL)"}
+      ],
+      "temperature_C": {"value": 28, "evidence": "kept at 28 °C for 3 h in darkness to generate the AuNR seeds"},
+      "time_min": {"value": 180, "evidence": "kept at 28 °C for 3 h in darkness to generate the AuNR seeds"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "silver nitrate/ascorbic acid CTAB growth solution seeded with AuNR seeds",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 20, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "CTAB (0.2 mol/L, 20 mL)"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.8, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "silver nitrate (4 mmol/L, 0.8 mL)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 20, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4 (1 mmol/L, 20 mL)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.28, "concentration_mM": 80, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "ascorbic acid (80 mmol/L, 0.28 mL)"},
+        {"role": "seed", "name": "AuNR seeds", "volume_mL": 0.48, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "the AuNR seeds (0.48 mL) were quickly added"}
+      ],
+      "temperature_C": {"value": 28, "evidence": "The reaction was maintained at 28 °C for 6 h in darkness"},
+      "time_min": {"value": 360, "evidence": "The reaction was maintained at 28 °C for 6 h in darkness"},
+      "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 50, "evidence": "showing a size about 50 nm long and 10 nm wide"},
+        "rod_width_nm": {"value": 10, "evidence": "showing a size about 50 nm long and 10 nm wide"},
+        "hydrodynamic_nm": null,
+        "zeta_mV": {"value": 36, "evidence": "The CTAB-AuNRs were positively charge (+ 36 mV)"},
+        "spr_nm": null},
+      "post_synthesis_modification": "CTAB replaced by MUA via ligand exchange, then BSA conjugation (EDC/NHS), then PTX loading"
+    }
+  ],
+  "drug_loading": [
+    {"drug": "paclitaxel", "carrier_synthesis_id": "S2", "metric": "loading_efficiency_pct", "definition_given": null, "value": 4.2, "particle_size_nm": null,
+     "surface_chemistry": "MUA ligand exchange, BSA coating, PTX by hydrophobic interaction",
+     "evidence": "the drug loading efficiency was 4.2%"}
+  ],
+  "notes": "Paper reports TEM size as about 50 nm x 10 nm for the AuNRs generally; attached to the CTAB-AuNR synthesis S2."
+}

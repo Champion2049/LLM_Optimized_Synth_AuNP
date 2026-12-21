@@ -1,0 +1,34 @@
+{
+  "doi": "10.1021/acsomega.5c08097",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/AgNO3 rod growth solution initiated with NaBH4 (seedless variant, resveratrol as reductant)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "concentration_mM": 0.65, "evidence": "HAuCl4 (0.65 mM), AgNO3 (0.11 mM), CTAB (50 mM), and resveratrol (5 mM)"},
+        {"role": "shape_director", "name": "AgNO3", "concentration_mM": 0.11, "evidence": "HAuCl4 (0.65 mM), AgNO3 (0.11 mM), CTAB (50 mM), and resveratrol (5 mM)"},
+        {"role": "surfactant", "name": "CTAB", "concentration_mM": 50, "evidence": "HAuCl4 (0.65 mM), AgNO3 (0.11 mM), CTAB (50 mM), and resveratrol (5 mM)"},
+        {"role": "reducer", "name": "resveratrol", "concentration_mM": 5, "evidence": "HAuCl4 (0.65 mM), AgNO3 (0.11 mM), CTAB (50 mM), and resveratrol (5 mM)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 3.0, "evidence": "600 μL of freshly prepared NaBH4 solution (3.0 mM)"}
+      ],
+      "temperature_C": {"value": 70, "evidence": "the mixture was incubated at 70 °C for 6 h"},
+      "time_min": {"value": 360, "evidence": "the mixture was incubated at 70 °C for 6 h"},
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": {"value": 16, "evidence": "indicated an estimated diameter of 16 nm"},
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 636, "evidence": "localized surface plasmon resonance (LSPR) peak of AuNRs at 636 nm"}
+      },
+      "post_synthesis_modification": "Probe (DNA) functionalization for LAMP biosensor"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "The 16 nm diameter is estimated from DDLS diffusivity combined with the UV-vis aspect ratio and is said to be validated by TEM; a DDLS-derived width of 33 nm is also given and not recorded. Recipe has no separate seed step."
+}

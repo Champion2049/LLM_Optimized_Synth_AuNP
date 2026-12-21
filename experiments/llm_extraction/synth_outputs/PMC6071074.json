@@ -1,0 +1,41 @@
+{
+  "doi": "10.3390/nano8070507",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other",
+      "route_reason": "solvothermal Ag then HAuCl4 reduction on graphene in sodium alginate (Ag-Au bimetallic)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "other", "name": "graphene", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 1.5, "evidence": "1.5 mg of graphene was added to 5 mL membrane-filtered sodium alginate solution (0.5%)"},
+        {"role": "stabilizer", "name": "sodium alginate", "volume_mL": 5, "concentration_mM": null, "concentration_pct_wv": 0.5, "amount_mmol": null, "mass_mg": null, "evidence": "5 mL membrane-filtered sodium alginate solution (0.5%)"},
+        {"role": "other", "name": "AgNO3", "volume_mL": 0.04, "concentration_mM": 24, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "40 μL of a 24 mmol/L AgNO3 was added to the mixture"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.16, "concentration_mM": 24, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "160 μL of a 24 mmol/L HAuCl4 precursor was added to the mixture"}
+      ],
+      "temperature_C": {"value": 90, "evidence": "incubated at 90 °C for 1 h"},
+      "time_min": null, "pH": null,
+      "product": {"shape": null,
+        "tem_diameter_nm": {"value": 15, "sd": null, "evidence": "The size distribution histogram was given in Figure 2D with the average particle size 15 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 524, "evidence": "Ag-AuNPs/RGO showed a new absorption peak at 524 nm"}},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Other",
+      "route_reason": "HAuCl4 reduced on graphene in sodium alginate (comparison AuNPs/RGO)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.2, "concentration_mM": 24, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "200 μL HAuCl4 (24 mmol/L) precursor heated at 90 °C for 1 h"}
+      ],
+      "temperature_C": {"value": 90, "evidence": "200 μL HAuCl4 (24 mmol/L) precursor heated at 90 °C for 1 h"},
+      "time_min": {"value": 60, "evidence": "200 μL HAuCl4 (24 mmol/L) precursor heated at 90 °C for 1 h"},
+      "pH": null,
+      "product": {"shape": null,
+        "tem_diameter_nm": {"value": 28, "sd": null, "evidence": "the average particle size was 28 nm, larger than Ag-AuNPs"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 540, "evidence": "appeared at 438 and 540 nm, respectively"}},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S1 has two heating stages (90 C for 3 h with Ag, then 90 C for 1 h after HAuCl4), so time_min null. S2 is the comparison AuNPs/RGO with the other steps as in S1 (including graphene and alginate, not restated)."
+}

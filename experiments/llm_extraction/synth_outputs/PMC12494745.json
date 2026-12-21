@@ -1,0 +1,42 @@
+{
+  "doi": "10.1038/s41598-025-18433-9",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Seed-Mediated (CTAB rods)", "route_reason": "CTAB/HAuCl4 seed reduced with NaBH4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.25, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "250 µl of 1 mmol HAuCl4 was added to 7.5 ml of 0.2 mol CTAB"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 7.5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "250 µl of 1 mmol HAuCl4 was added to 7.5 ml of 0.2 mol CTAB"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "600 µl of 10 mmol NaBH4 was added to the solution"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "for 2 h in a bain-marie at 30 °C until the color of solution turned to pale brownish golden"},
+      "time_min": {"value": 120, "evidence": "for 2 h in a bain-marie at 30 °C until the color of solution turned to pale brownish golden"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Seed-Mediated (CTAB rods)", "route_reason": "CTAB, AgNO3, ascorbic acid growth solution with seed",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.2, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "200 µl of 1 mmol HAuCl4 was added to 4.7 ml of 0.2 mol CTAB and 40 µl of 4 mmol AgNO3"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 4.7, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "200 µl of 1 mmol HAuCl4 was added to 4.7 ml of 0.2 mol CTAB and 40 µl of 4 mmol AgNO3"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.04, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "200 µl of 1 mmol HAuCl4 was added to 4.7 ml of 0.2 mol CTAB and 40 µl of 4 mmol AgNO3"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.032, "concentration_mM": 78.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "32 µl of 78.8 mmol ascorbic acid was added to the above solution"},
+        {"role": "seed", "name": "seed solution (S1)", "volume_mL": 0.021, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "21 µl of the seed solution was added to the growth solution"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 120, "evidence": "the resulting solution was incubated for 2 h to form GNPs in rod shape"},
+      "pH": null,
+      "product": {"shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 40, "sd": 5, "evidence": "GNRs in rod shape with the length of 40 ± 5 nm and width of 9 ± 2 nm"},
+        "rod_width_nm": {"value": 9, "sd": 2, "evidence": "GNRs in rod shape with the length of 40 ± 5 nm and width of 9 ± 2 nm"},
+        "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 755, "evidence": "The strong peak at 755 nm was due to the longitudinal electron oscillations of the nanorods"}},
+      "post_synthesis_modification": "Bi2S3-BSA coating to form Bi2S3-GNRs hybrid"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Concentrations are written as 'mmol' / 'mol' (presumably mM / M) in the text; interpreted as mM. Growth temperature not stated."
+}

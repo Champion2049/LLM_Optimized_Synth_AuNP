@@ -1,0 +1,67 @@
+{
+ "doi": "10.1021/acsomega.9b00713",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "The Turkevich method with some modifications was used to synthesize the gold nanoparticles.",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 20,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 7.8,
+     "evidence": "Haucl4·3H2O (0.0078 g) was dissolved in 20 mL of distilled water to obtain a 1 mM solution."
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.0,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of preheated sodium citrate solution (1%) was added all at once."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "When the solution reached the boiling point, 2 mL of preheated sodium citrate solution (1%) was added all at once."
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "This color change took about 10 min."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12.5,
+     "sd": 2.5,
+     "evidence": "The SEM image of gold nanoparticles shows a spherical morphology with an average diameter of about 10–15 nm Figure 2B."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The peak at 520 nm is the spectral property of gold nanoparticles with 15–20 nm diameter."
+    }
+   },
+   "post_synthesis_modification": "covalent attachment of thionine via cystamine and glutaraldehyde"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of GNP–Th and GNP–Th-Ab is described, but drug loading metrics are not reported. The SEM image indicates a spherical morphology with an average diameter of 10–15 nm. The SPR peak at 520 nm is associated with 15–20 nm diameter GNPs.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

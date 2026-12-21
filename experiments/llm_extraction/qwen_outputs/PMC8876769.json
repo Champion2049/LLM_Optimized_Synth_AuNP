@@ -1,0 +1,73 @@
+{
+ "doi": "10.3390/ph15020111",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Plant extract-mediated reduction under microwave irradiation",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "stock solution (30 mL) was mixed with HAuCl4 (10 mL) in a glass vial (20 mL) and subjected to MW (Midea, MC-E230KW, and 800 W) until the reaction mixture turned into a blushing red color. The final concentration of KS and HAuCl4 were 1% and 1 mM, respectively, and MWI time was 90 s."
+    },
+    {
+     "role": "reducer",
+     "name": "Kenaf seed extract",
+     "volume_mL": 30,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.0,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "stock solution (30 mL) was mixed with HAuCl4 (10 mL) in a glass vial (20 mL) and subjected to MW (Midea, MC-E230KW, and 800 W) until the reaction mixture turned into a blushing red color. The final concentration of KS and HAuCl4 were 1% and 1 mM, respectively, and MWI time was 90 s."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": "subjected to MW (Midea, MC-E230KW, and 800 W) until the reaction mixture turned into a blushing red color."
+   },
+   "time_min": {
+    "value": 1.5,
+    "evidence": "MWI time was 90 s."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12.17,
+     "sd": null,
+     "evidence": "The histogram (particle size distribution) constructed by analyzing 90 particles from various TEM images revealed the narrow size distribution range (5 to 20 nm) of KS@GNPs (Figure 3E). Just over a half (52.25%) of NPs was recorded within the 10 to 14.5 nm range, roughly one quarter (26.10%) within the 5 to 9.9 nm range, and almost one quarter (21.65%) within the 15 to 19.9 nm range."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 121.7,
+     "evidence": "The average particle size distribution of KS@GNPs in the solution was determined 121.7 nm (Figure 3G)."
+    },
+    "zeta_mV": {
+     "value": -33.7,
+     "evidence": "The zeta potential value of KS@GNPs was found −33.7 mV (Figure 3F), which indicated enhanced colloidal stability, no agglomeration or flocculation, and well dispersion of GNPs."
+    },
+    "spr_nm": {
+     "value": 524,
+     "evidence": "At elevated concentration (1 mM), the SPR peak intensity was sharp while peak position shifted from 528 nm to 524 nm (compared to Figure 2B)."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis was optimized by varying concentrations of kenaf seed extract (0.1 to 1%) and HAuCl4 (0.1 to 1 mM), as well as MWI time (30 to 90 s). The final optimized conditions were 1% kenaf seed extract, 1 mM HAuCl4, and 90 s of MWI. The SPR peak at 524 nm indicates spherical GNPs with size control under 15 nm. The DLS-measured hydrodynamic diameter (121.7 nm) is larger than the TEM-measured size due to the known tendency of DLS to overestimate nanoparticle sizes.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,63 @@
+{
+  "doi": "10.1126/sciadv.abq4539",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "pulsed electrochemical deposition onto a gold-plated microneedle electrode",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "chloroauric acid",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "the microneedle electrode was immersed in a stirring solution containing chloroauric acid (1.2 mg/ml), 0.1 M sodium chloride (NaCl), and 1.5 weight % (wt %) hydrochloric acid"
+        },
+        {
+          "role": "other",
+          "name": "sodium chloride",
+          "volume_mL": null,
+          "concentration_mM": 100,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "chloroauric acid (1.2 mg/ml), 0.1 M sodium chloride (NaCl), and 1.5 weight % (wt %) hydrochloric acid"
+        },
+        {
+          "role": "other",
+          "name": "hydrochloric acid",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": 1.5,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "0.1 M sodium chloride (NaCl), and 1.5 weight % (wt %) hydrochloric acid"
+        }
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {
+          "value": 268,
+          "sd": 56,
+          "evidence": "The size of the deposited AuNP was quantified by analyzing the SEM images using ImageJ (268 ± 56 nm)."
+        },
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "aptamer functionalization and 20 mM 6-mercapto-1-hexanol (MCH) backfill on the AuNP-microneedle electrode"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "The gold synthesis is an electrochemical pulsed deposition of AuNP onto gold-plated acupuncture-needle microneedle electrodes: stirring solution containing chloroauric acid (1.2 mg/ml), 0.1 M NaCl and 1.5 wt% HCl; 30 mL of solution coats about 100 microneedles; pulsed waveform of 0 and −0.4 V versus Ag/AgCl for 120 cycles (1 s for each potential). Total deposition time is not stated, so time_min is null (120 cycles × 2 s would be derived arithmetic). Chloroauric acid is given as 1.2 mg/ml, for which the schema has no concentration field. The 268 ± 56 nm size was measured by SEM on the deposited AuNP and is placed in tem_diameter_nm per the instruction that SEM sizes go there. The commercial gold-plated acupuncture needles and disc gold electrodes are not gold nanoparticle syntheses. Aptamer-functionalized electrodes (EABs) involve doxorubicin/vancomycin/tobramycin/thrombin aptamers and MCH, but no drug loading values are reported."
+}

@@ -1,0 +1,73 @@
+{
+ "doi": "10.3389/fchem.2022.996358",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "chemical reduction of HAuCl4 in the presence of sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AuNPs were synthesized by the chemical reduction of HAuCl4 in the presence of sodium citrate"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AuNPs were synthesized by the chemical reduction of HAuCl4 in the presence of sodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12,
+     "sd": null,
+     "evidence": "Supplementary Figure S5 indicates the TEM analysis of AuNPs that highlights their well-dispersed state with a diameter about 12 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 14.2,
+     "evidence": "The particle size and zeta potential for the citrate-coated AuNPs were 14.2 ± 1.2 nm and −31.4 ± 2.8 mV, respectively"
+    },
+    "zeta_mV": {
+     "value": -31.4,
+     "evidence": "The particle size and zeta potential for the citrate-coated AuNPs were 14.2 ± 1.2 nm and −31.4 ± 2.8 mV, respectively"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "Extinction coefficient of 2.7 × 108 M−1 cm−1 at λ = 520 nm was used to determine the concentrations of AuNPs"
+    }
+   },
+   "post_synthesis_modification": "citrate coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis is described as the classical Turkevich method. The particle size from TEM is 12 nm, while the hydrodynamic size is 14.2 nm. The zeta potential is reported as -31.4 mV. The SPR is at 520 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

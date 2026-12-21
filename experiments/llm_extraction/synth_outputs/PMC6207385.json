@@ -1,0 +1,44 @@
+{
+  "doi": "10.2147/ijn.s175076",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/HAuCl4 seed reduced with cold NaBH4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.25, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "reduction of 250 µL of HAuCl4 in a solution of 9.75 mL of 0.1 M hexadecyltrimethylammonium bromide (CTAB)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 9.75, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "9.75 mL of 0.1 M hexadecyltrimethylammonium bromide (CTAB)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "cold-prepared sodium borohydride (600 µL, 0.01 M)"}
+      ],
+      "temperature_C": {"value": 27, "evidence": "Seeds were kept at 27°C for 2 hours before use"},
+      "time_min": {"value": 120, "evidence": "Seeds were kept at 27°C for 2 hours before use"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB growth solution with AgNO3, HCl and ascorbic acid seeded with S1",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.055, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "55 µL of 0.1 M ascorbic acid was added to a growth solution"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.075, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "containing 75 µL of 0.01 M AgNO3"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 9.5, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "9.5 mL of 0.1 M CTAB"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.5, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "500 µL of HAuCl4 0.01 M"},
+        {"role": "pH", "name": "HCl", "volume_mL": 0.25, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "250 µL of 0.1 M HCl"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.012, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "12 µL of the previously prepared seed solution were added"}
+      ],
+      "temperature_C": {"value": 27, "evidence": "The solution was allowed to react at 27°C for 10 minutes"},
+      "time_min": {"value": 10, "evidence": "The solution was allowed to react at 27°C for 10 minutes"},
+      "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 50, "sd": 0.7, "evidence": "The particles were 50±0.7 nm in length and 10±0.1 nm in width."},
+        "rod_width_nm": {"value": 10, "sd": 0.1, "evidence": "The particles were 50±0.7 nm in length and 10±0.1 nm in width."},
+        "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 762, "evidence": "transverse and longitudinal plasmon resonance bands were seen at 512 nm and 762 nm, respectively"}},
+      "post_synthesis_modification": "CLPFFD peptide conjugation (27 C, 72 h), then siRNA complexation"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "TEM rod dimensions, hydrodynamic (90 nm) and zeta (+48 mV) were measured on AuNR-CLPFFD, not bare AuNR; rod size attached to S2 since only core dimensions reported; hydrodynamic and zeta omitted. SPR 762 is for bare AuNR."
+}

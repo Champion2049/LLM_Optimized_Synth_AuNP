@@ -1,0 +1,28 @@
+{
+  "doi": "10.1016/j.jgeb.2025.100635",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "green synthesis with broccoli extract as reductant and stabilizer under ultrasound",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 50, "concentration_mM": 4, "evidence": "50 mL of 4 mM chloroauric acid solution (HAuCl4, Merck, Germany)"},
+        {"role": "reducer", "name": "Brassica oleracea var. italica aqueous extract", "volume_mL": 50, "evidence": "was gradually added to 50 mL of the broccoli extract"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 7.59, "sd": 3.64, "evidence": "The nanoparticles predominantly had semi-spherical shapes, with an average diameter of 7.59 ± 3.64 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 560, "evidence": "The distinct SPR band observed at 560 nm indicates the collective oscillation"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Temperature was kept below 20 C during sonication (not a single value, so null). Multi-stage process: 30 min sonication after addition, 24 h at 4 C, then 20 min second sonication, so time_min is null. Extract pH 6.2 is for the extract only. Shape recorded as sphere from 'semi-spherical'."
+}

@@ -1,0 +1,52 @@
+{
+  "doi": "10.1002/smll.202505852",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB-capped NaBH4 seed for rod growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.25, "concentration_mM": 10, "evidence": "HAuCl4 (0.01 m, 0.25 mL)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 9.75, "concentration_mM": 100, "evidence": "CTAB (0.1 m, 9.75 mL)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "evidence": "NaBH4 (0.01 m, 0.6 mL)"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 3, "evidence": "stirred with a magnetic stirrer for 3 min until the solution changed its color to dark brown"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "silver-assisted seed-mediated growth with CTAB, AgNO3, ascorbic acid",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 90, "concentration_mM": 100, "evidence": "CTAB solution (0.1 m, 90 mL)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 10, "evidence": "HAuCl4 (0.01 m, 5 mL)"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.65, "concentration_mM": 10, "evidence": "AgNO3 (0.01 m, 0.65 mL)"},
+        {"role": "pH", "name": "HCl", "volume_mL": 2, "concentration_mM": 1000, "evidence": "HCl (1 m, 2 mL)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.8, "concentration_mM": 100, "evidence": "ascorbic acid (0.1 m, 0.8 mL)"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 10, "evidence": "Finally, 10 mL of the seed solution was added to the growth solution"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 28, "evidence": "GNRs with an average length of 28 nm and a diameter of 9 nm, as determined from the scanning electron microscopy (SEM) analysis"},
+        "rod_width_nm": {"value": 9, "evidence": "GNRs with an average length of 28 nm and a diameter of 9 nm, as determined from the scanning electron microscopy (SEM) analysis"},
+        "hydrodynamic_nm": null,
+        "zeta_mV": {"value": 53.2, "evidence": "a zeta potential of 53.2 ± 2.6 mV confirmed successful GNR synthesis"},
+        "spr_nm": {"value": 753, "evidence": "LSPR) bands at 512 nm (transverse) and 753 nm (longitudinal)"}
+      },
+      "post_synthesis_modification": "CTAB replaced by mPEG(2000)-SH, and by mPEG/Chol-PEG(2000)-SH ligand exchange"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Growth held in a water bath at about 25-27 C overnight (range, so temperature left null; time overnight not given in minutes). Experimental section gives about 28 nm length and 10 nm width by SEM; the 9 nm value from the main text was used. spr_nm is the longitudinal band. Input text is truncated in the lipid-vesicle section."
+}

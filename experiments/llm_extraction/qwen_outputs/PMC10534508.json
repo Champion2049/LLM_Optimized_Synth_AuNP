@@ -1,0 +1,63 @@
+{
+ "doi": "10.3390/nano13182554",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "classic citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_mM": 5.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a 50 mL 5 mM HAuCl4 (99.9%, VWR International LLC, Debrecen, Hungary) solution was added into 18 mL ultrapure water."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 50,
+     "concentration_mM": 16.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 mL 16.2 mM sodium citrate (98%, Molar Chemicals Ltd., Halásztelek, Hungary) solution was pipetted into the hot reaction mixture with continuous stirring until the permanent red color was obtained."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "After reaching the boiling point, 50 mL 16.2 mM sodium citrate (98%, Molar Chemicals Ltd., Halásztelek, Hungary) solution was pipetted into the hot reaction mixture with continuous stirring until the permanent red color was obtained."
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "The mixture was cooled to room temperature before further application."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13.5,
+     "sd": 1.5,
+     "evidence": "The diameter of gold nanoparticles was approx. 12–15 nm (Figure 2)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 533.5,
+     "evidence": "The UV-Vis spectrometry measurements revealed an LSPR peak between 532 and 535 nm."
+    }
+   },
+   "post_synthesis_modification": "chemically bonded to silica surface via ionic bond between citrate and amino groups"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The gold nanoparticles were deposited onto silica particles, but the synthesis of the silica particles is not a gold synthesis and is not included. The gold synthesis is described as part of the composite preparation.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

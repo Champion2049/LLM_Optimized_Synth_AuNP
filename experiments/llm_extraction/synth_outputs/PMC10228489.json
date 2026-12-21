@@ -1,0 +1,24 @@
+{
+  "doi": "10.1039/d3ra01078c",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich", "route_reason": "boiling HAuCl4 with sodium citrate", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 125, "concentration_mM": 25.4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a 25.4 mM solution of HAuCl4·3H2O (125 mL) was boiled under vigorous stirring at 145 °C"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 12.5, "concentration_mM": 40, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a 40 mM solution of sodium citrate (12.5 mL) was quickly added"}
+      ],
+      "temperature_C": {"value": 145, "evidence": "a 25.4 mM solution of HAuCl4·3H2O (125 mL) was boiled under vigorous stirring at 145 °C"},
+      "time_min": {"value": 10, "evidence": "The solution was further stirred for an additional 10 min, until the color of the mixture gradually changed to burgundy/maroon"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 22.5, "sd": null, "evidence": "The shape of the cAu NPs was found nearly spherical with an average diameter of 22.5 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 524, "evidence": "reveals an absorption maximum at 524 nm corresponding to the excitation of LSPR of the synthesized cAu NPs"}
+      },
+      "post_synthesis_modification": "mixed into ZnO electron transport layer"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Reagent volumes as stated (125 mL gold, 12.5 mL citrate)."
+}

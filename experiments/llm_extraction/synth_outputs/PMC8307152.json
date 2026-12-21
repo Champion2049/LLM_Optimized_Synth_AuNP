@@ -1,0 +1,31 @@
+{
+  "doi": "10.3390/nano11071700",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "HAuCl4 reduced by glycol chitosan",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 100, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4·3H2O solution (1 mM, 100 mL)"},
+        {"role": "reducer", "name": "glycol chitosan", "volume_mL": 300, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "300 mL of glycol chitosan solution (1 mg/mL"}
+      ],
+      "temperature_C": {"value": 70, "evidence": "was boiled to 70 °C and mixed with HAuCl4·3H2O solution"},
+      "time_min": {"value": 1440, "evidence": "under stirring for 24 h until the solution turned to red"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 94.46, "sd": 46.45, "evidence": "size of GC-AuNPs increased from 94.46 ± 46.45 nm to 127.03"},
+        "zeta_mV": {"value": 4.43, "evidence": "Zeta potentials of GC-AuNP (4.43 mV) also rose to 26.32 mV"},
+        "spr_nm": {"value": 531, "evidence": "SPR peak of GC-AuNPs red-shifted from 531 nm to 538 nm"}
+      },
+      "post_synthesis_modification": "OVA epitope peptide conjugation via EDC/NHS"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "TEM ~20 nm diameter was reported for OVA-GC-AuNPs (peptide-conjugated), not the bare GC-AuNPs, so omitted. PEG-AuNP control made from citrate-reduced colloid without recipe; not recorded."
+}

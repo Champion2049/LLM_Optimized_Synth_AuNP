@@ -1,0 +1,96 @@
+{
+  "doi": "10.1002/smll.202507076",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Citrate-NaBH4",
+      "route_reason": "citrate and HAuCl4 reduced with NaBH4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "solvent", "name": "Milli-Q water", "volume_mL": 19.78, "evidence": "19.78 mL of Milli‐Q water"},
+        {"role": "stabilizer", "name": "sodium citrate", "volume_mL": 0.1, "concentration_mM": 50, "evidence": "100 µL of 50 mm sodium citrate"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.09327, "concentration_mM": 53.61, "evidence": "93.27 µL of 53.61 mm HAuCl4"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 100, "evidence": "600 µL of freshly prepared cold 100 mm sodium borohydride solution"},
+        {"role": "stabilizer", "name": "BSPP", "mass_mg": 10, "evidence": "10 mg of BSPP was added as the capping agent"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 180, "evidence": "The solution was stirred vigorously for 3 h after which 10 mg of BSPP"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 3, "evidence": "3 nm AuNPs were synthesized as previously reported"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": "BSPP ligand exchange"
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Citrate-NaBH4",
+      "route_reason": "HAuCl4 reduced with NaBH4 in water, no citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.1, "concentration_mM": 53.6, "evidence": "100 µL of 53.6 mm HAuCl4"},
+        {"role": "solvent", "name": "Milli-Q water", "volume_mL": 9.25, "evidence": "9.25 mL of Milli‐Q water"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.65, "concentration_mM": 53.6, "evidence": "650 µL of freshly prepared 53.6 mm NaBH4 solution"},
+        {"role": "stabilizer", "name": "BSPP", "mass_mg": 10, "evidence": "The AuNPs were mixed with 10 mg BSPP"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "the vial was placed in boiling water for 3 min"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 5, "evidence": "5 nm AuNP synthesis was based on a previously reported method"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": "BSPP ligand exchange"
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "citrate/tannic acid reduction at 70 C giving 3 nm seeds",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "stabilizer", "name": "sodium citrate", "concentration_mM": 34.3, "evidence": "3.2 mL of 34.3 mm sodium citrate"},
+        {"role": "reducer", "name": "tannic acid", "concentration_mM": 18, "evidence": "33.3 mL of 18 mm tannic acid"},
+        {"role": "pH", "name": "sodium carbonate", "concentration_mM": 150, "evidence": "333.0 mL of 150 mm sodium carbonate"},
+        {"role": "gold", "name": "tetrachloroauric acid", "concentration_mM": 53.6, "evidence": "155.45 mL of 53.6 mm tetrachloroauric acid was added"}
+      ],
+      "temperature_C": {"value": 70, "evidence": "stirred vigorously at 70 °C for 30 min"},
+      "time_min": {"value": 30, "evidence": "stirred vigorously at 70 °C for 30 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 3, "evidence": "3 nm seed particles were first synthesized"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S4",
+      "source": "described",
+      "route": "Seed-Mediated (spheres)",
+      "route_reason": "growth of 3 nm seeds with more HAuCl4 in Tris",
+      "uses_seed_from": "S3",
+      "reagents": [
+        {"role": "pH", "name": "Tris base", "concentration_mM": 200, "evidence": "4 mL of 200 mm Tris base"},
+        {"role": "gold", "name": "tetrachloroauric acid", "concentration_mM": 53.6, "evidence": "186.55 mL of 53.6 mm tetrachloroauric acid and 3 nm particle seed solution (20 mL)"},
+        {"role": "seed", "name": "3 nm seed solution", "volume_mL": 20, "evidence": "3 nm particle seed solution (20 mL)"},
+        {"role": "stabilizer", "name": "BSPP", "evidence": "BSPP was added to a final concentration of 1 mg mL−1"}
+      ],
+      "temperature_C": {"value": 70, "evidence": "186.55 mL of 53.6 mm tetrachloroauric acid and 3 nm particle seed solution (20 mL) were quickly added and stirred vigorously at 70 °C for 30 min"},
+      "time_min": {"value": 30, "evidence": "stirred vigorously at 70 °C for 30 min or until the color stabilized"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 8, "evidence": "## 8 nm AuNP Synthesis"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": "BSPP ligand exchange"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Sizes 3, 5 and 8 nm are nominal names of the syntheses; size distributions are only in supplementary figures. Volumes of tannic acid, carbonate and gold in the 8 nm seed recipe are given in mL in the text but are clearly microlitre-scale typos, so volume_mL was left null for them. S2 heating has two stages (1 min wait, then 3 min in boiling water), so time_min is null."
+}

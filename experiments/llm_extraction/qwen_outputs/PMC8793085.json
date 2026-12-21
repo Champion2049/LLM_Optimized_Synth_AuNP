@@ -1,0 +1,70 @@
+{
+ "doi": "10.1021/acsomega.1c06714",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 1,
+     "concentration_mM": 11,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of HAuCl4·3H2O (0.011 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "Z. spina-christi leaf extract",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of the leaves extract"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "heating and stirring for 5 min"
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "after 5 min of heating and stirring"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 6.5,
+     "sd": 2.0,
+     "evidence": "the average size is 6–8 nm with around 25%"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -25.7,
+     "evidence": "The ζ-potential of Zi-AuNPs was −25.7 mV"
+    },
+    "spr_nm": {
+     "value": 540,
+     "evidence": "an SPR peak at 540 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The size range from HRTEM is reported as 2–10 nm, but the average is given as 6–8 nm with 25% frequency. The crystallite size is 4.18 nm, but this is not the same as the TEM diameter. The zeta potential is reported at pH ~6.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

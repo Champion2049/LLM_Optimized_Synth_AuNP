@@ -1,0 +1,31 @@
+{
+  "doi": "10.1155/2018/1206913",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "HAuCl4 reduced by polyethyleneimine (amine groups) at room temperature",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 1, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4·3H2O (1 mL, 0.025 M)"},
+        {"role": "reducer", "name": "PEI", "volume_mL": 7.8, "concentration_mM": 9.74, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "PEI (7.8 mL, 9.74 mM)"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 4320, "evidence": "The mixture was kept to react for three days at ambient temperature"},
+      "pH": {"value": 7.0, "evidence": "reduction of HAuCl4 at ∼pH 7.0"},
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 514, "evidence": "of these label-free AuNPs appeared at ca. 514 nm in their UV-Vis spectrum"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Size given as '~10 nm' (no method) and '~15 nm' by 'TEM images and Zetasizer' combined, so tem_diameter_nm left null. Temperature only 'ambient'; time 'three days' converted to 4320 min."
+}

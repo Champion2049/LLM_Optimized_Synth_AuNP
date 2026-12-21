@@ -1,0 +1,382 @@
+{
+ "doi": "10.3390/ph17091134",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "uses sodium citrate and NaBH4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "prepared the Au seed solution with cetrimonium bromide (CTAB), water, HAuCl4, and NaBH4."
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "prepared the Au seed solution with cetrimonium bromide (CTAB), water, HAuCl4, and NaBH4."
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "prepared the Au seed solution with cetrimonium bromide (CTAB), water, HAuCl4, and NaBH4."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10,
+     "sd": null,
+     "evidence": "identified as 'spherical Au NPs (CTAB)' (average size of 10 nm)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "heating a trisodium citrate solution to boiling and adding HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "heating a trisodium citrate solution to boiling and then adding HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "heating a trisodium citrate solution to boiling and then adding HAuCl4"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "heating a trisodium citrate solution to boiling"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 8,
+     "sd": null,
+     "evidence": "forming spherical Au NPs (average size of 8 nm)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "uses Au seed solution and CTAB",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "dissolving CTAB in water, adding AgNO3, HAuCl4, C6H8O6, and the Au seed solution obtained in the first step"
+    },
+    {
+     "role": "reducer",
+     "name": "C6H8O6",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "dissolving CTAB in water, adding AgNO3, HAuCl4, C6H8O6, and the Au seed solution obtained in the first step"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "dissolving CTAB in water, adding AgNO3, HAuCl4, C6H8O6, and the Au seed solution obtained in the first step"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "boiling_or_reflux": false,
+    "evidence": "mixing with vigorous stirring at room temperature"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "mixing with vigorous stirring at room temperature for 0.5 and 3 h"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 10,
+     "sd": 3,
+     "evidence": "average size 10±3 nm along the transverse axis"
+    },
+    "rod_length_nm": {
+     "value": 45,
+     "sd": 8,
+     "evidence": "average size 45±8 nm along the long axis"
+    },
+    "rod_width_nm": {
+     "value": 10,
+     "sd": 3,
+     "evidence": "average size 10±3 nm along the transverse axis"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "uses Au seed solution and CTAB",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "dissolving CTAB in water, adding AgNO3, HAuCl4, C6H8O6, and the Au seed solution obtained in the first step"
+    },
+    {
+     "role": "reducer",
+     "name": "C6H8O6",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "dissolving CTAB in water, adding AgNO3, HAuCl4, C6H8O6, and the Au seed solution obtained in the first step"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "dissolving CTAB in water, adding AgNO3, HAuCl4, C6H8O6, and the Au seed solution obtained in the first step"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "boiling_or_reflux": false,
+    "evidence": "mixing with vigorous stirring at room temperature"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "stopping the reaction after 30 min"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "star",
+    "tem_diameter_nm": {
+     "value": 243,
+     "sd": null,
+     "evidence": "cores have a cube shape and a size of 144 nm, as well as 243 nm at the far ends of the arms"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S5",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "synthesized at 70 °C",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "porous spherical NPs (sizes around 44±5 nm) they synthesized them at 70 °C."
+    },
+    {
+     "role": "reducer",
+     "name": "C6H8O6",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "porous spherical NPs (sizes around 44±5 nm) they synthesized them at 70 °C."
+    }
+   ],
+   "temperature_C": {
+    "value": 70,
+    "boiling_or_reflux": false,
+    "evidence": "porous spherical NPs (sizes around 44±5 nm) they synthesized them at 70 °C."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 44,
+     "sd": 5,
+     "evidence": "porous spherical NPs (sizes around 44±5 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S6",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "single step using MUTAB as reducing and stabilizing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "synthesized Au nanoclusters with an average size of 2 nm in a single step"
+    },
+    {
+     "role": "reducer",
+     "name": "MUTAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "using the cationic ligand (11-Mercapto-1-undecanol)-N,N,N-trimethylammonium bromide (MUTAB) as a reducing and stabilizing agent."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "nanocluster",
+    "tem_diameter_nm": {
+     "value": 2,
+     "sd": null,
+     "evidence": "synthesized Au nanoclusters with an average size of 2 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Multiple syntheses extracted from the text. Some sizes and conditions are reported without full details. The paper discusses various Au and Ag NP syntheses but focuses on Au for this extraction. Some methods are described as 'other' due to lack of clear classification.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

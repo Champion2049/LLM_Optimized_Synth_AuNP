@@ -1,0 +1,102 @@
+{
+ "doi": "10.1021/acsnanoscienceau.5c00190",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "HAuCl4 injected into boiling 2.2 mM citrate (seed particles)",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 25 mM HAuCl4 precursor solution into an aqueous bath of 150 mL, boiling 2.2 mM sodium citrate solution"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 150,
+     "concentration_mM": 2.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 25 mM HAuCl4 precursor solution into an aqueous bath of 150 mL, boiling 2.2 mM sodium citrate solution"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "boiling 2.2 mM sodium citrate solution"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "4-step kinetically controlled seeded growth with citrate and HAuCl4 additions at 90 C",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 1,
+     "concentration_mM": 60,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the sequential addition of 1 mL 60 mM sodium citrate and 1 mL of 25 mM HAuCl4 in the 90 °C seed solution"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the sequential addition of 1 mL 60 mM sodium citrate and 1 mL of 25 mM HAuCl4 in the 90 °C seed solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "1 mL of 25 mM HAuCl4 in the 90 °C seed solution"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 22.4,
+     "sd": null,
+     "evidence": "Uniform 22.4 nm gold nanoparticles (AuNPs) were synthesized using a kinetically controlled seeded growth methodology"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "attached to P4VP-lined pores of a block copolymer template; thiol functionalization for sensing"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Growth: 4 sequential additions, 2 min delay between additions; 22.4 nm was determined by fitting a 1D scattering curve (GISAXS-type) per text, stated as particle diameter; also described as ~23 nm target. S1 seed amounts per additions as written."
+}

@@ -1,0 +1,80 @@
+{
+ "doi": "10.7555/jbr.28.20130096",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "synthesis based on tannic acid and PVP",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": null,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "adding 50 mM silver nitrate or 50 mM chloroauric acid to a 1% (w/v) tannic acid solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "polyvinylpyrrolidone (PVP)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "adding 50 mM silver nitrate or 50 mM chloroauric acid to a 1% (w/v) tannic acid solution (pH adjusted to 8 with 150 mM potassium carbonate) of polyvinylpyrrolidone (PVP)"
+    },
+    {
+     "role": "reducer",
+     "name": "tannic acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "adding 50 mM silver nitrate or 50 mM chloroauric acid to a 1% (w/v) tannic acid solution"
+    },
+    {
+     "role": "pH",
+     "name": "potassium carbonate",
+     "volume_mL": null,
+     "concentration_mM": 150,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "pH adjusted to 8 with 150 mM potassium carbonate"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": {
+    "value": 8,
+    "evidence": "pH adjusted to 8 with 150 mM potassium carbonate"
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 8,
+     "sd": 2,
+     "evidence": "The nanoparticles had diameter sizes between 6 to 10 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The solution turned pale yellow (Ag-NPs) or brown red (Au-NPs)."
+    }
+   },
+   "post_synthesis_modification": "PEG-SH functionalized, folate-modified"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of silver and gold nanoparticles is described together, but only gold nanoparticle data is relevant here. The size range is given as 6 to 10 nm, so the mean is 8 nm with an SD of 2 nm. The SPR is inferred from the color change to brown red, which is typical for gold nanoparticles.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

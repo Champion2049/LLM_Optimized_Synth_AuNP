@@ -1,0 +1,22 @@
+{"doi":"10.3390/ma17112746","syntheses":[
+{"id":"S1","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB-NaBH4 seed solution for gold nanorods","uses_seed_from":null,
+"reagents":[
+{"role":"gold","name":"HAuCl4","concentration_mM":10,"evidence":"dissolving 0.01 M of HAuCl4 into 0.1 M of CTAB solution"},
+{"role":"surfactant","name":"CTAB","concentration_mM":100,"evidence":"dissolving 0.01 M of HAuCl4 into 0.1 M of CTAB solution"},
+{"role":"reducer","name":"NaBH4","concentration_mM":10,"evidence":"0.01 M of ice-cold NaBH4 solution was added"}],
+"temperature_C":null,"time_min":null,"pH":null,
+"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":null},
+{"id":"S2","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB growth solution with AgNO3, HCl, ascorbic acid plus seed","uses_seed_from":"S1",
+"reagents":[
+{"role":"surfactant","name":"CTAB","concentration_mM":100,"evidence":"mixing 0.1 M of CTAB with 0.006 M of AgNO3"},
+{"role":"shape_director","name":"AgNO3","concentration_mM":6,"evidence":"mixing 0.1 M of CTAB with 0.006 M of AgNO3"},
+{"role":"gold","name":"HAuCl4","concentration_mM":10,"evidence":"Then, 0.01 M of HAuCl4 and 1.0 M of hydrochloric acid in aqueous solution were, respectively, added"},
+{"role":"pH","name":"HCl","concentration_mM":1000,"evidence":"Then, 0.01 M of HAuCl4 and 1.0 M of hydrochloric acid in aqueous solution were, respectively, added"},
+{"role":"reducer","name":"ascorbic acid","concentration_mM":100,"evidence":"A total of 0.1 M of ascorbic acid in aqueous solution was added at once"},
+{"role":"seed","name":"seed solution","volume_mL":0.01,"evidence":"The CTAB-stabilized seed solution (10 µL) was added to the growth solution"}],
+"temperature_C":null,"time_min":{"value":1080,"evidence":"Then, the solution was kept at room temperature for 18 h."},"pH":null,
+"product":{"shape":"rod","tem_diameter_nm":null,"rod_length_nm":{"value":52.82,"evidence":"round-ended AuNR with 15.49 nm width and 52.82 nm length"},"rod_width_nm":{"value":15.49,"evidence":"round-ended AuNR with 15.49 nm width and 52.82 nm length"},"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":{"value":800,"evidence":"while the strong LSPR peaks are around 800 nm"}},
+"post_synthesis_modification":"combined with CsWO3 nanorods (physical mixing or solvothermal)"}],
+"drug_loading":[],
+"notes":"Volumes of the seed and growth components not given. CsWO3 synthesis ignored. spr_nm is the longitudinal band; TSPR around 520 nm."}

@@ -1,0 +1,65 @@
+{
+  "doi": "10.3390/molecules200814746",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "Au(ac)3 reduced by 1,2-hexadecanediol/oleylamine onto iron oxide NPs in phenyl ether (Method B1)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "Au(ac)3", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 1.2, "mass_mg": 450,
+         "evidence": "Au(ac)3 (0.45 g, 1.2 mmol), 1,2-hexadecanediol (3.0 g, 25 mmol), and oleylamine (4 mL)"},
+        {"role": "reducer", "name": "1,2-hexadecanediol", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 25, "mass_mg": 3000,
+         "evidence": "Au(ac)3 (0.45 g, 1.2 mmol), 1,2-hexadecanediol (3.0 g, 25 mmol), and oleylamine (4 mL)"},
+        {"role": "stabilizer", "name": "oleylamine", "volume_mL": 4, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Au(ac)3 (0.45 g, 1.2 mmol), 1,2-hexadecanediol (3.0 g, 25 mmol), and oleylamine (4 mL)"},
+        {"role": "solvent", "name": "phenyl ether", "volume_mL": 20, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "to the suspension of γ-FeOx NPs (0.1 g) in phenyl ether (20 mL) was added Au(ac)3"}
+      ],
+      "temperature_C": {"value": 180, "evidence": "The mixture was heated to 180‒190 °C with vigorously stirred for 2.0 h"},
+      "time_min": {"value": 120, "evidence": "The mixture was heated to 180‒190 °C with vigorously stirred for 2.0 h"},
+      "pH": null,
+      "product": {
+        "shape": "shell",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "encapsulation with C60(>DPAF-C9) fullerene derivative"
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "HAuCl4 reduced by hydroxylamine on citrate-stabilized iron oxide NPs in water (Method B2)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "stabilizer", "name": "sodium citrate", "volume_mL": 100, "concentration_mM": 500, "concentration_pct_wv": null, "amount_mmol": 50, "mass_mg": null,
+         "evidence": "added by sodium citrate (0.5 M, 100 mL, 50 mmol), and stirred for 30 min at ambient temperature"},
+        {"role": "reducer", "name": "hydroxylamine hydrochloride", "volume_mL": 2.0, "concentration_mM": 1000, "concentration_pct_wv": null, "amount_mmol": 2.0, "mass_mg": null,
+         "evidence": "the solution of hydroxylamine hydrochloride (1.0 M, 2.0 mL, 2.0 mmol)"},
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 2.0, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": 0.05, "mass_mg": null,
+         "evidence": "(HAuCl4∙3H2O, 0.025 M, 2.0 mL, 0.05 mmol) were added portionwise in 1/10 quantity each by an interval period of 15 min"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "shell",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "1-octanethiol ligand exchange, then encapsulation with C60(>DPAF-C9) fullerene derivative"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Gold is deposited as a shell on iron oxide cores (not on gold seeds), so uses_seed_from is null. Temperature for B1 is a range 180-190 C (lower bound recorded). B2 gold/hydroxylamine added in ten portions 15 min apart; no total time stated. TEM reports a ~9 nm core with ~3.0 nm Au shell for one gold-coated sample without naming the method; not attached. Excerpt ends mid-sentence."
+}

@@ -1,0 +1,133 @@
+{
+ "doi": "10.1038/s41467-020-17632-4",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "uses CTAC-based seeded growth strategy",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 25,
+     "evidence": "tetrachloroauric(III) acid (HAuCl4, 100 µl, 25 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "evidence": "sodium borohydride (NaBH4, 600 µl, 10 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 9.9,
+     "concentration_mM": 100,
+     "evidence": "CTAB (9.9 ml, 100 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 1.5,
+     "concentration_mM": 100,
+     "evidence": "ascorbic acid (1.5 ml, 100 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAC",
+     "volume_mL": 2.0,
+     "concentration_mM": 200,
+     "evidence": "CTAC (2.0 ml, 200 mM)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2.0,
+     "concentration_mM": 0.5,
+     "evidence": "HAuCl4 (2.0 ml, 0.5 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "stirred (400 rpm) in a water bath at 30 °C"
+   },
+   "time_min": {
+    "value": 3,
+    "evidence": "stirred at 300 rpm for 3 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 25,
+     "evidence": "AuNP with a diameter of 25 nm yields >90% were obtained"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PSSH coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "uses CTAC-based seeded growth strategy",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "CTAC",
+     "volume_mL": 20,
+     "concentration_mM": 100,
+     "evidence": "CTAC (20 ml, 100 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 1.3,
+     "concentration_mM": 10,
+     "evidence": "ascorbic acid (1.3 ml, 10 mM)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 20,
+     "concentration_mM": 0.5,
+     "evidence": "HAuCl4 (20 ml, 0.5 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "stirred (400 rpm) in a water bath at 30 °C"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 60,
+     "evidence": "AuNP60 up to 30 nM"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PSSH coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of AuNP@CTAC is described in two steps: seed synthesis and growth. The first step (S1) is the seed synthesis, and the second step (S2) is the growth step using the seeds from S1. The PSSH coating is applied post-synthesis. The paper mentions that AuNP@CTAC were functionalized with PSSH by a ligand exchange in THF, but the exact parameters of this step are not detailed in the provided text.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

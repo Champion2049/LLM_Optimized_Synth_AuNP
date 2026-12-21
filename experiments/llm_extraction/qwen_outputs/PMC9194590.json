@@ -1,0 +1,71 @@
+{
+ "doi": "10.7150/ntno.64790",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of HAuCl4 with trisodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4.3H2O",
+     "volume_mL": 0.5,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 mL of 1 % w/w HAuCl4.3H2O was added to the GO-SPIO product dispersed in 50 mL deionized water"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": 0.8,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.8 mL of 1 % w/w trisodium citrate dihydrate (Na3C6H5O7.2H2O) solution got warmed (up to 80 C) and then added to the sample"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "the solution was heated to boiling temperature"
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "stirred for 5 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 40,
+     "evidence": "TEM revealed that nanoparticles with an average diameter of 40 nm are successfully deposited on the GO sheets"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 533,
+     "evidence": "the UV-vis spectra of the NCs corroborated the presence of AuNPs by showing an absorption peak around 533 nm"
+    }
+   },
+   "post_synthesis_modification": "GO-SPIO-Au"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 40,
+   "surface_chemistry": null,
+   "evidence": "Cells seeded on 96-well plates at a density of 5 × 103 per well were incubated with DOX and DOX-NC with an equivalent DOX concentration of 0.8 µg/mL"
+  }
+ ],
+ "notes": "The synthesis of GO-SPIO-Au involves multiple steps, including the preparation of GO and SPIO, followed by the reduction of HAuCl4 with trisodium citrate. The final product is characterized by TEM and UV-vis spectroscopy. Drug loading data is mentioned but no specific loading efficiency or content is provided.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,63 @@
+{
+ "doi": null,
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "γ-irradiation",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 0.1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Salts of HAuCl4 (ca. 100ppm) were dissolved in water in the presence of PVP as colloidal stabilizer."
+    },
+    {
+     "role": "stabilizer",
+     "name": "PVP",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Salts of HAuCl4 (ca. 100ppm) were dissolved in water in the presence of PVP as colloidal stabilizer."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "irradiated by γ-ray (Co-60 source) under atmospheric pressure and ambient temperature."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "A total irradiation dose of 30 kGy (a dose rate = 6.48 × 105/h) was applied."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 25,
+     "sd": 5,
+     "evidence": "TEM image give an idea that nanoparticles of the size range 20-30 nm were formed in aqueous solution."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the preparation of Au nanoparticles by γ-irradiation. The size range is given as 20-30 nm, and the shape is inferred as spherical based on the TEM image description. The synthesis uses PVP as a stabilizer and HAuCl4 as the gold source. The temperature is ambient, and the irradiation dose is 30 kGy. The pH is not mentioned.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

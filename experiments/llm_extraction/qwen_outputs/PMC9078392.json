@@ -1,0 +1,80 @@
+{
+ "doi": "10.1039/c8ra00006a",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "modified reduction Turkevich method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·H2O",
+     "volume_mL": 2.0,
+     "concentration_mM": 5.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an aqueous solution of 2.0 ml of 5 mM gold chloride hydrate (HAuCl4·H2O) was added to 50.0 ml DI water"
+    },
+    {
+     "role": "reducer",
+     "name": "Na3C6H5O7·2H2O",
+     "volume_mL": 2.8,
+     "concentration_mM": 25.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2.8 ml of 25 mM trisodium citrate (TSC, Na3C6H5O7·2H2O) was added drop wise"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "the mixture was heated to boil"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "the conical flask was dipped immediately in an ice-cold water bath in order to quench the reaction as soon as the desired red color was attained and remained unchanged"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 25.0,
+     "sd": null,
+     "evidence": "the image reveals the nearly spherical shape of the AuNPs, with an average diameter of ∼25 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 30.0,
+     "evidence": "the results indicate that the hydrodynamic diameter of the AuNPs is ∼30 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520.0,
+     "evidence": "the AuNPs exhibit a distinct SPR band that is characteristic of nanoparticles at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "citrate coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "fluorescein",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": 4.5,
+   "particle_size_nm": 25,
+   "surface_chemistry": "HSA coating",
+   "evidence": "the binding strength of FL, as a fluorescent probe, in HSA increases by ∼4.5 times when HSA is anchored on the nanoparticle surface"
+  }
+ ],
+ "notes": "The AuNPs were synthesized using a modified Turkevich method. The size was measured by TEM and DLS. The drug loading refers to the increased binding strength of fluorescein (FL) when HSA is anchored on the AuNPs. The hydrodynamic diameter was measured in aqueous solution, while the TEM diameter refers to dry samples. The zeta potential was not reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

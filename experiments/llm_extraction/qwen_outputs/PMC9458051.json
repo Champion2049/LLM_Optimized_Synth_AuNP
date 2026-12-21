@@ -1,0 +1,66 @@
+{
+ "doi": "10.3390/nano12172940",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Bacterial extract-mediated reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a fixed concentration of HAuCl4 (1 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "LBOE (Lysinibacillus odysseyi cell-free supernatant)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 10,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10% bacterial extract concentration"
+    }
+   ],
+   "temperature_C": {
+    "value": 45,
+    "evidence": "temperature 45 °C"
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "within 5 min of the reaction"
+   },
+   "pH": {
+    "value": 9.0,
+    "evidence": "pH 9.0"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 29.28,
+     "sd": null,
+     "evidence": "assuming the average size of LBOE-AuNPs to be 29.28 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "a stable and characteristic peak at 520 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis was optimized with various parameters including pH, temperature, bacterial extract concentration, and HAuCl4 concentration. The optimal conditions were pH 9.0, 45 °C, 10% bacterial extract, and 1 mM HAuCl4. The XRD and TEM analysis confirmed the crystalline nature and spherical shape of the nanoparticles. The SPR peak was consistently observed at 520 nm across different conditions.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,31 @@
+{
+  "doi": "10.1186/s11671-016-1554-y",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of boiling HAuCl4 (Frens method)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.25, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4 aqueous solution (250 μL, 100 mM) was added to 100 mL ultrapure water"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 3.5, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "trisodium citrate solution (3.5 mL, 1 %, w/v)"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "heated to boiling, then trisodium citrate solution (3.5 mL, 1 %, w/v) was added quickly"},
+      "time_min": {"value": 20, "evidence": "After reaction for 20 min, the Au solution was cooled down to room temperature."},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 10.5, "sd": 1.2, "evidence": "The average size of Au NPs was measured at 10.5 ± 1.2 nm."},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 12.4, "evidence": "the hydrodynamic size of Au NPs was increased from 12.4 to 20.5 nm"},
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "CpG ODN coating (hydrodynamic size 20.5 nm), then encapsulated inside HBc virus-like particles"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Text calls the method a modified seed-mediated method but the recipe is a single-step citrate reduction, so no seed link. The 12.4 nm hydrodynamic size is for the uncoated Au NPs (before CpG coating)."
+}

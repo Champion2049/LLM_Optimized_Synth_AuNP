@@ -1,0 +1,71 @@
+{
+  "doi": "10.3390/s18103458",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB-capped seed made with NaBH4 for rod growth",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "the addition of the HAuCl4 (5 mL, 5 mmol·L−1) into the CTAB (5 mL, 0.2 mol·L−1)"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "the addition of the HAuCl4 (5 mL, 5 mmol·L−1) into the CTAB (5 mL, 0.2 mol·L−1)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "adding 0.6 mL of the freshly prepared NaBH4 (0.01 M) under vigorous stirring"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "binary surfactant (CTAB/NaOL) seed-mediated rod growth",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 9000,
+         "evidence": "9 g CTAB and 1.234 g NaOL were mixed in a 500 mL flask containing 250 mL 50-°C DI water"},
+        {"role": "shape_director", "name": "sodium oleate (NaOL)", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 1234,
+         "evidence": "9 g CTAB and 1.234 g NaOL were mixed in a 500 mL flask containing 250 mL 50-°C DI water"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 36, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "after the addition of the AgNO3 (36 mL, 4 mM)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 250, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "the HAuCl4 (250 mL, 1 mM) was added and stirred for 90 min"},
+        {"role": "pH", "name": "HCl", "volume_mL": 3.5, "concentration_mM": 12100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "the HCl solution (3.5 mL, 37 wt % in water, 12.1 M) was added to adjust the pH"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 1.25, "concentration_mM": 64, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "The AA solution (1.25 mL, 0.064 M) was added"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.2, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Finally, 0.2-mL seed solution was injected and stirred for 30 s."}
+      ],
+      "temperature_C": {"value": 50, "evidence": "250 mL 50-°C DI water"},
+      "time_min": {"value": 720, "evidence": "The mixture was then left undisturbed for 12 h for the growth of the gold nanorods."},
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 87.3, "sd": 14.3, "evidence": "the length and diameter of the nanorods are 87.3 ± 14.3 nm and 11.9 ± 2.1 nm, respectively"},
+        "rod_width_nm": {"value": 11.9, "sd": 2.1, "evidence": "the length and diameter of the nanorods are 87.3 ± 14.3 nm and 11.9 ± 2.1 nm, respectively"},
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 1060, "evidence": "the longitudinal plasmon mode is centered at 1060 nm in the near-infrared region"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Temperature 50 C is for the water in which CTAB/NaOL were dissolved; later growth temperature not stated. Seed aged 30 min at room temperature. HCl molarity 12.1 M converted to 12100 mM."
+}

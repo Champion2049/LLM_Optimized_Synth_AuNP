@@ -1,0 +1,175 @@
+{
+ "doi": "10.1021/acs.biomac.2c00169",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "Turkevich–Frens method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4 solution (1 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "Na3Ct",
+     "volume_mL": null,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Na3Ct in DW (38.8 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "stirred vigorously for 10 min at 90 °C"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "stirred vigorously for 10 min at 90 °C"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 27.1,
+     "sd": 1.22,
+     "evidence": "bare AuNPs (27.1 ± 1.22 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 38.4,
+     "sd": 15.67,
+     "evidence": "hydrodynamic sizes of AuNP@PEG and AuNP@[PEG]2 were 91.03 ± 0.28 and 103.53 ± 11.32 nm, respectively, and were higher when compared to bare AuNPs (38.4 ± 15.67 nm)"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 530,
+     "evidence": "compared to bare AuNPs (530 nm)"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "PEGylation of AuNPs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "SH-PEG-N3",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 0.066,
+     "evidence": "SH-PEG-N3 (0.066 mg/mL)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "SH-PEG-COOH",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 0.068,
+     "evidence": "SH-PEG-COOH (0.068 mg/mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The reaction was conducted at RT overnight"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "The reaction was conducted at RT overnight"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 37.8,
+     "sd": 1.86,
+     "evidence": "After PEGylation of AuNPs, TEM revealed a larger size of 37.8 ± 1.86 nm and 43.8±1.96 nm for AuNP@PEG and AuNP@[PEG]2, respectively"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 91.03,
+     "sd": 0.28,
+     "evidence": "hydrodynamic sizes of AuNP@PEG and AuNP@[PEG]2 were 91.03 ± 0.28 and 103.53 ± 11.32 nm, respectively"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 533,
+     "evidence": "compared to bare AuNPs (530 nm), the degree of the red shift gradually increased in the order of AuNP@PEG (533 nm)"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Second PEGylation with MMP CP/mPEG",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "MMP CP/mPEG",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the thickness of the PEG/MMP CP/mPEG shell was measured"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The reaction was conducted at RT overnight"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "The reaction was conducted at RT overnight"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 43.8,
+     "sd": 1.96,
+     "evidence": "After PEGylation of AuNPs, TEM revealed a larger size of 37.8 ± 1.86 nm and 43.8±1.96 nm for AuNP@PEG and AuNP@[PEG]2, respectively"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 103.53,
+     "sd": 11.32,
+     "evidence": "hydrodynamic sizes of AuNP@PEG and AuNP@[PEG]2 were 91.03 ± 0.28 and 103.53 ± 11.32 nm, respectively"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 535,
+     "evidence": "compared to bare AuNPs (530 nm), the degree of the red shift gradually increased in the order of AuNP@PEG (533 nm) and AuNP@[PEG]2 (535 nm)"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The PEGylation steps were repeated, and the particle sizes increased accordingly. The PEGylation was confirmed by TEM, DLS, and SPR measurements. The PEGylation was also confirmed by Raman spectroscopy. The PEGylation was used for click reaction and MMP CP conjugation.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,76 @@
+{
+ "doi": "10.1039/c9ra07930k",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction with NaBH4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 40,
+     "concentration_mM": 1.42,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "400 μL of cysteamine (213 mM) was mixed with 40 mL of HAuCl4 (1.42 mM) solution under gentle stirring in dark."
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.01,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 μL of fresh cold NaBH4 (10 mM) was added under vigorous stirring for another 10 min, followed by mild stirring for 30 min."
+    },
+    {
+     "role": "stabilizer",
+     "name": "cysteamine",
+     "volume_mL": 0.4,
+     "concentration_mM": 213,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "400 μL of cysteamine (213 mM) was mixed with 40 mL of HAuCl4 (1.42 mM) solution under gentle stirring in dark."
+    }
+   ],
+   "temperature_C": {
+    "value": 20,
+    "evidence": "All experiments were conducted at room temperature (20 °C)."
+   },
+   "time_min": {
+    "value": 40,
+    "evidence": "10 μL of fresh cold NaBH4 (10 mM) was added under vigorous stirring for another 10 min, followed by mild stirring for 30 min."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 28,
+     "sd": null,
+     "evidence": "The STEM image reveals homogenously dispersed spherical particles, with an average physical diameter of 28 nm (Table 1)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 44.3,
+     "evidence": "The stability of cysAuNPs is further evidenced from their zeta potential measured at 44.3 mV, implying that the particles are highly dispersed by virtue of electro-repulsive forces among the protonated cysteamine ligands (pKa = 8.3)."
+    },
+    "spr_nm": {
+     "value": 526,
+     "evidence": "The as-synthesised cysAuNPs in this study were ruby-red in colour with a characteristic localised SPR (LSPR) band peaked at 526 nm (Fig. 1A)."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis is described as a one-pot reaction without post-synthesis modification. The particle size is measured by STEM. The zeta potential is reported in the presence and absence of LBA, but these are not considered part of the synthesis.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

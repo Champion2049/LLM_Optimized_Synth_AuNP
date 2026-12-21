@@ -1,0 +1,79 @@
+{
+ "doi": "10.3389/fphar.2026.1863160",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "sodium citrate reduction of boiling HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "yielding a 1% (w/v) HAuCl4 stock solution, stored at 4 °C in the dark. One milliliter of the stock solution was added to 95 mL of ultrapure water"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 4,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 mL of 1% (w/v) sodium citrate solution was rapidly added"
+    }
+   ],
+   "temperature_C": {
+    "value": 130,
+    "evidence": "heated to boiling in a 130 °C oil bath"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "heating with vigorous stirring was continued for 30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 16.86,
+     "sd": 2.53,
+     "evidence": "Au NPs were uniformly spherical with an average particle size of 16.86 ± 2.53 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 26.66,
+     "evidence": "measured the hydrodynamic diameter of Au NPs as 26.66 ± 7.14 nm"
+    },
+    "zeta_mV": {
+     "value": -30.3,
+     "evidence": "showed that Au NPs had a surface potential of −30.3 mV"
+    },
+    "spr_nm": {
+     "value": 529,
+     "evidence": "typical surface plasmon resonance (SPR) absorption peak for Au NPs at 529 nm"
+    }
+   },
+   "post_synthesis_modification": "cysteamine amination (Au-NH2), then lauric acid coupling (Au@LA)"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "lauric acid",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": 12.5,
+   "particle_size_nm": 31.17,
+   "surface_chemistry": "cysteamine-modified Au NPs coupled with lauric acid (Au@LA)",
+   "evidence": "the loading concentration of lauric acid in the prepared Au@LA was calculated to be 12.5 mg/mL"
+  }
+ ],
+ "notes": "Au@LA (after modification) TEM size 31.17 nm, DLS 65.58 nm, zeta +8.89 mV, SPR 531 nm; the S1 values are for the bare citrate Au NPs. Loading is mg/mL (total 62.5 mg in 5 mL). Oil bath 130 C used to bring to boiling."
+}

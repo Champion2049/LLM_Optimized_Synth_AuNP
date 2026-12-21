@@ -1,0 +1,31 @@
+{
+  "doi": "10.1038/srep31328",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "sodium citrate reduction of boiling HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.2, "concentration_mM": null, "concentration_pct_wv": 1.0, "amount_mmol": null, "mass_mg": null, "evidence": "1.0 wt% of the HAuCl4 solution A and 0.1 wt% of the sodium citrate solutions B were prepared. 200 μl of solution A was added into 50 ml DI water"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 2, "concentration_mM": null, "concentration_pct_wv": 0.1, "amount_mmol": null, "mass_mg": null, "evidence": "0.1 wt% of the sodium citrate solutions B were prepared. 200 μl of solution A was added into 50 ml DI water and then was heated to be boiling with the stirring rate of 600 rmp. 2 ml of the solution B was rapidly injected"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "was heated to be boiling with the stirring rate of 600 rmp"},
+      "time_min": {"value": 10, "evidence": "After 10 min, the solution turned into wine red and the reaction was finished."},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 13, "sd": 1.5, "evidence": "The diameter of the AuNPs is about 13 ± 1.5 nm."},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 529, "evidence": "The absorption peak of AuNPs is 529 nm"}
+      },
+      "post_synthesis_modification": "embedded in PNIPAM-based (PNcM) inverse opal thin film"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "The 13 nm diameter sentence sits inside the silver nanoparticle paragraph but refers to the AuNPs; the measurement method is not stated. Silver and silica syntheses ignored."
+}

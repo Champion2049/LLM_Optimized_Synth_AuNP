@@ -1,0 +1,90 @@
+{
+ "doi": "10.3390/nano15010064",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "uses sodium citrate as reducing agent and HAuCl4 as gold source",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of a 25 mM HAuCl4 solution was introduced"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 150,
+     "concentration_mM": 2.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "150 mL of a 2.2 mM sodium citrate solution in deionized water was added"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 2,
+     "concentration_mM": 60,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "50 mL of the AuNP solution was removed from the flask and replaced with 50 mL of deionized water and 2 mL of a 60 mM sodium citrate solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "Once the solution reached boiling"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "the mixture was stirred for 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 24.6,
+     "sd": null,
+     "evidence": "the synthesized AuNPs had an average size of approximately 24.6 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 37.4,
+     "evidence": "AuNPs with an approximate diameter of 37.4 nm"
+    },
+    "zeta_mV": {
+     "value": -35,
+     "evidence": "the zeta potential becomes more negative due to the introduction of negatively charged carboxyl groups"
+    },
+    "spr_nm": {
+     "value": 521,
+     "evidence": "its absorption spectrum, shown in Figure 2b, displayed a peak near 521 nm"
+    }
+   },
+   "post_synthesis_modification": "4-MBA and anti-HA antibody conjugation"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "4-MBA",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 47.5,
+   "surface_chemistry": "4-MBA and anti-HA antibody conjugation",
+   "evidence": "an increase in particle size from approximately 37.4 nm to 47.5 nm, indicating growth of about 10.1 nm"
+  }
+ ],
+ "notes": "AuNPs were synthesized using the Turkevich method with sodium citrate as the reducing agent. The initial AuNP size was approximately 24.6 nm (from SEM), and after further growth steps, the hydrodynamic diameter was approximately 37.4 nm. After modification with 4-MBA and anti-HA, the hydrodynamic diameter increased to 47.5 nm. The zeta potential became more negative after 4-MBA conjugation and increased after anti-HA conjugation. The SPR peak was at 521 nm. The post-synthesis modification included 4-MBA and anti-HA antibody conjugation.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

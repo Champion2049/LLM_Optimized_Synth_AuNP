@@ -1,0 +1,131 @@
+{
+ "doi": "10.3389/fmolb.2022.871541",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of HAuCl4 with ascorbic acid at room temperature",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 ml of 0.5 × 10–3 M tetrachloroauric acid (HAuCl4) solution"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 1,
+     "concentration_mM": 7.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 ml of a freshly prepared solution of ascorbic acid (7.5 × 10–3 M) was added"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirred at room temperature"
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "stirred at room temperature for 5 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 70,
+     "sd": null,
+     "evidence": "spherical morphology of AuNPs-TMC with an average particle size of ∼70 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 60,
+     "evidence": "AuNPs had a hydrodynamic diameter of about 60 nm"
+    },
+    "zeta_mV": {
+     "value": -10,
+     "evidence": "AuNPs had a negative surface charge"
+    },
+    "spr_nm": {
+     "value": 540,
+     "evidence": "extinction spectrum of AuNPs with an SPRmax = 540 nm"
+    }
+   },
+   "post_synthesis_modification": "TMC coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "coating of TMC on AuNPs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "TMC",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 2,
+     "evidence": "1 ml of prepared TMC solution (2 mg/ml)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirred at 25°C"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "stirring for another 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 70,
+     "sd": null,
+     "evidence": "spherical morphology of AuNPs-TMC with an average particle size of ∼70 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 67,
+     "evidence": "coating of TMC on the AuNPs core resulted in slight increase in particle size (67 nm)"
+    },
+    "zeta_mV": {
+     "value": 45,
+     "evidence": "positive surface charge (+45 mV)"
+    },
+    "spr_nm": {
+     "value": 544.5,
+     "evidence": "AuNPs-TMC with SPRmax of 544.5 nm"
+    }
+   },
+   "post_synthesis_modification": "PEGylation or other"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "EGFR-siRNA",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_efficiency_pct",
+   "definition_given": null,
+   "value": 100,
+   "particle_size_nm": 70,
+   "surface_chemistry": "TMC",
+   "evidence": "Agarose gel electrophoresis was conducted to assess the loading capacity of AuNPs-TMC to condense and package siRNA."
+  }
+ ],
+ "notes": "The synthesis of TMC is described but not included as a separate synthesis since it is a coating material. The AuNPs-TMC/siRNA nanocomplex is not a synthesis of gold nanoparticles but a modification of AuNPs-TMC with siRNA. The drug loading is inferred from the agarose gel electrophoresis statement.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,76 @@
+{
+ "doi": "10.1039/d2ra05725e",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of HAuCl4 with NaBH4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.1 M HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Freshly prepared 10 mM NaBH4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "cysteamine hydrochloride",
+     "volume_mL": null,
+     "concentration_mM": 213,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "213 mM cysteamine hydrochloride"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirred for 20 min at room temperature"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "the mixture was further stirred overnight"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 33.5,
+     "sd": 4.8,
+     "evidence": "the nanoparticles were sphere-shaped nanostructure with a diameter of 33.5 ± 4.8 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 31.7,
+     "evidence": "The zeta potential of the Cyst/AuNPs was 31.7 ± 0.3 mV"
+    },
+    "spr_nm": {
+     "value": 525,
+     "evidence": "the UV-Vis spectrum of the Cyst/AuNPs exhibited an absorption peak at a wavelength of 525 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The Cyst/AuNPs were synthesized using cysteamine hydrochloride as a stabilizer and NaBH4 as a reducing agent. The TEM image showed spherical nanoparticles with a diameter of 33.5 ± 4.8 nm. The zeta potential was 31.7 ± 0.3 mV, indicating positive surface charge. The SPR peak was at 525 nm. The Cyst/AuNPs were used in a DNA detection assay, but no drug loading was reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

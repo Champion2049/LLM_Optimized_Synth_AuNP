@@ -1,0 +1,61 @@
+{
+ "doi": "10.3390/biom13121785",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "fungal (Schizophyllum commune) extract mycosynthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "When 1 mm hydrogen tetrachloroaurate (HAuCl4) was added"
+    },
+    {
+     "role": "reducer",
+     "name": "fungal mycelial extract",
+     "volume_mL": 150,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 20000,
+     "evidence": "20 gm of mycelia was then collected, rinsed with sterile water, and transferred to 150 mL of deionized water"
+    }
+   ],
+   "temperature_C": {
+    "value": 28,
+    "evidence": "stirred at 150 rpm for 72 h at pH 7.2 and 28 °C"
+   },
+   "time_min": null,
+   "pH": {
+    "value": 7.2,
+    "evidence": "stirred at 150 rpm for 72 h at pH 7.2 and 28 °C"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 90,
+     "evidence": "The average particles size is approximately 90 nm, having a spherical morphology"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 545,
+     "evidence": "prominent absorption peak at 545 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Temperature and pH refer to the mycelial extract preparation step before HAuCl4 addition. Reaction time to full formation: absorbance maximum after 24 h (not recorded as time_min). TEM range 60-120 nm."
+}

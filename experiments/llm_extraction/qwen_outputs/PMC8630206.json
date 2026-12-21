@@ -1,0 +1,146 @@
+{
+ "doi": "10.1186/s11671-03627-7",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "uses CTAB and NaBH4 for seedless growth",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.4,
+     "concentration_mM": 10.0,
+     "evidence": "0.4 mL of HAuCl4(aq) (10 mM)"
+    },
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 10,
+     "concentration_mM": 100.0,
+     "evidence": "10 mL of CTAB(aq) (0.1 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.01,
+     "concentration_mM": 10.0,
+     "evidence": "10–40 µL of freshly prepared ice-cold NaBH4(aq) (10 mM) solution"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.023,
+     "concentration_mM": 100.0,
+     "evidence": "23–33 µL of AgNO3(aq) (100 mM)"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": 0.012,
+     "concentration_mM": 1200.0,
+     "evidence": "10–30 µL of HCl (1.2 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "hydroquinone",
+     "volume_mL": 0.525,
+     "concentration_mM": 100.0,
+     "evidence": "525 µL of aqueous hydroquinone (0.1 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "aged for 18 h at room temperature"
+   },
+   "time_min": {
+    "value": 1080,
+    "evidence": "aged for 18 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 3.1,
+     "sd": 0.85,
+     "evidence": "hydrodynamic size about 3.10 (± 0.85) nm"
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 1064,
+     "evidence": "maximum absorption peak at 1064 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "BSA coating of AuNR@CTAB",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "BSA",
+     "volume_mL": 3,
+     "concentration_mM": 3.33,
+     "evidence": "3 mL BSA solution (10 mg/mL)"
+    },
+    {
+     "role": "solvent",
+     "name": "PBS",
+     "volume_mL": 6,
+     "evidence": "replaced with 6 mL BSA solution (5 mg/mL)"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": null,
+     "concentration_mM": 2000.0,
+     "evidence": "pH was adjusted to 11–12 with sodium hydroxide (2 M)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 1080,
+    "evidence": "stirred for at least 18 h"
+   },
+   "pH": {
+    "value": 11.5,
+    "evidence": "pH was adjusted to 11–12"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 8.64,
+     "sd": 3.8,
+     "evidence": "hydrodynamic size about 8.64 (± 3.80) nm"
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 1064,
+     "evidence": "maximum absorption peak of AuNR@BSA is around 1064 nm"
+    }
+   },
+   "post_synthesis_modification": "BSA coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AuNR@CTAB and AuNR@BSA syntheses are described in detail. The AuNR@CTAB is synthesized using CTAB, HAuCl4, AgNO3, HCl, hydroquinone, and NaBH4. The AuNR@BSA is a modification of AuNR@CTAB with BSA coating. The SPR peak of both is at 1064 nm. The hydrodynamic sizes are reported for both. The zeta potential is not explicitly reported for either. The shape is described as rod for both. The post-synthesis modification for AuNR@BSA is BSA coating.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

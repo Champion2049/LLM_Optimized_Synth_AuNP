@@ -1,0 +1,70 @@
+{
+ "doi": "10.1186/s12645-020-00064-6",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of HAuCl4 at boiling",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.3,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "300 µL of 1% chloroauric acid"
+    },
+    {
+     "role": "solvent",
+     "name": "water",
+     "volume_mL": 30,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "to 30 mL of double distilled water"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate tribasic dihydrate",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 1% sodium citrate tribasic dihydrate"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "once it reached the boiling point"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 16.5,
+     "sd": 3.6,
+     "evidence": "the average core diameter of synthesized GNPs was 16.5 ± 3.6 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 518,
+     "evidence": "The peak wavelength of UV–visible absorption spectrum of bare GNPs was 518 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG and RGD peptide functionalization"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Shape not named. Target size ~15 nm."
+}

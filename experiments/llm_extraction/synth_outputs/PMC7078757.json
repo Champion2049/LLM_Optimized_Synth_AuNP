@@ -1,0 +1,65 @@
+{
+  "doi": "10.3390/ma13040815",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Brust-Schiffrin",
+      "route_reason": "two-phase TOAB phase transfer with NaBH4 reduction, toluene",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1.5, "concentration_mM": 30, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "1.5 mL of an aqueous solution of gold(III) chloride hydrate, HAuCl4 (30 mM)"},
+        {"role": "surfactant", "name": "TOAB", "volume_mL": 4, "concentration_mM": 50, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "tetraoctylammonium bromide (TOAB) in toluene (4 mL of 50 mM)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 1.5, "concentration_mM": 400, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "aqueous sodium borohydride (1.5 mL of freshly prepared 0.4 M solution) was slowly added"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 20, "evidence": "After further stirring for 20 min, the organic phase was extracted"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 522, "evidence": "The prominent plasmon resonance band, centered at 522 nm"}
+      },
+      "post_synthesis_modification": "coupled to cysteamine-functionalised nickel ferrite nanoparticles"
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "hydroxylamine seeded gold shell growth on gold-decorated NiFe2O4",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "seed", "name": "gold-decorated NiFe2O4 (gold seeds)", "volume_mL": 1.5, "concentration_mM": 0.6, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "dispersed in 1.5 mL of water (gold concentration of 0.6 mM)"},
+        {"role": "gold", "name": "HAuCl4 (first addition)", "volume_mL": 2.4, "concentration_mM": null, "concentration_pct_wv": 0.01, "amount_mmol": null, "mass_mg": null,
+         "evidence": "an aqueous mixture of 2.4 mL of 0.01% HAuCl4 and 100 μL of 40 mM hydroxylamine"},
+        {"role": "reducer", "name": "hydroxylamine", "volume_mL": 0.1, "concentration_mM": 40, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "an aqueous mixture of 2.4 mL of 0.01% HAuCl4 and 100 μL of 40 mM hydroxylamine"},
+        {"role": "gold", "name": "HAuCl4 (second addition)", "volume_mL": 0.1, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "by using 100 μL of 1% HAuCl4 solution"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "shell",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S2 grows a gold shell on nickel ferrite particles that carry the S1 gold nanoparticles (cysteamine/CDI coupling). No measured gold size in the excerpt; 3-5 nm HR-TEM is cited from earlier work, and 5 nm is assumed in the text, so not recorded."
+}

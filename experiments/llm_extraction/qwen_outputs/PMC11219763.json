@@ -1,0 +1,63 @@
+{
+ "doi": "10.1038/s41598-024-65286-9",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction of HAuCl4 under boiling",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4.3H2O",
+     "volume_mL": null,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a solution of hydrogen tetrachloroaurate trihydrate (HAuCl4.3H2O, Merck, Germany) (1 mM) in a round bottom flask was boiled."
+    },
+    {
+     "role": "reducer",
+     "name": "Na3C6H5O7",
+     "volume_mL": null,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Trisodium citrate solution (Na3C6H5O7, Merck, Germany) (38.8 mM) was added rapidly to the boiling solution under vigorous stirring."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "a solution of hydrogen tetrachloroaurate trihydrate (HAuCl4.3H2O, Merck, Germany) (1 mM) in a round bottom flask was boiled."
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "The solution was stirred continuously for about 5 min and underwent a series of color changes before turning red."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 16,
+     "sd": 2.5,
+     "evidence": "TEM images showed a uniform distribution of AuNPs within the SF films with an average diameter of 16 ± 2.5 nm (Fig. 3C)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The maximum optical absorbance was found at λmax ≈ 520 nm."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AuNPs were incorporated into a silk fibroin film and used in nerve regeneration studies. No drug loading data was reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

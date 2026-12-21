@@ -1,0 +1,82 @@
+{
+  "doi": "10.1038/boneres.2017.51",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "THPC reduction of HAuCl4 in aqueous NaOH",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "reducer",
+          "name": "THPC",
+          "volume_mL": 0.012,
+          "concentration_mM": null,
+          "concentration_pct_wv": 80,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "adding 12 μL of 80% THPC solution in 1 mL of water and stirred for 5 min."
+        },
+        {
+          "role": "solvent",
+          "name": "water",
+          "volume_mL": 1,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "80% THPC solution in 1 mL of water"
+        },
+        {
+          "role": "solvent",
+          "name": "aqueous solution",
+          "volume_mL": 54,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "were added to 54 mL of an aqueous solution"
+        },
+        {
+          "role": "pH",
+          "name": "NaOH",
+          "volume_mL": 0.05,
+          "concentration_mM": 10000,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "50 μL of 10 mol·L−1 NaOH"
+        },
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 2,
+          "concentration_mM": null,
+          "concentration_pct_wv": 1,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "2 mL of 1 wt% HAuCl4 was added"
+        }
+      ],
+      "temperature_C": null,
+      "time_min": {
+        "value": 30,
+        "evidence": "The final solution was stirred for another 30 min"
+      },
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "Attached with iron oxide nanoparticles to polymer-covered polystyrene templates via layer-by-layer assembly to form MGNS"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Recipe has sequential stir steps of 5 min (THPC in water), 5 min (after THPC dilution and NaOH), and 30 min (after HAuCl4 addition; recorded in time_min), then storage at 4 °C for at least 24 h. 80% THPC and 1 wt% HAuCl4 are given as percentages in the text. No gold nanoparticle size, shape, zeta potential or SPR is reported in this excerpt; 240 nm refers to the assembled MGNS. DOX loading efficiency is said to be high but no numeric loading value is given."
+}

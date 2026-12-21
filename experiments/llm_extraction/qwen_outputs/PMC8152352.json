@@ -1,0 +1,92 @@
+{
+ "doi": "10.1186/s12951-021-00875-8",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "uses Ag nanoparticles as sacrificial template",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "suitable volume of HAuCl4 solution (100 mM) was added at room temperature to form hollow Au nanoparticles"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.7,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AgNO3 (1 wt%, 0.25 mL) with ascorbic acid (AA, 10 mM, 0.7 mL) and sodium citrate (1 wt%, 1 mL)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AgNO3 (1 wt%, 0.25 mL) with ascorbic acid (AA, 10 mM, 0.7 mL) and sodium citrate (1 wt%, 1 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "AgNO3",
+     "volume_mL": 0.25,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AgNO3 (1 wt%, 0.25 mL) with ascorbic acid (AA, 10 mM, 0.7 mL) and sodium citrate (1 wt%, 1 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "in boiling water (47.5 mL)"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "hollow sphere",
+    "tem_diameter_nm": {
+     "value": 70,
+     "sd": null,
+     "evidence": "the average hydrodynamic diameters increased from ~ 70 nm for HAuNP to ~ 85 nm after the surface modification with DTTC and BSA"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 85,
+     "evidence": "the average hydrodynamic diameters increased from ~ 70 nm for HAuNP to ~ 85 nm after the surface modification with DTTC and BSA"
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 813,
+     "evidence": "which had a broad absorption in the range of 500—1100 nm, and with a maximum absorption peak at 813 nm"
+    }
+   },
+   "post_synthesis_modification": "BSA polymer shell and DTTC coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves a sacrificial Ag nanoparticle template to form hollow Au nanoparticles. The post-synthesis modification includes DTTC and BSA. The hydrodynamic diameter is reported as 85 nm after modification, while the core diameter is 70 nm. The SPR peak is at 813 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

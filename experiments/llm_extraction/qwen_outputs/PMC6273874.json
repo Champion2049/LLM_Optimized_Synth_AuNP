@@ -1,0 +1,128 @@
+{
+ "doi": "10.3390/molecules21040432",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom synthesis of Au(en)2Cl3",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1000,
+     "evidence": "HAuCl4·3H2O (1.0 g) solution in deionized water (10 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "ethylenediamine",
+     "volume_mL": 0.45,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "ethylenediamine (en, 0.45 mL) was slowly added to HAuCl4·3H2O (1.0 g) solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "ethylenediamine",
+     "volume_mL": 50,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Au(en)2Cl3 (0.5 g) was dissolved in water (50 mL) adjusting the pH to 10.0"
+    }
+   ],
+   "temperature_C": {
+    "value": 65,
+    "evidence": "stirred at 60–70 °C for 2 h"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "stirred at 60–70 °C for 2 h"
+   },
+   "pH": {
+    "value": 10.0,
+    "evidence": "adjusting the pH to 10.0"
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 1,
+     "sd": null,
+     "evidence": "monodispersed 1 nm Au species supported on silica"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "deposition-precipitation with urea",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 50,
+     "concentration_mM": 4.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "gold precursor (4.2 × 10−3 M) and the urea (0.42 M) were dissolved in 50 mL of distilled water"
+    },
+    {
+     "role": "pH",
+     "name": "urea",
+     "volume_mL": 50,
+     "concentration_mM": 0.42,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "gold precursor (4.2 × 10−3 M) and the urea (0.42 M) were dissolved in 50 mL of distilled water"
+    }
+   ],
+   "temperature_C": {
+    "value": 80,
+    "evidence": "the suspension temperature was increased to 80 °C and kept constant for 16 h"
+   },
+   "time_min": {
+    "value": 960,
+    "evidence": "kept constant for 16 h"
+   },
+   "pH": {
+    "value": 2.4,
+    "evidence": "initial pH of the solution was 2.4"
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 2,
+     "sd": null,
+     "evidence": "AuNPs of average size of ~3, 4, 5, and 7 nm supported on TiO2"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper discusses the synthesis of 1 nm AuNPs on silica and AuNPs of 3-7 nm on TiO2. The 1 nm AuNPs are monodispersed and supported on silica, while the larger AuNPs are supported on TiO2. The synthesis of Au(en)2Cl3 is described in detail, and the deposition-precipitation method is used for Au/TiO2. The paper also references other methods for 1 nm AuNPs but does not describe them in detail.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

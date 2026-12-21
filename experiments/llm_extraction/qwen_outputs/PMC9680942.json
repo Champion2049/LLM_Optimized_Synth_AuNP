@@ -1,0 +1,94 @@
+{
+ "doi": "10.1039/d2na00561a",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Brust-Schiffrin",
+   "route_reason": "synthesis in organic phase with NaBH4 and 1-dodecanethiol",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3 H2O",
+     "volume_mL": 3.75,
+     "concentration_mM": 30.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3.75 ml freshly prepared 0.03 M HAuCl4·3 H2O aqueous solution"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 3.125,
+     "concentration_mM": 400.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3125 μL of freshly prepared 0.4 M NaBH4 aqueous solution was added"
+    },
+    {
+     "role": "stabilizer",
+     "name": "1-dodecanethiol",
+     "volume_mL": 0.081,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "81 μL 1-dodecanethiol (1-DDT)"
+    },
+    {
+     "role": "solvent",
+     "name": "toluene",
+     "volume_mL": 6.75,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a solution of 184.5 mg tetraoctylammonium bromid (TOAB) in 6.75 ml toluene was prepared"
+    },
+    {
+     "role": "other",
+     "name": "tetraoctylammonium bromid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 184.5,
+     "evidence": "184.5 mg tetraoctylammonium bromid (TOAB) in 6.75 ml toluene was prepared"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 1.9,
+     "sd": 0.4,
+     "evidence": "An average size of 1.9 nm (±0.4 nm) with a size distribution in the range of 0.6–7.5 nm was found."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis is based on the Brust-Schiffrin method. The AuNP were supported onto carbon materials, but this is considered a post-synthesis modification and not a separate synthesis. The particle size is reported as 1.9 nm with a standard deviation of 0.4 nm based on TEM measurements.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

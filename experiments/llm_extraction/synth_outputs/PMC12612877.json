@@ -1,0 +1,40 @@
+{
+  "doi": "10.1021/acsomega.5c07312",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich", "route_reason": "boiling HAuCl4 reduced with sodium citrate (seed particles)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 0.3, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "30 mL of Milli-Q water and 300 μL of 1% (w/v) gold­(III) chloride trihydrate (HAuCl4·3H2O) aqueous solution were added to a 250 mL Erlenmeyer flask"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 0.9, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "900 μL of 1% (w/v) sodium citrate was added"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "brought to a boil while stirring at a vortex"},
+      "time_min": null, "pH": null,
+      "product": {"shape": null,
+        "tem_diameter_nm": {"value": 12, "sd": null, "evidence": "indicating the formation of 12 nm Cit-AuNP seed particles"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Seed-Mediated (spheres)", "route_reason": "hydroquinone-mediated seeded growth of citrate seeds (Perrault and Chan)",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O (centrifuged 1% w/v)", "volume_mL": 0.1, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "100 μL of the centrifuged gold chloride solution was added to 9.5 mL of Milli-Q water in a 15 mL centrifuge tube"},
+        {"role": "seed", "name": "12 nm Cit-AuNP seeds (S1)", "volume_mL": 0.035, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "A 35 μL volume aliquot of the particle seeds was then added."},
+        {"role": "stabilizer", "name": "sodium citrate", "volume_mL": 0.022, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "22 μL of a 1 wt % sodium citrate solution and 100 μL of 0.03 M hydroquinone"},
+        {"role": "reducer", "name": "hydroquinone", "volume_mL": 0.1, "concentration_mM": 30, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "22 μL of a 1 wt % sodium citrate solution and 100 μL of 0.03 M hydroquinone"}
+      ],
+      "temperature_C": null,
+      "time_min": null, "pH": null,
+      "product": {"shape": "sphere",
+        "tem_diameter_nm": {"value": 84, "sd": 10, "evidence": "isotropic with an average core diameter of approximately 84 ± 10 nm"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 88, "sd": 6, "evidence": "the D h of the Cit-AuNPs was determined to be 88 ± 6 nm"},
+        "zeta_mV": null,
+        "spr_nm": {"value": 554, "evidence": "maximum surface plasmon resonance absorption (SPR) at a wavelength of 554 nm"}},
+      "post_synthesis_modification": "polyelectrolyte wrapping (PAH, PAA, PDADMAC) and lignin binding"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Core diameter 84 +- 10 nm is by SEM (UV-vis gives 86 +- 3 nm). Reaction at room temperature (not numeric); stirring stopped 30 min after color change (not a total time). 'Gold nanospheres' named in the methods."
+}

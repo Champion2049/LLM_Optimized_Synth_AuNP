@@ -1,0 +1,35 @@
+{
+  "doi": "10.3390/polym17030423",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "in situ NaBH4 reduction of HAuCl4 inside PEI dendrimer-like polymer template",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.626, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.0456, "mass_mg": null,
+         "evidence": "100 molar equivalents of chloroauric acid (HAuCl4) solution (0.626 mL, 30 mg/mL, 45.60 μmol) were slowly added"},
+        {"role": "stabilizer", "name": "PEI.NH2-FI-(PEG-FA)-PA", "volume_mL": 15, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.000456, "mass_mg": 28.5,
+         "evidence": "PEI.NH2-FI-(PEG-FA)-PA aqueous solution (28.50 mg, 0.456 μmol, 15 mL)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.1368, "mass_mg": 5.18,
+         "evidence": "sodium borohydride (NaBH4) aqueous solution (5.18 mg, 136.80 μmol, 1 mL) was rapidly added"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 2.87, "sd": 0.52, "evidence": "FA-Au/Cu(II) PENPs exhibit a spherical morphology with a uniform distribution of particle sizes (2.87 ± 0.52 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 222.2, "evidence": "the hydrodynamic size of FA-Au/Cu(II) PENPs as measured by dynamic light scattering (DLS) is 222.2 ± 21.7 nm"},
+        "zeta_mV": {"value": 2.5, "evidence": "the zeta potential of FA-Au/Cu(II) PENPs (2.5 ± 2.0 mV)"},
+        "spr_nm": {"value": 502, "evidence": "The prominent surface plasmon resonance (SPR) peak of Au NPs, located at 502 nm"}
+      },
+      "post_synthesis_modification": "acetylation and Cu(II) complexation (60 molar equivalents) of the PEI template; sizes reported for the final FA-Au/Cu(II) PENPs"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Stages: HAuCl4 added and stirred 0.5 h, then NaBH4 added and stirred 2 h; time_min left null. Temperature not stated. Sizes belong to the final Cu(II)-complexed nanocomposite (TEM size is of the Au cores). Au:PEI 100:1 molar. Cu(II) complexation is not a drug loading in the paper's definition."
+}

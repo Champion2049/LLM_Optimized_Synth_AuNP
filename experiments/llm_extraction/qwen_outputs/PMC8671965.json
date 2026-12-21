@@ -1,0 +1,283 @@
+{
+ "doi": "10.7150/ntno.63634",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 0.5,
+     "evidence": "5 mL of HAuCl4 (0.5 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 200,
+     "evidence": "5 mL of CTAB (0.2 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "evidence": "600 µL of NaBH4 (10 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "incubated in a water bath at 30 °C"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "incubated in a water bath at 30 °C for 1 h"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 12.4,
+     "sd": 1.4,
+     "evidence": "12.4 ± 1.4 nm (width)"
+    },
+    "rod_length_nm": {
+     "value": 93.6,
+     "sd": 7.4,
+     "evidence": "93.6 ± 7.4 nm (length)"
+    },
+    "zeta_mV": {
+     "value": 45.5,
+     "sd": 2.1,
+     "evidence": "positive surface charge (45.5 ± 2.1 mV for LGNRs)"
+    }
+   },
+   "post_synthesis_modification": "PDA coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seedless",
+   "route_reason": "seedless method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 4,
+     "concentration_mM": 0.5,
+     "evidence": "4 mL of HAuCl4 (0.5 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 200,
+     "evidence": "5 mL of CTAB (0.2 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "hydroquinone",
+     "volume_mL": 0.53,
+     "concentration_mM": 10,
+     "evidence": "530 µL of hydroquinone (0.1 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.02,
+     "concentration_mM": 10,
+     "evidence": "20 µL of fresh NaBH4 (10 mM) solution"
+    },
+    {
+     "role": "other",
+     "name": "AgNO3",
+     "volume_mL": 0.03,
+     "concentration_mM": 100,
+     "evidence": "30 µL of AgNO3 (0.1 M)"
+    },
+    {
+     "role": "other",
+     "name": "HCl",
+     "volume_mL": 0.02,
+     "concentration_mM": 1000,
+     "evidence": "20 µL of HCl (1.0 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "incubated in water bath at 30 °C"
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "incubated in water bath at 30 °C for 12 h"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 7.2,
+     "sd": 1.2,
+     "evidence": "7.2 ± 1.2 nm (width)"
+    },
+    "rod_length_nm": {
+     "value": 51.1,
+     "sd": 4.2,
+     "evidence": "51.1 ± 4.2 nm (length)"
+    },
+    "zeta_mV": {
+     "value": 37.0,
+     "sd": 0.6,
+     "evidence": "positive surface charge (37.0 ± 0.6 mV for SGNRs)"
+    }
+   },
+   "post_synthesis_modification": "PDA coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "PDA coating via dopamine auto-oxidation",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "dopamine",
+     "volume_mL": 0.2,
+     "concentration_pct_wv": 0.4,
+     "evidence": "200 µL of dopamine solution (4 mg/mL)"
+    },
+    {
+     "role": "solvent",
+     "name": "bicine buffer",
+     "volume_mL": 2,
+     "concentration_mM": 10,
+     "evidence": "2 mL of bicine buffer (10 mM, pH 8.5)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "stirred at 1300 rpm for 12 h"
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "stirred at 1300 rpm for 12 h"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 25,
+     "evidence": "monodispersed LGNR@PDA and SGNR@PDA nanohybrids with same 25 nm PDA coating thickness"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "PDA coating via dopamine auto-oxidation",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "dopamine",
+     "volume_mL": 0.2,
+     "concentration_pct_wv": 0.4,
+     "evidence": "200 uL of dopamine solution (4 mg/mL)"
+    },
+    {
+     "role": "solvent",
+     "name": "bicine buffer",
+     "volume_mL": 2,
+     "concentration_mM": 10,
+     "evidence": "2 mL of bicine buffer (10 mM, pH 8.5)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "stirred at 1300 rpm for 12 h"
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "stirred at 1300 rpm for 12 h"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 25,
+     "evidence": "monodispersed LGNR@PDA and SGNR@PDA nanohybrids with same 25 nm PDA coating thickness"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S5",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "ligand exchange with HS-mPEG",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "HS-mPEG",
+     "volume_mL": 4,
+     "concentration_mM": 1,
+     "evidence": "4 mL of HS-mPEG (5 mg/mL, 1mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "stirred at 900 rpm for 12 h"
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "stirred at 900 rpm for 12 h"
+   },
+   "product": {
+    "zeta_mV": {
+     "value": 8.3,
+     "sd": 2.6,
+     "evidence": "zeta potential of LGNRs and SGNRs decreased to 8.3 ± 2.6 mV and 4.6 ± 0.6 mV, respectively"
+    }
+   }
+  },
+  {
+   "id": "S6",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "ligand exchange with HS-mPEG",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "HS-mPEG",
+     "volume_mL": 4,
+     "concentration_mM": 1,
+     "evidence": "4 mL of HS-mPEG (5 mg/mL, 1mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "stirred at 900 rpm for 12 h"
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "stirred at 900 rpm for 12 h"
+   },
+   "product": {
+    "zeta_mV": {
+     "value": 4.6,
+     "sd": 0.6,
+     "evidence": "zeta potential of LGNRs and SGNRs decreased to 8.3 ± 2.6 mV and 4.6 ± 0.6 mV, respectively"
+    }
+   }
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Multiple syntheses for GNRs and PDA-coated GNRs. PDA coating and PEGylation are post-synthesis modifications. Sizes and zeta potentials are reported with standard deviations. The PDA coating thickness is reported as 25 nm for both LGNR@PDA and SGNR@PDA.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

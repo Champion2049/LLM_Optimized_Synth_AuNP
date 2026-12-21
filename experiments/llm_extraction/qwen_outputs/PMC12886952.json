@@ -1,0 +1,128 @@
+{
+ "doi": "10.1038/s41598-026-35010-w",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "reduction of HAuCl4 with trisodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4.3H2O",
+     "volume_mL": 45,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mM of 45 mL HAuCl4.3H2O"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 5,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "38.8 mM of 5 mL freshly prepared trisodium citrate (TSC)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "method elucidated by Enustun and Turkevich"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "method elucidated by Enustun and Turkevich"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 14,
+     "sd": null,
+     "evidence": "TEM imaging (14 nm and 26 nm, respectively)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 33.07,
+     "evidence": "hydrodynamic diameter: 33.07 nm for AuNPs"
+    },
+    "zeta_mV": {
+     "value": -29.1,
+     "evidence": "zeta potential (− 29.1 mV to − 15.2 mV)"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "SPR band at ~ 520 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "BSA coating of AuNPs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "BSA",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.0,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mg/mL BSA"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": null
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "incubated with the AuNPs. Unbound and free BSA was removed by centrifugation (10,000 revolutions per minute for 15 min)"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 26,
+     "sd": null,
+     "evidence": "TEM imaging (14 nm and 26 nm, respectively)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 47.68,
+     "evidence": "hydrodynamic diameter: 47.68 nm for BSA-coated"
+    },
+    "zeta_mV": {
+     "value": -15.2,
+     "evidence": "zeta potential (− 29.1 mV to − 15.2 mV)"
+    },
+    "spr_nm": {
+     "value": 525,
+     "evidence": "SPR band at ~ 520 nm red shifting to ~ 525–530 nm for BSA-coated particles"
+    }
+   },
+   "post_synthesis_modification": "BSA coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper does not report drug loading. The nanoparticle synthesis is described for use as a facilitator in PCR, not for drug delivery.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,145 @@
+{
+ "doi": "10.1364/boe.5.002686",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of gold salt with sodium borohydride in presence of trisodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "Gold(III) chloride trihydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "reduction of gold salt (Gold(III) chloride trihydrate (Sigma, Germany) through sodium borohydride (Sigma) in the presence of trisodium citrate (Carl Roth, Germany) as described elsewhere [22]."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "reduction of gold salt (Gold(III) chloride trihydrate (Sigma, Germany) through sodium borohydride (Sigma) in the presence of trisodium citrate (Carl Roth, Germany) as described elsewhere [22]."
+    },
+    {
+     "role": "stabilizer",
+     "name": "trisodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "reduction of gold salt (Gold(III) chloride trihydrate (Sigma, Germany) through sodium borohydride (Sigma) in the presence of trisodium citrate (Carl Roth, Germany) as described elsewhere [22]."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "reduction of gold salt (Gold(III) chloride trihydrate (Sigma, Germany) through sodium borohydride (Sigma) in the presence of trisodium citrate (Carl Roth, Germany) as described elsewhere [22]."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "reduction of gold salt (Gold(III) chloride trihydrate (Sigma, Germany) through sodium borohydride (Sigma) in the presence of trisodium citrate (Carl Roth, Germany) as described elsewhere [22]."
+   },
+   "pH": {
+    "value": null,
+    "evidence": "reduction of gold salt (Gold(III) chloride trihydrate (Sigma, Germany) through sodium borohydride (Sigma) in the presence of trisodium citrate (Carl Roth, Germany) as described elsewhere [22]."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 4,
+     "sd": null,
+     "evidence": "Gold nanoparticles of sizes 4 nm, 15 nm, and 30 nm were bound to the silica particles."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "bound to silica particles"
+  },
+  {
+   "id": "S2",
+   "source": "commercial",
+   "route": null,
+   "route_reason": null,
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "spherical unconjugated gold nanoparticles",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Spherical unconjugated gold nanoparticles of 15 nm and 30 nm diameter (PGO15 and PGO30, Kisker Biotech, Germany) were used as delivered with a stock concentration of about 0.06 mg/ml."
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": null,
+     "evidence": "Spherical unconjugated gold nanoparticles of 15 nm and 30 nm diameter (PGO15 and PGO30, Kisker Biotech, Germany) were used as delivered with a stock concentration of about 0.06 mg/ml."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "bound to silica particles"
+  },
+  {
+   "id": "S3",
+   "source": "commercial",
+   "route": null,
+   "route_reason": null,
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "spherical unconjugated gold nanoparticles",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Spherical unconjugated gold nanoparticles of 15 nm and 30 nm diameter (PGO15 and PGO30, Kisker Biotech, Germany) were used as delivered with a stock concentration of about 0.06 mg/ml."
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 30,
+     "sd": null,
+     "evidence": "Spherical unconjugated gold nanoparticles of 15 nm and 30 nm diameter (PGO15 and PGO30, Kisker Biotech, Germany) were used as delivered with a stock concentration of about 0.06 mg/ml."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "bound to silica particles"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The 4 nm gold nanoparticles were synthesized in-house using a Citrate-NaBH4 method. The 15 nm and 30 nm gold nanoparticles were commercial. The gold nanoparticles were bound to silica particles, but no drug was loaded onto the particles.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

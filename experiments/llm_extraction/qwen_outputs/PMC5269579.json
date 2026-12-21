@@ -1,0 +1,83 @@
+{
+ "doi": "10.1038/srep41213",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Hydrothermal reduction with gallic acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4.3H2O",
+     "volume_mL": null,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4.3H2O (0.5 mM) was added to the aqueous GO dispersion."
+    },
+    {
+     "role": "stabilizer",
+     "name": "Graphene Oxide (GO)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 12.5,
+     "evidence": "12.5 mg of as synthesized GO was dispersed in 25 mL of deionized water (DI water) under a magnetic stirring for 1 h at room temperature."
+    },
+    {
+     "role": "reducer",
+     "name": "C7H6O5",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 2,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "C7H6O5 (2 mg/mL) was added to the suspension under magnetic stirring for 30 min."
+    },
+    {
+     "role": "pH",
+     "name": "NH3.H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "NH3.H2O was added to the solution to adjust the pH value to upon 8."
+    }
+   ],
+   "temperature_C": {
+    "value": 60,
+    "evidence": "The solution was heated to 60 °C for 2 h, the color changes from light brown to dark golden brown, suggesting the formation of RGO and AuNPs with the aid of GA."
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "The solution was heated to 60 °C for 2 h, the color changes from light brown to dark golden brown, suggesting the formation of RGO and AuNPs with the aid of GA."
+   },
+   "pH": {
+    "value": 8,
+    "evidence": "NH3.H2O was added to the solution to adjust the pH value to upon 8."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 43,
+     "sd": 5,
+     "evidence": "crystalline tiny AuNPs (with an average diameter of 43 ± 5 nm) were uniformly distributed on the surface of RGO nanosheets."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves the use of gallic acid as a reducing agent and graphene oxide as a stabilizer. The temperature and time are explicitly stated. The shape of the AuNPs is described as spherical based on TEM analysis. The pH is adjusted to 8 using NH3.H2O.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

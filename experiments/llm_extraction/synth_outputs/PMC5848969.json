@@ -1,0 +1,24 @@
+{
+  "doi": "10.3390/ma11020272",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "trisodium citrate added to boiling HAuCl4 (Frens method)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4 (1 mL, 1%) was added into 100 mL of double-deionized water"},
+        {"role": "solvent", "name": "double-deionized water", "volume_mL": 100, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4 (1 mL, 1%) was added into 100 mL of double-deionized water"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "Then, 1% trisodium citrate solution was quickly added into this mixture"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "fluxed until boiling"},
+      "time_min": {"value": 15, "evidence": "added into this mixture with strong stirring for 15 min"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "BSPP ligand exchange (50 °C, 1 h) before DNA attachment"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "AuNPs of 16 or 40 nm are used, but the text does not say which recipe gives which size and the citrate volume is not given, so no size recorded. CdTe/SiO2 quantum dot syntheses are not gold and were ignored."
+}

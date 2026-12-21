@@ -1,0 +1,88 @@
+{
+ "doi": "10.3390/pharmaceutics15020458",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "synthesis performed using the Turkevich method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4*3H2O",
+     "volume_mL": 100,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL of HAuCl4*3H2O 1.0 mM was added."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 114.1,
+     "evidence": "An amount of 114.1 mg of sodium citrate was dissolved in 10 mL of water"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "A reflux system was used"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "a citrate solution (at 60 °C) was added under constant agitation (72 g) over 30 min."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12,
+     "sd": null,
+     "evidence": "HR-TEM images of the PEG-AuNPs-βCD@DB nanosystem show the spherical shape of the nanoparticles with an average diameter of 12 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 45,
+     "evidence": "an increase in hydrodynamic diameter from 45 to 65 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 525,
+     "evidence": "A bathochromic displacement at 525 nm of the plasmon of the AuNPs was observed"
+    }
+   },
+   "post_synthesis_modification": "citrate ligand exchanged for βCD@DB complex and PEG coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "Dacarbazine",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_capacity_pct",
+   "definition_given": "Loading capacity=Weight of DB in βCDWeight of βCD×100",
+   "value": 16,
+   "particle_size_nm": 12,
+   "surface_chemistry": "citrate-coated AuNPs, then citrate exchanged for βCD@DB and PEG",
+   "evidence": "Notably, βCD shows a loading capacity of 16% with a suitable association constant and an increase in its aqueous solubility."
+  },
+  {
+   "drug": "Dacarbazine",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_efficiency_pct",
+   "definition_given": "Loading efficiency=Weight of DB in βCD@DB loaded to the AuNPWeight of DB in βCD@DB added×100",
+   "value": null,
+   "particle_size_nm": 65,
+   "surface_chemistry": "PEG-AuNPs-βCD@DB",
+   "evidence": "After the PEG-AuNPs-βCD@DB purification process, the drug content of the extracted supernatant was analyzed to evaluate the loading efficiency of the AuNPs."
+  }
+ ],
+ "notes": "The synthesis of AuNPs was performed using the Turkevich method. The AuNPs were later functionalized with βCD@DB and PEG. The drug loading was calculated using the weights of βCD and drug. The PEG-AuNPs-βCD@DB system showed an increase in hydrodynamic diameter and PDI compared to AuNPs-citrate.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

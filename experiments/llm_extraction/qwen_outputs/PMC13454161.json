@@ -1,0 +1,72 @@
+{
+ "doi": "10.1038/s41598-026-47014-7",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "AuCl4H7O3",
+     "volume_mL": 10,
+     "concentration_mM": 0.01,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Aqueous 1mM Gold Chloride (AuCl4H7O3) was prepared using Milli Q water and stored at room temperature in an amber color reagent bottle. The diluted 0.01 mM gold chloride solution was used for the green synthesis of gold nanoparticles using bark extract."
+    },
+    {
+     "role": "reducer",
+     "name": "Swietenia mahagoni bark extract",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mL of diluted filtrate of Swietenia mahagoni bark extract was added 10 ml of aqueous solution of 0.01 mM gold chloride solution for reducing Au (III) ions to gold nanoparticles (AuNPs) In the present reaction, the bark extract filtrate acts as reducing and stabilizing agent for the reduction of 0.01 mM of HAuCl4"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "the samples were left at room temperature, until the color of solution changed from colorless to purple and subsequently dark purple shown in (Fig. 1.a–c)"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "the samples were left at room temperature, until the color of solution changed from colorless to purple and subsequently dark purple shown in (Fig. 1.a–c)"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 22.6,
+     "sd": 42.1,
+     "evidence": "The particle size and zeta potential of the biosynthesized Sm-AuNPs was measured using dynamic light scattering (DLS) method to determine the size distribution and electrical charge present on the surface of Sm-AuNPs. The results revealed that the size distribution of Sm-AuNPs was between 22.6 nm and 64.7 nm with an average mean size of 47.4 nm (Fig. 4a) with an Z average size of 41.2 nm with a poly disperse index (PI) of 0.310, indicating that Sm-AuNPs are poly dispersed in nature."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 41.2,
+     "evidence": "The results revealed that the size distribution of Sm-AuNPs was between 22.6 nm and 64.7 nm with an average mean size of 47.4 nm (Fig. 4a) with an Z average size of 41.2 nm with a poly disperse index (PI) of 0.310, indicating that Sm-AuNPs are poly dispersed in nature."
+    },
+    "zeta_mV": {
+     "value": -62.5,
+     "evidence": "The biosynthesized Sm-AuNPs reveals high negative zeta potential of -62.5 mV (Fig. 4b), it indicates the gold nanoparticles are well dispersed in colloidal solution."
+    },
+    "spr_nm": {
+     "value": 554,
+     "evidence": "The green synthesized Sm-AuNPs reveals SPR band at 554 nm shown in (Fig. 2)."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The TEM analysis indicates spherical shape with a size range of 7 nm ± 3 nm to 30 nm ± 5 nm. The DLS analysis shows a polydisperse size distribution with an average of 47.4 nm and a Z average of 41.2 nm. The SPR peak is at 554 nm. The zeta potential is -62.5 mV. The bark extract acts as both reducing and stabilizing agent.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

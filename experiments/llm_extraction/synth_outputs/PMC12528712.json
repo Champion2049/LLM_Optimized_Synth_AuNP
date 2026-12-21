@@ -1,0 +1,33 @@
+{
+  "doi": "10.1038/s41598-025-20068-9",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other", "route_reason": "ascorbic acid reduction of HAuCl4 with Ce(NO3)3/ammonia to give Au/CeO2 core-shell",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.6, "concentration_mM": 24, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "add HAuCl4 (0.024 M, 600 µL) and Ce(NO3)3 (0.1 M, 1400 µL) to ice-cold water (50 mL)"},
+        {"role": "other", "name": "Ce(NO3)3 (first addition)", "volume_mL": 1.4, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "add HAuCl4 (0.024 M, 600 µL) and Ce(NO3)3 (0.1 M, 1400 µL) to ice-cold water (50 mL)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Ascorbic acid was employed as the reducing agent to reduce chloroauric acid"},
+        {"role": "pH", "name": "ammonia solution (25-28%)", "volume_mL": 0.064, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "64 µL of 25–28% ammonia solution dissolved in 3 mL of H2O"},
+        {"role": "other", "name": "Ce(NO3)3 (second addition)", "volume_mL": 3, "concentration_mM": 46.7, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "then add the Ce(NO3)3 solution (0.0467 M, 3000 µL)"}
+      ],
+      "temperature_C": {"value": 10, "evidence": "After stirring for 15 min at 10 °C, centrifuge the mixture at 10,000 g for 60 min."},
+      "time_min": {"value": 15, "evidence": "After stirring for 15 min at 10 °C, centrifuge the mixture at 10,000 g for 60 min."},
+      "pH": null,
+      "product": {"shape": "shell",
+        "tem_diameter_nm": {"value": 20, "sd": null, "evidence": "Au/CeO2@As exhibited a core-shell nanostructure with a particle size of approximately 20 nm"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 40.81, "sd": 10.4, "evidence": "Au/CeO2 hydrodynamic size: 40.81 ± 10.4 nm, zeta potential: approximately 11.47 mV"},
+        "zeta_mV": {"value": 11.47, "evidence": "Au/CeO2 hydrodynamic size: 40.81 ± 10.4 nm, zeta potential: approximately 11.47 mV"},
+        "spr_nm": null},
+      "post_synthesis_modification": "loading of astragaloside IV (As-IV) at 1:10 ratio to give Au/CeO2@As"
+    }
+  ],
+  "drug_loading": [
+    {"drug": "astragaloside IV", "carrier_synthesis_id": "S1", "metric": "loading_content_pct",
+     "definition_given": "Drug Loading = (Mass of Encapsulated Drug)/(Total Mass of Nanoparticles) × 100%.",
+     "value": 63.5, "particle_size_nm": 20, "surface_chemistry": "Au/CeO2 core-shell incubated with As-IV (1:10) for 4 h",
+     "evidence": "HPLC analysis showed that the drug loading of As-IV was about 63.5%"}
+  ],
+  "notes": "The 20 nm TEM size is reported for the drug-loaded Au/CeO2@As particle (core-shell), attached to S1 as the carrier. Hydrodynamic size and zeta potential are for Au/CeO2 before loading. Recipe cites previous work but gives the quantities."
+}

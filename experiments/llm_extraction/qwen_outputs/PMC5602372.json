@@ -1,0 +1,61 @@
+{
+ "doi": "10.1039/c7sc01453h",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "reaction of HAuCl4 with PADS as both reducing reagent and protection ligand",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The N-AuNPs were synthesized via the reaction of HAuCl4 with PADS as both the reducing reagent and the protection ligand in a boiling aqueous solution."
+    },
+    {
+     "role": "reducer",
+     "name": "PADS",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The N-AuNPs were synthesized via the reaction of HAuCl4 with PADS as both the reducing reagent and the protection ligand in a boiling aqueous solution."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "The N-AuNPs were synthesized via the reaction of HAuCl4 with PADS as both the reducing reagent and the protection ligand in a boiling aqueous solution."
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 17,
+     "sd": null,
+     "evidence": "Transmission electron micrographs (TEMs) and zeta-potential analysis further demonstrated that the best dispersion of N-AuNPs was at a ratio of 5.0 : 1 (Fig."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 525,
+     "evidence": "Transmission electron micrographs (TEMs) and zeta-potential analysis further demonstrated that the best dispersion of N-AuNPs was at a ratio of 5.0 : 1 (Fig."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes a synthesis of N-AuNPs using HAuCl4 and PADS. The best dispersion was observed at a PADS:HAuCl4 ratio of 5.0:1, with a diameter of around 17 nm and a surface plasmon resonance at 525 nm. The paper also mentions the formation of Au-Hem and Au-Hem-pNet, but these are not gold nanoparticle syntheses in the traditional sense and are not included in the syntheses array.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

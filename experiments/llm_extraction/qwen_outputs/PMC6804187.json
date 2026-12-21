@@ -1,0 +1,82 @@
+{
+ "doi": "10.3390/molecules24193609",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate-stabilized gold NPs synthesized following the Turkevich method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.33,
+     "mass_mg": 97.1,
+     "evidence": "97.1 mg (0.33 mmol) trisodium citrate dihydrate were dissolved in 150 mL water"
+    },
+    {
+     "role": "stabilizer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.33,
+     "mass_mg": 97.1,
+     "evidence": "97.1 mg (0.33 mmol) trisodium citrate dihydrate were dissolved in 150 mL water"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "AuNPs-Citrate with an averaged diameter 18–20 nm and with Au concentration of 1 mg/mL were synthesized following the Turkevich method"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "AuNPs-Citrate with an averaged diameter 18–20 nm and with Au concentration of 1 mg/mL were synthesized following the Turkevich method"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "AuNPs-Citrate with an averaged diameter 18–20 nm and with Au concentration of 1 mg/mL were synthesized following the Turkevich method"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 19.2,
+     "sd": 1.4,
+     "evidence": "TEM analysis revealed the presence of spherical AuNPs with average particle size of 19.2 ± 1.4 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 24.4,
+     "evidence": "Dynamic light scattering analysis performed on AuNPs-Citrate and PEG-AuNPs@[4]− showed a mono-disperse distribution with average hydrodynamic diameter of 24.4 ± 0.5 nm"
+    },
+    "zeta_mV": {
+     "value": -18.0,
+     "evidence": "PEG-AuNPs@[4]− had a negative ξ-potential of −18.0 ± 0.7 mV at neutral pH"
+    },
+    "spr_nm": {
+     "value": 524,
+     "evidence": "the longitudinal surface plasmon resonance (SPR) band from 524 nm to 531 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "boron",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 0.09,
+   "particle_size_nm": 37.8,
+   "surface_chemistry": "PEG-thiol and COSAN",
+   "evidence": "The amount of COSAN in the final PEG-AuNPs@[4]−, determined by ICP-MS was estimated to be ca. 0.09 mg of boron/mg of gold"
+  }
+ ],
+ "notes": "The synthesis of the citrate-stabilized gold NPs was described as following the Turkevich method, but the exact procedure was not detailed in the provided text. The PEG-AuNPs@[4]− were prepared by mixing the citrate-stabilized gold NPs with a mixture of [4]− and 5 KDa PEG-thiol in aqueous media, but the exact amounts of [4]− and PEG-thiol were not provided.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,99 @@
+{
+ "doi": "10.1021/acsomega.1c06168",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 500,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 274,
+     "evidence": "274 mg of HAuCl4·3H2O was added to 500 mL of pure water (18.2 MΩ·cm, Barnstead Nanopure System, Thermo Fisher Scientific) in an Erlenmeyer flask."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": 561,
+     "evidence": "10 mL of freshly prepared 1% sodium citrate solution (561 mg in 50 mL of H2O) was added."
+    }
+   ],
+   "temperature_C": {
+    "boiling_or_reflux": true,
+    "evidence": "The stirring solution was brought to a vigorous boil."
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "The reaction conditions were maintained for an additional 60 min."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 19,
+     "evidence": "The synthesized particles were approximately 19 nm in diameter with a characteristic plasmon band at 521 nm, measured by SEM and UV–vis, respectively."
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 521,
+     "evidence": "The synthesized particles were approximately 19 nm in diameter with a characteristic plasmon band at 521 nm, measured by SEM and UV–vis, respectively."
+    }
+   },
+   "post_synthesis_modification": "NHC-functionalized"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "NHC ligand exchange on citrate-capped AuNPs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "NHC-Au complex",
+     "volume_mL": 0.005,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a 5 μL aliquot of NHC-Au complex stock (1 mM in dichloromethane) was added."
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 20,
+    "evidence": "Upon mixing for 20 min in ambient conditions, NHC-functionalized aqueous AuNPs were formed."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 19,
+     "evidence": "The UV–vis spectrum is relatively unchanged with a single, sharp peak at 522 nm, while DLS measurements indicate that the nanoparticle size is unaffected by functionalization, consistent with previously reported TEM and SEM images."
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 522,
+     "evidence": "The UV–vis spectrum is relatively unchanged with a single, sharp peak at 522 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper does not report drug loading data. The NHC-functionalized AuNPs are used for SERS and XPS analysis, not for drug delivery.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

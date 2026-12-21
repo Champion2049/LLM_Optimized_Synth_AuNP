@@ -1,0 +1,86 @@
+{
+ "doi": "10.3390/molecules25122849",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "photochemical UV light-based method with heparin as reducing and stabilizing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The precursor aqueous solutions of gold and silver were prepared in deionized water at 0.5 mM each."
+    },
+    {
+     "role": "reducer",
+     "name": "Heparin sodium salt",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 4,
+     "evidence": "A heparin sodium solution (4 mg/mL) was prepared in benzyl alcohol/deionized water mixed at a 1:106 ratio."
+    },
+    {
+     "role": "solvent",
+     "name": "Benzyl alcohol",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A heparin sodium solution (4 mg/mL) was prepared in benzyl alcohol/deionized water mixed at a 1:106 ratio."
+    },
+    {
+     "role": "solvent",
+     "name": "Deionized water",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A heparin sodium solution (4 mg/mL) was prepared in benzyl alcohol/deionized water mixed at a 1:106 ratio."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The method used for the synthesis of the nanoparticles was reported by us before [26], with modifications such as the use of fungicidal lamps of 254 nm wavelength as the irradiation source and magnetic stirring of the aqueous solutions during the procedure."
+   },
+   "time_min": {
+    "value": 420,
+    "evidence": "they were irradiated with the germicidal lamps under magnetic stirring for seven hours in separate experiments: one experiment to synthesize the gold nanoparticles and the other for the silver nanoparticles."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 4.5,
+     "sd": 3.0,
+     "evidence": "the predominant diameter of the gold nanoparticles was in the range of 1.5–7.5 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 530,
+     "evidence": "The UV–Vis spectra in Figure 1 show that the gold nanoparticles had their maximum plasmon peak at 530 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of silver nanoparticles is also described but not included as the focus is on gold nanoparticles. The size range for AuHep-NPs is given as 1.5–7.5 nm, so the mean is estimated as 4.5 nm with a standard deviation of 3.0 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

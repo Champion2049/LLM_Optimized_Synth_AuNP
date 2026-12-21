@@ -1,0 +1,95 @@
+{
+ "doi": "10.1371/journal.pone.0259608",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method with CTAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 0.5,
+     "evidence": "5 mL of 0.5 mM HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 1,
+     "evidence": "0.6 mL of freshly prepared NaBH4 diluted to 1 mL with deionized water"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 5,
+     "concentration_mM": 200,
+     "evidence": "5 mL of 0.2 M CTAB"
+    },
+    {
+     "role": "shape_director",
+     "name": "5-bromosalicylic acid",
+     "mass_mg": 1100,
+     "evidence": "1.1 g of 5-bromosalicylic acid"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 250,
+     "concentration_mM": 1,
+     "evidence": "250 mL of 1 mM HAuCl4 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 2,
+     "concentration_mM": 64,
+     "evidence": "2 mL of 0.064 M of ascorbic acid"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "mass_mg": 9000,
+     "evidence": "9.0 g of CTAB"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "The solution was cooled down to 30°C"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "The mixture was kept at 30°C for 15 min"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 15,
+     "evidence": "Gold nanorods with core diameter and length of ~15 and 60 nm, respectively"
+    },
+    "rod_length_nm": {
+     "value": 60,
+     "evidence": "Gold nanorods with core diameter and length of ~15 and 60 nm, respectively"
+    },
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 830,
+     "evidence": "Gold nanorods exhibit characteristic absorbance peaks in both the visible and near IR regions. The positions of those peaks are sensitive to the size and geometry of the particle, but also to its local environment refractive index. Thus, a 40 nm red shift of the longitudinal plasmon band was observed (from 830 nm to 870 nm)"
+    }
+   },
+   "post_synthesis_modification": "PEG2k and dodecylamine coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes a seed-mediated growth method for gold nanorods with CTAB as a stabilizer and 5-bromosalicylic acid as a shape director. The nanorods are later coated with PEG2k and dodecylamine. The final product is used for conjugation with anti-Aβ antibodies. The TEM diameter and rod length are reported as ~15 and ~60 nm, respectively. The longitudinal plasmon band is reported at 830 nm before transfer to chloroform and 870 nm after transfer. The hydrodynamic diameter and zeta potential are not explicitly reported for the final product.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

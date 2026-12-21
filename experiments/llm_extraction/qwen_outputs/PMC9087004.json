@@ -1,0 +1,93 @@
+{
+ "doi": "10.1039/c8ra04361b",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Brust-Schiffrin",
+   "route_reason": "uses sodium borohydride in organic phase with thiol capping",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid trihydrate",
+     "volume_mL": 6,
+     "concentration_mM": 30,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a 6 mL (30 mM) aqueous solution of chloroauric acid trihydrate"
+    },
+    {
+     "role": "solvent",
+     "name": "toluene",
+     "volume_mL": 16,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "16 mL (50 mM) tetraoctylammonium bromide in toluene"
+    },
+    {
+     "role": "surfactant",
+     "name": "tetraoctylammonium bromide",
+     "volume_mL": 16,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "16 mL (50 mM) tetraoctylammonium bromide"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "volume_mL": 5,
+     "concentration_mM": 0.4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "freshly prepared 5 mL (0.4 mM) sodium borohydride"
+    },
+    {
+     "role": "stabilizer",
+     "name": "1-dodecanethiol",
+     "volume_mL": 0.04,
+     "concentration_mM": 10.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "40 μL (10.5 mM) of 1-dodecanethiol"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "the solution was left to stir for 3 hours"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 2.2,
+     "sd": 0.5,
+     "evidence": "revealing their size of 2.2 ± 0.5 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis is based on the Brust method and uses thiol capping. The TEM size is reported as 2.2 ± 0.5 nm. The paper also references prior work but the synthesis is described in detail here.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

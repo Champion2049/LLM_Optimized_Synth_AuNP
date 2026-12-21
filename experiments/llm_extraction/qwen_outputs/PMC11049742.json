@@ -1,0 +1,93 @@
+{
+ "doi": "10.1021/acs.chemmater.4c00271",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth using CTAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 5,
+     "concentration_mM": 0.25,
+     "evidence": "HAuCl4 (5 mL, 0.25 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.3,
+     "concentration_mM": 10,
+     "evidence": "NaBH4 (0.3 mL, 10 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "concentration_mM": 100,
+     "evidence": "aqueous cetyltrimethylammonium bromide (CTAB) solution (100 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "under vigorous stirring for 2 min at room temperature"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "kept undisturbed at 27 °C for 30 min"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 1.5,
+     "evidence": "Au seeds (∼1.5 nm)"
+    }
+   }
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth using CTAB",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 50,
+     "evidence": "100 μL of HAuCl4 (50 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "concentration_mM": 100,
+     "evidence": "10 mL solution of 100 mM CTAB"
+    }
+   ],
+   "temperature_C": {
+    "value": 27,
+    "evidence": "kept undisturbed at 27 °C"
+   },
+   "time_min": {
+    "value": 5,
+    "evidence": "the system was stirred for 5 min"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 56,
+     "evidence": "length: 56 nm; width: 16 nm"
+    },
+    "spr_nm": {
+     "value": 800,
+     "evidence": "AuNRs having localized surface plasmon resonance (LSPR) in the NIR region (∼800 nm)"
+    }
+   }
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of AuNRs using the El-Sayed protocol and optimized conditions. The synthesis of Au seeds is described in detail, and the growth of AuNRs is based on the seed-mediated method. The paper reports multiple experimental conditions that yield AuNRs with similar spectroscopic properties. The TEM measurements indicate that the optimized AuNRs have a length of 48.9 ± 9.2 nm and width of 19.9 ± 4.4 nm, while the target AuNRs have a length of 56 nm and width of 16 nm. The El-Sayed synthesis yields AuNRs with a length of 57.0 ± 6.3 nm and width of 16.7 ± 2.7 nm. The paper also reports that the optimized synthesis can produce AuNRs with LSPR maxima near 800 nm at 36 °C, in contrast to 27 °C during the conventional El-Sayed protocol.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

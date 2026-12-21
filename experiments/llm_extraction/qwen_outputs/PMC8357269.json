@@ -1,0 +1,147 @@
+{
+ "doi": "10.1016/j.aca.2021.338939",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2.5,
+     "concentration_mM": 5.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an aqueous solution of 2.5 mL of 5 mM HAuCl4 was added to 50 mL of ultrapure water under vigorous stirring until boiling."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.0,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1% sodium citrate solution was rapidly added to the solution, which was then boiled for another 10 min under vigorous stirring"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "under vigorous stirring until boiling"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "boiled for another 10 min under vigorous stirring"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 16.0,
+     "sd": null,
+     "evidence": "the size of synthesised AuNPs was determined by DLS and TEM as 16 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 16.0,
+     "evidence": "the average size of AuNPs was 16 nm (range: 11.2–20.6 nm)"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The characteristic absorption peak was seen at 520 nm on the UV–Vis spectrum"
+    }
+   },
+   "post_synthesis_modification": "MUA coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "covalent conjugation with EDC-NHS",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "11-mercaptoundecanoic acid (MUA)",
+     "volume_mL": 0.1,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 μL of ethanolic solution containing MUA (10 mM) was added to 1 mL of citrate-capped solution with AuNPs"
+    },
+    {
+     "role": "crosslinker",
+     "name": "EDC",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the mAb was reacted with AuNPs through covalent bond formation via EDC–NHS cross-linking agents"
+    },
+    {
+     "role": "crosslinker",
+     "name": "NHS",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the mAb was reacted with AuNPs through covalent bond formation via EDC–NHS cross-linking agents"
+    },
+    {
+     "role": "antibody",
+     "name": "SARS-CoV-2 spike monoclonal antibody (mAb)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1.5,
+     "evidence": "1.5 μg of the SARS-CoV-2 spike antibody (mAb) to 1 mL of activated AuNPs (AuNPs–MUA)"
+    }
+   ],
+   "temperature_C": {
+    "value": 37,
+    "evidence": "incubation at 37 °C for 1 h"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "incubation at 37 °C for 1 h"
+   },
+   "pH": {
+    "value": 7.4,
+    "evidence": "prepared in phosphate buffer solution (pH = 7.4)"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 34.0,
+     "sd": null,
+     "evidence": "the hydrated particle size of the AuNPs–mAb increased from 34 nm to 264 nm after the addition of the SARS-CoV-2 spike antigen"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 34.0,
+     "evidence": "the hydrated particle size of the AuNPs–mAb increased from 34 nm to 264 nm after the addition of the SARS-CoV-2 spike antigen"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 526,
+     "evidence": "AuNPs–mAb exhibited a 3nm shift (526 nm) in the UV–Vis spectrum"
+    }
+   },
+   "post_synthesis_modification": "BSA blocking"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AuNPs–mAb conjugate was prepared by covalent conjugation using EDC–NHS cross-linking agents. The post-synthesis modification of AuNPs with MUA was confirmed by FTIR and UV-Vis. The conjugate was stable in solution with 0.1 M NaCl. The LSPR peak shifted from 520 nm to 526 nm after conjugation with mAb. The conjugate was further used for antigen detection with a visible color change and LSPR redshift.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

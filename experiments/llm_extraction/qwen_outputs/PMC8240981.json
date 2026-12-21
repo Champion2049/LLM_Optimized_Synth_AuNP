@@ -1,0 +1,115 @@
+{
+ "doi": "10.1080/10717544.2016.1247924",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "reduction of HAuCl4 with sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 25,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "25 mL of AuCl4 (0.001 M) to trisodium citrate (2.5 mL, 0.04 M)."
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 2.5,
+     "concentration_mM": 40.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "25 mL of AuCl4 (0.001 M) to trisodium citrate (2.5 mL, 0.04 M)."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "The solution was boiled firstly, and then, trisodium citrate (0.04 M) was added until first color changed."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "The solution was boiled firstly, and then, trisodium citrate (0.04 M) was added until first color changed."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 89.0,
+     "sd": null,
+     "evidence": "The result of the current work showed that GNPs and LGNPs possess spherical shape with small particle size (≤89 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 89.0,
+     "evidence": "The result of the current work showed that GNPs and LGNPs possess spherical shape with small particle size (≤89 nm)"
+    },
+    "zeta_mV": {
+     "value": -70.0,
+     "evidence": "Negative zeta potential was observed in value (≤70), indicating adequate dispersion stability of GNPs and LGNPs."
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "liposome-embedded"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "loading TMZ onto GNPs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "drug",
+     "name": "temozolomide (TMZ)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 6.0,
+     "evidence": "TMZ (6 mg) was dissolved in 1 ml of phosphate buffer solution (pH 7.4), then 500 μL of the formed solution was mixed with 500 μL of gold solution"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 60,
+    "evidence": "agitated by ultrasonication for one hour to obtain TGNPs"
+   },
+   "pH": {
+    "value": 7.4,
+    "evidence": "TMZ (6 mg) was dissolved in 1 ml of phosphate buffer solution (pH 7.4)"
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "liposome-embedded"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "temozolomide",
+   "carrier_synthesis_id": "S2",
+   "metric": "other",
+   "definition_given": null,
+   "value": 0.3,
+   "particle_size_nm": 89,
+   "surface_chemistry": null,
+   "evidence": "locally administered by microsprayer in concentration (0.3 mg/100 μL/puff)"
+  }
+ ],
+ "notes": "The paper describes a synthesis of GNPs and TMZ-loaded GNPs, with liposome-embedded versions. The particle size is reported as ≤89 nm, and zeta potential as ≤-70 mV. The drug loading is described as 0.3 mg/100 μL/puff, but no specific metric (e.g., loading efficiency) is defined.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

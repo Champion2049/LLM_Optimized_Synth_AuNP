@@ -1,0 +1,79 @@
+{
+ "doi": "10.3390/biom13081271",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "reduction of gold ions using fruit extract as both reducing and capping agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 100,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 mL boiling 1 mM solution of HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "fruit extract",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 mL fruit extract was brought to pH = 7.5 using a 0.1 M NaOH solution and then added dropwise over 100 mL boiling 1 mM solution of HAuCl4"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": null,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 mL fruit extract was brought to pH = 7.5 using a 0.1 M NaOH solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "100 mL boiling 1 mM solution of HAuCl4"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "The resulting mixture was stirred (without heating) for 30 min"
+   },
+   "pH": {
+    "value": 7.5,
+    "evidence": "20 mL fruit extract was brought to pH = 7.5 using a 0.1 M NaOH solution"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 19,
+     "evidence": "Transmission electron microscopy (TEM) was used to investigate the shape and morphological characteristics of NPCS resulting from the reduction of gold ions with bioactive compounds from the CS fruit extract. The TEM image (Figure 1b) illustrates the production of spherical gold nanoparticles, uncluttered, with an average diameter of 19 nm."
+    },
+    "hydrodynamic_nm": {
+     "value": 283.1,
+     "evidence": "The hydrodynamic diameter of NPCS was 283.1 nm (Figure 2a)"
+    },
+    "zeta_mV": {
+     "value": -13.1,
+     "evidence": "their zeta potential was −13.1 mV (Figure 2b)"
+    },
+    "spr_nm": {
+     "value": 542,
+     "evidence": "in the spectrum of the colloidal gold solution, a peak at λmax = 542 nm can be observed, which is the characteristic value of the metallic gold surface plasmonic resonance"
+    }
+   },
+   "post_synthesis_modification": "polyphenol coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The fruit extract is used as both a reducing and capping agent. The TPC values for the fruit extracts are reported but not included in the synthesis reagents as they are not specific to the synthesis.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

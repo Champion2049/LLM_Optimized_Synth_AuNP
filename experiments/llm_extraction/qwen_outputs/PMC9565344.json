@@ -1,0 +1,202 @@
+{
+ "doi": "10.3390/nano12193410",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "AuNR synthesis using CTAB, HAuCl4, AgNO3, and ascorbic acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.1,
+     "mass_mg": 3644.5,
+     "evidence": "CTAB (3.6445 g, 0.1 M)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.01,
+     "mass_mg": 19.6865,
+     "evidence": "HAuCl4 (19.6865 mg, 0.01 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.1,
+     "mass_mg": 176,
+     "evidence": "ascorbic acid (176 mg, 0.1 M)"
+    },
+    {
+     "role": "other",
+     "name": "AgNO3",
+     "volume_mL": null,
+     "concentration_mM": 16.9,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.01,
+     "mass_mg": 1.69,
+     "evidence": "AgNO3 (1.69 mg)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": null
+   },
+   "time_min": {
+    "value": 3,
+    "evidence": "stirred at 1100 rpm for 3 min"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 80,
+     "sd": null,
+     "evidence": "the average size of AuNR@CTAB (about 80–90 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 800,
+     "evidence": "the longitudinal SPR peaks of AuNR@CTAB (800 nm)"
+    },
+    "spr_nm": {
+     "value": 800,
+     "evidence": "the longitudinal SPR peaks of AuNR@CTAB (800 nm)"
+    }
+   },
+   "post_synthesis_modification": "silica coating via TEOS and APTES, then BCN conjugation"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "AuNR synthesis using CTAB, HAuCl4, AgNO3, and ascorbic acid",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": 80,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.8 mM CTAB solution"
+    },
+    {
+     "role": "other",
+     "name": "TEOS",
+     "volume_mL": null,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": 20,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 M TEOS (20% v/v in MeOH)"
+    },
+    {
+     "role": "other",
+     "name": "NaOH",
+     "volume_mL": null,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.1 M NaOH"
+    },
+    {
+     "role": "other",
+     "name": "APTMS",
+     "volume_mL": 0.04,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "APTMS (0.04 mL)"
+    },
+    {
+     "role": "other",
+     "name": "BCN-NHS ester",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "BCN-NHS ester"
+    },
+    {
+     "role": "other",
+     "name": "Cy5.5-NHS ester",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Cy5.5-NHS ester"
+    }
+   ],
+   "temperature_C": {
+    "value": 4,
+    "evidence": "incubated at 4 °C for 24 h"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "stirred for 24 h at 4 °C"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 130,
+     "sd": null,
+     "evidence": "AuNR@SiO2, AuNR@NH2, and AuNR@BCN have a similar average size of approximately 130–140 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 820,
+     "evidence": "the longitudinal SPR peaks of AuNR@SiO2, AuNR@NH2, and AuNR@BCN moved to 820 nm"
+    }
+   },
+   "post_synthesis_modification": "BCN conjugation via copper-free click chemistry"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "AuNR@BCN",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_efficiency_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 130,
+   "surface_chemistry": "BCN groups for copper-free click chemistry",
+   "evidence": "the amount of AuNRs incorporated into the cells was significantly higher in MSCs treated with Ac4ManNAz compared to naive MSCs"
+  }
+ ],
+ "notes": "The AuNR@BCN synthesis involves multiple steps including silica coating, APTES functionalization, and BCN conjugation. The drug loading refers to the incorporation of AuNR@BCN into MSCs via copper-free click chemistry. The TEM diameter of AuNR@CTAB is reported as 80–90 nm, and after modification, the average size is 130–140 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

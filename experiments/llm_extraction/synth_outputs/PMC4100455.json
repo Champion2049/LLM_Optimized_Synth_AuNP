@@ -1,0 +1,23 @@
+{"doi":"10.1155/2014/908175","syntheses":[
+{"id":"S1","source":"described","route":"Turkevich","route_reason":"citrate reduction of boiling HAuCl4 (spherical GNPs)","uses_seed_from":null,"reagents":[
+{"role":"reducer","name":"sodium citrate","volume_mL":5,"concentration_mM":38.8,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"Sodium citrate solution (5 mL of 38.8 mM)"},
+{"role":"gold","name":"HAuCl4·3H2O","volume_mL":45,"concentration_mM":1.1,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"HAuCl4·3H2O (45 mL of 1.1 mM)"}],
+"temperature_C":{"value":null,"boiling_or_reflux":true,"evidence":"added to a boiling water solution of HAuCl4·3H2O"},"time_min":{"value":20,"evidence":"After 20 min of stirring, the mixture was cooled down to room temperature"},"pH":null,
+"product":{"shape":"sphere","tem_diameter_nm":{"value":15,"sd":1,"evidence":"the size measured by TEM was 15 ± 1 nm"},"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":{"value":17.3,"evidence":"hydrodynamic diameter of 17.30 ± 2.10 nm"},"zeta_mV":{"value":-30.23,"evidence":"The zeta potential was −30.23 ± 2.27 mV"},"spr_nm":{"value":520,"evidence":"the maximum absorption spectrum was 520 nm"}},
+"post_synthesis_modification":"Coated with BSA or PEI"},
+{"id":"S2","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB/HAuCl4 seed reduced with ice-cold NaBH4","uses_seed_from":null,"reagents":[
+{"role":"surfactant","name":"CTAB","volume_mL":5,"concentration_mM":200,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"aqueous CTAB solution (5 mL, 0.20 M)"},
+{"role":"gold","name":"HAuCl4·3H2O","volume_mL":5,"concentration_mM":0.25,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"5.0 mL of 0.25 mM HAuCl4·3H2O"},
+{"role":"reducer","name":"NaBH4","volume_mL":0.6,"concentration_mM":10,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"Ice-cold 0.010 M NaBH4 (0.60 mL)"}],
+"temperature_C":{"value":25,"evidence":"the mixture was left for 30 min at 25°C"},"time_min":null,"pH":null,
+"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},"post_synthesis_modification":null},
+{"id":"S3","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"seeded CTAB/AgNO3/ascorbic acid growth of rods","uses_seed_from":"S2","reagents":[
+{"role":"gold","name":"HAuCl4·3H2O","volume_mL":0.5,"concentration_mM":0.1,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"HAuCl4·3H2O (0.5 mL, 0.10 mM)"},
+{"role":"surfactant","name":"CTAB","volume_mL":10,"concentration_mM":100,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"CTAB (10 mL, 0.10 M)"},
+{"role":"shape_director","name":"AgNO3","volume_mL":0.2,"concentration_mM":0.6,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"AgNO3 (0.20 mL of 0.60 mM)"},
+{"role":"reducer","name":"ascorbic acid","volume_mL":100,"concentration_mM":80,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"ascorbic acid (100 mL of 0.08 M)"},
+{"role":"seed","name":"seed solution","volume_mL":12,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"the seed solution (12 mL) and the growth solution (10 mL) at 40°C"}],
+"temperature_C":{"value":40,"evidence":"the seed solution (12 mL) and the growth solution (10 mL) at 40°C"},"time_min":{"value":180,"evidence":"After 3 h, the resulting mixture was concentrated"},"pH":null,
+"product":{"shape":"rod","tem_diameter_nm":null,"rod_length_nm":{"value":53.26,"sd":4.88,"evidence":"sizes of 53.26 ± 4.88 × 20.92 ± 2.77 nm (TEM data)"},"rod_width_nm":{"value":20.92,"sd":2.77,"evidence":"sizes of 53.26 ± 4.88 × 20.92 ± 2.77 nm (TEM data)"},"hydrodynamic_nm":null,"zeta_mV":{"value":43.9,"evidence":"a zeta potential of 43.9 ± 0.98 mV"},"spr_nm":{"value":760,"evidence":"the maximum in the absorption spectrum at 760 nm"}},
+"post_synthesis_modification":"Coated with BSA or PEI"}],
+"drug_loading":[],"notes":"Ascorbic acid volume stated as 100 mL (as written; likely 100 uL but not altered)."}

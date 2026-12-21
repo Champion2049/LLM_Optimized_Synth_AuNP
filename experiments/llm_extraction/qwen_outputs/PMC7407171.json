@@ -1,0 +1,66 @@
+{
+ "doi": "10.3390/nano10071317",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 40,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A 40 mL aqueous solution of 0.01% HAuCl4 was stirred mechanically in an oil bath at 130 °C."
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 400,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "400 mL of 1% trisodium citrate solution was added, and the solution was stirred vigorously for the set time."
+    }
+   ],
+   "temperature_C": {
+    "value": 130,
+    "evidence": "stirred mechanically in an oil bath at 130 °C."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "The size of AuNPs was controlled through the incubation time."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": null,
+     "evidence": "A scanning electron microscopy (SEM) image of uniform AuNPs with a diameter of ~20 nm is shown in Figure 2a."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "A strong absorption peak at 520 nm is observed from the solution of AuNPs measured by ultraviolet-visible (UV-Vis) absorption spectrum (Figure S1)."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of AuNPs using citrate reduction. The AuNPs were used to decorate SiNRs via a 'grafting onto' strategy. The AuNPs were synthesized with a diameter of ~20 nm and showed a surface plasmon resonance peak at 520 nm. The paper does not report any drug loading or encapsulation metrics.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

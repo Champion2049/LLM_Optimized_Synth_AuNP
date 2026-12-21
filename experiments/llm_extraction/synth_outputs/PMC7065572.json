@@ -1,0 +1,104 @@
+{
+  "doi": "10.3389/fbioe.2020.00132",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "NaBH4 reduction of HAuCl4 in presence of thiolated polyamidoamine AGMA1-SH, then Trastuzumab decoration (2.5Au@PT)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "gold solution concentration (20 ppm for 2.5Au@PT, 200 ppm for 3.5Au@PT, and 400 ppm for 5Au@PT)"},
+        {"role": "stabilizer", "name": "AGMA1-SH", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "proper aliquots of AGMA1-SH aqueous solution (10 mg/mL) were added under stirring"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Established amounts of freshly prepared NaBH4 aqueous solution (10 mg/mL) were rapidly added under vigorous stirring"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 2.5, "evidence": "where the number indicates the average diameter of gold core (2.5, 3.5, and 5.0 nm, respectively)"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "Trastuzumab decoration (AGMA1-SH-coated, then Trastuzumab added dropwise), dialysis"
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "NaBH4 reduction of HAuCl4 in presence of AGMA1-SH, then Trastuzumab (3.5Au@PT)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "gold solution concentration (20 ppm for 2.5Au@PT, 200 ppm for 3.5Au@PT, and 400 ppm for 5Au@PT)"},
+        {"role": "stabilizer", "name": "AGMA1-SH", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "proper aliquots of AGMA1-SH aqueous solution (10 mg/mL) were added under stirring"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Established amounts of freshly prepared NaBH4 aqueous solution (10 mg/mL) were rapidly added under vigorous stirring"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 3.5, "evidence": "where the number indicates the average diameter of gold core (2.5, 3.5, and 5.0 nm, respectively)"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "Trastuzumab decoration, dialysis"
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "NaBH4 added before polymer to grow 5 nm cores (5Au@PT)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "gold solution concentration (20 ppm for 2.5Au@PT, 200 ppm for 3.5Au@PT, and 400 ppm for 5Au@PT)"},
+        {"role": "stabilizer", "name": "AGMA1-SH", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "proper aliquots of AGMA1-SH aqueous solution (10 mg/mL) were added under stirring"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Only in the case of the 5Au@PT sample, sodium borohydride was added prior to the polymer in order to allow gold nanoparticles to grow up to 5.0 nm."}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {"value": 5, "evidence": "where the number indicates the average diameter of gold core (2.5, 3.5, and 5.0 nm, respectively)"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "Trastuzumab decoration, dialysis"
+    }
+  ],
+  "drug_loading": [
+    {"drug": "Trastuzumab", "carrier_synthesis_id": "S1", "metric": "other",
+     "definition_given": null, "value": 0.65, "particle_size_nm": 2.5,
+     "surface_chemistry": "AGMA1-SH polymer, Trastuzumab decoration",
+     "evidence": "T/AuNP = 0.65 for ‘2.5Au’ samples, 1.79 for ‘3.5Au’ samples and 5.21 for ‘5Au’ samples"},
+    {"drug": "Trastuzumab", "carrier_synthesis_id": "S2", "metric": "other",
+     "definition_given": null, "value": 1.79, "particle_size_nm": 3.5,
+     "surface_chemistry": "AGMA1-SH polymer, Trastuzumab decoration",
+     "evidence": "T/AuNP = 0.65 for ‘2.5Au’ samples, 1.79 for ‘3.5Au’ samples and 5.21 for ‘5Au’ samples"},
+    {"drug": "Trastuzumab", "carrier_synthesis_id": "S3", "metric": "other",
+     "definition_given": null, "value": 5.21, "particle_size_nm": 5,
+     "surface_chemistry": "AGMA1-SH polymer, Trastuzumab decoration",
+     "evidence": "T/AuNP = 0.65 for ‘2.5Au’ samples, 1.79 for ‘3.5Au’ samples and 5.21 for ‘5Au’ samples"}
+  ],
+  "notes": "Exact reagent volumes are in Supplementary Table S1 (not in the excerpt). Gold concentrations are in ppm (20, 200, 400), not mM, so not entered. Core sizes (2.5, 3.5, 5.0 nm) are given as average gold-core diameters; TEM is said to show uniform spherical particles but the sizes are not explicitly attributed to TEM. Drug-loading values are theoretical Trastuzumab molecules per AuNP from a geometric model, not measured loading. Au@P and Au@T control samples not recorded separately."
+}

@@ -1,0 +1,96 @@
+{
+ "doi": "10.3390/bios15100704",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "uses sodium borohydride as reductant",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "tetrachloroauric (III) acid trihydrate",
+     "volume_mL": 60,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.16,
+     "mass_mg": null,
+     "evidence": "1.6 × 10−4 mol of tetrachloroauric (III) acid trihydrate was dissolved in 60 mL of methanol."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "volume_mL": 2.2,
+     "concentration_mM": 0.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.8,
+     "mass_mg": null,
+     "evidence": "a solution of 8.0 × 10−4 mol of NaBH4 in 2.2 mL of water was added dropwise to the mix under vigorous stirring."
+    },
+    {
+     "role": "stabilizer",
+     "name": "pATP",
+     "volume_mL": 12,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.16,
+     "mass_mg": null,
+     "evidence": "a solution of pATP was prepared dissolving 1.6 × 10−4 mol in 12 mL of methanol and water in a ratio of 1:1 (v/v) and added dropwise under stirring to the gold salt solution."
+    },
+    {
+     "role": "solvent",
+     "name": "methanol",
+     "volume_mL": 60,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.6 × 10−4 mol of tetrachloroauric (III) acid trihydrate was dissolved in 60 mL of methanol."
+    },
+    {
+     "role": "solvent",
+     "name": "water",
+     "volume_mL": 2.2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a solution of 8.0 × 10−4 mol of NaBH4 in 2.2 mL of water was added dropwise to the mix under vigorous stirring."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "The solution was kept in darkness without stirring for 1 h."
+   },
+   "time_min": {
+    "value": 70,
+    "evidence": "After 10 min, a solution of 8.0 × 10−4 mol of NaBH4 in 2.2 mL of water was added dropwise to the mix under vigorous stirring. Then, the solution was kept in darkness without stirring for 1 h."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 2.54,
+     "sd": null,
+     "evidence": "The TEM images presented (Figure 2c) show the formation of very small spherical nanoparticles with an average diameter of 2.54 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 535,
+     "evidence": "The UV-vis absorption spectrum of the AuNPs-pATP presented in Figure 2a shows a broad absorption band at 535 nm."
+    }
+   },
+   "post_synthesis_modification": "pATP coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis uses pATP as a stabilizer and functionalizing agent. The UV-vis spectrum indicates a shift in the SPR band due to functionalization. The TEM images show spherical nanoparticles with an average diameter of 2.54 nm. The text also mentions agglomerates of 20-50 nm in size, but these are not TEM-measured diameters of the core particles.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

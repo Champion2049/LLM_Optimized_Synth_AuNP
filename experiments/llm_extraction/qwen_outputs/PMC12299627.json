@@ -1,0 +1,72 @@
+{
+ "doi": "10.3390/pharmaceutics17070826",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Biosynthesis using fucoidan as a reducing and stabilizing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 90,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "90 mL of 1 mM gold chloride solution (HAuCl4·3H2O)"
+    },
+    {
+     "role": "reducer",
+     "name": "fucoidan",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A 10 mL aliquot of the fucoidan solution was added to 90 mL of 1 mM gold chloride solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirred magnetically at room temperature"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 98.5,
+     "evidence": "For T. decurrens, the zeta average was 98.5 ± 2.241 nm, with a Polydispersity Index (PdI) of 0.349 ± 0.031, indicating good homogeneity."
+    },
+    "zeta_mV": {
+     "value": -24.4,
+     "evidence": "the net charge of F-AuNPs from T. decurrens was −24.4 ± 5.23 mV, and the conductivity was 2.01 mS cm−1."
+    },
+    "spr_nm": {
+     "value": 549,
+     "evidence": "F-AuNPs synthesized from T. decurrens and S. cinereum showed distinct SPR peaks at 549 nm and 539 nm, respectively, confirming nanoparticle formation, due to the unique characteristics of the two fucoidan types."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes two types of fucoidan (T. decurrens and S. cinereum) used for AuNP synthesis, but the synthesis details are the same. The characterization data includes both TEM and DLS sizes, with the TEM size used for 'tem_diameter_nm' and DLS for 'hydrodynamic_nm'. The 'tem_diameter_nm' field is null because the exact value is not stated verbatim in the input.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

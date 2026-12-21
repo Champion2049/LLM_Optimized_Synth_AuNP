@@ -1,0 +1,29 @@
+{
+  "doi": "10.1002/chem.202501204",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Brust-Schiffrin",
+      "route_reason": "modified Brust-Schiffrin: toluene phase transfer with TOAB, DDT thiol, NaBH4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 30, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.02, "mass_mg": null, "evidence": "Tetrachloroauric acid (4 mg Au, 20 µmol) was dissolved in 30 mL degassed water and 30 mL toluene"},
+        {"role": "other", "name": "tetraoctylammonium bromide (phase transfer)", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.05, "mass_mg": 16, "evidence": "tetraoctylammonium bromide (2.5 eq., 16 mg, 50 µmol) dissolved in 1 mL toluene"},
+        {"role": "stabilizer", "name": "dodecanethiol (DDT)", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.05, "mass_mg": null, "evidence": "DDT (2.5 eq., 11.8 µL, 50 µmol) was added rapidly"},
+        {"role": "reducer", "name": "NaBH4 (ice-cold water)", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.15, "mass_mg": 5.7, "evidence": "sodium borohydride in ice‐cold water (7.5 eq., 5.7 mg, 150 µmol, 7.6 g L−1)"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 30, "evidence": "The solution was stirred for another 30 minutes"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 1.8, "sd": 0.5, "evidence": "average core diameters of 1.8 ± 0.5 nm (AuDDT)"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 1.4, "sd": 0.4, "evidence": "with 1.4 ± 0.4 nm for AuDDT nanoparticles"},
+        "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": "Ligand exchange of DDT with azopyridine thiol ligand 3 (AuAzo): 4.35 eq. ligand in toluene, stirred 72 h at room temperature; AuAzo core 2.1 +/- 0.6 nm (TEM), hydrodynamic 1.5 +/- 0.5 nm (DCS)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "AuAzo is a ligand exchange of AuDDT, so recorded as post-synthesis modification of S1 and its sizes are not attached as a separate synthesis. Hydrodynamic sizes were measured by disc centrifuge sedimentation (DCS). The text gives the DDT volume (11.8 uL) but the volume field is left null as volume_mL is for reagent solutions."
+}

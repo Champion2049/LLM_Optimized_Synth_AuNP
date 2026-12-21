@@ -1,0 +1,37 @@
+{
+  "doi": "10.3762/bjnano.9.193",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other",
+      "route_reason": "seed-growth nanostar synthesis with Triton X-100 instead of CTAB; seed made with NaBH4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 mL of HAuCl4 5 × 10−4 M in water"},
+        {"role": "surfactant", "name": "Triton X-100", "volume_mL": 5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "added to 5 mL of an aqueous solution of TritonX-100"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.6 mL of a previously ice-cooled solution of NaBH4 (0.01 M)"}
+      ],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Other",
+      "route_reason": "seed-mediated growth of five-branched nanostars with Triton X-100, AgNO3 and ascorbic acid",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.25, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "250 µL of AgNO3 (0.004 M) in water"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 mL of HAuCl4 (0.001 M) in water"},
+        {"role": "surfactant", "name": "Triton X-100", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 mL of an aqueous solution of Triton X-100 (0.2 M)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": null, "concentration_mM": 78.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a 140–400 µL of an aqueous solution of ascorbic acid (0.0788 M)"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.012, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "12 µL of the seed solution were added"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 60, "evidence": "The samples were allowed to equilibrate for 1 h at room temperature"},
+      "pH": null,
+      "product": {"shape": "star", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "PEGylation (SH-PEG5000), then embedded in PVA films"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Ascorbic acid volume varied 140-400 uL (volume_mL left null) to tune LSPR; no single size or SPR values given (only ranges 600-900 and 1100-1600 nm)."
+}

@@ -1,0 +1,70 @@
+{
+ "doi": "10.3390/nano10010158",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction by sodium borohydride in presence of sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "Tetrachloroauric acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Tetrachloroauric acid was reduced by sodium borohydride (0.1%) in the presence of sodium citrate (1%) as stabilizing agent."
+    },
+    {
+     "role": "reducer",
+     "name": "Sodium borohydride",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Tetrachloroauric acid was reduced by sodium borohydride (0.1%) in the presence of sodium citrate (1%) as stabilizing agent."
+    },
+    {
+     "role": "stabilizer",
+     "name": "Sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Tetrachloroauric acid was reduced by sodium borohydride (0.1%) in the presence of sodium citrate (1%) as stabilizing agent."
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10,
+     "sd": null,
+     "evidence": "The average diameter of the obtained nanoparticles proved to be around 10 nm according to TEM image analysis and DLS."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -36.2,
+     "evidence": "Highly negative −36.2 ± 5 mV zeta potential was measured, which indicates negative surface charge of the citrate-coated nanoparticles providing stability for the colloid solution."
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The characteristic peak around 520 nm on the UV–Vis spectra suggests the presence of gold nanoparticles in the solution."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis is described as a modified Lee–Meisel method. The particle shape is described as 'quasi-spherical' and 'faceted (quasi-spherical)'. The size is reported as 'around 10 nm' and 'approximately 10 nm'. The zeta potential is reported as '−36.2 ± 5 mV'. The SPR is reported as 'around 520 nm'.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

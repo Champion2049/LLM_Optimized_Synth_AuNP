@@ -1,0 +1,96 @@
+{
+ "doi": "10.1186/s11671-014-0710-5",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "DMAP-stabilised gold nanoparticles synthesised in water",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "hydrogen tetrachloroaurate(III)trihydrate",
+     "volume_mL": 12,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 150,
+     "evidence": "hydrogen tetrachloroaurate(III)trihydrate (0.150 g) in water (12 ml)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "4-(Dimethylamino)pyridine (DMAP)",
+     "volume_mL": 12,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 250,
+     "evidence": "a solution of DMAP (0.250 g) in chloroform (12 ml)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 100,
+     "evidence": "700 μl of a solution of sodium borohydride (0.1 g) in water (10 ml)"
+    },
+    {
+     "role": "solvent",
+     "name": "chloroform",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "added to CHCl3 (10 ml) containing dodecanethiol (DDT) (830 μl)"
+    },
+    {
+     "role": "solvent",
+     "name": "water",
+     "volume_mL": 12,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "dissolving hydrogen tetrachloroaurate(III)trihydrate (0.150 g) in water (12 ml)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "stirred vigorously"
+   },
+   "time_min": {
+    "value": 130,
+    "evidence": "after a period of approximately 20 min, indicating the phase transfer and complexation of the DMAP ligand to the gold complex. After a further 2 h of stirring, the phases were separated and the aqueous phase was reduced with 700 μl of a solution of sodium borohydride (0.1 g) in water (10 ml). The resulting ruby red solution was stirred for a further 1 h before the phase transfer."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5.1,
+     "sd": null,
+     "evidence": "Analysis of the TEM images showed that the synthesised gold nanoparticles had an average size of 5.1 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 524,
+     "evidence": "The plasmonic band shifts significantly to the red (524 to 562 nm after 600°C treatment)"
+    }
+   },
+   "post_synthesis_modification": "phase transfer to CHCl3"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves phase transfer from aqueous to organic phase. The size of 5.1 nm is from TEM. The SPR at 524 nm is from UV-vis. The post-synthesis modification is phase transfer to CHCl3.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

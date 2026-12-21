@@ -1,0 +1,91 @@
+{
+ "doi": "10.3390/foods12193665",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "uses sonochemical-activation-assisted biosynthesis with chestnut skin extract",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the HAuCl4·3H2O solution were mixed"
+    },
+    {
+     "role": "reducer",
+     "name": "chestnut skin extract",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the chestnut skin extract and the HAuCl4·3H2O solution were mixed"
+    },
+    {
+     "role": "shape_director",
+     "name": "FeCl3·6H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a solution of salt precursors of FeCl3·6H2O and FeCl2·4H2O was added to the reaction in a ratio of Fe(Ⅲ)/Fe(Ⅱ) = 2"
+    },
+    {
+     "role": "shape_director",
+     "name": "FeCl2·4H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a solution of salt precursors of FeCl3·6H2O and FeCl2·4H2O was added to the reaction in a ratio of Fe(Ⅲ)/Fe(Ⅱ) = 2"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the pH of the black liquid obtained was adjusted to 11 with NaOH solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "the resulting mélange was heated at 100 °C for 10 min"
+   },
+   "time_min": {
+    "value": 85,
+    "evidence": "heated at 100 °C for 10 min. The chestnut skin extract and the HAuCl4·3H2O solution were mixed and ultrasonicated at 40 kHz for 15 min. Then, a solution of salt precursors of FeCl3·6H2O and FeCl2·4H2O was added to the reaction... under ultrasonic agitation for 60 min."
+   },
+   "pH": {
+    "value": 11,
+    "evidence": "the pH of the black liquid obtained was adjusted to 11 with NaOH solution"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 11.5,
+     "sd": 3.5,
+     "evidence": "nanoparticles ranging in size from 8 to 15 nm on average"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The diameter of agglomerates (200 nm) is not attributed to the core particles and is omitted. The pore size (11.4508 nm) is a structural property and not a particle size. The synthesis uses chestnut skin extract as a reducing agent and Fe3O4 as a shape director to form Au@Fe3O4.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,72 @@
+{
+ "doi": "10.3390/nano11010207",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Turkevich",
+   "route_reason": "HAuCl4 added to boiling sodium citrate solution",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 25 mM HAuCl4 was rapidly added to 150 mL of a boiling aqueous solution of sodium citrate 2.2 mM."
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 150,
+     "concentration_mM": 2.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 25 mM HAuCl4 was rapidly added to 150 mL of a boiling aqueous solution of sodium citrate 2.2 mM."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "boiling aqueous solution"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "The formation of AuNPs (~10 nm) occurred in a few minutes"
+   },
+   "pH": {
+    "value": 6.4,
+    "evidence": "resuspended in a solution of 2.2 mM sodium citrate (final pH = 6.4)"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 11.8,
+     "sd": 0.8,
+     "evidence": "AuNPs showed a diameter of 11.8 ± 0.8 nm by STEM"
+    },
+    "hydrodynamic_nm": {
+     "value": 15.1,
+     "sd": 3.7,
+     "evidence": "a hydrodynamic diameter of 15.1 ± 3.7 nm by DSL"
+    },
+    "zeta_mV": {
+     "value": -47.0,
+     "sd": 5.0,
+     "evidence": "a Z-potential of −47.0 ± 5.0 mV"
+    },
+    "spr_nm": {
+     "value": 516,
+     "evidence": "an absorption peak at 516 nm by UV-VIS"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis is described as previously published, so 'source' is 'cited'. The particle size of 12 nm is mentioned but not directly linked to a measurement method, so the TEM diameter is used from the STEM measurement. The hydrodynamic diameter is from DLS. The Z-potential and SPR are included as reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,152 @@
+{
+ "doi": "10.3390/nano12224013",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Brust-Schiffrin",
+   "route_reason": "modified Brust-Schiffrin method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4•3H2O",
+     "volume_mL": 1645,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 1.016,
+     "mass_mg": 400,
+     "evidence": "HAuCl4•3H2O (1 equivalent, 400 mg, 1.016 mmol, 1645 mL"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 25,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": 5.078,
+     "mass_mg": 192,
+     "evidence": "Freshly prepared NaBH4 in excess (0.2 M in 0.01 M NaOH, five equivalents, 192 mg, 5.078 mmol, 25 mL"
+    },
+    {
+     "role": "stabilizer",
+     "name": "α-Thio-ω-(propionic acid) octa(ethylene glycol)",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.129,
+     "mass_mg": 118,
+     "evidence": "α-Thio-ω-(propionic acid) octa(ethylene glycol) (0.129 equivalent, 118 mg, 0.129 mmol, 10 mL"
+    },
+    {
+     "role": "stabilizer",
+     "name": "2′-Thioethyl α-D-galactopyranoside",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.023,
+     "mass_mg": 11,
+     "evidence": "2′-Thioethyl α-D-galactopyranoside (0.023 equivalent, 11 mg, 0.023 mmol, 10 mL"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": 3,
+     "concentration_mM": 2000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Aqueous NaOH solution (~3 mL 2 M NaOH"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": 7,
+     "concentration_mM": 2000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "extra aqueous NaOH solution (~7 mL 2 M NaOH"
+    },
+    {
+     "role": "solvent",
+     "name": "H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "H2O (Ultrapure, MilliQ"
+    }
+   ],
+   "temperature_C": {
+    "value": 18,
+    "evidence": "The reaction was carried out at 18 °C"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "the reaction was left to incubate for 30 min"
+   },
+   "pH": {
+    "value": 12,
+    "evidence": "adjust the pH to ~12"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 4,
+     "evidence": "Transmission Electron Microscopy (TEM) showed a mean core size of 4 nm"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "UV-Vis spectroscopy displayed a surface plasmon band (SPR) with a local maximum of around 520 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "DM1",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 20,
+   "particle_size_nm": 4,
+   "surface_chemistry": "α-Galactose-C2 and PEG(8)COOH",
+   "evidence": "20 DM1 per GNP"
+  },
+  {
+   "drug": "cRGD",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 60,
+   "particle_size_nm": 4,
+   "surface_chemistry": "α-Galactose-C2 and PEG(8)COOH",
+   "evidence": "HighcRGD-usGNP with approximately 60 cRGD units per usGNP"
+  },
+  {
+   "drug": "cRGD",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 20,
+   "particle_size_nm": 4,
+   "surface_chemistry": "α-Galactose-C2 and PEG(8)COOH",
+   "evidence": "LowcRGD-usGNP with approximately 20 cRGD units per usGNP"
+  },
+  {
+   "drug": "Sulfo-Cyanine5 amine",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 2,
+   "particle_size_nm": 4,
+   "surface_chemistry": "α-Galactose-C2 and PEG(8)COOH",
+   "evidence": "1–2 Sulfo-Cyanine5 amine was added to the usGNPs for fluorescent studies"
+  }
+ ],
+ "notes": "The synthesis was performed using a modified Brust-Schiffrin method. The particle size was measured by TEM and UV-Vis spectroscopy. The drug loading of DM1, cRGD, and Sulfo-Cyanine5 amine was determined by LC-MS and 1H NMR. The particle was functionalized with α-Galactose-C2 and PEG(8)COOH ligands.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

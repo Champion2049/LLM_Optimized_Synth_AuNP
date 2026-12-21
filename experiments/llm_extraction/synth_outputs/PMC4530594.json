@@ -1,0 +1,61 @@
+{
+  "doi": "10.1039/c4fd00236a",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/HAuCl4 seeds for single-crystalline nanorod growth (Vigderman and Zubarev)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "the addition of 5 mL of 0.2 M aqueous CTAB solution to 5 mL of an aqueous 0.5 mM HAuCL4·3H2O solution"},
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 5, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "the addition of 5 mL of 0.2 M aqueous CTAB solution to 5 mL of an aqueous 0.5 mM HAuCL4·3H2O solution"}
+      ],
+      "temperature_C": {"value": 32, "evidence": "Stirring was continued for 2 min followed by aging of the seeds at 32 °C for 30 min without stirring."},
+      "time_min": {"value": 2, "evidence": "Stirring was continued for 2 min followed by aging of the seeds at 32 °C for 30 min without stirring."},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB growth solution with hydroquinone as mild reducer, seeded with S1",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 1.183, "concentration_mM": 105.69, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "1183 μL of an aqueous 0.10569 M solution of HAuCl4·3H2O (f.c.: 0.5 mM) was added to 250 mL of a 0.1 M aqueous CTAB solution"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 250, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "1183 μL of an aqueous 0.10569 M solution of HAuCl4·3H2O (f.c.: 0.5 mM) was added to 250 mL of a 0.1 M aqueous CTAB solution"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 3, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "After the mixture became clear, 3 mL of the seeds was added under rapid stirring at 1000 rpm"}
+      ],
+      "temperature_C": {"value": 32, "evidence": "the solution was stored at 32 °C overnight"},
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 85.4, "sd": 9.0, "evidence": "yielding 85.4 ± 9.0 nm in length and 22.0 ± 1.1 nm in width (Fig. 1A–D)"},
+        "rod_width_nm": {"value": 22.0, "sd": 1.1, "evidence": "yielding 85.4 ± 9.0 nm in length and 22.0 ± 1.1 nm in width (Fig. 1A–D)"},
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 836, "evidence": "L-LSPR at 836 nm with a full width at half maximum (FWHM) of 220 nm"}
+      },
+      "post_synthesis_modification": "CTAB exchanged for BSA (with citrate) before assembly"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Hydroquinone amount not given in the excerpt, so no HQ reagent recorded. Growth time given as 'overnight'. Seed NaBH4 reduction step not described in the excerpt."
+}

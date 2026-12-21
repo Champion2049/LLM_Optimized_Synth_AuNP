@@ -1,0 +1,79 @@
+{
+ "doi": "10.1186/s12951-021-01004-1",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "HAuCl4 reduced by ascorbic acid on liposome surface",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.024,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "24 μl HAUCL4 (100 nM) was added into TSL-HER2 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.036,
+     "concentration_mM": 500,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "reducing agent ascorbic acid (36 μl, 500 nM) was added into above solution"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "shake gently until the color of solution changes from transparent white to dark blue or dark green"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "shake gently until the color of solution changes from transparent white to dark blue or dark green"
+   },
+   "pH": null,
+   "product": {
+    "shape": "cluster",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": "the gold nanoclusters on the surface gradually turned into free small gold nanoparticles of 5–8 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": "the hydrodynamic size of approximately 6–8 nm"
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": "the zeta potential of liposomes changed from − 25.87 ± 6.15 mV to almost electrically neutral"
+    },
+    "spr_nm": {
+     "value": 819,
+     "evidence": "GTSL and GTSL-HER2 displayed distinct absorption peak at 819 nm and 840 nm, respectively"
+    }
+   },
+   "post_synthesis_modification": "coated on liposome"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "cyclopamine",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": null,
+   "surface_chemistry": null,
+   "evidence": "GTSL-CYC-HER2 was formed"
+  }
+ ],
+ "notes": "The synthesis involves coating gold nanoclusters on liposomes. The size of the gold nanoclusters is described as turning into 5–8 nm particles after irradiation. The zeta potential is reported to change from -25.87 mV to neutral. The SPR peak is at 819 nm for GTSL. Drug loading is mentioned but no specific value is given.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

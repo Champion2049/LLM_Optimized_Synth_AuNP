@@ -1,0 +1,200 @@
+{
+ "doi": "10.3390/bios13010109",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction at high temperature",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2.0,
+     "concentration_mM": 5.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mM HAuCl4 (2.0 mL) (12 mg in 12.5 mL in DI water)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaCit",
+     "volume_mL": 1.0,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.5,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5% NaCit (1.0 mL) (5 mg in 1 mL DI water)"
+    }
+   ],
+   "temperature_C": {
+    "value": 95,
+    "evidence": "at 95 °C in 50 mL Erlenmeyer flask placed on a hot plate with magnetic stir bar"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "The reaction was allowed to continue for 20 min until a ruby-red color was observed."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 18,
+     "sd": 2,
+     "evidence": "The GNPs’ average diameter and zeta potential were found to be 18 ± 2 nm and −26 mV, respectively"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -26,
+     "evidence": "The GNPs’ average diameter and zeta potential were found to be 18 ± 2 nm and −26 mV, respectively"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "DLS and UV-Vis measurements of synthesized GNPs under optimized conditions indicated a stable monodisperse formulation with a size of 18 ± 2 nm and a surface charge of −26 ± 2 mV with an SPR peak at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "dialysis"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "water precipitation method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "iron",
+     "name": "FeCl3",
+     "volume_mL": 2.0,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 622,
+     "evidence": "FeCl3 (0.622 g)"
+    },
+    {
+     "role": "iron",
+     "name": "FeCl2",
+     "volume_mL": 2.0,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 334,
+     "evidence": "FeCl2 (0.334 g)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "polyacrylic acid",
+     "volume_mL": 5.0,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 859,
+     "evidence": "polyacrylic acid (0.859 g)"
+    },
+    {
+     "role": "pH",
+     "name": "NH4OH",
+     "volume_mL": 15.0,
+     "concentration_mM": null,
+     "concentration_pct_wv": 30,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "NH4OH (1.8 mL of 30% stock) and H2O (15 mL)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 60,
+    "evidence": "continued mixing for 1 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 55,
+     "sd": 3,
+     "evidence": "The hydrodynamic diameter and surface charge of IONPs were found to be 55 ± 3 nm and −30 ± 2 mV, respectively"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -30,
+     "evidence": "The hydrodynamic diameter and surface charge of IONPs were found to be 55 ± 3 nm and −30 ± 2 mV, respectively"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "dialysis"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction at high temperature",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2.0,
+     "concentration_mM": 5.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mM HAuCl4 (2.0 mL) (12 mg in 12.5 mL in DI water)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaCit",
+     "volume_mL": 1.0,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.5,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5% NaCit (1.0 mL) (5 mg in 1 mL DI water)"
+    }
+   ],
+   "temperature_C": {
+    "value": 95,
+    "evidence": "The flask was placed on a hot plate and stirred at 500 RPM at 95 °C."
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "Reaction continued for 20 min until wine-red color was observed."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 68,
+     "sd": 2,
+     "evidence": "The average diameter of these MPnS was found to be 68 ± 2 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 66,
+     "sd": 2,
+     "evidence": "The average diameter of MPnS was further verified by DLS and was found to be 66 ± 2 nm."
+    },
+    "zeta_mV": {
+     "value": -27,
+     "evidence": "The presence of the polyacrylic coating on MPnS was further confirmed by a corresponding negative zeta potential of −27 ± 2 mV"
+    },
+    "spr_nm": {
+     "value": 530,
+     "evidence": "with a characteristic SPR peak at 530 nm"
+    }
+   },
+   "post_synthesis_modification": "conjugation with E. coli O157:H7 specific antibody"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of MPnS (S3) is a hybrid of IONPs and GNPs. The GNPs are synthesized in situ on the surface of IONPs using the same method as the standalone GNPs (S1). The post-synthesis modification for MPnS includes conjugation with E. coli O157:H7 specific antibody. The zeta potential and SPR of MPnS changed after conjugation. The paper also mentions a red shift in SPR from 530 nm to 536 nm and 575 nm in the presence of E. coli O157:H7.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

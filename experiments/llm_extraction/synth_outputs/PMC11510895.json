@@ -1,0 +1,32 @@
+{
+  "doi": "10.3390/pharmaceutics16101278",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "HAuCl4 reduced by trisodium citrate (with tannic acid) per Turkevich method",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 80, "concentration_mM": null, "concentration_pct_wv": 0.0125, "amount_mmol": null, "mass_mg": null, "evidence": "80 mL of 0.0125% [w/v] HAuCl4·3H2O solution"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 4, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "trisodium citrate (4 mL 1% [w/v])"},
+        {"role": "other", "name": "tannic acid", "volume_mL": 0.025, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "tannic acid (0.025 mL of 1% [w/v])"}
+      ],
+      "temperature_C": {"value": 98, "evidence": "heated up to +98 °C with stirring, and kept at this temperature for 3 min"},
+      "time_min": {"value": 3, "evidence": "heated up to +98 °C with stirring, and kept at this temperature for 3 min"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 12.96, "evidence": "The diameter of synthesized AuNPs determined by the dynamic light scattering technique was 12.96 ± 0.607 nm."},
+        "zeta_mV": {"value": -34.2, "evidence": "13 nm AuNPs have an average surface charge of −34.2 ± 2.3 mV"},
+        "spr_nm": {"value": 521, "evidence": "The absorption peak at 521 nm"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "TEM/SEM size given only as a range (12-17 nm), AFM 12-16 nm; tem_diameter left null. Nominal 13 nm."
+}

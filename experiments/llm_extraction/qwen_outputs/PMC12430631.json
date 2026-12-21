@@ -1,0 +1,66 @@
+{
+ "doi": "10.3390/nano15171368",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Scabiosa palaestina ethanolic extract and gold (III) chloride trihydrate (HAuCl4·3H2O) (Acros Organic, Geel, Belgium) were combined in a 4:1 (SPE–gold (III) chloride trihydrate) ratio and dissolved in 20 mL of double-distilled water."
+    },
+    {
+     "role": "reducer",
+     "name": "Scabiosa palaestina ethanolic extract",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Scabiosa palaestina ethanolic extract and gold (III) chloride trihydrate (HAuCl4·3H2O) (Acros Organic, Geel, Belgium) were combined in a 4:1 (SPE–gold (III) chloride trihydrate) ratio and dissolved in 20 mL of double-distilled water."
+    }
+   ],
+   "temperature_C": {
+    "value": 75,
+    "evidence": "The mixture was heated at 70–80 °C and sonicated for 30 min, during which a color change from green to dark purple indicated nanoparticle formation."
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "The mixture was heated at 70–80 °C and sonicated for 30 min, during which a color change from green to dark purple indicated nanoparticle formation."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 9.9,
+     "sd": 1.3,
+     "evidence": "As illustrated in the size distribution graph in Figure 5, the nanoparticles showed an average size of 9.9 ± 1.3 nm, with a polydispersity index (PDI) of 0.172."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -17.6,
+     "evidence": "Negative zeta potential values were observed for both samples, measured at −17.6 mV for the AuNPs and −9.9 mV for the plant ethanolic extract (Figure 6)."
+    },
+    "spr_nm": {
+     "value": 560,
+     "evidence": "As shown in Figure 2, the colloidal solution exhibited an SPR peak at 560 nm, indicative of the successful reduction of Au3+ ions and the formation of gold nanoparticles."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The zeta potential value for AuNPs was truncated in the input text. The full value is likely -17.6 mV as stated.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

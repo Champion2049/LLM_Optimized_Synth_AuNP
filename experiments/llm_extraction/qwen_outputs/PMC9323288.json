@@ -1,0 +1,192 @@
+{
+ "doi": "10.3390/pharmaceutics14071349",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Turkevich",
+   "route_reason": "boiling HAuCl4 and adding sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.01% HAuCl4 aqueous solution was boiled"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of 1% sodium citrate aqueous solution was rapidly added"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "0.01% HAuCl4 aqueous solution was boiled"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "After 15 min, the heating was stopped"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 18,
+     "sd": 3,
+     "evidence": "the AuNPs had good morphology, dispersibility, and uniform size (18 ± 3 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -7.9,
+     "evidence": "the potential of AuNPs was −7.9 mV"
+    },
+    "spr_nm": {
+     "value": 530,
+     "evidence": "the maximum absorption peak shifted from 530 to 540 nm after PDA shell coating"
+    }
+   },
+   "post_synthesis_modification": "PDA coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "in situ polymerization of dopamine on AuNPs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "dopamine hydrochloride",
+     "volume_mL": null,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1,
+     "evidence": "1 mg of dopamine hydrochloride was first dissolved in 8 mL of 10 mM Tris-HCl"
+    },
+    {
+     "role": "gold",
+     "name": "AuNPs",
+     "volume_mL": 8,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "8 mL of 0.125 nM AuNP solution was rapidly stirred with the above dopamine solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirred with the above dopamine solution for 1 h at room temperature"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "stirred with the above dopamine solution for 1 h at room temperature"
+   },
+   "pH": {
+    "value": 8.5,
+    "evidence": "1 mg of dopamine hydrochloride was first dissolved in 8 mL of 10 mM Tris-HCl (pH 8.5)"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 32,
+     "sd": 3,
+     "evidence": "the size of the Au@PDA NPs was approximately 32 ± 3 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 32.7,
+     "sd": 5,
+     "evidence": "the diameter of the Au@PDA NPs was mostly 32.7 ± 5 nm"
+    },
+    "zeta_mV": {
+     "value": -13.2,
+     "evidence": "the potential decreased to −13.2 mV after PDA coating"
+    },
+    "spr_nm": {
+     "value": 540,
+     "evidence": "the maximum absorption peak shifted from 530 to 540 nm after PDA shell coating"
+    }
+   },
+   "post_synthesis_modification": "ssDNA and oligopeptide modification"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "modification of Au@PDA NPs with ssDNA and oligopeptide",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "ssDNA21",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The ssDNA21 solution (150 nM 10 mM HEPES, pH 7.4) was first added to the AuNP@PDA NP solution"
+    },
+    {
+     "role": "other",
+     "name": "oligopeptide",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The oligopeptide solution (250 nM) was added to the above solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "incubated for 3 h at room temperature"
+   },
+   "time_min": {
+    "value": 360,
+    "evidence": "incubated for 3 h at room temperature"
+   },
+   "pH": {
+    "value": 7.4,
+    "evidence": "150 nM 10 mM HEPES, pH 7.4"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 35,
+     "sd": 3,
+     "evidence": "the particle diameter increased slightly to about 35 ± 3 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -5.1,
+     "evidence": "the potential increased to −5.1 mV"
+    },
+    "spr_nm": {
+     "value": 540,
+     "evidence": "the maximum absorption peak shifted from 530 to 540 nm after PDA shell coating"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AuNPs were synthesized according to a previously reported method and cited as 'cited'. The PDA shell and ssDNA/oligopeptide modifications were described in the text. The TEM and DLS sizes were reported for each step. The zeta potential and SPR shifts were also recorded.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

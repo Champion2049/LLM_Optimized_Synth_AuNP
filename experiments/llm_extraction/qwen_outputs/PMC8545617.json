@@ -1,0 +1,83 @@
+{
+ "doi": "10.2147/ijn.s329762",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Polyol",
+   "route_reason": "metal precursors reduced and stabilized by PEG in one-pot method at elevated temperature",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 3.5,
+     "concentration_mM": 1.0,
+     "evidence": "a mixture of AgNO3 (1mM, 3.5mL) and HAuCl4 (1mM, 3.5mL) was added"
+    },
+    {
+     "role": "silver",
+     "name": "AgNO3",
+     "volume_mL": 3.5,
+     "concentration_mM": 1.0,
+     "evidence": "a mixture of AgNO3 (1mM, 3.5mL) and HAuCl4 (1mM, 3.5mL) was added"
+    },
+    {
+     "role": "reducer",
+     "name": "PEG 600",
+     "volume_mL": 500,
+     "evidence": "PEG 600 (500 µL) and water (50mL) taken in an Erlenmeyer flask"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": 0.35,
+     "concentration_pct_wv": 1.0,
+     "evidence": "1% sodium hydroxide NaOH (350µL) was added to a mixture of PEG 600 (500 µL) and water (50mL)"
+    },
+    {
+     "role": "solvent",
+     "name": "water",
+     "volume_mL": 50,
+     "evidence": "PEG 600 (500 µL) and water (50mL) taken in an Erlenmeyer flask"
+    }
+   ],
+   "temperature_C": {
+    "value": 160,
+    "evidence": "reduction of both silver and gold precursors takes place simultaneously at elevated temperatures (160°–180°C)"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "boiled for 10 minutes on a hot plate around 140°–180°C"
+   },
+   "pH": {
+    "value": 7.2,
+    "evidence": "The pH measured was around ~7.2."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 36,
+     "sd": 5,
+     "evidence": "The size distribution analysis based on the TEM images yields a mean of approximately 36±5nm."
+    },
+    "hydrodynamic_nm": {
+     "value": 50,
+     "evidence": "BNPs showed a mean hydrodynamic diameter of 50±5nm."
+    },
+    "zeta_mV": {
+     "value": -5.6,
+     "evidence": "The particle ζ-potential ranged from −5.6 mV in Milli Q water."
+    },
+    "spr_nm": {
+     "value": 479,
+     "evidence": "The optical properties of the BNPs exhibited a plasmon resonance at 479nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis was done in triplicates. The PEGylated bimetallic Au–Ag NPs are referred to as BNPs. The hydrodynamic diameter (50±5nm) is measured by DLS, while the TEM diameter (36±5nm) is smaller, indicating the PEG corona adds ~15nm. The zeta potential is low and negative, likely due to PEG's hydrophilic nature. The synthesis is described as a polyol method with PEG acting as both reducing and stabilizing agent.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

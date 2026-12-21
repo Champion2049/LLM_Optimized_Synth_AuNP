@@ -1,0 +1,41 @@
+{
+  "doi": "10.1016/j.mtbio.2025.102457",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other", "route_reason": "THPC/NaOH reduction of HAuCl4 giving small Au seeds",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "THPC", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of THPC and 1.5 mL of NaOH solution (0.2 M) were added to 45 mL of deionized water"},
+        {"role": "pH", "name": "NaOH", "volume_mL": 1.5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of THPC and 1.5 mL of NaOH solution (0.2 M) were added to 45 mL of deionized water"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 2, "concentration_mM": 25, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "2 mL of HAuCl4 solution (25 mM) was rapidly added to obtain the Au seeds solution"}
+      ],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Other", "route_reason": "Au seeds attached to mesoporous silica nanorod template, then grown with HAuCl4/K2CO3/formaldehyde to mesoporous gold nanorods",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "seed", "name": "mSiNR@GNPs (Au seeds on silica nanorods)", "volume_mL": 0.2, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "200 μL of mSiNR@GNPs and 1 mL of formaldehyde were added to a 5 mL mixed solution"},
+        {"role": "reducer", "name": "formaldehyde", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "200 μL of mSiNR@GNPs and 1 mL of formaldehyde were added to a 5 mL mixed solution"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 20, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 mL mixed solution containing HAuCl4 (0.02 M) and K2CO3 solution (0.25 mg/mL)"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 30, "evidence": "K2CO3 solution (0.25 mg/mL) and stirred for 30 min"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 388, "evidence": "Dh of the nanogenerator increased from 388 nm to 396 nm after AIPH loading"},
+        "zeta_mV": {"value": -9, "evidence": "AIPH loading caused increase of the Zeta potential from – 9 mV to – 5.43 mV"},
+        "spr_nm": null},
+      "post_synthesis_modification": "AIPH loading, then cysteamine and HOOC-PEG5000-Mal (mGNR@AIPH@PEG-Mal)"
+    }
+  ],
+  "drug_loading": [
+    {"drug": "AIPH (2,2'-azobis[2-(2-imidazolin-2-yl)propane] dihydrochloride)", "carrier_synthesis_id": "S2", "metric": "loading_efficiency_pct",
+     "definition_given": "AIPHLoadingEfficiency(%)=Weight(added)−Weight(supernatant)Weight(added)×100%",
+     "value": 27.68, "particle_size_nm": null, "surface_chemistry": "mesoporous gold nanorod loaded with AIPH, then cysteamine and HOOC-PEG5000-Mal",
+     "evidence": "the AIPH loading efficiency in the nanogenerator was determined to be 27.68 %"}
+  ],
+  "notes": "mSiNR (mesoporous silica nanorod template) synthesis not recorded as a gold synthesis. Hydrodynamic 388 nm and zeta -9 mV are presumably for mGNR before AIPH loading (the text states the 'nanogenerator' increased from 388 to 396 nm). No TEM size given in the text. Temperature stated only as room temperature in seed step."
+}

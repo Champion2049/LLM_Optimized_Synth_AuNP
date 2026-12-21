@@ -1,0 +1,78 @@
+{
+ "doi": "10.1016/j.nano.2021.102372",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate-stabilized gold nanoparticles synthesized via boiling",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Stock solutions of 1% HAuCl4 and 1% Na3C6H5O7 were prepared with Milli-Q water one day before their use."
+    },
+    {
+     "role": "reducer",
+     "name": "Na3C6H5O7",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Stock solutions of 1% HAuCl4 and 1% Na3C6H5O7 were prepared with Milli-Q water one day before their use."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "This mixture was incubated for 5 min and added rapidly to a flask with water already boiling for a final concentration of 0.01% HAuCl4 and 0.01% Na3C6H5O7. Reflux occurred for 30 min."
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "Reflux occurred for 30 min."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 21.5,
+     "sd": 7.1,
+     "evidence": "The TEM analysis of AuNP-PEG-S461-493 confirmed a mean diameter of 21.5 ± 7.1 nm, attributed to the AuNP (Figure 3 )."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 10,
+     "evidence": "After the functionalization of AuNP with HS-PEG-NH2 the average radius measured by DLS increased 10 nm as the technique measures the equivalent hydrodynamic radius and is sensitive to the effect of capping."
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 518,
+     "evidence": "The as-prepared, citrate-coated AuNP had a typical absorbance spectrum with a maximum at 518 nm, as well as a size distribution and ζ potential consistent with previous syntheses."
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "S461-493",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 21.5,
+   "surface_chemistry": "PEG-thiol, then S461-493 via glutaraldehyde",
+   "evidence": "For the conjugation of AuNP-PEG-NH2, the same grafting density as described above was considered. First, glutaraldehyde (GTA) was added 100 times in excess, the solution mixed for 1 h at 4 rpm, and the particles washed as described. Afterwards, the S461-493 peptide dissolved in DMSO was added 5 times in excess, the solution mixed overnight at 4 rpm, and the particles washed as described."
+  }
+ ],
+ "notes": "The synthesis of AuNP is described as a one-step citrate method. The post-synthesis modification includes PEGylation and conjugation with the S461-493 peptide. The TEM diameter is reported as 21.5 ± 7.1 nm, and the hydrodynamic radius increased by 10 nm after PEGylation. The zeta potential is not explicitly reported for the final product.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

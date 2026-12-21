@@ -1,0 +1,25 @@
+{
+  "doi": "10.3389/fchem.2020.00474",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other", "route_reason": "biosynthesis by Acinetobacter sp. cell suspension reducing HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "particles formed at 0.5 mM salt concentration were more monodispersed, spherical with size 15 ± 10 nm"},
+        {"role": "other", "name": "Acinetobacter sp. GWRVA25 cell suspension (72 h culture)", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "highest synthesis observed at 2.4 × 109 CFU/ml"}
+      ],
+      "temperature_C": {"value": 37, "evidence": "37°C was most suitable temperature for AuNPs synthesis"},
+      "time_min": null,
+      "pH": {"value": 7, "evidence": "pH 7 was found to be the most suitable for synthesis for AuNPs"},
+      "product": {"shape": "sphere",
+        "tem_diameter_nm": {"value": 15, "sd": 5, "evidence": "TEM showed the presence of spherical nanoparticles with average size of 15 ± 5 nm"},
+        "rod_length_nm": null, "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 60, "evidence": "DLS analysis of optimized AuNPs showed presence of maximum 60 nm sized nanoparticles"},
+        "zeta_mV": {"value": -17.4, "evidence": "Zeta potential confirms the presence of negative (−17.4 mV) charge on the surface of AuNPs"},
+        "spr_nm": {"value": 540, "evidence": "there was a blue shift in UV-visible spectrum from 550 to 540 nm"}},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Single-factor optimisation; 1 mM HAuCl4 gave highest yield (SPR 550 nm) but polydispersed. S1 combines the optimised conditions (0.5 mM HAuCl4 for monodispersity, 37 C, pH 7, 2.4e9 CFU/ml); it is not explicit that the final 15 ± 5 nm sample used exactly these. Two TEM sizes reported (15 ± 10 at 0.5 mM, 15 ± 5 for optimised sample)."
+}

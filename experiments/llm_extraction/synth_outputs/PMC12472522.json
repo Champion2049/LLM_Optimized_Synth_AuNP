@@ -1,0 +1,22 @@
+{
+  "doi": "10.3390/molecules30183765",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich", "route_reason": "refluxing HAuCl4 reduced by sodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4·3H2O", "volume_mL": 400, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 0.4, "mass_mg": 158, "evidence": "gold (III) chloride trihydrate (HAuCl4 * 3H2O, 158 mg, 400 µmol) in degassed Millipore water (400 mL) was heated to reflux"},
+        {"role": "reducer", "name": "sodium citrate dihydrate", "volume_mL": 40, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": 1.52, "mass_mg": 447, "evidence": "sodium citrate dihydrate (447 mg, 1.52 mmol) in degassed Millipore water (40 mL) was added under reflux"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "was heated to reflux"},
+      "time_min": {"value": 30, "evidence": "stirred under reflux for 30 min"},
+      "pH": null,
+      "product": {"shape": null,
+        "tem_diameter_nm": {"value": 13.3, "sd": 1.3, "evidence": "(Ø 13.3 ± 1.3 nm)"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "SAM of aminooxy PEG linker and spacer, then oxime formation with benzaldehyde glycans (glyconanoparticles)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "The introduction mentions refluxing HAuCl4 for 10 min then adding 60 C citrate; the experimental section (used here) gives 30 min reflux. UV-Vis size 13.0 +- 0.4 nm not recorded as TEM."
+}

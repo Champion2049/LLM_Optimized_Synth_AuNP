@@ -1,0 +1,134 @@
+{
+ "doi": "10.1039/d5ra03287c",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "modified citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 100,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "boiling a 1 mM solution of HAuCl4·3H2O (100 mL) at 250 °C for 10 minutes."
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": 10,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of a 38.8 mM sodium citrate solution was rapidly introduced to the mixture"
+    }
+   ],
+   "temperature_C": {
+    "value": 250,
+    "evidence": "boiling a 1 mM solution of HAuCl4·3H2O (100 mL) at 250 °C for 10 minutes."
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13.4,
+     "sd": null,
+     "evidence": "The TEM images showed that Cit-AuNPs had an average diameter of 13.4 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 48.61,
+     "evidence": "Cit-AuNPs, the hydrodynamic diameter increased from 48.61 nm ± 1.18 to 52.66 nm ± 1.28 after conjugation."
+    },
+    "zeta_mV": {
+     "value": -7.73,
+     "evidence": "For Cit-AuNPs, the zeta potential shifted from −7.73 mV ± 0.26 to −0.47 mV ± 0.04 after conjugation"
+    },
+    "spr_nm": {
+     "value": 525,
+     "evidence": "Cit-AuNPs displayed a maximum absorbance at 525 nm"
+    }
+   },
+   "post_synthesis_modification": "conjugation with mAb-NGAL"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "cysteamine-stabilized AuNPs",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 40,
+     "concentration_mM": 1.4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "40 mL of an aqueous HAuCl4 solution (1.4 mM) to a clean flask at room temperature."
+    },
+    {
+     "role": "reducer",
+     "name": "cysteamine hydrochloride",
+     "volume_mL": 0.4,
+     "concentration_mM": 213,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "400 µL of an aqueous solution of cysteamine hydrochloride (213 mM) was slowly introduced."
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.04,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "40 µL of freshly prepared sodium borohydride (NaBH4, 10 mM) was added to the mixture"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "at room temperature"
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12.8,
+     "sd": null,
+     "evidence": "Cys-AuNPs exhibited a slightly smaller average diameter of 12.8 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 73.09,
+     "evidence": "Cys-AuNPs, the hydrodynamic diameter increased more significantly from 45.25 nm ± 2.80 to 73.09 nm ± 0.64."
+    },
+    "zeta_mV": {
+     "value": -7.73,
+     "evidence": "For Cit-AuNPs, the zeta potential shifted from −7.73 mV ± 0.26 to −0.47 mV ± 0.04 after conjugation"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "Cys-AuNPs showed a peak at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "conjugation with mAb-NGAL"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Two syntheses were extracted: Cit-AuNPs and Cys-AuNPs. Both were conjugated with mAb-NGAL. The Cys-AuNPs synthesis included cysteamine and NaBH4 as reducing agents. The temperature for Cys-AuNPs was stated as room temperature, but the exact value was not given, so it was assumed to be 25°C. The time for Cys-AuNPs was not explicitly stated as a total, so it was set to null.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

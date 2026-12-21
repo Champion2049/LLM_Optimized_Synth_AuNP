@@ -1,0 +1,22 @@
+{"doi":"10.3390/molecules24142661","syntheses":[
+{"id":"S1","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB NaBH4 seed","uses_seed_from":null,
+"reagents":[
+{"role":"gold","name":"HAuCl4","volume_mL":null,"concentration_mM":0.25,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"a solution of HAuCl4 (0.25 mM) was prepared in 0.1 M CTAB"},
+{"role":"surfactant","name":"CTAB","volume_mL":null,"concentration_mM":100,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"a solution of HAuCl4 (0.25 mM) was prepared in 0.1 M CTAB"},
+{"role":"reducer","name":"NaBH4","volume_mL":0.6,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"A volume of 0.6 mL of NaBH4 was added to gold-CTAB solution (10.0 mL) under stirring"}],
+"temperature_C":null,"time_min":null,"pH":null,
+"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":null},
+{"id":"S2","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB, AgNO3, ascorbic acid growth from seed","uses_seed_from":"S1",
+"reagents":[
+{"role":"surfactant","name":"CTAB","volume_mL":95,"concentration_mM":100,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"added to 95.0 mL of CTAB aqueous solution (0.1 M) for AuNR synthesis"},
+{"role":"gold","name":"HAuCl4","volume_mL":5,"concentration_mM":10,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"5.0 mL of HAuCl4 solution (10 mM)"},
+{"role":"shape_director","name":"AgNO3","volume_mL":1.2,"concentration_mM":10,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"1.2 mL of silver nitrate solution (10.0 mM)"},
+{"role":"reducer","name":"ascorbic acid","volume_mL":0.55,"concentration_mM":100,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"0.55 mL of ascorbic acid solution (0.1 M)"},
+{"role":"seed","name":"seed solution","volume_mL":0.12,"concentration_mM":null,"concentration_pct_wv":null,"amount_mmol":null,"mass_mg":null,"evidence":"0.12 mL of the seed solution"}],
+"temperature_C":{"value":25,"evidence":"AuNR suspension was left overnight at 25 °C overnight"},
+"time_min":null,"pH":null,
+"product":{"shape":"rod","tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":{"value":805,"evidence":"typical transverse and longitudinal peaks at 520 nm and 805 nm, respectively"}},
+"post_synthesis_modification":"DSPE-PEG-SH ligand functionalization"}],
+"drug_loading":[],
+"notes":"Time is overnight (no number). TEM text reports 'average width and length of 49.8 ± 2.6 nm and 11.8 ± 1.8 nm' with AR 3.88; width/length appear swapped and inconsistent, so not recorded. Sizes refer to DSPE-AuNR. Zeta -10 mV is for DSPE-PEG-SH functionalized rods, not recorded."}

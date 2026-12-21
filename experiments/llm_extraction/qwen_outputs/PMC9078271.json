@@ -1,0 +1,65 @@
+{
+ "doi": "10.1039/c7ra12735a",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "uses TOAB, DDA, and NaBH4 in toluene",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "solvent",
+     "name": "toluene",
+     "volume_mL": 5,
+     "evidence": "0.25 mM of tetra-n-octylammonium bromide (TOAB) and 0.6 mM of dodecylamine (DDA) were dissolved together in 5 mL of toluene."
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.366,
+     "concentration_mM": 570,
+     "evidence": "366 μL of 0.57 M HAuCl4 (17% in HCl solution) was added"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "mass_mg": 75.66,
+     "evidence": "75.66 mg of NaBH4 was dissolved in 1 mL of ice-cold pure water"
+    },
+    {
+     "role": "stabilizer",
+     "name": "TOAB",
+     "concentration_mM": 0.25,
+     "evidence": "0.25 mM of tetra-n-octylammonium bromide (TOAB)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "dodecylamine (DDA)",
+     "concentration_mM": 0.6,
+     "evidence": "0.6 mM of dodecylamine (DDA)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "ice-cold pure water"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "After 2 h reaction"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5.4,
+     "sd": 2.0,
+     "evidence": "The diameter of assembled SAGNPs increased to 80.2 ± 3.4 nm, compared to the 5.4 ± 2.0 nm average size of single GNPs, as measure by TEM"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of GNPs is described as 5 nm, but the TEM measurement of single GNPs is 5.4 ± 2.0 nm. The PEGylation step is described but not included in the synthesis details. The paper also mentions other GNPs (2 nm, 9 nm) and assembled SAGNPs (80.2 nm), but no synthesis details are provided for these.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

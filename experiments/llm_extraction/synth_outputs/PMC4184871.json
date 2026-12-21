@@ -1,0 +1,33 @@
+{
+  "doi": "10.1371/journal.pone.0109263",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate injected into boiling HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 100, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "into a boiling aqueous solution of HAuCl4 (100 mL, 1 mM)"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 2, "concentration_mM": 194, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "rapidly injecting a sodium citrate solution (2 mL, 194 mM)"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "into a boiling aqueous solution of HAuCl4 (100 mL, 1 mM)"},
+      "time_min": {"value": 20, "evidence": "After boiling for 20 min, the reaction flask was removed from the heat"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 13, "sd": null, "evidence": "colloidal AuNPs with an average diameter of 13 nm were prepared"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "aptamer adsorption for colorimetric sensing"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Measurement method for the 13 nm diameter is not stated."
+}

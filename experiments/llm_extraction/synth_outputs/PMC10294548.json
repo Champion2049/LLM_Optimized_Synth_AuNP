@@ -1,0 +1,22 @@
+{
+  "doi": "10.1039/d3ra03186a",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Other", "route_reason": "NaBH4 reduction of Au3+ bound to apoferritin amyloid fibril template", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "the volume of HAuCl4 salt (4 mM) added varied from 10 μl to 60 μl"},
+        {"role": "stabilizer", "name": "apoferritin amyloid fibrils", "volume_mL": 0.375, "concentration_mM": null, "concentration_pct_wv": 0.1, "amount_mmol": null, "mass_mg": null, "evidence": "APO amyloid fibrils (375 μL, 0.1 wt%)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "APO protein fibers were incubated with Au3+ ions for 15 min and subsequently reduced by NaBH4"}
+      ],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 5, "sd": 2, "evidence": "Note that the AuNPs distributed on both sides of the fibrils (mean size 5 ± 2 nm)."},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Media varied (water pH 6, HEPES pH 5, citrate pH 5); Au3+ volumes 10-60 uL; reported mean size 5 nm is across samples. Particles grown on fibril template."
+}

@@ -1,0 +1,115 @@
+{
+ "doi": "10.3390/nano13040746",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "seed solution and growth solution with sodium citrate and HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 0.025,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of HAuCl4 0.025 E-3 M was added."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 1,
+     "concentration_mM": 6.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A water solution of sodium citrate (6.0 E-2 M) was stirred vigorously and heated until the boiling temperature."
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 1,
+     "concentration_mM": 6.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Sodium citrate has two functions: it reduces Au (III) to Au (0) and coats the seed to prevent their aggregation."
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "The reaction was cooled to 90 °C."
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "Within 10 min, the color of the solution changed from yellow to bluish grey and then to soft pink."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 50,
+     "sd": null,
+     "evidence": "By repeating the process six times, nanospheres with 50 nm diameter were obtained, characterized by UV–Vis absorption spectroscopy and TEM."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 540,
+     "evidence": "The extinction spectrum in Figure 1 shows a 540 nm band due to the plasmonic resonance of 50 nm- diameter AuNS@PEG-SH."
+    }
+   },
+   "post_synthesis_modification": "PEG-SH coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "PEGylation of AuNS@Citrate",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "PEG-SH",
+     "volume_mL": 1,
+     "concentration_mM": 30,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 30,
+     "evidence": "A water solution of PEG-SH was prepared (30 mg in 1 mL) and added to 25 mL of 5 E-4 M water-dispersed AuNS@Citrate."
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 1440,
+    "evidence": "The sample was left under stirring overnight, and then purified by unlinked PEG-SH (three centrifuge cycles, 600 rpm)."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 50,
+     "sd": null,
+     "evidence": "By repeating the process six times, nanospheres with 50 nm diameter were obtained, characterized by UV–Vis absorption spectroscopy and TEM."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 540,
+     "evidence": "The extinction spectrum in Figure 1 shows a 540 nm band due to the plasmonic resonance of 50 nm- diameter AuNS@PEG-SH."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of AuNS@Citrate is a seed-mediated growth process using sodium citrate as both reducer and stabilizer. The PEGylation step is a post-synthesis modification. The TEM diameter is reported as 50 nm, and the SPR is at 540 nm. The paper does not report drug loading or encapsulation efficiency.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

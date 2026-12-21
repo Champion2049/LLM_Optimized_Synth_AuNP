@@ -1,0 +1,211 @@
+{
+ "doi": "10.1039/d2re00044j",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "modified Turkevich methodology",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "hydrogen tetrachloroaurate trihydrate",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 6.4,
+     "evidence": "6.4 mg of hydrogen tetrachloroaurate trihydrate."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate tribasic dihydrate",
+     "volume_mL": 80,
+     "concentration_mM": 2.75,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 48.5,
+     "evidence": "80 mL of a 2.75 mM citrate buffer was prepared by dissolving 48.5 mg of sodium citrate tribasic dihydrate"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate tribasic dihydrate",
+     "volume_mL": 80,
+     "concentration_mM": 2.75,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 48.5,
+     "evidence": "80 mL of a 2.75 mM citrate buffer was prepared by dissolving 48.5 mg of sodium citrate tribasic dihydrate"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "brought to a boil under intense stirring for 10 minutes"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "adding the HAuCl4 solution to the buffered mixture and leaving to react for 20 minutes"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": null,
+     "evidence": "Au NPs were found to have an average size of 15 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 530,
+     "evidence": "Au NPs were found to have an extinction maximum at 530 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seeded-growth protocol",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "silver nitrate",
+     "volume_mL": 1.7,
+     "concentration_mM": 59,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.7 mL of a silver nitrate solution (59 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate tribasic",
+     "volume_mL": 95,
+     "concentration_mM": 7.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "95 mL of a 7.2 mM sodium citrate tribasic solution"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "volume_mL": 0.2,
+     "concentration_mM": 264,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.2 mL of a fresh sodium borohydride mixture (264 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate tribasic",
+     "volume_mL": 95,
+     "concentration_mM": 7.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "95 mL of a 7.2 mM sodium citrate tribasic solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 70,
+    "evidence": "heating 95 mL of a 7.2 mM sodium citrate tribasic solution at 70 °C"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "left to react for 30 minutes"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 42,
+     "sd": null,
+     "evidence": "Ag NPs had an average size of 42 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 410,
+     "evidence": "Ag NPs had an extinction maximum at 410 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seeded-growth protocol",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "silver nitrate",
+     "volume_mL": 1.7,
+     "concentration_mM": 59,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.7 mL of silver nitrate solution (59 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 2.0,
+     "concentration_mM": 34,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2.0 mL of sodium citrate (34 mM)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": 2.0,
+     "concentration_mM": 34,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2.0 mL of sodium citrate (34 mM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 88,
+    "evidence": "heated to 88 °C under stirring"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "this final growth step was left to proceed for 2 hours"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": null,
+     "evidence": "20 nm Ag NPs"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of Au and Ag NPs. The Au NPs were synthesized using a modified Turkevich method, while the Ag NPs were synthesized using a seed-mediated growth protocol. The Ag NPs were further grown in a second step. The paper does not mention any drug loading or encapsulation.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

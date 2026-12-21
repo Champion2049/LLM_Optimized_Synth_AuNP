@@ -1,0 +1,134 @@
+{
+ "doi": "10.1039/d1na00010a",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seeded solution and growth solution with CTAB and ascorbic acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.0025,
+     "mass_mg": null,
+     "evidence": "HAuCl4, n = 2.5 × 10−6 mol"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 6e-06,
+     "mass_mg": null,
+     "evidence": "NaBH4 solution (n = 6.0 × 10−6 mol)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.001,
+     "mass_mg": null,
+     "evidence": "CTAB, n = 1.0 × 10−3 mol"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.00025,
+     "mass_mg": null,
+     "evidence": "HAuCl4 is added (n = 2.5 × 10−4 mol)"
+    },
+    {
+     "role": "surfactant",
+     "name": "oleic acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.004,
+     "mass_mg": null,
+     "evidence": "CTAB and oleic acid (n = 1.9 × 10−2 mol and 4.0 × 10−3 mol, respectively)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 8e-05,
+     "mass_mg": null,
+     "evidence": "ascorbic acid (n = 8.0 × 10−5 mol)"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HCl is then added to adjust the pH value"
+    },
+    {
+     "role": "solvent",
+     "name": "water",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "aqueous suspension of gold nanoparticles is obtained"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 9.0,
+     "sd": 1.4,
+     "evidence": "11.4 nm in diameter"
+    },
+    "rod_length_nm": {
+     "value": 60.4,
+     "sd": 10.6,
+     "evidence": "60.4 ± 10.6 nm by 9.0 ± 1.4 nm GNRs were synthesized"
+    },
+    "rod_width_nm": {
+     "value": 9.0,
+     "sd": 1.4,
+     "evidence": "60.4 ± 10.6 nm by 9.0 ± 1.4 nm GNRs were synthesized"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 1060,
+     "evidence": "the longitudinal plasmon band is centered at 1060 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The ZGO-NThs are not gold nanoparticles and are not synthesized using gold. The gold nanorods are synthesized using a seed-mediated method with CTAB and ascorbic acid. The ZGO-NThs are coupled with the gold nanorods in solution but are not part of the gold synthesis.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

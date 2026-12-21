@@ -1,0 +1,59 @@
+{
+  "doi": "10.3390/s18103537",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of boiling HAuCl4",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 100, "concentration_mM": 1.0, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "An aqueous solution of 1.0 mM, 100 mL HAuCl4 was heated to the boil"},
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 10, "concentration_mM": 38.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "38.8 mM, 10 mL of citrate sodium aqueous solution was added"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "An aqueous solution of 1.0 mM, 100 mL HAuCl4 was heated to the boil"},
+      "time_min": {"value": 15, "evidence": "The mixture was kept boiling for another 15 min and cooled to room temperature naturally."},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 13, "sd": null, "evidence": "whose average diameters were 13 nm and 37 nm respectively (Figure 1a,b)"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": {"value": -37.4, "evidence": "Zeta potentials of −37.4 eV and −12.9 eV"},
+        "spr_nm": {"value": 520, "evidence": "These GNPs exhibited maximum absorbance at around 520 nm and 530 nm (Figure 1c)."}
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of HAuCl4 added to boiling citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "reducer", "name": "sodium citrate", "volume_mL": 100, "concentration_mM": 0.4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "An aqueous solution of 0.4 mM, 100 mL citrate sodium was heated to the boil"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 24.3, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "24.3 mM, 1 mL of HAuCl4 aqueous solution was added"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "An aqueous solution of 0.4 mM, 100 mL citrate sodium was heated to the boil"},
+      "time_min": {"value": 15, "evidence": "The mixture was kept boiling for another 15 min and cooled to room temperature naturally."},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": {"value": 37, "sd": null, "evidence": "whose average diameters were 13 nm and 37 nm respectively (Figure 1a,b)"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": {"value": -12.9, "evidence": "Zeta potentials of −37.4 eV and −12.9 eV"},
+        "spr_nm": {"value": 530, "evidence": "These GNPs exhibited maximum absorbance at around 520 nm and 530 nm (Figure 1c)."}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Two sizes (13 nm and 37 nm) given as separate recipes; 13 nm = S1, 37 nm = S2. Zeta potentials are written with unit eV in the text (likely mV); taken as stated order S1 then S2. Paper is about an ELISA microplate sensor; no drug loading."
+}

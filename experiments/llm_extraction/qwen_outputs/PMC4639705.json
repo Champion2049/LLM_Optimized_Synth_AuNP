@@ -1,0 +1,70 @@
+{
+ "doi": "10.3389/fpls.2015.00984",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "peptide-mediated reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "potassium tetrachloroaurate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "incubation of the WT TMV with the potassium tetrachloroaurate led to substantial aggregation of the virus with no obvious metallization or nanoparticle formation"
+    },
+    {
+     "role": "reducer",
+     "name": "MBP TMV",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "incubation of the MBP TMV with the potassium tetrachloroaurate led to the formation of large numbers of unattached gold nanoparticles"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "no temperature specified"
+   },
+   "time_min": {
+    "value": 2880,
+    "evidence": "reactions reached their conclusion within 48 h after reaction set up"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "no pH specified"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 25,
+     "sd": 15,
+     "evidence": "large numbers of unattached gold nanoparticles of 10–40 nm size ranges were clearly visible"
+    },
+    "hydrodynamic_nm": {
+     "value": 14,
+     "evidence": "size measurements obtained using DLS approaches, which were 14–30 nm"
+    },
+    "zeta_mV": {
+     "value": -13,
+     "evidence": "gold nanoparticles had a potential of -13 ± 0.2 mV"
+    },
+    "spr_nm": {
+     "value": 550,
+     "evidence": "producing a 500–600 nm absorption band with a peak at 550 nm which indicates gold nanoparticle formation"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves the use of a modified TMV (MBP TMV) as a reducing agent for gold nanoparticle formation. The paper does not describe a commercial source or cite a prior synthesis for the gold nanoparticles. The characterization methods include TEM, AFM, DLS, UV-visible, XRD, and EDS. The gold nanoparticles are reported to have a size range of 10–40 nm by TEM and 14–30 nm by DLS. Zeta potential is reported as -13 ± 0.2 mV. SPR is observed at 550 nm. The paper also references other methods and peptides for nanoparticle synthesis but does not describe a complete synthesis for those.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

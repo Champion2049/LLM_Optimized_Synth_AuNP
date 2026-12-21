@@ -1,0 +1,50 @@
+{
+ "doi": "10.3389/fbioe.2026.1999211",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "electrodeposition",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A layer of AuNPs was electrodeposited on electrode surface in 2 mL of 1% HAuCl4 solution at −0.2 V for 40 s."
+    }
+   ],
+   "temperature_C": {
+    "value": 37,
+    "evidence": "The SH-ssDNA probe was treated with 10 µM TCEP and incubated in the dark at 37 °C for 2 h to reduce the S-S bond."
+   },
+   "time_min": {
+    "value": 40,
+    "evidence": "A layer of AuNPs was electrodeposited on electrode surface in 2 mL of 1% HAuCl4 solution at −0.2 V for 40 s."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 80,
+     "sd": null,
+     "evidence": "As shown in Supplementary Figure S1, the AuNPs assembled on the electrode surface by electrodeposition exhibited a uniformly distributed particle morphology, with an average particle size of approximately 80 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "SH-ssDNA modified"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves electrodeposition of AuNPs on a gold electrode. The particle size is reported as approximately 80 nm from Supplementary Figure S1. The SH-ssDNA modification is part of the post-synthesis modification.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

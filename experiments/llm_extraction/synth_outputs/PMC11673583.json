@@ -1,0 +1,26 @@
+{
+  "doi": "10.1021/acsnano.4c09753",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "seedless one-pot CTAB/hydroquinone/NaBH4 gold nanorod synthesis (high-throughput, varied conditions)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": null, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "fresh aqueous solutions of CTAB (100 mM), hydroquinone (60 mM), HAuCl4 (4 mM), AgNO3 (5 mM), and NaBH4 (0.3 mM) were prepared for each run"},
+        {"role": "reducer", "name": "hydroquinone", "volume_mL": null, "concentration_mM": 60, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "fresh aqueous solutions of CTAB (100 mM), hydroquinone (60 mM), HAuCl4 (4 mM), AgNO3 (5 mM), and NaBH4 (0.3 mM) were prepared for each run"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": null, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "fresh aqueous solutions of CTAB (100 mM), hydroquinone (60 mM), HAuCl4 (4 mM), AgNO3 (5 mM), and NaBH4 (0.3 mM) were prepared for each run"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": null, "concentration_mM": 5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "fresh aqueous solutions of CTAB (100 mM), hydroquinone (60 mM), HAuCl4 (4 mM), AgNO3 (5 mM), and NaBH4 (0.3 mM) were prepared for each run"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": null, "concentration_mM": 0.3, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "fresh aqueous solutions of CTAB (100 mM), hydroquinone (60 mM), HAuCl4 (4 mM), AgNO3 (5 mM), and NaBH4 (0.3 mM) were prepared for each run"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "while the entire plate was heated to 30 °C and shaken at 300 rpm"},
+      "time_min": null,
+      "pH": null,
+      "product": {"shape": "rod", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Concentrations are stock solution concentrations; volumes per well vary (concentrations of AgNO3, hydroquinone and NaBH4 are the screened variables) and are not given. Timeline: shaking 30 min after final addition, 4 h undisturbed, then overnight. Predicted lengths (30-90 nm) come from a spectral model, not TEM, so not recorded."
+}

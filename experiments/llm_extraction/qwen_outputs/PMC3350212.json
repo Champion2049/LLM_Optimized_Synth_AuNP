@@ -1,0 +1,172 @@
+{
+ "doi": "10.1021/jp212432g",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated sequential growth method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Hydrogen tetrachloroauric acid (HAuCl4·3H2O) and sodium hexachlororhodate (Na3RhCl6·12H2O), both premium grade, were purchased from Alfa Aesar."
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Cetyltrimethylammonium bromide (CTAB) and l-ascorbic acid were purchased from Acros"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 1,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 0.2 M ascorbic acid was added"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "The Au seed NRs were synthesized using the method of Nikoobakht et al.,10 as modified by He et al.11 This method involves the use of AgNO3 to promote shape and aspect ratio control during Au NR growth.12"
+    }
+   ],
+   "temperature_C": {
+    "value": 40,
+    "evidence": "The mixture was stirred for 2 h at 40 °C."
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "The mixture was stirred for 2 h at 40 °C."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_width_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 755,
+     "evidence": "The intense feature at 755 nm for the Au-only seed rod can be attributed to the longitudinal surface plasmon (LSP) resonance.18"
+    }
+   },
+   "post_synthesis_modification": "Rh deposition"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "Rh deposited onto Au seed NRs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "metal",
+     "name": "Na3RhCl6·12H2O",
+     "volume_mL": 0.15,
+     "concentration_mM": 2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Rh was deposited onto the Au NRs by reducing a 0.002 M aqueous solution of sodium hexachlororhodate on to the Au NRs. 6 mL Au NR solution was centrifuged at 6000 rpm for 1 h to remove excess CTAB and nanospheres. The supernatant was removed using a pipet, and the NRs were redispersed in 0.5 mL of ultrapure water. The molar ratio of Au:Rh was varied by mixing 0.5 mL Au NR solution with different volumes of 0.002 M Na3RhCl6·12H2O reagent (0.15, 0.643, 1.5, and 3.0 mL), giving samples with molar ratios Au:Rh of 10:1, 7:3, 1:1, and 1:2."
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 1,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 0.2 M ascorbic acid was added"
+    }
+   ],
+   "temperature_C": {
+    "value": 40,
+    "evidence": "The mixture was stirred for 2 h at 40 °C."
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "The mixture was stirred for 2 h at 40 °C."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_length_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "rod_width_nm": {
+     "value": null,
+     "sd": null,
+     "evidence": null
+    },
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 830,
+     "evidence": "A progressive damping of response and red shift of the peak from 755 to 830 nm for increasing Au:Rh molar ratios is suggestive of successful sequential deposition of Rh."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes a seed-mediated synthesis of AuRh nanorods. The Au seed nanorods were synthesized using a method involving AgNO3 for shape control. Rh was deposited onto the Au nanorods by reducing a 0.002 M aqueous solution of sodium hexachlororhodate. The molar ratio of Au:Rh was varied by mixing different volumes of the Rh reagent. The mixture was stirred for 2 h at 40 °C. The UV-vis absorption measurements showed a red shift in the surface plasmon resonance peak from 755 nm to 830 nm for increasing Au:Rh molar ratios, indicating successful Rh deposition. The paper also mentions the use of STEM imaging and simulations to study the optical response of the AuRh nanorods. The Au seed nanorods have a facet structure consistent with the Wang et al. model. The Rh deposition appears to follow an island growth mode. The paper does not provide specific size measurements for the AuRh nanorods.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

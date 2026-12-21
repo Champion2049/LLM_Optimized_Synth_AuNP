@@ -1,0 +1,64 @@
+{
+ "doi": "10.2147/ijn.s97622",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "chemical reduction method as reported by Turkevich et al.",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 100,
+     "concentration_mM": 2.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "In a typical experiment, 2 mM HAuCl4·3H2O was dissolved in 100 mL of double distilled water."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A solution of HAuCl4 was used as an Au3+ ions precursor, while sodium citrate was used as both a mild reducing and stabilizing agent."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": "The obtained colloidal solution was analyzed for the morphological analysis via transmission electron microscopy (TEM) under 40 kHz sonication energy and stored for the further morphological and other elemental analysis."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 12.5,
+     "sd": 2.5,
+     "evidence": "The lower resolution TEM image, shown in Figure 1A, shows that AuNPs are spherical in shape and within the range of 10–15 nm in diameter."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper does not provide evidence for drug loading or encapsulation efficiency. The synthesis is described as a colloidal reduction process using HAuCl4 and sodium citrate. The TEM image indicates spherical particles with a diameter range of 10–15 nm. No evidence of post-synthesis modification is provided.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

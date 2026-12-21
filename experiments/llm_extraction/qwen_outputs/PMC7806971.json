@@ -1,0 +1,184 @@
+{
+ "doi": "10.1038/s41598-020-79393-w",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction in boiling HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "adding 0.5 mL 3% (W/V) sodium citrate into boiled 50 mL 0.25 mM HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 0.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 3,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "adding 0.5 mL 3% (W/V) sodium citrate into boiled 50 mL 0.25 mM HAuCl4"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "boiled 50 mL 0.25 mM HAuCl4"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 16,
+     "sd": null,
+     "evidence": "16 nm GNS were produced by adding 0.5 mL 3% (W/V) sodium citrate into boiled 50 mL 0.25 mM HAuCl4"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "growth using 16 nm GNS as seeds",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.875,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "adding 0.875 mL 25 mM HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "hydroquinone",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "25 mM hydroquinone"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": 15,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "15 mM sodium citrate"
+    },
+    {
+     "role": "seed",
+     "name": "16 nm GNS",
+     "volume_mL": 12.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "12.5 mL as-made 16 nm GNS"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "continued stirring for 30 min at room temperature"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "continued stirring for 30 min at room temperature"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 30,
+     "sd": null,
+     "evidence": "30 nm GNS were synthesized by adding 0.875 mL 25 mM HAuCl4, 15 mM sodium citrate, 12.5 mL as-made 16 nm GNS and 25 mM hydroquinone successively into vigorously stirred MilliQ water"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "cited",
+   "route": "Other",
+   "route_reason": "CTAB capped GNS",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5.5 nm CTAB capped GNS following a previously published protocol"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "excess amount of CTAB to stabilize GNS"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5.5,
+     "sd": null,
+     "evidence": "5.5 nm CTAB capped GNS following a previously published protocol"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The 5.5 nm CTAB capped GNS synthesis was cited and not described in detail. The 16 nm and 30 nm GNS were synthesized using the Turkevich and seed-mediated methods, respectively. The 30 nm GNS used the 16 nm GNS as seeds. The 5.5 nm GNS could not be used for further experiments due to aggregation. The 16 nm and 30 nm GNS were characterized by DLS, TEM, and UV-Vis. The 30 nm GNS were stabilized with PVP after aggregation. The 16 nm GNS were stabilized with transferrin. The 30 nm GNS were not stabilized with transferrin. The 16 nm GNS were used for aggregate study and as seeds for the 30 nm GNS. The 30 nm GNS were synthesized by adding HAuCl4, sodium citrate, 16 nm GNS, and hydroquinone to MilliQ water. The 30 nm GNS were characterized by DLS, TEM, and UV-Vis. The 16 nm GNS were used for aggregate study and as seeds for the 30 nm GNS. The 30 nm GNS were synthesized by adding HAuCl4, sodium citrate, 16 nm GNS, and hydroquinone to MilliQ water. The 30 nm GNS were characterized by DLS, TEM, and UV-Vis. The 16 nm GNS were used for aggregate study and as seeds for the 30 nm GNS. The 30 nm GNS were synthesized by adding HAuCl4, sodium citrate, 16 nm GNS, and hydroquinone to MilliQ water. The 30 nm GNS were characterized by DLS, TEM, and UV-Vis.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

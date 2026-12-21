@@ -1,0 +1,32 @@
+{
+  "doi": "10.1186/s13036-023-00351-x",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "HAuCl4 reduced with sodium borohydride in sodium formate solution at room temperature",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 20, "concentration_mM": 0.2, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "20 mL aqueous solution of HCOONa (1 mM) and HAuCl4 (0.0002 M)"},
+        {"role": "reducer", "name": "sodium formate", "volume_mL": 20, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "20 mL aqueous solution of HCOONa (1 mM) and HAuCl4 (0.0002 M)"},
+        {"role": "reducer", "name": "sodium borohydride", "volume_mL": 0.1, "concentration_mM": 500, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "0.1 mL of sodium borohydride solution a (0.5 M)"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "other",
+        "tem_diameter_nm": {"value": 50, "sd": null, "evidence": "size of approximately 50 nm"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 590, "evidence": "The absorbance peak of synthesized Au NPs was located at 590 nm"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Carbon dot synthesis (citrus macroptera) is not gold and is omitted. Gold synthesis: stirred 10 min at room temperature, then 0.1 mL NaBH4 added and stirred 30 min — two stages, no total time stated, so time_min is null; temperature is room temperature (no °C given); HCOONa role not stated in text, treated as reducer; 'non-spherical' shape mapped to 'other'; NaBH4 solution is labeled 'solution a' in the text"
+}

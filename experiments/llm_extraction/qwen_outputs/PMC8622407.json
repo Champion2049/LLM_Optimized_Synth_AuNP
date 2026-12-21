@@ -1,0 +1,138 @@
+{
+ "doi": "10.3390/pharmaceutics13111896",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "ceftriaxone acts as both reducing and capping agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "reaction mixture consisted of 1 mM HAuCl4 in 50 mM phosphate buffer at pH 7.4"
+    },
+    {
+     "role": "reducer",
+     "name": "ceftriaxone",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "adding ceftriaxone at concentrations of 50, 100, 150, 200, and 250 µg/mL"
+    }
+   ],
+   "temperature_C": {
+    "value": 40,
+    "evidence": "temperature of 40 °C"
+   },
+   "time_min": {
+    "value": 4320,
+    "evidence": "incubating for 48 h"
+   },
+   "pH": {
+    "value": 7.4,
+    "evidence": "in 50 mM phosphate buffer at pH 7.4"
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 21,
+     "sd": 1,
+     "evidence": "size of the GNPs and CGNPs were confirmed to be 10.2 ± 1 and 21 ± 1 nm, respectively"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 95.07,
+     "evidence": "Z-average size by DLS for GNPs and CGNPs was estimated as 51.59 and 95.07 nm, respectively"
+    },
+    "zeta_mV": {
+     "value": -25.7,
+     "evidence": "Zeta potential of GNPs and CGNPs was found to be −16.6 and −25.7 mV, respectively"
+    },
+    "spr_nm": {
+     "value": 536,
+     "evidence": "CGNPs showed maximum absorption at 536 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "bromelain acts as both reducing and capping agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "synthesized GNPs by bromelain (where bromelain acts as a reducing as well as stabilizing agent) to keep them as control naked GNPs (without ceftriaxone)"
+    },
+    {
+     "role": "reducer",
+     "name": "bromelain",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "bromelain acts as a reducing as well as stabilizing agent"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 10.2,
+     "sd": 1,
+     "evidence": "size of the GNPs and CGNPs were confirmed to be 10.2 ± 1 and 21 ± 1 nm, respectively"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 51.59,
+     "evidence": "Z-average size by DLS for GNPs and CGNPs was estimated as 51.59 and 95.07 nm, respectively"
+    },
+    "zeta_mV": {
+     "value": -16.6,
+     "evidence": "Zeta potential of GNPs and CGNPs was found to be −16.6 and −25.7 mV, respectively"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "GNPs (control/without ceftriaxone showed absorption λmax at 520 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "ceftriaxone",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_efficiency_pct",
+   "definition_given": null,
+   "value": 79.92,
+   "particle_size_nm": 21,
+   "surface_chemistry": null,
+   "evidence": "loading efficiency percentage was estimated as 79.92% and 79.80%, respectively, for the methods used"
+  }
+ ],
+ "notes": "The CGNPs synthesis (S1) uses ceftriaxone as both reducing and capping agent. The control GNPs (S2) use bromelain as both reducing and capping agent. The drug loading is reported for CGNPs (S1).",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,136 @@
+{
+ "doi": "10.3390/nano11051149",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "HAuCl4 solution brought to reflux and mixed with sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an aqueous solution of HAuCl4 (0.5 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": 1.7,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "mixed with 1.7 mM sodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "brought to reflux"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "mixed with 1.7 mM sodium citrate for 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 14,
+     "sd": null,
+     "evidence": "AuNPs with a 14 nm diameter"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "plasmon band at 520 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Growth of 14 nm AuNPs in HAuCl4 and sodium citrate with NH2OH·HCl",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an aqueous solution of HAuCl4 (0.25 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "NH2OH·HCl",
+     "volume_mL": null,
+     "concentration_mM": 1.96,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a solution of NH2OH·HCl (1.96 mM) was then added"
+    },
+    {
+     "role": "stabilizer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an aqueous solution of HAuCl4 (0.25 mM) and of sodium citrate (0.5 mM)"
+    },
+    {
+     "role": "seed",
+     "name": "14 nm AuNPs",
+     "volume_mL": null,
+     "concentration_mM": 0.0125,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.0125 mM of as-prepared 14 nm AuNPs were added"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 15,
+    "evidence": "the reaction was left to stir for 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 46,
+     "sd": null,
+     "evidence": "AuNPs with a 46 nm diameter"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "plasmon band at 520 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the preparation of AuNPs via the Turkevich method and a modified Brown method. The 14 nm AuNPs were synthesized using HAuCl4 and sodium citrate under reflux. The 46 nm AuNPs were synthesized by adding 14 nm AuNPs as seeds to a solution of HAuCl4 and sodium citrate with NH2OH·HCl. The paper also describes the preparation of PS and PET particles, but these are not gold nanoparticles and are not included in the syntheses. The paper reports the detection of PS and PET particles using SERS substrates made with the AuNPs. The paper does not describe any drug loading or encapsulation.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

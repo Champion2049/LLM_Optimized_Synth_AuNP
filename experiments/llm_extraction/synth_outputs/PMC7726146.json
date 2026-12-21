@@ -1,0 +1,51 @@
+{
+  "doi": "10.1038/s41467-020-20060-z",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/HAuCl4/NaBH4 seed for gold nanorods",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 2.5, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "2.5 ml of 0.5 mM HAuCl4"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 2.5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "2.5 ml of 0.2 M Cetyltrimethylammonium bromide"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.3, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "300 μl of 0.01 M NaBH4"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 4, "evidence": "were mixed using an ultrasonic bath for 4 min at 25–28 °C"},
+      "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/AgNO3/ascorbic acid growth of seeds into rods",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.012, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "12 μl of seed solution was added"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 ml of 1 mM HAuCl4"},
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 ml of 0.2 M CTAB"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.28, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "280 μl of 4 mM AgNO3"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.07, "concentration_mM": 78.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "70 μl of 78.8 mM ascorbic acid"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": {"value": 26.5, "evidence": "their zeta potential was +26.5 mV"},
+        "spr_nm": {"value": 789, "evidence": "The synthesized GNRs showed a maximum absorption peak at 789 nm in water"}
+      },
+      "post_synthesis_modification": "PEG (NH2-PEG-SH) surface modification; zeta potential and absorption peak reported for the PEGylated rods"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "No rod dimensions are given in the excerpt. Zeta potential measured on PEGylated GNRs."
+}

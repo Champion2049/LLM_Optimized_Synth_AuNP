@@ -1,0 +1,78 @@
+{
+ "doi": "10.1038/s41598-019-44256-6",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "custom synthesis using aspartic acid and chloroauric acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "For synthesis of AuNPs, 3 ml of aspartic acid (100 mM) was added at a constant flow rate (0.1 ml/min.) to the boiling chloroauric acid."
+    },
+    {
+     "role": "reducer",
+     "name": "aspartic acid",
+     "volume_mL": 3,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "For synthesis of AuNPs, 3 ml of aspartic acid (100 mM) was added at a constant flow rate (0.1 ml/min.) to the boiling chloroauric acid."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "For synthesis of AuNPs, 3 ml of aspartic acid (100 mM) was added at a constant flow rate (0.1 ml/min.) to the boiling chloroauric acid."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": 2,
+     "evidence": "The average size thus obtained for AuNPs was 15 ± 2 nm whereas that of Pep-H-AuNPs was 20 ± 4 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 523,
+     "evidence": "The absorption spectra of gold nanoparticles (Fig. 6a) showed the absorption maxima at 523 nm that exhibits a red shift to 526 nm for Pep-H-AuNPs due to increased size and change in surface plasmon resonance (SPR)."
+    }
+   },
+   "post_synthesis_modification": "peptide conjugation"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "Pep-H",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_efficiency_pct",
+   "definition_given": "The loading efficiency was defined as the amount of peptide entrapped per mg of nanoparticles and was calculated as: Loading efficiency = (Total amount of peptide - Amount of unbound peptide) × 100 / Weight of Nanoparticles",
+   "value": 3.7,
+   "particle_size_nm": 20,
+   "surface_chemistry": "peptide conjugation via –CO-NH- linkage",
+   "evidence": "The loading efficiency i.e. amount of peptide entrapped per mg of nanoparticles was 3.7% (Table 2)."
+  }
+ ],
+ "notes": "The paper describes a synthesis of gold nanoparticles using aspartic acid and chloroauric acid. The product is modified with a peptide (Pep-H) via a –CO-NH- linkage. The drug loading efficiency is reported as 3.7%. The paper also references other studies involving CSNPs (chitosan nanoparticles) but these are not gold-based and are not included in the syntheses.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

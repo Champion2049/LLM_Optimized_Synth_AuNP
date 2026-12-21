@@ -1,0 +1,131 @@
+{
+ "doi": "10.2147/ijn.s329621",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "gold seed growth method with CTAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 9.4,
+     "concentration_mM": 10,
+     "evidence": "94 μL of 10 mM HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10,
+     "evidence": "0.6 mL of 0.01 M NaBH4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 8.5,
+     "concentration_mM": 100,
+     "evidence": "8.5 mL of 0.1 M CTAB"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 10,
+     "evidence": "208 μL of 10 mM HAuCl4"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.09,
+     "concentration_mM": 10,
+     "evidence": "90 μL of 10 mM AgNO3"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.8,
+     "concentration_mM": 100,
+     "evidence": "800 μL of 0.1 M ascorbic acid"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 10,
+     "concentration_mM": 100,
+     "evidence": "10 mL of 0.1 M CTAB"
+    }
+   ],
+   "temperature_C": {
+    "value": 26,
+    "evidence": "the temperature of the growth medium was kept constant at 26 °C"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "the solution was heated for another 30 min"
+   },
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 7,
+     "evidence": "GNRs exhibited a rod morphology with dimensions of ∼41 nm × 7 nm"
+    },
+    "rod_length_nm": {
+     "value": 41,
+     "evidence": "GNRs exhibited a rod morphology with dimensions of ∼41 nm × 7 nm"
+    },
+    "spr_nm": {
+     "value": 980,
+     "evidence": "GNRs had an apparent surface plasmonic resonance band at ∼980 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": null,
+   "metric": "encapsulation_efficiency_pct",
+   "definition_given": null,
+   "value": 43.3,
+   "particle_size_nm": 230,
+   "surface_chemistry": "liposomes with DSPE-PEG2000-FA",
+   "evidence": "the maximum encapsulating efficiency of DOX was 43.3% ± 5.9%"
+  },
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": null,
+   "metric": "loading_efficiency_pct",
+   "definition_given": null,
+   "value": 29.8,
+   "particle_size_nm": 230,
+   "surface_chemistry": "liposomes with DSPE-PEG2000-FA",
+   "evidence": "the loading efficiency was 29.8% ± 3.3%"
+  },
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": null,
+   "metric": "encapsulation_efficiency_pct",
+   "definition_given": null,
+   "value": 28.6,
+   "particle_size_nm": 230,
+   "surface_chemistry": "liposomes with DSPE-PEG2000-FA",
+   "evidence": "the maximal encapsulation efficiency (28.6% ± 4.6%)"
+  },
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": null,
+   "metric": "loading_efficiency_pct",
+   "definition_given": null,
+   "value": 22,
+   "particle_size_nm": 230,
+   "surface_chemistry": "liposomes with DSPE-PEG2000-FA",
+   "evidence": "the loading efficiency (22% ± 6%)"
+  }
+ ],
+ "notes": "The synthesis of gold nanorods (GNRs) is described in detail, including the preparation of CTAB-capped Au seeds and the growth solution. The GNRs have a rod morphology with a longitudinal surface plasma resonance band at 980 nm. The drug loading data for doxorubicin (DOX) in the liposomes is reported with encapsulation and loading efficiencies. The paper also mentions the use of microfluidic technology for liposome preparation and the effect of photothermal treatment on drug release.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

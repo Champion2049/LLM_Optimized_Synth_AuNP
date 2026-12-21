@@ -1,0 +1,213 @@
+{
+ "doi": "10.1039/c8ra09422e",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2.5,
+     "concentration_mM": 1.0,
+     "evidence": "2.5 mL of HAuCl4 (1 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 10.0,
+     "evidence": "0.6 mL of a freshly prepared NaBH4 (10 mM) solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 7.5,
+     "concentration_mM": 100.0,
+     "evidence": "7.5 mL of CTAB (0.1 M)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 120,
+     "concentration_mM": 1.0,
+     "evidence": "120 mL of 1 mM HAuCl4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 132,
+     "concentration_mM": 100.0,
+     "evidence": "132 mL of 0.1 M CTAB"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 2.4,
+     "concentration_mM": 10.0,
+     "evidence": "2.4 mL of a 10 mM aqueous solution of AgNO3"
+    },
+    {
+     "role": "reducer",
+     "name": "L-AA",
+     "volume_mL": 1.92,
+     "concentration_mM": 100.0,
+     "evidence": "1.92 mL of 0.1 M L-AA"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": 2.2,
+     "concentration_mM": 2000.0,
+     "evidence": "2.2 mL of 2 M HCl"
+    }
+   ],
+   "temperature_C": {
+    "value": 28,
+    "evidence": "at 28 °C"
+   },
+   "time_min": {
+    "value": 300,
+    "evidence": "The GNRs were aged for 5 h to ensure full growth at 28 °C."
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 12.0,
+     "sd": 1.2,
+     "evidence": "the average length and width of the bare GNRs was 45 ± 2.5 nm and 12 ± 1.2 nm"
+    },
+    "rod_length_nm": {
+     "value": 45.0,
+     "sd": 2.5,
+     "evidence": "the average length and width of the bare GNRs was 45 ± 2.5 nm and 12 ± 1.2 nm"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 35.0,
+     "evidence": "The zeta potential for the CTAB-GNRs was 35 ± 1.7 mV"
+    },
+    "spr_nm": {
+     "value": 822.0,
+     "evidence": "GNRs with a peak absorption wavelength of 822 nm"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "drug conjugation",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "HY-PEG-SH",
+     "volume_mL": 1.0,
+     "concentration_mM": 10.0,
+     "evidence": "A portion of HY-PEG-SH (10 mM, 1 mL) was added into 9 mL of CTAB-GNR solution"
+    },
+    {
+     "role": "drug",
+     "name": "DOX",
+     "mass_mg": 10.8,
+     "evidence": "an excess amount of DOX (10.8 mg)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 1440,
+    "evidence": "The mixed solution was stirred for 48 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 16.0,
+     "evidence": "The charge slightly increased to 16 ± 1.7 mV."
+    },
+    "spr_nm": {
+     "value": 828.0,
+     "evidence": "the longitudinal peaks at 822 nm experienced a slight red-shift to 828 nm"
+    }
+   },
+   "post_synthesis_modification": "DOX conjugation via hydrazone"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "ligand conjugation",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "FA-PEG-SH",
+     "volume_mL": 1.0,
+     "concentration_mM": 5.0,
+     "evidence": "2 mL of FA-PEG-SH and SH-PEG-SH mixed solution (5 mM, v : v = 1 : 1) was added"
+    },
+    {
+     "role": "other",
+     "name": "SH-PEG-SH",
+     "volume_mL": 1.0,
+     "concentration_mM": 5.0,
+     "evidence": "2 mL of FA-PEG-SH and SH-PEG-SH mixed solution (5 mM, v : v = 1 : 1) was added"
+    },
+    {
+     "role": "other",
+     "name": "Mal-c(RGD)",
+     "volume_mL": null,
+     "concentration_mM": 5.0,
+     "evidence": "Mal-c(RGD) (5 mM)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 360,
+    "evidence": "stirred under an argon atmosphere for 6 h"
+   },
+   "pH": {
+    "value": 7.4,
+    "evidence": "PBS, pH = 7.4"
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": 8.0,
+     "evidence": "The net positive charge on the final FA/RGD-DOX-hz-GNRs after targeted modification was 8 ± 1.9 mV"
+    },
+    "spr_nm": {
+     "value": 828.0,
+     "evidence": "the longitudinal peak at 828 nm in physiological medium"
+    }
+   },
+   "post_synthesis_modification": "PEGylation with folate and c(RGD)"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 45,
+   "surface_chemistry": "HY-PEG-SH, then DOX via hydrazone",
+   "evidence": "an excess amount of DOX (10.8 mg), with reference to the drug binding hydrazide residues of PEG, was added"
+  }
+ ],
+ "notes": "The drug loading content is not quantified as a percentage in the text. The particle size refers to the length of the GNRs.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

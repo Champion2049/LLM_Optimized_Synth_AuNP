@@ -1,0 +1,25 @@
+{
+  "doi": "10.3390/bios13050536",
+  "syntheses": [
+    {
+      "id": "S1", "source": "cited", "route": "Other", "route_reason": "prepared as in previous work, no recipe", "uses_seed_from": null,
+      "reagents": [],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": {"value": 20, "sd": null, "evidence": "AuNPs with an average size of 20 nm were prepared according to the previous experiment [17]."}, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "DON-HRP conjugation"
+    },
+    {
+      "id": "S2", "source": "described", "route": "Other", "route_reason": "PAMAM dendrimer-templated NaBH4 reduction of HAuCl4", "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 1, "concentration_mM": 30, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of 30 mM HAuCL4 solution and 1.5 mL of PAMAM (1.0 wt%) were mixed for 60 min"},
+        {"role": "stabilizer", "name": "PAMAM dendrimer", "volume_mL": 1.5, "concentration_mM": null, "concentration_pct_wv": 1.0, "amount_mmol": null, "mass_mg": null, "evidence": "1 mL of 30 mM HAuCL4 solution and 1.5 mL of PAMAM (1.0 wt%) were mixed for 60 min"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 1, "concentration_mM": 500, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "Then 1 mL of 0.5 mol/L NaBH4 solution was added into the solution and stirred for another 30 min."}
+      ],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": "PAMAM coating; EDC/NHS activation and DON-HRP conjugation"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "AuNPs/PAMAM TEM size is given as a range (5~8 nm), not a single value, so tem_diameter_nm left null. Stirring stages 60 min then 30 min."
+}

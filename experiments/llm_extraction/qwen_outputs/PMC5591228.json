@@ -1,0 +1,76 @@
+{
+ "doi": "10.1038/s41598-017-10777-1",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "reduction of GO with nisin peptides",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·4H2O",
+     "volume_mL": null,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "5 mg/mL of nisin peptides were added to an aqueous solution of 0.5 mM HAuCl4∙4H2O"
+    },
+    {
+     "role": "reducer",
+     "name": "nisin peptides",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 2.5,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "thermostable nisin peptides (2.5% [w/w], approximately 1 × 106 IU/g)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "GO",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.8,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "GO (0.8 mg/mL) was then dispersed in the above mixture under sonication for 1 h"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "incubated for 2 h at 25 °C room temperature"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "incubated for 2 h at 25 °C room temperature"
+   },
+   "pH": {
+    "value": 6.8,
+    "evidence": "in phosphate buffer (pH 6.8)"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 25,
+     "sd": null,
+     "evidence": "The average diameter of the AuNPs was 25 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 530,
+     "evidence": "the appearance of an absorption peak at ~530 nm for rGO and ~530 nm for NAuNPs was observed by UV-Vis spectroscopy"
+    }
+   },
+   "post_synthesis_modification": "reduced graphene oxide (rGO) coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of rGO is mentioned but not detailed as a separate synthesis. The NAu-rGO nanocomposite is the main product. The absorbance at 540 nm is reported as characteristic of Au NPs. TEM micrographs show AuNPs with an average diameter of 25 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

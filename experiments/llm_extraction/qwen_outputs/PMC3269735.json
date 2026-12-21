@@ -1,0 +1,100 @@
+{
+ "doi": "10.3390/ijms13011018",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of HAuCl4 with NaBH4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 0.05,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of 5 × 10−5 M HAuCl4 water solution"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 3.4,
+     "concentration_mM": 150,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "freshly prepared 0.15 M solution of NaBH4 (3.4 mL)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "3-mercaptopropionic acid",
+     "volume_mL": 34,
+     "concentration_mM": 3.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "34 mL of 3.25 × 10−3 M ethanol solution of 3-mercaptopropionic acid"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "under an ice bath"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "stirred for one hour"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 521,
+     "evidence": "absorption spectrum of the gold nanoparticles in solution (Figure 1a) features prominent plasmon resonance at 521 nm"
+    }
+   },
+   "post_synthesis_modification": "coated with 3-mercaptopropionic acid"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "Atto488",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": 5.41e-08,
+   "particle_size_nm": null,
+   "surface_chemistry": "streptavidin-biotin linkage",
+   "evidence": "The following concentrations of dye molecules were used: Atto488: 5.41 × 10−8"
+  },
+  {
+   "drug": "Atto520",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": 4.1e-08,
+   "particle_size_nm": null,
+   "surface_chemistry": "streptavidin-biotin linkage",
+   "evidence": "Atto520: 4.1 × 10−8"
+  },
+  {
+   "drug": "Atto550",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": 3.67e-07,
+   "particle_size_nm": null,
+   "surface_chemistry": "streptavidin-biotin linkage",
+   "evidence": "Atto550: 3.67 × 10−7"
+  }
+ ],
+ "notes": "The synthesis of AuNP–S–COOH nanoparticles is described in detail. The drug loading values refer to the concentration of Atto dyes used in the conjugation process. The plasmon resonance of the nanoparticles is reported at 521 nm. The post-synthesis modification involves coating with 3-mercaptopropionic acid and subsequent conjugation via streptavidin-biotin linkage.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

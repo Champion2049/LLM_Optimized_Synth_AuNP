@@ -1,0 +1,80 @@
+{
+ "doi": "10.1002/open.201800101",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "uses USP and thermal decomposition with H2",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "Au(NO3)3",
+     "volume_mL": 300,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 3000,
+     "evidence": "Au(NO3)3 (3 g) was added to HNO3 (300 mL)"
+    },
+    {
+     "role": "solvent",
+     "name": "HNO3",
+     "volume_mL": 300,
+     "concentration_mM": null,
+     "concentration_pct_wv": 35,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HNO3 with a 35 % water content was added as the solvent"
+    },
+    {
+     "role": "pH",
+     "name": "NH4OH",
+     "volume_mL": 300,
+     "concentration_mM": null,
+     "concentration_pct_wv": 75,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "NH4OH with a 75 % water content was added for neutralization"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "heated under reflux conditions (T≤100 °C)"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "heated under reflux conditions (t=1 h)"
+   },
+   "pH": {
+    "value": 6,
+    "evidence": "neutralization (pH 6–7)"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 2,
+     "sd": null,
+     "evidence": "uniformly dispersed 2–3 nm AuNPs"
+    },
+    "hydrodynamic_nm": {
+     "value": 15,
+     "evidence": "group 1 contained 5.3 % AuNPs with a diameter (2 r) <15 nm"
+    },
+    "zeta_mV": {
+     "value": 33.5,
+     "evidence": "surface ζ potential with standard deviation (SD) was (33.5±2.1) mV"
+    },
+    "spr_nm": {
+     "value": 528,
+     "evidence": "maximum SPR bands appears at around λ max=528 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves multiple steps including evaporation, microexplosions, and thermal conversion with H2. The final AuNPs are stabilized by NO2− and NO3− ions formed during the process. The DLS data indicates a polydisperse size distribution with three groups of particles.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

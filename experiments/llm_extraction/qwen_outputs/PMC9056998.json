@@ -1,0 +1,60 @@
+{
+ "doi": "10.1039/d0ra06806c",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of 1 mM HAuCl4 solution"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of a 1% aqueous solution of trisodium citrate dihydrate"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "kept in an Erlenmeyer flask on a stirring hot plate and bring the solution to a rolling boil"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "As soon as the solution has turned deep red after 10 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": null,
+     "evidence": "average particle size ∼15 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PEDOT:PSS-AuNPs nanocomposite"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of AuNPs is described in detail, but no drug loading or encapsulation data is reported in the provided text.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

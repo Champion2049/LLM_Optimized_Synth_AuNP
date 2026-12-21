@@ -1,0 +1,77 @@
+{
+ "doi": "10.3390/nano7020043",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of gold ions with sodium borohydride in the presence of a stabilizer",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "hydrogen tetrachloroaurate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 50,
+     "evidence": "dissolving 50 mg of hydrogen tetrachloroaurate into 50 mL of methanol"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 50,
+     "evidence": "50 mg of sodium borohydride dissolved in 5 mL of water"
+    },
+    {
+     "role": "stabilizer",
+     "name": "LA",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 50,
+     "evidence": "a solution which was prepared by dissolving 50 mg of LA into 50 mL of methanol"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "room temperature"
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "After one hour"
+   },
+   "pH": {
+    "value": 9,
+    "evidence": "stored as a water solution, at pH ≈ 9"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10,
+     "sd": null,
+     "evidence": "TEM analysis of the LA protected Au NPs showed an average size of about 10 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 16,
+     "evidence": "fully coated Au NPs with an average size of 16 nm are obtained in this way"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 510,
+     "evidence": "the UV-Vis spectrum showed the expected plasmon resonance band at about 510 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of compounds V–VII but does not mention their use in drug loading or conjugation with the Au NPs. The TEM and DLS sizes refer to the same synthesis (S1).",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

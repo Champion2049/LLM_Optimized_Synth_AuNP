@@ -1,0 +1,23 @@
+{
+  "doi": "10.3390/s18061759",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Turkevich",
+      "route_reason": "boiling HAuCl4 reduced with trisodium citrate",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 50, "concentration_mM": 0.88, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "HAuCl4 solution (0.88 mM, 50 mL)"},
+        {"role": "reducer", "name": "trisodium citrate", "volume_mL": 6, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null, "evidence": "trisodium citrate solution (1%, 6 mL)"}
+      ],
+      "temperature_C": {"value": null, "boiling_or_reflux": true, "evidence": "was heated to boiling with vigorous stirring for about 15 min"},
+      "time_min": null, "pH": null,
+      "product": {"shape": null,
+        "tem_diameter_nm": {"value": 12.3, "sd": 1.1, "evidence": "the average diameter of the AuNPs is 12.3 ± 1.1 nm"},
+        "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null,
+        "spr_nm": {"value": 518, "evidence": "The peak wavelength and the peak absorbance of the AuNP solution was around 518 nm"}},
+      "post_synthesis_modification": "self-assembled on thiol-silanized optical fiber"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Boiling after citrate addition: 10 min plus a further 10 min after ruby-red colour (stages), so time_min null."
+}

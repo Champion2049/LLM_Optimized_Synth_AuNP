@@ -1,0 +1,41 @@
+{
+  "doi": "10.1016/j.ultsonch.2023.106437",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Seed-Mediated (CTAB rods)", "route_reason": "CTAB/NaBH4 seed", "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 5, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "mixing 5 ml of CTAB (200 mM) and 5 ml of HAuCl4·3H2O (0.5 mM)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 0.5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "mixing 5 ml of CTAB (200 mM) and 5 ml of HAuCl4·3H2O (0.5 mM)"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.6, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "600 μl of ice-cold NaBH4 (10 mM) was added all at once"}
+      ],
+      "temperature_C": null, "time_min": null, "pH": null,
+      "product": {"shape": null, "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Seed-Mediated (CTAB rods)", "route_reason": "CTAB growth solution with AgNO3 and ascorbic acid", "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 10, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "mixing 10 ml of CTAB (200 mM) and 10 ml of HAuCl4·3H2O (1 mM)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 10, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "mixing 10 ml of CTAB (200 mM) and 10 ml of HAuCl4·3H2O (1 mM)"},
+        {"role": "shape_director", "name": "AgNO3", "volume_mL": 0.1, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "100 μl of AgNO3 (10 mM) and 170 μl of ascorbic acid (78.8 mM)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 0.17, "concentration_mM": 78.8, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "100 μl of AgNO3 (10 mM) and 170 μl of ascorbic acid (78.8 mM)"},
+        {"role": "seed", "name": "seed solution", "volume_mL": 0.024, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "initiated by the addition of 24 μl of the seed solution"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 240, "evidence": "stirred for 10 s and left undisturbed for 4 h in the dark"},
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 51, "sd": 5, "evidence": "average longitudinal length of 51 ± 5 nm and transversal diameter of 23 ± 3 nm"},
+        "rod_width_nm": {"value": 23, "sd": 3, "evidence": "average longitudinal length of 51 ± 5 nm and transversal diameter of 23 ± 3 nm"},
+        "hydrodynamic_nm": {"value": 69, "evidence": "The average particle lengths of AuNRsCTAB and AuNRsALG were 50 ± 1 and 69 ± 4 nm, respectively"},
+        "zeta_mV": {"value": -24, "evidence": "–24 ± 2 mV for AuNRsALG"},
+        "spr_nm": {"value": 642, "evidence": "Coating with sodium alginate shifted longitudinal LSPR from 652 to 642 nm."}
+      },
+      "post_synthesis_modification": "0.1 wt% sodium alginate coating"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "TEM, hydrodynamic, zeta and SPR values reported are for the alginate-coated rods (AuNRsALG); CTAB-capped rods had hydrodynamic 50 nm, LSPR 652 nm."
+}

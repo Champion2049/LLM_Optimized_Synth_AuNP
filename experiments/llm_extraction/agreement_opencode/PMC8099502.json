@@ -1,0 +1,62 @@
+{
+  "doi": "10.1016/j.btre.2021.e00612",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "one-step biogenic reduction using Vigna radiata seed exudate",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": null,
+          "concentration_mM": 10,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "10 mM gold solution was added, to the round bottom flask containing seed exudate while stirring, and left for 4−6 h."
+        },
+        {
+          "role": "reducer",
+          "name": "Vigna radiata (mung bean) seed exudate",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "Filtrate was used as a bio-reductant."
+        },
+        {
+          "role": "stabilizer",
+          "name": "Vigna radiata seed exudate biomolecules",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "the seed exudates act as a ligand that stabilizes gold nanoparticles"
+        }
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {
+          "value": 548,
+          "evidence": "The AuNPs formation was clearly identified by the distinctive surface plasmon resonance [SPR] band centered at 548 nm."
+        }
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Procedure adapted from Lukman et al. [37] but described in brief, recorded as described. Seed exudate preparation: seeds surface-sterilized with 1% H2O2, washed, soaked at 4 g/10 mL distilled water overnight in the dark at room temperature, centrifuged at 6000 rpm for 5 min and filtered. Reaction is at normal room temperature (no numeric temperature given). Reaction time is stated as a range 'left for 4−6 h' (240–360 min), so time_min is null. TEM size is reported only as ranges: 'size falls mostly in the range of 4−10 nm' and 'ranged between 2–10 nm ... most of them fall in the range of 4−6 nm', with no single mean diameter/SD, so tem_diameter_nm is null; XRD crystallite size 12.6 nm (Debye-Scherrer), Williamson-Hall average crystallite size ∼5.54 nm, and SPR-calculated particle size r∼5.34 nm are not TEM/SEM values. Shape stated as 'mostly spherical in nature' and 'spherical to pseudo spherical shaped'."
+}

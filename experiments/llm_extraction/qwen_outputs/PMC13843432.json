@@ -1,0 +1,117 @@
+{
+ "doi": "10.1002/cssc.71243",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "Glycerol carbonate-mediated synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 2.0,
+     "concentration_mM": 2.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A 2.00 mM Au(III) stock solution was prepared by dissolving the gold salt in GlyC under stirring."
+    },
+    {
+     "role": "solvent",
+     "name": "Glycerol carbonate",
+     "volume_mL": 2.0,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A 2.00 mM Au(III) stock solution was prepared by dissolving the gold salt in GlyC under stirring."
+    }
+   ],
+   "temperature_C": {
+    "value": 100.0,
+    "evidence": "The reaction temperatures were set to 60.0, 80.0, 100.0, and 120.0 °C using a heating block (VWR Digital Dual Heat Block), and reaction times of 0.5, 1, 2, 5, 10, 15, and 30 min were examined, with mixing time defined as t = 0."
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "We found that a 15 min reaction time at 100.0 °C using 0.20 mM of HAuCl4 provided the best AuNPs sample in terms of size distribution and stability (Figure 1)."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 35,
+     "sd": null,
+     "evidence": "The average particle size increased from ~15 nm at short reaction times to ~35 nm at 30 min, with minimal dependence on incubation time (Figure 2a,c)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 35,
+     "evidence": "The average particle size increased from ~15 nm at short reaction times to ~35 nm at 30 min, with minimal dependence on incubation time (Figure 2a,c)."
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 533,
+     "evidence": "UV–vis spectroscopy confirmed the presence of characteristic SPR bands near 533 nm."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "Citrate-mediated synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 0.0161,
+     "concentration_mM": 25.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "An aqueous Au(III) stock solution (16.1 µL, 25.0 mM) was then added, giving an initial HAuCl4 concentration of 0.20 mM."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate dihydrate",
+     "volume_mL": 2.0,
+     "concentration_mM": 2.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "An aqueous citrate solution (2.00 mL, 2.0 mM) was preheated at 100.0 °C for 15 min in a test tube using a heating block."
+    }
+   ],
+   "temperature_C": {
+    "value": 100.0,
+    "evidence": "The mixture was mixed and maintained at 100.0 °C for 15 min."
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "The mixture was mixed and maintained at 100.0 °C for 15 min."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 533,
+     "evidence": "UV–vis spectroscopy confirmed the presence of characteristic SPR bands near 533 nm."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper reports multiple synthesis conditions for AuNPs using glycerol carbonate (GlyC) and compares them with a citrate-mediated synthesis. The optimal conditions for GlyC-mediated synthesis were found to be 100.0 °C and 0.20 mM HAuCl4 for 15 min. The particle size increased with reaction time, from ~15 nm to ~35 nm. The SPR peak was consistently observed at 533 nm. The citrate-mediated synthesis was also performed under the same conditions for comparison. The paper also tested propylene carbonate and ethylene carbonate but found they could not produce AuNPs.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

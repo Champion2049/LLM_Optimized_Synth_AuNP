@@ -1,0 +1,69 @@
+{
+ "doi": "10.1016/j.ultsonch.2021.105648",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "color change from colorless to purplish-red and use of trisodium citrate as reducer",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·4H2O",
+     "volume_mL": 60,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "one milliliter of HAuCl4·4H2O (5 g/L solutions) was first poured in a flask (150 vol) containing 60 mL of ultrapure water"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 0.7,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "700 μL trisodium citrate (1% concentration)"
+    }
+   ],
+   "temperature_C": {
+    "value": 120,
+    "evidence": "boiled the solution at 120 °C for 1 min and then introduced 700 μL trisodium citrate (1% concentration) and then boiled for 5 min"
+   },
+   "time_min": {
+    "value": 6,
+    "evidence": "boiled the solution at 120 °C for 1 min and then introduced 700 μL trisodium citrate (1% concentration) and then boiled for 5 min"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 33,
+     "sd": null,
+     "evidence": "Images present circular and uniform nanoparticles of about 33 nm in diameter"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 33,
+     "evidence": "the dynamic light scattering (DLS) technique was applied. The results showed no aggregation in the substrate with an average diameter of about 33 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 526,
+     "evidence": "results from UV–Vis spectra for nanosubstrates showed a peak centered at 526 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper does not report drug loading or any modification of AuNPs after synthesis. The AuNPs were used for SERS application. The UV-Vis absorbance peak at 526 nm was used to calculate the diameter using a formula.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

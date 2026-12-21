@@ -1,0 +1,133 @@
+{
+ "doi": "10.1021/acsomega.3c02969",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-mediated growth method with CTAB",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.25,
+     "concentration_mM": 0.01,
+     "evidence": "an aqueous solution of CTAB (9.75 mL, 0.1 M) with HAuCl4 solution (0.25 mL, 0.01 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.6,
+     "concentration_mM": 0.01,
+     "evidence": "ice-cold NaBH4 (0.6 mL, 0.01 M) was added"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 9.75,
+     "concentration_mM": 0.1,
+     "evidence": "an aqueous solution of CTAB (9.75 mL, 0.1 M)"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 8,
+     "concentration_mM": 0.01,
+     "evidence": "HAuCl4 (8 mL, 0.01 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.88,
+     "concentration_mM": 0.1,
+     "evidence": "ascorbic acid (0.88 mL, 0.1 M)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 80,
+     "concentration_mM": 0.1,
+     "evidence": "CTAB solution (80 mL, 0.1 M)"
+    },
+    {
+     "role": "gold",
+     "name": "AgNO3",
+     "volume_mL": 1,
+     "concentration_mM": 0.01,
+     "evidence": "AgNO3 (0.01 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 27,
+    "evidence": "heating at 27 °C for 12 h"
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "heating at 27 °C for 12 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 630,
+     "evidence": "Au NRs with λLSPR of 630, 647, 667, and 730 nm"
+    }
+   },
+   "post_synthesis_modification": "SiO2 coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "synthesis of Si QDs using d-glucose as reductant",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "reducer",
+     "name": "d-Glucose",
+     "volume_mL": 8,
+     "concentration_pct_wv": 0.1125,
+     "evidence": "d-glucose solution (0.1125 g/mL)"
+    },
+    {
+     "role": "other",
+     "name": "3-APTES",
+     "volume_mL": 1,
+     "evidence": "1 mL of 3-APTES solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirred for 48 h at room temperature"
+   },
+   "time_min": {
+    "value": 2880,
+    "evidence": "stirred for 48 h at room temperature"
+   },
+   "pH": null,
+   "product": {
+    "shape": "other",
+    "tem_diameter_nm": {
+     "value": 6.0,
+     "sd": 1.6,
+     "evidence": "The average size of Si QDs was 6.0 ± 1.6 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "AuNR@SiO2 particles were fabricated by coating AuNRs with silica. The λLSPR of AuNRs was slightly red-shifted after coating. The synthesis of AuNRs was done using a modified seed-mediated growth method with CTAB. The Si QDs were synthesized using d-glucose as a reductant. The paper also mentions the preparation of CNCs and their use in CPL devices, but no drug loading was reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,92 @@
+{
+ "doi": "10.3390/ijms232415575",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "uses NaBH4 as reducing agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.3,
+     "concentration_mM": 23.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "300 μL of aqueous solution of 23 mM HAuCl4 at 99.9% purity was added to 30 mL of 16-Ph-16 surfactant 4 × 10−5 M"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.1,
+     "concentration_mM": 400.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "100 μL of a freshly prepared 0.4 M NaBH4, 96% pure, aqueous solution was added dropwise to the previously prepared mixture"
+    },
+    {
+     "role": "stabilizer",
+     "name": "16-Ph-16",
+     "volume_mL": 30.0,
+     "concentration_mM": 0.04,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "30 mL of 16-Ph-16 surfactant 4 × 10−5 M"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "in the darkness"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "stirred vigorously for 5 min in the absence of light, giving a yellow solution. Subsequently, 100 μL of a freshly prepared 0.4 M NaBH4, 96% pure, aqueous solution was added dropwise to the previously prepared mixture and stirred moderately for 15 min in the darkness, acquiring a reddish color"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "a change in the surface plasmon resonance (SPR) maximum wavelength (λMAX) from 522 nm to 520 nm accompanied by an increase in the absorbance intensity of the precursor was indicative of the formation of the nanocomplexes"
+    }
+   },
+   "post_synthesis_modification": "16-Ph-16 surfactant coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "doxorubicin",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 0.025,
+   "particle_size_nm": 67,
+   "surface_chemistry": "16-Ph-16 surfactant",
+   "evidence": "globular compact structures with an average diameter of 67 ± 18 nm and a height of 3.7 ± 0.9 nm can be observed"
+  }
+ ],
+ "notes": "The Au@16-Ph-16/DNA–Doxo nanocomplexes are formed by combining Au@16-Ph-16 nanoparticles with DNA and doxorubicin. The drug loading is calculated based on the CDoxo/CDNA ratio of 0.025. The particle size of 67 nm is derived from AFM imaging. The zeta potential and other properties are not explicitly reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

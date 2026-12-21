@@ -1,0 +1,195 @@
+{
+ "doi": "10.1021/acsnano.0c01021",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "combination of Turkevich and Frens’ methods",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 25,
+     "concentration_mM": 1.0,
+     "evidence": "25 mL of a 1 mM chloroauric acid (HAuCl4) solution"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate dehydrate",
+     "volume_mL": 5,
+     "concentration_pct_wv": 1.0,
+     "evidence": "5 mL of a 1% trisodium citrate dehydrate solution"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "brought to a gentle boil while stirring"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "boiled for 10 min"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "evidence": "GNPs with diameters of 20, 40, or 100 nm were synthesized"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -31,
+     "evidence": "a ζ potential of −31 mV was measured for 20 nm GNPs"
+    },
+    "spr_nm": {
+     "value": 521,
+     "evidence": "peak maxima occur at 521, 530, and 577 nm"
+    }
+   },
+   "post_synthesis_modification": "ligand exchange"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed-mediated growth",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.05,
+     "concentration_mM": 50,
+     "evidence": "50 μL of 50 mM HAuCl4 was added"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 15,
+     "concentration_mM": 2.2,
+     "evidence": "15 mL of a 2.2 mM sodium citrate solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "the temperature of the solution was maintained at 90 °C"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "boiled for 10 min"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "evidence": "GNPs with diameters of 20, 40, or 100 nm were synthesized"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -31,
+     "evidence": "a ζ potential of −31 mV was measured for 20 nm GNPs"
+    },
+    "spr_nm": {
+     "value": 521,
+     "evidence": "peak maxima occur at 521, 530, and 577 nm"
+    }
+   },
+   "post_synthesis_modification": "ligand exchange"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed-mediated growth",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.35,
+     "concentration_mM": 1.0,
+     "evidence": "a 1 mM HAuCl4 solution (0.35–1 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "citrate",
+     "volume_mL": 1,
+     "concentration_mM": 10,
+     "evidence": "1–3 mL of 10 mM citrate solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "the temperature of the solution was maintained at 90 °C"
+   },
+   "time_min": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 40,
+     "evidence": "GNPs with diameters of 20, 40, or 100 nm were synthesized"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -35,
+     "evidence": "values of −35 mV and −40 mV were recorded for 40 and 100 nm GNPs"
+    },
+    "spr_nm": {
+     "value": 530,
+     "evidence": "peak maxima occur at 521, 530, and 577 nm"
+    }
+   },
+   "post_synthesis_modification": "ligand exchange"
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "seed-mediated growth",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 1.0,
+     "evidence": "a 1 mM HAuCl4 solution (0.35–1 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "citrate",
+     "volume_mL": 3,
+     "concentration_mM": 10,
+     "evidence": "1–3 mL of 10 mM citrate solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 90,
+    "evidence": "the temperature of the solution was maintained at 90 °C"
+   },
+   "time_min": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 100,
+     "evidence": "GNPs with diameters of 20, 40, or 100 nm were synthesized"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -40,
+     "evidence": "values of −35 mV and −40 mV were recorded for 40 and 100 nm GNPs"
+    },
+    "spr_nm": {
+     "value": 577,
+     "evidence": "peak maxima occur at 521, 530, and 577 nm"
+    }
+   },
+   "post_synthesis_modification": "ligand exchange"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Multiple sizes (20, 40, 100 nm) were synthesized using a seed-mediated growth approach. The 20 nm particles were synthesized using a combination of Turkevich and Frens’ methods. The 40 and 100 nm particles were synthesized via seed-mediated growth. The paper reports zeta potentials and SPR peaks for each size. The post-synthesis modification is described as ligand exchange. The TEM diameters are reported as 20, 40, and 100 nm. The hydrodynamic diameters are not explicitly reported for the synthesized particles.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

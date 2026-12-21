@@ -1,0 +1,138 @@
+{
+ "doi": "10.1038/s41598-019-43921-0",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "uses HEPES buffer and chloroauric acid without a standard route",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": 0.2,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 µL of 1 mM chloroauric acid were mixed with 200 µL of 10 mM HEPES buffer and 600 µL of water under room temperature."
+    },
+    {
+     "role": "reducer",
+     "name": "HEPES buffer",
+     "volume_mL": 0.2,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 µL of 10 mM HEPES buffer"
+    },
+    {
+     "role": "solvent",
+     "name": "water",
+     "volume_mL": 0.6,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "600 µL of water"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "under room temperature"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "within ~15 minutes"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 62,
+     "sd": null,
+     "evidence": "Standard GNPs have an average size of ~62 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": null,
+     "evidence": null
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "uses HEPES buffer, chloroauric acid, and NaH2PO4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": 0.2,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 µL of 1 mM chloroauric acid were mixed with 200 µL of 10 mM HEPES buffer and 600 µL of phosphate stock solutions with systematically varied concentrations."
+    },
+    {
+     "role": "reducer",
+     "name": "HEPES buffer",
+     "volume_mL": 0.2,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "200 µL of 10 mM HEPES buffer"
+    },
+    {
+     "role": "shape_director",
+     "name": "NaH2PO4",
+     "volume_mL": 0.6,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "600 µL of phosphate stock solutions with systematically varied concentrations"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "under room temperature"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "within ~15 minutes"
+   },
+   "pH": null,
+   "product": {
+    "shape": "nanoflower",
+    "tem_diameter_nm": {
+     "value": 60,
+     "sd": null,
+     "evidence": "gold nanoflowers sizing from ~60 nm down to ultra-small as less than 1 nm could be synthesized"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 605,
+     "evidence": "The LSPR peaks of the gold nanoflowers could be tuned from 605 nm to 540 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes multiple variations of the synthesis with different molar ratios of phosphate to HEPES, but only two representative syntheses are extracted here. The paper also mentions the formation of mixtures of nanospheres and nanoplates, but only the final product (nanoflowers) is captured in the product field.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

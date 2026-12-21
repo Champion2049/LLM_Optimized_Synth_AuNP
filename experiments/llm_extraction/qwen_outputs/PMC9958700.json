@@ -1,0 +1,131 @@
+{
+ "doi": "10.3390/pharmaceutics15020529",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4.3H2O",
+     "volume_mL": 9,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of aqueous plant extract was mixed with 9 mL of 1 mM HAuCl4.3H2O"
+    },
+    {
+     "role": "reducer",
+     "name": "H. salicornicum extract",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of aqueous plant extract was mixed with 9 mL of 1 mM HAuCl4.3H2O"
+    }
+   ],
+   "temperature_C": {
+    "value": 80,
+    "evidence": "kept at 80 °C in a water bath for 30 min"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "kept at 80 °C in a water bath for 30 min until the reddish pink color became stable"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 8.1,
+     "sd": 0.3,
+     "evidence": "average nanodiameter of 8.1 ± 0.3 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 56.4,
+     "evidence": "H@Au-NPs had two HDs at 295.4 and 56.4 nm"
+    },
+    "zeta_mV": {
+     "value": -24.4,
+     "evidence": "zeta potential of H@Ag-NPs and H@Au-NPs was −24.0 and −24.4 mV"
+    },
+    "spr_nm": {
+     "value": 530.3,
+     "evidence": "wavelengths of H@Ag-NPs and H@Au-NPs were 435.5 nm and 530.3 nm"
+    }
+   },
+   "post_synthesis_modification": "coated with plant matrix (organic compounds)"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "plant extract-mediated synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "silver",
+     "name": "AgNO3",
+     "volume_mL": 9,
+     "concentration_mM": 1.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of aqueous plant extract was mixed with 9 mL of 1 mM AgNO3"
+    },
+    {
+     "role": "reducer",
+     "name": "H. salicornicum extract",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of aqueous plant extract was mixed with 9 mL of 1 mM AgNO3"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": "kept under a light (2000 ± 200 lux) for 24 h at ambient temperature"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "kept under a light (2000 ± 200 lux) for 24 h at ambient temperature"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 19.1,
+     "sd": 0.8,
+     "evidence": "average nanodiameter of 19.1 ± 0.8 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 184.7,
+     "evidence": "H@Ag-NP hydrodynamic diameter (HD) was 184.7 nm"
+    },
+    "zeta_mV": {
+     "value": -24.0,
+     "evidence": "zeta potential of H@Ag-NPs and H@Au-NPs was −24.0 and −24.4 mV"
+    },
+    "spr_nm": {
+     "value": 435.5,
+     "evidence": "wavelengths of H@Ag-NPs and H@Au-NPs were 435.5 nm and 530.3 nm"
+    }
+   },
+   "post_synthesis_modification": "coated with plant matrix (organic compounds)"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of both H@Ag-NPs and H@Au-NPs using a plant extract. The H@Au-NPs have a smaller TEM diameter (8.1 ± 0.3 nm) compared to H@Ag-NPs (19.1 ± 0.8 nm). The hydrodynamic diameters differ significantly between the two, with H@Ag-NPs having a single peak at 184.7 nm and H@Au-NPs having two peaks at 56.4 nm and 295.4 nm. The zeta potentials are similar for both, at -24.0 mV and -24.4 mV, respectively. The SPR values are 435.5 nm for H@Ag-NPs and 530.3 nm for H@Au-NPs. The paper also mentions that the H@Au-NPs have a spherical shape with a few oval and triangular shapes, while the H@Ag-NPs are uniformly spherical. The plant extract is used as a reducing agent in both syntheses.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

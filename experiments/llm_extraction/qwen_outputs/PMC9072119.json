@@ -1,0 +1,200 @@
+{
+ "doi": "10.1039/c9ra05736f",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "nickel chloride, hydrazine, and sodium hydroxide used with specific molar ratio",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "NiCl2·6H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 2400,
+     "evidence": "NiCl2·6H2O (2.4 g) was dissolved in water (3 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "N2H4·H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 80,
+     "amount_mmol": null,
+     "mass_mg": 7600,
+     "evidence": "80% N2H4·H2O (7.6 g)"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 50,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "An aqueous solution of NaOH (50%, 9.75 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 50,
+    "evidence": "The solution was then allowed to cool down to 50 °C at an ambient atmosphere."
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "The solution temperature increased up to 65 °C due to the formation of a Ni complex between NiCl2 and N2H4. The solution was then allowed to cool down to 50 °C at an ambient atmosphere."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 90,
+     "sd": null,
+     "evidence": "Fig. 1(b) shows spherical and monodispersed NiNPs having the average diameter of ∼90 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "HAuCl4 used with dopamine-coated NiNPs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 4.2,
+     "concentration_mM": 220,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an aqueous solution of HAuCl4 (0.022 mol dm−3) was prepared by dissolving the salt in a certain volume of Milli-Q water. HAuCl4 (4.2 mL) solution was then added to water (120 mL)"
+    },
+    {
+     "role": "stabilizer",
+     "name": "dopamine hydrochloride",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 50,
+     "evidence": "dopamine hydrochloride (0.05 g) and the prepared NiNPs (0.15 g) were dispersed in 70 mL of Tris buffer (pH = 8.5)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The reaction mixture was then placed in a dark place and stirred for 24 hours"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "The reaction mixture was then placed in a dark place and stirred for 24 hours"
+   },
+   "pH": {
+    "value": 8.5,
+    "evidence": "dopamine hydrochloride (0.05 g) and the prepared NiNPs (0.15 g) were dispersed in 70 mL of Tris buffer (pH = 8.5)"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 200,
+     "sd": null,
+     "evidence": "Fig. 1(d) shows the SEM image of Ni–PD–Au having the average size of ∼200 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "polydopamine coating"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "HAuCl4 used with graphene-coated dopamine-coated NiNPs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 4.2,
+     "concentration_mM": 220,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "an aqueous solution of HAuCl4 (0.022 mol dm−3) was first prepared by dissolving the salt in a certain volume of Milli-Q water. HAuCl4 solution (4.2 mL) was then added to 120 mL of water in a round bottom flask and charged with 150 mg of Ni-G–PD."
+    },
+    {
+     "role": "stabilizer",
+     "name": "dopamine hydrochloride",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 50,
+     "evidence": "dopamine (0.05 g) and Ni-G (0.15 g) were dispersed in 70 mL of Tris buffer (pH = 8.5)"
+    },
+    {
+     "role": "shape_director",
+     "name": "TEG",
+     "volume_mL": 80,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "NiNPs (1 g) were added to 80 mL solution of triethylene glycol (TEG)"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": 4,
+     "concentration_mM": 2000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "4 mL of aqueous NaOH solution (2 M) was added to the mixture"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "The reaction mixture was then stirred for 24 hours in the absence of light"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "The reaction mixture was then stirred for 24 hours in the absence of light"
+   },
+   "pH": {
+    "value": 8.5,
+    "evidence": "dopamine (0.05 g) and Ni-G (0.15 g) were dispersed in 70 mL of Tris buffer (pH = 8.5)"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 254,
+     "sd": null,
+     "evidence": "The surface morphology of Ni-G–PD–Au is shown in Fig. 7(b) where spherical Ni-G–PD–Au nanocomposites seemingly have an average diameter of ∼254 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "polydopamine and graphene coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of nickel nanoparticles (NiNPs), followed by the deposition of gold nanoparticles (AuNPs) on dopamine-coated NiNPs (Ni–PD–Au) and graphene-coated dopamine-coated NiNPs (Ni-G–PD–Au). The sizes of the particles were measured using SEM and XRD. The paper also describes the etching of nickel from Ni–PD–Au to obtain PD–Au, but no synthesis of gold nanoparticles was described for this process. The paper does not describe any drug loading experiments.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

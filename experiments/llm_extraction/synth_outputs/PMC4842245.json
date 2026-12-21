@@ -1,0 +1,31 @@
+{
+  "doi": null,
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "green synthesis, Z. multiflora leaf extract reduces HAuCl4 at room temperature",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 10, "concentration_mM": 1, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 ml of 1 mM chloroauric acid (HAuCl4) aqueous solution"},
+        {"role": "reducer", "name": "Z. multiflora leaf extract", "volume_mL": 1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "10 ml of AuCl4 and 1 ml of plant extract"}
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": {"value": 7, "evidence": "at room temperature and at pH=7"},
+      "product": {
+        "shape": "other",
+        "tem_diameter_nm": {"value": 20.52, "sd": null, "evidence": "giving an average diameter of 20.52 nm for the nanoparticles"},
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 21.13, "evidence": "DLS results showed that the average diameter of nanoparticles were 21.13 nm"},
+        "zeta_mV": null,
+        "spr_nm": {"value": 540, "evidence": "The maximum absorbance of GNPs was seen at 540 nm"}
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "DOI line says nan. Extract volume was varied 0.1-1 mL; 10 mL HAuCl4 + 1 mL extract gave the best peak, later text says 10:0.7 was chosen for further analysis. Particles had pentagonal, triangular and undefined shapes. Zeta potential reported only as a range (-30 to -50 mV). Color change within 30 min and reaction completion over about 4 hr, so no single time recorded. Room temperature is not numeric."
+}

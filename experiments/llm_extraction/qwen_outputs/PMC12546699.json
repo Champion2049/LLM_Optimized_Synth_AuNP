@@ -1,0 +1,117 @@
+{
+ "doi": "10.1038/s41467-025-64432-9",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "thermal reduction of HAuCl4 in the presence of EGT under alkaline aqueous conditions",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.15,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.15,
+     "mass_mg": 59.1,
+     "evidence": "59.1 mg (~0.15 mmol) of gold (III) chloride trihydrate were dissolved in 150 μL of deionized water."
+    },
+    {
+     "role": "stabilizer",
+     "name": "EGT",
+     "volume_mL": 50,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.12,
+     "mass_mg": 27.5,
+     "evidence": "27.5 mg (~0.12 mmol) EGT were dissolved in 50 mL of 10 mM NaOH hydroxide solution."
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": 50,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "27.5 mg (~0.12 mmol) EGT were dissolved in 50 mL of 10 mM NaOH hydroxide solution."
+    }
+   ],
+   "temperature_C": {
+    "value": 70,
+    "evidence": "The reaction was conducted at 70 °C and 420 rpm for 16 hours to yield the E-Au-Agents."
+   },
+   "time_min": {
+    "value": 960,
+    "evidence": "The reaction was conducted at 70 °C and 420 rpm for 16 hours to yield the E-Au-Agents."
+   },
+   "pH": {
+    "value": 10,
+    "evidence": "the pH of the resulting mixture was adjusted to 10."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 2.35,
+     "sd": 0.76,
+     "evidence": "Transmission electron microscopy (TEM) and dynamic light scattering (DLS) revealed the core size and hydrodynamic diameter (HD) of E-Au-Agents in phosphate buffered saline (PBS) were 2.35 ± 0.76 nm and 2.60 ± 0.87 nm, respectively."
+    },
+    "hydrodynamic_nm": {
+     "value": 2.6,
+     "sd": 0.87,
+     "evidence": "Transmission electron microscopy (TEM) and dynamic light scattering (DLS) revealed the core size and hydrodynamic diameter (HD) of E-Au-Agents in phosphate buffered saline (PBS) were 2.35 ± 0.76 nm and 2.60 ± 0.87 nm, respectively."
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "reduction of the precursor material in an aqueous phase by means of heating",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.15,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.15,
+     "mass_mg": 59.1,
+     "evidence": "59.1 mg (~0.15 mmol) of gold (III) chloride trihydrate were dissolved in 150 μL of deionized water."
+    },
+    {
+     "role": "stabilizer",
+     "name": "GSH",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.12,
+     "mass_mg": 36.9,
+     "evidence": "36.9 mg (~0.12 mmol) GSH were dissolved in 5 mL of deionized water."
+    }
+   ],
+   "temperature_C": {
+    "value": 95,
+    "evidence": "the reaction was conducted at 95 °C and 420 rpm for 1 h to yield the GS-AuNPs."
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "the reaction was conducted at 95 °C and 420 rpm for 1 h to yield the GS-AuNPs."
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "hydrodynamic_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The E-Au-Agents and GS-AuNPs were synthesized separately with distinct conditions and reagents. The E-Au-Agents were characterized with TEM and DLS, while the GS-AuNPs were not characterized in detail in the provided text.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

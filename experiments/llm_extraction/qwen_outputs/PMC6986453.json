@@ -1,0 +1,226 @@
+{
+ "doi": "10.1021/acs.jpcc.9b10237",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "gold-ethylene diamine complex synthesis",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 2.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 250,
+     "evidence": "0.25 g of HAuCl4·3H2O (≥99.9%, Sigma-Aldrich) was dissolved in 2.5 mL of demineralized water"
+    },
+    {
+     "role": "reducer",
+     "name": "ethylene diamine",
+     "volume_mL": 0.15,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.15 mL of pure ethylene diamine was added dropwise to the solution"
+    },
+    {
+     "role": "solvent",
+     "name": "ethanol",
+     "volume_mL": 30,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the gold complex was precipitated by adding 30 mL of ethanol"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "the solution was then left to react for another 30 min at room temperature"
+   },
+   "time_min": {
+    "value": 40,
+    "evidence": "10 min of stirring, after which the gold complex was precipitated... the solution was then left to react for another 30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "gold-ethylene diamine complex supported on TiO2",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "Au(H2N–C2H4–NH2)2Cl3",
+     "volume_mL": 12,
+     "concentration_mM": 11,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "12 mL of the prepared 11 mmol/L solution of Au(H2N–C2H4–NH2)2Cl3 in H2O"
+    },
+    {
+     "role": "base",
+     "name": "NaOH",
+     "volume_mL": 0.5,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 mL of a 1.0 mol/L solution of NaOH (99%, Sigma-Aldrich) in Milli-Q water"
+    },
+    {
+     "role": "support",
+     "name": "TiO2 (P25)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 3000,
+     "evidence": "3 g of commercial fumed TiO2 powder (P25, Evonik Degussa) was dispersed in the solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "the dispersion was then left for 2 h at room temperature"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "the dispersion was then left for 2 h at room temperature"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 3,
+     "sd": null,
+     "evidence": "unimodal Au particle size distribution (3 nm number-average diameter)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Citrate",
+   "route_reason": "citrate-stabilized colloidal Au nanoparticles",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "citrate-stabilized Au nanoparticles",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1.06,
+     "evidence": "2 mL of a commercial citrate-stabilized colloidal suspension of 20 nm gold nanoparticles (53 mg Au/L, 99% reactant free, Cytodiagnostics)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": null,
+     "evidence": "20 nm gold nanoparticles"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "bimodal Au/TiO2 by adding colloidal Au to unimodal sample",
+   "uses_seed_from": "S2",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "Au(H2N–C2H4–NH2)2Cl3",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 100,
+     "evidence": "0.1 g of the original unimodal sample"
+    },
+    {
+     "role": "acid",
+     "name": "HNO3",
+     "volume_mL": 0.003,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "3 μL of a 1.0 mol/L HNO3 in H2O solution was added"
+    },
+    {
+     "role": "gold",
+     "name": "citrate-stabilized Au nanoparticles",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 1.06,
+     "evidence": "2 mL of a commercial citrate-stabilized colloidal suspension of 20 nm gold nanoparticles (53 mg Au/L, 99% reactant free, Cytodiagnostics)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "the solid was separated from the suspension by centrifugation... after stirring for 2 h at 400 rpm"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "after stirring for 2 h at 400 rpm"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 3,
+     "sd": null,
+     "evidence": "Au nanoparticles with a number-average diameter of 3 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes syntheses of gold-ethylene diamine complex, Au/TiO2 catalysts (unimodal and bimodal), and citrate-stabilized Au colloids. The bimodal sample was prepared by adding colloidal Au to the unimodal sample. The paper does not report drug loading or encapsulation metrics.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

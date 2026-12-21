@@ -1,0 +1,117 @@
+{
+ "doi": "10.1002/anie.202501854",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (other)",
+   "route_reason": "seed-mediated growth on hydrogel",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 0.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "incubation in an aqueous solution of HAuCl4 under mild stirring (0.2–900 µM, 500 rpm, 5–40 min)."
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": 0.6,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "aqueous solution containing the strong reductant NaBH4, which is known to rapidly reduce Au3+ to Au0 (within <10 min), leading to the formation of gold seeds."
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "additional gold precursor (HAuCl4, 60 µL, 50 mM)."
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "weak reducing agent ascorbic acid (AA, 160 µL, 100 mM) was rapidly added to the growth solution under vigorous stirring (1000 rpm)."
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.06,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "growth solution tailored for AuNSt was prepared containing the shape-directing reagents silver nitrate (AgNO3, 60 µL, 10 mM)."
+    },
+    {
+     "role": "shape_director",
+     "name": "HCl",
+     "volume_mL": 0.15,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "hydrochloric acid (HCl, 150 µL, 1 M), the surfactant Triton X-100 (TX, 5 mL, 100 mM), and additional gold precursor (HAuCl4, 60 µL, 50 mM)."
+    },
+    {
+     "role": "surfactant",
+     "name": "Triton X-100",
+     "volume_mL": 5,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "surfactant Triton X-100 (TX, 5 mL, 100 mM), and additional gold precursor (HAuCl4, 60 µL, 50 mM)."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "star",
+    "tem_diameter_nm": {
+     "value": 17,
+     "sd": 4,
+     "evidence": "seeds reached a size measurable by SEM (17 ± 4 nm) when [HAuCl4] ≥ 1.2 mM was used during seeding."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 530,
+     "evidence": "AuNSt present two bands in the UV–vis–NIR spectra: a low-intensity band/shoulder around 530 nm from the plasmon mode of the AuNSt core."
+    }
+   },
+   "post_synthesis_modification": "silver coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis involves a seed-mediated approach on hydrogels. The gold seeds are formed on the hydrogel surface and then overgrown into nanostars. The size of the seeds was confirmed by SEM after silver coating. The shape of the final product is described as 'star' based on SEM characterization. The SPR band at 530 nm is reported as part of the UV–vis–NIR spectra.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,91 @@
+{
+ "doi": "10.1016/j.fochx.2025.103117",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "TG-mediated reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 1.25,
+     "concentration_mM": 25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "25 mM concentration of gold salt was prepared in water, by weighing appropriate mass, which was dissolved in ultra-pure water."
+    },
+    {
+     "role": "stabilizer",
+     "name": "Tara gum",
+     "volume_mL": 23,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.25,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "23 mL of 0.25 % TG, was measured and was maintained under heating at 80 °C (optimized synthesis temperature), under vigorous stirring."
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": 0.25,
+     "concentration_mM": 500,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.25 mL of 0.5 M NaOH solution, for 1 h (optimized synthesis time)."
+    }
+   ],
+   "temperature_C": {
+    "value": 80,
+    "evidence": "23 mL of 0.25 % TG, was measured and was maintained under heating at 80 °C (optimized synthesis temperature), under vigorous stirring."
+   },
+   "time_min": {
+    "value": 60,
+    "evidence": "The synthesis processes is completed at 60 mins and was thus selected."
+   },
+   "pH": {
+    "value": 7,
+    "evidence": "whose pH has been adjusted to around 7 using NaOH solution."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 7.5,
+     "sd": 2.5,
+     "evidence": "The size distribution of particles obtained from TEM, as plotted with an image J software shows the AuNPs are more distributed between 5 and 10 nm, with about 62 % frequency (Fig.S3)."
+    },
+    "hydrodynamic_nm": {
+     "value": 31.5,
+     "evidence": "The average particles size of TG-AuNPs obtained from a dynamic light scattering (DLS) system is 31.5 ± 2.2 nm (Fig. 2A-e),"
+    },
+    "zeta_mV": {
+     "value": -35.3,
+     "evidence": "with a zeta potential value of −35.3 ± 1.8 mV, showing that the particles are highly stable."
+    },
+    "spr_nm": {
+     "value": 521,
+     "evidence": "Under NaOH addition for pH control, TG-AuNPs shows sharp peak at 521 nm (Fig. 4A-a) with characteristic red color (Fig. 4A-a inset)."
+    }
+   },
+   "post_synthesis_modification": "Quercetin grafting"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "quercetin",
+   "carrier_synthesis_id": "S1",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 31.5,
+   "surface_chemistry": "Quercetin grafted TG",
+   "evidence": "quercetin grafted TG prepared through the free radical grafting method using ascorbic acid and hydrogen peroxide pairs have been used for AuNPs synthesis (Eze et al., 2023)."
+  }
+ ],
+ "notes": "The synthesis parameters were optimized for gold concentration (1.25 mL of 25 mM gold salt), temperature (80 °C), and time (60 min). The TEM size distribution is reported as 5–10 nm with 62% frequency, but the mean is estimated as 7.5 nm. The DLS size is 31.5 nm. Quercetin grafting is mentioned as a post-synthesis modification.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

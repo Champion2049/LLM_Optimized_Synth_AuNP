@@ -1,0 +1,122 @@
+{
+ "doi": "10.1021/acsomega.1c00761",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of HAuCl4 with trisodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 50,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Chlorauric acid (HAuCl4·3H2O, 50 mL, 0.01 wt %) solution was heated to boiling while stirring in a 100 mL beaker."
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a few hundred microliters (μL) of 1 wt % trisodium citrate dihydrate (Na3C6H5O7·H2O) solution was quickly added to the auric solution."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "Chlorauric acid (HAuCl4·3H2O, 50 mL, 0.01 wt %) solution was heated to boiling while stirring in a 100 mL beaker."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "The color of the solution changed within several minutes from yellow to black and then to scarlet purple color, indicating the reduction process and the formation of Au nanoparticles."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 11,
+     "sd": 3,
+     "evidence": "For gold embedded in polythiophene (PT-Au), the Au nanoparticles with average diameters of 11–14 nm are well dispersed in the PT polymers."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 580,
+     "evidence": "The PT and PT-Au 5% samples show similar behavior of a plasmonic peak at a wavelength of about 580 nm, while the PT-Pd 5% sample has a lower intensity."
+    }
+   },
+   "post_synthesis_modification": "embedded in polythiophene"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "synthesis of Pd nanoparticles using PVP and autoclave",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "PdCl2",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 30,
+     "evidence": "PdCl2 (30 mg) and poly(vinylpyrrolidone) (PVP, 250 mg) were added to equal 20 mL of distilled deionized (DDI) water with vigorous stirring for 30 min."
+    },
+    {
+     "role": "stabilizer",
+     "name": "PVP",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 250,
+     "evidence": "PdCl2 (30 mg) and poly(vinylpyrrolidone) (PVP, 250 mg) were added to equal 20 mL of distilled deionized (DDI) water with vigorous stirring for 30 min."
+    }
+   ],
+   "temperature_C": {
+    "value": 150,
+    "evidence": "The obtained assorted light orange solution was transferred to a lined stainless steel Teflon-type autoclave, and the system was adjusted at 150 °C for 18 h."
+   },
+   "time_min": {
+    "value": 1080,
+    "evidence": "The system was adjusted at 150 °C for 18 h."
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 4,
+     "sd": 2,
+     "evidence": "For palladium embedded in polythiophene (PT-Pd), the Pd nanoparticles with average diameters of 3–5 nm are well dispersed in the PT polymer matrix."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "embedded in polythiophene"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The PT-Au and PT-Pd nanoparticles were embedded in polythiophene, but the synthesis of polythiophene itself is not a gold nanoparticle synthesis and was excluded. The Pd synthesis is considered a separate synthesis. The Au synthesis is a citrate reduction method. The Pd synthesis route is not a standard method and is labeled as 'Other'.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

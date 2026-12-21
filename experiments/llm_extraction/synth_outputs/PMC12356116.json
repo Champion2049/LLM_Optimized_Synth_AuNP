@@ -1,0 +1,70 @@
+{
+  "doi": "10.1021/acsnano.5c07744",
+  "syntheses": [
+    {
+      "id": "S1", "source": "described", "route": "Seed-Mediated (spheres)",
+      "route_reason": "CTAC-stabilized gold nanocluster seeds from NaBH4 reduction",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAC", "volume_mL": 1.32, "concentration_mM": null, "concentration_pct_wv": 25, "amount_mmol": null, "mass_mg": null, "evidence": "1.32 mL of 25% (w/v) CTAC was mixed with 250 μL of a HAuCl4 solution (0.01 M)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.25, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "1.32 mL of 25% (w/v) CTAC was mixed with 250 μL of a HAuCl4 solution (0.01 M)"},
+        {"role": "reducer", "name": "NaBH4 (ice-cold)", "volume_mL": 0.45, "concentration_mM": 20, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "An ice-cold NaBH4 solution (20 mM) was prepared, and 0.45 mL was quickly transferred"}
+      ],
+      "temperature_C": {"value": 25, "evidence": "The solution was incubated at 25 °C for 1 h before use"},
+      "time_min": {"value": 60, "evidence": "The solution was incubated at 25 °C for 1 h before use"},
+      "pH": null,
+      "product": {"shape": "cluster", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S2", "source": "described", "route": "Seed-Mediated (spheres)",
+      "route_reason": "CTAC/ascorbic acid/KI seeded growth of single-crystal octahedra",
+      "uses_seed_from": "S1",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAC", "volume_mL": 26.4, "concentration_mM": null, "concentration_pct_wv": 25, "amount_mmol": null, "mass_mg": null, "evidence": "A 26.4 mL portion of 25% (w/v) CTAC was mixed with 5 mL of a HAuCl4 solution (0.01 M) and 163 mL of Milli-Q grade water"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 5, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "5 mL of a HAuCl4 solution (0.01 M) and 163 mL of Milli-Q grade water"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 4.4, "concentration_mM": 40, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "4.4 mL of an ascorbic acid solution (40 mM) and 100 μL of a KI solution (10 mM) were added"},
+        {"role": "shape_director", "name": "KI", "volume_mL": 0.1, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "4.4 mL of an ascorbic acid solution (40 mM) and 100 μL of a KI solution (10 mM) were added"},
+        {"role": "seed", "name": "CTAC-AuNCs", "volume_mL": 0.004, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "treated with 4 μL of the solution containing CTAC-stabilized AuNCs"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "the solution was incubated at 30 °C for 15 min"},
+      "time_min": {"value": 15, "evidence": "the solution was incubated at 30 °C for 15 min"},
+      "pH": null,
+      "product": {"shape": "other", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3", "source": "described", "route": "Seed-Mediated (spheres)",
+      "route_reason": "CTAB-stabilized gold nanocluster seeds from NaBH4 reduction",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 7.5, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "7.5 mL of a CTAB solution (0.1 M) was mixed with 250 μL of a HAuCl4 solution (0.01 M)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.25, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "7.5 mL of a CTAB solution (0.1 M) was mixed with 250 μL of a HAuCl4 solution (0.01 M)"},
+        {"role": "reducer", "name": "NaBH4 (ice-cold)", "volume_mL": 0.8, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "An ice-cold solution of NaBH4 (10 mM) was prepared, and 0.8 mL was quickly transferred"}
+      ],
+      "temperature_C": {"value": 25, "evidence": "The solution was aged at 25 °C for 1 h"},
+      "time_min": {"value": 60, "evidence": "The solution was aged at 25 °C for 1 h"},
+      "pH": null,
+      "product": {"shape": "cluster", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S4", "source": "described", "route": "Seed-Mediated (spheres)",
+      "route_reason": "CTAB/ascorbic acid seeded growth of single-crystal cubes",
+      "uses_seed_from": "S3",
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 32, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "32 mL of a CTAB solution (0.2 M) was mixed with 4 mL of a HAuCl4 solution (0.01 M)"},
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 4, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "32 mL of a CTAB solution (0.2 M) was mixed with 4 mL of a HAuCl4 solution (0.01 M)"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 19, "concentration_mM": 400, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "19 mL of an ascorbic acid solution (0.4 M)"},
+        {"role": "seed", "name": "CTAB-AuNCs", "volume_mL": 0.1, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "addition of 100 μL of the solution of CTAB-stabilized AuNCs"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "then incubated at 30 °C for 15 min"},
+      "time_min": {"value": 15, "evidence": "then incubated at 30 °C for 15 min"},
+      "pH": null,
+      "product": {"shape": "cube", "tem_diameter_nm": null, "rod_length_nm": null, "rod_width_nm": null, "hydrodynamic_nm": null, "zeta_mV": null, "spr_nm": null},
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Octahedra and cubes are achiral seeds for chiral growth with LipoCYS; the chiral growth recipes are not in the excerpt. LSPR target positions (578 nm, 538 nm) are quality-control targets, not measured values, so not recorded. No particle sizes given for the seeds in the excerpt (chiral products 180 to 220 nm)."
+}

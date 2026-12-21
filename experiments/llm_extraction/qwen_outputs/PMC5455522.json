@@ -1,0 +1,130 @@
+{
+ "doi": "10.3390/ma8085252",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "spontaneous reduction of Au ions by MoS2",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 0.1,
+     "evidence": "the concentration of HAuCl4 was 0.1 mg·mL−1"
+    },
+    {
+     "role": "solvent",
+     "name": "de-ionized water",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a solution of HAuCl4 that was dissolved in de-ionized (DI) water"
+    },
+    {
+     "role": "support",
+     "name": "MoS2 nanosheets",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Au ions were spontaneously reduced and anchored on the surface of exfoliated nanosheets"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "no temperature was specified"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "no time was specified"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "no pH was specified"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 6,
+     "sd": 5,
+     "evidence": "the particle size mainly ranged from 2 to 12 nm and the average size was ca. 6 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 535,
+     "evidence": "we observed an intense peak at 535 nm, which is corresponding to the localized surface plasmonic resonance (LSPR) of the Au NPs"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of AuCl4− using sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "reduced AuCl4− firstly using sodium citrate"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "reduced AuCl4− firstly using sodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": "no temperature was specified"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "no time was specified"
+   },
+   "pH": {
+    "value": null,
+    "evidence": "no pH was specified"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 535,
+     "evidence": "the absorption peak of the Au NPs in the 'physical' mixing solution was similar to the one of AuNP@MoS2 nanocomposite"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The first synthesis (S1) involves spontaneous reduction of Au ions by MoS2 nanosheets. The second synthesis (S2) is a citrate reduction method for Au NPs, used for comparison with the AuNP@MoS2 nanocomposite. The paper does not report drug loading or encapsulation metrics.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

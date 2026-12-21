@@ -1,0 +1,164 @@
+{
+ "doi": "10.3390/polym14245486",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "PDA synthesis via alkaline oxidation of dopamine",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "dopamine hydrochloride",
+     "volume_mL": null,
+     "concentration_mM": 10.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10.5 mM dopamine hydrochloride aqueous solutions"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": null,
+     "concentration_mM": 2.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the adequate quantity of NaOH solution to reach concentrations of 2.00 mM"
+    },
+    {
+     "role": "pH",
+     "name": "NaOH",
+     "volume_mL": null,
+     "concentration_mM": 6.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the adequate quantity of NaOH solution to reach concentrations of 6.00 mM"
+    }
+   ],
+   "temperature_C": {
+    "value": 50,
+    "evidence": "The mixture was maintained at 50 °C for 3 h while stirring"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "The mixture was maintained at 50 °C for 3 h while stirring"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 150,
+     "sd": null,
+     "evidence": "PDA spheres of several diameters (150 and 470 nm)"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "AuNP synthesis on PDA spheres using ascorbic acid as reductor",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a 1 mM solution of HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": null,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 mM ascorbic acid as a reductor"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "The reaction was constantly stirred for 3 h at 30 °C"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "The reaction was constantly stirred for 3 h at 30 °C"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 7,
+     "sd": null,
+     "evidence": "the obtained AuNPs anchored to the surface of the PDA spheres were about 7 nm in diameter"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "AuNP synthesis inside PDA spheres without external reductor",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": 1,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a 1 mM chloroaurate solution was used"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "The reaction was constantly stirred for 3 h at 30 °C"
+   },
+   "time_min": {
+    "value": 180,
+    "evidence": "The reaction was constantly stirred for 3 h at 30 °C"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 30,
+     "sd": null,
+     "evidence": "the 30–35 nm AuNPs observed within the PDA nanospheres"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes two sizes of PDA spheres (150 and 470 nm) and two types of AuNPs (surface and internal). The internal AuNPs are attributed to diffusion of HAuCl4 into the PDA core, inaccessible to ascorbic acid. The surface AuNPs are attributed to the presence of ascorbic acid as a reductor. The internal AuNPs are reported to be 30–35 nm in diameter, while the surface AuNPs are about 7 nm. The paper also mentions that the number of internal AuNPs is affected by the PDA nanosphere size, with 150 nm nanospheres containing a single AuNP.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,70 @@
+{
+ "doi": "10.3389/fnut.2022.851787",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 50,
+     "concentration_mM": null,
+     "concentration_pct_wv": 10,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "addition of 10% HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 0.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "0.5 mL of 1% sodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "boiled in an Erlenmeyer flask up to boiling point"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "After 20 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": 5,
+     "evidence": "20 ± 5 nm size, AuNPs were prepared, which was confirmed with the UV-vis spectra at 530 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 20,
+     "evidence": "hydrodynamic diameter of 20 ± 5 nm"
+    },
+    "zeta_mV": {
+     "value": -48,
+     "evidence": "zeta potential at −48 ± 5 mV"
+    },
+    "spr_nm": {
+     "value": 530,
+     "evidence": "confirmed with the UV-vis spectra at 530 nm"
+    }
+   },
+   "post_synthesis_modification": "OTA aptamer coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "AuNPs were further incubated with OTA aptamers at 175 nM for coating. The coating was confirmed by UV-vis, DLS, zeta potential, and TEM. The hydrodynamic diameter increased from 20 to 104 nm after coating. The zeta potential increased from -48 to -16 mV. The post-synthesis modification is noted as 'OTA aptamer coating'.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

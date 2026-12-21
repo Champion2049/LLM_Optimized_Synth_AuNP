@@ -1,0 +1,80 @@
+{
+ "doi": "10.3390/membranes12121207",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "uses trisodium citrate and sodium borohydride for reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": 6,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "6 mL chloroauric acid solution"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": 6,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "6 mL (1%) trisodium citrate dihydrate solution"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "volume_mL": 6,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.11,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "6 mL (0.11%) sodium borohydride solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "1,6-hexanedithiol",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 80,
+     "evidence": "0.08 g of 1,6-hexanedithiol"
+    }
+   ],
+   "temperature_C": {
+    "value": 4,
+    "evidence": "stirring at 4 °C"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "stirring at 4 °C for 30 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5,
+     "sd": null,
+     "evidence": "the diameter of gold nanoparticles in Au-HET is about 5 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "1,6-hexanedithiol coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis of Au-HET involves a two-step process: first the preparation of gold nanoparticles, then modification with 1,6-hexanedithiol. The TEM image confirms the diameter of the gold nanoparticles is about 5 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

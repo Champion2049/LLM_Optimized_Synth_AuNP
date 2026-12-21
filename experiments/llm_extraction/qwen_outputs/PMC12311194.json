@@ -1,0 +1,66 @@
+{
+ "doi": "10.1038/s41598-025-11838-6",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "biosynthesis using A. compressa extract",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 200,
+     "concentration_mM": 30,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 2360,
+     "evidence": "chloroauric acid trihydrate (HAuCl₄·3H₂O; 2.36 g, equivalent to 30 mM) was added to 200 mL of the A. compressa aqueous extract."
+    },
+    {
+     "role": "reducer",
+     "name": "A. compressa extract",
+     "volume_mL": 200,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "chloroauric acid trihydrate (HAuCl₄·3H₂O; 2.36 g, equivalent to 30 mM) was added to 200 mL of the A. compressa aqueous extract."
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "the incubation temperature to 30 °C"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "the reaction time to 24 h"
+   },
+   "pH": {
+    "value": 7.2,
+    "evidence": "the pH to 7.2"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 25,
+     "sd": 15,
+     "evidence": "the biosynthesized AuNPs were small, spherical, and well-dispersed. The biosynthesized AuNPs, measuring 10–40 nm with predominantly spherical to oval morphology"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 527,
+     "evidence": "the UV–Vis analysis of the AuNPs displayed a distinct absorption peak at 527 nm."
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The particle size range (10–40 nm) is reported from TEM analysis. The average crystallite size from XRD is 29.21 nm, but this is not assigned to a specific synthesis step. The SPR peak at 527 nm is consistent with spherical AuNPs in the 10–40 nm range.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

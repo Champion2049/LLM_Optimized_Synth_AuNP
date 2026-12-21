@@ -1,0 +1,108 @@
+{
+ "doi": "10.3389/fbioe.2022.1021758",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "trisodium citrate reducing method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "trisodium citrate",
+     "volume_mL": 2,
+     "concentration_pct_wv": 1,
+     "evidence": "2 ml of 1% trisodium citrate was added into 97 ml boiling deionized water"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_pct_wv": 1,
+     "evidence": "1 ml of 1% HAuCl4 was added rapidly into the above solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "97 ml boiling deionized water"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "keeping heating and stirring until the color becoming stable brilliant wine red"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 17.52,
+     "evidence": "the average diameter of 17.52 nm"
+    },
+    "spr_nm": {
+     "value": 519.3,
+     "evidence": "the prepared AuNP had a UV-VIS peak at 519.3 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "gold seeding method",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.75,
+     "concentration_pct_wv": 1,
+     "evidence": "750 μl of 1% HAuCl4"
+    },
+    {
+     "role": "stabilizer",
+     "name": "trisodium citrate",
+     "volume_mL": 0.3,
+     "concentration_pct_wv": 1,
+     "evidence": "300 μl of 1% trisodium citrate"
+    },
+    {
+     "role": "reducer",
+     "name": "hydroquinone",
+     "volume_mL": 1,
+     "concentration_mM": 30,
+     "evidence": "1,000 μl of 30 mM fresh hydroquinone"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "mixed vigorously for 30 min"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "mixed vigorously for 30 min"
+   },
+   "pH": {
+    "value": 7.0,
+    "evidence": "adjusted by 5 M NaOH to pH7.0"
+   },
+   "product": {
+    "shape": "other",
+    "tem_diameter_nm": {
+     "value": 50,
+     "evidence": "the sizes of AuNF particles were about 50 nm of average diameter"
+    },
+    "spr_nm": {
+     "value": 580,
+     "evidence": "the obtained AuNF had a maximum absorption wavelength near 580 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "AuNP and AuNF were used as seeds for further synthesis. The AuNF probe was modified with PEG20000 and BSA, but this is considered post-synthesis modification and not a separate synthesis.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

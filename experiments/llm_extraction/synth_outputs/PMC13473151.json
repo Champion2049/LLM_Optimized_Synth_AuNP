@@ -1,0 +1,61 @@
+{
+ "doi": "10.1038/s41598-026-56133-0",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "sunlight-mediated reduction of HAuCl4 by sodium thyroxine",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": 50,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "standardized solutions of aqueous chloroauric acid (0.5 mM) and sodium thyroxine (0.5 mM)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium thyroxine",
+     "volume_mL": 3.5,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "standardized solutions of aqueous chloroauric acid (0.5 mM) and sodium thyroxine (0.5 mM)"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 20,
+    "evidence": "further kept under bright sunlight for 20 min and allowed to react"
+   },
+   "pH": {
+    "value": 7.5,
+    "evidence": "The pH of the solution in the conical flask was adjusted to 7.5."
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 29.71,
+     "evidence": "with an average hydrodynamic diameter of 29.71 nm"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 522,
+     "evidence": "showed single narrow peak at 522 nm (1.22 a.u.)"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Volumes: 3.5 mL thyroxine added to 50 mL HAuCl4. TEM size given only as '< 15 nm' so not recorded. Optimization varied thyroxine 0.3-0.6 mM, pH 5-10, conditions and 5-25 min."
+}

@@ -1,0 +1,67 @@
+{
+ "doi": "10.1038/srep15273",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of HAuCl4",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 50,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a solution of 50 mL 0.25 mM HAuCl4·3H2O in ultra pure water (milliQ)"
+    },
+    {
+     "role": "reducer",
+     "name": "Na3-Citrate",
+     "volume_mL": 0.3,
+     "concentration_mM": 34,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "addition of 0.30 ml 34 mM Na3-Citrate (HOC(COONa)(CH2COONa)2·2H2O) in milliQ"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "heated to the boiling point"
+   },
+   "time_min": {
+    "value": 7,
+    "evidence": "after about 2 min the solution turned dark blue/purple and then after an additional 5 min red/violet"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 71.5,
+     "sd": null,
+     "evidence": "the specific volume of citrate-solution should give a AuNP size of about 71.5 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 535,
+     "evidence": "the transversal plasmon band (TPB) is observed with a maximum at 535 nm"
+    }
+   },
+   "post_synthesis_modification": "OPE-4S coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AuNPs were slightly elongated with an aspect ratio of about 1.25. The average size was calculated using the method by Haiss et al. and found to be 71 nm. The AuNPs were linked with OPE-4S molecules, which were dissolved in MeOH and added to the citrate-stabilized AuNPs in water. The OPE-4S molecules exchanged the citrate on the surface of the AuNPs. The AuNPs were characterized by TEM, UV-Vis absorption, and SERS. The AuNPs were stored at 4–5 °C.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

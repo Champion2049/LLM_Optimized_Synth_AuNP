@@ -1,0 +1,31 @@
+{
+  "doi": "10.1186/s11671-017-1833-2",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "green synthesis, Angelicae Pubescentis Radix root extract reduces gold salt at 80 C",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "hydrogen tetrachloroaurate(III)", "volume_mL": null, "concentration_mM": 5, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "The characterization sample was obtained at a salt concentration of 5 mM, a root extract concentration of 50% (v/v)"},
+        {"role": "reducer", "name": "Angelicae Pubescentis Radix extract (50% v/v)", "volume_mL": null, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null, "evidence": "a salt concentration of 5 mM, a root extract concentration of 50% (v/v)"}
+      ],
+      "temperature_C": {"value": 80, "evidence": "a reaction temperature of 80 °C, and a reaction time of 50 and 10 min for DH-AgNps and DH-AuNps, respectively"},
+      "time_min": {"value": 10, "evidence": "a reaction temperature of 80 °C, and a reaction time of 50 and 10 min for DH-AgNps and DH-AuNps, respectively"},
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": {"value": 109, "evidence": "DH-AuNps (Fig. 5b) with a Z-average value of 109 nm and a PDI of 0.25"},
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Characterisation sample conditions (5 mM salt, 50% v/v extract, 80 C, 10 min) recorded; the paper also varies salt (1-9 mM), extract (10-90%), temperature (40-100 C) and pH (2-12) without per-condition sizes. Extract is 50% v/v (not w/v, so not entered in the pct field). TEM size is only given as a 10-30 nm range of spherical icosahedral particles. Silver nanoparticles ignored."
+}

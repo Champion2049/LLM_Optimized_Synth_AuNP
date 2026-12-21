@@ -1,0 +1,235 @@
+{
+ "doi": "10.1126/sciadv.abn1805",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of chloroauric acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 100,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4 solution (0.25 mM, 100 ml) was put into a round bottomed flask"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 0.7,
+     "concentration_mM": null,
+     "concentration_pct_wv": 5,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "sodium citrate solution (0.7 ml, 5%)"
+    }
+   ],
+   "temperature_C": {
+    "value": 130,
+    "evidence": "stirred under 130°C in oil bath"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "solution was boiled"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10,
+     "sd": null,
+     "evidence": "TEM and SEM analysis exhibited spherical morphology of GNPs with a diameter of ~10 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 540,
+     "evidence": "red shift from 540 to 620 nm was detected on the absorption wavelength"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "GNPs modified with β-CD via gold-sulfur bond",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "mono(6-mercapto-6-deoxy)-β-CD",
+     "volume_mL": 2,
+     "concentration_mM": 5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "β-CD solution (5 mM, 2 ml) was added to 2 ml of concentrated GNP solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirred for 2 hours in room temperature"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "stirred for 2 hours"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 10,
+     "sd": null,
+     "evidence": "GNPs were synthesized in an aqueous solution by using citrate reduction of chloroauric acid"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "β-CD modification"
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "GNPs modified with ADA-SH via gold-sulfur bond",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "ADA-SH",
+     "volume_mL": 3,
+     "concentration_mM": 0.005,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.015,
+     "mass_mg": null,
+     "evidence": "0.015 mmol of ADA-SH was dissolved in 3 ml of dimethyl sulfoxide"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 120,
+    "evidence": "mixed with the concentrated GNPs for 2 hours"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 10,
+     "sd": null,
+     "evidence": "GNPs were synthesized in an aqueous solution by using citrate reduction of chloroauric acid"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "ADA-SH modification"
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "GNP aggregates formed via β-CD–ADA host-guest interactions",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "CD-GNPs",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "CD-GNPs and ADA-GNPs were mixed in deionized water to prepare GNP aggregates"
+    },
+    {
+     "role": "gold",
+     "name": "ADA-GNPs",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "CD-GNPs and ADA-GNPs were mixed in deionized water to prepare GNP aggregates"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "other",
+    "tem_diameter_nm": {
+     "value": 2500,
+     "sd": null,
+     "evidence": "both TEM and SEM images showed micrometer-sized GNP aggregates with a mean diameter of 2.5 μm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": null,
+     "evidence": "negative zeta potential"
+    },
+    "spr_nm": {
+     "value": 620,
+     "evidence": "red shift from 540 to 620 nm was detected on the absorption wavelength"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S5",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "GNPs coated with OMVs",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "OMVs",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "CD-GNPs and ADA-GNPs were added individually and sonicated"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": {
+    "value": 120,
+    "evidence": "centrifuged for 30 min at 5000g"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 45,
+     "sd": null,
+     "evidence": "DLS showed an increased size from 30 to 45 nm after coating of GNPs with OMVs"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "OMV coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Multiple syntheses were described, including GNPs, CD-GNPs, ADA-GNPs, GNP aggregates, and OMV-coated GNPs. Sizes were reported via TEM and DLS. The GNP aggregates formed via β-CD–ADA host-guest interactions were reported to have a mean diameter of 2.5 μm. No drug loading data was reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

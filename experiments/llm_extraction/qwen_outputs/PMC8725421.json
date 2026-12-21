@@ -1,0 +1,84 @@
+{
+ "doi": "10.1186/s12951-021-01198-4",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "reduction of tetrachloroauric acid with trisodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Suspensions of gold nanoparticles (GNPs) were prepared by the reduction of tetrachloroauric acid (HAuCl4) with trisodium citrate (Na3C6H5O7) as described previously"
+    },
+    {
+     "role": "reducer",
+     "name": "Na3C6H5O7",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Suspensions of gold nanoparticles (GNPs) were prepared by the reduction of tetrachloroauric acid (HAuCl4) with trisodium citrate (Na3C6H5O7) as described previously"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": 4,
+     "evidence": "In three dimensional images, the average size of GNPs and GNP-peptide were estimated about 15 ± 4 nm and 39 ± 4 nm, respectively"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 16,
+     "evidence": "According to the DLS graphs (Fig. 2b), the mean diameter of GNPs was 16 nm"
+    },
+    "zeta_mV": {
+     "value": -51.4,
+     "evidence": "The value of Zeta potential, an indicator of dispersion stability and the tendency of GNPs to aggregate in solution, indicated that GNPs were negatively charged, which is due to the citrate ions. Immobilization of the positively-charged peptide molecules onto highly-negatively charged (− 51.4 ± 0.88 mv) GNPs decreased the negative charge to − 23.9 ± 0.55 mv"
+    },
+    "spr_nm": {
+     "value": 516,
+     "evidence": "The synthesized GNPs showed a strong absorption at λmax ~ 516 nm"
+    }
+   },
+   "post_synthesis_modification": "MU/MUA coating, then VGB3 peptide conjugation"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "VGB3",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 30,
+   "surface_chemistry": "MU/MUA, then VGB3 via amidation",
+   "evidence": "The solution of GNP-MU/MUA-VGB3 was prepared by the addition of the VGB3 peptide (2 mg peptide dissolved in 96 μL of PBS) to the coated GNPs (4904 μL). After 24 h, the GNPs-peptide was refined from the free peptides by centrifugation at 4 °C (17,123g for 30 min)"
+  }
+ ],
+ "notes": "The GNP synthesis is described as 'as described previously' but the method is outlined in the text as a Turkevich-like citrate reduction. Post-synthesis modification includes MU/MUA and VGB3 conjugation. DLS and TEM sizes differ, as noted in the text.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

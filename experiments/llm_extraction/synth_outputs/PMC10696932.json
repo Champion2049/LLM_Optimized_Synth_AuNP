@@ -1,0 +1,165 @@
+{
+ "doi": "10.1039/d3na00353a",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB/NaBH4 seed",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": 1,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of CTAB 0.1 M was mixed with 43 μL of HAuCl4 10 mM"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.043,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of CTAB 0.1 M was mixed with 43 μL of HAuCl4 10 mM"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.06,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "60 μL of an ice-cooled solution, prepared by dissolving 1.89 mg NaBH4 in 0.5 mL milli Q water"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "the solution was maintained under stirring for 30 minutes at 30 °C"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "the solution was maintained under stirring for 30 minutes at 30 °C"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "CTAB/sodium oleate/AgNO3 rod growth",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "surfactant",
+     "name": "CTAB",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 720,
+     "evidence": "0.72 g of CTAB and 0.098 g of sodium oleate were dissolved in 20 mL of milli Q"
+    },
+    {
+     "role": "surfactant",
+     "name": "sodium oleate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 98,
+     "evidence": "0.72 g of CTAB and 0.098 g of sodium oleate were dissolved in 20 mL of milli Q"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 2,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of HAuCl4 solution 10 mM were added"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.064,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "64 μL of ascorbic acid solution 0.1 M"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.4,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "400 μL of AgNO3 10 mM were added"
+    },
+    {
+     "role": "seed",
+     "name": "seed solution",
+     "volume_mL": 0.032,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "32 μL of seed solution was added"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "the solution was maintained for 12 hours at 30 °C"
+   },
+   "time_min": {
+    "value": 720,
+    "evidence": "the solution was maintained for 12 hours at 30 °C"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": null,
+    "rod_length_nm": {
+     "value": 45,
+     "evidence": "formation of rods with dimensions of 45 nm × 15 nm approximately"
+    },
+    "rod_width_nm": {
+     "value": 15,
+     "evidence": "formation of rods with dimensions of 45 nm × 15 nm approximately"
+    },
+    "hydrodynamic_nm": {
+     "value": 50,
+     "evidence": "the biggest dimension (approximately 50 nm)"
+    },
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 700,
+     "evidence": "two typical adsorption peaks around 490 nm and 700 nm"
+    }
+   },
+   "post_synthesis_modification": "loaded into agarose-carbomer hydrogel"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "HCl (37 wt%) volume not given. SPR 700 nm is the longitudinal peak (transverse about 490 nm)."
+}

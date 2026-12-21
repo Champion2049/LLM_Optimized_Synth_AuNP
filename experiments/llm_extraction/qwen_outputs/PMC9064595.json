@@ -1,0 +1,120 @@
+{
+ "doi": "10.1039/c9ra02460c",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "Sodium citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·4H2O",
+     "volume_mL": 50,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 17,
+     "evidence": "17 mg of HAuCl4·4H2O was dissolved in 50 mL deionized water"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.56,
+     "amount_mmol": null,
+     "mass_mg": 78,
+     "evidence": "78 mg of sodium citrate was dissolved in 5 mL of deionized water"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "the solution was refluxed for 10 min"
+   },
+   "time_min": {
+    "value": 20,
+    "evidence": "the mixture was refluxed for 20 min"
+   },
+   "pH": {
+    "value": 7.0,
+    "evidence": "the pH value of the solution was adjusted to 7.0"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 17.0,
+     "evidence": "The average size of the obtained AuNPs is about 17.0 nm"
+    },
+    "spr_nm": {
+     "value": 567,
+     "evidence": "The maximum absorption peak of the solution was at 567 nm"
+    }
+   },
+   "post_synthesis_modification": "filtered twice by 0.45 μm membrane filter"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "Sodium citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of glutathione (GSH, 0.01 M) was added to 10 mL HAuCl4 solution (0.01 M)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium borohydride",
+     "volume_mL": 1,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the mixture was added into 1 mL sodium borohydride (0.1 M) solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "glutathione",
+     "volume_mL": 10,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of glutathione (GSH, 0.01 M) was added to 10 mL HAuCl4 solution (0.01 M)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "the mixture was stirred for another 2 h"
+   },
+   "time_min": {
+    "value": 120,
+    "evidence": "the mixture was stirred for another 2 h"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 10.0,
+     "evidence": "The average size of GSH modified AuNPs (G-AuNPs) was ∼10.0 nm"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "GSH-protected AuNPs (GSH-AuNPs) showed a typical surface plasmon peak at ∼520 nm"
+    }
+   },
+   "post_synthesis_modification": "filtered twice by 0.45 μm membrane filter"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes two syntheses of AuNPs. The first uses sodium citrate reduction and the second uses glutathione and sodium borohydride. The sizes and SPRs are reported for both. The second synthesis is modified with GSH. The paper also mentions ATP modification of AuNPs but does not describe a synthesis for that. The ATP-AuNPs are formed by etching and not by a new synthesis.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

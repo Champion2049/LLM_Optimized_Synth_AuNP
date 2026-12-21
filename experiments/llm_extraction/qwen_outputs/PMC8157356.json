@@ -1,0 +1,64 @@
+{
+ "doi": "10.3390/nano11051327",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.01,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a 0.01% HAuCl4 solution was prepared by diluting 1 mL stock solution to 100 mL"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Two milliliters of 1% sodium citrate was added to the solution"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "it was cooled to room temperature after 10 min of refluxing at the boiling point"
+   },
+   "time_min": {
+    "value": 25,
+    "evidence": "10 min of refluxing at the boiling point and was stirred continuously for 15 min"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 27,
+     "sd": null,
+     "evidence": "the mean particle diameter of AuNPs was ~27 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The AuNPs were synthesized according to previous reports with some modifications. The particle size was measured using SEM and TEM. The paper also mentions the use of 1% sodium citrate as a capping and reducing agent, which explains the [M+Na]+ detection of pesticides.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

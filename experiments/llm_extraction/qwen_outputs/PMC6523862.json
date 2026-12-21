@@ -1,0 +1,160 @@
+{
+ "doi": "10.3390/nano9040632",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "sodium citrate and tannic acid used as stabilizing agents",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "AuCl3·3H2O",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1.84,
+     "amount_mmol": null,
+     "mass_mg": 93800,
+     "evidence": "chloroauric acid (93.80 g of 1.84 × 10−2 wt%)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "boiling aqueous solution of chloroauric acid"
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "the reaction mixture was stirred for an additional 15 min"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5,
+     "sd": null,
+     "evidence": "AuNPs (5 nm) were synthesized in aqueous solution by chemical reduction"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 11.7,
+     "evidence": "The AuNP size (11.7 ± 0.3 nm), determined by DLS"
+    },
+    "zeta_mV": {
+     "value": -36.9,
+     "evidence": "The zeta potential of AuNP-PEG-trastuzumab was −36.9 ± 0.9 mV"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PEG coating"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "PEGylation and bioconjugation with trastuzumab",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "COOH-PEG-SS-PEG-COOH",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "PEG linker comprising the disulfide bridge with carboxyl groups at each end (HOOC-PEG-SS-PEG-COOH)"
+    },
+    {
+     "role": "other",
+     "name": "1-ethyl-3-(3-dimethylaminopropyl) carbodiimide hydrochloride (EDC)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a mixture of 2-fold excess molar amounts of 1-ethyl-3-(3-dimethylaminopropyl) carbodiimide hydrochloride (EDC) and N-hydroxysulfosuccinimide (NHS)"
+    },
+    {
+     "role": "other",
+     "name": "N-hydroxysulfosuccinimide (NHS)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a mixture of 2-fold excess molar amounts of 1-ethyl-3-(3-dimethylaminopropyl) carbodiimide hydrochloride (EDC) and N-hydroxysulfosuccinimide (NHS)"
+    },
+    {
+     "role": "other",
+     "name": "trastuzumab",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 100,
+     "evidence": "trastuzumab (100 µg per mL of modified gold nanoparticle solution)"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": "the sample was stirred for 24 h at ambient temperature"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": 9.0,
+    "evidence": "The bioconjugate solution was alkalinized to pH 9.0"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 5,
+     "sd": null,
+     "evidence": "TEM images of AuNP-S-PEG-trastuzumab indicated that these nanoparticles were nearly spherical with a core equal to 5 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 11.7,
+     "evidence": "The AuNP size (11.7 ± 0.3 nm), determined by DLS"
+    },
+    "zeta_mV": {
+     "value": -36.9,
+     "evidence": "The zeta potential of AuNP-PEG-trastuzumab was −36.9 ± 0.9 mV"
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PEG coating and trastuzumab conjugation"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "131I",
+   "carrier_synthesis_id": "S2",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 5,
+   "surface_chemistry": "PEG-thiol, then 131I via adsorption",
+   "evidence": "Our group discovered that the high affinity of gold metal to astatine allowed for the creation of radioactive nanoseeds that were easy to obtain."
+  },
+  {
+   "drug": "131I-trastuzumab",
+   "carrier_synthesis_id": "S2",
+   "metric": "other",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 5,
+   "surface_chemistry": "PEG-thiol, then trastuzumab via amide bond",
+   "evidence": "The presence of trastuzumab molecules on the AuNP surface was confirmed by DLS measurement of the hydrodynamic diameters and zeta potentials of AuNPs, AuNP-S-PEG-COOH, and AuNP-S-PEG-trastuzumab (Table 1)."
+  }
+ ],
+ "notes": "The synthesis of 5 nm AuNPs is described in section 2.4. The PEGylation and trastuzumab conjugation are described in section 2.5. The drug loading of 131I and 131I-trastuzumab is discussed in the context of the AuNP-S-PEG-trastuzumab bioconjugate. The zeta potential and hydrodynamic diameter are reported for the final bioconjugate. The Kd and Bmax values are reported for 131I-AuNP-S-PEG-trastuzumab and 131I-trastuzumab.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,237 @@
+{
+  "doi": "10.1038/s41467-023-37271-9",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Turkevich",
+      "route_reason": "citrate reduction of HAuCl4 in boiling water",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "reducer",
+          "name": "Na3Ct (sodium citrate)",
+          "volume_mL": 1,
+          "concentration_mM": null,
+          "concentration_pct_wv": 1,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "the mixture of 1 mL Na3Ct solution (1 wt% in water) and 20 mL water were heated to boil"
+        },
+        {
+          "role": "solvent",
+          "name": "water",
+          "volume_mL": 20,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "1 mL Na3Ct solution (1 wt% in water) and 20 mL water were heated to boil"
+        },
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 0.4,
+          "concentration_mM": null,
+          "concentration_pct_wv": 1,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "0.4 mL HAuCl4 solution (1 wt% in water) was quickly injected"
+        }
+      ],
+      "temperature_C": {
+        "value": null,
+        "boiling_or_reflux": true,
+        "evidence": "the mixture of 1 mL Na3Ct solution (1 wt% in water) and 20 mL water were heated to boil in a cleaned flask"
+      },
+      "time_min": {
+        "value": 20,
+        "evidence": "this mixture was boiled for another 20 min"
+      },
+      "pH": null,
+      "product": {
+        "shape": "sphere",
+        "tem_diameter_nm": {
+          "value": 15,
+          "sd": null,
+          "evidence": "AuNPs (average diameter is ~15 nm) were used as the plasmonic nanostructures"
+        },
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {
+          "value": 520,
+          "evidence": "appeared at ~520 nm in the sample of AuNP colloid, which is attributed to the plasmonic band of AuNPs"
+        }
+      },
+      "post_synthesis_modification": "CoTPyP coating (AuNP@CoTPyP): 140 μL of 2 nM CoTPyP in 1 mL 0.1 M HCl rapidly injected into 5 mL gold colloid (0.488 mM) plus 15 mL water, stirred 2 min at 300 rpm, final pH 3.9"
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "NaBH4 reduction of HAuCl4 with CTAB to make seed",
+      "uses_seed_from": null,
+      "reagents": [
+        {
+          "role": "reducer",
+          "name": "Na4BH4",
+          "volume_mL": 0.03,
+          "concentration_mM": 0.1,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "0.03 mL of fresh Na4BH4 solution (0.1 mM) was quickly injected"
+        },
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 0.25,
+          "concentration_mM": 0.5,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "0.25 mL of 0.5 mM HAuCl4"
+        },
+        {
+          "role": "surfactant",
+          "name": "CTAB",
+          "volume_mL": 0.25,
+          "concentration_mM": 200,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "0.25 mL of 0.2 M CTAB solution under vigorous stirring (1200 rpm)"
+        }
+      ],
+      "temperature_C": null,
+      "time_min": null,
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    },
+    {
+      "id": "S3",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB/NaOL growth solution seeded with NaBH4-CTAB seed",
+      "uses_seed_from": "S2",
+      "reagents": [
+        {
+          "role": "surfactant",
+          "name": "CTAB",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": 90,
+          "evidence": "0.09 g CTAB and 0.015 g NaOL were first dissolved in 2.5 mL of warm water (~50 °C)"
+        },
+        {
+          "role": "surfactant",
+          "name": "NaOL",
+          "volume_mL": null,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": 15,
+          "evidence": "0.09 g CTAB and 0.015 g NaOL were first dissolved in 2.5 mL of warm water (~50 °C)"
+        },
+        {
+          "role": "solvent",
+          "name": "water",
+          "volume_mL": 2.5,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "were first dissolved in 2.5 mL of warm water (~50 °C)"
+        },
+        {
+          "role": "shape_director",
+          "name": "AgNO3",
+          "volume_mL": 0.04,
+          "concentration_mM": 4,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "40 μL AgNO3 (4 mM)"
+        },
+        {
+          "role": "gold",
+          "name": "HAuCl4",
+          "volume_mL": 2.5,
+          "concentration_mM": 1,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "2.5 mL HAuCl4 (1 mM) solutions were added"
+        },
+        {
+          "role": "pH",
+          "name": "HCl",
+          "volume_mL": 0.01,
+          "concentration_mM": 12000,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "10 μL HCl solution (12 M)"
+        },
+        {
+          "role": "reducer",
+          "name": "AA (ascorbic acid)",
+          "volume_mL": 0.039,
+          "concentration_mM": 64,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "39 μL AA (0.064 M) solution were injected"
+        },
+        {
+          "role": "seed",
+          "name": "seed solution from S2",
+          "volume_mL": 0.005,
+          "concentration_mM": null,
+          "concentration_pct_wv": null,
+          "amount_mmol": null,
+          "mass_mg": null,
+          "evidence": "0.005 mL seed solution was injected into the growth solution"
+        }
+      ],
+      "temperature_C": {
+        "value": 30,
+        "evidence": "left undisturbed at 30 °C for 12 h"
+      },
+      "time_min": {
+        "value": 720,
+        "evidence": "left undisturbed at 30 °C for 12 h"
+      },
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {
+          "value": 100,
+          "sd": null,
+          "evidence": "gold nanorods with a length of 100 nm and an aspect ratio of 2:1"
+        },
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": null
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S1: Na3Ct citrate 1 wt% in water added to water and heated to boil before HAuCl4 injection (recipe order as written in the paper); size ~15 nm given in the introduction, and 'spherical AuNPs' named later. The SPR value for S1 is from a transient-absorption negative peak at ~520 nm attributed to the AuNP plasmonic band. CoTPyP adsorption preparation is recorded under post_synthesis_modification of S1 rather than as a gold synthesis. S2 seed: color change after 2 min and aging at room temperature for 30 min; time_min left null because of multiple stages. S3 growth: 90 min stirring at 700 rpm before HCl/AA, 30 s stirring after AA, then 0.005 mL seed, 30 s stirring, 12 h undisturbed at 30 °C (720 min); HCl was recorded as pH role with 12 M = 12000 mM. The AuNR length 100 nm and aspect ratio 2:1 are reported in the results text referring to the nanorods made by the reported method43 described in the Methods AuNR synthesis; rod width is not stated, and two plasmonic bands at ~526 and ~670 nm are reported for the nanorods so spr_nm was left null. AgNPs and CoTPyP syntheses are not gold particle syntheses and were not recorded."
+}

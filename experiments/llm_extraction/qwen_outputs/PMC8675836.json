@@ -1,0 +1,113 @@
+{
+ "doi": "10.1049/nbt2.12016",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Other",
+   "route_reason": "based on Rajendran et al. with modifications",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4 .3H2O",
+     "volume_mL": 5,
+     "concentration_mM": 2.5,
+     "evidence": "5 ml of HAuCl4 .3H2O (2.5 mM) was added subsequently"
+    },
+    {
+     "role": "reducer",
+     "name": "API",
+     "volume_mL": 0.15,
+     "concentration_mM": 20,
+     "evidence": "150 µl of 20 mM solution of API in DMSO is added to 10 ml of hot boiled DI water"
+    },
+    {
+     "role": "pH",
+     "name": "K2CO3",
+     "volume_mL": null,
+     "concentration_mM": 300,
+     "evidence": "The pH of the water was set in the range of 10 by the addition of K2CO3 (300 mM) before adding API"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "boiling_or_reflux": true,
+    "evidence": "10 ml of hot boiled DI water"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "The solution was left for 30 min"
+   },
+   "pH": {
+    "value": 10,
+    "evidence": "The pH of the water was set in the range of 10"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 19.1,
+     "sd": 10.4,
+     "evidence": "The average diameter of the Api@AuNPs is 19.1 ± 10.4 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 27.5,
+     "sd": 2.4,
+     "evidence": "The Average hydrodynamic size of the nanoparticles was 27.5 ± 2.4 nm"
+    },
+    "zeta_mV": {
+     "value": -4.3,
+     "evidence": "The zeta potential of the Api@AuNPs was −4.3 mV"
+    },
+    "spr_nm": {
+     "value": 523,
+     "evidence": "the SPR peak appears at 523 nm"
+    }
+   },
+   "post_synthesis_modification": "API coating"
+  },
+  {
+   "id": "S2",
+   "source": "cited",
+   "route": "Citrate-NaBH4",
+   "route_reason": "based on previous studies",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "evidence": "Cit@AuNPs"
+    },
+    {
+     "role": "stabilizer",
+     "name": "citrate",
+     "evidence": "Cit@AuNPs"
+    }
+   ],
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 16.1,
+     "sd": 5.7,
+     "evidence": "Cit@AuNPs (16.1 ± 5.7 nm)"
+    },
+    "hydrodynamic_nm": {
+     "value": 24.0,
+     "sd": 4.2,
+     "evidence": "Similar hydrodynamic diameters were obtained for Cit@AuNPs (24.0 ± 4.2 nm)"
+    },
+    "zeta_mV": {
+     "value": -25.4,
+     "evidence": "for Cit@AuNPs was −25.4 mV"
+    },
+    "spr_nm": {
+     "value": 540,
+     "evidence": "the SPR peaks of Api@AuNPs that synthesized in room temperature is 540 nm"
+    }
+   }
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Api@AuNPs synthesis is based on Rajendran et al. with modifications. The SPR peak at 523 nm indicates smaller size. The purification process involved multiple centrifugation and decantation steps. The API coating was confirmed by FTIR and Raman spectroscopy. Cit@AuNPs were used for comparison but not synthesized in this study.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

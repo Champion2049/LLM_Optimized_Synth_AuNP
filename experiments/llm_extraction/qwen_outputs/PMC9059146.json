@@ -1,0 +1,66 @@
+{
+ "doi": "10.1039/d0ra02750b",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "synthesized according to the Turkevich method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 2,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Two milliliters of 10 mM HAuCl4·3H2O was added to 18 mL DI water under constant stirring"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 2,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "2 mL of 1% sodium citrate was added under stirring in an Erlenmeyer flask with stopper"
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "the solution was brought to a boil"
+   },
+   "time_min": {
+    "value": 3,
+    "evidence": "the reaction, especially the nucleation stage, is much faster at pH ∼3.7–6.5, compared with pH of ∼6.5–7.7"
+   },
+   "pH": {
+    "value": 5.3,
+    "evidence": "the pH of the final solution between 5.2 and 5.4"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": 3,
+     "evidence": "Panoramic TEM images of AuNPs samples show ∼15–18 nm crystallites of quasi-hexagonal morphology"
+    },
+    "hydrodynamic_nm": {
+     "value": 15,
+     "evidence": "The TEM particle size data agreed well with the hydrodynamic diameter (∼15 nm) measured by DLS"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "UV-vis spectra of the AuNPs solutions showed plasmon resonance at 520 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The pH of the medium is noted to influence the reaction rate, with faster formation at lower pH. The TEM and DLS sizes are consistent. The SPR is typical for small AuNPs. The synthesis is described as a modified Turkevich method.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,247 @@
+{
+ "doi": "10.3390/s21217098",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "uses tannic acid and sodium citrate for reduction",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.1,
+     "concentration_pct_wv": 5,
+     "evidence": "HAuCl4 (5% w/v, 0.1 mL) was mixed with bidistilled water (39.5 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 2.0,
+     "concentration_pct_wv": 1,
+     "evidence": "sodium citrate (1% w/v, 2.0 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "tannic acid",
+     "volume_mL": 0.25,
+     "concentration_pct_wv": 1,
+     "evidence": "tannic acid (1% w/v, 0.25 mL)"
+    },
+    {
+     "role": "pH",
+     "name": "K2CO3",
+     "volume_mL": 0.25,
+     "concentration_mM": 25,
+     "evidence": "K2CO3 (25 mM, 0.25 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 60,
+    "evidence": "heated at 60 °C"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "boiled for 30 min"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 6.9,
+     "sd": 1.4,
+     "evidence": "average diameters of GNSs were 6.9 ± 1.4 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_pct_wv": 0.01,
+     "evidence": "0.01% w/v HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 0.3,
+     "concentration_pct_wv": 1,
+     "evidence": "0.3 mL of a 1% w/v sodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "boiling_or_reflux": true,
+    "evidence": "boiling aqueous solution"
+   },
+   "time_min": {
+    "value": 25,
+    "evidence": "boiled for 25 min"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 9.9,
+     "sd": 3.8,
+     "evidence": "average diameters of GNSs were 9.9 ± 3.8 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S3",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_pct_wv": 0.01,
+     "evidence": "0.01% w/v HAuCl4"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 0.2,
+     "concentration_pct_wv": 1,
+     "evidence": "0.2 mL of a 1% w/v sodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "boiling_or_reflux": true,
+    "evidence": "boiling aqueous solution"
+   },
+   "time_min": {
+    "value": 25,
+    "evidence": "boiled for 25 min"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20.4,
+     "sd": 1.1,
+     "evidence": "average diameters of GNSs were 20.4 ± 1.1 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S4",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1.0,
+     "concentration_pct_wv": 1,
+     "evidence": "1% w/v HAuCl4 (1.0 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 1.5,
+     "concentration_pct_wv": 1,
+     "evidence": "1.5 mL of 1% w/v sodium citrate"
+    }
+   ],
+   "temperature_C": {
+    "boiling_or_reflux": true,
+    "evidence": "boiled"
+   },
+   "time_min": {
+    "value": 25,
+    "evidence": "boiled for 25 min"
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 29.3,
+     "sd": 0.9,
+     "evidence": "average diameters of GNSs were 29.3 ± 0.9 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S5",
+   "source": "described",
+   "route": "Seed-Mediated (spheres)",
+   "route_reason": "gold seed-mediated growth method",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 10,
+     "concentration_mM": 0.01,
+     "evidence": "HAuCl4 in the final concentration from 0.01 to 0.6 mM"
+    },
+    {
+     "role": "seed",
+     "name": "spherical gold seeds",
+     "volume_mL": 10,
+     "concentration_pct_wv": 0.2,
+     "evidence": "spherical gold seeds in the final content from 0.2 to 5.0% v/v"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 0.022,
+     "concentration_pct_wv": 1,
+     "evidence": "sodium citrate (1% w/v, 22 μL)"
+    },
+    {
+     "role": "reducer",
+     "name": "hydroquinone",
+     "volume_mL": 0.1,
+     "concentration_mM": 300,
+     "evidence": "hydroquinone (300 mM, 100 μL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "stirred at room temperature"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "stirred at room temperature for 30 min"
+   },
+   "product": {
+    "shape": "other",
+    "tem_diameter_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": -30,
+     "evidence": "ζ-potential of the compared nanoflowers ... approaches −30 mV"
+    },
+    "spr_nm": {
+     "value": 610,
+     "evidence": "maximum of the absorption spectrum ... shifts to longer wavelengths, from 610 to 720 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "Multiple GNS and GNF preparations were synthesized with varying parameters. Sizes were characterized by TEM. GNFs were synthesized using different seed sizes and concentrations. The physical parameters of GNFs were characterized, including TEM size, DLS size, zeta potential, and SPR.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

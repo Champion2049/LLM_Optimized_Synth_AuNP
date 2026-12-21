@@ -1,0 +1,68 @@
+{
+ "doi": "10.1039/c8ra09659g",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of gold salt solutions according to Turkevich–Frens method",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 250,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": 90,
+     "evidence": "a 0.09 g of HAuCl4·3H2O was dissolved in 250 mL ultrapure water"
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": 25,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "25 mL of 1% (w/v) tri-sodium citrate solution was poured"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "the solution was heated to boiling under vigorous stirring conditions"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": "boiling and vigorous stirring of the solution were continued for a time period of 15 minutes and then heating was stopped while vigorous stirring was continued for an additional time of 10 minutes"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13.89,
+     "sd": 3.94,
+     "evidence": "the average diameter of GNP nanoparticles was 13.89 ± 3.94 nm"
+    },
+    "hydrodynamic_nm": {
+     "value": 32.1,
+     "evidence": "the average hydrodynamic (Z-average) diameter of GNP nanoparticles is observed to be 32.1 nm"
+    },
+    "zeta_mV": {
+     "value": -29.1,
+     "evidence": "the zeta potentials of GNP were −29.1 mV"
+    },
+    "spr_nm": {
+     "value": 521,
+     "evidence": "the surface plasmon resonance absorption peak of GNP appeared at about 521 nm"
+    }
+   },
+   "post_synthesis_modification": "l-cysteine functionalization"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The colloidal GNPs were synthesized using the Turkevich method with HAuCl4 and trisodium citrate. The product was characterized by UV-Vis, DLS, zeta potential, FESEM, and AFM. The average TEM diameter was 13.89 nm with a standard deviation of 3.94 nm. The hydrodynamic diameter was 32.1 nm. The zeta potential was -29.1 mV. The SPR peak was at 521 nm. The post-synthesis modification was l-cysteine functionalization.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

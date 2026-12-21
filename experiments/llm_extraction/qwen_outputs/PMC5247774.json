@@ -1,0 +1,155 @@
+{
+ "doi": "10.1021/acs.bioconjchem.6b00441",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "two-phase, two-step synthetic procedure in toluene with NaBH4 and phase-transfer agent",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "reduction of HAuCl4 with NaBH4 in the presence of tetrabutylammonium bromide as a phase-transfer agent and dioctylamine as capping agent."
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "reduction of HAuCl4 with NaBH4 in the presence of tetrabutylammonium bromide as a phase-transfer agent and dioctylamine as capping agent."
+    },
+    {
+     "role": "phase_transfer_agent",
+     "name": "tetrabutylammonium bromide",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "tetrabutylammonium bromide as a phase-transfer agent"
+    },
+    {
+     "role": "stabilizer",
+     "name": "dioctylamine",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "dioctylamine as capping agent"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 1.8,
+     "sd": 0.5,
+     "evidence": "The size of the metal cores from TEM analysis resulted to be 1.8 ± 0.5 and 1.9 ± 0.5 nm for 1-, and 1/2-coated nanoparticles, respectively"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": null,
+     "evidence": "the absence of the plasmonic absorption band at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "thiol monolayer (1 and 2)"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "conjugation of peptide to 1/2-coated AuNPs via maleimide-thiol addition",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "MPBS (maleimide cross-linker)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1/2-AuNPs were reacted with the cross-linker MPBS in DMF–methanol, to introduce the maleimide functional group"
+    },
+    {
+     "role": "other",
+     "name": "CysPreS1(21–47) peptide",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "subsequently conjugated with the CysPreS1(21–47) peptide in methanol to obtain the PreS1-AuNPs"
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "evidence": null
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": {
+     "value": 1.9,
+     "sd": 0.5,
+     "evidence": "The size of the metal cores from TEM analysis resulted to be 1.8 ± 0.5 and 1.9 ± 0.5 nm for 1-, and 1/2-coated nanoparticles, respectively"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": null,
+     "evidence": "the absence of the plasmonic absorption band at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "peptide conjugation via maleimide-thiol addition"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "PreS1(21–47) peptide",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 7,
+   "particle_size_nm": 2,
+   "surface_chemistry": "monolayer of thiols 1 and 2, then maleimide-thiol conjugation with PreS1(21–47)",
+   "evidence": "there will be, on average, seven peptides per AuNP"
+  }
+ ],
+ "notes": "The synthesis of thiols 1 and 2 is cited from previous work. The peptide is purchased and not synthesized in the paper. The conjugation method is described as a maleimide-thiol reaction in methanol. The particle size is derived from TEM analysis. The SPR at 520 nm is absent, indicating a core size below 3 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

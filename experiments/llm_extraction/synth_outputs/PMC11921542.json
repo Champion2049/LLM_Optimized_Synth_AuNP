@@ -1,0 +1,41 @@
+{
+  "doi": "10.1186/s12951-025-03304-2",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Seed-Mediated (CTAB rods)",
+      "route_reason": "CTAB, AgNO3, HCl, ascorbic acid and NaBH4 added to HAuCl4 to form gold nanorods",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "surfactant", "name": "CTAB", "volume_mL": 100, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": 7290,
+         "evidence": "CTAB (7.29 g) was added to 100 mL of deionized water and stirred at 30 °C until the solution became clear"},
+        {"role": "gold", "name": "chloroauric acid", "volume_mL": 100, "concentration_mM": 0.86, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "100 mL of chloroauric acid solution (0.86 mM) was added to the CTAB solution"},
+        {"role": "shape_director", "name": "silver nitrate", "volume_mL": 6, "concentration_mM": 4, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "6 mL of silver nitrate solution (4 mM)"},
+        {"role": "pH", "name": "hydrochloric acid 37%", "volume_mL": 0.24, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.24 mL of 37% hydrochloric acid solution"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 1.5, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "and 1.5 mL of ascorbic acid solution were added"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.15, "concentration_mM": 10, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.15 mL of freshly prepared NaBH4 solution (10 mM) was quickly added"}
+      ],
+      "temperature_C": null,
+      "time_min": {"value": 300, "evidence": "The mixture was left to stand for 5 h at room temperature."},
+      "pH": null,
+      "product": {
+        "shape": "rod",
+        "tem_diameter_nm": null,
+        "rod_length_nm": {"value": 54, "sd": 4, "evidence": "the synthesized GNR were 54 ± 4 nm and 8 ± 3 nm in length and width respectively"},
+        "rod_width_nm": {"value": 8, "sd": 3, "evidence": "the synthesized GNR were 54 ± 4 nm and 8 ± 3 nm in length and width respectively"},
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": {"value": 930, "evidence": "NIR-II LSPR absorption peaks at approximately 930 nm"}
+      },
+      "post_synthesis_modification": "mesoporous silica shell (8 nm), thiol and S-nitroso functionalisation, cancer cell membrane/tLyp-1 coating"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "Seed step is not described separately; NaBH4 is added to the growth mixture. 30 C used for CTAB dissolution only. Later silica/membrane coating steps are coatings on the rods and are not separate gold syntheses."
+}

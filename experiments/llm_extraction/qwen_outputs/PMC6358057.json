@@ -1,0 +1,67 @@
+{
+ "doi": "10.1021/acsomega.8b03277",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "reduction of gold chloride with trisodium citrate at high temperature",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "gold(III) chloride trihydrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AuNPs were synthesized using a standard Turkevich method in which a gold chloride precursor salt is reduced using trisodium citrate at high temperature."
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "AuNPs were synthesized using a standard Turkevich method in which a gold chloride precursor salt is reduced using trisodium citrate at high temperature."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "AuNPs were synthesized using a standard Turkevich method in which a gold chloride precursor salt is reduced using trisodium citrate at high temperature."
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 13,
+     "sd": 2.1,
+     "evidence": "The transmission electron microscopy (TEM) results indicate that the particles were uniformly distributed and spherical in nature with an average diameter of 13 ± 2.1 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 520,
+     "evidence": "The UV–vis spectrum (Figure 2D) shows a distinctive absorbance peak at 520 nm, which represents the surface plasmon band of the AuNPs."
+    }
+   },
+   "post_synthesis_modification": "aptamer conjugation"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis is described as using a standard Turkevich method, but no specific concentrations or volumes of reagents are provided.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

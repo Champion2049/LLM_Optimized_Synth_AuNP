@@ -1,0 +1,159 @@
+{
+ "doi": "10.3390/ph15111362",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "reduction of chloroauric acid with trisodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 180,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.2,
+     "mass_mg": 68,
+     "evidence": "HAuCl4 (0.2 mmoles, 68 mg) was dissolved in 180 mL of deionized water with constant stirring."
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.6,
+     "mass_mg": 176.5,
+     "evidence": "a 20 mL solution of sodium citrate dihydrate (0.6 mmoles, 176.5 mg) was added."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "The solution was brought to a boil"
+   },
+   "time_min": {
+    "value": null,
+    "evidence": null
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 17,
+     "sd": 3,
+     "evidence": "TEM analysis revealed stable spherical GNP particles with diameters ranging from 14 to 20 nm."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "GNP exhibited the characteristic maximum absorbance peak at 520 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "functionalization of GNP with BA via cysteamine and EDC",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "cysteamine",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.02,
+     "mass_mg": 1.54,
+     "evidence": "loaded with 0.02 mmoles (1.54 mg) cysteamine under continuous stirring."
+    },
+    {
+     "role": "other",
+     "name": "EDC",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.03,
+     "mass_mg": 5.75,
+     "evidence": "loaded with 0.03 mmoles (5.75 mg) of N-(3-Dimethylaminopropyl)-N′-ethylcarbodiimide hydrochloride (EDC)"
+    },
+    {
+     "role": "other",
+     "name": "betulinic acid (BA)",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": 0.02,
+     "mass_mg": 9.13,
+     "evidence": "0.02 mmoles BA (9.13 mg) were finally added."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": false,
+    "evidence": null
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "stirred at room temperature for 24 h"
+   },
+   "pH": {
+    "value": null,
+    "evidence": null
+   },
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 17,
+     "sd": 3,
+     "evidence": "BA-GNP TEM analysis revealed that BA functionalization of GNP had no effect on the shape or diameter of the BA-GNP."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": null,
+     "evidence": null
+    },
+    "zeta_mV": {
+     "value": null,
+     "evidence": null
+    },
+    "spr_nm": {
+     "value": null,
+     "evidence": null
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "betulinic acid",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_efficiency_pct",
+   "definition_given": "Drug loading efficiency (DLE) was calculated using the following formula:DLE%=We/Wt×100 where",
+   "value": null,
+   "particle_size_nm": null,
+   "surface_chemistry": "cysteamine and EDC-assisted coupling",
+   "evidence": "Drug loading efficiency (DLE) was calculated using the following formula:DLE%=We/Wt×100 where"
+  }
+ ],
+ "notes": "The drug loading efficiency value is not explicitly stated in the text. The hydrodynamic size of BA-GNP is not provided in the text. The zeta potential values are not provided in the text.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

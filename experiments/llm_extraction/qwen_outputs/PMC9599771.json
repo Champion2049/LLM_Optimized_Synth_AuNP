@@ -1,0 +1,145 @@
+{
+ "doi": "10.3390/bios12100799",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "reduction of HAuCl4 with citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 1.16,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1% (w/v) HAuCl4·3H2O (1.16 mL)"
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 4.5,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1% sodium citrate (4.5 mL)"
+    },
+    {
+     "role": "other",
+     "name": "tannic acid",
+     "volume_mL": 0.025,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1% tannic acid (0.025 mL)"
+    }
+   ],
+   "temperature_C": {
+    "value": 120,
+    "evidence": "The temperature was increased to 90 °C. After color change (yellow to red), the temperature of the bath increased to 120 °C"
+   },
+   "time_min": {
+    "value": 30,
+    "evidence": "the mixture was stirred for 30 min after first bubbling"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": null,
+     "evidence": "the AuNP are spherical and have a narrow distribution in size and shape with an average diameter of 15 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 18.65,
+     "evidence": "a mean hydrodynamic diameter (intensity weighted peak) of 18.65 nm"
+    },
+    "zeta_mV": {
+     "value": -59,
+     "evidence": "a mean zeta potential of −59 mV"
+    },
+    "spr_nm": {
+     "value": 520,
+     "evidence": "the extinction spectrum of AuNP shows the expected typical plasmon peak at 520 nm"
+    }
+   },
+   "post_synthesis_modification": "thiolated antibody conjugation"
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "conjugation of thiolated antibody to AuNP",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "other",
+     "name": "Traut’s reagent",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Goat anti-rabbit IgG antibody was first thiolated with Traut’s reagent"
+    },
+    {
+     "role": "other",
+     "name": "BSA",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "the UV–visible spectrum of AuNP-Ab displayed another absorption band at 280 nm, mostly resulting from the presence of a high concentration of BSA in the storage buffer"
+    }
+   ],
+   "temperature_C": null,
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 16.2,
+     "sd": 1.2,
+     "evidence": "TEM gave an average diameter of AuNP-Ab centered at 16.2 ± 1.2 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 103,
+     "evidence": "the mean hydrodynamic diameter (intensity weighted peak) increased to 103 nm"
+    },
+    "zeta_mV": {
+     "value": -15,
+     "evidence": "the mean zeta potential of antibody-conjugated AuNP increased to −15 mV"
+    },
+    "spr_nm": {
+     "value": 529,
+     "evidence": "the LSPR band of AuNP red-shifted from 520 to 529 nm due to Ab attachment"
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "anti-rabbit IgG",
+   "carrier_synthesis_id": "S2",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": 14,
+   "particle_size_nm": 16.2,
+   "surface_chemistry": "Au-S bonds",
+   "evidence": "On average, 14 Ab molecules were grafted per AuNP"
+  }
+ ],
+ "notes": "The synthesis of AuNP-Ab is a post-synthesis modification of the original AuNP synthesis. The antibody conjugation is considered a separate synthesis step. The drug loading is estimated as the number of antibody molecules per nanoparticle.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

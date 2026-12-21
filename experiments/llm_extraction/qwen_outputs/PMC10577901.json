@@ -1,0 +1,75 @@
+{
+ "doi": "10.1186/s40824-023-00434-2",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "cited",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction of chloroauric acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "chloroauric acid",
+     "volume_mL": 2,
+     "concentration_mM": 50,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "An amount of 2 mL of a 50 mM chloroauric acid solution (Sigma Aldrich, St. Louis, MO, USA) was added to a final concentration of 1 mM."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate",
+     "volume_mL": 10,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of 38.8 mM sodium citrate (Sigma Aldrich, St. Louis, MO, USA) was quickly added."
+    }
+   ],
+   "temperature_C": {
+    "value": null,
+    "boiling_or_reflux": true,
+    "evidence": "When the solution begins to reflux, 10 mL of 38.8 mM sodium citrate (Sigma Aldrich, St. Louis, MO, USA) was quickly added."
+   },
+   "time_min": {
+    "value": 15,
+    "evidence": "After 15 min, the color of the solution changed to deep red, indicating the 15 nm AuNPs existed in the solution."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 15,
+     "sd": null,
+     "evidence": "After 15 min, the color of the solution changed to deep red, indicating the 15 nm AuNPs existed in the solution."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": {
+     "value": -40,
+     "evidence": "The initial surface charge of the bare AuNPs was confirmed by ensuring that the zeta potential was − 40 mV."
+    },
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "PLL coating, then siRNA-Sema3A conjugation"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "siRNA-Sema3A",
+   "carrier_synthesis_id": "S1",
+   "metric": "loading_content_pct",
+   "definition_given": null,
+   "value": null,
+   "particle_size_nm": 15,
+   "surface_chemistry": "PLL coating, then siRNA-Sema3A conjugation",
+   "evidence": "PLL-coated AuNPs and AuNP@siRNA-Sema3A showed a ~ 2–3 nm increase in the particle diameter compared with bare AuNPs (Fig. 1B-D)."
+  }
+ ],
+ "notes": "The synthesis of AuNPs is cited from previous work. The post-synthesis modification includes PLL coating and siRNA conjugation. The zeta potential of the bare AuNPs is reported as -40 mV. The particle diameter increased by ~2–3 nm after coating and conjugation.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

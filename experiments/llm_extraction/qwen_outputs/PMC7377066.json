@@ -1,0 +1,63 @@
+{
+ "doi": "10.1021/acsomega.0c01834",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "reduction of HAuCl4 with sodium citrate",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 2,
+     "concentration_mM": 100,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "HAuCl4 solution (0.1 M, 2 mL) was heated until boiling with vigorous stirring in a 200 mL round-bottom flask."
+    },
+    {
+     "role": "reducer",
+     "name": "sodium citrate dibasic sesquihydrate",
+     "volume_mL": 20,
+     "concentration_mM": 38.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "20 mL of 38.8 mM sodium citrate was rapidly added into the solution, and the reaction continued for 2 min."
+    }
+   ],
+   "temperature_C": {
+    "value": 100,
+    "evidence": "HAuCl4 solution (0.1 M, 2 mL) was heated until boiling with vigorous stirring in a 200 mL round-bottom flask."
+   },
+   "time_min": {
+    "value": 17,
+    "evidence": "After stirring for 15 min, 20 mL of 38.8 mM sodium citrate was rapidly added into the solution, and the reaction continued for 2 min."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 17.22,
+     "sd": 4.23,
+     "evidence": "the diameter of the synthesized citrate-capped AuNPs was 17.22 ± 4.23 nm, as shown in Figure S1."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 525,
+     "evidence": "the citrate-stabilized AuNPs were wine red in color and showed a signature absorption peak at 525 nm."
+    }
+   },
+   "post_synthesis_modification": "citrate coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis uses sodium citrate as both a reducing agent and a stabilizer. The AuNP concentration was calculated using the Beer-Lambert law and an extinction coefficient. The TEM diameter is reported with a standard deviation. The SPR peak is at 525 nm. The AuNPs are used in aptasensor applications, but no drug is loaded.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

@@ -1,0 +1,70 @@
+{
+ "doi": "10.3390/ma16051884",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Citrate-NaBH4",
+   "route_reason": "reduction of Au3+ with NaBH4 as reductant",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 0.8,
+     "concentration_mM": 2.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "800 μL of 2 mM HAuCl4 aqueous solution"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 0.8,
+     "concentration_mM": 10.0,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "800 μL of 10 mM freshly prepared ice-cold NaBH4 aqueous solution"
+    },
+    {
+     "role": "stabilizer",
+     "name": "hIAPP20–29 fibrils",
+     "volume_mL": 0.8,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.4,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "800 μL of hIAPP20–29 fibrils solution (400 μM)"
+    }
+   ],
+   "temperature_C": {
+    "value": 25,
+    "evidence": "25 °C"
+   },
+   "time_min": {
+    "value": 10,
+    "evidence": "The Au–fibrils hybrids were obtained after 10 min."
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 3.17,
+     "sd": null,
+     "evidence": "the spherical Au NPs were observed with a particle size of 3.17 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The synthesis uses hIAPP20–29 fibrils as templates and stabilizers. The Au–fibrils hybrids are anchored on the surfaces of amyloid nanofibrils. The shape is determined by TEM. The SPR and zeta potential are not reported.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

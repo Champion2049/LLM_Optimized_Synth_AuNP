@@ -1,0 +1,22 @@
+{"doi":"10.34133/bmr.0024","syntheses":[
+{"id":"S1","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB-NaBH4 seed solution for gold nanorods","uses_seed_from":null,
+"reagents":[
+{"role":"surfactant","name":"CTAB","volume_mL":9.75,"concentration_mM":100,"evidence":"mixing 9.75 ml of CTAB (0.1 M) with 0.25 ml of HAuCl4 (0.01 M)"},
+{"role":"gold","name":"HAuCl4","volume_mL":0.25,"concentration_mM":10,"evidence":"mixing 9.75 ml of CTAB (0.1 M) with 0.25 ml of HAuCl4 (0.01 M)"},
+{"role":"reducer","name":"NaBH4","volume_mL":0.6,"concentration_mM":10,"evidence":"0.6 ml of a freshly prepared ice-cold NaBH4 solution (0.01 M)"}],
+"temperature_C":{"value":28,"evidence":"then maintained at 28 °C for 3 h"},"time_min":{"value":180,"evidence":"then maintained at 28 °C for 3 h"},"pH":null,
+"product":{"shape":null,"tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":null,"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":null},
+{"id":"S2","source":"described","route":"Seed-Mediated (CTAB rods)","route_reason":"CTAB growth solution with AgNO3, ascorbic acid, HCl plus seed","uses_seed_from":"S1",
+"reagents":[
+{"role":"gold","name":"HAuCl4","volume_mL":25,"concentration_mM":10,"evidence":"adding 25 ml of HAuCl4 (0.01 M), 4.0 ml of AgNO3 (0.01 M)"},
+{"role":"shape_director","name":"AgNO3","volume_mL":4.0,"concentration_mM":10,"evidence":"adding 25 ml of HAuCl4 (0.01 M), 4.0 ml of AgNO3 (0.01 M)"},
+{"role":"reducer","name":"ascorbic acid","volume_mL":4.0,"concentration_mM":10,"evidence":"4.0 ml of freshly prepared ascorbic acid (0.01 M)"},
+{"role":"pH","name":"HCl","volume_mL":5.0,"concentration_mM":1000,"evidence":"5.0 ml of HCl (1.0 M) to 450 ml of CTAB (0.1 M)"},
+{"role":"surfactant","name":"CTAB","volume_mL":450,"concentration_mM":100,"evidence":"5.0 ml of HCl (1.0 M) to 450 ml of CTAB (0.1 M)"},
+{"role":"seed","name":"seed solution","volume_mL":5.0,"evidence":"A seed solution (5.0 ml) was added to this solution"}],
+"temperature_C":{"value":28,"evidence":"kept undisturbed overnight at 28 °C"},"time_min":null,"pH":null,
+"product":{"shape":"rod","tem_diameter_nm":null,"rod_length_nm":null,"rod_width_nm":null,"hydrodynamic_nm":{"value":51.62,"sd":2.62,"evidence":"CTAB-AuNRs (51.62 ± 2.62 nm)"},"zeta_mV":null,"spr_nm":null},
+"post_synthesis_modification":"silica shell (AuNR@SiO2, 5, 20, 40 nm)"}],
+"drug_loading":[],
+"notes":"Overnight growth time not quantified. The 51.62 nm 'average diameter in aqueous conditions' is taken as a DLS size."}

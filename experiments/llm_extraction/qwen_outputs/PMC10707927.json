@@ -1,0 +1,192 @@
+{
+ "doi": "10.3390/molecules28237762",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "green synthesis using S. officinalis extract",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 10,
+     "concentration_mM": 3,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "a 3 mM aqueous Au solution was prepared from solid tetrachloroauric acid (HAuCl4·3H2O). Then, 10.0 mL of 1% (v/v) S. officinalis aqueous extract was directly mixed with 10 mL of gold ion solution"
+    },
+    {
+     "role": "reducer",
+     "name": "S. officinalis aqueous extract",
+     "volume_mL": 10,
+     "concentration_mM": null,
+     "concentration_pct_wv": 1,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10.0 mL of 1% (v/v) S. officinalis aqueous extract was directly mixed with 10 mL of gold ion solution"
+    }
+   ],
+   "temperature_C": {
+    "value": 50,
+    "evidence": "incubated the mixtures in a water bath at 50 °C for 24 h"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "incubated the mixtures in a water bath at 50 °C for 24 h"
+   },
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 21.6,
+     "sd": null,
+     "evidence": "The measured mean value of the formed BAuNPs composite size was 21.6 nm"
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 530,
+     "evidence": "The SPR of the formed BAuNPs was at 530 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  },
+  {
+   "id": "S2",
+   "source": "described",
+   "route": "Other",
+   "route_reason": "chemical reduction using chitosan",
+   "uses_seed_from": "S1",
+   "reagents": [
+    {
+     "role": "stabilizer",
+     "name": "chitosan",
+     "volume_mL": 20,
+     "concentration_mM": null,
+     "concentration_pct_wv": 0.2,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Chitosan solution (0.2% w/v) was prepared by dissolving the chitosan having a molecular weight of 375 kDa (Showa, Japan) in 0.01 M acetic acid (Sigma Aldrich, USA) at 65 °C"
+    },
+    {
+     "role": "gold",
+     "name": "BAuNPs",
+     "volume_mL": null,
+     "concentration_mM": null,
+     "concentration_pct_wv": 10,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "Green-synthesized BAuNPs (100 g mL−1) were added in a concentration of 10% (w/v), drop by drop, into a 20 mL chitosan solution previously prepared"
+    }
+   ],
+   "temperature_C": {
+    "value": 50,
+    "evidence": "stirred at 300 rpm for 5 h at 50 °C to develop the Chi/BAuNPs composite"
+   },
+   "time_min": {
+    "value": 300,
+    "evidence": "stirred at 300 rpm for 5 h at 50 °C to develop the Chi/BAuNPs composite"
+   },
+   "pH": null,
+   "product": {
+    "shape": null,
+    "tem_diameter_nm": null,
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": null
+   },
+   "post_synthesis_modification": "Chitosan coating"
+  }
+ ],
+ "drug_loading": [
+  {
+   "drug": "ABTS",
+   "carrier_synthesis_id": "S1",
+   "metric": "inhibition_percentage",
+   "definition_given": null,
+   "value": 53.15,
+   "particle_size_nm": 21.6,
+   "surface_chemistry": null,
+   "evidence": "The maximum inhibition percentage of the ABTS radical was 53.15% and recorded at an application of 300 μg/mL Chi/BAuNPs"
+  },
+  {
+   "drug": "ABTS",
+   "carrier_synthesis_id": "S1",
+   "metric": "inhibition_percentage",
+   "definition_given": null,
+   "value": 44.22,
+   "particle_size_nm": 21.6,
+   "surface_chemistry": null,
+   "evidence": "44.22% observed at 300 μg/mL of BAuNPs composites"
+  },
+  {
+   "drug": "ABTS",
+   "carrier_synthesis_id": "S1",
+   "metric": "inhibition_percentage",
+   "definition_given": null,
+   "value": 17.65,
+   "particle_size_nm": 21.6,
+   "surface_chemistry": null,
+   "evidence": "the minimum inhibition (17.65%) was observed at 100 μg/mL of green-synthesized BAuNPs composites"
+  },
+  {
+   "drug": "ABTS",
+   "carrier_synthesis_id": "S1",
+   "metric": "IC50",
+   "definition_given": null,
+   "value": 18.12,
+   "particle_size_nm": 21.6,
+   "surface_chemistry": null,
+   "evidence": "The IC50 values of ABTS inhibition were 18.12 ± 0.02 μg/mL and 13.47 ± 0.026 μg/mL with the application of BAuNPs and Chi/BAuNPs composites"
+  },
+  {
+   "drug": "ABTS",
+   "carrier_synthesis_id": "S1",
+   "metric": "IC50",
+   "definition_given": null,
+   "value": 13.47,
+   "particle_size_nm": 21.6,
+   "surface_chemistry": null,
+   "evidence": "The IC50 values of ABTS inhibition were 18.12 ± 0.02 μg/mL and 13.47 ± 0.026 μg/mL with the application of BAuNPs and Chi/BAuNPs composites"
+  },
+  {
+   "drug": "DPPH",
+   "carrier_synthesis_id": "S1",
+   "metric": "inhibition_percentage",
+   "definition_given": null,
+   "value": 69.84,
+   "particle_size_nm": 21.6,
+   "surface_chemistry": null,
+   "evidence": "The maximum inhibition percentage of the DPPH radical was 69.84%, recorded at an application of 300 μg/mL of Chi/BAuNPs"
+  },
+  {
+   "drug": "DPPH",
+   "carrier_synthesis_id": "S1",
+   "metric": "inhibition_percentage",
+   "definition_given": null,
+   "value": 51.08,
+   "particle_size_nm": 21.6,
+   "surface_chemistry": null,
+   "evidence": "51.08% observed at 300 μg/mL of BAuNPs composites"
+  },
+  {
+   "drug": "DPPH",
+   "carrier_synthesis_id": "S1",
+   "metric": "inhibition_percentage",
+   "definition_given": null,
+   "value": 22.6,
+   "particle_size_nm": 21.6,
+   "surface_chemistry": null,
+   "evidence": "the minimum inhibition percentage was 22.60% at 100 μg/mL of green-synthesized BAuNPs composites"
+  }
+ ],
+ "notes": "The paper describes two syntheses: one for BAuNPs using S. officinalis extract and another for Chi/BAuNPs conjugates. The BAuNPs are characterized by TEM and zeta potential, with a mean size of 21.6 nm and an SPR at 530 nm. The Chi/BAuNPs are a composite with chitosan. Drug loading data includes antioxidant activity measured via ABTS and DPPH assays.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

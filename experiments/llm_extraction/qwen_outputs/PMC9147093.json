@@ -1,0 +1,66 @@
+{
+ "doi": "10.3390/nano12101660",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Turkevich",
+   "route_reason": "citrate reduction at elevated temperature",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4",
+     "volume_mL": 1,
+     "concentration_mM": 4.2,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "A stock solution of 1 mL of gold (III) chloride trihydrate was mixed by magnetic stirrer with 18 mL of DI water."
+    },
+    {
+     "role": "reducer",
+     "name": "trisodium citrate dihydrate",
+     "volume_mL": 1,
+     "concentration_mM": 17,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1 mL of the trisodium citrate dihydrate (TCD) was added to the solution."
+    }
+   ],
+   "temperature_C": {
+    "value": 80,
+    "evidence": "At 80 °C, 1 mL of the trisodium citrate dihydrate (TCD) was added to the solution."
+   },
+   "time_min": null,
+   "pH": null,
+   "product": {
+    "shape": "sphere",
+    "tem_diameter_nm": {
+     "value": 20,
+     "sd": null,
+     "evidence": "The TEM picture shows the size of CGNPs prepared at 80 °C are approximately 20 nm (Figure 2F)."
+    },
+    "rod_length_nm": null,
+    "rod_width_nm": null,
+    "hydrodynamic_nm": {
+     "value": 28.5,
+     "evidence": "The particle count of PGNPs was 3.1×107/mL with an approximate size of 28.5 nm."
+    },
+    "zeta_mV": {
+     "value": -33.26,
+     "evidence": "The surface potential of freshly prepared CGNPs before and after purification were found to be −33.26 mV and −15.7 mV, respectively, by measurement of zeta potential."
+    },
+    "spr_nm": {
+     "value": 515,
+     "evidence": "Particles of different sizes were synthesized at different temperatures (80 °C, 100 °C, 120 °C, and 140 °C), with absorption peaks ranging from 515 nm to 525 nm (Figure 2A)."
+    }
+   },
+   "post_synthesis_modification": "PEG coating"
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper discusses the synthesis of citrate-capped gold nanoparticles (CGNPs) using the Turkevich method at 80°C. The CGNPs were PEGylated and functionalized with antibodies for exosome conjugation. The particle size was measured by TEM and DLS. The zeta potential was measured before and after purification. The PGNPs had a hydrodynamic diameter of 28.5 nm and a zeta potential of -15.7 mV after purification. The paper also mentions the use of NaOH to remove citrate capping and facilitate PEGylation. The PGNP-exosome complex was characterized by NTA and DLS, showing a size range of 25 nm to 200 nm.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

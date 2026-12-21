@@ -1,0 +1,126 @@
+{
+ "doi": "10.1039/d4ra04629c",
+ "syntheses": [
+  {
+   "id": "S1",
+   "source": "described",
+   "route": "Seed-Mediated (CTAB rods)",
+   "route_reason": "seed-growth method with CTAB and ascorbic acid",
+   "uses_seed_from": null,
+   "reagents": [
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 10,
+     "concentration_mM": 0.5,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of 0.5 mM HAuCl4·3H2O"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 10,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of 0.2 M CTAB"
+    },
+    {
+     "role": "reducer",
+     "name": "NaBH4",
+     "volume_mL": 1.2,
+     "concentration_mM": 10,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "1.2 mL of 0.01 M NaBH4"
+    },
+    {
+     "role": "gold",
+     "name": "HAuCl4·3H2O",
+     "volume_mL": 10,
+     "concentration_mM": 0.25,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of 0.25 mM HAuCl4·3H2O"
+    },
+    {
+     "role": "stabilizer",
+     "name": "CTAB",
+     "volume_mL": 10,
+     "concentration_mM": 200,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "10 mL of 0.2 M CTAB"
+    },
+    {
+     "role": "reducer",
+     "name": "ascorbic acid",
+     "volume_mL": 0.14,
+     "concentration_mM": 78.8,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "140 μL of 0.0788 M ascorbic acid"
+    },
+    {
+     "role": "shape_director",
+     "name": "AgNO3",
+     "volume_mL": 0.6,
+     "concentration_mM": 4,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "600 μL of 4 mM AgNO3"
+    },
+    {
+     "role": "pH",
+     "name": "HCl",
+     "volume_mL": 0.3,
+     "concentration_mM": 1000,
+     "concentration_pct_wv": null,
+     "amount_mmol": null,
+     "mass_mg": null,
+     "evidence": "300 μL of 1 M HCl"
+    }
+   ],
+   "temperature_C": {
+    "value": 30,
+    "evidence": "The obtained solution was maintained at a constant temperature of 30 °C for 24 hours"
+   },
+   "time_min": {
+    "value": 1440,
+    "evidence": "The obtained solution was maintained at a constant temperature of 30 °C for 24 hours"
+   },
+   "pH": null,
+   "product": {
+    "shape": "rod",
+    "tem_diameter_nm": {
+     "value": 13.2,
+     "sd": 0.1,
+     "evidence": "the average length and width were 32.4 ± 0.3 nm and 13.2 ± 0.1 nm, respectively"
+    },
+    "rod_length_nm": {
+     "value": 32.4,
+     "sd": 0.3,
+     "evidence": "the average length and width were 32.4 ± 0.3 nm and 13.2 ± 0.1 nm, respectively"
+    },
+    "hydrodynamic_nm": null,
+    "zeta_mV": null,
+    "spr_nm": {
+     "value": 536,
+     "evidence": "the absorption band of t-LSPR is due to the oscillation of free electrons along the width of the AuNRs, which is observed in the UV-Vis region at λabs = 536 nm"
+    }
+   },
+   "post_synthesis_modification": null
+  }
+ ],
+ "drug_loading": [],
+ "notes": "The paper describes the synthesis of AuNRs using the seed-growth method with CTAB and ascorbic acid. The seed solution and growth solution are part of the same synthesis process. The final AuNRs have an average length of 32.4 nm and width of 13.2 nm, with a transverse LSPR at 536 nm and a longitudinal LSPR at 830 nm. The aspect ratio is 2.5.",
+ "extractor": "Qwen/Qwen3-32B-AWQ (local, OpenAI-compatible API)"
+}

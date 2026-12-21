@@ -1,0 +1,63 @@
+{
+  "doi": "10.3390/mi16030280",
+  "syntheses": [
+    {
+      "id": "S1",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "NaBH4 reduction of HAuCl4 on Ti3C2 MXene support",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.6, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.6 mL of 1% HAuCl4 solution and 0.2 mL 0.2 moL L−1 K2CO3 were added to 50 mL of 0.4 mg mL−1 Ti3C2 suspension at 0 °C"},
+        {"role": "pH", "name": "K2CO3", "volume_mL": 0.2, "concentration_mM": 200, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.6 mL of 1% HAuCl4 solution and 0.2 mL 0.2 moL L−1 K2CO3 were added to 50 mL of 0.4 mg mL−1 Ti3C2 suspension at 0 °C"},
+        {"role": "reducer", "name": "NaBH4", "volume_mL": 0.4, "concentration_mM": null, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Then, 0.4 mL of 0.5 mg mL−1 NaBH4 was added three times into the mixture"}
+      ],
+      "temperature_C": {"value": 30, "evidence": "The mixture was stirred at 30 °C for 20 h"},
+      "time_min": {"value": 1200, "evidence": "The mixture was stirred at 30 °C for 20 h"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "AuNPs supported on multilayer Ti3C2 MXene"
+    },
+    {
+      "id": "S2",
+      "source": "described",
+      "route": "Other",
+      "route_reason": "ascorbic acid co-reduction of Au, Pt, Pd and Cu salts in PEO (alloy particles)",
+      "uses_seed_from": null,
+      "reagents": [
+        {"role": "gold", "name": "HAuCl4", "volume_mL": 0.8, "concentration_mM": 42, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "0.8 mL of 42 mmol L−1 HAuCl4"},
+        {"role": "reducer", "name": "ascorbic acid", "volume_mL": 2.0, "concentration_mM": 100, "concentration_pct_wv": null, "amount_mmol": null, "mass_mg": null,
+         "evidence": "Then 2.0 mL of 0.1 mol L−1 ascorbic acid (AA) solution was added to the above solution and reacted at 95 °C for 30 min"},
+        {"role": "stabilizer", "name": "PEO", "volume_mL": 10, "concentration_mM": null, "concentration_pct_wv": 1, "amount_mmol": null, "mass_mg": null,
+         "evidence": "were mixed with 10 mL of 1% PEO solution to form a homogeneous suspension"}
+      ],
+      "temperature_C": {"value": 95, "evidence": "Then 2.0 mL of 0.1 mol L−1 ascorbic acid (AA) solution was added to the above solution and reacted at 95 °C for 30 min"},
+      "time_min": {"value": 30, "evidence": "Then 2.0 mL of 0.1 mol L−1 ascorbic acid (AA) solution was added to the above solution and reacted at 95 °C for 30 min"},
+      "pH": null,
+      "product": {
+        "shape": null,
+        "tem_diameter_nm": null,
+        "rod_length_nm": null,
+        "rod_width_nm": null,
+        "hydrodynamic_nm": null,
+        "zeta_mV": null,
+        "spr_nm": null
+      },
+      "post_synthesis_modification": "conjugated with amine aptamer (AuPtPdCu-Apt nanoprobe)"
+    }
+  ],
+  "drug_loading": [],
+  "notes": "S2 is a four-metal alloy (AuPtPdCu) with also PdCl2, H2PtCl2, CuCl2 and KBr; included because it contains gold. No particle sizes in the text provided. S1: HAuCl4 added at 0 C, then stirred at 30 C."
+}
