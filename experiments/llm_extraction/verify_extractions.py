@@ -73,7 +73,10 @@ NAME_RX = {
 NAME_RX = {k: re.compile(v, re.I) for k, v in NAME_RX.items()}
 PVP_EG = re.compile(r"polyvinylpyrrolidone|\bpvp\b|ethylene glycol|diethylene glycol", re.I)
 BOROHYDRIDE = re.compile(r"borohydride|bh4", re.I)
-THIOL = re.compile(r"thiol|-sh\b|\bsh\)|mercapto|tiopronin|glutathione|cysteine|nibc|toluene", re.I)
+# Reduction by a plant, fungal, algal or bacterial preparation, whose active chemistry no recipe states.
+BIOGENIC = re.compile(r"extract|\bleaf|leaves|peel|fruit|\bplant|juice|\btea\b|honey|fung|bacteri|yeast|alga|microb|"
+                      r"culture|supernatant|biomass|mycel|latex", re.I)
+THIOL = re.compile(r"thiol|-sh\b|\bsh\)|mercapto|tiopronin|glutathione|\bgsh\b|cysteine|cysteamine|lipoic|\bddt\b|\bmua\b|\bmpa\b|nibc|toluene", re.I)
 
 
 def route_rule(names, seeded, shape, temp, llm_route):
@@ -89,10 +92,14 @@ def route_rule(names, seeded, shape, temp, llm_route):
         return "Seed-Mediated (CTAB rods)"
     if seeded or ("ctab" in has and bh4):  # growth steps, and the CTAB seeds made for them
         return "Seed-Mediated (spheres)"
+    if any(BIOGENIC.search(n) for n in names):
+        return "Biogenic"
     if "toab" in has or (bh4 and any(THIOL.search(n) for n in names)):
         return "Brust-Schiffrin"
     if bh4 and "citrate" in has:
         return "Citrate-NaBH4"
+    if bh4:
+        return "Borohydride"
     if "citrate" in has and not bh4 and (temp is None or temp >= 70):
         return "Turkevich"
     if any(PVP_EG.search(n) for n in names):
@@ -302,7 +309,7 @@ def main():
             if tier == "second":  # boiling inferred without a checked temperature is not trusted here
                 temp = field(t, source, "temperature")
             row = {
-                "doi": doi, "tier": tier, "id": s.get("id"), "source": s.get("source"), "route": s.get("route"),
+                "doi": doi, "key": key, "tier": tier, "id": s.get("id"), "source": s.get("source"), "route": s.get("route"),
                 "route_rule": route_rule(names, seeded, p.get("shape"), temp, s.get("route")),
                 "uses_seed_from": s.get("uses_seed_from"), "shape": p.get("shape"),
                 "temperature_c": temp, "time_min": field(s.get("time_min"), source, "time"),
@@ -335,6 +342,7 @@ def main():
             if seed:
                 row["seed_diameter_nm"] = seed["tem_diameter_nm"]
                 row["seed_au_mmol"] = seed["au_mmol"]
+                row["seed_total_volume_ml"] = seed["total_volume_ml"]
         for dl in (ex.get("drug_loading") or []) if tier == "main" else []:
             v = check(dl.get("value"), dl.get("evidence"), source, "drug loading")
             if v is None:

@@ -41,7 +41,12 @@ DATA = "experiments/llm_extraction/syntheses_verified.csv"
 CORPUS = "experiments/real_aunp_dataset.csv"
 SYNTH_INDEX = "experiments/synthesis_index.csv"
 OUT = "exp_curated_model_results.json"
+DETAILS = "experiments/llm_extraction/synthesis_details_verified.csv"
 RATIOS = ["citrate", "nabh4", "ascorbic", "ctab", "agno3", "tannic"]
+# Routes whose recipes the features can describe. "Other" collects reductions by agents outside the reagent
+# features (oxalic acid, pectin, amines, ...), and "Biogenic" reductions by plant or microbial preparations,
+# whose active chemistry no recipe states; for both, the inputs are mostly blank.
+UNDESCRIBED = ("Other", "Biogenic")
 
 
 def load(tiers=("main",)):
@@ -79,6 +84,89 @@ def features(d, routes):
     au_per_seed = d.au_mmol / d.get("seed_au_mmol", pd.Series(np.nan, index=d.index))
     X["log_au_per_seed_au"] = np.log10(au_per_seed.clip(lower=1e-3))
     return X
+
+
+def seeded_growth_size(d):
+    """Size expected from mass balance in seeded growth: if the gold added grows the seeds without new
+    nucleation, d = d_seed * (1 + Au_added / Au_in_seeds)^(1/3). Au_in_seeds is the gold in the portion of
+    seed suspension actually added (seed batch gold x volume added / batch volume), and a growth step repeated
+    n times adds n times its gold. Needs the procedure details; NaN where any input is missing."""
+    batch_vol = d.get("seed_solution_volume_mL", pd.Series(np.nan, index=d.index)).fillna(
+        d.get("seed_total_volume_ml", pd.Series(np.nan, index=d.index)))
+    frac = (d.get("seed_volume_added_mL", pd.Series(np.nan, index=d.index)) / batch_vol).clip(upper=1)
+    au_seeds = d.get("seed_au_mmol", pd.Series(np.nan, index=d.index)) * frac
+    added = d.au_mmol * d.get("growth_repeats", pd.Series(np.nan, index=d.index)).fillna(1)
+    return d.get("seed_diameter_nm", pd.Series(np.nan, index=d.index)) * (1 + added / au_seeds) ** (1 / 3)
+
+
+def add_details(d):
+    """Join the verified procedure details (verify_details.py) to the recipes by paper key and synthesis id."""
+    if not os.path.exists(DETAILS) or "key" not in d:
+        return d, False
+    det = pd.read_csv(DETAILS, dtype={"key": str, "id": str})
+    d = d.assign(id=d.id.astype(str)).merge(det, on=["key", "id"], how="left", suffixes=("", "_detail"))
+    d["ph"] = d.ph.fillna(d.pop("pH")) if "pH" in d else d.ph
+    return d, True
+
+
+DETAIL_ONEHOT = {
+    "addition_order": ["gold_into_reductant", "reductant_into_gold", "premixed_then_heated", "seeds_into_growth_solution"],
+    "addition_speed": ["rapid", "dropwise", "controlled_rate"],
+    "heating_method": ["hotplate", "oil_bath", "water_bath", "heating_mantle", "microwave", "room_temperature"],
+}
+STIRRING = {"none": 0, "gentle": 1, "moderate": 2, "vigorous": 3}
+
+
+def detail_features(d, X):
+    """The base features plus the procedure details. A detail that a recipe does not state is missing (NaN),
+    not 'no', since papers rarely say what they did not do."""
+    X = X.copy()
+    for col, cats in DETAIL_ONEHOT.items():
+        known = d[col].notna()
+        for c in cats:
+            X[f"{col}={c}"] = np.where(known, (d[col] == c).astype(float), np.nan)
+    X["reflux"] = np.where(d.reflux.astype(str).str.lower() == "true", 1.0, np.nan)
+    X["aqua_regia_cleaned"] = np.where(d.glassware_aqua_regia.astype(str).str.lower() == "true", 1.0, np.nan)
+    X["log_stirring_rpm"] = np.log10(pd.to_numeric(d.stirring_rpm, errors="coerce").clip(lower=10))
+    X["stirring_level"] = d.stirring.map(STIRRING)
+    X["log_seeded_growth_size"] = np.log10(seeded_growth_size(d))
+    return X
+
+
+def details_ablation(d, routes):
+    """Paper-grouped CV with and without the procedure details, on all routes and within the two routes the
+    details are aimed at, plus the seeded-growth mass balance on its own."""
+    Xb = features(d, routes)
+    Xd = detail_features(d, Xb)
+    out = {"coverage": {c: round(float(Xd[c].notna().mean()), 3) for c in Xd.columns if c not in Xb.columns}}
+    for name, mask in (("all defined routes", np.ones(len(d), bool)), ("Turkevich", d.route.eq("Turkevich").values),
+                       ("Seed-Mediated (spheres)", d.route.eq("Seed-Mediated (spheres)").values)):
+        sub = d[mask].reset_index(drop=True)
+        if sub.doi.nunique() < 25:
+            out[name] = {"skipped": f"only {sub.doi.nunique()} papers"}
+            continue
+        # Control: the same detail columns shuffled across recipes. Extra noisy inputs cost a little skill by
+        # themselves, so the details help only if they beat their shuffled copy.
+        Xs = Xd.copy()
+        new = [c for c in Xd.columns if c not in Xb.columns]
+        Xs[new] = Xd[new].sample(frac=1, random_state=SEED).values
+        res = {}
+        for tag, X in (("base", Xb), ("with details", Xd), ("details shuffled", Xs)):
+            cv = grouped_cv(sub, X[mask].reset_index(drop=True), repeats=5)
+            res[tag] = {n: {k: cv[n][k] for k in ("r2_log", "r2_log_sd", "r2_log_within_route", "median_abs_pct_error")}
+                        for n in ("route median", "Ridge", "Random forest", "XGBoost")}
+        out[name] = res
+    law = seeded_growth_size(d)
+    ok = law.notna() & np.isfinite(law) & (law > 0)
+    if ok.sum() >= 10:
+        y, p = np.log(d.size_nm[ok]), np.log(law[ok])
+        from scipy.stats import spearmanr
+        out["seeded_growth_mass_balance"] = {
+            "n": int(ok.sum()), "papers": int(d.doi[ok].nunique()),
+            "r2_log": round(float(1 - ((y - p) ** 2).sum() / ((y - y.mean()) ** 2).sum()), 3),
+            "spearman": round(float(spearmanr(y, p)[0]), 3),
+            "median_abs_pct_error": round(float(100 * np.median(np.abs(law[ok] / d.size_nm[ok] - 1))), 1)}
+    return out
 
 
 def models():
@@ -234,6 +322,22 @@ def main():
         "learning_curve": learning_curve(d, X),
         "turkevich_citrate_ratio": turkevich_frens(d),
     }
+    dr = d[~d.route.isin(UNDESCRIBED)].reset_index(drop=True)
+    Xd = features(dr, sorted(dr.route.unique()))
+    res["defined_routes"] = {
+        "excluded_routes": list(UNDESCRIBED), "n_recipes": int(len(dr)), "n_papers": int(dr.doi.nunique()),
+        "route_counts": dr.route.value_counts().to_dict(),
+        "feature_coverage": Xd.notna().mean().round(2).to_dict(),
+        "grouped_cv_5x5": grouped_cv(dr, Xd),
+        "time_split_median_year": time_split(dr, Xd),
+        "learning_curve": learning_curve(dr, Xd),
+    }
+    # Procedure details (second extraction pass), when present: do they add skill on held-out papers?
+    for tag, tiers in (("details_main", ("main",)), ("details_both_tiers", ("main", "second"))):
+        dd, have = add_details(load(tiers))
+        if have:
+            dd = dd[~dd.route.isin(UNDESCRIBED)].reset_index(drop=True)
+            res[tag] = details_ablation(dd, sorted(dd.route.unique()))
     both = load(("main", "second"))
     if both.tier.eq("second").any():
         routes_b = sorted(both.route.unique())
