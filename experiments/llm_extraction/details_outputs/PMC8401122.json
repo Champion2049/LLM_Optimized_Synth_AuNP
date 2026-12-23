@@ -1,0 +1,53 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "2.5 mL tetrachloroauric(III) acid (20 mM, 50 µmol) and 46 mg glutathione (150 µmol) were dissolved in 30 mL degassed water. After 30 min stirring time, 2 mL of a freshly prepared solution of sodium borohydride (250 mM, 500 µmol) was added."
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "All syntheses were carried out with ultrapure water (Purelab ultra instrument, ELGA) and at ambient temperature unless otherwise noted."
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": {
+    "value": true,
+    "evidence": "All glassware was boiled beforehand with aqua regia and thoroughly rinsed with ultrapure water."
+   },
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "gold_into_reductant",
+    "evidence": "an aqueous HAuCl4 solution (5 mL, 10 mM, 37 °C) was added to a BSA solution (5 mL, 50 mg mL−1, 37 °C) under vigorous stirring."
+   },
+   "addition_speed": null,
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "an aqueous HAuCl4 solution (5 mL, 10 mM, 37 °C) was added to a BSA solution (5 mL, 50 mg mL−1, 37 °C) under vigorous stirring."
+   },
+   "pH": null,
+   "glassware_aqua_regia": {
+    "value": true,
+    "evidence": "All glassware was boiled beforehand with aqua regia and thoroughly rinsed with ultrapure water."
+   },
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC8401122",
+ "tier": "second",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

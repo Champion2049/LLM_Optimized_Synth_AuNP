@@ -1,0 +1,88 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "Initially, 1 ml of 1% HAuCl4 was added to deionized water under continuous heating and vigorous stirring. Following this, 2 ml of 1% sodium citrate was introduced"
+   },
+   "addition_speed": null,
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "under continuous heating and vigorous stirring"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "4 mg of EDC and 2 mg of Sulfo-NHS were mixed into 1 ml of MES buffer (10 mM, pH = 6.2) to create amine-reactive esters. These esters were added to 2 ml of PEG-AuNPs"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "incubated overnight at room temperature"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "gentle",
+    "evidence": "treated for 30 min under gentle shaking at room temperature"
+   },
+   "pH": {
+    "value": 6.2,
+    "evidence": "MES buffer (10 mM, pH = 6.2)"
+   },
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 0.1,
+    "evidence": "100 µl of PEG solution was added to 1 ml of AuNPs"
+   },
+   "seed_solution_volume_mL": {
+    "value": 1,
+    "evidence": "100 µl of PEG solution was added to 1 ml of AuNPs"
+   },
+   "growth_repeats": null
+  },
+  {
+   "id": "S3",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "200 µl amine-reactive esters were added to the pellet... 1 µl of FITC-TG-1 or Random peptide... and 1 µl of doxorubicin HCl were added to the pellet"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "reacted overnight in the dark"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "gentle",
+    "evidence": "treated for 30 min under gentle shaking at room temperature"
+   },
+   "pH": {
+    "value": 6.2,
+    "evidence": "MES buffer (10 mM, pH = 6.2)"
+   },
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 0.001,
+    "evidence": "1 µl of FITC-TG-1 or Random peptide... and 1 µl of doxorubicin HCl were added to the pellet"
+   },
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC12228221",
+ "tier": "second",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

@@ -1,0 +1,65 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "Upon boiling, 2 mL 1 wt% of Na3C6H5O7 aqueous solution was added immediately"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "added immediately"
+   },
+   "heating_method": {
+    "value": "hotplate",
+    "evidence": "heated to boiling conditions under continuous stirring"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "under continuous stirring"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "gold_into_reductant",
+    "evidence": "25 mL of HAuCl4 (0.1 wt%) solution was added to the above solution drop by drop"
+   },
+   "addition_speed": {
+    "value": "dropwise",
+    "evidence": "added to the above solution drop by drop within 25 min"
+   },
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "at room temperature (25 °C)"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "under constant stirring"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 25,
+    "evidence": "25 mL Au NP seed (13 nm) solution"
+   },
+   "seed_solution_volume_mL": {
+    "value": 25,
+    "evidence": "25 mL Au NP seed (13 nm) solution"
+   },
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC11318520",
+ "tier": "main",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

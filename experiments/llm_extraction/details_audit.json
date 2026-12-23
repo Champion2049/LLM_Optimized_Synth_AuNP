@@ -1,0 +1,17 @@
+{
+  "method": "Random sample of verified details (pandas sample, random_state=3), each judged against its quoted evidence by a language model (claude-opus-5-5), not by a person.",
+  "addition_speed": {"checked": 8, "correct": 8},
+  "heating_method": {"checked": 8, "correct": 8},
+  "stirring": {"checked": 8, "correct": 8},
+  "addition_order": {"checked": 12, "correct": 10,
+    "errors": ["PMC7558645 S2: gold added to boiling citrate, labelled reductant_into_gold",
+               "PMC10057027 S1: precursor added to boiled citrate, labelled reductant_into_gold"]},
+  "seed_volume_added_mL": {"checked": 8, "correct": 5,
+    "errors": ["PMC5706264 S3: volume of HAuCl4 injected, not seeds",
+               "PMC12038794 S2: volume withdrawn in sequential growth",
+               "PMC8756590 S2: volume of an Au complex stock, not seeds"]},
+  "seed_solution_volume_mL": {"checked": 6, "correct": 3,
+    "errors": ["PMC11833013 S4: seed volume transferred (an aliquot, not the batch)",
+               "10.1021_acsnano.5b07533 S4: growth-solution volume",
+               "10.1021_acsnano.5b07533 S7: redispersion volume after washing"]}
+}

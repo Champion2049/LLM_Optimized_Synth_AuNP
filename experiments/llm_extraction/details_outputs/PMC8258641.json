@@ -1,0 +1,65 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "once the solution boils, 5 mL of 38.8 mM sodium citrate solution was quickly added"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "5 mL of 38.8 mM sodium citrate solution was quickly added"
+   },
+   "heating_method": {
+    "value": "reflux",
+    "evidence": "heated to reflux under vigorous agitation"
+   },
+   "reflux": {
+    "value": true,
+    "evidence": "heated to reflux under vigorous agitation"
+   },
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "under vigorous agitation"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "20 μL of 500 mM MUA solution was added (AuNP-cit:MUA, 1:1000000 M ratio)"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "incubated at room temperature for 24 h"
+   },
+   "reflux": {
+    "value": false,
+    "evidence": "incubated at room temperature for 24 h"
+   },
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "vigorously mixed"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 1,
+    "evidence": "1 mL of the as-synthesized AuNP-cit (10 nM) was placed"
+   },
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC8258641",
+ "tier": "second",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

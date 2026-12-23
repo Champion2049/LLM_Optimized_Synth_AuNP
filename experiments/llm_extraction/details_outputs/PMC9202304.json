@@ -1,0 +1,123 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "premixed_then_heated",
+    "evidence": "The sealed reaction mixture was purged with N2 (g) for 1 h and was subsequently placed in an oil bath heated at 80 °C. Then, 2 g of MMA monomer were added to the solution under constant stirring (500 rpm) and a N2 (g) stream. After 15 min, TBHP (10 mM, 0.50 mL) was injected into the reaction solution."
+   },
+   "addition_speed": {
+    "value": "dropwise",
+    "evidence": "TBHP (10 mM, 0.50 mL) was injected into the reaction solution."
+   },
+   "heating_method": {
+    "value": "oil_bath",
+    "evidence": "placed in an oil bath heated at 80 °C"
+   },
+   "reflux": null,
+   "stirring_rpm": {
+    "value": 500,
+    "evidence": "under constant stirring (500 rpm)"
+   },
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "under constant stirring (500 rpm)"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "gold_into_reductant",
+    "evidence": "adding 250 μL of an aqueous AgNO3 solution (10 mM) dropwise to a 10 mL PEI (MW = 10 000 g mol–1) solution (250 μM)"
+   },
+   "addition_speed": {
+    "value": "dropwise",
+    "evidence": "adding 250 μL of an aqueous AgNO3 solution (10 mM) dropwise to a 10 mL PEI (MW = 10 000 g mol–1) solution (250 μM)"
+   },
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "After 12 h, the solution was purified by dialysis against DI water"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": {
+    "value": 4.5,
+    "evidence": "the pH of the solution was subsequently adjusted to 4.5 using HCl (aq) (1 M)"
+   },
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S3",
+   "addition_order": {
+    "value": "premixed_then_heated",
+    "evidence": "The sealed reaction mixture was purged with N2 (g) for 1 h and was subsequently placed in an oil bath heated at 80 °C. Then, 2 g of MMA monomer were added to the solution under constant stirring (500 rpm) and a N2 (g) stream. After 15 min, TBHP (10 mM, 0.50 mL) was injected into the reaction solution."
+   },
+   "addition_speed": {
+    "value": "dropwise",
+    "evidence": "TBHP (10 mM, 0.50 mL) was injected into the reaction solution."
+   },
+   "heating_method": {
+    "value": "oil_bath",
+    "evidence": "placed in an oil bath heated at 80 °C"
+   },
+   "reflux": null,
+   "stirring_rpm": {
+    "value": 500,
+    "evidence": "under constant stirring (500 rpm)"
+   },
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "under constant stirring (500 rpm)"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S4",
+   "addition_order": {
+    "value": "gold_into_reductant",
+    "evidence": "A round-bottomed flask was charged with 2.5 mL of 1 wt % Au/PEI and an aqueous solution of zinc nitrate hexahydrate (1.50 mmol) to give a total volume of 97.5 mL. ... Crystallization of ZnO containing Au/PEI was initiated by the slow addition of a 2.5 mL aqueous solution of HMTA (1.50 mmol)"
+   },
+   "addition_speed": {
+    "value": "controlled_rate",
+    "evidence": "Crystallization of ZnO containing Au/PEI was initiated by the slow addition of a 2.5 mL aqueous solution of HMTA (1.50 mmol)"
+   },
+   "heating_method": {
+    "value": "oil_bath",
+    "evidence": "placed in a preheated oil bath at 90 °C"
+   },
+   "reflux": {
+    "value": true,
+    "evidence": "The reaction mixture was connected to a condenser"
+   },
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "moderate",
+    "evidence": "stirred for 30 min"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 2.5,
+    "evidence": "2.5 mL of 1 wt % Au/PEI"
+   },
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC9202304",
+ "tier": "second",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

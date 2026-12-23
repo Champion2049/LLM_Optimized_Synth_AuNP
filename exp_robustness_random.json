@@ -1,0 +1,74 @@
+{
+ "all routes": {
+  "route_median_r2": 0.297,
+  "best_model": "Random forest",
+  "best_r2": 0.413,
+  "best_r2_sd": 0.007,
+  "gain": 0.116,
+  "best_within_route_r2": 0.132,
+  "route_median_within_route_r2": -0.04,
+  "all": {
+   "global median": {
+    "r2_log": -0.003,
+    "r2_log_within_route": -0.484,
+    "r2_log_sd": 0.002
+   },
+   "route median": {
+    "r2_log": 0.297,
+    "r2_log_within_route": -0.04,
+    "r2_log_sd": 0.007
+   },
+   "Ridge": {
+    "r2_log": 0.373,
+    "r2_log_within_route": 0.072,
+    "r2_log_sd": 0.008
+   },
+   "Random forest": {
+    "r2_log": 0.413,
+    "r2_log_within_route": 0.132,
+    "r2_log_sd": 0.007
+   },
+   "XGBoost": {
+    "r2_log": 0.409,
+    "r2_log_within_route": 0.126,
+    "r2_log_sd": 0.008
+   }
+  }
+ },
+ "defined routes": {
+  "route_median_r2": 0.427,
+  "best_model": "Random forest",
+  "best_r2": 0.555,
+  "best_r2_sd": 0.014,
+  "gain": 0.128,
+  "best_within_route_r2": 0.187,
+  "route_median_within_route_r2": -0.047,
+  "all": {
+   "global median": {
+    "r2_log": -0.007,
+    "r2_log_within_route": -0.84,
+    "r2_log_sd": 0.005
+   },
+   "route median": {
+    "r2_log": 0.427,
+    "r2_log_within_route": -0.047,
+    "r2_log_sd": 0.001
+   },
+   "Ridge": {
+    "r2_log": 0.521,
+    "r2_log_within_route": 0.125,
+    "r2_log_sd": 0.015
+   },
+   "Random forest": {
+    "r2_log": 0.555,
+    "r2_log_within_route": 0.187,
+    "r2_log_sd": 0.014
+   },
+   "XGBoost": {
+    "r2_log": 0.551,
+    "r2_log_within_route": 0.18,
+    "r2_log_sd": 0.01
+   }
+  }
+ }
+}

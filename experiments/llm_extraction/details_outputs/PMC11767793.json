@@ -1,0 +1,50 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "10 mL of aqueous bPEI25 kDa (10% mass fraction) was added to 100 mL of aqueous HAuCl4 (2.5 mmol/L)"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "oil_bath",
+    "evidence": "heated up to 80 °C using an oil bath"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "1 mL of aqueous sodium citrate (120 mmol/L) was added to 100 mL of aqueous HAuCl4 (0.25 mmol/L)"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "reflux",
+    "evidence": "100 mL of aqueous HAuCl4 (0.25 mmol/L) was heated to a reflux"
+   },
+   "reflux": {
+    "value": true,
+    "evidence": "100 mL of aqueous HAuCl4 (0.25 mmol/L) was heated to a reflux"
+   },
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC11767793",
+ "tier": "main",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

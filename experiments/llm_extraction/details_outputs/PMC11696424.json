@@ -1,0 +1,56 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "an appropriate amount of trisodium citrate solution (0.1 M, 1.65 mL) was added to the boiling mixture"
+   },
+   "addition_speed": null,
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "under vigorous magnetic stirring"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "gold_into_reductant",
+    "evidence": "a fixed amount (2 mg in 2 mL of DI water) of Fe3O4@PDA nanosuspension was mixed with different amounts of chloroauric acid solution"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "after 3 h of interaction time"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": {
+    "value": "low",
+    "evidence": "the highly acidic nature of HAuCl4 and the resultant low suspension pH"
+   },
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 2,
+    "evidence": "a fixed amount (2 mg in 2 mL of DI water) of Fe3O4@PDA nanosuspension was mixed"
+   },
+   "seed_solution_volume_mL": {
+    "value": 2,
+    "evidence": "a fixed amount (2 mg in 2 mL of DI water) of Fe3O4@PDA nanosuspension was mixed"
+   },
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC11696424",
+ "tier": "main",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

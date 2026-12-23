@@ -1,0 +1,56 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "10 mL of HAuCl4 ... with 0.45 mL of cold NaBH4 (0.02 M)"
+   },
+   "addition_speed": null,
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": {
+    "value": 500,
+    "evidence": "vigorous mixing (500 rpm for 1 h at 30 °C"
+   },
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "vigorous mixing (500 rpm for 1 h at 30 °C"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "seeds_into_growth_solution",
+    "evidence": "25 μL of the seed solution was added to a colorless growth solution"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "left undisturbed overnight at room temperature"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "under vigorous agitation"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 0.025,
+    "evidence": "25 μL of the seed solution"
+   },
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "10.1038_srep44718",
+ "tier": "main",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

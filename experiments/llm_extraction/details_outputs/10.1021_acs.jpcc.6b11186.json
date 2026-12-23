@@ -1,0 +1,85 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": null,
+   "addition_speed": null,
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "Au@Ag@Au colloids were prepared by adding HAuCl4 (0.625 cm3, 20 mM), trisodium citrate (3.38 cm3, 20 mM), and water (1.63 cm3) to a boiling solution of as-prepared Au@Ag colloid (28.21 cm3)"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "other",
+    "evidence": "boiling solution of as-prepared Au@Ag colloid"
+   },
+   "reflux": {
+    "value": true,
+    "evidence": "stirring and refluxing for 1 h"
+   },
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "stirring and refluxing for 1 h"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 28.21,
+    "evidence": "as-prepared Au@Ag colloid (28.21 cm3)"
+   },
+   "seed_solution_volume_mL": {
+    "value": 28.21,
+    "evidence": "as-prepared Au@Ag colloid (28.21 cm3)"
+   },
+   "growth_repeats": null
+  },
+  {
+   "id": "S3",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "prepared in the same fashion as the Au@Ag@Au_More Au particles but using a reduced amount of HAuCl4 (0.075 cm3, 20 mM) in the final addition step"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "other",
+    "evidence": "boiling solution of as-prepared Au@Ag colloid"
+   },
+   "reflux": {
+    "value": true,
+    "evidence": "stirring and refluxing for 1 h"
+   },
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "stirring and refluxing for 1 h"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 28.21,
+    "evidence": "as-prepared Au@Ag colloid (28.21 cm3)"
+   },
+   "seed_solution_volume_mL": {
+    "value": 28.21,
+    "evidence": "as-prepared Au@Ag colloid (28.21 cm3)"
+   },
+   "growth_repeats": null
+  }
+ ],
+ "key": "10.1021_acs.jpcc.6b11186",
+ "tier": "main",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

@@ -1,0 +1,53 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "2.0 mL of sodium citrate solution (60.0 mM) was added to 50.0 mL of water, and the system was heated under magnetic stirring with the presence of a condenser. Once the boiling was reached, 300 μL of HAuCl4 solution (25 mM) was quickly injected"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "300 μL of HAuCl4 solution (25 mM) was quickly injected"
+   },
+   "heating_method": null,
+   "reflux": {
+    "value": true,
+    "evidence": "the system was heated under magnetic stirring with the presence of a condenser"
+   },
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "330 μL of sodium citrate solution (60.0 mM) was added. After about 2 min, 300 μL of HAuCl4 solution (25 mM) was quickly injected"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "300 μL of HAuCl4 solution (25 mM) was quickly injected"
+   },
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": {
+    "value": 13,
+    "evidence": "This growth procedure was repeated 13 times"
+   }
+  }
+ ],
+ "key": "PMC8992282",
+ "tier": "second",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

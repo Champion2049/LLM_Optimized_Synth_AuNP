@@ -1,0 +1,62 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "11.4 mL of 5% (w/v) sodium citrate was rapidly added into the boiling HAuCl4 solution with vigorous stirring"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "11.4 mL of 5% (w/v) sodium citrate was rapidly added into the boiling HAuCl4 solution with vigorous stirring"
+   },
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "with vigorous stirring"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "10 µL of the freshly prepared Ab (HRP) solution at a concentration of 100 μg/mL was added to 200 µL of the AuNPs solution"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "incubation at room temperature for 1 hour"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "gentle",
+    "evidence": "gentle mixing"
+   },
+   "pH": {
+    "value": 9.0,
+    "evidence": "pH = 9.0"
+   },
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 0.01,
+    "evidence": "10 µL of the freshly prepared Ab (HRP) solution at a concentration of 100 μg/mL was added to 200 µL of the AuNPs solution"
+   },
+   "seed_solution_volume_mL": {
+    "value": 0.2,
+    "evidence": "200 µL of the AuNPs solution"
+   },
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC9346410",
+ "tier": "second",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

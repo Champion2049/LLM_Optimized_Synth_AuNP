@@ -1,0 +1,67 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "after 10 min, an aqueous solution of sodium citrate (38.8 mM) heated between 50 and 60 °C was added"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "reflux",
+    "evidence": "An aqueous solution of HAuCl4 was brought to reflux"
+   },
+   "reflux": {
+    "value": true,
+    "evidence": "The system was refluxed in a round-bottom flask for 30 min"
+   },
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "gold_into_reductant",
+    "evidence": "300 µL of a cold solution of NaBH4/NaOH (10 mM/0.01 M) was added to reduce the gold"
+   },
+   "addition_speed": null,
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S3",
+   "addition_order": {
+    "value": "seeds_into_growth_solution",
+    "evidence": "160 µL of the seed was mixed with the growth solution"
+   },
+   "addition_speed": null,
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 0.16,
+    "evidence": "160 µL of the seed was mixed with the growth solution"
+   },
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC11597631",
+ "tier": "main",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

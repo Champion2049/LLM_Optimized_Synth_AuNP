@@ -1,0 +1,248 @@
+{
+ "shared_papers": {
+  "all routes": {
+   "papers": 49,
+   "mined": {
+    "n": 49,
+    "median_nm": 18.0,
+    "log_sd": 0.862,
+    "p10_p90_nm": [
+     7.3,
+     50.7
+    ],
+    "log_sd_ci": [
+     0.66,
+     1.03
+    ]
+   },
+   "verified": {
+    "n": 49,
+    "median_nm": 16.3,
+    "log_sd": 0.726,
+    "p10_p90_nm": [
+     5.9,
+     45.8
+    ],
+    "log_sd_ci": [
+     0.56,
+     0.86
+    ]
+   },
+   "sd_ratio": 1.19,
+   "sd_ratio_ci": [
+    0.92,
+    1.54
+   ],
+   "same_within_1.25": 0.571,
+   "off_by_more_than_2": 0.245
+  },
+  "Turkevich": {
+   "papers": 36,
+   "mined": {
+    "n": 36,
+    "median_nm": 19.0,
+    "log_sd": 0.655,
+    "p10_p90_nm": [
+     10.0,
+     44.2
+    ],
+    "log_sd_ci": [
+     0.47,
+     0.81
+    ]
+   },
+   "verified": {
+    "n": 36,
+    "median_nm": 17.0,
+    "log_sd": 0.407,
+    "p10_p90_nm": [
+     12.5,
+     30.0
+    ],
+    "log_sd_ci": [
+     0.29,
+     0.5
+    ]
+   },
+   "sd_ratio": 1.61,
+   "sd_ratio_ci": [
+    1.13,
+    2.33
+   ],
+   "same_within_1.25": 0.639,
+   "off_by_more_than_2": 0.194
+  },
+  "standard Turkevich protocol": {
+   "papers": 7,
+   "mined": {
+    "n": 7,
+    "median_nm": 15.0,
+    "log_sd": 0.736,
+    "p10_p90_nm": [
+     7.1,
+     37.3
+    ],
+    "log_sd_ci": [
+     0.3,
+     0.98
+    ]
+   },
+   "verified": {
+    "n": 7,
+    "median_nm": 15.0,
+    "log_sd": 0.192,
+    "p10_p90_nm": [
+     12.3,
+     20.0
+    ],
+    "log_sd_ci": [
+     0.08,
+     0.24
+    ]
+   },
+   "sd_ratio": 3.84,
+   "sd_ratio_ci": [
+    1.94,
+    8.61
+   ],
+   "same_within_1.25": 0.429,
+   "off_by_more_than_2": 0.286
+  }
+ },
+ "mining_rule_on_verified_papers": {
+  "all routes": {
+   "papers": 450,
+   "mined": {
+    "n": 450,
+    "median_nm": 20.0,
+    "log_sd": 0.967,
+    "p10_p90_nm": [
+     5.0,
+     60.0
+    ],
+    "log_sd_ci": [
+     0.9,
+     1.03
+    ]
+   },
+   "verified": {
+    "n": 450,
+    "median_nm": 15.2,
+    "log_sd": 0.855,
+    "p10_p90_nm": [
+     4.1,
+     40.0
+    ],
+    "log_sd_ci": [
+     0.79,
+     0.92
+    ]
+   },
+   "sd_ratio": 1.13,
+   "sd_ratio_ci": [
+    1.06,
+    1.21
+   ],
+   "same_within_1.25": 0.522,
+   "off_by_more_than_2": 0.24
+  },
+  "Turkevich": {
+   "papers": 250,
+   "mined": {
+    "n": 250,
+    "median_nm": 20.0,
+    "log_sd": 0.802,
+    "p10_p90_nm": [
+     10.0,
+     55.9
+    ],
+    "log_sd_ci": [
+     0.71,
+     0.89
+    ]
+   },
+   "verified": {
+    "n": 250,
+    "median_nm": 16.0,
+    "log_sd": 0.468,
+    "p10_p90_nm": [
+     11.0,
+     30.0
+    ],
+    "log_sd_ci": [
+     0.41,
+     0.53
+    ]
+   },
+   "sd_ratio": 1.71,
+   "sd_ratio_ci": [
+    1.47,
+    2.01
+   ],
+   "same_within_1.25": 0.512,
+   "off_by_more_than_2": 0.244
+  },
+  "standard Turkevich protocol": {
+   "papers": 84,
+   "mined": {
+    "n": 84,
+    "median_nm": 17.1,
+    "log_sd": 0.852,
+    "p10_p90_nm": [
+     8.6,
+     47.9
+    ],
+    "log_sd_ci": [
+     0.66,
+     1.02
+    ]
+   },
+   "verified": {
+    "n": 84,
+    "median_nm": 14.7,
+    "log_sd": 0.229,
+    "p10_p90_nm": [
+     12.1,
+     20.0
+    ],
+    "log_sd_ci": [
+     0.18,
+     0.27
+    ]
+   },
+   "sd_ratio": 3.72,
+   "sd_ratio_ci": [
+    2.76,
+    5.04
+   ],
+   "same_within_1.25": 0.476,
+   "off_by_more_than_2": 0.226
+  }
+ },
+ "rule_vs_corpus": {
+  "papers": 50,
+  "same_within_1.25": 0.62,
+  "corpus_log_sd": 0.968,
+  "rule_log_sd": 1.016
+ },
+ "unpaired_as_first_reported": {
+  "mined": {
+   "n": 63,
+   "median_nm": 16.0,
+   "log_sd": 0.849,
+   "p10_p90_nm": [
+    8.8,
+    49.3
+   ]
+  },
+  "verified": {
+   "n": 86,
+   "median_nm": 14.7,
+   "log_sd": 0.248,
+   "p10_p90_nm": [
+    12.1,
+    20.0
+   ]
+  }
+ }
+}

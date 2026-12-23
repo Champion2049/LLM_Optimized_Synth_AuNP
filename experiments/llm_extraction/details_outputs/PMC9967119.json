@@ -1,0 +1,77 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "A water solution of sodium citrate (6.0 E-2 M) was stirred vigorously and heated until the boiling temperature. At this point, 1 mL of HAuCl4 0.025 E-3 M was added."
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "At this point, 1 mL of HAuCl4 0.025 E-3 M was added."
+   },
+   "heating_method": {
+    "value": "water_bath",
+    "evidence": "A water solution of sodium citrate (6.0 E-2 M) was stirred vigorously and heated until the boiling temperature."
+   },
+   "reflux": null,
+   "stirring_rpm": {
+    "value": 700,
+    "evidence": "The sample was left under stirring overnight, and then purified by unlinked PEG-SH (three centrifuge cycles, 600 rpm)."
+   },
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "A water solution of sodium citrate (6.0 E-2 M) was stirred vigorously and heated until the boiling temperature."
+   },
+   "pH": null,
+   "glassware_aqua_regia": {
+    "value": true,
+    "evidence": "All glassware was washed with aqua regia, rinsed with water, sonicated threefold for 3 min with Milli-Q water, and dried before use."
+   },
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": {
+    "value": 6,
+    "evidence": "By repeating the process six times, nanospheres with 50 nm diameter were obtained"
+   }
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "A water solution of PEG-SH was prepared (30 mg in 1 mL) and added to 25 mL of 5 E-4 M water-dispersed AuNS@Citrate."
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "A water solution of PEG-SH was prepared (30 mg in 1 mL) and added to 25 mL of 5 E-4 M water-dispersed AuNS@Citrate."
+   },
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": {
+    "value": 600,
+    "evidence": "The sample was left under stirring overnight, and then purified by unlinked PEG-SH (three centrifuge cycles, 600 rpm)."
+   },
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "The sample was left under stirring overnight"
+   },
+   "pH": null,
+   "glassware_aqua_regia": {
+    "value": true,
+    "evidence": "All glassware was washed with aqua regia, rinsed with water, sonicated threefold for 3 min with Milli-Q water, and dried before use."
+   },
+   "seed_volume_added_mL": {
+    "value": 25,
+    "evidence": "A water solution of PEG-SH was prepared (30 mg in 1 mL) and added to 25 mL of 5 E-4 M water-dispersed AuNS@Citrate."
+   },
+   "seed_solution_volume_mL": {
+    "value": 25,
+    "evidence": "A water solution of PEG-SH was prepared (30 mg in 1 mL) and added to 25 mL of 5 E-4 M water-dispersed AuNS@Citrate."
+   },
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC9967119",
+ "tier": "second",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

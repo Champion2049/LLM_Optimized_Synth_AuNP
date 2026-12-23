@@ -1,0 +1,73 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "silver nitrate (1.574 g, 1%) and deionized water (92.914 g) were mixed in the flask for 5 min, then a mixture of sodium citrate (4.181 g, 4%) and tannic acid (0.630 g, 5%) was added. After ~2s, sodium borohydride (0.701 g, 2%) was added"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "After ~2s, sodium borohydride (0.701 g, 2%) was added"
+   },
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "tetrachloroauric acid (12.691 g, 0.136%) and deionized water (81.655 g) were warmed to the boiling point under reflux and then a mixture of reducing and stabilizing agents was added"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "reflux",
+    "evidence": "warmed to the boiling point under reflux"
+   },
+   "reflux": {
+    "value": true,
+    "evidence": "warmed to the boiling point under reflux and then a mixture of reducing and stabilizing agents was added"
+   },
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S3",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "silver nitrate (1.574 g, 1%) and deionized water (93.615 g) were mixed and boiled under reflux. Next, a warm mixture of sodium citrate (4.181 g, 4%) and tannic acid (0.630 g, 5%) was added to the boiling solution"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "reflux",
+    "evidence": "boiled under reflux"
+   },
+   "reflux": {
+    "value": true,
+    "evidence": "boiled under reflux and heated for an additional 15 min"
+   },
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC8780146",
+ "tier": "second",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

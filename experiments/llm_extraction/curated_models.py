@@ -12,7 +12,10 @@ formulation (citrate:Au 3-5 at ~100 C), compared with the same quantity in the a
 The headline numbers use the main tier only (Claude Sonnet extractions). Two checks use the second tier
 (Qwen3-32B extractions of papers the main extraction did not reach, filtered by a second-pass check; see
 verify_extractions.py): the same evaluation on both tiers pooled, and models trained on the main-tier
-papers and tested on the second-tier papers, which no model or prompt was tuned on.
+papers and tested on the second-tier papers. (Two samples of second-tier papers were read while that check was
+being written; robustness.py leakage repeats the evaluation without them.)
+
+The independent parts run in parallel processes (about four minutes on 22 cores).
 
 Usage: python experiments/llm_extraction/curated_models.py   (writes exp_curated_model_results.json)
 """
@@ -21,8 +24,10 @@ import json
 import os
 import sys
 import warnings
+from concurrent.futures import ProcessPoolExecutor
 
 import numpy as np
+from scipy.stats import mannwhitneyu
 import pandas as pd
 from sklearn.ensemble import RandomForestRegressor
 from sklearn.impute import SimpleImputer
@@ -37,6 +42,7 @@ from real_data_model import metrics  # noqa: E402
 
 warnings.filterwarnings("ignore")
 SEED = 42
+JOBS = 3  # threads per model fit; main() runs several parts at once
 DATA = "experiments/llm_extraction/syntheses_verified.csv"
 CORPUS = "experiments/real_aunp_dataset.csv"
 SYNTH_INDEX = "experiments/synthesis_index.csv"
@@ -58,6 +64,7 @@ def load(tiers=("main",)):
     if "route_rule" in d:
         d["route_llm"], d["route"] = d.route, d.route_rule
     d = d[(d.source == "described") & d.tem_diameter_nm.notna() & (d["shape"].fillna("sphere") == "sphere")]
+    d = d[~d.no_gold_source.astype(bool)]
     d = d[d.route.ne("Seed-Mediated (CTAB rods)") & d.tem_diameter_nm.between(1, 300)].copy()
     # Publication years come from whichever index the paper was drawn from: the text-mined
     # corpus for the first curated set, the Europe PMC search index for the wider one.
@@ -175,14 +182,14 @@ def models():
                                RidgeCV(alphas=np.logspace(-2, 3, 20))),
         "Random forest": make_pipeline(SimpleImputer(strategy="median", add_indicator=True),
                                        RandomForestRegressor(n_estimators=500, min_samples_leaf=3,
-                                                             max_features=0.5, random_state=SEED, n_jobs=-1)),
+                                                             max_features=0.5, random_state=SEED, n_jobs=JOBS)),
         "XGBoost": XGBRegressor(n_estimators=400, max_depth=3, learning_rate=0.03, subsample=0.8,
                                 colsample_bytree=0.8, min_child_weight=3, reg_lambda=5.0,
-                                random_state=SEED, n_jobs=8),
+                                random_state=SEED, n_jobs=JOBS),
     }
 
 
-def predict_all(d, X, tr, te, P):
+def predict_all(d, X, tr, te, P, only=None):
     ytr = np.log(d.size_nm.values[tr])
     P["global median"][te] = np.exp(np.median(ytr))
     med = pd.Series(ytr).groupby(d.route.values[tr]).median()
@@ -191,6 +198,8 @@ def predict_all(d, X, tr, te, P):
     # can put a held-out paper many SDs out after scaling, and a linear model then extrapolates
     # to impossible sizes. Trees are bounded already, so this only affects Ridge.
     for n, m in models().items():
+        if only and n not in only:
+            continue
         pred = m.fit(X.iloc[tr], ytr).predict(X.iloc[te])
         P[n][te] = np.exp(np.clip(pred, ytr.min(), ytr.max()))
 
@@ -215,8 +224,7 @@ def grouped_cv(d, X, repeats=5):
 
 
 def time_split(d, X, cutoff=None):
-    # The curated corpus skews recent, so a fixed 2015 cutoff leaves too little to train on.
-    # Split at the median year instead and report which year that was.
+    # One rule for every dataset: split at its median publication year, and report the year.
     if cutoff is None:
         cutoff = int(np.nanmedian(d.year))
     tr = np.where(d.year <= cutoff)[0]
@@ -230,7 +238,7 @@ def time_split(d, X, cutoff=None):
             **{n: metrics(d.size_nm.values[te], P[n][te], d.route.values[te]) for n in names}}
 
 
-def learning_curve(d, X, fractions=(0.25, 0.5, 0.75, 1.0), repeats=5):
+def learning_curve(d, X, fractions=(0.125, 0.25, 0.375, 0.5, 0.625, 0.75, 0.875, 1.0), repeats=10):
     """Grouped-CV R^2 when only a fraction of the papers is available. A curve still rising at
     1.0 says more papers would help; a flat one says the ceiling is in the data, not its size."""
     papers = d.doi.unique()
@@ -245,14 +253,15 @@ def learning_curve(d, X, fractions=(0.25, 0.5, 0.75, 1.0), repeats=5):
             gid = pd.Series(rng.permutation(sub.doi.nunique()), index=sub.doi.unique())[sub.doi].values
             P = {n: np.zeros(len(sub)) for n in ["global median", "route median", "Ridge", "Random forest", "XGBoost"]}
             for tr, te in GroupKFold(n_splits=5).split(Xs, groups=gid):
-                predict_all(sub, Xs, tr, te, P)
+                predict_all(sub, Xs, tr, te, P, only=("XGBoost",))
             m_rt = metrics(sub.size_nm.values, P["route median"], sub.route.values)
             m_xg = metrics(sub.size_nm.values, P["XGBoost"], sub.route.values)
             scores["route median"].append(m_rt["r2_log"])
             scores["XGBoost"].append(m_xg["r2_log"])
             scores["within_XGBoost"].append(m_xg.get("r2_log_within_route", np.nan))
         out[str(f)] = {"papers": int(max(10, int(f * len(papers)))),
-                       **{k: round(float(np.nanmean(v)), 3) for k, v in scores.items()}}
+                       **{k: round(float(np.nanmean(v)), 3) for k, v in scores.items()},
+                       **{k + "_sd": round(float(np.nanstd(v)), 3) for k, v in scores.items()}}
     return out
 
 
@@ -271,7 +280,7 @@ def turkevich_frens(d):
     pred_med, pred_rf = np.zeros(len(t)), np.zeros(len(t))
     gid = pd.Series(np.random.default_rng(SEED).permutation(t.doi.nunique()), index=t.doi.unique())[t.doi].values
     rf = make_pipeline(SimpleImputer(strategy="median", add_indicator=True),
-                       RandomForestRegressor(n_estimators=500, min_samples_leaf=3, random_state=SEED, n_jobs=-1))
+                       RandomForestRegressor(n_estimators=500, min_samples_leaf=3, random_state=SEED, n_jobs=JOBS))
     for tr, te in GroupKFold(n_splits=5).split(X, groups=gid):
         pred_med[te] = np.median(y[tr])
         pred_rf[te] = rf.fit(X.iloc[tr], y[tr]).predict(X.iloc[te])
@@ -304,58 +313,96 @@ def cross_tier(d, routes):
             **{n: metrics(d.size_nm.values[te], P[n][te], d.route.values[te]) for n in names}}
 
 
+def dataset(name):
+    d = load(("main", "second") if name in ("both", "second") else ("main",))
+    if name == "defined":
+        d = d[~d.route.isin(UNDESCRIBED)]
+    if name == "second":
+        d = d[d.tier.eq("second")]
+    d = d.reset_index(drop=True)
+    return d, features(d, sorted(d.route.unique()))
+
+
+def details_part(tiers):
+    """Procedure details (second extraction pass), when present: do they add skill on held-out papers?"""
+    dd, have = add_details(load(tiers))
+    if not have:
+        return None
+    dd = dd[~dd.route.isin(UNDESCRIBED)].reset_index(drop=True)
+    out = details_ablation(dd, sorted(dd.route.unique()))
+    # Chemistry check on the labels themselves: reversed Turkevich (gold into hot citrate) should give
+    # smaller particles than the standard order.
+    t = dd[dd.route == "Turkevich"]
+    x = t[t.addition_order == "reductant_into_gold"].size_nm.dropna()
+    y = t[t.addition_order == "gold_into_reductant"].size_nm.dropna()
+    out["turkevich_addition_order"] = {
+        "standard_n": len(x), "standard_median_nm": round(float(x.median()), 1),
+        "reversed_n": len(y), "reversed_median_nm": round(float(y.median()), 1),
+        "mann_whitney_p": float(mannwhitneyu(x, y).pvalue)}
+    return out
+
+
+def part(task):
+    """One independent piece of the analysis: (kind, dataset)."""
+    kind, name = task
+    if kind == "details":
+        return details_part(("main",) if name == "main" else ("main", "second"))
+    d, X = dataset(name)
+    if kind == "cv":
+        return grouped_cv(d, X)
+    if kind == "curve":
+        return learning_curve(d, X)
+    if kind == "time":
+        # A subset keeps the cutoff of the dataset it is drawn from, so both use the same training period.
+        return time_split(d, X, int(np.nanmedian(load().year)) if name == "defined" else None)
+    if kind == "citrate":
+        return turkevich_frens(d)
+    return cross_tier(d, sorted(d.route.unique()))
+
+
 def main():
-    d = load()
-    routes = sorted(d.route.unique())
-    X = features(d, routes)
+    d, X = dataset("main")
+    dr, Xd = dataset("defined")
     std_curated = d[(d.route == "Turkevich") & d.citrate_to_au.between(3, 5) & d.temperature_c.between(95, 105)]
     auto = pd.read_csv(CORPUS)
     std_auto = auto[(auto.route == "Turkevich") & auto.citrate_to_au.between(3, 5) & auto.temperature_c.between(95, 105)]
+    second = load(("main", "second")).tier.eq("second").any()
+    tasks = [("details", "main"), ("details", "both"), ("cv", "main"), ("cv", "defined"), ("curve", "main"),
+             ("curve", "defined"), ("time", "main"), ("time", "defined"), ("citrate", "main")]
+    if second:
+        tasks += [("cv", "both"), ("cv", "second"), ("curve", "both"), ("time", "both"), ("citrate", "both"), ("cross", "both")]
+    with ProcessPoolExecutor(max_workers=7) as ex:
+        r = dict(zip(tasks, ex.map(part, tasks)))
     res = {
         "n_recipes": int(len(d)), "n_papers": int(d.doi.nunique()),
         "route_counts": d.route.value_counts().to_dict(),
         "feature_coverage": X.notna().mean().round(2).to_dict(),
-        "grouped_cv_5x5": grouped_cv(d, X),
-        "time_split_median_year": time_split(d, X),
+        "grouped_cv_5x5": r["cv", "main"], "time_split_median_year": r["time", "main"],
         "noise_floor_standard_turkevich": {"curated": noise_floor(std_curated.size_nm),
                                            "automatic": noise_floor(std_auto.size_nm.dropna())},
-        "learning_curve": learning_curve(d, X),
-        "turkevich_citrate_ratio": turkevich_frens(d),
+        "learning_curve": r["curve", "main"], "turkevich_citrate_ratio": r["citrate", "main"],
+        "defined_routes": {
+            "excluded_routes": list(UNDESCRIBED), "n_recipes": int(len(dr)), "n_papers": int(dr.doi.nunique()),
+            "route_counts": dr.route.value_counts().to_dict(),
+            "feature_coverage": Xd.notna().mean().round(2).to_dict(),
+            "grouped_cv_5x5": r["cv", "defined"], "time_split_median_year": r["time", "defined"],
+            "learning_curve": r["curve", "defined"]},
     }
-    dr = d[~d.route.isin(UNDESCRIBED)].reset_index(drop=True)
-    Xd = features(dr, sorted(dr.route.unique()))
-    res["defined_routes"] = {
-        "excluded_routes": list(UNDESCRIBED), "n_recipes": int(len(dr)), "n_papers": int(dr.doi.nunique()),
-        "route_counts": dr.route.value_counts().to_dict(),
-        "feature_coverage": Xd.notna().mean().round(2).to_dict(),
-        "grouped_cv_5x5": grouped_cv(dr, Xd),
-        "time_split_median_year": time_split(dr, Xd),
-        "learning_curve": learning_curve(dr, Xd),
-    }
-    # Procedure details (second extraction pass), when present: do they add skill on held-out papers?
-    for tag, tiers in (("details_main", ("main",)), ("details_both_tiers", ("main", "second"))):
-        dd, have = add_details(load(tiers))
-        if have:
-            dd = dd[~dd.route.isin(UNDESCRIBED)].reset_index(drop=True)
-            res[tag] = details_ablation(dd, sorted(dd.route.unique()))
-    both = load(("main", "second"))
-    if both.tier.eq("second").any():
-        routes_b = sorted(both.route.unique())
-        Xb = features(both, routes_b)
+    for tag, name in (("details_main", "main"), ("details_both_tiers", "both")):
+        if r["details", name]:
+            res[tag] = r["details", name]
+    if second:
+        both, _ = dataset("both")
+        is2 = both.tier.eq("second")
         res["with_second_tier"] = {
             "n_recipes": int(len(both)), "n_papers": int(both.doi.nunique()),
-            "second_tier_recipes": int(both.tier.eq("second").sum()),
-            "second_tier_papers": int(both.doi[both.tier.eq("second")].nunique()),
+            "second_tier_recipes": int(is2.sum()), "second_tier_papers": int(both.doi[is2].nunique()),
             "route_counts": both.route.value_counts().to_dict(),
-            "grouped_cv_5x5": grouped_cv(both, Xb),
-            "time_split_median_year": time_split(both, Xb),
-            "learning_curve": learning_curve(both, Xb),
-            "turkevich_citrate_ratio": turkevich_frens(both),
-            "train_main_test_second": cross_tier(both, routes_b),
-        }
-        second = both[both.tier.eq("second")].reset_index(drop=True)
-        res["with_second_tier"]["second_tier_feature_coverage"] = features(second, sorted(second.route.unique())).notna().mean().round(2).to_dict()
-        res["with_second_tier"]["second_tier_only_grouped_cv_5x5"] = grouped_cv(second, features(second, sorted(second.route.unique())))
+            "grouped_cv_5x5": r["cv", "both"], "time_split_median_year": r["time", "both"],
+            "learning_curve": r["curve", "both"], "turkevich_citrate_ratio": r["citrate", "both"],
+            "train_main_test_second": r["cross", "both"],
+            "second_tier_feature_coverage": dataset("second")[1].notna().mean().round(2).to_dict(),
+            "second_tier_only_grouped_cv_5x5": r["cv", "second"]}
     with open(OUT, "w") as f:
         json.dump(res, f, indent=2)
     print(json.dumps(res, indent=2))

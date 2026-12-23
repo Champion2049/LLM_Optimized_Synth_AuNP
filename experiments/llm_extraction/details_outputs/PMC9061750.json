@@ -1,0 +1,79 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "freshly prepared ice-cold NaBH4 (0.1 M, 0.6 mL) was added under vigorous stirring."
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "the solution was kept undisturbed for 4 h."
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "under vigorous stirring."
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "a solution containing seed AuNP (8 nM), GOx (35 U/mL), glucose (50 mM), and AuCl4- (0.6 mM) was placed in a Petri dish."
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "the solution turned wine red in color within 10 min."
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 5.0,
+    "evidence": "5.0 mL solution containing seed AuNP (8 nM), GOx (35 U/mL), glucose (50 mM), and AuCl4- (0.6 mM) was placed in a Petri dish."
+   },
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S3",
+   "addition_order": {
+    "value": "other",
+    "evidence": "an ethanolic solution of thioctic acid (10 mM, 4.0 mL) was added to the citrate stabilized AuNPs solution (40 mL) whose basicity was preadjusted to pH 11"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "the mixture was then stirred for 18 h in the dark."
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "moderate",
+    "evidence": "the mixture was then stirred for 18 h in the dark."
+   },
+   "pH": {
+    "value": 11,
+    "evidence": "whose basicity was preadjusted to pH 11"
+   },
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC9061750",
+ "tier": "main",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

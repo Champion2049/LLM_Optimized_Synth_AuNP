@@ -1,0 +1,73 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "Rapid addition of 38.8 mM sodium citrate solution (10 mL) to the vortex of the HAuCl4 solution"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "Rapid addition of 38.8 mM sodium citrate solution (10 mL) to the vortex of the HAuCl4 solution"
+   },
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "brought to a rolling boil with vigorous stirring"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": null,
+   "addition_speed": null,
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S3",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "1 mL of 25 mM HAuCl4 was injected"
+   },
+   "addition_speed": null,
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "under vigorous stirring"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 1,
+    "evidence": "1 mL of 25 mM HAuCl4 was injected"
+   },
+   "seed_solution_volume_mL": {
+    "value": 110,
+    "evidence": "extracting 55 mL of the sample and adding 53 mL of Milli-Q water and 2 mL of 60 mM sodium citrate"
+   },
+   "growth_repeats": {
+    "value": 3,
+    "evidence": "These processes were repeated three times to obtain cAuNP31"
+   }
+  }
+ ],
+ "key": "PMC5706264",
+ "tier": "main",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

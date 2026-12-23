@@ -1,0 +1,62 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "10 mL of trisodium citrate solution (38.8 mM) was quickly injected into the boiling solution"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "10 mL of trisodium citrate solution (38.8 mM) was quickly injected into the boiling solution"
+   },
+   "heating_method": null,
+   "reflux": {
+    "value": true,
+    "evidence": "The mixture was heated under reflux for another 15 min"
+   },
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "100 mL of each 1.0 mM HAuCl4 solution was heated to boiling with vigorous magnetic stirring"
+   },
+   "pH": null,
+   "glassware_aqua_regia": {
+    "value": true,
+    "evidence": "All glassware was washed overnight in freshly prepared aqua regia (HCl : HNO3, 3 : 1 v/v)"
+   },
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "1.0 mL of MPBA solution (10 mM in ethanol) was added dropwise to 20 mL citrate-stabilized AuNP suspension"
+   },
+   "addition_speed": {
+    "value": "dropwise",
+    "evidence": "1.0 mL of MPBA solution (10 mM in ethanol) was added dropwise to 20 mL citrate-stabilized AuNP suspension"
+   },
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "gentle",
+    "evidence": "1.0 mL of MPBA solution (10 mM in ethanol) was added dropwise to 20 mL citrate-stabilized AuNP suspension under gentle stirring"
+   },
+   "pH": null,
+   "glassware_aqua_regia": {
+    "value": true,
+    "evidence": "All glassware was washed overnight in freshly prepared aqua regia (HCl : HNO3, 3 : 1 v/v)"
+   },
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC13822455",
+ "tier": "second",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

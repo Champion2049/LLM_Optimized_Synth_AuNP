@@ -1,0 +1,71 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "1 mL HAuCl4 (25 mM) aqueous was injected into 150 mL of boiling solution sodium citrate (2.2 mM)"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "1 mL HAuCl4 (25 mM) aqueous was injected into 150 mL of boiling solution sodium citrate (2.2 mM)"
+   },
+   "heating_method": {
+    "value": "water_bath",
+    "evidence": "the solution was kept boiling for 10 min"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "none",
+    "evidence": "the solution was kept boiling for 10 min"
+   },
+   "pH": null,
+   "glassware_aqua_regia": {
+    "value": true,
+    "evidence": "All used glassware was treated with aqua regia"
+   },
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "the addition of 1 mL of HAuCl4 solution (25 mM) to the left seed solution"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "the addition of 1 mL of HAuCl4 solution (25 mM) to the left seed solution"
+   },
+   "heating_method": {
+    "value": "water_bath",
+    "evidence": "keeping the temperature of the solution constant at a temperature of 90 °C for 30 min"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "none",
+    "evidence": "keeping the temperature of the solution constant at a temperature of 90 °C for 30 min"
+   },
+   "pH": null,
+   "glassware_aqua_regia": {
+    "value": true,
+    "evidence": "All used glassware was treated with aqua regia"
+   },
+   "seed_volume_added_mL": {
+    "value": 1,
+    "evidence": "the addition of 1 mL of HAuCl4 solution (25 mM) to the left seed solution"
+   },
+   "seed_solution_volume_mL": null,
+   "growth_repeats": {
+    "value": 1,
+    "evidence": "After the final step was repeated once again"
+   }
+  }
+ ],
+ "key": "PMC7831095",
+ "tier": "second",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

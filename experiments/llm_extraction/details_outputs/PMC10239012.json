@@ -1,0 +1,74 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "add 98.9 mL of water and 1 mL of trisodium citrate solution (30 mg/mL) to a clean conical flask on a hotplate. Add the stirrer bar into the conical flask, and turn on the rotate and heating switches of the hotplate (Temperature set at 300°C, speed set at 23 × g). When the solution starts to boil, add 0.1 mL of 250 mM HAuCl4·4H20"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "add 0.1 mL of 250 mM HAuCl4·4H20"
+   },
+   "heating_method": {
+    "value": "hotplate",
+    "evidence": "on a hotplate"
+   },
+   "reflux": null,
+   "stirring_rpm": {
+    "value": 700,
+    "evidence": "speed set at 23 × g"
+   },
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "speed set at 23 × g"
+   },
+   "pH": null,
+   "glassware_aqua_regia": {
+    "value": true,
+    "evidence": "Soak the conical flask in the fume hood with freshly prepared aqua regia for 30 min"
+   },
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "seeds_into_growth_solution",
+    "evidence": "Mix together 9.4 mL seed solution, 10 mL water, 0.2 mL NH2OH·HCl (100 mM) and 0.2 mL trisodium citrate (10 mg/mL) in a clean conical flask on a magnetic stirrer."
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "add 0.4 mL 1% HAuCl4·4H2O to the solution above"
+   },
+   "heating_method": {
+    "value": "hotplate",
+    "evidence": "on a magnetic stirrer"
+   },
+   "reflux": null,
+   "stirring_rpm": {
+    "value": 700,
+    "evidence": "speed set at 23 × g"
+   },
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "speed set at 23 × g"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 9.4,
+    "evidence": "Mix together 9.4 mL seed solution"
+   },
+   "seed_solution_volume_mL": null,
+   "growth_repeats": {
+    "value": 3,
+    "evidence": "Repeat step 7 three times to get the final GNPs solution"
+   }
+  }
+ ],
+ "key": "PMC10239012",
+ "tier": "second",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

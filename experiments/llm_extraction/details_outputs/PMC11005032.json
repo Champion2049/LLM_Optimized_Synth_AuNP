@@ -1,0 +1,71 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "0.4 mL of a 20 mM NaBH4 solution was quickly injected into the mixture under vigorous stirring."
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "0.4 mL of a 20 mM NaBH4 solution was quickly injected into the mixture under vigorous stirring."
+   },
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "under gentle stirring at room temperature"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "under vigorous stirring"
+   },
+   "pH": null,
+   "glassware_aqua_regia": {
+    "value": true,
+    "evidence": "All experimental glassware was washed with aqua regia before use."
+   },
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "0.4 mL of 25 mM HAuCl4 was quickly injected into the mixture."
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "0.4 mL of 25 mM HAuCl4 was quickly injected into the mixture."
+   },
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "the mixture was left undisturbed at room temperature for 1 h"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "under vigorous stirring"
+   },
+   "pH": null,
+   "glassware_aqua_regia": {
+    "value": true,
+    "evidence": "All experimental glassware was washed with aqua regia before use."
+   },
+   "seed_volume_added_mL": {
+    "value": 3.6,
+    "evidence": "3.6 mL of Au seeds solution was added to 40 mL of 25 mM CTAC solution"
+   },
+   "seed_solution_volume_mL": {
+    "value": 50,
+    "evidence": "5 mL above solution was taken out and added into 45 mL of 0.1 M CTAC solution"
+   },
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC11005032",
+ "tier": "main",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

@@ -1,0 +1,56 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "1 ml of 1% trisodium citrate was added to the boiling solution"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "1 ml of 1% trisodium citrate was added to the boiling solution"
+   },
+   "heating_method": {
+    "value": "hotplate",
+    "evidence": "heated on a magnetic stirrer until it reached a rolling boil"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "heated on a magnetic stirrer until it reached a rolling boil"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "premixed_then_heated",
+    "evidence": "1 mM HAuCl4 and 1% trisodium citrate solutions were passed into the microfluidic channel through 2 inlets"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "other",
+    "evidence": "temperature was provided with the help of LIG heater"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "none",
+    "evidence": "the droplet moved in the microfluidic channel for a time of approximately 30 min"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC8105317",
+ "tier": "main",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

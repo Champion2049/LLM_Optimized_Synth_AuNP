@@ -1,0 +1,136 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "gold_into_reductant",
+    "evidence": "10 mL of 5 mM chloroauric acid (HAuCl4°3H2O) and after 20 min 400 μL of 40 mM sodium citrate was added"
+   },
+   "addition_speed": null,
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": {
+    "value": 100,
+    "evidence": "magnetically stirred for 20 min at approximately 100 rpm"
+   },
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "1 mL of ice-cold 20 mM sodium borohydride (NaBH4; Sigma-Aldrich) was added to the stirred solution"
+   },
+   "addition_speed": null,
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "vigorous stirring of the gold dispersion was continued for 5 min"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S3",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "rapid addition of 12.5 mL of 40 mM sodium citrate to the vortexed HAuCl4 solution"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "rapid addition of 12.5 mL of 40 mM sodium citrate to the vortexed HAuCl4 solution"
+   },
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "vigorously stirred for 15 min"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S4",
+   "addition_order": {
+    "value": "seeds_into_growth_solution",
+    "evidence": "addition of hydroxylamine-hydrochloride (NH2OH∙HCl; 3 mL of 0.2 M; Sigma-Aldrich) and 18 nm citrate-capped AuNP dispersion (15 mL) to a solution of HAuCl4 (0.25 mM in 270 mL)"
+   },
+   "addition_speed": null,
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 15,
+    "evidence": "18 nm citrate-capped AuNP dispersion (15 mL)"
+   },
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S5",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "addition of NH2OH∙HCl (3 mL of 0.2 M) to a solution of gold HAuCl4 (0.25 mM in 270 mL of water) followed by addition of the seed dispersion (18 nm AuNP; 30 mL)"
+   },
+   "addition_speed": null,
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 30,
+    "evidence": "30 mL of 40 nm AuNP"
+   },
+   "seed_solution_volume_mL": null,
+   "growth_repeats": {
+    "value": 2,
+    "evidence": "a second growth step was performed following the same procedure as the first step"
+   }
+  },
+  {
+   "id": "S6",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "addition of NH2OH∙HCl (3 mL of 0.2 M) to a solution of gold HAuCl4 (0.25 mM in 270 mL of water) followed by addition of the seed dispersion (18 nm AuNP; 30 mL)"
+   },
+   "addition_speed": null,
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 30,
+    "evidence": "30 mL of 40 nm AuNP"
+   },
+   "seed_solution_volume_mL": null,
+   "growth_repeats": {
+    "value": 2,
+    "evidence": "a second growth step was performed following the same procedure as the first step"
+   }
+  }
+ ],
+ "key": "PMC4483206",
+ "tier": "main",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

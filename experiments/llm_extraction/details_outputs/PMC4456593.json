@@ -1,0 +1,82 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "Na2S2O3 was added to the HAuCl4 in a round bottom flask under mild stirring at room temperature (25 °C)"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "under mild stirring at room temperature (25 °C)"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "gentle",
+    "evidence": "under mild stirring at room temperature (25 °C)"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "Fresh 0.075 wt% NaBH4 was then added drop wise until the solution turned a red wine color (indicative of seed development)"
+   },
+   "addition_speed": {
+    "value": "dropwise",
+    "evidence": "Fresh 0.075 wt% NaBH4 was then added drop wise until the solution turned a red wine color (indicative of seed development)"
+   },
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "stirred for 2 min"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "moderate",
+    "evidence": "stirred for 2 min"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S3",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "1.75 mL of 2 mM HAuCl4 was added to the solution of gold seed and Na2S2O3 while stirring"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "allowed to react for 1 h at room temperature"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "moderate",
+    "evidence": "while stirring"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 0.25,
+    "evidence": "0.25 mL of gold seed"
+   },
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC4456593",
+ "tier": "main",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

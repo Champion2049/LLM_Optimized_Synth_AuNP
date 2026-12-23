@@ -1,0 +1,50 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "add deionized water (Ultra Pure Water Machine, MasterTouch-S15UVF), 0.05 M sodium citrate solution, 0.4 M cobalt chloride solution, and 0.13 M sodium borohydride to round bottom flask. Then immediately connect the oil pump (Vacuum oil pump, VP-2) to remove the oxygen, continue stirring and observe the reaction, start the time after the color of the solution begins to change, continue to stir for 6–8 min, close the oil pump when the bubbles in the container basically disappear, quickly add 25 mM HAuCl4 solution"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "quickly add 25 mM HAuCl4 solution"
+   },
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "shake violently"
+   },
+   "pH": null,
+   "glassware_aqua_regia": {
+    "value": true,
+    "evidence": "The glassware and magnetic mixer used for synthesis need to soak the inner wall for 8–10 min in advance with aqua regia"
+   },
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "P24 monoclonal antibody (McAb, C4-016) is added for electrostatic adsorption"
+   },
+   "addition_speed": null,
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC11418390",
+ "tier": "second",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

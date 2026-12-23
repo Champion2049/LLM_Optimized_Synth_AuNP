@@ -1,0 +1,53 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "By dropping, 60 mL of 0.05 mol/L of citric acid solution was added to 3 mL of 0.02 mol/L of HAuCl4"
+   },
+   "addition_speed": {
+    "value": "dropwise",
+    "evidence": "By dropping, 60 mL of 0.05 mol/L of citric acid solution was added to 3 mL of 0.02 mol/L of HAuCl4"
+   },
+   "heating_method": {
+    "value": "other",
+    "evidence": "the solution was transferred to a 100 mL reactor and placed in an oven for the reaction at 180 °C for 12 h"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": null,
+   "addition_speed": null,
+   "heating_method": {
+    "value": "other",
+    "evidence": "place it in a hydrothermal kettle to react at 190 °C for 24 h"
+   },
+   "reflux": null,
+   "stirring_rpm": {
+    "value": 600,
+    "evidence": "stirred at 600 rpm for 1 h"
+   },
+   "stirring": null,
+   "pH": {
+    "value": 5.5,
+    "evidence": "the pH value was adjusted to 5.5 with NaOH"
+   },
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC8835931",
+ "tier": "second",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

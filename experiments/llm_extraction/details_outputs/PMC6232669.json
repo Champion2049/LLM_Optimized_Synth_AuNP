@@ -1,0 +1,59 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "1.0 mL of freshly prepared sodium citrate aqueous solution (0.0388 M) was added into the mixture with stirring"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "1.0 mL of freshly prepared sodium citrate aqueous solution (0.0388 M) was added into the mixture with stirring"
+   },
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "with stirring"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "gold_into_reductant",
+    "evidence": "0.88 mL of aqueous chloroauric acid solution (0.0254 M) was quickly added and kept stirring for another 5 min"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "0.88 mL of aqueous chloroauric acid solution (0.0254 M) was quickly added"
+   },
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "the reaction solution was incubated for 2 h"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "with stirring for 5 min"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 4,
+    "evidence": "4 mL of as-prepared 60 nm AuNPs"
+   },
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC6232669",
+ "tier": "main",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

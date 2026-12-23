@@ -1,0 +1,65 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "followed by adding 10 mL of sodium citrate (1%)"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "oil_bath",
+    "evidence": "refluxed in the oil bath at 120 °C"
+   },
+   "reflux": {
+    "value": true,
+    "evidence": "refluxed in the oil bath at 120 °C"
+   },
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "with vigorous stirring for 30 min"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "3 mL of 0.1 M freshly prepared ascorbic acid was added"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "3 mL of 0.1 M freshly prepared ascorbic acid was added"
+   },
+   "heating_method": {
+    "value": "water_bath",
+    "evidence": "incubated in water bath (30 °C)"
+   },
+   "reflux": {
+    "value": false,
+    "evidence": "kept at 30 °C in a water bath for at least 6 h"
+   },
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "gentle",
+    "evidence": "followed by gentle stirring for 2 min"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 30,
+    "evidence": "30 mL of Au seed solution was added"
+   },
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "10.1038_srep32755",
+ "tier": "main",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

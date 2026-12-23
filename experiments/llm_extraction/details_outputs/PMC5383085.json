@@ -1,0 +1,105 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "gold_into_reductant",
+    "evidence": "250 μL of 20 mM HAuCl4 was added to 9.75 mL of Milli-Q water and then was brought to boil under continuous stirring. Then, 0.5 mL of a 38.8-mM trisodium citrate solution was added and boiled for 20 min."
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "hotplate",
+    "evidence": "brought to boil under continuous stirring"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "seeds_into_growth_solution",
+    "evidence": "750 μL of AuNS seeds were added, prepared as described earlier, and 1.5 mL of a 5.3 mM ascorbic acid solution was added at 30 μL/min."
+   },
+   "addition_speed": {
+    "value": "controlled_rate",
+    "evidence": "1.5 mL of a 5.3 mM ascorbic acid solution was added at 30 μL/min"
+   },
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "stirring continued for at least 30 min after the addition was complete"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 0.75,
+    "evidence": "750 μL of AuNS seeds were added"
+   },
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S3",
+   "addition_order": {
+    "value": "gold_into_reductant",
+    "evidence": "adding 100 μL of 20 mM HAuCl4 to 4 mL of 100 mM HEPES buffer (pH 7.4) and 6 mL of Milli-Q water"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "The solution was stirred for 30 min until a clear turquoise solution was obtained"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": {
+    "value": 7.4,
+    "evidence": "100 mM HEPES buffer (pH 7.4)"
+   },
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S4",
+   "addition_order": {
+    "value": "seeds_into_growth_solution",
+    "evidence": "adding 500 μL of AuNS seeds, prepared as described earlier, to 2.5 mL of a 100 mM HEPES buffer (pH7.4) and 2.5 mL of Milli-Q water"
+   },
+   "addition_speed": {
+    "value": "controlled_rate",
+    "evidence": "4.17 mL of 1.9 mM HAuCl4 was added at 0.5 mL/min"
+   },
+   "heating_method": {
+    "value": "ice_bath",
+    "evidence": "This solution was placed in an ice bath (~4°C)"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": {
+    "value": 7.4,
+    "evidence": "100 mM HEPES buffer (pH7.4)"
+   },
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 0.5,
+    "evidence": "500 μL of AuNS seeds were added"
+   },
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC5383085",
+ "tier": "main",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

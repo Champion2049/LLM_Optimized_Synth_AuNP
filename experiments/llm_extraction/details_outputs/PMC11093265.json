@@ -1,0 +1,85 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "0.6 mL of 0.01 M NaBH4 (aq. soln) was added to the reaction mixture."
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "0.6 mL of 0.01 M NaBH4 (aq. soln) was added to the reaction mixture."
+   },
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "left undisturbed till we observe the crystal formation"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "After vigorous stirring"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "seeds_into_growth_solution",
+    "evidence": "0.8 mL of Au seed was added swiftly to the growth solution."
+   },
+   "addition_speed": {
+    "value": "swiftly",
+    "evidence": "0.8 mL of Au seed was added swiftly to the growth solution."
+   },
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "kept overnight"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "none",
+    "evidence": "left undisturbed"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 0.8,
+    "evidence": "0.8 mL of Au seed was added swiftly to the growth solution."
+   },
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S3",
+   "addition_order": null,
+   "addition_speed": null,
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "left undisturbed for 5 hours at room temperature"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "none",
+    "evidence": "left undisturbed for 5 hours at room temperature without stirring"
+   },
+   "pH": {
+    "value": 8,
+    "evidence": "stabilized at pH ∼ 8 by adding a 0.5 mL 0.1 M NaHCO3 buffer solution"
+   },
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC11093265",
+ "tier": "second",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

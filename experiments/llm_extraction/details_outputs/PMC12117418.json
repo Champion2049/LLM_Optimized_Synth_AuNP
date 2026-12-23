@@ -1,0 +1,170 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "the introduction of freshly prepared 0.6 mL of aqueous NaBH4 (10 mM) in one-shot at 27 °C"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "introduced in one-shot"
+   },
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "at 27 °C"
+   },
+   "reflux": null,
+   "stirring_rpm": {
+    "value": 270,
+    "evidence": "placed on an orbital shaker at a speed of 270 rpm"
+   },
+   "stirring": {
+    "value": "gentle",
+    "evidence": "kept undisturbed at 27 °C for at least 3 h"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "gold_into_reductant",
+    "evidence": "2 mL of aqueous HAuCl4 (0.5 mM) was introduced dropwise using a syringe pump"
+   },
+   "addition_speed": {
+    "value": "dropwise",
+    "evidence": "introduced dropwise using a syringe pump at an injection rate of 2 mL/h"
+   },
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "at 27 °C"
+   },
+   "reflux": null,
+   "stirring_rpm": {
+    "value": 600,
+    "evidence": "under magnetic stirring at a speed of 600 rpm"
+   },
+   "stirring": {
+    "value": "gentle",
+    "evidence": "kept undisturbed at 27 °C for 10 min"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 0.02,
+    "evidence": "20 μL of the aqueous suspension of Au clusters was introduced"
+   },
+   "seed_solution_volume_mL": {
+    "value": 0.05,
+    "evidence": "50 μL of the aqueous suspension of Au clusters"
+   },
+   "growth_repeats": null
+  },
+  {
+   "id": "S3",
+   "addition_order": {
+    "value": "gold_into_reductant",
+    "evidence": "followed by the one-shot injection of 2 mL of aqueous HAuCl4 (0.5 mM)"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "one-shot injection"
+   },
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "at 27 °C"
+   },
+   "reflux": null,
+   "stirring_rpm": {
+    "value": 600,
+    "evidence": "under magnetic stirring at a speed of 600 rpm"
+   },
+   "stirring": {
+    "value": "gentle",
+    "evidence": "kept undisturbed at 27 °C for 25 min"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 0.02,
+    "evidence": "20 μL of the 10 nm Au spheres"
+   },
+   "seed_solution_volume_mL": {
+    "value": 0.05,
+    "evidence": "50 μL of the aqueous suspension of Au clusters"
+   },
+   "growth_repeats": null
+  },
+  {
+   "id": "S4",
+   "addition_order": {
+    "value": "gold_into_reductant",
+    "evidence": "2 mL of aqueous HAuCl4 (0.5 mM) was introduced dropwise using a syringe pump"
+   },
+   "addition_speed": {
+    "value": "dropwise",
+    "evidence": "introduced dropwise using a syringe pump at an injection rate of 2 mL/h"
+   },
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "at 27 °C"
+   },
+   "reflux": null,
+   "stirring_rpm": {
+    "value": 600,
+    "evidence": "under magnetic stirring at a speed of 600 rpm"
+   },
+   "stirring": {
+    "value": "gentle",
+    "evidence": "kept undisturbed at 27 °C for 10 min"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 0.02,
+    "evidence": "20 μL of the 10 nm Au spheres"
+   },
+   "seed_solution_volume_mL": {
+    "value": 0.05,
+    "evidence": "50 μL of the aqueous suspension of Au clusters"
+   },
+   "growth_repeats": null
+  },
+  {
+   "id": "S5",
+   "addition_order": {
+    "value": "seeds_into_growth_solution",
+    "evidence": "incubated the nanocubes in an aqueous CTAC solution at an elevated temperature"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "incubated at 97 °C"
+   },
+   "heating_method": {
+    "value": "hotplate",
+    "evidence": "at 97 °C"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "none",
+    "evidence": "incubated without stirring"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 0.82,
+    "evidence": "redispersed in 0.82 mL of water"
+   },
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC12117418",
+ "tier": "main",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

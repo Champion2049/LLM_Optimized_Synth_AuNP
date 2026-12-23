@@ -1,0 +1,59 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "15 mL of 1% trisodium citrate solution was added to 100 mL of boiling 1 mM HAuCl4 solution under vigorous stirring"
+   },
+   "addition_speed": null,
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "15 mL of 1% trisodium citrate solution was added to 100 mL of boiling 1 mM HAuCl4 solution under vigorous stirring"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "seeds_into_growth_solution",
+    "evidence": "0.5 mL of the above seed solution, (~13 nm, A = 2.81) and 50 μL of 1 M HCl were added to 50 mL of 0.25 mM HAuCl4 solution at room temperature under moderate stirring"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "Quickly, 1 mL AgNO3 of different concentrations (0.125, 0.25, 0.5, 1, and 2 mM) and 0.25 mL of 0.1 M AA were added simultaneously"
+   },
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "at room temperature under moderate stirring"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "moderate",
+    "evidence": "at room temperature under moderate stirring"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 0.5,
+    "evidence": "0.5 mL of the above seed solution, (~13 nm, A = 2.81) and 50 μL of 1 M HCl were added to 50 mL of 0.25 mM HAuCl4 solution at room temperature under moderate stirring"
+   },
+   "seed_solution_volume_mL": {
+    "value": 100,
+    "evidence": "15 mL of 1% trisodium citrate solution was added to 100 mL of boiling 1 mM HAuCl4 solution under vigorous stirring"
+   },
+   "growth_repeats": null
+  }
+ ],
+ "key": "10.1038_s41598-017-02510-9",
+ "tier": "main",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

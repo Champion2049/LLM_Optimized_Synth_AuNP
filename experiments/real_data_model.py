@@ -8,8 +8,8 @@ concentration, temperature and time.
 Evaluation:
 * Repeated 5-fold cross-validation (5 repeats). Each row is a different paper, so no paper
   is ever in both train and test.
-* A time split: train on papers published up to 2015, test on 2016 onward. This is the
-  closer analogue of using the model on new work.
+* A time split at the median publication year of the dataset, the rule used for every dataset in
+  the paper: train on papers up to that year, test on later ones.
 Hyperparameters are fixed in advance, not tuned on these folds.
 
 Size is modelled on the log scale, because errors in particle size are proportional (a 5 nm
@@ -141,14 +141,16 @@ def cross_validate(d, X):
     return out
 
 
-def time_split(d, X, cutoff=2015):
+def time_split(d, X, cutoff=None):
+    if cutoff is None:
+        cutoff = int(np.nanmedian(d.year))
     tr_idx = np.where(d.year <= cutoff)[0]
     te_idx = np.where(d.year > cutoff)[0]
     names = ["global median", "route median", "Ridge", "Random forest", "XGBoost"]
     preds = {n: np.zeros(len(d)) for n in names}
     evaluate_split(d, X, tr_idx, te_idx, preds)
     te = d.iloc[te_idx]
-    return {"train_n": int(len(tr_idx)), "test_n": int(len(te_idx)),
+    return {"cutoff_year": cutoff, "train_n": int(len(tr_idx)), "test_n": int(len(te_idx)),
             **{n: metrics(te.size_nm.values, preds[n][te_idx], te.route.values) for n in names}}
 
 
@@ -172,7 +174,7 @@ def main():
         "n_papers": int(len(d)),
         "route_counts": d.route.value_counts().to_dict(),
         "cross_validation_5x5": cross_validate(d, X),
-        "time_split_train_le_2015": time_split(d, X),
+        "time_split_median_year": time_split(d, X),
         "turkevich_citrate_response_xgb": turkevich_response(d, X),
     }
     # sensitivity: papers whose reported sizes agree to within a factor of 1.5
@@ -182,7 +184,7 @@ def main():
     res["recipe_linked_n"] = int(len(linked))
     res["recipe_linked_route_counts"] = linked.route.value_counts().to_dict()
     res["cross_validation_recipe_linked"] = cross_validate(linked, features(linked, routes))
-    res["time_split_recipe_linked"] = time_split(linked, features(linked, routes))
+    res["time_split_recipe_linked"] = time_split(linked, features(linked, routes), res["time_split_median_year"]["cutoff_year"])
     with open(OUT, "w") as f:
         json.dump(res, f, indent=2)
     print(json.dumps(res, indent=2))

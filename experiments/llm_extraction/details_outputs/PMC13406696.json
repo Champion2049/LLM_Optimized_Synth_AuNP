@@ -1,0 +1,88 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "10 mL of a 33 mM sodium citrate solution was introduced into the flask. The mixture was maintained at a temperature of 137 °C while being continuously stirred for 50 min. Subsequently, 1 mL of a 25 mM chloroauric acid solution was rapidly injected into the vortex center of the stirring mixture."
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "1 mL of a 25 mM chloroauric acid solution was rapidly injected into the vortex center of the stirring mixture."
+   },
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": {
+    "value": true,
+    "evidence": "Before use, all glassware was thoroughly cleaned by successive rinsing with the use of aqua regia and double-distilled water (three times each) to eliminate potential contamination."
+   },
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "10 mL of a 33 mM sodium citrate solution was introduced into the flask. The mixture was maintained at a temperature of 137 °C while being continuously stirred for 50 min. Subsequently, 1 mL of a 25 mM chloroauric acid solution was rapidly injected into the vortex center of the stirring mixture."
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "1 mL of a 25 mM chloroauric acid solution was rapidly injected into the vortex center of the stirring mixture."
+   },
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": {
+    "value": true,
+    "evidence": "Before use, all glassware was thoroughly cleaned by successive rinsing with the use of aqua regia and double-distilled water (three times each) to eliminate potential contamination."
+   },
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S3",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "250 µL of AgNO3 solution was added quickly (25 µL every 30 s for a total of 10 additions) and the mixture was heated with stirring for an additional 15 min."
+   },
+   "addition_speed": {
+    "value": "controlled_rate",
+    "evidence": "250 µL of AgNO3 solution was added quickly (25 µL every 30 s for a total of 10 additions)"
+   },
+   "heating_method": {
+    "value": "oil_bath",
+    "evidence": "heated to boiling in an oil bath at 120 °C under vigorous stirring"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": {
+    "value": true,
+    "evidence": "Before use, all glassware was thoroughly cleaned by successive rinsing with the use of aqua regia and double-distilled water (three times each) to eliminate potential contamination."
+   },
+   "seed_volume_added_mL": {
+    "value": 5,
+    "evidence": "A 5 mL solution of gold nanospheres was mixed with 10 µL of 4-ATP"
+   },
+   "seed_solution_volume_mL": {
+    "value": 5,
+    "evidence": "A 5 mL solution of gold nanospheres was mixed with 10 µL of 4-ATP"
+   },
+   "growth_repeats": {
+    "value": 10,
+    "evidence": "25 µL every 30 s for a total of 10 additions"
+   }
+  }
+ ],
+ "key": "PMC13406696",
+ "tier": "second",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

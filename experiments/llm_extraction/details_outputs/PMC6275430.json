@@ -1,0 +1,56 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "followed by immediate addition of an ice-cold NaBH4 solution (600 µL, 0.01M)"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "mixed by rapid inversion for two minutes"
+   },
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "kept undisturbed at room temperature for a minimum of 2 hours"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "none",
+    "evidence": "kept undisturbed at room temperature for a minimum of 2 hours"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "followed by mixing with seed particles (40 µL)"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "It takes several hours for termination of the reaction"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 0.04,
+    "evidence": "seed particles (40 µL)"
+   },
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC6275430",
+ "tier": "second",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

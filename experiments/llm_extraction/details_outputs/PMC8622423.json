@@ -1,0 +1,97 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "other",
+    "evidence": "a 120 mM/100 mM aqueous solution of sodium hydroxide/potassium nitrate (9 mL) was mixed with a 1.3 M solution of iron sulphate heptahydrate in 0.01 M sulfuric acid using the NanoAssemblr Benchtop system... in a 9:1 ratio"
+   },
+   "addition_speed": {
+    "value": "controlled_rate",
+    "evidence": "at a rate of 10 mL/min"
+   },
+   "heating_method": null,
+   "reflux": {
+    "value": true,
+    "evidence": "stirred for 24 h under reflux"
+   },
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "stirred for 24 h under reflux"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "NaBH4 (0.5 mgmL −1, 5 mL) was freshly prepared in DI water at 5 °C and added in 1 mL/min portions"
+   },
+   "addition_speed": {
+    "value": "dropwise",
+    "evidence": "added in 1 mL/min portions"
+   },
+   "heating_method": {
+    "value": "ice_bath",
+    "evidence": "which was chilled to 5 °C"
+   },
+   "reflux": {
+    "value": false,
+    "evidence": "not stated"
+   },
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "stirred for 10 min"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S3",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "Further additions of 50 µL of 1% chloroauric acid and 0.2 M solution of hydroxylamine (25 µL) were added to the output solution iteratively"
+   },
+   "addition_speed": {
+    "value": "controlled_rate",
+    "evidence": "maintaining a flow rate of 10 mL/min"
+   },
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "at 25 °C"
+   },
+   "reflux": {
+    "value": false,
+    "evidence": "not stated"
+   },
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 0.05,
+    "evidence": "Chloroauric acid (1%, 50 µL) was added to the diluted suspension of Fe3O4-PEI-Au seeds (5 mL)"
+   },
+   "seed_solution_volume_mL": {
+    "value": 5,
+    "evidence": "Chloroauric acid (1%, 50 µL) was added to the diluted suspension of Fe3O4-PEI-Au seeds (5 mL)"
+   },
+   "growth_repeats": {
+    "value": 6,
+    "evidence": "six iterative additions were added in total"
+   }
+  }
+ ],
+ "key": "PMC8622423",
+ "tier": "second",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

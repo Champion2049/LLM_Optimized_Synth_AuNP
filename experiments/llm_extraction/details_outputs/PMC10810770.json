@@ -1,0 +1,64 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "414 μL of 50% HAuCl4 was added to 200 mL distilled water, and then boiled. Upon boiling, 4.04 mL of 10% sodium citrate was added"
+   },
+   "addition_speed": null,
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "seeds_into_growth_solution",
+    "evidence": "120 mL of the previously prepared seed solution was added to the flask, and the mixture rested overnight"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "the mixture rested overnight"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 120,
+    "evidence": "120 mL of the previously prepared seed solution was added to the flask"
+   },
+   "seed_solution_volume_mL": {
+    "value": 10,
+    "evidence": "250 µL of HAuCl4 (0.01 mM) with 9.75 mL of CTAB (0.1 mM)"
+   },
+   "growth_repeats": null
+  },
+  {
+   "id": "S3",
+   "addition_order": null,
+   "addition_speed": null,
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC10810770",
+ "tier": "main",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

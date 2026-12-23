@@ -1,0 +1,65 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "0.7 mL of sodium citrate (34 mM) was injected in the flask"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "0.7 mL of sodium citrate (34 mM) was injected in the flask"
+   },
+   "heating_method": {
+    "value": "oil_bath",
+    "evidence": "in an oil bath under vigorous stirring"
+   },
+   "reflux": {
+    "value": true,
+    "evidence": "equipped with a bubble condenser"
+   },
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "under vigorous stirring"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "1 mL of HAuCl4 (2.5 mM) was injected into the vessel"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "1 mL of HAuCl4 (2.5 mM) was injected into the vessel"
+   },
+   "heating_method": {
+    "value": "oil_bath",
+    "evidence": "placed in an oil bath at 90 °C"
+   },
+   "reflux": {
+    "value": true,
+    "evidence": "equipped with a bubble condenser"
+   },
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 7,
+    "evidence": "7 mL of seed solution"
+   },
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC10792663",
+ "tier": "main",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

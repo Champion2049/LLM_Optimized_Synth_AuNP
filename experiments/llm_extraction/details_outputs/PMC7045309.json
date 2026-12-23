@@ -1,0 +1,56 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "10 mM HAuCl4 was added to 70 mL of 19.8 mM ice-cold l-ascorbic acid"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "ice-cold"
+   },
+   "reflux": null,
+   "stirring_rpm": {
+    "value": 1000,
+    "evidence": "under a high stirring rate (1000 rpm)"
+   },
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "under a high stirring rate (1000 rpm)"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "gold_into_reductant",
+    "evidence": "1 mL of HAuCl4 was added to the above reaction mixture"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "water_bath",
+    "evidence": "50 mL of a 2.5 mM aqueous solution of sodium citrate was heated to bring it to boiling temperature"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "none",
+    "evidence": "left undisturbed to react for the next 10 min"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC7045309",
+ "tier": "main",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

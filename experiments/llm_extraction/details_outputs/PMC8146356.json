@@ -1,0 +1,50 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "an aqueous solution of HAuCl4 (0.5 mM) was brought to reflux and mixed with 1.7 mM sodium citrate for 15 min"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "reflux",
+    "evidence": "an aqueous solution of HAuCl4 (0.5 mM) was brought to reflux"
+   },
+   "reflux": {
+    "value": true,
+    "evidence": "an aqueous solution of HAuCl4 (0.5 mM) was brought to reflux"
+   },
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "seeds_into_growth_solution",
+    "evidence": "0.0125 mM of as-prepared 14 nm AuNPs were added to an aqueous solution of HAuCl4 (0.25 mM) and of sodium citrate (0.5 mM) under magnetic stirring"
+   },
+   "addition_speed": null,
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "moderate",
+    "evidence": "under magnetic stirring"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC8146356",
+ "tier": "second",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

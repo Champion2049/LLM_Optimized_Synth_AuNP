@@ -1,0 +1,53 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "10 mL of a 38.8 mM sodium citrate solution was rapidly introduced to the mixture"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "10 mL of a 38.8 mM sodium citrate solution was rapidly introduced to the mixture"
+   },
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "gold_into_reductant",
+    "evidence": "adding 40 mL of an aqueous HAuCl4 solution (1.4 mM) to a clean flask at room temperature. Under vigorous stirring, 400 µL of an aqueous solution of cysteamine hydrochloride (213 mM) was slowly introduced. After 20 minutes, 40 µL of freshly prepared sodium borohydride (NaBH4, 10 mM) was added to the mixture"
+   },
+   "addition_speed": {
+    "value": "controlled_rate",
+    "evidence": "400 µL of an aqueous solution of cysteamine hydrochloride (213 mM) was slowly introduced"
+   },
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "adding 40 mL of an aqueous HAuCl4 solution (1.4 mM) to a clean flask at room temperature"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "Under vigorous stirring"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC12613825",
+ "tier": "second",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

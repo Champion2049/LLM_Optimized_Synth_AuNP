@@ -1,0 +1,68 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "gold_into_reductant",
+    "evidence": "1 mL of 25 mM HAuCl4·3H2O solution was quickly injected under vigorous stirring"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "1 mL of 25 mM HAuCl4·3H2O solution was quickly injected"
+   },
+   "heating_method": {
+    "value": "oil_bath",
+    "evidence": "The solution was heated to 70 °C in an oil bath"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "under vigorous stirring"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "0.5 mL of 25 mM HAuCl4·3H2O solution was injected to initiate the growth of the seed"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "0.5 mL of 25 mM HAuCl4·3H2O solution was injected"
+   },
+   "heating_method": {
+    "value": "oil_bath",
+    "evidence": "the temperature of the solution reached again 70 °C"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "under vigorous stirring"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 55,
+    "evidence": "55 mL of this solution was extracted"
+   },
+   "seed_solution_volume_mL": {
+    "value": 150,
+    "evidence": "150 mL of 2.2 mM aqueous solution of trisodium citrate dihydrate was mixed"
+   },
+   "growth_repeats": {
+    "value": 6,
+    "evidence": "this growth procedure including extraction, the addition of citrate, and two injections of the gold precursor was repeated six times"
+   }
+  }
+ ],
+ "key": "PMC12038794",
+ "tier": "second",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

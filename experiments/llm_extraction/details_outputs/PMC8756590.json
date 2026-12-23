@@ -1,0 +1,53 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "Then, 10 mL of freshly prepared 1% sodium citrate solution (561 mg in 50 mL of H2O) was added."
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "hotplate",
+    "evidence": "The stirring solution was brought to a vigorous boil."
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "The stirring solution was brought to a vigorous boil."
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "To a vial containing 5 mL prepared citrate-capped AuNP solution, a 5 μL aliquot of NHC-Au complex stock (1 mM in dichloromethane) was added."
+   },
+   "addition_speed": null,
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 0.005,
+    "evidence": "To a vial containing 5 mL prepared citrate-capped AuNP solution, a 5 μL aliquot of NHC-Au complex stock (1 mM in dichloromethane) was added."
+   },
+   "seed_solution_volume_mL": {
+    "value": 5,
+    "evidence": "To a vial containing 5 mL prepared citrate-capped AuNP solution, a 5 μL aliquot of NHC-Au complex stock (1 mM in dichloromethane) was added."
+   },
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC8756590",
+ "tier": "second",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

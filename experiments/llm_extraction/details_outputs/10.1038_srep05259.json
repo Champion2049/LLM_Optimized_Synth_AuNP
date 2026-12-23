@@ -1,0 +1,88 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "premixed_then_heated",
+    "evidence": "a 2 mL aqueous dispersion of GO nanosheets (1 mg mL−1), 4 mL ethanol and 200 μL KAuCl4 (1 × 10−3 mol L−1) aqueous solution were added dropwise into a 14.8 mL water. The mixture was aged at 25 ~ 30°C for 5 days"
+   },
+   "addition_speed": {
+    "value": "dropwise",
+    "evidence": "a 2 mL aqueous dispersion of GO nanosheets (1 mg mL−1), 4 mL ethanol and 200 μL KAuCl4 (1 × 10−3 mol L−1) aqueous solution were added dropwise into a 14.8 mL water"
+   },
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "The mixture was aged at 25 ~ 30°C for 5 days"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "a KAuCl4 aqueous solution (0.5 mL, 1 wt%) and a GO aqueous dispersion (500 μL, 1 mg mL−1) were added to a citrate aqueous solution (1.5 mL, 1 wt%) under stirring"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "This mixture was quickly poured into boiling water (48 mL)"
+   },
+   "heating_method": {
+    "value": "water_bath",
+    "evidence": "This mixture was quickly poured into boiling water (48 mL), after which the reaction system was further refluxed for 30 minutes"
+   },
+   "reflux": {
+    "value": true,
+    "evidence": "the reaction system was further refluxed for 30 minutes"
+   },
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "under stirring"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S3",
+   "addition_order": {
+    "value": "seeds_into_growth_solution",
+    "evidence": "the prefabricated dispersion of Au nanospheres with a size of 20 nm (30 μL) was injection into this mixture under ambient conditions"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "the prefabricated dispersion of Au nanospheres with a size of 20 nm (30 μL) was injection into this mixture under ambient conditions"
+   },
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "under ambient conditions"
+   },
+   "reflux": null,
+   "stirring_rpm": {
+    "value": 1000,
+    "evidence": "under stirring at a speed of ca. 1000 rpm"
+   },
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 0.03,
+    "evidence": "the prefabricated dispersion of Au nanospheres with a size of 20 nm (30 μL)"
+   },
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "10.1038_srep05259",
+ "tier": "main",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

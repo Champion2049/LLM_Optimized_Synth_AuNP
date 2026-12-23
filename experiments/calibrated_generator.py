@@ -163,8 +163,9 @@ def main():
         cv[n] = {k: (round(float(np.mean([m[k] for m in ms])), 3) if k != "n" else ms[0]["n"]) for k in ms[0]}
         cv[n]["r2_log_sd"] = round(float(np.std([m["r2_log"] for m in ms])), 3)
 
-    tr = np.where(d.year <= 2015)[0]
-    te = np.where(d.year > 2015)[0]
+    cutoff = int(np.nanmedian(d.year))  # same rule as real_data_model.time_split
+    tr = np.where(d.year <= cutoff)[0]
+    te = np.where(d.year > cutoff)[0]
     p, _ = run_split(d, X, tr, te, rng)
     ts = {n: metrics(d.size_nm.values[te], p[n], d.route.values[te]) for n in names}
 
@@ -179,7 +180,7 @@ def main():
     syn_med = pd.Series(np.exp(ys)).groupby(syn_routes).median().round(1).to_dict()
     real_med = d.groupby("route").size_nm.median().round(1).to_dict()
 
-    res = {"cross_validation_5x5": cv, "time_split_train_le_2015": ts, "law_full_data": law,
+    res = {"cross_validation_5x5": cv, "time_split_median_year": {"cutoff_year": cutoff, "train_n": len(tr), "test_n": len(te), **ts}, "law_full_data": law,
            "median_size_synthetic_vs_real": {r: [syn_med.get(r), real_med[r]] for r in routes}}
     with open(OUT, "w") as f:
         json.dump(res, f, indent=2)

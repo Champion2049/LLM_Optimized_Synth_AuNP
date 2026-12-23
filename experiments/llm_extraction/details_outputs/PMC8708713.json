@@ -1,0 +1,50 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "then, 4 mL of 1% sodium citrate was added"
+   },
+   "addition_speed": null,
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "Then, 4 mL of 50 mM sodium ascorbic salt was added"
+   },
+   "addition_speed": {
+    "value": "controlled_rate",
+    "evidence": "added at the rate of 400 μL/min using a peristaltic pump"
+   },
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 20,
+    "evidence": "20 mL of 1 nM Au NP solution"
+   },
+   "seed_solution_volume_mL": {
+    "value": 20,
+    "evidence": "20 mL of 1 nM Au NP solution"
+   },
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC8708713",
+ "tier": "second",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

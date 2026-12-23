@@ -1,0 +1,85 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "300 µL of NaBH4 (10 mM) was added quickly under very fast stirring"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "300 µL of NaBH4 (10 mM) was added quickly under very fast stirring"
+   },
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "These seeds were kept at 30 °C for 1 h before use"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "under very fast stirring"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "gold_into_reductant",
+    "evidence": "3.2 mL of HAuCl4 (25 mM) was added to 160 mL of CTAC (100 mM), followed by 60 mL of ascorbic acid (100 mM) and 1 mL of the seeds from step 1"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "This mixture was kept for 1 h at room temperature"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 1,
+    "evidence": "1 mL of the seeds from step 1"
+   },
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S3",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "With a syringe pump, 9.67 mL of HAuCl4 (25 mM) was added in 1 h"
+   },
+   "addition_speed": {
+    "value": "controlled_rate",
+    "evidence": "With a syringe pump, 9.67 mL of HAuCl4 (25 mM) was added in 1 h"
+   },
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "The particles were washed in CTAC (1 mM) and concentrated to 60–100 mM Au(0) via centrifugation for storage"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 2.73,
+    "evidence": "2730 µL of the Au nanospheres from step 2 were put into 50 mL of CTAC (100 mM)"
+   },
+   "seed_solution_volume_mL": {
+    "value": 5,
+    "evidence": "This results in ≈5 mL of a concentrated AuNS dispersion"
+   },
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC11926520",
+ "tier": "main",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

@@ -1,0 +1,85 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "sodium citrate (10 mL) aqueous solution was quickly added"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "sodium citrate (10 mL) aqueous solution was quickly added"
+   },
+   "heating_method": {
+    "value": "hotplate",
+    "evidence": "heated at 100 °C until boiling"
+   },
+   "reflux": {
+    "value": true,
+    "evidence": "heated ... under stirring and reflux"
+   },
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "600 µL of a NaBH4 solution (10 mM) was added to a solution of 0.1 mL of HAuCl4 (25 mM) and a surfactant, i.e., Triton X (150 mM), under stirring"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "added to a solution ... under stirring. The mix immediately shifted"
+   },
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S3",
+   "addition_order": {
+    "value": "seeds_into_growth_solution",
+    "evidence": "a small amount of the seed solution was added to the growth mixture"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "maintaining the solution under stirring ... at room temperature"
+   },
+   "reflux": {
+    "value": false,
+    "evidence": "maintaining the solution under stirring ... at room temperature"
+   },
+   "stirring_rpm": {
+    "value": 600,
+    "evidence": "maintaining the solution under stirring (600 rpm)"
+   },
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 0.1,
+    "evidence": "a small amount of the seed solution was added"
+   },
+   "seed_solution_volume_mL": {
+    "value": 0.6,
+    "evidence": "600 µL of a NaBH4 solution (10 mM) was added to a solution of 0.1 mL of HAuCl4 (25 mM)"
+   },
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC10574111",
+ "tier": "main",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

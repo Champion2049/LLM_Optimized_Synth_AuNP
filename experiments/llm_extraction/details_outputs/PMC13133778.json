@@ -1,0 +1,56 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "150 mL of 2.2 mM sodium citrate solution was heated in a three-neck round-bottom flask under vigorous stirring until boiling. Then, 1 mL of 25 mM HAuCl4 was added"
+   },
+   "addition_speed": null,
+   "heating_method": null,
+   "reflux": {
+    "value": true,
+    "evidence": "the solution was left at reflux for 10 min"
+   },
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "heated in a three-neck round-bottom flask under vigorous stirring"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "gold_into_reductant",
+    "evidence": "1 mL of 25 mM HAuCl4 solution was added to the growth solution"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "water_bath",
+    "evidence": "the growth solution was then heated to 90 °C"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 95,
+    "evidence": "95 mL solution of previously synthesized gold sphere seeds (∼17 nm) was used and mixed with 2 mL of a 60 mM sodium citrate solution. The mixture was dispersed in 53 mL of nanopure water to make a 150 mL growth solution"
+   },
+   "seed_solution_volume_mL": {
+    "value": 150,
+    "evidence": "95 mL solution of previously synthesized gold sphere seeds (∼17 nm) was used and mixed with 2 mL of a 60 mM sodium citrate solution. The mixture was dispersed in 53 mL of nanopure water to make a 150 mL growth solution"
+   },
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC13133778",
+ "tier": "main",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

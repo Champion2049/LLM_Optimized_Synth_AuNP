@@ -1,0 +1,53 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "1 mL of 5% trisodium citrate solution was added rapidly"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "1 mL of 5% trisodium citrate solution was added rapidly"
+   },
+   "heating_method": {
+    "value": "hotplate",
+    "evidence": "stirred on a hot plate to boil"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "400 µL of the synthesized AuNPs, 750 µL of 0.3 mM HAuCl4, 750 µL of different concentrations of Mn2+, and 100 µL of acetate buffer (pH 3.6) were transferred to a 2 mL Eppendorf tube"
+   },
+   "addition_speed": null,
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": {
+    "value": 3.6,
+    "evidence": "acetate buffer (pH 3.6)"
+   },
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 0.4,
+    "evidence": "400 µL of the synthesized AuNPs"
+   },
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC13231371",
+ "tier": "main",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

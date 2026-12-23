@@ -1,0 +1,59 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "followed by the fast injection of 0.625 mL of sodium citrate (0.1 M)"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "fast injection"
+   },
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "gentle",
+    "evidence": "kept under gentle stirring for another 30 min after the color stabilized (deep red-wine)"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "400 μL of D2B solution (0.099 mg/mL) was added dropwise with constant stirring"
+   },
+   "addition_speed": {
+    "value": "dropwise",
+    "evidence": "added dropwise"
+   },
+   "heating_method": {
+    "value": "ice_bath",
+    "evidence": "in an ice bath"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 0.4,
+    "evidence": "400 μL of D2B solution (0.099 mg/mL) was added"
+   },
+   "seed_solution_volume_mL": {
+    "value": 10,
+    "evidence": "10 mL of the AuNPs-citrate pristine solution"
+   },
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC9945086",
+ "tier": "second",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

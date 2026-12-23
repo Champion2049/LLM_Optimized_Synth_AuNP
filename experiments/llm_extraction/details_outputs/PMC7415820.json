@@ -1,0 +1,146 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "NaBH4 solution (0.1 M, 200 µL) was freshly prepared and dropwise added to the solution while stirring for 10 min."
+   },
+   "addition_speed": {
+    "value": "dropwise",
+    "evidence": "NaBH4 solution (0.1 M, 200 µL) was freshly prepared and dropwise added to the solution while stirring for 10 min."
+   },
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "NaBH4 solution (0.1 M, 200 µL) was freshly prepared and dropwise added to the solution while stirring for 10 min."
+   },
+   "pH": null,
+   "glassware_aqua_regia": {
+    "value": true,
+    "evidence": "All glass containers and stirring bars were cleared with aqua regia and deionized water before use."
+   },
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "freshly synthesized AuNPs seeds (1 mL) (a final concentration: 0.25 mM) was added and mixed well. Subsequently, the growth solution of HAuCl4 (0.25 mM, 9 mL) and cetyltrimethylammoniumbromide (a final concentration of 80 mM) were added to the system."
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "while vigorously stirring at room temperature."
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "while vigorously stirring at room temperature."
+   },
+   "pH": null,
+   "glassware_aqua_regia": {
+    "value": true,
+    "evidence": "All glass containers and stirring bars were cleared with aqua regia and deionized water before use."
+   },
+   "seed_volume_added_mL": {
+    "value": 1,
+    "evidence": "freshly synthesized AuNPs seeds (1 mL) (a final concentration: 0.25 mM) was added and mixed well."
+   },
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S3",
+   "addition_order": {
+    "value": "premixed_then_heated",
+    "evidence": "HAuCl4•3H2O (39.4 mg) was added into a round-bottom flask containing 100 mL deionized water. The mixture was left to boil with vigorous stirring. Together, trisodium citrate (118 mg, 40 mM) was rapidly added to this system."
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "trisodium citrate (118 mg, 40 mM) was rapidly added to this system."
+   },
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "The mixture was left to boil with vigorous stirring."
+   },
+   "pH": null,
+   "glassware_aqua_regia": {
+    "value": true,
+    "evidence": "All glass containers and stirring bars were cleared with aqua regia and deionized water before use."
+   },
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S4",
+   "addition_order": {
+    "value": "seeds_into_growth_solution",
+    "evidence": "the 13 nm synthesized AuNPs as seeds were diluted in deionized water (125 mL) with a final concentration of 0.1 nM. Following this step, NH2OH (0.2 M, 1 mL) was added aqueous solution rapidly. After stirring for 5 min, HAuCl4 (2 mM, 10 mL) was added dropwise for 10 min."
+   },
+   "addition_speed": {
+    "value": "dropwise",
+    "evidence": "HAuCl4 (2 mM, 10 mL) was added dropwise for 10 min."
+   },
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "at room temperature."
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "stirring for 30 min."
+   },
+   "pH": null,
+   "glassware_aqua_regia": {
+    "value": true,
+    "evidence": "All glass containers and stirring bars were cleared with aqua regia and deionized water before use."
+   },
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S5",
+   "addition_order": {
+    "value": "seeds_into_growth_solution",
+    "evidence": "to 125 mL of as-synthesized AuNP seeds (13 nm, 0.1 nM) was added NH2OH (0.2 M, 4 mL) rapidly, followed by stirring for 5 min at room temperature. Next, HAuCl4 (2 mM, 40 mL) was added slowly to the mixture with continuous stirring for 30 min."
+   },
+   "addition_speed": {
+    "value": "controlled_rate",
+    "evidence": "HAuCl4 (2 mM, 40 mL) was added slowly to the mixture with continuous stirring for 30 min."
+   },
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "at room temperature."
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "with continuous stirring for 30 min."
+   },
+   "pH": null,
+   "glassware_aqua_regia": {
+    "value": true,
+    "evidence": "All glass containers and stirring bars were cleared with aqua regia and deionized water before use."
+   },
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC7415820",
+ "tier": "second",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

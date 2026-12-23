@@ -1,0 +1,50 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "TSC solution (0.85 mL, 1.0 wt %) was added to the boiling solution."
+   },
+   "addition_speed": null,
+   "heating_method": null,
+   "reflux": {
+    "value": true,
+    "evidence": "brought to boiling temperature in a two-neck round-bottom flask fitted with a reflux condenser"
+   },
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "gold_into_reductant",
+    "evidence": "25 mL of 2 mM HAuCl4·3H2O was added dropwise at room temperature under continuous magnetic stirring"
+   },
+   "addition_speed": {
+    "value": "dropwise",
+    "evidence": "25 mL of 2 mM HAuCl4·3H2O was added dropwise at room temperature under continuous magnetic stirring"
+   },
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "at room temperature under continuous magnetic stirring"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC6474148",
+ "tier": "second",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

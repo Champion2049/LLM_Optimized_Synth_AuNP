@@ -1,0 +1,82 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "Then, 2 mL of 5 wt% aqueous solution of sodium citrate was added to the system."
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "Then, 2 mL of 5 wt% aqueous solution of sodium citrate was added to the system."
+   },
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "an aqueous solution of HAuCl4·3H2O was brought to a rolling boil under vigorous stirring."
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "seeds_into_growth_solution",
+    "evidence": "In the final step, 2 mL of seed solution were added to the growth solution"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "the mixture was rapidly stirred for 10 seconds"
+   },
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "allowed to age overnight (16–20 h) at 27 °C"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "rapid",
+    "evidence": "the mixture was rapidly stirred for 10 seconds"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 2,
+    "evidence": "In the final step, 2 mL of seed solution were added to the growth solution"
+   },
+   "seed_solution_volume_mL": {
+    "value": 10,
+    "evidence": "A seed solution was prepared by the addition of 0.25 mL of HAuCl4·3H2O (0.010 M) to 9.75 mL of CTAB (0.10 M)"
+   },
+   "growth_repeats": null
+  },
+  {
+   "id": "S3",
+   "addition_order": {
+    "value": "gold_into_reductant",
+    "evidence": "0.60 mL of ice-cold NaBH4 solution (0.010 M) was added to the mixture with rapid stirring"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "0.60 mL of ice-cold NaBH4 solution (0.010 M) was added to the mixture with rapid stirring"
+   },
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC9890968",
+ "tier": "second",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

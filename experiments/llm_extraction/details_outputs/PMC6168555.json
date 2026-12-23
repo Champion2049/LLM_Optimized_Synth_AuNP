@@ -1,0 +1,65 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "12.5 ml of 40 mM trisodium citrate dehydrate prepared with DI water was rapidly added to the flask with continuous vigorous stirring for 10 min"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "12.5 ml of 40 mM trisodium citrate dehydrate prepared with DI water was rapidly added to the flask"
+   },
+   "heating_method": {
+    "value": "oil_bath",
+    "evidence": "boiled in a 250 ml round-bottom flask in an oil bath at reflux"
+   },
+   "reflux": {
+    "value": true,
+    "evidence": "boiled in a 250 ml round-bottom flask in an oil bath at reflux"
+   },
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "with continuous vigorous stirring for 10 min"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "30 ml of seed particle solution and 3 ml of 0.2 M HAHC were subsequently added to 270 ml of DI water with vigorous stirring at RT. Then, 2.5 ml of 25.4 mM HAuCl4∙3H2O solution was added dropwise to the mixture for 1 min"
+   },
+   "addition_speed": {
+    "value": "dropwise",
+    "evidence": "2.5 ml of 25.4 mM HAuCl4∙3H2O solution was added dropwise to the mixture for 1 min"
+   },
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "with vigorous stirring at RT"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "with vigorous stirring at RT"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 30,
+    "evidence": "30 ml of seed particle solution and 3 ml of 0.2 M HAHC were subsequently added to 270 ml of DI water"
+   },
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC6168555",
+ "tier": "main",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

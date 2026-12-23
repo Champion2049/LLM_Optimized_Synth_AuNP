@@ -1,0 +1,53 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "Trisodium citrate (38.8 mM, 10 mL) was added to a boiling HAuCl4 solution (1 mM, 100 mL)."
+   },
+   "addition_speed": null,
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "1 ml of different concentrations of Dox (10, 20, 30, 40 μM) were mixed drop-wise with 1 ml of 0.125 mM of AuNPs with continues stirring and sonicate for 10 min until deep red becomes blue."
+   },
+   "addition_speed": {
+    "value": "dropwise",
+    "evidence": "1 ml of different concentrations of Dox (10, 20, 30, 40 μM) were mixed drop-wise with 1 ml of 0.125 mM of AuNPs"
+   },
+   "heating_method": {
+    "value": "ultrasound",
+    "evidence": "sonicate for 10 min until deep red becomes blue"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 1,
+    "evidence": "1 ml of different concentrations of Dox (10, 20, 30, 40 μM) were mixed drop-wise with 1 ml of 0.125 mM of AuNPs"
+   },
+   "seed_solution_volume_mL": {
+    "value": 1,
+    "evidence": "1 ml of different concentrations of Dox (10, 20, 30, 40 μM) were mixed drop-wise with 1 ml of 0.125 mM of AuNPs"
+   },
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC9454161",
+ "tier": "second",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

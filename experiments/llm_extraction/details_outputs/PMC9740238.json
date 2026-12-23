@@ -1,0 +1,109 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "50 mL of a warm (~60 °C) solution of sodium citrate, 40 mM was rapidly added to the gold solution"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "50 mL of a warm (~60 °C) solution of sodium citrate, 40 mM was rapidly added to the gold solution"
+   },
+   "heating_method": {
+    "value": "hotplate",
+    "evidence": "500 mL of a chloroauric acid (HAuCl4) solution 0.24 mM was brought to a vigorous boil"
+   },
+   "reflux": null,
+   "stirring_rpm": {
+    "value": 450,
+    "evidence": "stirring at 450 rpm"
+   },
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "stirring at 450 rpm"
+   },
+   "pH": null,
+   "glassware_aqua_regia": {
+    "value": true,
+    "evidence": "All the glassware material used in the synthesis was cleaned with aqua regia for 30 min"
+   },
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "138 µL of citrate buffer, 10 mM, pH 3, and 10 µL of DNA2, 100 µM prepared with MQ water. The solution was sonicated for 3 min followed by the addition of 13 µL of 347 nM AuNPs"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "the addition of 13 µL of 347 nM AuNPs"
+   },
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "incubated in a thermomixer in a horizontal position at 22 °C for 2 h"
+   },
+   "reflux": null,
+   "stirring_rpm": {
+    "value": 450,
+    "evidence": "incubated in a thermomixer in a horizontal position at 450 rpm"
+   },
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "incubated in a thermomixer in a horizontal position at 450 rpm"
+   },
+   "pH": {
+    "value": 3,
+    "evidence": "citrate buffer, 10 mM, pH 3"
+   },
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 0.013,
+    "evidence": "13 µL of 347 nM AuNPs"
+   },
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S3",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "5 μL of concentrated AuNPs (217 nM) was mixed with 10 μL of PB (10 mM, pH 7), 1 μL of SDS (10%), 44 μL of DNA1 (100 μM), and 40 μL of MQ"
+   },
+   "addition_speed": {
+    "value": "controlled_rate",
+    "evidence": "added in 1 µL increments until reached a final concentration of 0.18 M NaCl"
+   },
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "incubated for 20 min at room temperature (22 °C)"
+   },
+   "reflux": null,
+   "stirring_rpm": {
+    "value": 350,
+    "evidence": "incubated for 20 min in a mixer at 22 °C and 350 rpm"
+   },
+   "stirring": {
+    "value": "moderate",
+    "evidence": "incubated for 20 min in a mixer at 22 °C and 350 rpm"
+   },
+   "pH": {
+    "value": 7,
+    "evidence": "PB (10 mM, pH 7)"
+   },
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 0.005,
+    "evidence": "5 μL of concentrated AuNPs (217 nM)"
+   },
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC9740238",
+ "tier": "second",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

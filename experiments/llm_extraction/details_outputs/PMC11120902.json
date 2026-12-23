@@ -1,0 +1,62 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "a 2% sodium citrate solution (5 mL) was slowly added dropwise into the flask"
+   },
+   "addition_speed": {
+    "value": "dropwise",
+    "evidence": "a 2% sodium citrate solution (5 mL) was slowly added dropwise into the flask"
+   },
+   "heating_method": {
+    "value": "other",
+    "evidence": "0.02% HAuCl4 solution (50 mL) was refluxed"
+   },
+   "reflux": {
+    "value": true,
+    "evidence": "0.02% HAuCl4 solution (50 mL) was refluxed"
+   },
+   "stirring_rpm": {
+    "value": 200,
+    "evidence": "while the solution was stirred with a magnetic bar at 200 rpm"
+   },
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "VD3-GNPs were fabricated (1:1 volume ratio of GNPs (diluted 100 times) and VD3-PEG solution (50 µg/mL))"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "while the mixture was vigorously stirred at room temperature for 24 h"
+   },
+   "reflux": {
+    "value": false,
+    "evidence": "while the mixture was vigorously stirred at room temperature for 24 h"
+   },
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "while the mixture was vigorously stirred at room temperature for 24 h"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC11120902",
+ "tier": "main",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

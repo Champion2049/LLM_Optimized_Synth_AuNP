@@ -1,0 +1,53 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "5 mL of 38.8 mM trisodium citrate was added into 50 mL of 1 mM HAuCl4 boiling solution"
+   },
+   "addition_speed": null,
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "mixing 1 mL of the as-prepared AuNPs suspension with 1 mL of the PBS solution containing 50 µM TCEP and 5 µM Fc-P"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "modification of AuNPs through the ligand-exchange reaction was performed at room temperature"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": {
+    "value": 7.2,
+    "evidence": "PBS solution (pH 7.2)"
+   },
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 1,
+    "evidence": "1 mL of the as-prepared AuNPs suspension"
+   },
+   "seed_solution_volume_mL": {
+    "value": 1,
+    "evidence": "1 mL of the as-prepared AuNPs suspension"
+   },
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC5456178",
+ "tier": "second",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

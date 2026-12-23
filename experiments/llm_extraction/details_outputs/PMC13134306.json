@@ -1,0 +1,65 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "5 mL of 1% sodium citrate solution (Sigma-Aldrich, S5770) was rapidly added."
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "5 mL of 1% sodium citrate solution (Sigma-Aldrich, S5770) was rapidly added."
+   },
+   "heating_method": {
+    "value": "reflux",
+    "evidence": "100 mL of 0.23 mM HAuCl4·3H2O (Sigma-Aldrich, 520918) was heated to boiling under reflux with constant stirring."
+   },
+   "reflux": {
+    "value": true,
+    "evidence": "100 mL of 0.23 mM HAuCl4·3H2O (Sigma-Aldrich, 520918) was heated to boiling under reflux with constant stirring."
+   },
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "constant stirring"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "20 µL of 0.1 mM LL37 solution (dissolved in water; MCE, HY-P1222; amino acid sequence: LLGDFFRKSKEKIGKEFKRIVQRIKDFLRNLVPRTES) was added to 100 mL of freshly prepared AuNPs. After stirring for 1 min, 1.5 mL of the 0.2 mg/mL PUE solution was added."
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "stirred for 3 h at ambient temperature"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "moderate",
+    "evidence": "stirred for 1 min; stirred for 3 h at ambient temperature"
+   },
+   "pH": {
+    "value": 7.4,
+    "evidence": "PUE (MCE, HY-N0145) was dissolved in DMSO (1.5 mL, 0.2 mg/mL, pH 7.4)"
+   },
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 0.02,
+    "evidence": "20 µL of 0.1 mM LL37 solution (dissolved in water; MCE, HY-P1222; amino acid sequence: LLGDFFRKSKEKIGKEFKRIVQRIKDFLRNLVPRTES) was added to 100 mL of freshly prepared AuNPs."
+   },
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC13134306",
+ "tier": "second",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

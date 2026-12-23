@@ -1,0 +1,59 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "2 mL of the 1% sodium citrate solution was added at once to the boiling mixture"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "2 mL of the 1% sodium citrate solution was added at once to the boiling mixture"
+   },
+   "heating_method": null,
+   "reflux": {
+    "value": true,
+    "evidence": "vigorous stirring was continued during reflux for 10 min"
+   },
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "vigorous stirring was continued during reflux for 10 min"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "The 11-mercaptoundecanoic acid-modified AuNPs (3 mL) were mixed with 50 μL of anchor peptide and 50 μL of EDC-NHS mixture"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "allowed to react at 4°C for 24 h"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "none",
+    "evidence": "allowed to react at 4°C for 24 h"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 3.0,
+    "evidence": "The 11-mercaptoundecanoic acid-modified AuNPs (3 mL) were mixed with 50 μL of anchor peptide"
+   },
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC10212970",
+ "tier": "second",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

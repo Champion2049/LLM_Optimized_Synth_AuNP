@@ -1,0 +1,65 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "gold_into_reductant",
+    "evidence": "0.060 g of sodium citrate dihydrate was added to 400 mL of purified water in a 500 mL three-necked flask, and the solution was heated to a slight boil under strong magnetic stirring, followed by the addition of 120 uL of HAuCl4 (250 g/L)"
+   },
+   "addition_speed": null,
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "under strong magnetic stirring"
+   },
+   "pH": null,
+   "glassware_aqua_regia": {
+    "value": true,
+    "evidence": "The glassware was washed with aqua regia (HCl:HNO3 = 3:1 (v/v))"
+   },
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "7.5 mL of aqueous silver nitrate solution (10 mM) was added dropwise to the above solution under strong magnetic stirring"
+   },
+   "addition_speed": {
+    "value": "dropwise",
+    "evidence": "added dropwise to the above solution under strong magnetic stirring at a rate of one drop per 15 s"
+   },
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "All experiments were carried out at 25 °C"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "under strong magnetic stirring"
+   },
+   "pH": null,
+   "glassware_aqua_regia": {
+    "value": true,
+    "evidence": "The glassware was washed with aqua regia (HCl:HNO3 = 3:1 (v/v))"
+   },
+   "seed_volume_added_mL": {
+    "value": 150,
+    "evidence": "150 mL of the above AuNPs"
+   },
+   "seed_solution_volume_mL": {
+    "value": 150,
+    "evidence": "150 mL of the above AuNPs"
+   },
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC9505376",
+ "tier": "second",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

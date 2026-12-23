@@ -1,0 +1,128 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "HAuCl4·3H2O aqueous solution (0.6 mL, 50 mg mL−1) was added to boiling water (150 mL) under stirring at 800 rpm, followed by sodium citrate aqueous solution (9 mL, 1 wt%)"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "reflux",
+    "evidence": "The mixture was refluxed for 40 min"
+   },
+   "reflux": {
+    "value": true,
+    "evidence": "The mixture was refluxed for 40 min"
+   },
+   "stirring_rpm": {
+    "value": 800,
+    "evidence": "under stirring at 800 rpm"
+   },
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "under stirring at 800 rpm"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "A precursor solution, prepared from HAuCl4·3H2O aqueous solution (0.4 mL, 50 mg mL−1) and deionized water (12.1 mL), and a reductant solution, prepared from sodium citrate aqueous solution (1.25 mL, 1 wt%), ascorbic acid aqueous solution (2.5 mL, 1 wt%) and deionized water (8.75 mL), were simultaneously injected into the seed solution under vigorous stirring at room temperature using a two-channel syringe pump, with 10 mL of each solution added at 10 mL h−1"
+   },
+   "addition_speed": {
+    "value": "controlled_rate",
+    "evidence": "10 mL of each solution added at 10 mL h−1"
+   },
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "under vigorous stirring at room temperature"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "under vigorous stirring at room temperature"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 10,
+    "evidence": "10 mL of each solution added at 10 mL h−1"
+   },
+   "seed_solution_volume_mL": {
+    "value": 120,
+    "evidence": "a seed solution of 14 nm AuNPs/deionized water (60/60 mL)"
+   },
+   "growth_repeats": null
+  },
+  {
+   "id": "S3",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "using the 14 nm AuNPs as seeds"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "using 14 nm AuNPs/deionized water ratios of 40/80 mL"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S4",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "using the 14 nm AuNPs as seeds"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "using 14 nm AuNPs/deionized water ratios of 20/100 mL"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S5",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "using the 25 nm AuNP solution as seeds"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "using the 25 nm AuNP solution as seeds"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC13507082",
+ "tier": "main",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

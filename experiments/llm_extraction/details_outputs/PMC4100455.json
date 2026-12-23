@@ -1,0 +1,79 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "Sodium citrate solution (5 mL of 38.8 mM) was added to a boiling water solution of HAuCl4·3H2O (45 mL of 1.1 mM) under intense stirring."
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "Sodium citrate solution (5 mL of 38.8 mM) was added to a boiling water solution of HAuCl4·3H2O (45 mL of 1.1 mM) under intense stirring."
+   },
+   "heating_method": {
+    "value": "water_bath",
+    "evidence": "a boiling water solution of HAuCl4·3H2O"
+   },
+   "reflux": null,
+   "stirring_rpm": {
+    "value": 700,
+    "evidence": "under intense stirring"
+   },
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "under intense stirring"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "Ice-cold 0.010 M NaBH4 (0.60 mL) was added under stirring to the above solution."
+   },
+   "addition_speed": null,
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "moderate",
+    "evidence": "stirring for 1 min"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 12,
+    "evidence": "the seed solution (12 mL) and the growth solution (10 mL) at 40°C"
+   },
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S3",
+   "addition_order": {
+    "value": "seeds_into_growth_solution",
+    "evidence": "the seed solution (12 mL) and the growth solution (10 mL) at 40°C"
+   },
+   "addition_speed": null,
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 12,
+    "evidence": "the seed solution (12 mL) and the growth solution (10 mL) at 40°C"
+   },
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC4100455",
+ "tier": "main",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

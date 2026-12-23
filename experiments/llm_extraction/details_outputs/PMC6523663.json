@@ -1,0 +1,73 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "premixed_then_heated",
+    "evidence": "An aqueous solution (100 mL) containing HAuCl4 (12.5 μmol) and glycine (1.25 mmol) was heated at 100 °C for 10 min in a microwave reactor (700 W)."
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "microwave",
+    "evidence": "An aqueous solution (100 mL) containing HAuCl4 (12.5 μmol) and glycine (1.25 mmol) was heated at 100 °C for 10 min in a microwave reactor (700 W)."
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "A freshly prepared aqueous NaBH4 solution (10 mL, 0.5 M) was rapidly added into an aqueous HAuCl4 (0.5 mmol, 190 mL) solution under vigorous stirring."
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "A freshly prepared aqueous NaBH4 solution (10 mL, 0.5 M) was rapidly added into an aqueous HAuCl4 (0.5 mmol, 190 mL) solution under vigorous stirring."
+   },
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "The resulting solution was stirred at room temperature (ca. 22 °C) for 2.5 h."
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "A freshly prepared aqueous NaBH4 solution (10 mL, 0.5 M) was rapidly added into an aqueous HAuCl4 (0.5 mmol, 190 mL) solution under vigorous stirring."
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S3",
+   "addition_order": {
+    "value": "premixed_then_heated",
+    "evidence": "An aqueous solution containing HAuCl4 (0.02 M) and dicyanodiamine (0.006 M) was heated at 60 °C for 30 min to synthesize gold-dicyanodiamine composites (GDCs)."
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "other",
+    "evidence": "An aqueous solution containing HAuCl4 (0.02 M) and dicyanodiamine (0.006 M) was heated at 60 °C for 30 min to synthesize gold-dicyanodiamine composites (GDCs)."
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC6523663",
+ "tier": "main",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

@@ -1,0 +1,97 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "a seed suspension (~14 nm nanospheres) was obtained in water (150 mL total volume) by reduction of HAuCl4 (final concentration of 0.17 mM), at boiling temperature and under vigorous stirring, with 2.2 mM sodium citrate"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "water_bath",
+    "evidence": "at boiling temperature and under vigorous stirring"
+   },
+   "reflux": null,
+   "stirring_rpm": {
+    "value": 900,
+    "evidence": "under vigorous stirring (900 rpm)"
+   },
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "under vigorous stirring (900 rpm)"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "gold_into_reductant",
+    "evidence": "the obtained seeds underwent successive growth steps by addition of 1 mL of 25 mM HAuCl4 until reaching the desired size (~40 nm)"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "water_bath",
+    "evidence": "the temperature was decreased to 90 °C"
+   },
+   "reflux": null,
+   "stirring_rpm": {
+    "value": 900,
+    "evidence": "under vigorous stirring (900 rpm)"
+   },
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "under vigorous stirring (900 rpm)"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 1,
+    "evidence": "addition of 1 mL of 25 mM HAuCl4"
+   },
+   "seed_solution_volume_mL": {
+    "value": 150,
+    "evidence": "a seed suspension (~14 nm nanospheres) was obtained in water (150 mL total volume)"
+   },
+   "growth_repeats": {
+    "value": 1,
+    "evidence": "addition of 1 mL of 25 mM HAuCl4 until reaching the desired size (~40 nm)"
+   }
+  },
+  {
+   "id": "S3",
+   "addition_order": {
+    "value": "other",
+    "evidence": "adding 450 µL of 50 mM HAuCl4, followed by simultaneously addition of 450 µL of 0.1 M ascorbic acid and 900 µL of 2 mM silver nitrate, under vigorous stirring (900 rpm), to 90 mL of aqueous seeds suspension"
+   },
+   "addition_speed": {
+    "value": "other",
+    "evidence": "simultaneously addition of 450 µL of 0.1 M ascorbic acid and 900 µL of 2 mM silver nitrate"
+   },
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": {
+    "value": 900,
+    "evidence": "under vigorous stirring (900 rpm)"
+   },
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "under vigorous stirring (900 rpm)"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 90,
+    "evidence": "to 90 mL of aqueous seeds suspension"
+   },
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC6915599",
+ "tier": "main",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

@@ -1,0 +1,53 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "Once boiling, 1.25 mL of 1% w/v sodium citrate was added, and the solution was allowed to boil until the color changed to a deep red (∼10 min). An additional 0.25 mL of 1% w/v sodium citrate was then added"
+   },
+   "addition_speed": null,
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": {
+    "value": true,
+    "evidence": "glassware cleaned with aqua regia"
+   },
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "seeds_into_growth_solution",
+    "evidence": "1.3 mL of as-synthesized seeds, 0.55 mL of 1% w/v sodium citrate, and 2.5 mL of 0.03 M hydroquinone to a 1 L flask"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "stirring at room temperature for 1 h"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": {
+    "value": true,
+    "evidence": "glassware cleaned with aqua regia"
+   },
+   "seed_volume_added_mL": {
+    "value": 1.3,
+    "evidence": "1.3 mL of as-synthesized seeds"
+   },
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC11192187",
+ "tier": "main",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

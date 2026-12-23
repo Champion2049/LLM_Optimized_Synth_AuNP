@@ -1,0 +1,56 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "0.01 M HAucl4 and 0.01 M cold NaBH4 in 0.1 M CTAB was standing reacted for 2 h at room temperature"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "standing reacted for 2 h at room temperature"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "seeds_into_growth_solution",
+    "evidence": "20 μL of the seed solution was introduced into the 24 mL of the growth solution"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "20 μL of the seed solution was introduced into the 24 mL of the growth solution"
+   },
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "standing reacted"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 0.02,
+    "evidence": "20 μL of the seed solution was introduced into the 24 mL of the growth solution"
+   },
+   "seed_solution_volume_mL": {
+    "value": 24,
+    "evidence": "20 μL of the seed solution was introduced into the 24 mL of the growth solution"
+   },
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC8878397",
+ "tier": "main",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

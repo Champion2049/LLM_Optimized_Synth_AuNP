@@ -1,0 +1,85 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "500 µL of Cys (213 mM) aqueous solution was added quickly to pre-cooled HAuCl4 (50 mL, 1.42 mM)"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "500 µL of Cys (213 mM) aqueous solution was added quickly to pre-cooled HAuCl4 (50 mL, 1.42 mM)"
+   },
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "with thoroughly stirring for 30 min"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "premixed_then_heated",
+    "evidence": "the pre-cooled HAuCl4 (0.5 mM) and trisodium citrate (0.5 mM) with the same volume (10 mL) were mixed and rapidly stirred for 10 min"
+   },
+   "addition_speed": {
+    "value": "dropwise",
+    "evidence": "slow dropwise addition of 0.1 M NaBH4 (0.6 mL, ice cold) with continuously stirring for 2 h"
+   },
+   "heating_method": {
+    "value": "water_bath",
+    "evidence": "the mixture was heated to 50 °C"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "with continuously stirring for 2 h"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S3",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "0.1 mL of ascorbic acid (0.1 M) was combined in growth solution (18 mL) with sufficient stirring, followed by addition of 2 mL Au seeds"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "0.1 mL of ascorbic acid (0.1 M) was combined in growth solution (18 mL) with sufficient stirring"
+   },
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "with sufficient stirring"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 2,
+    "evidence": "addition of 2 mL Au seeds"
+   },
+   "seed_solution_volume_mL": {
+    "value": 20,
+    "evidence": "this solution was used as seeds solution for further use"
+   },
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC6831733",
+ "tier": "main",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

@@ -1,0 +1,85 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "16 nm GNS were produced by adding 0.5 mL 3% (W/V) sodium citrate into boiled 50 mL 0.25 mM HAuCl4 under vigorous stirring."
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "adding 0.5 mL 3% (W/V) sodium citrate into boiled 50 mL 0.25 mM HAuCl4"
+   },
+   "heating_method": {
+    "value": "hotplate",
+    "evidence": "boiled 50 mL 0.25 mM HAuCl4"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "under vigorous stirring"
+   },
+   "pH": null,
+   "glassware_aqua_regia": {
+    "value": true,
+    "evidence": "All glassware and stir bars were cleaned by Aqua Regia prior to synthesis."
+   },
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "gold_into_reductant",
+    "evidence": "30 nm GNS were synthesized by adding 0.875 mL 25 mM HAuCl4, 15 mM sodium citrate, 12.5 mL as-made 16 nm GNS and 25 mM hydroquinone successively into vigorously stirred MilliQ water"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "adding 0.875 mL 25 mM HAuCl4, 15 mM sodium citrate, 12.5 mL as-made 16 nm GNS and 25 mM hydroquinone successively"
+   },
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "with continued stirring for 30 min at room temperature"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "into vigorously stirred MilliQ water"
+   },
+   "pH": null,
+   "glassware_aqua_regia": {
+    "value": true,
+    "evidence": "All glassware and stir bars were cleaned by Aqua Regia prior to synthesis."
+   },
+   "seed_volume_added_mL": {
+    "value": 12.5,
+    "evidence": "12.5 mL as-made 16 nm GNS"
+   },
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S3",
+   "addition_order": null,
+   "addition_speed": null,
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": {
+    "value": true,
+    "evidence": "All glassware and stir bars were cleaned by Aqua Regia prior to synthesis."
+   },
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC7806971",
+ "tier": "second",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

@@ -1,0 +1,103 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "adding 50 µL of 50 mm HAuCl4 solution and then 200 µL of 20 mm NaBH4 solution to 5 mL of 0.1 m CTAC solution under vigorous stirring for 5 min"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "adding 50 µL of 50 mm HAuCl4 solution and then 200 µL of 20 mm NaBH4 solution to 5 mL of 0.1 m CTAC solution under vigorous stirring for 5 min"
+   },
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "the mixture was left at room temperature for 10 min to obtain 10 nm AuNPs"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "under vigorous stirring for 5 min"
+   },
+   "pH": null,
+   "glassware_aqua_regia": {
+    "value": true,
+    "evidence": "The other glasswares were washed with aqua regia (3:1 HCl:HNO3) and Milli-Q water, and dried before use."
+   },
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "seeds_into_growth_solution",
+    "evidence": "900 µL of the diluted seed A solution was added to 10 mL of 25 mm CTAC solution, followed by 40 µL of 10 mg/mL AA solution and 50 µL of 50 mm HAuCl4 solution"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "900 µL of the diluted seed A solution was added to 10 mL of 25 mm CTAC solution, followed by 40 µL of 10 mg/mL AA solution and 50 µL of 50 mm HAuCl4 solution"
+   },
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "the mixture was left at room temperature for 10 min to obtain 10 nm AuNPs"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "none",
+    "evidence": "the mixture was left at room temperature for 10 min"
+   },
+   "pH": null,
+   "glassware_aqua_regia": {
+    "value": true,
+    "evidence": "The other glasswares were washed with aqua regia (3:1 HCl:HNO3) and Milli-Q water, and dried before use."
+   },
+   "seed_volume_added_mL": {
+    "value": 0.9,
+    "evidence": "900 µL of the diluted seed A solution was added to 10 mL of 25 mm CTAC solution"
+   },
+   "seed_solution_volume_mL": {
+    "value": 50,
+    "evidence": "the resulting mixture was then diluted to 50 mL with 0.1 m CTAC solution"
+   },
+   "growth_repeats": null
+  },
+  {
+   "id": "S3",
+   "addition_order": {
+    "value": "seeds_into_growth_solution",
+    "evidence": "3.5 mL of seed B was added to 100 mL of 25 mm CTAC solution, followed by the addition of 250 µL of 0.1 m AA solution and 250 µL of 50 mm HAuCl4 solution"
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "3.5 mL of seed B was added to 100 mL of 25 mm CTAC solution, followed by the addition of 250 µL of 0.1 m AA solution and 250 µL of 50 mm HAuCl4 solution"
+   },
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "the mixture was left for nanoparticles growth at room temperature for 1 h"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "none",
+    "evidence": "the mixture was left for nanoparticles growth at room temperature for 1 h"
+   },
+   "pH": null,
+   "glassware_aqua_regia": {
+    "value": true,
+    "evidence": "The other glasswares were washed with aqua regia (3:1 HCl:HNO3) and Milli-Q water, and dried before use."
+   },
+   "seed_volume_added_mL": {
+    "value": 3.5,
+    "evidence": "3.5 mL of seed B was added to 100 mL of 25 mm CTAC solution"
+   },
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC12994304",
+ "tier": "main",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

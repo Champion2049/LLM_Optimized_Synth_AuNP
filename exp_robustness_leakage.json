@@ -1,0 +1,168 @@
+{
+ "development_papers": 76,
+ "recipes_removed": 88,
+ "papers_removed": 62,
+ "main_tier_papers_among_them": 0,
+ "all second-tier papers": {
+  "n_recipes": 1318,
+  "pooled": {
+   "route_median_r2": 0.223,
+   "best_model": "Random forest",
+   "best_r2": 0.285,
+   "best_r2_sd": 0.009,
+   "gain": 0.062,
+   "best_within_route_r2": 0.039,
+   "route_median_within_route_r2": -0.044,
+   "all": {
+    "global median": {
+     "n": 1318,
+     "mae_nm": 14.214,
+     "median_ae_nm": 7.62,
+     "median_abs_pct_error": 46.38,
+     "within_25pct": 0.336,
+     "within_factor_1.5": 0.447,
+     "r2_log": -0.003,
+     "r2_log_within_route": -0.348,
+     "spearman": -0.067,
+     "r2_log_sd": 0.001
+    },
+    "route median": {
+     "n": 1318,
+     "mae_nm": 13.02,
+     "median_ae_nm": 5.486,
+     "median_abs_pct_error": 38.4,
+     "within_25pct": 0.345,
+     "within_factor_1.5": 0.506,
+     "r2_log": 0.223,
+     "r2_log_within_route": -0.044,
+     "spearman": 0.342,
+     "r2_log_sd": 0.002
+    },
+    "Ridge": {
+     "n": 1318,
+     "mae_nm": 12.788,
+     "median_ae_nm": 5.812,
+     "median_abs_pct_error": 41.56,
+     "within_25pct": 0.309,
+     "within_factor_1.5": 0.501,
+     "r2_log": 0.266,
+     "r2_log_within_route": 0.013,
+     "spearman": 0.384,
+     "r2_log_sd": 0.005
+    },
+    "Random forest": {
+     "n": 1318,
+     "mae_nm": 12.672,
+     "median_ae_nm": 5.924,
+     "median_abs_pct_error": 40.86,
+     "within_25pct": 0.318,
+     "within_factor_1.5": 0.486,
+     "r2_log": 0.285,
+     "r2_log_within_route": 0.039,
+     "spearman": 0.437,
+     "r2_log_sd": 0.009
+    },
+    "XGBoost": {
+     "n": 1318,
+     "mae_nm": 12.644,
+     "median_ae_nm": 5.868,
+     "median_abs_pct_error": 41.22,
+     "within_25pct": 0.325,
+     "within_factor_1.5": 0.494,
+     "r2_log": 0.282,
+     "r2_log_within_route": 0.035,
+     "spearman": 0.415,
+     "r2_log_sd": 0.008
+    }
+   }
+  },
+  "main_to_second": {
+   "global median": -0.008,
+   "route median": 0.108,
+   "Ridge": 0.098,
+   "Random forest": 0.111,
+   "XGBoost": 0.081
+  }
+ },
+ "without development papers": {
+  "n_recipes": 1230,
+  "pooled": {
+   "route_median_r2": 0.224,
+   "best_model": "XGBoost",
+   "best_r2": 0.281,
+   "best_r2_sd": 0.007,
+   "gain": 0.057,
+   "best_within_route_r2": 0.031,
+   "route_median_within_route_r2": -0.045,
+   "all": {
+    "global median": {
+     "n": 1230,
+     "mae_nm": 13.768,
+     "median_ae_nm": 7.442,
+     "median_abs_pct_error": 46.58,
+     "within_25pct": 0.343,
+     "within_factor_1.5": 0.441,
+     "r2_log": -0.002,
+     "r2_log_within_route": -0.35,
+     "spearman": -0.041,
+     "r2_log_sd": 0.001
+    },
+    "route median": {
+     "n": 1230,
+     "mae_nm": 12.64,
+     "median_ae_nm": 5.13,
+     "median_abs_pct_error": 38.16,
+     "within_25pct": 0.349,
+     "within_factor_1.5": 0.51,
+     "r2_log": 0.224,
+     "r2_log_within_route": -0.045,
+     "spearman": 0.354,
+     "r2_log_sd": 0.004
+    },
+    "Ridge": {
+     "n": 1230,
+     "mae_nm": 12.282,
+     "median_ae_nm": 5.574,
+     "median_abs_pct_error": 40.88,
+     "within_25pct": 0.322,
+     "within_factor_1.5": 0.508,
+     "r2_log": 0.278,
+     "r2_log_within_route": 0.027,
+     "spearman": 0.403,
+     "r2_log_sd": 0.014
+    },
+    "Random forest": {
+     "n": 1230,
+     "mae_nm": 12.386,
+     "median_ae_nm": 5.906,
+     "median_abs_pct_error": 41.82,
+     "within_25pct": 0.318,
+     "within_factor_1.5": 0.482,
+     "r2_log": 0.271,
+     "r2_log_within_route": 0.018,
+     "spearman": 0.424,
+     "r2_log_sd": 0.008
+    },
+    "XGBoost": {
+     "n": 1230,
+     "mae_nm": 12.318,
+     "median_ae_nm": 5.858,
+     "median_abs_pct_error": 41.32,
+     "within_25pct": 0.328,
+     "within_factor_1.5": 0.488,
+     "r2_log": 0.281,
+     "r2_log_within_route": 0.031,
+     "spearman": 0.416,
+     "r2_log_sd": 0.007
+    }
+   }
+  },
+  "main_to_second": {
+   "global median": -0.002,
+   "route median": 0.101,
+   "Ridge": 0.116,
+   "Random forest": 0.127,
+   "XGBoost": 0.109
+  }
+ }
+}

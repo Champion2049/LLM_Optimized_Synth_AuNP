@@ -11,7 +11,7 @@ Outputs (experiments/llm_extraction/):
   syntheses_verified.csv          one row per extracted synthesis, verified fields only
   drug_loading_verified.csv       one row per verified drug-loading value
   verification_summary.json       pass/fail counts per field type
-  validation_sample.csv           random sample for checking by hand against the papers
+  validation_sample.csv           random sample for people to check against the papers
 
 The dataset has two tiers, recorded in the "tier" column:
   main    outputs/ and synth_outputs/: Claude Sonnet subagents, except 15 synth_outputs papers extracted by
@@ -23,7 +23,7 @@ The dataset has two tiers, recorded in the "tier" column:
           bare gold particles (and not belonging to a nanorod) and temperatures and times judged to belong to
           the gold reaction step are kept. Its drug-loading values are not used.
           The two tiers share no papers.
-manual_corrections.csv lists values removed after checking by hand.
+manual_corrections.csv lists values removed after a model-assisted review of unusual sizes.
 
 Usage: python experiments/llm_extraction/verify_extractions.py
 """
@@ -108,6 +108,9 @@ def route_rule(names, seeded, shape, temp, llm_route):
 
 
 stats = Counter()
+
+
+GOLD_NAME = re.compile(r"gold|\bAu|HAuCl|AuCl|auric|aurate|chloroaur", re.I)
 
 
 def norm(s):
@@ -312,6 +315,9 @@ def main():
                 "doi": doi, "key": key, "tier": tier, "id": s.get("id"), "source": s.get("source"), "route": s.get("route"),
                 "route_rule": route_rule(names, seeded, p.get("shape"), temp, s.get("route")),
                 "uses_seed_from": s.get("uses_seed_from"), "shape": p.get("shape"),
+                # Reagents are listed but none is a gold source: a polymer or silica particle, or a ligand
+                # exchange on finished particles. Not a gold synthesis, so left out of the modelling set.
+                "no_gold_source": bool(names) and not adds_gold and not any(GOLD_NAME.search(n) for n in names),
                 "temperature_c": temp, "time_min": field(s.get("time_min"), source, "time"),
                 "ph": field(s.get("pH"), source, "pH"),
                 "au_mmol": mm.get("gold"), "total_volume_ml": vol_total or None,

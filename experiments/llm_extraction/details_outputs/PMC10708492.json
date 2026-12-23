@@ -1,0 +1,53 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "HAuCl4 (97.0/98.8 mL of 0.01% solution) was heated to 100 °C and then, sodium citrate (3.0/1.2 mL of 1% solution) was added"
+   },
+   "addition_speed": null,
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "the solutions (OD520 = 1) were kept at 100 °C for 20/30 min under vigorous stirring"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "AuNPs (40 mL) were mixed with 10 mM Na2PtCl6 (8 mL) and deionized water (10.6 mL). The resultant solution was heated in a water bath to 80 °C. After that, 50 mM sodium ascorbate (8 mL) was added"
+   },
+   "addition_speed": {
+    "value": "controlled_rate",
+    "evidence": "50 mM sodium ascorbate (8 mL) was added with a flow rate of 450 μL/min using a peristaltic pump"
+   },
+   "heating_method": {
+    "value": "water_bath",
+    "evidence": "The resultant solution was heated in a water bath to 80 °C"
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 40,
+    "evidence": "AuNPs (40 mL)"
+   },
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC10708492",
+ "tier": "second",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

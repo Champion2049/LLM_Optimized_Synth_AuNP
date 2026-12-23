@@ -32,3 +32,6 @@ saved_models/aunp_dl_tuning/
 
 # second-pass check inputs: carry ~1,800 characters of each paper's text (regenerate with build_judge_candidates.py)
 experiments/llm_extraction/judge_candidates.jsonl
+
+# sheet for the check of extracted values by people: quotes the papers (regenerate with build_validation_sheet.py)
+experiments/llm_extraction/validation_sheet*.xlsx

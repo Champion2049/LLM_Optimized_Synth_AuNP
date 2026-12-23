@@ -1,0 +1,59 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "the boiling solution was supplemented with 2 mL of 1% Na3C6H5O7.2H2O."
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "the boiling solution was supplemented with 2 mL of 1% Na3C6H5O7.2H2O."
+   },
+   "heating_method": {
+    "value": "hotplate",
+    "evidence": "the mixture underwent agitation by means of a magnetic stirrer (MS200, China (Mainland)) set to a rotating speed of 300 rpm (rpm) placed on a hot plate."
+   },
+   "reflux": null,
+   "stirring_rpm": {
+    "value": 300,
+    "evidence": "set to a rotating speed of 300 rpm (rpm)"
+   },
+   "stirring": null,
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "gold_into_reductant",
+    "evidence": "4 mL of a 1 mM HAuCl4·3H2O solution was added drop by drop at room temperature while maintaining static conditions."
+   },
+   "addition_speed": {
+    "value": "dropwise",
+    "evidence": "4 mL of a 1 mM HAuCl4·3H2O solution was added drop by drop at room temperature while maintaining static conditions."
+   },
+   "heating_method": {
+    "value": "room_temperature",
+    "evidence": "added drop by drop at room temperature while maintaining static conditions."
+   },
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "none",
+    "evidence": "maintaining static conditions"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  }
+ ],
+ "key": "PMC12461353",
+ "tier": "main",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

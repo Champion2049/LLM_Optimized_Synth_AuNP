@@ -1,0 +1,65 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "After addition of 2.50 mL trisodium citrate (38.8 mM, 97 µmol, 3.88 eq.) the solution was stirred for 1 h and cooled to room temperature."
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "reflux",
+    "evidence": "In a three-neck ﬂask 25 mL chloroauric acid (1 mM, 25 mol, 1 eq.) was heated under reﬂux to 100oC."
+   },
+   "reflux": {
+    "value": true,
+    "evidence": "In a three-neck ﬂask 25 mL chloroauric acid (1 mM, 25 mol, 1 eq.) was heated under reﬂux to 100oC."
+   },
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "none",
+    "evidence": "the solution was stirred for 1 h"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "Sodium citrate (0.86 mM) was dissolved in 100 mL of milliQ water and the solution was heated up to 100oC without reﬂuxing system. At the boiling point a solution of HAuCl4 : 3 H2O (1 mL, 0.04 mM) was added"
+   },
+   "addition_speed": null,
+   "heating_method": {
+    "value": "hotplate",
+    "evidence": "Sodium citrate (0.86 mM) was dissolved in 100 mL of milliQ water and the solution was heated up to 100oC without reﬂuxing system."
+   },
+   "reflux": {
+    "value": false,
+    "evidence": "the solution was heated up to 100oC without reﬂuxing system"
+   },
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "none",
+    "evidence": "the mixture was left boiling for 5 min before cooling down to room temperature (RT)"
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": {
+    "value": 1.0,
+    "evidence": "1 mL citrate-stabilised 12 nm AuNP (30 nM, 30 pmol, 0.003 eq.) were added"
+   },
+   "seed_solution_volume_mL": {
+    "value": 1.0,
+    "evidence": "1 mL citrate-stabilised 12 nm AuNP (30 nM, 30 pmol, 0.003 eq.) were added"
+   },
+   "growth_repeats": null
+  }
+ ],
+ "key": "10.1016_j.photonics.2016.06.001",
+ "tier": "main",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}

@@ -1,0 +1,82 @@
+{
+ "syntheses": [
+  {
+   "id": "S1",
+   "addition_order": {
+    "value": "reductant_into_gold",
+    "evidence": "Then, 3 ml of a freshly prepared 0.056 M solution of NaBH4 in methanol was rapidly added under vigorous stirring."
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "Then, 3 ml of a freshly prepared 0.056 M solution of NaBH4 in methanol was rapidly added under vigorous stirring."
+   },
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "Then, 3 ml of a freshly prepared 0.056 M solution of NaBH4 in methanol was rapidly added under vigorous stirring."
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S2",
+   "addition_order": {
+    "value": "gold_into_reductant",
+    "evidence": "aqueous HAuCl4 (0.5 ml, 25 mM) was rapidly added to the solution under vigorous stirring."
+   },
+   "addition_speed": {
+    "value": "rapid",
+    "evidence": "aqueous HAuCl4 (0.5 ml, 25 mM) was rapidly added to the solution under vigorous stirring."
+   },
+   "heating_method": {
+    "value": "reflux",
+    "evidence": "an aqueous solution of trisodium citrate (2.2 mM, 75 ml) was refluxed for 15 minutes"
+   },
+   "reflux": {
+    "value": true,
+    "evidence": "an aqueous solution of trisodium citrate (2.2 mM, 75 ml) was refluxed for 15 minutes"
+   },
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "aqueous HAuCl4 (0.5 ml, 25 mM) was rapidly added to the solution under vigorous stirring."
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": null
+  },
+  {
+   "id": "S3",
+   "addition_order": {
+    "value": "growth_reagents_into_seeds",
+    "evidence": "1 ml of the dispersion was replaced by 0.5 ml of a trisodium citrate solution (60 mM) and 0.5 ml of an HAuCl4 solution (25 mM)."
+   },
+   "addition_speed": null,
+   "heating_method": null,
+   "reflux": null,
+   "stirring_rpm": null,
+   "stirring": {
+    "value": "vigorous",
+    "evidence": "the temperature was reduced to 90 °C, and 1 ml of the dispersion was replaced by 0.5 ml of a trisodium citrate solution (60 mM) and 0.5 ml of an HAuCl4 solution (25 mM). This process was repeated every 4 hours to a total of 4 times."
+   },
+   "pH": null,
+   "glassware_aqua_regia": null,
+   "seed_volume_added_mL": null,
+   "seed_solution_volume_mL": null,
+   "growth_repeats": {
+    "value": 4,
+    "evidence": "This process was repeated every 4 hours to a total of 4 times."
+   }
+  }
+ ],
+ "key": "10.1039_c6fd00037a",
+ "tier": "main",
+ "model": "Qwen/Qwen3-14B-AWQ"
+}
