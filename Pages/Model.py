@@ -23,17 +23,7 @@ import joblib  # noqa: E402
 import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
 import streamlit as st  # noqa: E402
-from dotenv import load_dotenv  # noqa: E402
 from tensorflow.keras.models import load_model  # noqa: E402
-
-# Optional dependency for the detailed-explanation layer only. The recommendations
-# themselves are fully deterministic, so a missing install must not break the page.
-try:
-    import google.generativeai as _text_backend
-    _TEXT_BACKEND_AVAILABLE = True
-except ImportError:
-    _text_backend = None
-    _TEXT_BACKEND_AVAILABLE = False
 
 # --- Deterministic recommender (the source of truth for advice) ---
 # recommender.py lives in the project root; ensure it is importable when this page is run
@@ -50,12 +40,6 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 theme.apply_base_style()
-
-# --- Load environment variables and (optionally) configure the explanation backend ---
-load_dotenv()
-EXPLAIN_API_KEY = os.environ.get("API_KEY")
-if EXPLAIN_API_KEY and _TEXT_BACKEND_AVAILABLE:
-    _text_backend.configure(api_key=EXPLAIN_API_KEY)
 
 # --- Configuration ---
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -127,33 +111,6 @@ def load_resources(model_dir):
     return res
 
 
-# ==============================================================================
-# --- Text-generation helper (used only by the optional detailed-explanation layer) ---
-#     The chemistry comes from the deterministic recommender, never from here.
-# ==============================================================================
-def generate_text(prompt, max_retries=3, initial_delay=1.0):
-    """Turn a prompt into text via the explanation backend, with retry logic."""
-    if not _TEXT_BACKEND_AVAILABLE:
-        return "Error: explanation backend is not installed; recommendations above stand."
-    if not EXPLAIN_API_KEY:
-        return "Error: explanation backend is not configured (set API_KEY in your .env file)."
-
-    try:
-        model = _text_backend.GenerativeModel('gemini-2.5-flash')
-        for attempt in range(max_retries):
-            try:
-                return model.generate_content(prompt).text
-            except Exception as e:
-                st.warning(f"Explanation service call failed (attempt {attempt + 1}/{max_retries}): {e}")
-                if attempt < max_retries - 1:
-                    time.sleep(initial_delay * (2 ** attempt))
-                else:
-                    return f"Error: explanation service failed after {max_retries} attempts."
-    except Exception as e:
-        return f"An unexpected error occurred while preparing the explanation: {e}"
-    return "Error: Max retries reached."
-
-
 def predict_with_intervals(res, user_input):
     """Point predictions, calibrated interval bounds, and the success verdict."""
     meta = res["meta"]
@@ -221,15 +178,6 @@ with st.sidebar:
         "Select Use-Case",
         options=list(SUITABILITY_CRITERIA.keys()),
         help="The chosen use-case determines the ideal property ranges and tailors the analysis."
-    )
-
-    # The recommendations are always rule-based; this only adds a fuller written explanation.
-    show_explanation = st.checkbox(
-        "Show detailed explanation",
-        value=True,
-        help="Expands the recommendations into a fuller explanation with the underlying "
-             "mechanism and practical lab guidance. The recommendations themselves are "
-             "always rule-based and unchanged."
     )
 
     st.divider()
@@ -331,7 +279,7 @@ if st.button("Predict & analyze", type="primary", use_container_width=True):
 
                 st.divider()
 
-                # Deterministic recommendations: every one is a pre-approved
+                # Deterministic recommendations: every one is a fixed
                 # (method, property, direction) lookup with a traceable justification.
                 theme.section_title("Optimization recommendations", caption="rule-based")
 
@@ -348,27 +296,9 @@ if st.button("Predict & analyze", type="primary", use_container_width=True):
                     st.markdown(report["markdown"])
                     if report["unmatched"]:
                         st.info(
-                            "Some deviations had no pre-validated rule for this synthesis "
+                            "Some deviations had no rule in the table for this synthesis "
                             "method and were flagged for chemist review rather than answered "
                             "with a guess.")
-
-                # Optional detailed explanation: expands the approved recommendations with
-                # deeper mechanism and practical lab guidance. Grounded in the rule table;
-                # never changes the chemistry.
-                if show_explanation and report["applied"]:
-                    theme.section_title("Detailed explanation")
-                    with st.container(border=True):
-                        if not _TEXT_BACKEND_AVAILABLE or not EXPLAIN_API_KEY:
-                            st.caption("Detailed explanation isn't configured on this machine. "
-                                       "The recommendations above are complete on their own.")
-                        else:
-                            with st.spinner("Preparing a detailed explanation..."):
-                                explanation = recommender.generate_explanation(report, generate_text)
-                            if "Error:" not in explanation:
-                                st.markdown(explanation)
-                            else:
-                                st.caption("Detailed explanation is unavailable right now; "
-                                           "the recommendations above stand.")
 
             except Exception as e:
                 st.error("An error occurred during prediction or analysis:")

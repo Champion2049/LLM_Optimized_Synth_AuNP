@@ -37,7 +37,7 @@ st.markdown(
     "synthesis from the five parameters a chemist sets before the reaction: reducer, "
     "stabilizer, temperature, time and pH. Every prediction carries a calibrated interval. "
     "Each predicted property is then scored against suitability ranges fitted to the data, "
-    "and every property that falls outside its range is mapped to a **pre-validated "
+    "and every property that falls outside its range is mapped to a **fixed "
     "optimization recommendation**, indexed by *(synthesis method, property, direction of "
     "deviation)* and accompanied by a one-line mechanistic justification that can be checked "
     "against the literature."

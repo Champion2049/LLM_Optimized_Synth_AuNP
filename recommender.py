@@ -2,13 +2,15 @@
 Deterministic synthesis-optimization recommender for AuNP synthesis.
 
 This module is the source of truth for synthesis-optimization advice. It maps each
-out-of-range property to a chemist-written recommendation via a deterministic lookup:
+out-of-range property to a fixed recommendation via a deterministic lookup:
 
-    (Synthesis Method, Property, Direction of deviation) -> pre-validated recommendation
+    (Synthesis Method, Property, Direction of deviation) -> recommendation
 
-Every cell in the table is written and approved in advance by a domain chemist, so the
-output carries zero hallucination risk and a one-line mechanistic justification a reviewer
-can check against the literature.
+Each cell was written in advance from the synthesis literature and ships with a one-line
+mechanistic justification a reviewer can check against it. No cell has been reviewed or
+signed off by a synthesis chemist; the size rules are tested against published syntheses
+in experiments/llm_extraction/suggestions.py. Because the output is a lookup, it cannot
+hallucinate: an unknown combination returns "no rule" instead of invented chemistry.
 
 Pipeline
 --------
@@ -22,9 +24,7 @@ Pipeline
 
 The only "reasoning" left is the synergy note in step 4 (do two fixes reinforce or
 conflict?), and even that is computed deterministically from set logic on the reagents each
-recommendation adjusts. ``generate_explanation`` is an optional layer that expands the
-pre-approved recommendations into a fuller, teaching-quality explanation; it is tightly
-grounded in this table and never decides or changes the chemistry.
+recommendation adjusts. Nothing in this module calls a language model or any other service.
 """
 
 from typing import Dict, List, Optional, Tuple, Any
@@ -99,14 +99,14 @@ _DIRECTION_GERUND = {
 # 1. THE RULE TABLE  --  (method, property, direction) -> recommendation
 # ===========================================================================
 # Each leaf is a dict with:
-#   recommendation : str  - the chemist-written action
+#   recommendation : str  - the action, written from the synthesis literature
 #   mechanism      : str  - one-line "why this works"
 #   adjusts        : list of (reagent_token, direction) tuples, where direction is one of
 #                    increase / decrease / add / modify / standardize. Used to detect when
 #                    two recommendations reinforce or conflict.
 #
 # Cells are intentionally not exhaustive: when a (method, property, direction) combination
-# has no pre-validated rule, the engine reports "flagged for chemist review" rather than
+# has no rule, the engine reports "flagged for chemist review" rather than
 # inventing chemistry. This is the deliberate "always correct, sometimes silent" behaviour.
 
 SYNTHESIS_METHOD_RULES: Dict[str, Dict[str, Dict[str, Dict[str, Any]]]] = {
@@ -627,7 +627,7 @@ def build_recommendation_report(
         method_basis: why that method was inferred
         deviations  : ranked deviation list (from compute_deviations)
         applied     : the recommendations actually shown (top ``max_items`` with a rule)
-        unmatched   : deviations that had no pre-validated rule
+        unmatched   : deviations that had no rule in the table
         markdown    : a ready-to-render Markdown report
     """
     method, basis = infer_synthesis_method(user_input)
@@ -660,7 +660,7 @@ def build_recommendation_report(
     if banner:
         lines.append(banner)
         lines.append("")
-    lines.append(f"**Pre-validated optimization recommendations**{case_suffix} "
+    lines.append(f"**Rule-based optimization recommendations**{case_suffix} "
                  f"(ranked by deviation severity, Δₖ):")
     lines.append("")
 
@@ -681,7 +681,7 @@ def build_recommendation_report(
             human_dir = "too high" if dev["direction"] == TOO_HIGH else "too low"
             method_name = method or "unknown method"
             lines.append(f"- **{label}**: {_format_gap(dev)}. "
-                         f"_No pre-validated rule for ({method_name}, {label}, {human_dir}); "
+                         f"_No rule for ({method_name}, {label}, {human_dir}); "
                          f"flagged for chemist review._")
         lines.append("")
 
@@ -706,77 +706,6 @@ def build_recommendation_report(
         "success_prediction": success_prediction,
         "markdown": "\n".join(lines).strip(),
     }
-
-
-# ===========================================================================
-# 5. DETAILED EXPLANATION LAYER  (optional, grounded in the rule table)
-# ===========================================================================
-
-def _explanation_prompt(report: Dict[str, Any]) -> str:
-    """Build a grounded prompt that asks for a proper teaching-quality explanation of the
-    pre-approved recommendations. The actionable chemistry is fixed by the rule table; the
-    explanation layer may only deepen the reasoning around it, never replace it."""
-    method = report.get("method") or "the inferred synthesis route"
-    use_case = report.get("use_case") or "the selected application"
-    succ = report.get("success_prediction")
-    verdict = ("the model predicts this synthesis will be SUCCESSFUL" if succ
-               else "the model predicts this synthesis will be UNSUCCESSFUL" if succ is False
-               else "no overall success verdict is available")
-
-    # Authoritative findings, passed as structured facts the explanation must respect.
-    facts: List[str] = []
-    for item in report.get("applied", []):
-        dev, rule = item["dev"], item["rule"]
-        unit = f" {dev['unit']}" if dev["unit"] else ""
-        where = "above" if dev["direction"] == TOO_HIGH else "below"
-        facts.append(
-            f"- Property '{_prop_label(dev['property'])}': predicted {dev['value']:.2f}{unit}, "
-            f"{dev['gap']:.2f}{unit} {where} the ideal range "
-            f"({dev['low']} to {dev['high']}{unit}).\n"
-            f"    APPROVED ACTION: {rule['recommendation']}\n"
-            f"    APPROVED MECHANISM (authoritative): {rule['mechanism']}"
-        )
-    for dev in report.get("unmatched", []):
-        facts.append(f"- Property '{_prop_label(dev['property'])}' is out of range but has no "
-                     f"pre-approved rule for this method; note it needs manual review, do not invent a fix.")
-    facts_block = "\n".join(facts) if facts else "- All predicted properties are within the ideal range."
-
-    return (
-        "You are an expert in gold-nanoparticle (AuNP) synthesis writing a clear, instructive "
-        "explanation for a researcher who will run the experiment. Explain the findings below "
-        "properly rather than merely restating them.\n\n"
-        f"CONTEXT\n- Synthesis route: {method}\n- Target application: {use_case}\n- {verdict}.\n\n"
-        f"FINDINGS AND APPROVED ACTIONS (authoritative and fixed):\n{facts_block}\n\n"
-        "WRITE the explanation with these sections:\n"
-        "1. **What these results mean**: 2-3 sentences interpreting the overall picture for the "
-        "target application, referring to the success verdict.\n"
-        "2. **Each adjustment, explained**: for every approved action, a short paragraph that "
-        "(a) deepens the approved mechanism using established AuNP synthesis chemistry, and "
-        "(b) gives concrete, practical lab guidance on how to make the change and what to watch for.\n"
-        "3. **Sequencing**: if the actions reinforce or conflict, explain a sensible order to try them.\n\n"
-        "STRICT RULES:\n"
-        "- Use ONLY the approved actions above. Do NOT invent new actions, reagents, numbers, or properties.\n"
-        "- Each 'APPROVED MECHANISM' is authoritative; you may expand on it with standard textbook "
-        "chemistry but must never contradict it or the approved action.\n"
-        "- Add genuine explanatory and practical value; never just repeat the bullets verbatim.\n"
-        "- Be precise and educational; avoid filler and marketing language."
-    )
-
-
-def generate_explanation(report: Dict[str, Any], text_generator) -> str:
-    """
-    Produce an in-depth, grounded explanation of a recommendation report.
-
-    The actionable chemistry (what to change) is fixed by the deterministic rule table; this
-    layer only elaborates the *reasoning* and adds practical lab guidance, under strict
-    grounding constraints (see ``_explanation_prompt``). The structured rule output remains
-    the system of record and is always shown alongside this prose.
-
-    Args:
-        report:          the dict returned by ``build_recommendation_report``.
-        text_generator:  a callable ``str -> str`` that turns a prompt into text.
-    """
-    return text_generator(_explanation_prompt(report))
 
 
 # ===========================================================================

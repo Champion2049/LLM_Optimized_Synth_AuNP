@@ -12,11 +12,6 @@ import seaborn as sns
 import time
 from datetime import timedelta
 
-# For loading environment variables from a .env file
-from dotenv import load_dotenv # Import load_dotenv
-
-# For LLM integration
-import requests # Used for making HTTP requests directly to the Groq API
 from typing import List, Dict, Tuple, Union, Optional
 import re
 import time # Ensure time is imported for sleep
@@ -24,15 +19,11 @@ import time # Ensure time is imported for sleep
 # For loading Keras model
 import tensorflow as tf # Import tensorflow
 
-# Deterministic, chemist-validated recommender. Replaces the Groq optimization call
-# (Algorithm 1's optimization step) with a (method, property, direction) lookup table.
+# Deterministic recommender: a (method, property, direction) lookup table. This script
+# used to send both the suitability judgement and the optimization advice to a hosted
+# language model; both are now fixed computations with no external call of any kind.
 import recommender
 
-
-# --- Load environment variables from .env file ---
-# Assumes your .env file is named GROQ_API_KEY.env and is in the same directory
-# as the script, or you can provide a specific path.
-load_dotenv(dotenv_path='GROQ_API_KEY.env') # Load variables from the specified .env file
 
 # Configuration
 # NOTE: Update this path to your actual file location
@@ -55,16 +46,6 @@ INSIGHTS_EXTENSION = ".json"
 CORRELATION_PLOT_PREFIX = "correlation_matrix"
 CORRELATION_PLOT_EXTENSION = ".png"
 
-
-# Groq API Configuration (Direct Call)
-# IMPORTANT: The API key is now loaded from the .env file via load_dotenv()
-GROQ_API_KEY = os.environ.get("GROQ_API_KEY") # This will now get the key loaded by load_dotenv
-GROQ_API_URL = "https://api.groq.com/openai/v1/chat/completions"
-# Choose a suitable Groq model. Check Groq's documentation for available models.
-GROQ_MODEL_NAME = "llama3-8b-8192" # Or "llama3-70b-8192" if you have access and credits
-
-# Small delay between API calls for different samples to help with rate limits
-API_CALL_DELAY = 1.0 # seconds
 
 # Target columns (the outputs your ML model predicts)
 TARGET_COLS = ['Particle_Size_nm', 'Zeta_Potential_mV', 'Drug_Loading_Efficiency_%',
@@ -305,176 +286,6 @@ def get_user_input(input_features):
     return pd.Series(sample_data) # Return as a pandas Series
 
 
-# --- Function to create prompt for LLM classification ---
-def create_llm_classification_prompt(sample, feature_explanation, criteria):
-    """Create a prompt for an LLM to classify if a sample is suitable for cancer treatment"""
-
-    prompt = f"""Task: Determine if the gold nanoparticle (AuNP) synthesis parameters and resulting properties are suitable for cancer treatment.
-
-Background Knowledge on AuNP Synthesis for Cancer Treatment:
-{explanation_text} # Use the loaded explanation text
-
-Sample to Evaluate:
-"""
-
-    # Add input features
-    prompt += "## Input Parameters:\n"
-    # Assuming sample contains all input features and target properties
-    input_cols_in_sample = [col for col in sample.index if col in input_features]
-    if input_cols_in_sample:
-        for col in input_cols_in_sample:
-            prompt += f"- {col}: {sample[col]:.4f}\n"
-    else:
-         prompt += "No input parameters provided in sample.\n"
-
-
-    # Add output properties
-    prompt += "\n## Resulting Properties:\n"
-    output_cols_in_sample = [col for col in criteria.keys() if col in sample.index]
-    if output_cols_in_sample:
-        for col in output_cols_in_sample:
-            prompt += f"- {col}: {sample[col]:.4f}\n"
-    else:
-         prompt += "No resulting properties provided in sample.\n"
-
-
-    # Add the classification question
-    prompt += """\nBased on the criteria for optimal cancer treatment, are these gold nanoparticle properties suitable?
-Please analyze each property against the ideal ranges and explain your reasoning.
-Conclude with a clear YES or NO classification."""
-
-    return prompt
-
-# --- Function to call the Groq API directly ---
-def call_groq_api(prompt, model=GROQ_MODEL_NAME, max_tokens=500, temperature=0.7, max_retries=5, initial_delay=1.0):
-    """
-    Calls the Groq API with the given prompt, implementing retry with exponential backoff.
-
-    Args:
-        prompt (str): The text prompt to send to the LLM.
-        model (str): The Groq model name to use.
-        max_tokens (int): Maximum number of tokens to generate.
-        temperature (float): Controls randomness.
-        max_retries (int): Maximum number of times to retry on rate limit errors.
-        initial_delay (float): Initial delay in seconds before the first retry.
-
-    Returns:
-        tuple: (generated_text, predicted_label) or (error_message, None)
-       predicted_label is 1 for Suitable, 0 for Not Suitable, None on API error or ambiguous parsing.
-    """
-    if not GROQ_API_KEY:
-        # Return a specific error message if the key is not loaded
-        return "Error: GROQ_API_KEY environment variable not set. Please check your .env file and environment.", None
-
-    headers = {
-        "Authorization": f"Bearer {GROQ_API_KEY}",
-        "Content-Type": "application/json",
-    }
-
-    data = {
-        "model": model,
-        "messages": [
-            # Optional system message to guide the model's persona
-            # {"role": "system", "content": "You are an expert in gold nanoparticle synthesis and characterization."},
-            {"role": "user", "content": prompt}
-        ],
-        "temperature": temperature,
-        "max_tokens": max_tokens,
-        # Add other parameters here based on Groq documentation (e.g., top_p, stop)
-    }
-
-    retries = 0
-    while retries < max_retries:
-        try:
-            print(f"Calling Groq API with model: {model} (Attempt {retries + 1}/{max_retries})...") # Indicate API call is happening
-            response = requests.post(GROQ_API_URL, headers=headers, json=data)
-            response.raise_for_status() # Raise an HTTPError for bad responses (4xx or 5xx)
-
-            response_data = response.json()
-
-            if 'choices' in response_data and response_data['choices']:
-                generated_text = response_data['choices'][0].get('message', {}).get('content', '')
-
-                # --- IMPROVED PARSING LOGIC ---
-                predicted_label = None # Default to None (ambiguous/not parsed)
-                # Convert response to uppercase for case-insensitive matching
-                upper_text = generated_text.upper()
-
-                # Check for clear YES/NO conclusion line
-                conclusion_match = re.search(r"CONCLUSION:\s*(YES|NO)", upper_text)
-                if conclusion_match:
-                    if conclusion_match.group(1) == "YES":
-                        predicted_label = 1
-                    else: # Must be NO
-                        predicted_label = 0
-                else:
-                    # If no clear CONCLUSION line, look for "SUITABLE" or "NOT SUITABLE"
-                    # Prioritize "NOT SUITABLE" if both are present or if the overall tone is negative
-                    if "NOT SUITABLE" in upper_text:
-                        predicted_label = 0 # Not Suitable
-                    elif "SUITABLE" in upper_text:
-                        predicted_label = 1 # Suitable
-                    # If neither is found, predicted_label remains None
-
-
-                return generated_text.strip(), predicted_label
-
-            else:
-                print("Warning: Groq API call successful but received no 'choices' in the response.")
-                return "Could not generate response from Groq API.", None
-
-        except requests.exceptions.HTTPError as e:
-            if e.response.status_code == 429:
-                retries += 1
-                wait_time = initial_delay * (2 ** (retries - 1)) # Exponential backoff
-                # Optionally, check 'Retry-After' header if available
-                retry_after = e.response.headers.get('Retry-After')
-                if retry_after:
-                    try:
-                        wait_time = int(retry_after)
-                    except ValueError:
-                        pass # Stick with exponential backoff if header is not a simple integer
-
-                print(f"Rate limit hit (429). Retrying in {wait_time:.2f} seconds...")
-                time.sleep(wait_time)
-            else:
-                # Re-raise other HTTP errors
-                print(f"Error making Groq API request: {e}")
-                if response is not None:
-                    print(f"Status Code: {response.status_code}")
-                    try:
-                        print(f"Response Body: {response.json()}")
-                    except json.JSONDecodeError:
-                        print(f"Response Body: {response.text}")
-                return f"Failed to get response from Groq API. Error: {e}", None
-
-        except requests.exceptions.RequestException as e:
-            # Handle other request errors (connection issues, etc.)
-            print(f"Error making Groq API request: {e}")
-            if response is not None:
-                print(f"Status Code: {response.status_code}")
-                try:
-                    print(f"Response Body: {response.json()}")
-                except json.JSONDecodeError:
-                    print(f"Response Body: {response.text}")
-            return f"Failed to get response from Groq API. Error: {e}", None
-
-        except json.JSONDecodeError:
-            # Handle errors if the response is not valid JSON
-            print("Error: Could not decode JSON response from Groq API.")
-            if response is not None:
-                 print(f"Received text: {response.text}")
-            return "Failed to parse Groq API response.", None
-
-        except Exception as e:
-            # Handle any other unexpected errors
-            print(f"An unexpected error occurred during Groq API call: {e}")
-            return "An unexpected error occurred during API call.", None
-
-    # If loop finishes, max retries were reached
-    return f"Error: Max retries ({max_retries}) reached after hitting rate limit.", None
-
-
 # --- Main execution flow ---
 if __name__ == '__main__':
     # Check if model and scalers are loaded and input features are identified
@@ -509,32 +320,28 @@ if __name__ == '__main__':
                 print(f"{prop}: {value:.4f}")
             print("-" * 30)
 
-            # Combine user input parameters and predicted outputs into a single sample Series
-            # This combined sample will be used for LLM prompts
-            # Ensure the order of columns matches what the LLM prompt functions expect
+            # Combine the input parameters and the predicted outputs into one sample
             combined_sample = pd.concat([user_sample_input, predicted_output_series])
 
-            # --- Suitability classification ---
-            print("\n--- Requesting Suitability Classification ---")
-            classification_prompt = create_llm_classification_prompt(combined_sample, explanation_text, suitability_criteria)
-            classification_response, predicted_suitability_label = call_groq_api(
-                classification_prompt, model=GROQ_MODEL_NAME, max_tokens=500
-            )
-
-            print("\n--- Suitability Classification Result ---")
-            print(f"Predicted Suitable: {'Yes' if predicted_suitability_label == 1 else ('No' if predicted_suitability_label == 0 else 'Could not determine')}")
-            print("\nClassification rationale:")
-            print(classification_response)
+            # --- Suitability check (deterministic) ---
+            # Every predicted property is tested against its window. This used to be a
+            # call to a hosted language model, which could judge the same sample
+            # differently on two runs; the window test cannot.
+            print("\n--- Suitability Check (range-based) ---")
+            out_of_range = [
+                (prop, combined_sample[prop], crit['ideal_range'])
+                for prop, crit in suitability_criteria.items()
+                if prop in combined_sample.index
+                and not (crit['ideal_range'][0] <= combined_sample[prop] <= crit['ideal_range'][1])
+            ]
+            predicted_suitability_label = 0 if out_of_range else 1
+            print(f"Predicted Suitable: {'Yes' if predicted_suitability_label == 1 else 'No'}")
+            for prop, value, (low, high) in out_of_range:
+                print(f"  {prop}: {value:.4f} outside ({low}, {high})")
             print("-" * 30)
 
-            # Add a delay before the next step (classification uses a remote call)
-            if API_CALL_DELAY > 0:
-                print(f"Waiting for {API_CALL_DELAY} seconds before generating recommendations...")
-                time.sleep(API_CALL_DELAY)
-
-
             # --- Deterministic Optimization Recommendations ---
-            # Every recommendation is a pre-validated (synthesis method, property,
+            # Every recommendation is a fixed (synthesis method, property,
             # direction-of-deviation) lookup with a one-line mechanistic justification.
             # No external call, no latency, no hallucination risk.
             print("\n--- Generating Optimization Recommendations (rule-based) ---")
@@ -546,7 +353,7 @@ if __name__ == '__main__':
                 criteria=suitability_criteria,
                 use_case="cancer treatment",
                 max_items=3,
-                success_prediction=success_pred,  # reconcile with the LLM suitability verdict
+                success_prediction=success_pred,  # reconcile with the suitability verdict
             )
             optimization_suggestion = report["markdown"]
 
