@@ -111,6 +111,8 @@ stats = Counter()
 
 
 GOLD_NAME = re.compile(r"gold|\bAu|HAuCl|AuCl|auric|aurate|chloroaur", re.I)
+# Salts of other metals that the second-tier model sometimes entered in the slot for the gold source.
+OTHER_METAL = re.compile(r"AgNO3|silver|copper|cupric|CuSO4|CuCl|nickel|NiCl|pallad|PdCl|platin|PtCl", re.I)
 
 
 def norm(s):
@@ -317,7 +319,8 @@ def main():
                 "uses_seed_from": s.get("uses_seed_from"), "shape": p.get("shape"),
                 # Reagents are listed but none is a gold source: a polymer or silica particle, or a ligand
                 # exchange on finished particles. Not a gold synthesis, so left out of the modelling set.
-                "no_gold_source": bool(names) and not adds_gold and not any(GOLD_NAME.search(n) for n in names),
+                "no_gold_source": bool(names) and not any(GOLD_NAME.search(n) for n in names) and (
+                    not adds_gold or all(OTHER_METAL.search(r.get("name") or "") for r in s["reagents"] if r.get("role") == "gold")),
                 "temperature_c": temp, "time_min": field(s.get("time_min"), source, "time"),
                 "ph": field(s.get("pH"), source, "pH"),
                 "au_mmol": mm.get("gold"), "total_volume_ml": vol_total or None,

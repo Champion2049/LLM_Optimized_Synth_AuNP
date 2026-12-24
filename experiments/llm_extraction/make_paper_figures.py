@@ -3,6 +3,7 @@
   fig_turkevich_sizes.pdf  sizes of the same Turkevich papers by the mining rule and by verified extraction
   fig_model_vs_route.pdf   route median against the three models, cross-validated and on later papers
   fig_learning_curve.pdf   skill against the number of papers
+  fig_suggestions.pdf      how often a suggested route or protocol hits a target size in unseen papers
 
 Usage: python experiments/llm_extraction/make_paper_figures.py [output folder, default paper]
 """
@@ -119,8 +120,30 @@ def learning_curve():
     save(fig, "fig_learning_curve.pdf")
 
 
+def suggestions():
+    res = json.load(open("exp_suggestions.json"))["screen"]
+    series = [("random", "Protocol at random", GRAY), ("route", "Suggested route", BLUE), ("forest", "Suggested protocols (forest)", ORANGE)]
+    fig, axes = plt.subplots(1, 2, figsize=(W, 2.0), sharey=True)
+    for c, (key, title) in enumerate((("cross_validated", "Papers held out"), ("later_papers", "Later papers"))):
+        ax, d = axes[c], res[key]["by_target"]
+        x = np.arange(len(d))
+        for i, (k, label, color) in enumerate(series):
+            ax.bar(x + (i - 1) * 0.27, [100 * v[k] for v in d.values()], 0.25, color=color, label=label)
+        ax.set_xticks(x, list(d))
+        ax.tick_params(axis="x", length=0)
+        ax.yaxis.grid(True, color=GRID, linewidth=0.6)
+        ax.set_axisbelow(True)
+        ax.set_xlabel("Target diameter (nm)")
+        ax.set_title(f"{'ab'[c]}   {title}", fontsize=7.5, loc="left", fontweight="bold")
+    axes[0].set_ylabel("Size within 1.25x of target (%)")
+    fig.tight_layout(w_pad=1.0, rect=(0, 0, 1, 0.92))
+    fig.legend(*axes[0].get_legend_handles_labels(), loc="upper center", ncol=3, columnspacing=1.6, handlelength=1.2)
+    save(fig, "fig_suggestions.pdf")
+
+
 if __name__ == "__main__":
     turkevich_sizes()
     model_vs_route()
     learning_curve()
+    suggestions()
     print("figures written to", OUT)

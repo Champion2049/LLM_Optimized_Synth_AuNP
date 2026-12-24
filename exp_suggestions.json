@@ -1,0 +1,699 @@
+{
+ "hit_factor": 1.25,
+ "rules_main_tier": [
+  {
+   "route": "Turkevich",
+   "advice": "More citrate per gold gives smaller particles",
+   "quantity": "citrate_to_au",
+   "expected_sign": -1,
+   "records": 217,
+   "papers": 193,
+   "within_papers": {
+    "varied_it": 13,
+    "expected": 7,
+    "opposite": 6,
+    "sign_test_p": 1.0
+   },
+   "rho": -0.277,
+   "ci95": [
+    -0.417,
+    -0.127
+   ],
+   "verdict": "supported"
+  },
+  {
+   "route": "Turkevich",
+   "advice": "A lower temperature gives larger particles",
+   "quantity": "temperature_c",
+   "expected_sign": -1,
+   "records": 270,
+   "papers": 243,
+   "within_papers": {
+    "varied_it": 1,
+    "expected": 0,
+    "opposite": 1,
+    "sign_test_p": 1.0
+   },
+   "rho": 0.115,
+   "ci95": [
+    0.002,
+    0.231
+   ],
+   "verdict": "contradicted"
+  },
+  {
+   "route": "Seed-Mediated (spheres)",
+   "advice": "Smaller seeds give smaller particles",
+   "quantity": "seed_diameter_nm",
+   "expected_sign": 1,
+   "records": 62,
+   "papers": 42,
+   "within_papers": {
+    "varied_it": 3,
+    "expected": 3,
+    "opposite": 0,
+    "sign_test_p": 0.25
+   },
+   "rho": 0.568,
+   "ci95": [
+    0.278,
+    0.767
+   ],
+   "verdict": "supported"
+  },
+  {
+   "route": "Seed-Mediated (spheres)",
+   "advice": "More seeds (less gold per seed) give smaller particles",
+   "quantity": "gold_per_seed_gold",
+   "expected_sign": 1,
+   "records": 27,
+   "papers": 22,
+   "within_papers": {
+    "varied_it": 4,
+    "expected": 4,
+    "opposite": 0,
+    "sign_test_p": 0.125
+   },
+   "rho": -0.075,
+   "ci95": [
+    -0.444,
+    0.387
+   ],
+   "verdict": "not shown"
+  },
+  {
+   "route": "Seed-Mediated (spheres)",
+   "advice": "More gold in the growth solution gives larger particles",
+   "quantity": "au_conc_mm",
+   "expected_sign": 1,
+   "records": 77,
+   "papers": 58,
+   "within_papers": {
+    "varied_it": 12,
+    "expected": 11,
+    "opposite": 1,
+    "sign_test_p": 0.0063
+   },
+   "rho": 0.176,
+   "ci95": [
+    -0.074,
+    0.393
+   ],
+   "verdict": "not shown"
+  },
+  {
+   "route": "Brust-Schiffrin",
+   "advice": "More thiol per gold gives smaller particles",
+   "quantity": "thiol_to_au",
+   "expected_sign": -1,
+   "records": 13,
+   "papers": 8,
+   "within_papers": {
+    "varied_it": 2,
+    "expected": 1,
+    "opposite": 1,
+    "sign_test_p": 1.0
+   },
+   "verdict": "too few data"
+  },
+  {
+   "route": "Brust-Schiffrin",
+   "advice": "Less borohydride gives larger particles",
+   "quantity": "nabh4_to_au",
+   "expected_sign": -1,
+   "records": 24,
+   "papers": 18,
+   "within_papers": {
+    "varied_it": 2,
+    "expected": 2,
+    "opposite": 0,
+    "sign_test_p": 0.5
+   },
+   "rho": -0.378,
+   "ci95": [
+    -0.805,
+    0.022
+   ],
+   "verdict": "not shown"
+  },
+  {
+   "route": "Biogenic",
+   "advice": "A higher temperature gives smaller particles",
+   "quantity": "temperature_c",
+   "expected_sign": -1,
+   "records": 16,
+   "papers": 16,
+   "within_papers": {
+    "varied_it": 0,
+    "expected": 0,
+    "opposite": 0
+   },
+   "rho": -0.332,
+   "ci95": [
+    -0.754,
+    0.231
+   ],
+   "verdict": "not shown"
+  }
+ ],
+ "rules_both_tiers": [
+  {
+   "route": "Turkevich",
+   "advice": "More citrate per gold gives smaller particles",
+   "quantity": "citrate_to_au",
+   "expected_sign": -1,
+   "records": 368,
+   "papers": 337,
+   "within_papers": {
+    "varied_it": 15,
+    "expected": 9,
+    "opposite": 6,
+    "sign_test_p": 0.6072
+   },
+   "rho": -0.146,
+   "ci95": [
+    -0.259,
+    -0.024
+   ],
+   "verdict": "supported"
+  },
+  {
+   "route": "Turkevich",
+   "advice": "A lower temperature gives larger particles",
+   "quantity": "temperature_c",
+   "expected_sign": -1,
+   "records": 325,
+   "papers": 297,
+   "within_papers": {
+    "varied_it": 1,
+    "expected": 0,
+    "opposite": 1,
+    "sign_test_p": 1.0
+   },
+   "rho": 0.018,
+   "ci95": [
+    -0.098,
+    0.141
+   ],
+   "verdict": "not shown"
+  },
+  {
+   "route": "Seed-Mediated (spheres)",
+   "advice": "Smaller seeds give smaller particles",
+   "quantity": "seed_diameter_nm",
+   "expected_sign": 1,
+   "records": 83,
+   "papers": 58,
+   "within_papers": {
+    "varied_it": 5,
+    "expected": 5,
+    "opposite": 0,
+    "sign_test_p": 0.0625
+   },
+   "rho": 0.447,
+   "ci95": [
+    0.162,
+    0.676
+   ],
+   "verdict": "supported"
+  },
+  {
+   "route": "Seed-Mediated (spheres)",
+   "advice": "More seeds (less gold per seed) give smaller particles",
+   "quantity": "gold_per_seed_gold",
+   "expected_sign": 1,
+   "records": 35,
+   "papers": 29,
+   "within_papers": {
+    "varied_it": 5,
+    "expected": 5,
+    "opposite": 0,
+    "sign_test_p": 0.0625
+   },
+   "rho": 0.02,
+   "ci95": [
+    -0.313,
+    0.387
+   ],
+   "verdict": "not shown"
+  },
+  {
+   "route": "Seed-Mediated (spheres)",
+   "advice": "More gold in the growth solution gives larger particles",
+   "quantity": "au_conc_mm",
+   "expected_sign": 1,
+   "records": 107,
+   "papers": 84,
+   "within_papers": {
+    "varied_it": 14,
+    "expected": 11,
+    "opposite": 1,
+    "sign_test_p": 0.0063
+   },
+   "rho": 0.083,
+   "ci95": [
+    -0.131,
+    0.272
+   ],
+   "verdict": "not shown"
+  },
+  {
+   "route": "Brust-Schiffrin",
+   "advice": "More thiol per gold gives smaller particles",
+   "quantity": "thiol_to_au",
+   "expected_sign": -1,
+   "records": 22,
+   "papers": 15,
+   "within_papers": {
+    "varied_it": 4,
+    "expected": 1,
+    "opposite": 2,
+    "sign_test_p": 1.0
+   },
+   "rho": -0.556,
+   "ci95": [
+    -0.815,
+    -0.115
+   ],
+   "verdict": "supported"
+  },
+  {
+   "route": "Brust-Schiffrin",
+   "advice": "Less borohydride gives larger particles",
+   "quantity": "nabh4_to_au",
+   "expected_sign": -1,
+   "records": 36,
+   "papers": 29,
+   "within_papers": {
+    "varied_it": 3,
+    "expected": 2,
+    "opposite": 1,
+    "sign_test_p": 1.0
+   },
+   "rho": -0.398,
+   "ci95": [
+    -0.706,
+    -0.041
+   ],
+   "verdict": "supported"
+  },
+  {
+   "route": "Biogenic",
+   "advice": "A higher temperature gives smaller particles",
+   "quantity": "temperature_c",
+   "expected_sign": -1,
+   "records": 37,
+   "papers": 36,
+   "within_papers": {
+    "varied_it": 0,
+    "expected": 0,
+    "opposite": 0
+   },
+   "rho": -0.275,
+   "ci95": [
+    -0.583,
+    0.061
+   ],
+   "verdict": "not shown"
+  }
+ ],
+ "screen": {
+  "cross_validated": {
+   "papers": 355,
+   "records": 501,
+   "picks": 20,
+   "by_target": {
+    "3": {
+     "random": 0.049,
+     "route": 0.316,
+     "forest": 0.2
+    },
+    "5": {
+     "random": 0.087,
+     "route": 0.298,
+     "forest": 0.3
+    },
+    "10": {
+     "random": 0.106,
+     "route": 0.125,
+     "forest": 0.05
+    },
+    "15": {
+     "random": 0.365,
+     "route": 0.511,
+     "forest": 0.75
+    },
+    "20": {
+     "random": 0.283,
+     "route": 0.361,
+     "forest": 0.7
+    },
+    "30": {
+     "random": 0.099,
+     "route": 0.095,
+     "forest": 0.25
+    },
+    "40": {
+     "random": 0.09,
+     "route": 0.268,
+     "forest": 0.4
+    },
+    "50": {
+     "random": 0.082,
+     "route": 0.243,
+     "forest": 0.35
+    },
+    "80": {
+     "random": 0.018,
+     "route": 0.071,
+     "forest": 0.05
+    }
+   },
+   "mean": {
+    "random": {
+     "hit_rate": 0.131,
+     "ci95": [
+      0.126,
+      0.137
+     ]
+    },
+    "route": {
+     "hit_rate": 0.254,
+     "ci95": [
+      0.22,
+      0.282
+     ]
+    },
+    "forest": {
+     "hit_rate": 0.339,
+     "ci95": [
+      0.272,
+      0.394
+     ]
+    }
+   },
+   "route_minus_random_ci95": [
+    0.09,
+    0.151
+   ],
+   "forest_minus_route_ci95": [
+    0.019,
+    0.145
+   ],
+   "suggested_route": {
+    "3": {
+     "Borohydride": 25
+    },
+    "5": {
+     "Borohydride": 2,
+     "Brust-Schiffrin": 15,
+     "Citrate-NaBH4": 8
+    },
+    "10": {
+     "Borohydride": 1,
+     "Turkevich": 24
+    },
+    "15": {
+     "Turkevich": 25
+    },
+    "20": {
+     "Turkevich": 25
+    },
+    "30": {
+     "Seed-Mediated (spheres)": 11,
+     "Turkevich": 14
+    },
+    "40": {
+     "Seed-Mediated (spheres)": 25
+    },
+    "50": {
+     "Seed-Mediated (spheres)": 25
+    },
+    "80": {
+     "Seed-Mediated (spheres)": 25
+    }
+   }
+  },
+  "any_route": {
+   "papers": 355,
+   "records": 501,
+   "picks": 20,
+   "by_target": {
+    "3": {
+     "random": 0.049,
+     "route": 0.316,
+     "forest": 0.2
+    },
+    "5": {
+     "random": 0.087,
+     "route": 0.721,
+     "forest": 0.3
+    },
+    "10": {
+     "random": 0.106,
+     "route": 0.119,
+     "forest": 0.05
+    },
+    "15": {
+     "random": 0.365,
+     "route": 0.511,
+     "forest": 0.75
+    },
+    "20": {
+     "random": 0.283,
+     "route": 0.361,
+     "forest": 0.7
+    },
+    "30": {
+     "random": 0.099,
+     "route": 0.095,
+     "forest": 0.25
+    },
+    "40": {
+     "random": 0.09,
+     "route": 0.268,
+     "forest": 0.4
+    },
+    "50": {
+     "random": 0.082,
+     "route": 0.243,
+     "forest": 0.35
+    },
+    "80": {
+     "random": 0.018,
+     "route": 0.071,
+     "forest": 0.05
+    }
+   },
+   "mean": {
+    "random": {
+     "hit_rate": 0.131,
+     "ci95": [
+      0.126,
+      0.137
+     ]
+    },
+    "route": {
+     "hit_rate": 0.3,
+     "ci95": [
+      0.264,
+      0.334
+     ]
+    },
+    "forest": {
+     "hit_rate": 0.339,
+     "ci95": [
+      0.272,
+      0.394
+     ]
+    }
+   },
+   "route_minus_random_ci95": [
+    0.134,
+    0.201
+   ],
+   "forest_minus_route_ci95": [
+    -0.024,
+    0.099
+   ]
+  },
+  "later_papers": {
+   "trained_up_to": 2021,
+   "papers": 163,
+   "records": 226,
+   "picks": 10,
+   "by_target": {
+    "3": {
+     "random": 0.052,
+     "route": 0.375,
+     "forest": 0.2
+    },
+    "5": {
+     "random": 0.068,
+     "route": 0.0,
+     "forest": 0.3
+    },
+    "10": {
+     "random": 0.086,
+     "route": 0.0,
+     "forest": 0.1
+    },
+    "15": {
+     "random": 0.333,
+     "route": 0.448,
+     "forest": 0.4
+    },
+    "20": {
+     "random": 0.316,
+     "route": 0.414,
+     "forest": 0.5
+    },
+    "30": {
+     "random": 0.113,
+     "route": 0.128,
+     "forest": 0.4
+    },
+    "40": {
+     "random": 0.081,
+     "route": 0.256,
+     "forest": 0.4
+    },
+    "50": {
+     "random": 0.081,
+     "route": 0.256,
+     "forest": 0.2
+    },
+    "80": {
+     "random": 0.028,
+     "route": 0.131,
+     "forest": 0.0
+    }
+   },
+   "mean": {
+    "random": {
+     "hit_rate": 0.129,
+     "ci95": [
+      0.121,
+      0.137
+     ]
+    },
+    "route": {
+     "hit_rate": 0.223,
+     "ci95": [
+      0.182,
+      0.264
+     ]
+    },
+    "forest": {
+     "hit_rate": 0.278,
+     "ci95": [
+      0.167,
+      0.367
+     ]
+    }
+   },
+   "route_minus_random_ci95": [
+    0.056,
+    0.135
+   ],
+   "forest_minus_route_ci95": [
+    -0.053,
+    0.154
+   ],
+   "suggested_route": {
+    "3": "Borohydride",
+    "5": "Brust-Schiffrin",
+    "10": "Borohydride",
+    "15": "Turkevich",
+    "20": "Turkevich",
+    "30": "Seed-Mediated (spheres)",
+    "40": "Seed-Mediated (spheres)",
+    "50": "Seed-Mediated (spheres)",
+    "80": "Seed-Mediated (spheres)"
+   }
+  },
+  "any_route_later_papers": {
+   "papers": 163,
+   "records": 226,
+   "picks": 10,
+   "by_target": {
+    "3": {
+     "random": 0.052,
+     "route": 0.049,
+     "forest": 0.2
+    },
+    "5": {
+     "random": 0.068,
+     "route": 0.754,
+     "forest": 0.3
+    },
+    "10": {
+     "random": 0.086,
+     "route": 0.0,
+     "forest": 0.1
+    },
+    "15": {
+     "random": 0.333,
+     "route": 0.448,
+     "forest": 0.4
+    },
+    "20": {
+     "random": 0.316,
+     "route": 0.414,
+     "forest": 0.5
+    },
+    "30": {
+     "random": 0.113,
+     "route": 0.128,
+     "forest": 0.4
+    },
+    "40": {
+     "random": 0.081,
+     "route": 0.256,
+     "forest": 0.4
+    },
+    "50": {
+     "random": 0.081,
+     "route": 0.256,
+     "forest": 0.2
+    },
+    "80": {
+     "random": 0.028,
+     "route": 0.131,
+     "forest": 0.0
+    }
+   },
+   "mean": {
+    "random": {
+     "hit_rate": 0.129,
+     "ci95": [
+      0.121,
+      0.137
+     ]
+    },
+    "route": {
+     "hit_rate": 0.271,
+     "ci95": [
+      0.22,
+      0.314
+     ]
+    },
+    "forest": {
+     "hit_rate": 0.278,
+     "ci95": [
+      0.167,
+      0.367
+     ]
+    }
+   },
+   "route_minus_random_ci95": [
+    0.093,
+    0.184
+   ],
+   "forest_minus_route_ci95": [
+    -0.109,
+    0.115
+   ]
+  }
+ }
+}

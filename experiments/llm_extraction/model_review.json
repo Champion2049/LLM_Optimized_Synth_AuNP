@@ -1,0 +1,283 @@
+{
+ "judged_by": "claude-opus-5-6 (language model), not a person",
+ "date": "2026-12-23",
+ "rows": 200,
+ "main": {
+  "all": {
+   "n": 120,
+   "correct": 100,
+   "wrong": 3,
+   "cannot_tell": 17,
+   "accuracy": 0.833,
+   "ci95": [
+    0.757,
+    0.889
+   ]
+  },
+  "size": {
+   "n": 60,
+   "correct": 42,
+   "wrong": 1,
+   "cannot_tell": 17,
+   "accuracy": 0.7,
+   "ci95": [
+    0.575,
+    0.801
+   ]
+  },
+  "temperature": {
+   "n": 20,
+   "correct": 19,
+   "wrong": 1,
+   "cannot_tell": 0,
+   "accuracy": 0.95,
+   "ci95": [
+    0.764,
+    0.991
+   ]
+  },
+  "time": {
+   "n": 20,
+   "correct": 20,
+   "wrong": 0,
+   "cannot_tell": 0,
+   "accuracy": 1.0,
+   "ci95": [
+    0.839,
+    1.0
+   ]
+  },
+  "reagent amount": {
+   "n": 20,
+   "correct": 19,
+   "wrong": 1,
+   "cannot_tell": 0,
+   "accuracy": 0.95,
+   "ci95": [
+    0.764,
+    0.991
+   ]
+  }
+ },
+ "second": {
+  "all": {
+   "n": 80,
+   "correct": 68,
+   "wrong": 4,
+   "cannot_tell": 8,
+   "accuracy": 0.85,
+   "ci95": [
+    0.756,
+    0.912
+   ]
+  },
+  "size": {
+   "n": 40,
+   "correct": 31,
+   "wrong": 4,
+   "cannot_tell": 5,
+   "accuracy": 0.775,
+   "ci95": [
+    0.625,
+    0.877
+   ]
+  },
+  "temperature": {
+   "n": 15,
+   "correct": 14,
+   "wrong": 0,
+   "cannot_tell": 1,
+   "accuracy": 0.933,
+   "ci95": [
+    0.702,
+    0.988
+   ]
+  },
+  "time": {
+   "n": 15,
+   "correct": 14,
+   "wrong": 0,
+   "cannot_tell": 1,
+   "accuracy": 0.933,
+   "ci95": [
+    0.702,
+    0.988
+   ]
+  },
+  "reagent amount": {
+   "n": 10,
+   "correct": 9,
+   "wrong": 0,
+   "cannot_tell": 1,
+   "accuracy": 0.9,
+   "ci95": [
+    0.596,
+    0.982
+   ]
+  }
+ },
+ "wrong": {
+  "52": {
+   "key": "PMC12307836",
+   "tier": "second",
+   "why": "platinum-gold particle, not gold"
+  },
+  "86": {
+   "key": "PMC5768358",
+   "tier": "main",
+   "why": "drug-loaded, polymer-coated particle"
+  },
+  "95": {
+   "key": "PMC8223421",
+   "tier": "second",
+   "why": "from the synthesis without borohydride"
+  },
+  "157": {
+   "key": "PMC5130297",
+   "tier": "second",
+   "why": "silver particle"
+  },
+  "168": {
+   "key": "PMC10490118",
+   "tier": "second",
+   "why": "silver particle of the same paper"
+  },
+  "169": {
+   "key": "PMC10574493",
+   "tier": "main",
+   "why": "oil-bath temperature of a refluxing aqueous solution"
+  },
+  "192": {
+   "key": "PMC10741590",
+   "tier": "main",
+   "why": "mass of fungus the extract was made from"
+  }
+ },
+ "cannot_tell": {
+  "6": {
+   "key": "10.1039_b919969a",
+   "tier": "main",
+   "why": "size stated without a measurement method"
+  },
+  "7": {
+   "key": "PMC11735876",
+   "tier": "main",
+   "why": "size stated without a measurement method"
+  },
+  "16": {
+   "key": "PMC11648832",
+   "tier": "main",
+   "why": "size stated without a measurement method"
+  },
+  "20": {
+   "key": "PMC8147065",
+   "tier": "second",
+   "why": "photochemical variant of a thermal synthesis"
+  },
+  "37": {
+   "key": "PMC11396676",
+   "tier": "main",
+   "why": "size stated without a measurement method"
+  },
+  "44": {
+   "key": "PMC9967119",
+   "tier": "second",
+   "why": "size after repeated growth steps"
+  },
+  "50": {
+   "key": "PMC13815137",
+   "tier": "second",
+   "why": "size stated without a measurement method"
+  },
+  "57": {
+   "key": "PMC8399645",
+   "tier": "second",
+   "why": "may be the whole hybrid particle"
+  },
+  "63": {
+   "key": "10.1021_acsnano.5b07533",
+   "tier": "main",
+   "why": "size stated without a measurement method"
+  },
+  "80": {
+   "key": "PMC7065572",
+   "tier": "main",
+   "why": "size stated without a measurement method"
+  },
+  "83": {
+   "key": "PMC10075494",
+   "tier": "main",
+   "why": "size stated without a measurement method"
+  },
+  "85": {
+   "key": "PMC12248239",
+   "tier": "second",
+   "why": "seed step or growth step"
+  },
+  "87": {
+   "key": "PMC11502786",
+   "tier": "second",
+   "why": "size stated without a measurement method"
+  },
+  "92": {
+   "key": "PMC10702180",
+   "tier": "main",
+   "why": "size stated without a measurement method"
+  },
+  "122": {
+   "key": "PMC10143654",
+   "tier": "main",
+   "why": "size stated without a measurement method"
+  },
+  "127": {
+   "key": "PMC6269978",
+   "tier": "main",
+   "why": "size stated without a measurement method"
+  },
+  "128": {
+   "key": "PMC10530956",
+   "tier": "main",
+   "why": "size stated without a measurement method"
+  },
+  "130": {
+   "key": "PMC13231371",
+   "tier": "main",
+   "why": "growth triggered by an added ion"
+  },
+  "134": {
+   "key": "PMC4483206",
+   "tier": "main",
+   "why": "size stated without a measurement method"
+  },
+  "140": {
+   "key": "PMC13629478",
+   "tier": "main",
+   "why": "size stated without a measurement method"
+  },
+  "145": {
+   "key": "PMC13507082",
+   "tier": "main",
+   "why": "size stated without a measurement method"
+  },
+  "158": {
+   "key": "PMC8749774",
+   "tier": "second",
+   "why": "one end of a stated range"
+  },
+  "172": {
+   "key": "10.1039_c6fd00037a",
+   "tier": "main",
+   "why": "size stated without a measurement method"
+  },
+  "189": {
+   "key": "PMC10154549",
+   "tier": "second",
+   "why": "size stated without a measurement method"
+  },
+  "197": {
+   "key": "PMC11502615",
+   "tier": "main",
+   "why": "size stated without a measurement method"
+  }
+ }
+}
